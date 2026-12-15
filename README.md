@@ -35,7 +35,17 @@
 
 ## 当前状态
 
-**2026-12-16 · [训练与执行时钟统一后的最终对照](experiments/phase1/transfer_results.md)**　另取 96 个父试验。所有模型共用 17 ms 指令保持、共同驱动与 1 ms 机械传播。标称下，改变训练标签后，融合自身的选择损失从 0.2953 降至 0.2306 mrad。同频重训的因果核为 0.2605，差分网络为 0.2214。融合对核的选择损失仅 18/96 父改善，73 父相同，5 父退步，九案位置误差 76/96 父退步。**整体优势未成立。** 下一步检查域外起步状态与恢复段误差，同时准备台架重复性测量。尚无 AK60 实机验证。
+**2026-12-16 · [四因素干预、分组查询 Transformer 和可微联合辨识](experiments/phase1/joint_results.md)**　已在本机实际运行。单轴仿真，新取 48 个父试验，各含 24 格与 A/B，九方案共 20,736 个响应。在同一双惯量传播器和两轮 Gauss–Newton 下，标称九案平均位置误差为固定灰箱初值 1.425、GRU 1.487、官方编码器 1.656、分组查询 1.805 mrad。数值优化有效，当前专用查询没有超过同求解器对照。
+
+[事前设计](experiments/phase1/joint_protocol.md) · [惯量、摩擦、电流环、起步](experiments/phase1/factorial_axis.md) · [独立切点重置](experiments/phase1/state_interventions.md) · [架构与冻结摘要](experiments/phase1/joint_architecture.md) · [数值层](experiments/phase1/joint_dynamics.md) · [参数恢复](experiments/phase1/latent_results.md) · [局部可辨识性](experiments/phase1/projected.md) · [评分复算](experiments/phase1/joint_score.md) · [日志](logs/daily/2026-12-16.md)
+
+![八种模型的预测误差与选择损失](results/joint_comparison.png)
+
+**下一项**　先用固定初值灰箱 2/6 步复查未见摩擦机理、不同源包时钟和负载变化，再检验学习初值、权重或受限残差的增益。摩擦增加 0.25 时当前分组查询平均只恢复 0.0735。未做实物标定、闭环外检或 AK60 实机迁移，全部 6 种延迟测试都有超出 17 ms 的记录。
+
+## 前一轮 · 时钟一致性和固定融合
+
+**2026-12-16 · [训练与执行时钟统一后的最终对照](experiments/phase1/transfer_results.md)**　另取 96 个父试验。所有模型共用 17 ms 指令保持、共同驱动与 1 ms 机械传播。标称下，改变训练标签后，融合自身的选择损失从 0.2953 降至 0.2306 mrad。同频重训的因果核为 0.2605，差分网络为 0.2214。融合对核的选择损失仅 18/96 父改善，73 父相同，5 父退步，九案位置误差 76/96 父退步。**整体优势未成立。** 后续已分开检查域外起步状态与恢复段误差。尚无 AK60 实机验证。
 
 [第二批新父试验](experiments/phase1/held_training.md) · [冻结记录与复算](experiments/phase1/transfer_score.md) · [当日日志](logs/daily/2026-12-16.md)
 
