@@ -17,6 +17,10 @@
 
 ## 当前状态
 
+**主基线是 NeuralActuator（RSS 2026）。目前尚无 ActuatorScope 与其同条件比较的实跑结果。** 已完成的 AS-009M 是自研直接预测对照。起步历史配对只能检查信息量，不能证明 Transformer 必要。AS-008 的主基线对照仍未补齐，AS-009 处于候选方法阶段。
+
+[原版复算与单轴适配边界、三项待验证假设](docs/08_主基线与三项研究假设.md) · [能量与采样时钟](experiments/phase1/power_balance.md) · [候选指令前段一致性](experiments/phase1/prefix.md) · [选错指令的代价](experiments/phase1/choice.md)
+
 **AS-009 已完成连续参数与运动起步的首轮开发验证。** 生成了 1,152 条仿真窗口，比较了连续辨识、初值修正、电流反馈、抗干扰拟合和等参数量的多时间尺度注意力。当前证据支持把电流与初态估计列为重要因素。没有实物标定或正式测试结论。原 v1 测试折不参与本轮。
 
 [v3 结果与复算入口](experiments/phase1/development_v3.md) · [显卡实测与扩容判断](experiments/phase1/compute.md) · [连续参数设计](experiments/phase1/continuous_v3.md) · [多尺度模型](experiments/phase1/multiscale_v3.md)
