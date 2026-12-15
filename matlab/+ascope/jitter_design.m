@@ -5,11 +5,14 @@ function d=jitter_design(variant)
     if nargin==0
         variant="original";
     end
-    assert(isscalar(variant) && any(variant==["original","fresh"]));
+    assert(isscalar(variant) && any(variant==["original","fresh","c1","c2","c3"]));
     if variant=="original"
         layoutSeed=717007; seedBase=810000; prefix="J";
-    else
+    elseif variant=="fresh"
         layoutSeed=719117; seedBase=910000; prefix="F";
+    else
+        batch=str2double(extractAfter(variant,1));
+        layoutSeed=729100+batch; seedBase=1000000+100000*batch; prefix=upper(variant)+"_";
     end
     clock=(0:2000)';
     d.t=clock*0.001;

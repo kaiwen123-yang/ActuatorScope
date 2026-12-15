@@ -9,7 +9,14 @@ function y=current_loop(p,command,ratio,q0)
         for j=1:numel(fields)
             assert(isfield(s,fields{j}),'Unknown inner-loop setting.');
             value=p.inner.(fields{j});
-            validateattributes(value,{'numeric'},{'real','scalar','finite'});
+            if strcmp(fields{j},'hz')
+                validateattributes(value,{'numeric'},{'real','vector','finite','positive'});
+                assert(isscalar(value) || numel(value)==size(command,2), ...
+                    'Supply one design frequency or one per trace.');
+                value=reshape(value,1,[]);
+            else
+                validateattributes(value,{'numeric'},{'real','scalar','finite'});
+            end
             s.(fields{j})=value;
         end
     end
@@ -24,7 +31,7 @@ function y=current_loop(p,command,ratio,q0)
     assert(p.K>0 && p.R>0 && p.L>0 && p.Ja>0 && p.gap>=0 && p.vMax>0);
     assert(s.updates>=1 && fix(s.updates)==s.updates && p.Ts>0);
     assert(p.sub>0 && mod(p.sub,s.updates)==0,'Keep clocks commensurate.');
-    assert(s.hz>0 && s.aw>=0 && s.sensorTau>0 && s.quantum>=0 && ...
+    assert(all(s.hz>0) && s.aw>=0 && s.sensorTau>0 && s.quantum>=0 && ...
         any(s.delay==[0 1]) && s.kRatio>0);
     h=p.Ts/p.sub;
     assert(h<=2*s.sensorTau,'Reduce the integration step for this sensor pole.');
@@ -61,7 +68,7 @@ function y=current_loop(p,command,ratio,q0)
             end
             previous=sample;
             err=demand-measured;
-            unsat=kp*err+inner;
+            unsat=kp.*err+inner;
             V=max(-p.vMax,min(p.vMax,unsat));
             if m==1
                 [~,tau,fric]=derivative(x,V,physicalK,loadJ,p,s.sensorTau);
@@ -74,7 +81,7 @@ function y=current_loop(p,command,ratio,q0)
                 end
             end
             clipped=clipped+(abs(unsat)>p.vMax);
-            inner=inner+period*(ki*err+s.aw*(V-unsat));
+            inner=inner+period*(ki.*err+s.aw*(V-unsat));
             % Hold the clipped voltage across every RK stage until next sample.
             for r=1:p.sub/s.updates
                 a=derivative(x,V,physicalK,loadJ,p,s.sensorTau);
