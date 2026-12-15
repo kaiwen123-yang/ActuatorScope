@@ -72,3 +72,14 @@ python -B tools/score_mismatch.py --check-inputs --extra constant=5101,5102,5103
 ```
 
 两次摘要分别锁定，评分阶段分别使用同一套参数，将 --check-inputs 换为 --score --expect 加对应摘要。[评分规则](mismatch_score.md)对主表和附加对照使用相同确认折。
+
+## AS-009ML　开封前摘要
+
+[主模型训练与权重摘要](../../results/mm_training.csv) · [原网络和核](../../results/mm_controls.csv) · [固定残差中心复查](../../results/mm_basis.csv) · [逐分量调制统计](../../results/mm_modulation.csv)
+
+| 预测集合 | 配置数 | 选择数 | 评分前 SHA-256 |
+|---|---:|---:|---|
+| 12 种主方法 | 26 | 39,936 | `838171d372a5d8c9cc11ee7eecd2e2ec511552eb0814ad3bf082337ff0d8d59f` |
+| 上述方法加 constant 与 basis | 32 | 49,152 | `94847912d0c600bd7c983524c46852655082d32e7650ac41c95358a37b7e9a95` |
+
+两份集合有重叠，不能相加。总共 27 次神经训练，每次 400 步，共 10,800 步。声明参数量为 full 156,740，GRU 38,276，官方编码器附加同一求解头 1,479,722，原网络力矩适配 1,451,046。神经网络与解析方法的优化策略不同，官方编码器的原始输出头未参与联合求解的损失。诊断所用权重和轨迹均保留在本机。调制表中 center、fitted、reg、damping 的列按零基坐标排列，precision 按角度与电流两通道归并，confidence 为扩展模型计算的条件分数，不能据其读数推断被移除的分支实际使用该信息。
