@@ -19,7 +19,7 @@
 
 项目处于第一阶段，仿真优先。已完成合成换向试验、三参数辨识、短窗噪声诊断与[单轴线性机电仿真校验](results/axis_linear_check.csv)。下一步分别加入限幅、时延和低速摩擦。当前未取得本项目的实体台架测量、神经模型优越性或实机迁移结论。
 
-**第一阶段入口**　[执行计划和首周安排](docs/05_第一阶段执行计划.md) · [实验协议](experiments/phase1/README.md) · [27 个计划工况](experiments/phase1/scenarios.csv)
+**第一阶段入口**　[执行计划和首周安排](docs/05_第一阶段执行计划.md) · [实验协议](experiments/phase1/README.md) · [27 个计划工况](experiments/phase1/scenarios.csv) · [单轴台架国内选型与询价清单](docs/06_单轴台架国内选型.md)
 
 从仓库根目录用 MATLAB 运行 `run('matlab/plan_phase1.m')` 可重建计划表，236 条是拟生成的轨迹数。运行 `run('matlab/pilot_noise_check.m')` 可重算已完成的[噪声诊断](results/pilot_noise.csv)。
 
