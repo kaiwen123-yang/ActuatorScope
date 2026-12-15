@@ -1,4 +1,5 @@
 """Freeze every plan and choice before loading calibration or confirmation targets."""
+import argparse
 import hashlib
 
 from flax import serialization
@@ -15,11 +16,11 @@ P = m.PERIOD
 HOLD = np.arange(200)//P*P
 
 
-def fit_sampled_kernel():
+def fit_sampled_kernel(held_labels):
     """Refit AS-009K with the same held input as the neural models."""
     h = np.concatenate(ck.histories("train", P))
-    p = ck.branches("train", "plan")[:, :, HOLD]
-    y = ck.branches("train", "q")
+    p, y = m.training_pair(held_labels)
+    p = p[:, :, HOLD]
     taps = []
     for start, b in ((0, 1), (100, 3)):
         pulse = .5*(p[:, b, start:]-p[:, b+1, start:])
@@ -65,7 +66,8 @@ def fit_sampled_kernel():
 def inputs(split):
     data = loadmat(ck.LOCAL / "new_conditions" / (split+"_inputs.mat"),
                    variable_names=["past", "stress", "plan"])
-    records = [r for r in ck.read_rows("new_conditions_manifest.csv") if r["split"] == split]
+    source = "transfer_manifest.csv" if split == "transfer" else "new_conditions_manifest.csv"
+    records = [r for r in ck.read_rows(source) if r["split"] == split]
     for i, r in enumerate(records):
         assert int(r["local_column"]) == i+1
         for field in ("past", "stress", "plan"):
@@ -89,16 +91,19 @@ def save(folder, name, pred, plans):
         np.savez(path, qhat=arr, choice=choices)
 
 
-def main():
+def main(transfer, held_labels):
+    output = ck.LOCAL / "matched17" if held_labels else m.OUT
+    tag = "transfer" if held_labels else ("previous" if transfer else "matched")
+    folds = ("transfer",) if transfer else ("cal", "confirm")
     if jax.default_backend() != "cpu" or jax.config.jax_default_matmul_precision != "highest":
         raise RuntimeError("Use JAX_PLATFORMS=cpu JAX_DEFAULT_MATMUL_PRECISION=highest")
     net = m.official()
     template = m.init(net, 0)
-    kernel = fit_sampled_kernel()
+    kernel = fit_sampled_kernel(held_labels)
     forward = jax.jit(lambda w, h, d, s, mode: m.rollout(net, w, h, d, s, mode))
     runs, checks = [], []
-    for split in ("cal", "confirm"):
-        folder = m.OUT / split
+    for split in folds:
+        folder = output / split
         folder.mkdir(exist_ok=True)
         h, plan = inputs(split)
         held, base, stamps = m.drive(h, np.tile(plan, (2, 1, 1)))
@@ -117,12 +122,12 @@ def main():
             vals = {}
             for mode, model in enumerate(m.MODELS):
                 name = f"{model}_{seed}"
-                data = (m.OUT/(name+".msgpack")).read_bytes()
+                data = (output/(name+".msgpack")).read_bytes()
                 sha = hashlib.sha256(data).hexdigest()
-                with np.load(m.OUT/(name+".npz")) as log:
+                with np.load(output/(name+".npz")) as log:
                     assert str(log["sha"]) == sha and log["trace"].shape == (m.STEPS, 2)
                     assert np.isfinite(log["trace"]).all()
-                    if split == "cal":
+                    if split == folds[0]:
                         runs.append(dict(model=model, seed=seed, params=int(log["params"]), steps=m.STEPS,
                                          seconds=float(log["seconds"]), initial_loss=float(log["trace"][0,0]),
                                          last_loss=float(log["trace"][-1,0]),
@@ -145,9 +150,16 @@ def main():
             for name, f, g in (("kn", k, vals["paired"]), ("nk", vals["paired"], k.astype(float)),
                                ("kr", k, vals["residual"])):
                 save(folder, f"{name}_{seed}", f[:, :1].astype(float)+(g-g[:, :1]), plan)
-    ck.write_rows("matched_train.csv", runs)
-    ck.write_rows("matched_drive.csv", checks)
+    if tag != "previous":
+        ck.write_rows(tag+"_train.csv", runs)
+    ck.write_rows(tag+"_drive.csv", checks)
 
 
 if __name__ == "__main__":
-    main()
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--transfer", action="store_true", help="Use the extra new parents")
+    parser.add_argument("--held-labels", action="store_true", help="Use the held-label refits")
+    args = parser.parse_args()
+    if args.held_labels and not args.transfer:
+        parser.error("--held-labels requires --transfer")
+    main(args.transfer, args.held_labels)

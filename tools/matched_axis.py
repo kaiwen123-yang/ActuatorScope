@@ -129,11 +129,29 @@ def init(net, seed):
     return net.init(jax.random.key(seed), j.zeros((1, 56)), j.zeros((1, 7)), training=False)
 
 
+def training_pair(held_labels):
+    p = ck.branches("train", "plan")
+    if not held_labels:
+        return p, ck.branches("train", "q")
+    from scipy.io import loadmat
+    z = loadmat(ck.LOCAL / "new_conditions/train_held.mat", variable_names=["plan", "q"])
+    rows = ck.read_rows("held_training.csv")
+    assert len(rows) == 5
+    for key in ("plan", "q"):
+        assert z[key].shape == (200, 768, 5)
+        for k, row in enumerate(rows):
+            assert ck.digest(z[key][:, :, k]) == row[key+"_sha256"]
+    hp = z["plan"].transpose(1, 2, 0)
+    assert np.array_equal(hp, p[:, :, (np.arange(200)//PERIOD)*PERIOD])
+    return hp.astype(float), z["q"].transpose(1, 2, 0).astype(float)
+
+
 def train(args):
-    OUT.mkdir(exist_ok=True, parents=True)
+    output = ck.LOCAL / "matched17" if args.held_labels else OUT
+    output.mkdir(exist_ok=True, parents=True)
     net = official()
     h = np.concatenate(ck.histories("train", PERIOD)).astype("f")
-    plans, target = (ck.branches("train", name).astype("f") for name in ("plan", "q"))
+    plans, target = (a.astype("f") for a in training_pair(args.held_labels))
     _, nominal, stamps = drive(h, np.tile(plans, (2, 1, 1)))
     assert target.shape == (768, 5, 200)
     print(jax.devices(), jax.config.jax_default_matmul_precision, net, flush=True)
@@ -154,7 +172,7 @@ def train(args):
 
     for seed in args.seed:
         for name in args.model:
-            dest = OUT / f"{name}_{seed}"
+            dest = output / f"{name}_{seed}"
             if dest.with_suffix(".npz").exists() and not args.replace:
                 raise FileExistsError(f"{dest.name} already trained, pass --replace to refit")
             w = init(net, seed)
@@ -186,4 +204,5 @@ if __name__ == "__main__":
     parser.add_argument("--seed", type=int, nargs="+", default=list(SEEDS), choices=SEEDS)
     parser.add_argument("--model", nargs="+", default=list(MODELS), choices=MODELS)
     parser.add_argument("--replace", action="store_true")
+    parser.add_argument("--held-labels", action="store_true", help="AS-010T training and separate cache")
     train(parser.parse_args())
