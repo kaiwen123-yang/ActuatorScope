@@ -26,3 +26,11 @@
 [立项建议](docs/01_独立立项建议.md) · [文献与分区核对](docs/02_文献与分区.md) · [候选方向取舍](docs/03_候选方向与评分.md) · [数学推导和试验设计](docs/04_理论算例与验证.md)
 
 [闭环频响交互演示](docs/闭环误差演示.html) 可在下载后用浏览器离线打开。两个开环频响误差接近的模型在不同控制增益下可能互换排名。该例为专门构造的稳定线性系统。
+
+## 首个可运行实验
+
+[实验说明、模型和原始轨迹](results/README.md) · [MATLAB 源码](matlab/run_pilot.m) · [Simulink 文件](matlab/ActuatorScope_PI.slx)
+
+在仓库根目录运行 `run('matlab/run_pilot.m')`。已在 MATLAB R2025b 和 Simulink 上验证。三种抗积分饱和反算增益下，两种早期历史导致的换向过零时间差为 55、21 和 0 ms。模型采用人为给定的归一化参数。这是对照设计验证，尚未进行新网络训练。
+
+![配对换向响应](results/pilot_response.png)
