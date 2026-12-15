@@ -1,6 +1,6 @@
 % AS-006S. Two independent development commands, no training or test data.
 % Run from the repository root: run('matlab/check_nonlinear_simulink.m')
-% Builds an unsaved block diagram. Only the reference and constants are shared.
+% Exports a standalone, self-contained demo only if the SLX does not exist.
 checkNonlinearAxis(fileparts(fileparts(mfilename('fullpath'))));
 
 function checkNonlinearAxis(root)
@@ -14,7 +14,13 @@ function checkNonlinearAxis(root)
     after=-0.055+0.02*sin(2*pi*(t(50:end)-t(50)));
     ref(50:end,:)=[after after];
     ratio=1;
-    [~,mdl]=fileparts(tempname);
+    modelFile=fullfile(root,'matlab','ActuatorScope_AK60.slx');
+    if isfile(modelFile)
+        [~,mdl]=fileparts(tempname);
+    else
+        mdl='ActuatorScope_AK60';
+    end
+    assert(~bdIsLoaded(mdl),'Model already loaded. Save and close it first.');
     load_system('simulink');
     new_system(mdl);
     guard=onCleanup(@() close_system(mdl,0));
@@ -43,6 +49,9 @@ function checkNonlinearAxis(root)
             assert(isequal(z(:,9),[0;ref(1:end-1,wave)]),'Incorrect delay.');
             assert(all(z(1,1:6)==0) && z(1,7)==p.ambient && z(1,8)==0);
             runs{j}=z;
+            if wave==1 && j==1
+                verified=out.axisSignals;
+            end
             % Evaluate the MATLAB implementation only after Simulink returns.
             original=ascope.rollout(p,ref(:,wave),ratio,0);
             for col=1:numel(columns)
@@ -73,7 +82,78 @@ function checkNonlinearAxis(root)
     end
     report=vertcat(stats{:});
     disp(report)
-    writetable(report,fullfile(root,'results','nonlinear_simulink.csv'));
+    csv=fullfile(root,'results','nonlinear_simulink.csv');
+    if ~isfile(csv)
+        writetable(report,csv);
+    else
+        old=readtable(csv,'TextType','string');
+        assert(isequal(old(:,1:2),report(:,1:2)) && ...
+            all(abs(old{:,3:end}-report{:,3:end})<1e-12,'all'),'Stored results differ.');
+    end
+    if ~isfile(modelFile)
+        exportDemo(mdl,modelFile,[t ref(:,1)],verified);
+    end
+end
+
+function exportDemo(m,file,request,verified)
+    set_param(m,'FixedStep','0.000125','Description', ...
+        'Virtual single axis. Development waveform A. No hardware interface.');
+    ws=get_param(m,'ModelWorkspace');
+    assignin(ws,'ascopeSimReference',request);
+    % Route logging taps separately so the main diagram shows the power path.
+    signals={'Current','Angle','Speed','LoadAngle','LoadSpeed','Bristle', ...
+        'Temperature','Integral','Applied','Raw','Torque','Shaft', ...
+        'Friction','Voltage','Demand'};
+    taps=cell(size(signals));
+    tags=taps;
+    for k=1:numel(signals)
+        source=signals{k};
+        target=['Signals/' num2str(k)];
+        delete_line(m,[source '/1'],target);
+        taps{k}=['Record ' source];
+        tags{k}=['Read ' source];
+        add_block('simulink/Signal Routing/Goto',[m '/' taps{k}], ...
+            'GotoTag',source,'TagVisibility','global','ShowName','off');
+        add_block('simulink/Signal Routing/From',[m '/' tags{k}], ...
+            'GotoTag',source,'ShowName','off');
+        add_line(m,[source '/1'],[taps{k} '/1']);
+        add_line(m,[tags{k} '/1'],target);
+    end
+    add_block('simulink/Sinks/Scope',[m '/Position scope'],'NumInputPorts','3');
+    add_line(m,'Read Applied/1','Position scope/1');
+    add_line(m,'Read Angle/1','Position scope/2');
+    add_line(m,'Read LoadAngle/1','Position scope/3');
+    group('Telemetry',[tags {'Signals','Log','Position scope'}],'lightBlue');
+    group('Position control',[{'Applied','Integral','Ahold','Vhold','Error', ...
+        'Proportional','Derivative','Raw','Torque','Demand','Residual','Correct', ...
+        'Integrate','Next'} taps([8 9 10 11 15])],'lightBlue');
+    group('Electrical and thermal',[{'Current','Heat','ResistanceChange','R', ...
+        'BackEMF','RequestedDrop','UnclippedVoltage','Voltage','OhmicDrop', ...
+        'Inductor','CurrentRate','Dissipation','Cooling','NetHeat','HeatingRate', ...
+        'Temperature'} taps([1 7 14])],'yellow');
+    group('Bristle friction',[{'Bristle','SpeedSquare','Exponent','Stribeck', ...
+        'ExtraDrag','Bound','Magnitude','ContactDrag','Relax','DeflectionRate', ...
+        'Viscous','Friction'} taps([6 13])],'orange');
+    group('Elastic coupling',[{'Twist','GapRatio','Gate','FreePlay','ActiveTwist', ...
+        'Spring','Slip','CoupledSlip','Damper','Shaft'} taps(12)],'green');
+    group('Rotor and load',[{'Angle','Speed','LoadAngle','LoadSpeed','Motor', ...
+        'RotorTorque','Acceleration','LoadAcceleration'} taps(2:5)],'cyan');
+    Simulink.BlockDiagram.arrangeSystem(m,'FullLayout','true');
+    set_param(m,'ZoomFactor','FitSystem');
+    result=sim(m);
+    err=max(abs(result.axisSignals-verified),[],'all');
+    assert(err<1e-10,'Grouped model differs from the verified signals.');
+    assert(~isfile(file),'Refusing to replace a model.');
+    save_system(m,file);
+    fprintf('Standalone development model: maximum error over 15 channels %.3g\n',err);
+    function group(name,blocks,color)
+        handles=cellfun(@(x)get_param([m '/' x],'Handle'),blocks);
+        Simulink.BlockDiagram.createSubsystem(handles,'Name',name);
+        path=[m '/' name];
+        set_param(path,'BackgroundColor',color);
+        Simulink.BlockDiagram.arrangeSystem(path,'FullLayout','true');
+        set_param(path,'ZoomFactor','FitSystem');
+    end
 end
 
 function buildPlant(m,p,ratio)

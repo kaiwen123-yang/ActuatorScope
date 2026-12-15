@@ -17,11 +17,28 @@
 
 ## 当前状态
 
-项目处于第一阶段，仿真优先。已完成合成换向试验、三参数辨识、短窗噪声诊断与[单轴线性机电仿真校验](results/axis_linear_check.csv)。下一步分别加入限幅、时延和低速摩擦。当前未取得本项目的实体台架测量、神经模型优越性或实机迁移结论。
+**第一阶段前两部分的仿真版 v1 已交付。** 当前以 CubeMars AK60-6 V3.0 KV80 带驱动板版的公开资料作参考。双惯量非线性仿真、27 组工况的 236 条配对轨迹和 12 条额外激励均已生成并回读。当前没有实体标定、神经网络优越性或实机迁移结论。后续开展 AS-008，先验证强灰箱和轻量模型。
+
+| 入口 | 内容 |
+|---|---|
+| [直接打开非线性模型](matlab/ActuatorScope_AK60.slx) | 自带开发波形 A，无需外部变量。运行后在 Telemetry → Position scope 查看位置指令、转子折算位置和负载位置 |
+| [AK60 参数核对](docs/07_AK60参数核对.md) · [方程与假设](experiments/phase1/plant.md) | 区分厂商规格、换算假设、未标定控制器和传动参数 |
+| [数据读取与重建](experiments/phase1/dataset.md) · [逐条清单](results/ak60_manifest.csv) | 96 条训练、32 条验证、108 条封存测试。大文件不进 Git，按脚本可本地重建 |
+| [独立激励](experiments/phase1/probes.md) · [训练对照](results/train_controls.csv) | 阶跃、反向脉冲、扫频、多正弦、低速和热循环，另有 14 组控制器与物理干预 |
+
+在 MATLAB R2025b + Simulink 的仓库根目录运行下列脚本即可重建并验证本批数据。若已经打开演示模型，先保存自己的改动并关闭模型。脚本不发送硬件指令，也不对测试集做模型评分。
+
+```matlab
+run('matlab/reproduce_phase1_v1.m')
+```
+
+![强预载换向的第一对训练记录及积分对照](results/paired_reversal.png)
+
+32 对强预载记录在换向前最后 10 ms 的可见量相同，随后 200 ms 的角度差均方根中位数约为 0.46°。条件积分下差异消失。该现象来自所设的仿真控制逻辑，下一阶段须检验更简单的历史特征能否解释。
 
 **第一阶段入口**　[执行计划和首周安排](docs/05_第一阶段执行计划.md) · [实验协议](experiments/phase1/README.md) · [27 个计划工况](experiments/phase1/scenarios.csv) · [单轴台架国内选型与询价清单](docs/06_单轴台架国内选型.md)
 
-从仓库根目录用 MATLAB 运行 `run('matlab/plan_phase1.m')` 可重建计划表，236 条是拟生成的轨迹数。运行 `run('matlab/pilot_noise_check.m')` 可重算已完成的[噪声诊断](results/pilot_noise.csv)。
+从仓库根目录用 MATLAB 运行 `run('matlab/plan_phase1.m')` 可重建原始计划表。计划状态与实际执行清单分开保存。运行 `run('matlab/pilot_noise_check.m')` 可重算已完成的[噪声诊断](results/pilot_noise.csv)。
 
 [每日日志](logs/daily/) · [第一天的决策与核验](logs/daily/2026-12-15.md)
 

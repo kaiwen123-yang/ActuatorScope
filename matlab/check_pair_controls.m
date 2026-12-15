@@ -80,7 +80,10 @@ function checkPairs(root)
     end
     disp(allResults(allResults.strong,:))
     writetable(allResults,fullfile(root,'results','train_controls.csv'));
-    drawPair(root,command,reference,control,pre.trace_id(1))
+    % Export only when missing. The PNG writer embeds the current timestamp.
+    if ~isfile(fullfile(root,'results','paired_reversal.png'))
+        drawPair(root,command,reference,control,pre.trace_id(1))
+    end
 end
 
 function value=rmsPairs(q,a,b)
