@@ -17,7 +17,11 @@
 
 ## 当前状态
 
-项目处于第一阶段的可行性验证期。当前未取得本项目的实体台架测量、神经模型优越性或实机迁移结论。
+项目处于第一阶段，仿真优先。已完成合成换向试验、三参数辨识和短窗噪声诊断。下一步把预设误差信号换成位置指令和独立推进的机电系统。当前未取得本项目的实体台架测量、神经模型优越性或实机迁移结论。
+
+**第一阶段入口**　[执行计划和首周安排](docs/05_第一阶段执行计划.md) · [实验协议](experiments/phase1/README.md) · [27 个计划工况](experiments/phase1/scenarios.csv)
+
+从仓库根目录用 MATLAB 运行 `run('matlab/plan_phase1.m')` 可重建计划表，236 条是拟生成的轨迹数。运行 `run('matlab/pilot_noise_check.m')` 可重算已完成的[噪声诊断](results/pilot_noise.csv)。
 
 [每日日志](logs/daily/) · [第一天的决策与核验](logs/daily/2026-12-15.md)
 
