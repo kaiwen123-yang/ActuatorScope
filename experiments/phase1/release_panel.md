@@ -43,7 +43,7 @@ SO-101 六项的角度未对齐，Franka 单格最小值按两位小数为 0.33�
 
 程序逐一加载 SHA-256 相符的 11 份[发布资产](https://github.com/Frank-ZY-Dou/Dynamics-Modeling/releases)，用固定 9 槽数值输入实际调用原类，检查 85 个参数数组、形状、有限性、注意力及外力门乘积。表中只计 `params` 单套参数，未将 `ema_params` 或标准化统计重复计数。默认读取字段沿用上游评估。每个平台的模型分别训练，未验证一套权重跨硬件迁移。
 
-**仍缺的配置。** 11 份中 10 份完成公开任务评估，包含 AS-008NA 的两份。剩余 `so101_weight_residual.pkl` 已通过文件与网络前向检查。[六项配置](https://github.com/Frank-ZY-Dou/Dynamics-Modeling/blob/541a93aac4368e73883e86a51f31a7add6bde059/NeuralActuator/configs/so101_weight.yaml)关闭残差且未给满量程负载对应的转矩系数。[评估器](https://github.com/Frank-ZY-Dou/Dynamics-Modeling/blob/541a93aac4368e73883e86a51f31a7add6bde059/NeuralActuator/evaluate_actuator_so101.py#L232-L291)缺省系数为零。权重包没有该标定值。待核定训练所用的系数和完整配置再补评分，不按已公布的测试值反选参数。
+**仍缺的配置。** 11 份中 10 份完成公开任务评估，包含 AS-008NA 的两份。剩余 `so101_weight_residual.pkl` 已通过文件与网络前向检查。[六项配置](https://github.com/Frank-ZY-Dou/Dynamics-Modeling/blob/541a93aac4368e73883e86a51f31a7add6bde059/NeuralActuator/configs/so101_weight.yaml)关闭残差且未给满量程负载对应的转矩系数。[评估器](https://github.com/Frank-ZY-Dou/Dynamics-Modeling/blob/541a93aac4368e73883e86a51f31a7add6bde059/NeuralActuator/evaluate_actuator_so101.py#L232-L291)缺省系数为零。权重包没有该标定值。[AS-008NR](so101_sensitivity.md) 后续实跑了默认错配和一个预设假设，未按测试值反选系数。原配置评分仍待确认。
 
 ## 本机复算
 
