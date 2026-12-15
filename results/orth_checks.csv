@@ -1,0 +1,9 @@
+dataset,source,parents,histories,responses,prefix_checks,friction,spring,damper,gap_rad,sensor_us,replay_max_si
+confirm,base,48,192,1728,1536,bristle,160,0.28,0.0006,80,0
+confirm,gear,48,192,1728,1536,bristle,120,0.336,0.0009,80,0
+confirm,filter,48,192,1728,1536,bristle,160,0.28,0.0006,120,0
+confirm,both,48,192,1728,1536,bristle,120,0.336,0.0009,120,0
+confirm,unseen,48,192,1728,1536,stribeck,160,0.28,0.0006,80,0
+confirm,unseen_gear,48,192,1728,1536,stribeck,120,0.336,0.0009,80,0
+confirm,unseen_filter,48,192,1728,1536,stribeck,160,0.28,0.0006,120,0
+confirm,unseen_both,48,192,1728,1536,stribeck,120,0.336,0.0009,120,0
