@@ -20,6 +20,8 @@
 
 新对话从本节、下方当前状态和最近日志开始。完整克隆后执行 `python tools/check_history.py` 可核对记录、提交及相对路径。
 
+**台架准备**　[AK60-6 V3.0 KV80 带板版下单前核对及询价文字](docs/11_AK60到货前核对.md) · [实测采集字段模板](experiments/phase1/bench_channels.csv) · [参数换算与未标定量](docs/07_AK60参数核对.md)
+
 ## 研究阶段
 
 | 阶段 | 核心问题 | 需要的证据 |
