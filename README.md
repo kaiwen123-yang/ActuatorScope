@@ -35,7 +35,7 @@
 
 **第一主基线为 NeuralActuator。** [官方 OMX 负载任务复算](experiments/phase1/omx.md)已完成 9/9。按作者发布页口径，整轨四个关节和单指运动 MAE 在显示精度内一致。论文表 V 的七任务分窗外力数值未复现。该协议使用录制遥测，与未执行指令的单轴预测分表。AS-009M 为自研直接预测，无法证明 Transformer 必要。
 
-**分叉对照。** [按历史拟合的因果卷积](experiments/phase1/causal_kernel.md)在固定四脉冲开发组上的动作效应平均误差为 0.908 mrad（9 帧、间隔 10 ms、标称）。它利用了训练脉冲的半段分界，需用改变起点和宽度的指令检验。
+**分叉对照。** [按历史拟合的因果卷积](experiments/phase1/causal_kernel.md)在固定四脉冲开发组上的动作效应平均误差为 0.908 mrad（9 帧、间隔 10 ms、标称）。它利用了训练脉冲的半段分界。[改变起点和宽度的检验](experiments/phase1/shifted.md)复用已有开发历史，另生成八种新指令。
 
 **同史分叉已可复算。** [AS-009B 数据与权限](experiments/phase1/branches.md) · [14 组摘要](results/branch_manifest.csv)。训练 192 个父试验、验证 96 个父试验，五种指令另加四种验证后缀。7,296 条仿真响应共用 1,152 段历史。
 
