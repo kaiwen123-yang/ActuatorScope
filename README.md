@@ -31,7 +31,7 @@
 
 ## 当前状态
 
-**主基线是 NeuralActuator（RSS 2026）。目前尚无 ActuatorScope 与其同条件比较的实跑结果。** 已完成的 AS-009M 是自研直接预测对照。起步历史配对只能检查信息量，不能证明 Transformer 必要。AS-008 的主基线对照仍未补齐，AS-009 处于候选方法阶段。
+**第一主基线为 NeuralActuator。** [官方 OMX 负载任务复算](experiments/phase1/omx.md)已完成 9/9。按作者发布页口径，整轨四个关节和单指运动 MAE 在显示精度内一致。论文表 V 的七任务分窗外力数值未复现。该协议使用录制遥测，与未执行指令的单轴预测分表。AS-009M 为自研直接预测，无法证明 Transformer 必要。
 
 **同史分叉已可复算。** [AS-009B 数据与权限](experiments/phase1/branches.md) · [14 组摘要](results/branch_manifest.csv)。训练 192 个父试验、验证 96 个父试验，五种指令另加四种验证后缀。7,296 条仿真响应共用 1,152 段历史。
 
