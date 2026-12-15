@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>控制器会改变执行器模型的排名吗？</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f2f5f7;color:#162f45;font:16px/1.65 "Microsoft YaHei",system-ui,sans-serif}
+main{max-width:940px;margin:auto;padding:28px 22px 36px}h1{font-size:clamp(24px,4vw,34px);line-height:1.42;margin:.35em 0}
+small{color:#526878;font-size:14px}section{background:white;border:1px solid #d8e1e5;border-radius:16px;margin:18px 0;padding:18px 24px}p{margin:10px 0}
+.flex{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px}
+#kval,b{font-variant-numeric:tabular-nums}#kval{font-weight:700;color:#153753}button{border:1px solid #abc3cd;background:#f6fafb;border-radius:9px;color:#16445c;cursor:pointer;padding:8px 13px;margin-left:4px}
+input{width:100%;margin:22px 0;accent-color:#145a6c;cursor:pointer}svg{width:100%;display:block;margin:10px 0}svg text{font:15px system-ui;fill:#526878}
+.metrics{display:grid;grid-template-columns:1fr 1fr;gap:14px}.metrics>div{border-radius:10px;padding:10px 14px;font-size:14px}.metrics b{display:block;font-size:26px}
+.a{background:#e6f5f2;color:#076d66}.b{background:#fff2e4;color:#a6490e}#decision{font-weight:700}
+table{border-collapse:collapse;width:100%;text-align:right;font-variant-numeric:tabular-nums}th,td{padding:8px 5px;border-bottom:1px solid #dfe8ec}
+td:first-child,th:first-child{text-align:left}summary{cursor:pointer;font-weight:700}.formula{font:16px/1.65 "Cambria Math",serif;background:#f3f7fa;padding:10px 15px}
+@media(max-width:550px){main{padding:20px 12px}section{padding:14px}svg text{font-size:20px}.metrics>div{padding:7px;font-size:12px}body{font-size:14px}}
+</style>
+<main>
+<small>神经执行器研究　/　归一化线性算例　/　无实机数据</small>
+<h1>控制器会改变执行器模型的排名吗？</h1>
+<p>两个模型的开环误差都约为 0.064。甲把增益高估了 8%，乙把时间常数从 20 ms 估成了 24 ms。试着改变比例控制器的增益，看看哪个模型更接近参考系统的闭环响应。</p>
+<section>
+<div class="flex"><label for="gain">比例增益 <span id="kval"></span></label><div><button id="low">K = 0.5</button><button id="high">K = 8</button></div></div>
+<input type="range" id="gain" min="0.1" max="10" value="0.5" step="0.01" aria-label="比例控制器增益">
+<div class="metrics"><div class="a">甲　增益偏高<b id="ra"></b></div><div class="b">乙　响应较慢<b id="rb"></b></div></div>
+<p id="decision" aria-live="polite"></p>
+<small>闭环复频响误差，越小越好。虚线标出当前增益。</small>
+<svg id="plot" viewBox="0 0 780 312" role="img" aria-label="横轴为比例增益，纵轴为闭环复频响误差，绿色为甲，橙色为乙"></svg>
+<table><thead><tr><th>对照工况</th><th>甲</th><th>乙</th></tr></thead><tbody id="cases"></tbody></table>
+</section>
+<section><details open><summary>这些数字怎样计算？</summary>
+<p>机械环节 P、作为参照的执行器 A 和两个候选模型均为稳定的一阶环节。各闭环采用单位负反馈。</p>
+<div class="formula">P(s) = 1 / (1 + 0.1s)　　 A(s) = 1 / (1 + 0.02s)<br>甲(s) = 1.08 / (1 + 0.02s)　　 乙(s) = 1 / (1 + 0.024s)<br>T(s) = K P(s) A(s) / [1 + K P(s) A(s)]</div>
+<p>取 0.5、2、5、10、20 Hz，计算各频点两复频响之差的模，再求均方根。开环行只比较执行器。闭环行比较相同控制器下的输出预测。曲线按公式实时计算。</p>
+<p>本例特意选取开环误差相近的两个模型。它说明单一开环评分可能无法选出最适合某个控制器的仿真模型。是否能由此改善实机跟踪，还取决于模型如何参与选参或补偿。</p></details></section>
+<nav aria-label="研究文档"><a href="01_独立立项建议.md">独立立项建议</a>　·　<a href="04_理论算例与验证.md">理论与验证方案</a></nav>
+</main>
+<script>
+const get=id=>document.getElementById(id),freq=[0.5,2,5,10,20],models=[[1.08,.02],[1,.024]];
+function response(g,t,w,k){
+ const a=k===null?1:1-0.1*t*w*w+k*g;
+ const b=k===null?t*w:(0.1+t)*w;
+ const c=(k===null?g:k*g)/(a*a+b*b);
+ return [c*a,-c*b]
+}
+function error(m,k){
+ return Math.sqrt(freq.reduce((s,f)=>{
+  const w=2*Math.PI*f,[a,b]=response(1,.02,w,k),[u,v]=response(...models[m],w,k);
+  return s+(a-u)**2+(b-v)**2
+ },0)/freq.length)
+}
+const fmt=v=>v.toFixed(5), X=k=>68+680*k/10,Y=v=>262-230*v/.15;
+const colors=['#087c71','#c85e14'];
+let graph='';
+for(let i=0;i<=5;i++){
+ const y=Y(.03*i),x=X(2*i);
+ graph+='<path d="M68 '+y+'H748" stroke="#dfe8ec"/><text x="57" y="'+(y+5)+'" text-anchor="end">'+(.03*i).toFixed(2)+'</text><text x="'+x+'" y="288" text-anchor="middle">'+(i*2)+'</text>'
+}
+graph+='<text x="770" y="288">K</text>';
+colors.forEach((color,m)=>{
+ let d='';
+ for(let i=0;i<=500;i++){const k=i/50;d+=(i?'L':'M')+X(k).toFixed(2)+' '+Y(error(m,k)).toFixed(2)}
+ graph+='<path d="'+d+'" fill="none" stroke="'+color+'" stroke-width="4"/>'
+});
+get('cases').innerHTML=[null,.5,8].map(k=>'<tr><td>'+(k===null?'执行器开环':'闭环 K = '+k)+'</td><td>'+fmt(error(0,k))+'</td><td>'+fmt(error(1,k))+'</td></tr>').join('');
+function draw(){
+ const k=Number(get('gain').value),a=error(0,k),b=error(1,k),x=X(k);
+ get('kval').textContent='K = '+k.toFixed(2);
+ get('ra').textContent=fmt(a);get('rb').textContent=fmt(b);
+ get('decision').textContent=fmt(a)===fmt(b)?'在当前显示精度下，两种模型打平。':'在这个增益下，模型'+(a<b?'甲':'乙')+'对闭环输出的预测更准。';
+ get('plot').innerHTML=graph+'<path d="M'+x+' 24V262" stroke="#294154" stroke-width="1.6" stroke-dasharray="5 5"/>'+[a,b].map((v,i)=>'<circle cx="'+x+'" cy="'+Y(v)+'" r="6.5" stroke="white" stroke-width="2" fill="'+colors[i]+'"/>').join('')
+}
+get('gain').oninput=draw;get('low').onclick=()=>{get('gain').value=.5;draw()};get('high').onclick=()=>{get('gain').value=8;draw()};draw()
+</script>
+</html>
