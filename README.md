@@ -17,13 +17,21 @@
 
 ## 当前状态
 
+**AS-009 已完成连续参数与运动起步的首轮开发验证。** 生成了 1,152 条仿真窗口，比较了连续辨识、初值修正、电流反馈、抗干扰拟合和等参数量的多时间尺度注意力。当前证据支持把电流与初态估计列为重要因素。没有实物标定或正式测试结论。原 v1 测试折不参与本轮。
+
+[v3 结果与复算入口](experiments/phase1/development_v3.md) · [显卡实测与扩容判断](experiments/phase1/compute.md) · [连续参数设计](experiments/phase1/continuous_v3.md) · [多尺度模型](experiments/phase1/multiscale_v3.md)
+
+![连续参数模拟与未来两百毫秒预测](results/continuous_summary.png)
+
+## v2 开发记录
+
 **已完成 v2 仿真扩展和 AS-008 首轮开发比较。** 新增采样电流 PI、384 条随机换向指令的双源响应、灰箱辨识与失配对照、48 次小网络训练和 16 项基线设置。J 开发验证提示，50 ms 历史有帮助，但单块自注意力没有取得最低的平均误差。新增 96 对 F 命令复查后，线性均值加核残差能减少大误差，也可能损失典型工况精度。没有实体标定、真实迁移或架构首创结论。v1 的 108 条测试记录继续封存。
 
 [v2 阶段结论与复算](experiments/phase1/development_v2.md) · [采样内环](experiments/phase1/current_loop.md) · [灰箱失配](experiments/phase1/outside_catalog.md) · [模型对照](experiments/phase1/forecast_panel.md) · [新指令复核](experiments/phase1/fresh.md)
 
 ![J 采样电流环上的开发对照](results/forecast_summary.png)
 
-下一轮先验证连续负载与未知电流动态的估计，检查通信干扰下的尾部失败，同时给物理方法和学习方法相同的输入信息。完成同权限比较后再决定 AS-009 的网络结构。
+上述问题在 v3 中继续验证。物理方法仍假设已知大部分动力学结构与常数，模型间的条件差异见 v3 报告。
 
 ## 单轴仿真版 v1
 

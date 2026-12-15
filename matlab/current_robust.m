@@ -135,7 +135,12 @@ function assessRobust(root)
     writetable(outcomes,fullfile(out,'current_robust.csv'));
     jobs{5}=resources("pipeline",768+384,toc(timer),cputime-cpu0,mem0,processMemory(),0);
     usage=vertcat(jobs{:});
-    writetable(usage,fullfile(out,'current_robust_resources.csv'));
+    % Preserve the published timing snapshot on repeat runs.
+    resourcesDir=fullfile(root,'local','compute');
+    if ~isfolder(resourcesDir), mkdir(resourcesDir); end
+    writetable(usage,fullfile(resourcesDir,'current_robust_last.csv'));
+    snapshot=fullfile(out,'current_robust_resources.csv');
+    if ~isfile(snapshot), writetable(usage,snapshot); end
     disp(outcomes(outcomes.motion=="all",["profile","target","features","rmse200", ...
         "p95","contrast200","wins_vs_base","mean_full_weight"]));
     disp(usage)
