@@ -1,11 +1,20 @@
-function d=jitter_design()
+function d=jitter_design(variant)
 %JITTER_DESIGN AS-007J development-only commands. No formal trials or plant.
 %   cut is the 1-based row of the new reverse command, not a feedback time.
 %   A and B are consecutive, with a shared initial angle and future.
+    if nargin==0
+        variant="original";
+    end
+    assert(isscalar(variant) && any(variant==["original","fresh"]));
+    if variant=="original"
+        layoutSeed=717007; seedBase=810000; prefix="J";
+    else
+        layoutSeed=719117; seedBase=910000; prefix="F";
+    end
     clock=(0:2000)';
     d.t=clock*0.001;
     d.command=zeros(numel(clock),384);
-    layout=RandStream('mt19937ar','Seed',717007);
+    layout=RandStream('mt19937ar','Seed',layoutSeed);
     [di,ci,jr,sg,hi]=ndgrid(1:4,1:3,[0.5 1],[-1 1],[false true]);
     grid=[di(:) ci(:) jr(:) sg(:) hi(:)];
     durations=[4 8 16 24]';
@@ -25,8 +34,8 @@ function d=jitter_design()
     orders=xor(contrast(ix),isValidation);
     folds=repmat("train",192,1);
     folds(isValidation)="val";
-    pair=compose("J%03d",(1:192)');
-    seeds=810000+randperm(layout,90000,192)';
+    pair=compose(prefix+"%03d",(1:192)');
+    seeds=seedBase+randperm(layout,90000,192)';
     % Unique event times, randomly permuted across folds, 800-1300 ms.
     cuts=800+randperm(layout,501,192)';
     pre=durations(grid(:,1));
