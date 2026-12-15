@@ -2,7 +2,7 @@
 
 [第一阶段计划](../../docs/05_第一阶段执行计划.md) · [工况清单](scenarios.csv) · [生成程序](../../matlab/plan_phase1.m) · [噪声预实验](../../results/README.md)
 
-**状态。** 原始工况表存放设计值，实际完成情况见[逐条清单](../../results/ak60_manifest.csv)。首批 236 条已生成，验证和测试只核对结构与完整性，未用于性能结论。所有数值均供虚拟对象研究，不能下发到实物。未知硬件参数将用未来标定版本单独登记。
+**状态。** 原始工况表存放设计值，实际完成情况见[逐条清单](../../results/ak60_manifest.csv)。首批 236 条已生成。生成时仅做完整性检查，后续 [AS-008 开发对照](development_v2.md) 使用 train、val 并新增 J 与 F 仿真，108 条 test 仍封存。所有数值均供虚拟对象研究，不能下发到实物。未知硬件参数将用未来标定版本单独登记。
 
 [本版模型](plant.md) · [命令](commands.md) · [传感器](sensors.md) · [读取与验证](dataset.md) · [独立激励](probes.md) · [一键复算](../../matlab/reproduce_phase1_v1.m)
 
