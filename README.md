@@ -33,7 +33,9 @@
 
 ## 当前状态
 
-**下一项工作**是用相同驱动模型、相同更新频率和独立新工况，检验[分开预测原方案与改动效果](experiments/phase1/crossed.md)的收益。首轮组合在变形预案中有改善，在部分原始预案中退步。保持仿真开发状态，原 v1 的 108 条测试响应不用于选型。完整路线见[研究规划](docs/09_研究主线与执行计划.md)。
+**2026-12-16 · [全尺寸适配与新工况确认](experiments/phase1/matched_results.md)**　使用[官方网络与相同驱动](experiments/phase1/matched_axis.md)重新训练，48 个新校准父、96 个新确认父。[原案和动作效应的融合](experiments/phase1/crossed.md)未通过同时改善九案平均轨迹与方案选择的判据。下一项在训练与验证同时执行 17 ms 保持的条件下另取独立父试验复查。原 v1 的 108 条测试响应未使用。
+
+[官方发布模型与三个平台复算](experiments/phase1/release_panel.md) · [事前判据](experiments/phase1/matched_protocol.md) · [新数据](experiments/phase1/new_conditions.md) · [同频模拟源](experiments/phase1/new_held_source.md) · [评分复核](experiments/phase1/matched_score.md)
 
 **第一层，仿真开发。** [AS-009A 单轴适配与五种模型的同条件比较](experiments/phase1/axis.md)完成 30 次训练。相同输入下，加入分支差分损失有帮助。对训练脉冲，因果核的效应误差更低。换脉冲后联合模型领先，但绝对轨迹与选择损失未全面改善。两个面板各复用 96 个验证父试验，未通过独立外检或台架验证。
 
