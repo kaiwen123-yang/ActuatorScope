@@ -35,6 +35,18 @@
 
 ## 当前状态
 
+**2026-12-16 · AS-P06 已完成单轴仿真。** [研究决策与下一批验收](docs/09_研究主线与执行计划.md) · [事前判据](experiments/phase1/orth_protocol.md) · [主结果](experiments/phase1/orth_results.md) · [五增益闭环](experiments/phase1/feedback_results.md) · [日记与提交编号](logs/daily/2026-12-16.md)
+
+本轮新增 48 个独立父试验，交叉八类物理条件。主模型加入局部正交约束和九案决策损失，并用独立探测结果更新估计。**未达到摩擦和决策同时改善的条件。** 同机理摩擦倍率 MAE 加 240 ms 标定后由 0.14834 降至 0.03185，但两种观测下信息探测都与固定指令相同。在留出机理上，九案预测由 3.372 降至 2.920 mrad，选择损失均值却由 0.01030 升至 0.01467 mrad。五个闭环增益的选择损失从 0.01959 降至 0.01222 mrad，仍高于同标定两步扩展灰箱的 0.00569。两项选择损失的前后差区间都含零。没有实测或编码器独有优势的证据。
+
+- 从[传动与电流滤波](experiments/phase1/orthogonal_axis.md)、[刚度、阻尼与间隙](experiments/phase1/transmission_parts.md)追到[摩擦估计收缩](experiments/phase1/orth_bias.md)与[三项标定开关](experiments/phase1/orth_channels.md)。
+- 查[网络、预算与冻结摘要](experiments/phase1/orth_network.md)、[梯度和投影](experiments/phase1/orth_gradients.md)、[同头及力矩对照](experiments/phase1/orth_controls.md)、[信息探测](experiments/phase1/orth_probes.md)、[等指令用量探测及重放差异](experiments/phase1/equal_probes.md)和[实际批量耗时](experiments/phase1/orth_latency.md)。
+- 查[共同偏移与候选排序](experiments/phase1/decision_error.md)、[选错增益的代价](experiments/phase1/feedback_misses.md)、[九案复算](experiments/phase1/orth_score.md)和[闭环复算](experiments/phase1/feedback_score.md)。MATLAB 从公开表复核和出图可用 `addpath('matlab'); verify_orth(); run('matlab/plot_orth.m')`。
+
+![单轴模拟的四个独立指标](results/orth_results.png)
+
+### 上一轮 AS-P05
+
 **2026-12-16 · [物理失配与自适应辨识的确认结果](experiments/phase1/mm_results.md)**　新取 96 训练父、48 确认父。对训练未见的两种摩擦工况，标称九方案角度 RMSE 为普通两步灰箱 4.018、扩展两步灰箱 2.916、完整模型 2.508、同求解头的官方编码器 2.473 mrad。相对扩展两步灰箱的 14.0% 降幅主要来自传动与滤波同时失配。相同求解头的比较尚未证明专用 Transformer 更好。[六步复查](experiments/phase1/mm_six.md)中，扩展灰箱的选择损失更低。
 
 [摩擦恢复压缩](experiments/phase1/friction_audit.md) · [旧网络初值逐块替换](experiments/phase1/prior_audit.md) · [惯量起点与正则中心](experiments/phase1/prior_split.md) · [AS-P05 判据](experiments/phase1/mismatch_protocol.md) · [新模拟源](experiments/phase1/mismatch_axis.md) · [自适应网络和冻结记录](experiments/phase1/mm_architecture.md) · [官方与核对照](experiments/phase1/mm_controls.md) · [可微核验](experiments/phase1/mm_gradients.md) · [评分复算](experiments/phase1/mismatch_score.md) · [参数与残差混淆](experiments/phase1/mm_recovery.md) · [当日日志](logs/daily/2026-12-16.md)
