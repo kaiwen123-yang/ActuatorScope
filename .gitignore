@@ -1,0 +1,20 @@
+# Generated MATLAB and Simulink files
+slprj/
+*.asv
+*.m~
+*.slxc
+*.slx.r*
+*.slx.autosave
+*.mex*
+*.autosave
+*_ert_rtw/
+*_grt_rtw/
+# Local measurements, checkpoints and machine configuration
+/data/raw/
+/checkpoints/
+/local/
+.env
+.env.*
+*.pem
+.DS_Store
+Thumbs.db
