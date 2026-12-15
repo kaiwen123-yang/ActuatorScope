@@ -35,7 +35,13 @@
 
 ## 当前状态
 
-**2026-12-16 · [全尺寸适配与新工况确认](experiments/phase1/matched_results.md)**　使用[官方网络与相同驱动](experiments/phase1/matched_axis.md)重新训练，48 个新校准父、96 个新确认父。[原案和动作效应的融合](experiments/phase1/crossed.md)未通过同时改善九案平均轨迹与方案选择的判据。下一项在训练与验证同时执行 17 ms 保持的条件下另取独立父试验复查。原 v1 的 108 条测试响应未使用。
+**2026-12-16 · [训练与执行时钟统一后的最终对照](experiments/phase1/transfer_results.md)**　另取 96 个父试验。所有模型共用 17 ms 指令保持、共同驱动与 1 ms 机械传播。标称下，改变训练标签后，融合自身的选择损失从 0.2953 降至 0.2306 mrad。同频重训的因果核为 0.2605，差分网络为 0.2214。融合对核的选择损失仅 18/96 父改善，73 父相同，5 父退步，九案位置误差 76/96 父退步。**整体优势未成立。** 下一步检查域外起步状态与恢复段误差，同时准备台架重复性测量。尚无 AK60 实机验证。
+
+[第二批新父试验](experiments/phase1/held_training.md) · [冻结记录与复算](experiments/phase1/transfer_score.md) · [当日日志](logs/daily/2026-12-16.md)
+
+![同批新历史上比较两种训练时钟](results/matched_clocks.png)
+
+**第一批 · [全尺寸适配与新工况确认](experiments/phase1/matched_results.md)**　使用[官方网络与相同驱动](experiments/phase1/matched_axis.md)重新训练，48 个新校准父、96 个新确认父。[原案和动作效应的融合](experiments/phase1/crossed.md)未通过同时改善九案平均轨迹与方案选择的判据。后续复查见上图。原 v1 的 108 条测试响应未使用。
 
 [官方发布模型与三个平台复算](experiments/phase1/release_panel.md) · [SO-101 缺失配置诊断](experiments/phase1/so101_sensitivity.md) · [事前判据](experiments/phase1/matched_protocol.md) · [新数据](experiments/phase1/new_conditions.md) · [同频模拟源](experiments/phase1/new_held_source.md) · [评分复核](experiments/phase1/matched_score.md)
 
