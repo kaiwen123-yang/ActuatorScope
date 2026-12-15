@@ -35,13 +35,23 @@
 
 ## 当前状态
 
+**2026-12-16 · [物理失配与自适应辨识的确认结果](experiments/phase1/mm_results.md)**　新取 96 训练父、48 确认父。对训练未见的两种摩擦工况，标称九方案角度 RMSE 为普通两步灰箱 4.018、扩展两步灰箱 2.916、完整模型 2.508、同求解头的官方编码器 2.473 mrad。相对扩展两步灰箱的 14.0% 降幅主要来自传动与滤波同时失配。相同求解头的比较尚未证明专用 Transformer 更好。[六步复查](experiments/phase1/mm_six.md)中，扩展灰箱的选择损失更低。
+
+[摩擦恢复压缩](experiments/phase1/friction_audit.md) · [旧网络初值逐块替换](experiments/phase1/prior_audit.md) · [惯量起点与正则中心](experiments/phase1/prior_split.md) · [AS-P05 判据](experiments/phase1/mismatch_protocol.md) · [新模拟源](experiments/phase1/mismatch_axis.md) · [自适应网络和冻结记录](experiments/phase1/mm_architecture.md) · [官方与核对照](experiments/phase1/mm_controls.md) · [可微核验](experiments/phase1/mm_gradients.md) · [评分复算](experiments/phase1/mismatch_score.md) · [参数与残差混淆](experiments/phase1/mm_recovery.md) · [当日日志](logs/daily/2026-12-16.md)
+
+![物理失配确认结果](results/mm_comparison.png)
+
+**下一项**　分开改变传动与传感滤波。固定强扩展灰箱和官方编码器对照，先检验低速激励和摩擦残差正交约束能否改善真实倍率恢复，再评价选择与时延。当前都是模拟，不宣称已恢复真实电机参数、实现实时闭环或迁移。
+
+## 前一轮 · 四因素配对与联合估计
+
 **2026-12-16 · [四因素干预、分组查询 Transformer 和可微联合辨识](experiments/phase1/joint_results.md)**　已在本机实际运行。单轴仿真，新取 48 个父试验，各含 24 格与 A/B，九方案共 20,736 个响应。在同一双惯量传播器和两轮 Gauss–Newton 下，标称九案平均位置误差为固定灰箱初值 1.425、GRU 1.487、官方编码器 1.656、分组查询 1.805 mrad。数值优化有效，当前专用查询没有超过同求解器对照。
 
 [事前设计](experiments/phase1/joint_protocol.md) · [惯量、摩擦、电流环、起步](experiments/phase1/factorial_axis.md) · [独立切点重置](experiments/phase1/state_interventions.md) · [架构与冻结摘要](experiments/phase1/joint_architecture.md) · [数值层](experiments/phase1/joint_dynamics.md) · [参数恢复](experiments/phase1/latent_results.md) · [局部可辨识性](experiments/phase1/projected.md) · [评分复算](experiments/phase1/joint_score.md) · [日志](logs/daily/2026-12-16.md)
 
 ![八种模型的预测误差与选择损失](results/joint_comparison.png)
 
-**下一项**　先用固定初值灰箱 2/6 步复查未见摩擦机理、不同源包时钟和负载变化，再检验学习初值、权重或受限残差的增益。摩擦增加 0.25 时当前分组查询平均只恢复 0.0735。未做实物标定、闭环外检或 AK60 实机迁移，全部 6 种延迟测试都有超出 17 ms 的记录。
+**当时计划**　先用固定初值灰箱 2/6 步复查未见摩擦机理、不同源包时钟和负载变化，再检验学习初值、权重或受限残差的增益。摩擦增加 0.25 时当前分组查询平均只恢复 0.0735。未做实物标定、闭环外检或 AK60 实机迁移，全部 6 种延迟测试都有超出 17 ms 的记录。
 
 ## 前一轮 · 时钟一致性和固定融合
 
