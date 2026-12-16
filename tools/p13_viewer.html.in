@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';style-src 'unsafe-inline';script-src 'unsafe-inline'">
+<title>ActuatorScope · P13 决策与闭环</title>
+<style>
+:root{--ink:#142e30;--mid:#4d6868;--teal:#00766a;--line:#d5e1de;--amber:#a6471f;--soft:#eef4ef;--blue:#38588a}
+*{box-sizing:border-box}body{margin:0;background:#edf2ef;color:var(--ink);font:15px/1.65 system-ui,"Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}main,header>div{max-width:1140px;margin:auto;padding:0 28px}header{background:#103436;color:#fafdfb;border-bottom:5px solid #76cfb5;padding:34px 0 24px}aside{letter-spacing:.14em;color:#a1e5cd;font-weight:700;font-size:13px}h1{font-size:clamp(25px,4vw,39px);letter-spacing:.02em;margin:9px 0}header p{color:#c1d8d5;margin:0 0 24px}nav{display:flex;gap:9px;flex-wrap:wrap}nav a{padding:4px 12px;border-radius:6px;background:#23494b;color:#e6fffb;text-decoration:none}nav a:hover{background:#386a6a}section{background:white;margin:20px 0;padding:24px 28px;border:1px solid var(--line);border-radius:14px}h2{font-size:21px;line-height:1.35;margin:0}h2 span{font-weight:500;font-size:15px;color:var(--teal);margin-right:12px}.top,.pick,.key{display:flex;align-items:center;flex-wrap:wrap;gap:10px}.top{justify-content:space-between;gap:16px}label{color:var(--mid);font-size:13px}select{color:var(--ink);font:inherit;font-weight:600;padding:6px 9px;margin-left:4px;background:white;border:1px solid #acc2bc;border-radius:6px;max-width:100%}p{color:var(--mid);margin:14px 0}.note{padding:12px 16px;background:var(--soft);border-left:4px solid var(--teal);border-radius:4px;line-height:1.6}.warn{color:var(--amber);background:#fff4e9;border-color:var(--amber)}.ok{color:var(--teal);font-weight:bold}.numbers{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:18px 0}.metric{padding:14px 16px;background:#f4f7f6;border-radius:8px}.metric b{display:block;font-size:24px;color:var(--teal)}small{color:var(--mid)}.frame{overflow:auto}table{width:100%;border-collapse:collapse;font-size:14px;white-space:nowrap}th,td{text-align:right;padding:9px 7px;border-bottom:1px solid #e7eeeb}th{font-weight:500;color:var(--mid);background:#f5f8f6}td:first-child,th:first-child{text-align:left;font-weight:600}tr:hover td{background:#f6faf8}.graph{min-width:200px;width:35%}.axis,.stack{position:relative;background:#eaf0ee;height:18px;display:flex;border-radius:3px}.axis:after{content:"";position:absolute;left:50%;top:-2px;height:22px;width:1px;background:#7a9691}.ci,.pt{position:absolute;height:4px;top:7px;background:currentColor;border-radius:5px}.pt{height:10px;width:10px;top:4px;margin-left:-5px;border:1px solid white;z-index:1}.stack{overflow:hidden}.key{font-size:13px;gap:12px;color:var(--mid);margin:12px 0}.key i{display:inline-block;width:10px;height:10px;margin-right:5px;border-radius:2px}footer{padding:12px 0 40px;color:var(--mid);font-size:13px}details{margin:12px 0;color:var(--mid)}summary{cursor:pointer}a:focus-visible,select:focus-visible{outline:3px solid #eeaa42} @media(max-width:720px){main,header>div{padding:0 12px}section{padding:16px 12px}.numbers{grid-template-columns:repeat(2,1fr)}.metric{padding:10px}.metric b{font-size:21px}h2{font-size:18px}td,th{padding:7px 5px}nav a{font-size:13px;padding:4px 6px}.pick label{display:flex;align-items:center;flex-wrap:wrap}} @media print{body{background:white}section{break-inside:avoid}nav{display:none}.frame{overflow:visible}}
+</style>
+</head>
+<body>
+<header><div><aside>ACTUATORSCOPE　 /　 P13　 ·　 2026.12.16</aside>
+<h1>新鲜反馈能改变控制决策吗？</h1>
+<p>单轴开发仿真　·　49 种两段计划　·　离线交互数据页。所有角度误差单位均为 mrad。</p>
+<nav><a href="#gate">01　近期匹配</a><a href="#effect">02　模型收益</a><a href="#time">03　实际截止</a><a href="#risk">04　改案风险</a></nav></div></header>
+<main>
+<section id="gate"><div class="top"><h2><span>01</span>近期观测相同，最优动作是否不同</h2>
+<div class="pick"><label>接收条件<select id="clock"><option value="shared">同钟，共同扰动</option><option value="noise">同钟，独立读出</option><option value="clock_noise">时钟与读出均独立</option><option value="source">共同源时刻，短命令</option><option value="extended">共同源时刻，延长命令</option></select></label><label>匹配<select id="rule"><option value="tolerance">容差</option><option value="strict">严格</option></select></label></div></div>
+<p>自由运动、原生参考和新版七档。每任务 1,024 父，4,096 对。A4 取匹配对中没有共同最优动作的比例，门槛为 10%。</p>
+<div class="numbers" id="cards"></div><div class="frame" id="g"></div><p id="reason" class="note" aria-live="polite"></p></section>
+<section id="effect"><div class="top"><h2><span>02</span>共享修正相对各对照的差值</h2><div class="pick"><label>决策方式<select id="way"><option value="single">一次选案遗憾</option><option value="roll">逐拍跟踪误差</option></select></label><label>任务<select id="task"></select></label></div></div>
+<p id="context"></p><div class="frame" id="effects"></div><p id="answer" class="note" aria-live="polite"></p>
+<details><summary>为什么不能从首次选案直接推断闭环表现</summary>一次选择执行首 17 ms 和后 183 ms。滚动时只执行首段，收到这一段的反馈后重新展开 49 种组合。误差差值小于零时共享修正更好。区间按完整父配对重抽 10,000 次，未做多重校正。</details></section>
+<section id="time"><div class="top"><h2><span>03</span>按时提交的是哪一层</h2><label>实测时段<select id="wave"><option value="admit">按余时调度</option><option value="secant">割线近似</option><option value="full">原四轴精确版</option></select></label></div>
+<p>HM 前 32 父，每种方法 256 条回合，共 3,072 拍。各时段的共享主机负载不同。仅在同一时段内比较。</p>
+<div class="key" id="legend"></div><div class="frame" id="timing"></div><p class="note">预置动作有独立时间标签。它可以补齐输出，但不会增加主模型按时提交次数。所有计时均来自主机软件队列。</p></section>
+<section id="risk"><div class="top"><h2><span>04</span>改案付出了多少代价</h2><label>任务<select id="rtask"></select></label></div>
+<p>单独的追加开发批次，1,024 父，8,192 段。相对伤害指换案后比 GN4 多损失超过 1 mrad。绝对超标指所选案距当段最优超过 5 mrad。</p>
+<div class="frame" id="risks"></div><p id="risktext" class="note" aria-live="polite"></p></section>
+<footer>仅使用仓库公开统计。相同父上的不同读出、不同种子与不同计时策略不能叠加为独立样本。未使用正式留出数据，无电机、PiPER-H 或 NX 实测结论。</footer>
+</main>
+<script>
+"use strict";
+const data=__DATA__;
+const el=id=>document.getElementById(id);
+const tasks=["四项合计","T1 有界增益","T2 换向整形","T3 强动作恢复","T4 周期修正"];
+const names={gn:"GN4",signed:"精确有符号修正",anchor:"关闭共享修正",fixed:"静态混合",plain:"普通内容",unweighted:"均匀读取",rnn:"GRU",misaligned:"错位偏置",consensus:"三世界门控",gn1:"GN4 · 1 ms",gn8:"GN4 · 8 ms",signed1:"精确修正 · 1 ms",signed8:"精确修正 · 8 ms",bridge1:"共享修正 · 1 ms",bridge8:"共享修正 · 8 ms",anchor8:"关闭共享修正 · 8 ms",rnn8:"GRU · 8 ms",plain8:"普通内容 · 8 ms",unweighted8:"均匀读取 · 8 ms",sec8:"纯割线 · 8 ms",always:"每拍启动",bridge:"共享修正",secant:"纯割线",guard:"收益排序与校准",old_cut:"原常数扣减",recalibrated:"重新校准常数",positive:"正收益预测"};
+const sum=(rows,k)=>rows.reduce((a,r)=>a+r[k],0);
+const fmt=(x,n=3)=>x==null?"无分母":x.toFixed(n);
+const pct=x=>x==null?"无分母":(x*100).toFixed(2)+"%";
+const table=(id,head,rows)=>el(id).innerHTML="<table><thead><tr>"+head.map(h=>"<th>"+h+"</th>").join("")+"</tr></thead><tbody>"+rows.map(r=>"<tr>"+r.map(v=>"<td>"+v+"</td>").join("")+"</tr>").join("")+"</tbody></table>";
+const note=(id,text,warn)=>{el(id).textContent=text;el(id).className=warn?"note warn":"note"};
+function gate(){
+ const clock=el("clock").value, strict=el("rule").value;
+ const rows=data.gate.filter(r=>r.clock===clock&&r.ties===strict);
+ const hits=sum(rows,"matched"),diagnosis=["source","extended"].includes(clock);
+ el("cards").innerHTML=[["全部配对",sum(rows,"pairs").toLocaleString("en-US")],["近期匹配",hits],["匹配且异选",sum(rows,"different")],["合计异选比例",hits?pct(sum(rows,"different")/hits):"无分母"]].map(a=>'<div class="metric"><small>'+a[0]+'</small><b>'+a[1]+'</b></div>').join("");
+ table("g",["任务","匹配父","异选 / 匹配","A4 比例","逐项 95% 区间"],rows.map(r=>[tasks[r.task],r.support_parents,r.different+" / "+r.matched,pct(r.rate),r.matched?pct(r.low)+" – "+pct(r.high):"无法估计"]));
+ note("reason",diagnosis?"仅作诊断，使用模拟器内部的采样时刻，未计入 Gate A。延长命令历史后可看出压紧次序。":hits?"这个条件下，四项任务均通过 A1 至 A4。通过描述任务的可区分性，控制效果见下方。":"独立时钟下没有可配对样本。无法估计异选率，也无法判定已消除历史歧义。",diagnosis||!hits);
+}
+function effects(){
+ const key=el("way").value,rows=data[key].filter(r=>r.task===Number(el("task").value)),lim=Math.max(...rows.map(r=>Math.max(Math.abs(r.low),Math.abs(r.high))))*1.05;
+ const x=v=>50+v/lim*50;
+ el("context").textContent=(key==="single"?"根 13121692，三种子分别选案后平均。":"根 13121652，固定首种子，忽略计算迟到。")+rows[0].parents+" 个父。横轴中心为零，向左表示改善，线段为 95% 配对区间。";
+ table("effects",["比较对象","点估计","改善　←　0　→　退步","区间","改善 / 退步父"],rows.map(r=>{
+  const tone=r.high<0?"#00766a":r.low>0?"#a6471f":"#526c86";
+  return [names[r.comparison],fmt(r.mean,4),'<div class="graph axis" style="width:100%;color:'+tone+'"><i class="ci" style="left:'+x(r.low)+'%;width:'+(x(r.high)-x(r.low))+'%"></i><i class="pt" style="left:'+x(r.mean)+'%"></i></div>',fmt(r.low,4)+" 至 "+fmt(r.high,4),r.better+" / "+r.worse]}));
+ const r=rows[0],uncertain=r.low<=0&&r.high>=0;
+ note("answer","相对 GN4 的差值为 "+fmt(r.mean,4)+" mrad，"+(uncertain?"区间包含零，方向尚不稳定。":r.high<0?"该组的平均误差下降。":"该组的平均误差上升。")+"两种决策方式的数据分组不同。",uncertain);
+}
+const levels=["primary","fresh_gn","preview","backup","registered"],colors=["#00766a","#52b9ad","#466da3","#d7aa46","#b25e43"];
+function timing(){
+ const rows=data.clock.filter(r=>r.run===el("wave").value);
+ table("timing",["方法","主策略拍数","实际使用构成","新鲜 GN4","预置","跟踪 RMS"],rows.map(r=>[r.method==="bridge"?"余时检查 · 共享修正":names[r.method],r.primary+' / '+r.slots,'<div class="graph stack" style="width:100%">'+levels.map((k,i)=>'<span title="'+r[k]+' 拍" style="width:'+100*r[k]/r.slots+'%;background:'+colors[i]+'"></span>').join("")+"</div>",r.fresh_gn,r.registered,fmt(r.tracking,4)]));
+}
+function risks(){
+ const rows=data.risk.filter(r=>r.task===Number(el("rtask").value));
+ table("risks",["策略","改案","改善 / 退步段","受损父 / 全部父","绝对超标段","遗憾","最坏 1%"],rows.map(r=>[names[r.policy],r.switches,r.better+" / "+r.worse,r.affected_parents+" / "+r.parents,r.over5,fmt(r.regret,4),fmt(r.worst1,2)]));
+ const g=rows.find(r=>r.policy==="guard");note("risktext","收益排序与校准在 "+g.segments+" 段中改案 "+g.switches+" 次。"+(g.switches?"实际改案中 "+g.worse+" 次比 GN4 更差。":"没有改案，不能估计条件伤害率。")+"平均遗憾包含全部回退。",!g.switches);
+}
+for(const k of ["task","rtask"])el(k).innerHTML=tasks.map((t,i)=>'<option value="'+i+'">'+t+'</option>').join("");
+el("legend").innerHTML=["主策略","末包 GN4 回退","预排","G0","预置"].map((s,i)=>'<span><i style="background:'+colors[i]+'"></i>'+s+'</span>').join("");
+for(const [id,fn] of Object.entries({clock:gate,rule:gate,way:effects,task:effects,wave:timing,rtask:risks}))el(id).onchange=fn;
+gate();effects();timing();risks();
+</script>
+</body></html>

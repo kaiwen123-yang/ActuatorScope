@@ -5,3 +5,10 @@
 *.html text eol=lf
 *.slx binary
 *.png binary
+tools/p13*.py text eol=lf
+tools/fork/p13*.py text eol=lf
+tools/deploy/p13*.py text eol=lf
+tools/deploy/p13*.cpp text eol=lf
+tools/risk13*/** text eol=lf
+results/p13*.json text eol=lf
+results/p13*.npz binary
