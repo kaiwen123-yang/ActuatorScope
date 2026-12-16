@@ -77,9 +77,20 @@ def independent(pred, slots):
 def decisions(write):
     rows, _, u, _ = inputs()
     meta = records(OUT/"p08_observation.csv")
+    values = calibrate(rows, u, meta, DATA/"o_inputs.mat")
+    if not FILE.exists():
+        np.savez(FILE, **values)
+    ledger = csv_bytes([dict(array=k, histories=len(v), sha256=digest(v)) for k, v in values.items()])
+    if write and not RECEIPT.exists():
+        RECEIPT.write_bytes(ledger)
+    require(ledger == RECEIPT.read_bytes().replace(b"\r\n", b"\n"), "decisions changed")
+    print("Frozen calibration decisions for 256 target trials.")
+
+
+def calibrate(rows, u, meta, path):
     require(all(x["trace_id"] == y["trace_id"] and int(x["obs_seed"]) == int(y["obs_seed"])+2000000
                 for x, y in zip(meta, rows)), "observation ordering")
-    probes = checked(loadmat(DATA/"o_inputs.mat")["probe"], meta, "probe").transpose(0, 1, 3, 2)
+    probes = checked(loadmat(path)["probe"], meta, "probe").transpose(0, 1, 3, 2)
     planned = u[:, [0, 1, 3, 5], :85]
     np.testing.assert_array_equal(probes[:, :, :120], np.repeat(probes[:, :1, :120], 4, 1))
     np.testing.assert_array_equal(probes[:, :, 120:, 0], planned)
@@ -104,14 +115,7 @@ def decisions(write):
     other = ix ^ 1
     require(all(rows[i]["parent_id"] == rows[k]["parent_id"] and rows[i]["member"] != rows[k]["member"]
                 and rows[i]["firmware"] == rows[k]["firmware"] for i, k in zip(ix, other)), "cross-fit")
-    values = dict(choice=np.column_stack([fixed, active])[other], menu=menu[other], spread=dist[other])
-    if not FILE.exists():
-        np.savez(FILE, **values)
-    ledger = csv_bytes([dict(array=k, histories=len(v), sha256=digest(v)) for k, v in values.items()])
-    if write and not RECEIPT.exists():
-        RECEIPT.write_bytes(ledger)
-    require(ledger == RECEIPT.read_bytes().replace(b"\r\n", b"\n"), "decisions changed")
-    print("Frozen calibration decisions for 256 target trials.")
+    return dict(choice=np.column_stack([fixed, active])[other], menu=menu[other], spread=dist[other])
 
 
 def replay():

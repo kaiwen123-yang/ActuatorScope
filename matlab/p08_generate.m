@@ -1,5 +1,5 @@
 function [m,probe]=p08_generate(root,firmware,seed,split,idPrefix,prefix,filename)
-% Shared simulation source for P08S, P08X and P08H. Keep this file outside
+% Shared simulation source for P08S, P08X, P08H and P08N. Keep this file outside
 % +ascope: the original P07 preflight hashes every .m file inside it.
     started=tic;
     out=fullfile(root,'results');
@@ -15,7 +15,7 @@ function [m,probe]=p08_generate(root,firmware,seed,split,idPrefix,prefix,filenam
     past=zeros(200,8,total,'single');
     future=past;
     q=zeros(200,branches,total,'single');
-    probe=zeros(205,6,4,total*(split=="hidden"),'single');
+    probe=zeros(205,6,4,total*(branches==7),'single');
     rows=cell(numel(firmware),1);
     for j=1:numel(firmware)
         p=ascope.parameters();
@@ -55,6 +55,12 @@ function [m,probe]=p08_generate(root,firmware,seed,split,idPrefix,prefix,filenam
             otherwise
                 assert(firmware(j)=="base");
         end
+        if split=="repeat"
+            % Keep the historical names for column alignment only.
+            assert(isequal(firmware,["base","limit80"]));
+            limits=[2.78 2.31];
+            p.uMax=limits(j);
+        end
         ix=(j-1)*n+(1:n);
         block=meta;
         block.local_column=ix';
@@ -70,7 +76,7 @@ function [m,probe]=p08_generate(root,firmware,seed,split,idPrefix,prefix,filenam
             block.friction=repmat(p.friction,n,1);
         end
         [past(:,:,ix),q(:,:,ix),future(:,:,ix),readback]=simulate(p,block,u,menu);
-        if split=="hidden"
+        if branches==7
             probe(:,:,:,ix)=readback;
         end
         rows{j}=block;
@@ -85,7 +91,7 @@ function [m,probe]=p08_generate(root,firmware,seed,split,idPrefix,prefix,filenam
     assert(isequal(future(:,[1 4 5 8],:),future(:,[1 4 5 8],first)));
     m.past_sha256=ascope.wavehash(past);
     m.q_sha256=ascope.wavehash(q);
-    if split~="hidden"
+    if branches==5
         m.future_sha256=ascope.wavehash(future);
     end
     assert(isequal(m.reference_sha256,ascope.wavehash(reshape(ref,200,1,[]))));
@@ -101,7 +107,7 @@ function [m,probe]=p08_generate(root,firmware,seed,split,idPrefix,prefix,filenam
     assert(isequal(a.past,past) && isequal(a.ref,ref) && isequal(a.plans,plans) && isequal(b.q,q));
     % The extra telemetry is unavailable to the initial 600 ms forecast.
     % Even the later forecast may use only its already received prefix.
-    if split~="hidden"
+    if branches==5
         received=fullfile(dest,prefix+"received.mat");
         if ~isfile(received), save(received,'future','-v7'); end
         c=load(received);
@@ -127,7 +133,7 @@ function [m,u,r,menu]=design(seed,split,idPrefix)
     [direction,strong,moving,wave,duration]=ndgrid([-1 1],0:1,0:1,1:2,[12 18 24 32]);
     cells=[direction(:),strong(:),moving(:),wave(:),duration(:)];
     cells=cells(randperm(s,64),:);
-    offset=10000*(split=="challenge")+20000*(split=="combinations");
+    offset=10000*(split=="challenge")+20000*(split=="combinations")+30000*(split=="repeat");
     seeds=seed+offset+randperm(s,4000,64)';
     ratio=.55+.68*rand(s,64,1);
     hz=110+210*rand(s,64,1);
@@ -142,7 +148,7 @@ function [m,u,r,menu]=design(seed,split,idPrefix)
     pulse(1:3)=[.5 1 .5];
     late=circshift(pulse,6);
     offsets=[zeros(12,1),pulse,-pulse,late,-late];
-    if split=="hidden"
+    if any(split==["hidden","repeat"])
         offsets=pulse*[0 1 -1 3 -3 5 -5];
     end
     menu=zeros(200,size(offsets,2),128,'single');
@@ -221,8 +227,7 @@ function [past,q,future,probe]=simulate(p,m,u,menu)
     end
     q=single(permute(reshape(y.q(602:801,:),200,n,branches),[1 3 2]));
     starts=[0 0 102 102];
-    if m.split(1)=="hidden"
-        assert(branches==7);
+    if branches==7
         starts=zeros(1,6);
     end
     for j=2:branches
@@ -257,7 +262,7 @@ function [past,q,future,probe]=simulate(p,m,u,menu)
     assert(isequal(future(:,1,:),menu(:,1,:)));
     assert(isequal(past(:,[4 5 8],1:2:end),past(:,[4 5 8],2:2:end)));
     probe=[];
-    if m.split(1)=="hidden"
+    if branches==7
         % A separate calibration trial starts at the same deterministic reset.
         % Only the observation stream changes. Never expose a true load state.
         branches=[1 2 4 6];
