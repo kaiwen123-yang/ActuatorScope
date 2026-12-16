@@ -37,6 +37,8 @@
 
 ## 当前状态
 
+**2026-12-16 · AS-P11IS [24 条标定记录的等量强对照](experiments/phase1/p11_interfaces.md)**。相同 192 个 PiPER-H 模拟评分父上，源预选编码器的全程跟踪在 24 个标定子集都优于随机编码器，均未优于逐轴 ARX。
+
 **2026-12-16 · AS-P11IT2 [编码器停止步数敏感性](experiments/phase1/p11_interfaces.md)**。预选和末步权重在 24 条原案短标定后均改善模拟跟踪，动作差变化方向相反。零标定跟踪均退步。
 
 **2026-12-16 · AS-P11R [滚动闭环与全链路计时](experiments/phase1/p11_control.md)**。完整预算的 ForkFormer 在 128 个仿真验证父上，单次选择与滚动跟踪为 30.1143 与 29.0927 mrad。普通 Transformer 和四解释物理模型滚动结果相近。主机整链 P99 为 20.861 ms，NX 未测。
