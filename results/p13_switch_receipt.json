@@ -1,0 +1,18 @@
+{
+  "train_root": 13121692,
+  "calibration_root": 13121694,
+  "evaluation_root": 13121695,
+  "cal_parents": 128,
+  "parents": 1024,
+  "seed": 5101,
+  "ridge": 100.0,
+  "relative_harm_mrad": 1.0,
+  "rank": 117,
+  "training": "cb2f1903217db8d2533a4f9c72dfb3f58424049443f02b9fb1ef42cbb0e066a0",
+  "code": "aaba0e6130aa9bf04c94e56ca13dd5a74f3beb94e27d00362233751fcddf1a82",
+  "columns": 243,
+  "hardware": false,
+  "checkpoint": "663d42b97ab9b1bfa73b0a5bf2e1de800bca5baeff977facd9ed8f9fa3abb06a",
+  "threshold": 0.0,
+  "output": "b180e1a7aae2a75748a5a39db3a0d7f9feee9a3f6687a1bfc8d52d5d3495d520"
+}
