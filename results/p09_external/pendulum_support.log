@@ -1,0 +1,66 @@
+design_A.0_trajectory_00.csv max friction term 0.0
+design_A.0_trajectory_01.csv max friction term 0.0
+design_A.0_trajectory_02.csv max friction term 0.0
+design_A.0_trajectory_03.csv max friction term 0.0
+design_A.0_trajectory_04.csv max friction term 0.0
+design_A.0_trajectory_05.csv max friction term 0.0
+design_C.0_trajectory_00.csv max friction term 0.0
+design_C.0_trajectory_01.csv max friction term 0.0
+design_C.0_trajectory_02.csv max friction term 0.0
+design_C.0_trajectory_03.csv max friction term 0.0
+design_C.0_trajectory_04.csv max friction term 0.0
+design_C.0_trajectory_05.csv max friction term 0.0
+design_A.0_trajectory_06.csv max friction term 0.0
+design_A.0_trajectory_07.csv max friction term 0.0
+design_A.0_trajectory_08.csv max friction term 0.0
+design_A.0_trajectory_09.csv max friction term 0.0
+design_A.0_trajectory_10.csv max friction term 0.0
+design_A.0_trajectory_11.csv max friction term 0.0
+design_A.0_trajectory_12.csv max friction term 0.0
+design_A.0_trajectory_13.csv max friction term 0.0
+design_C.0_trajectory_06.csv max friction term 0.0
+design_C.0_trajectory_07.csv max friction term 0.0
+design_C.0_trajectory_08.csv max friction term 0.0
+design_C.0_trajectory_09.csv max friction term 0.0
+design_C.0_trajectory_10.csv max friction term 0.0
+design_C.0_trajectory_11.csv max friction term 0.0
+design_C.0_trajectory_12.csv max friction term 0.0
+design_C.0_trajectory_13.csv max friction term 0.0
+train design_A.0 history command max 0.805348068010062
+key n reject current_max periodic_velocity gated_rmse
+design_C.0_trajectory_00.csv 49 1 0.8056111633623004 94.8476289599775 447.9604283756757 122.9394949136301
+design_C.0_trajectory_01.csv 49 0 0.6003409049619819 86.79370541511462 236.06186741071625 86.79370541511462
+design_C.0_trajectory_02.csv 49 0 0.6041994630140834 72.62941126296344 269.8556586983123 72.62941126296344
+design_C.0_trajectory_03.csv 49 1 0.8056151916534873 72.61799876962526 436.68393905403536 105.16322821954506
+design_C.0_trajectory_04.csv 49 0 0.4002253719900182 46.042726778809936 92.2229665290383 46.042726778809936
+design_C.0_trajectory_05.csv 49 1 0.8056000038304774 65.06429571849664 269.4934226574844 82.413444591652
+extra False cuts, rejected [294.   3.] file means [ 72.99929448 292.04638045  85.99700186]
+key n reject current_max periodic_velocity gated_rmse
+design_C.0_trajectory_06.csv 49 0 0.40022827196844446 52.88499588025114 63.073963978633785 52.88499588025114
+design_C.0_trajectory_07.csv 98 24 4.095814828492879 322.21575479672975 166.74623639330747 119.68974708379146
+design_C.0_trajectory_08.csv 98 23 2.6531825428183 330.1822073836876 93.58843542163692 146.87328106626558
+design_C.0_trajectory_09.csv 98 20 2.8963139132820093 325.3398204026938 92.27278579944881 126.22922003406723
+design_C.0_trajectory_10.csv 98 25 4.194473814094017 367.73924771095506 181.3102173113721 119.5528339873954
+design_C.0_trajectory_11.csv 372 281 6.582229452842556 594.5885288738687 19.23547724087768 113.66307806670473
+design_C.0_trajectory_12.csv 29 14 8.0 3135.757785867108 165.73564267178568 483.6399499846107
+design_C.0_trajectory_13.csv 29 17 8.0 3615.635080089979 130.78097746045344 362.6929594504453
+extra True cuts, rejected [871. 404.] file means [1093.04292763  114.09296703  190.65325819]
+train design_C.0 history command max 0.8054186133419989
+key n reject current_max periodic_velocity gated_rmse
+design_A.0_trajectory_00.csv 49 0 0.8056155942758778 97.11798074994296 453.15347572736414 97.11798074994296
+design_A.0_trajectory_01.csv 49 0 0.6003424592241373 73.14330899411458 272.4535028305158 73.14330899411458
+design_A.0_trajectory_02.csv 49 0 0.6041774120603804 51.72313340340902 172.26267388384375 51.72313340340902
+design_A.0_trajectory_03.csv 49 0 0.6041779926108575 78.55240789952275 169.773028117602 78.55240789952275
+design_A.0_trajectory_04.csv 49 0 0.6003399090691346 176.71270721976046 366.9339304325145 176.71270721976046
+design_A.0_trajectory_05.csv 49 0 0.6006831833651631 151.29802815093444 314.88765708817306 151.29802815093444
+extra False cuts, rejected [294.   0.] file means [104.75792774 291.57737801 104.75792774]
+key n reject current_max periodic_velocity gated_rmse
+design_A.0_trajectory_06.csv 99 23 4.474079818889294 174.6831271894604 81.37254865201173 82.84112817813363
+design_A.0_trajectory_07.csv 99 23 3.5919678296928126 210.60250615674653 104.52401550218256 77.05841306276953
+design_A.0_trajectory_08.csv 99 23 3.7538064794964754 213.15592909811832 92.141025196827 92.76799730481504
+design_A.0_trajectory_09.csv 98 24 4.69480278165471 165.21345086857775 79.55007721131847 55.58972314830017
+design_A.0_trajectory_10.csv 373 282 7.581995426898258 374.06298396376496 19.454778007237962 73.41367554818702
+design_A.0_trajectory_11.csv 29 15 8.0 527.2677134407256 227.87787848063857 320.2234627449034
+design_A.0_trajectory_12.csv 49 0 0.8056090572063113 91.35395903661612 451.7491613296828 91.35395903661612
+design_A.0_trajectory_13.csv 49 0 0.4002234031431726 23.97975036261951 116.0863705682166 23.97975036261951
+extra True cuts, rejected [895. 390.] file means [222.53992751 146.59448187 102.15351367]

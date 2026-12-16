@@ -1,0 +1,13 @@
+train,eval_file,features,eval_rows,identical_eval_histories
+B,C,q_and_g,116,0
+B,C,g,116,32
+C,B,q_and_g,116,0
+C,B,g,116,34
+A,B,q_and_g,116,0
+A,B,g,116,0
+B,A,q_and_g,116,0
+B,A,g,116,0
+A,C,q_and_g,116,0
+A,C,g,116,0
+C,A,q_and_g,116,0
+C,A,g,116,0

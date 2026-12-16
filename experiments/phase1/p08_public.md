@@ -14,7 +14,7 @@
 
 ## 作者录像能核验到哪一步
 
-[公开数据镜像](https://huggingface.co/datasets/frankzydou/NAD/tree/88838bce278e381a830a71af83e27dfbb1dac414)中抽取两个 validation 文件的同名多视角录像。以镜像中的 CSV 和这次使用的发布树 CSV 做 SHA-256 比对，两项均逐字节一致。录像仅说明动作阶段，以下秒数均按播放器时间。两段均无音轨。没有本项目台架录像。
+[公开数据镜像](https://huggingface.co/datasets/frankzydou/NAD/tree/88838bce278e381a830a71af83e27dfbb1dac414)中抽取两个 validation 文件的同名固定机位录像（[P09V 更正及遥测复查](p09_segments.md)）。以镜像中的 CSV 和这次使用的发布树 CSV 做 SHA-256 比对，两项均逐字节一致。录像仅说明动作阶段，以下秒数均按播放器时间。两段均无音轨。没有本项目台架录像。
 
 - [OMX 抓放 500 g](https://huggingface.co/datasets/frankzydou/NAD/blob/88838bce278e381a830a71af83e27dfbb1dac414/videos/omx/weight/pick_place_object_500g/validation/001.mp4)在 4.44 s 已移至左台上方，11.11 s 夹爪到物体两侧，15.56 s 物体在两台之间，17.78 s 位于右台，20.00 s 夹爪已分开。24 fps，录像长 22.333 s，871 行遥测首尾间隔 14.854 s。不能把画面秒数直接换成遥测行号。
 - [SO-101 举起保持 500 g](https://huggingface.co/datasets/frankzydou/NAD/blob/88838bce278e381a830a71af83e27dfbb1dac414/videos/so101/go_up_and_stay_still/500g/validation/001.mp4)在 1.39–4.17 s 蓝色负载抬升，5.56–8.33 s 在高位，9.72–12.50 s 降低。30 fps，录像长 13.100 s，814 行遥测首尾间隔 13.058 s。时长接近仍缺帧级同步依据。
