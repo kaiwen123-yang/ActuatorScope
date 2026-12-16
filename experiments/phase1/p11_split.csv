@@ -1,0 +1,5 @@
+split,first_id,last_id,parents,parents_per_task,targets,permission
+train,0,511,512,128,28672,fit
+validation,512,639,128,32,7168,development
+calibration,640,767,128,32,7168,calibrate_only
+confirmation_provisional,768,1023,256,64,14336,do_not_generate
