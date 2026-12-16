@@ -1,0 +1,9 @@
+task,sequence,access,method,n,unit,score,mass,fv,fc,offset
+inverse,train,offline_derivatives,IDIM_LS,2480,relative_percent,4.077274553,95.10982225,203.4855018,20.39558627,-3.165629424
+inverse,pulse,offline_derivatives,IDIM_LS,2480,relative_percent,5.978347971,95.10982225,203.4855018,20.39558627,-3.165629424
+forward_200ms,pulse,history,no_Coulomb,123,mm,10.33282723,95.10982225,203.4855018,0,-3.165629424
+forward_200ms,pulse,history,Coulomb,123,mm,10.33131619,95.10982225,203.4855018,20.39558627,-3.165629424
+forward_200ms,pulse,nominal_train_plan,no_Coulomb,123,mm,0.09577576187,95.10982225,203.4855018,0,-3.165629424
+forward_200ms,pulse,nominal_train_plan,Coulomb,123,mm,0.09448015375,95.10982225,203.4855018,20.39558627,-3.165629424
+forward_200ms,pulse,recorded_vir,no_Coulomb,123,mm,1.997115526,95.10982225,203.4855018,0,-3.165629424
+forward_200ms,pulse,recorded_vir,Coulomb,123,mm,0.1961167892,95.10982225,203.4855018,20.39558627,-3.165629424
