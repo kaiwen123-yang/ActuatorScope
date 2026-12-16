@@ -1,0 +1,5 @@
+case,pilot_gate_rows,full_gate_rows,pilot_A3_roundoff,full_A3_roundoff,limit_inertia_kg_m2,max_q_cut_rad,max_v_cut_rad_s,max_release_gap_rad,branches
+opposing_held,32,32,2,0,1e+12,3.236647061e-14,2.272445051e-13,9.358486208e-14,28672
+opposing_free,32,32,0,0,NA,0,0,0,28672
+aligned_held,32,32,0,0,1e+12,4.266725862e-14,5.550429207e-13,4.455984193e-14,28672
+aligned_free,32,32,0,0,NA,0,0,0,28672
