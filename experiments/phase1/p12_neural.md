@@ -87,3 +87,5 @@ python -B tools/p12_verify_network.py
 ~~~
 
 最后一条[公开核验](../../tools/p12_verify_network.py)只需 Python 和 NumPy。重训需识别本轮日期、设备和数值库导致的权重差异。原始权重锁保护的是本次实跑，不将浮点差异静默当作同一模型。
+
+独立复算时，含训练时间的检查点文件会产生新摘要。用干净实验副本，在完成 36 项训练后先运行 `python -B tools/p12_local_registry.py register`，再将上述 validation、freeze、transfer 三项的脚本替换为 [p12_local_registry.py](../../tools/p12_local_registry.py)，仍先构造对应的时钟输入。这样另建本地登记及评分目录 local/p12/independent，公开锁和原结果保持原样。不要在含旧预测的目录混用两种来源。后验的等标签重训见[有符号修正对照](p12_signed.md)。
