@@ -1,0 +1,75 @@
+{
+  "code": {
+    "p13_duty.py": "199c56a7b6d98b3792b02e421b8bb8c3dcb7abfa1ae079cbad758d6ae3780efc",
+    "p12_identify.py": "eeb7e4bb6799655fe6a8dc518424ebb74dad18bd40157a628a29a98287821d55",
+    "p11_step.cpp": "d70b5a4c7c1bc8ca4537f7f61a1ed4b08627b10355207b4dcaff4c4ee1d70937",
+    "p11_family.py": "17d1c5202007f9951cddf47eb11c3e7f2720abdd7ccaf57fee172c2b12ad3a39",
+    "p11_physics.py": "4829f41ecb2e49c9d92f6a383d339ab5e4195a93478f68095b60b88d1fc35e0a",
+    "p11_wide.py": "f3683b1e754869e06ad1913c0715301e98cfefee7e0078bbd4a5d48f02c46c9c",
+    "mm_physics.py": "e44e5eb6ed63775f703f5b5d8044a1c977c639447e2f8defe5ae8a64a1f10cea",
+    "joint_dynamics.py": "5d8f66b39d26e1293232560644a1af86ff4acbb7d0119b91da541ff4942e1bab"
+  },
+  "score": "2333214c7e1f14b4930570af00ea9b07c23d05fa8f2979a7b18d56bdf30e1270",
+  "bands": [
+    {
+      "mode": "off",
+      "task": 1,
+      "band": 0.705451447863517
+    },
+    {
+      "mode": "off",
+      "task": 2,
+      "band": 0.8066288611573227
+    },
+    {
+      "mode": "off",
+      "task": 3,
+      "band": 0.4523478397420362
+    },
+    {
+      "mode": "off",
+      "task": 4,
+      "band": 1.1789614910618638
+    },
+    {
+      "mode": "native",
+      "task": 1,
+      "band": 0.705451447863517
+    },
+    {
+      "mode": "native",
+      "task": 2,
+      "band": 0.8080551146618884
+    },
+    {
+      "mode": "native",
+      "task": 3,
+      "band": 0.4542578737721022
+    },
+    {
+      "mode": "native",
+      "task": 4,
+      "band": 1.1796770844701587
+    },
+    {
+      "mode": "stress",
+      "task": 1,
+      "band": 0.7024037486652573
+    },
+    {
+      "mode": "stress",
+      "task": 2,
+      "band": 0.8078232189507057
+    },
+    {
+      "mode": "stress",
+      "task": 3,
+      "band": 0.47388080943924593
+    },
+    {
+      "mode": "stress",
+      "task": 4,
+      "band": 1.169991058827466
+    }
+  ]
+}
