@@ -1,5 +1,5 @@
 function m=p08_generate(root,firmware,seed,split,idPrefix,prefix,filename)
-% Shared simulation source for P08S and P08X. Keep this file outside
+% Shared simulation source for P08S, P08X and P08H. Keep this file outside
 % +ascope: the original P07 preflight hashes every .m file inside it.
     started=tic;
     out=fullfile(root,'results');
@@ -8,17 +8,18 @@ function m=p08_generate(root,firmware,seed,split,idPrefix,prefix,filename)
     [meta,u,r,menu]=design(seed,split,idPrefix);
     checkPrior(meta,out);
     n=height(meta);
+    branches=size(menu,2);
     total=numel(firmware)*n;
     ref=repmat(r,1,numel(firmware));
     plans=repmat(menu,1,1,numel(firmware));
     past=zeros(200,8,total,'single');
     future=past;
-    q=zeros(200,5,total,'single');
+    q=zeros(200,branches,total,'single');
     rows=cell(numel(firmware),1);
     for j=1:numel(firmware)
         p=ascope.parameters();
         p.sub=16;
-        p.inner=struct('hz',repmat(meta.hz',1,5));
+        p.inner=struct('hz',repmat(meta.hz',1,branches));
         switch firmware(j)
             case "delay3"
                 p.delay=3;
@@ -69,7 +70,7 @@ function m=p08_generate(root,firmware,seed,split,idPrefix,prefix,filename)
         end
         [past(:,:,ix),q(:,:,ix),future(:,:,ix)]=simulate(p,block,u,menu);
         rows{j}=block;
-        fprintf('%s: %d histories x 5 branches, %.1f s elapsed.\n',firmware(j),n,toc(started));
+        fprintf('%s: %d histories x %d branches, %.1f s elapsed.\n',firmware(j),n,branches,toc(started));
     end
     m=vertcat(rows{:});
     assert(n==128 && numel(unique(m.trace_id))==total && numel(unique(m.pair_id))==total/2);
@@ -80,7 +81,9 @@ function m=p08_generate(root,firmware,seed,split,idPrefix,prefix,filename)
     assert(isequal(future(:,[1 4 5 8],:),future(:,[1 4 5 8],first)));
     m.past_sha256=ascope.wavehash(past);
     m.q_sha256=ascope.wavehash(q);
-    m.future_sha256=ascope.wavehash(future);
+    if split~="hidden"
+        m.future_sha256=ascope.wavehash(future);
+    end
     assert(isequal(m.reference_sha256,ascope.wavehash(reshape(ref,200,1,[]))));
     assert(isequal(m.plans_sha256,ascope.wavehash(plans)));
     inputs=fullfile(dest,prefix+"inputs.mat");
@@ -94,10 +97,12 @@ function m=p08_generate(root,firmware,seed,split,idPrefix,prefix,filename)
     assert(isequal(a.past,past) && isequal(a.ref,ref) && isequal(a.plans,plans) && isequal(b.q,q));
     % The extra telemetry is unavailable to the initial 600 ms forecast.
     % Even the later forecast may use only its already received prefix.
-    received=fullfile(dest,prefix+"received.mat");
-    if ~isfile(received), save(received,'future','-v7'); end
-    c=load(received);
-    assert(isscalar(fieldnames(c)) && isequal(c.future,future));
+    if split~="hidden"
+        received=fullfile(dest,prefix+"received.mat");
+        if ~isfile(received), save(received,'future','-v7'); end
+        c=load(received);
+        assert(isscalar(fieldnames(c)) && isequal(c.future,future));
+    end
     file=fullfile(out,filename);
     if ~isfile(file), writetable(m,file); end
     loaded=readtable(file,'TextType','string','VariableNamingRule','preserve');
@@ -110,7 +115,7 @@ function m=p08_generate(root,firmware,seed,split,idPrefix,prefix,filename)
         end
     end
     fprintf('P08 source PASS: 64 %s parents, %d histories, %d branches in %.1f s.\n', ...
-        split,total,5*total,toc(started));
+        split,total,branches*total,toc(started));
 end
 
 function [m,u,r,menu]=design(seed,split,idPrefix)
@@ -127,13 +132,16 @@ function [m,u,r,menu]=design(seed,split,idPrefix)
     id=repelem((1:64)',2);
     u=zeros(600,128,'single');
     r=zeros(200,128,'single');
-    menu=zeros(200,5,128,'single');
     grid=(0:199)';
     bins=floor(grid/17);
     pulse=zeros(12,1);
     pulse(1:3)=[.5 1 .5];
     late=circshift(pulse,6);
     offsets=[zeros(12,1),pulse,-pulse,late,-late];
+    if split=="hidden"
+        offsets=pulse*[0 1 -1 3 -3 5 -5];
+    end
+    menu=zeros(200,size(offsets,2),128,'single');
     for j=1:64
         ix=2*j+[-1 0];
         g=RandStream('mt19937ar','Seed',seeds(j));
@@ -196,19 +204,24 @@ end
 
 function [past,q,future]=simulate(p,m,u,menu)
     n=height(m);
+    branches=size(menu,2);
     assert(p.Ts==.001 && ismember(p.delay,[1 2 3]) && all(m.friction_scale==1));
     % Replay each history identically for every branch and check the full cut.
-    cmd=[repmat(u,1,5);reshape(permute(menu,[1 3 2]),200,[])];
+    cmd=[repmat(u,1,branches);reshape(permute(menu,[1 3 2]),200,[])];
     cmd=double([cmd;cmd(end,:)]);
-    y=ascope.current_loop(p,cmd,repmat(m.ratio',1,5),cmd(1,:));
+    y=ascope.current_loop(p,cmd,repmat(m.ratio',1,branches),cmd(1,:));
     assert(isequal(y.applied(601:800,:),cmd((601:800)-p.delay,:)));
     for field=["q","w","a","v","i","iSense","iInt","integ","temp","bristle"]
         h=y.(field)(1:601,:);
-        assert(isequal(h,repmat(h(:,1:n),1,5)));
+        assert(isequal(h,repmat(h(:,1:n),1,branches)));
     end
-    q=single(permute(reshape(y.q(602:801,:),200,n,5),[1 3 2]));
+    q=single(permute(reshape(y.q(602:801,:),200,n,branches),[1 3 2]));
     starts=[0 0 102 102];
-    for j=2:5
+    if m.split(1)=="hidden"
+        assert(branches==7);
+        starts=zeros(1,6);
+    end
+    for j=2:branches
         first=starts(j-1)+1;
         assert(all(menu(first,j,:)~=menu(first,1,:),'all'));
         assert(isequal(menu(1:first-1,j,:),menu(1:first-1,1,:)));
@@ -217,11 +230,13 @@ function [past,q,future]=simulate(p,m,u,menu)
     end
     % At the next cut (685 ms), late branches are still identical to
     % the executed original. Check the raw observables as well as commands.
-    for field=["a","v","iSense","temp"]
-        state=y.(field)(1:685,:);
-        assert(isequal(state(:,1:n),state(:,3*n+1:4*n),state(:,4*n+1:5*n)));
+    if branches==5
+        for field=["a","v","iSense","temp"]
+            state=y.(field)(1:685,:);
+            assert(isequal(state(:,1:n),state(:,3*n+1:4*n),state(:,4*n+1:5*n)));
+        end
+        assert(isequal(menu(1:85,1,:),menu(1:85,4,:),menu(1:85,5,:)));
     end
-    assert(isequal(menu(1:85,1,:),menu(1:85,4,:),menu(1:85,5,:)));
     t=(0:799)'*.001;
     past=zeros(200,8,n,'single');
     future=past;
