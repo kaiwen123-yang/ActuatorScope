@@ -1,0 +1,14 @@
+check,values,maximum,limit
+relative_cost_gradient,24,2.50166064608387e-08,2e-06
+pairwise_formula,1,2.3592239273284576e-16,1e-10
+common_cost_shift,1,2.3592239273284576e-16,1e-10
+soft_bound,64,0.0,1e-09
+negative_factor,64,0.0,1e-09
+identity_off,1024,0.0,1e-10
+hard_idempotent,1024,1.6653345369377348e-16,1e-09
+soft_interpolation,1024,5.551115123125783e-17,1e-09
+soft_eigenvalues,256,1.1102230246251565e-15,1e-08
+weighted_projection_gradient,12,5.663734396199455e-13,2e-06
+feedback_gradient,8,8.287112430051422e-10,2e-06
+unsampled,128000,0.0,1e-10
+pending_and_history,55040,0.0,1e-10
