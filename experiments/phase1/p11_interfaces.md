@@ -146,3 +146,20 @@ python -B -m tools.piper.transfer_test
 python -Bu -m tools.piper.transfer --smoke
 python -Bu -m tools.piper.transfer
 ~~~
+
+## AS-P11IB　外部角度日志与统计接口衔接
+
+[只读 CSV 导入器](../../tools/bench/acquisition.py) · [三次复算](../../results/p11_bench_acquisition.csv)
+
+在根目录运行 `python -B -m tools.bench.acquisition`。只依赖 NumPy。合成 CSV 用临时目录，默认只保留摘要。已有匿名记录时追加 `--logs` 指定目录、`--sync-limit-s` 和 `--gap-limit-s` 指定事前时钟残差与最大间隔、`--tolerance` 指定三项复位阈值。真实输入只在控制台给出统计量，不上传任何原始记录。代码只验证字段、声明和数值一致性，设备版本、物理测点与独立参照仍须现场核实。
+
+| 已采集文件 | 数据契约 |
+|---|---|
+| trials.csv | 每次计划均一行，包括中止。`run_id,day_id,block_id,repeat_id,slot,plan_id,device_id,config_id,mode,calibration_id,ref_sensor,coordinate,units,clock_id,status,t_decision,pre_available,pre_q_mrad,pre_v_rad_s,board_temp`。每个日、工况块恰好 4 轮，每轮 3 槽和 3 种计划均从 0 编号。设备、配置、模式、标定与参照在文件内各唯一。复位信息晚于切点则整组不参与配对 |
+| sync.csv | `day_id,clock_id,sync_event,local_s,host_s,t_available`，按日和时钟域独立拟合。每个时钟重启段须另编号。结果评分也只用切点前已可见的校时触发 |
+| reference.csv | `run_id,clock_id,calibration_id,ref_sensor,t_ref_angle,q_load_ref`，按试次连续排列，按记录流检查时间单调、缺窗、过大间隔与测点身份。角度单位 rad。仅在外部记录覆盖范围内线性插值到切点后 1–200 ms。拒绝用电流代理量替代独立负载角 |
+| goals.csv | `block_id,tick_ms,q_goal_rad`，每个工况块恰有 200 个既定目标点。不同计划必须共享评分参考 |
+
+同一 4 日合成组共 384 条，先做无故障回放，再延后同步触发和一份复位信息，删去一份参照，给另一份制造缺口。96 条同步不足、1 条缺参照和 1 条超间隔，未重新配对。迟到的复位信息另按匹配失败处理，故障组只剩 20/32 个完整块。扩大到 16 日 3,072 条新合成记录后，13 次中止，复位匹配 223/256 个块，211 个块完整。8 个评分日共 99 个块，A/A 与 A/B 比值 0.0394，MDD 为 0.01645 mrad。全部为合成正反例。
+
+首次合成时间戳套用了展示表 10 位有效数字，76,800 个点中 66,625 个偏差大于 10⁻⁸ mrad，最大 2.49×10⁻⁷ mrad。保存原始浮点精度后在原阈值下复算，扩大组最大差 4.31×10⁻¹¹ mrad 以内。两次运行的摘要逐字节相同。这里只检验固定仿真漂移、临时文件和配对统计的衔接。未覆盖实机非线性时漂或复位可重复性，B 仍为 NA。
