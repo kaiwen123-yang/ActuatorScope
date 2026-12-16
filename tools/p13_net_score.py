@@ -85,9 +85,9 @@ def metrics(z,panel,labels):
     return y,p,votes,np.concatenate((m.astype(float),regret[:,:,None],cost[:,:,None]),2)
 
 
-def evaluate(add,write,mismatch=False):
-    assert not (add and mismatch)
-    labels,data=load("mismatch" if mismatch else "net")
+def evaluate(add,write,mismatch=False,secant=False):
+    assert sum((add,mismatch,secant))<=1
+    labels,data=load("secant" if secant else "mismatch" if mismatch else "net")
     if add:
         extra,x=load("posterior")
         for panel in ("V","H"):
@@ -98,13 +98,13 @@ def evaluate(add,write,mismatch=False):
                 np.testing.assert_allclose(data[k][:,:2],x[k][:,:2],atol=2.e-5)
                 data[k]=np.concatenate([data[k],x[k][:,2:]],1)
         labels.extend(extra[2:])
-    assert len(labels)==(47 if add else 23 if mismatch else 29)
+    assert len(labels)==(47 if add else 17 if secant else 23 if mismatch else 29)
     groups={k:[j] for j,k in enumerate(labels)}
     for i in range(2,len(labels),3):
         key=labels[i].rsplit("_",1)[0]
         assert labels[i:i+3]==[key+"_"+str(s) for s in range(5101,5104)]
         groups[key]=[i,i+1,i+2]
-    primary="evidence" if add else "bridge" if mismatch else "projected"
+    primary="evidence" if add else "bridge" if (mismatch or secant) else "projected"
     rows,pairs,strata=[],[],[]
     for panel in ("V","H"):
         y,p,votes,values=metrics(data,panel,labels)
@@ -150,8 +150,8 @@ def evaluate(add,write,mismatch=False):
                         strata.append(dict(panel=panel,task=task,voters=baseline,group=group,model=k,
                              segments=int(mask.sum()),parents=len(np.unique(idx[mask]//8)),seeds=len(ii),
                              oracle_hits=int((r<=1.e-8).sum()),regret=r.mean(),worst=r.max()))
-    name="posterior" if add else "mismatch" if mismatch else "net"
-    if mismatch:
+    name="posterior" if add else "secant" if secant else "mismatch" if mismatch else "net"
+    if mismatch or secant:
         for row in rows+pairs+strata:
             if row["panel"]=="H":
                 row["panel"]="HM"
@@ -164,6 +164,7 @@ if __name__=="__main__":
     cli=argparse.ArgumentParser()
     cli.add_argument("--posterior",action="store_true")
     cli.add_argument("--mismatch",action="store_true")
+    cli.add_argument("--secant",action="store_true")
     cli.add_argument("--write",action="store_true")
     args=cli.parse_args()
-    evaluate(args.posterior,args.write,args.mismatch)
+    evaluate(args.posterior,args.write,args.mismatch,args.secant)
