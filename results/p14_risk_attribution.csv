@@ -1,0 +1,3 @@
+method,episodes,different_pair,different_first,different_full_cost,different_realized,opposite,plan_change_mrad,first_only_change_mrad
+bridge_first,512,287,271,132,96,17,-0.261760118898,-0.239690405251
+guard_first,512,18,8,18,3,1,-0.210832334475,-0.14902895896
