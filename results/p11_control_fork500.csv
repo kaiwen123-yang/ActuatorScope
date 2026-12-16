@@ -1,0 +1,3 @@
+backend,cases,choices_changed,qmax_mrad,qrmse_mrad,costmax_mrad,mean_flip_gap_mrad,max_flip_gap_mrad,p50,p95,p99,p999,max
+torch_fp32_reference,1024,0,0,0,0,0,0,2.6660585,2.87187155,3.71718274,5.769868189,8.564096
+ort_fp32_vs_torch_fp32,1024,0,0.0001220703125,5.25876521351e-06,6.103515625e-05,0,0,2.670485,2.7446086,2.93633826,4.104155703,4.923133
