@@ -9,8 +9,8 @@ from p08_score import rms, effects, publish, require
 
 SCALE = np.array([.0006, .08])
 NAMES = ("point", "midpoint", "unmodified", "pulse1", "pulse3", "pulse5", "adaptive")
-FILE = DATA/"o_decisions.npz"
-RECEIPT = OUT/"p08_transfer_lock.csv"
+FILE = DATA/"o_decisions_v2.npz"
+RECEIPT = OUT/"p08_transfer_v2_lock.csv"
 
 
 def imagined(history, plans):
@@ -41,9 +41,37 @@ def choose(pred, received):
     use = (tick >= 0) & (received[:, :, 4] == 0)
     require(use.sum(1).min() > 0, "missing fresh telemetry")
     y = np.take_along_axis(pred, np.maximum(tick, 0)[:, None, :, None], axis=2)
-    err = (y-received[:, :, [0, 5]][:, None])/SCALE
+    # Hidden state has angle at column 0. The log has the command first.
+    err = (y-received[:, :, [1, 5]][:, None])/SCALE
     loss = np.where(use[:, None, :, None], err**2, 0.).sum((2, 3))
     return np.where(loss[:, 0] == loss[:, 1], .5, loss.argmin(1))
+
+
+def check_columns():
+    rng = np.random.default_rng(8119)
+    pred = rng.normal(size=(5, 2, 85, 2))
+    fresh = np.zeros((5, 85, 6))
+    fresh[:, :, 3] = .001
+    fresh[:, 1:, 0] = pred[:, 0, :-1, 0]
+    fresh[:, 1:, 1] = pred[:, 1, :-1, 0]
+    fresh[:, 1:, 5] = pred[:, 1, :-1, 1]
+    np.testing.assert_array_equal(choose(pred, fresh), np.ones(5))
+    fresh[:, :, 0] = np.nan
+    np.testing.assert_array_equal(choose(pred, fresh), np.ones(5))
+    np.testing.assert_array_equal(choose(pred[:, ::-1], fresh), np.zeros(5))
+    np.testing.assert_array_equal(choose(pred*0, fresh), np.full(5, .5))
+
+
+def independent(pred, slots):
+    totals = [0., 0.]
+    for index, (_, rotor, _, age, repeat, current) in enumerate(slots):
+        tick = index - round(float(age)*1000)
+        if repeat or tick < 0:
+            continue
+        for m in range(2):
+            q, i = pred[m, tick]
+            totals[m] += ((q-rotor)/.0006)**2 + ((i-current)/.08)**2
+    return .5 if totals[0] == totals[1] else float(totals[1] < totals[0])
 
 
 def decisions(write):
@@ -62,6 +90,12 @@ def decisions(write):
     menu = np.where(informative.any(1), informative.argmax(1), -1)
     ix = np.arange(256)
     fixed = np.stack([choose(pred[:, :, j], probes[:, j, 120:]) for j in range(4)], axis=1)
+    separate = [[independent(pred[i, :, j], probes[i, j, 120:]) for j in range(4)] for i in ix]
+    np.testing.assert_array_equal(fixed, separate)
+    masked = probes.copy()
+    masked[:, :, 120:, 0] = np.nan
+    for j in range(4):
+        np.testing.assert_array_equal(choose(pred[:, :, j], masked[:, j, 120:]), fixed[:, j])
     active = np.full(256, .5)
     take = ix[menu >= 0]
     active[take] = choose(pred[take, :, menu[take]], probes[take, menu[take], 120:])
@@ -137,6 +171,7 @@ def summarize(data):
 
 
 if __name__ == "__main__":
+    check_columns()
     parser = argparse.ArgumentParser(description=__doc__)
     group = parser.add_mutually_exclusive_group()
     group.add_argument("--freeze", action="store_true")
