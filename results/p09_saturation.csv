@@ -1,0 +1,5 @@
+panel,strong,parents,histories,mechanism_pairs,equal_past_pairs,equal_cut_state_pairs,pre_outer_clipped,at_599_clipped,ticks_min,ticks_median,ticks_max,max_pre_abs_raw_Nm,pre_voltage_clipped,full_voltage_clipped_branches,matched_lb1_mrad,matched_lb3_mrad,matched_lb5_mrad,switches7_pairs,base_wins7_histories,min_margin7_mrad,oracle_gain7_mrad,switches3_pairs,base_wins3_histories,min_margin3_mrad,oracle_gain3_mrad
+P08H,0,32,128,64,64,64,0,0,0,0,0,1.778010545,0,0,0.001702341397,0.1182849033,0.6714552475,0,0,1.158575022,2.986082583,1,125,0.1073373398,0.01349135505
+P08H,1,32,128,64,0,0,128,58,14,21,35,11.77885137,0,0,,,,39,31,0.0028781988,0.9484353467,12,102,0.02615574456,0.4679494335
+P08N,0,32,128,64,64,64,0,0,0,0,0,1.439747356,0,0,0.002606259833,0.1121962097,0.6656940617,0,0,0.3736943641,2.822805255,0,128,4.185410562,0
+P08N,1,32,128,64,0,0,128,64,12,21,34,12.17564743,0,0,,,,30,24,0.003884604472,0.936283371,11,107,0.1486229312,0.4474783013

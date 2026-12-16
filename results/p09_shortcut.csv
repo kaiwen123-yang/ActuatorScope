@@ -1,0 +1,5 @@
+panel,threshold_method,parents,histories,weak_max_rad,strong_min_rad,threshold_rad,routed_to_calibration,same_as_weak,same_as_match,same_as_tie,same_as_on_tie_weight,same_as_on_tie_error,max_abs_error_diff_mrad,mean_error_mrad
+P08H,posthoc,64,256,0.1334143057,0.3783606645,0.2,128,256,256,,,,,
+P08H,H_midgap,64,256,0.1334143057,0.3783606645,0.2558874851,128,256,256,,,,,
+P08N,posthoc,64,256,0.1521927863,0.3722032607,0.2,128,256,256,256,256,256,0,1.085987518
+P08N,H_midgap,64,256,0.1521927863,0.3722032607,0.2558874851,128,256,256,256,256,256,0,1.085987518
