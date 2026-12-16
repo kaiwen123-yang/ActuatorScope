@@ -6,11 +6,22 @@
 
 ## 从这里接续研究
 
+**[P14 实时闭环结果与接续](docs/24_P14实时闭环结果与接续.md)** · **[离线交互页](docs/P14实时闭环对照.html)** · [逐拍干预](experiments/phase1/p14_cause.md) · [轻量读出](experiments/phase1/p14_lite.md) · [真实反馈重训](experiments/phase1/p14_refit.md) · [完整输入预计算](experiments/phase1/p14_cache.md) · [独立时钟](experiments/phase1/p14_clock.md) · [风险](experiments/phase1/p14_risk.md)
+
+P14 以 GN4-49、同头普通 Transformer 和 GRU 为对照，已完成 42 份末步训练与 270,336 个主机模拟时钟决策。保留 200 槽观测、预计算已承诺指令的响应后，轻量主模型与 GN4 各有 3,004/3,072 拍主解按时。实际跟踪差的区间跨零。提前冻结辨识虽能提高及时率，却增加了跟踪误差。继续保留 GN4-49 和 200 槽对照，不据此宣布实物或结构优势。
+
+在干净工作副本运行 `python -B tools/p14_verify.py --jobs 6`。打开仓库内的 P14 HTML 即可切换任务、时窗、读出与风险条件。未开封正式留出；单电机和 PiPER-H 现场运动仍须另行确认。
+
+<details>
+<summary>P13 开发记录与交互页</summary>
+
 **[P13 主要结果与接续](docs/23_P13研究结果与接续.md)** · **[离线对照任务、模型、时钟和风险](docs/P13决策与闭环对照.html)** · [Gate A](experiments/phase1/p13_contact.md) · [同预算闭环](experiments/phase1/p13_control.md) · [共享修正新根复查](experiments/phase1/p13_locked.md) · [真实时钟](experiments/phase1/p13_paced.md) · [风险](experiments/phase1/p13_switch.md)
 
 P13 在自由运动、原生参考、配对共用时钟和新七档下，4,096 个模拟父的严格与容差判据均达到 4/4。独立收包时钟下 0/16,384 对匹配，无法估计。四世界共享偏差在新根降低了一次选案的平均遗憾，实际时限内仍没有超过强基线的稳定证据。下一轮保留 GN4-49，对齐真实接口时间、回退与强对照；正式确认继续隔离，实物运动由现场单独启动。
 
 在干净副本运行 `python -B tools/p13_verify.py --jobs 6` 可重算公开结果。离线交互页直接用浏览器打开本仓库中的 HTML。
+
+</details>
 
 <details>
 <summary>P11 和 P12 的研究入口与原始执行计划</summary>
@@ -56,6 +67,11 @@ P11B 的离线工作已按新协议执行。继续研究先读上方汇总和最
 
 ## 当前状态
 
+**2026-12-16 · AS-P14Z [本轮结果与复算](docs/24_P14实时闭环结果与接续.md)**。同核向量化和预计算改善了控制时序，完整闭环未证明物理注意力独立优势。干净副本的 P11、P13、P14 复核通过。
+
+<details>
+<summary>P14 的 11 项开发记录与逐项证据</summary>
+
 **2026-12-16 · AS-P14V [离线切换任务、时窗与回退](docs/P14实时闭环对照.html)**。同时提供 [14 项公开复核入口](tools/p14_verify.py)，无需服务器权重即可重算配对结果。
 
 **2026-12-16 · AS-P14B [完整历史预计算](experiments/phase1/p14_cache.md)**。保留 200 槽，主模型首拍及时由 11/256 提高至 204/256。全程与 GN4 同为 3,004/3,072 拍，跟踪差区间仍跨零。
@@ -77,6 +93,8 @@ P11B 的离线工作已按新协议执行。继续研究先读上方汇总和最
 **2026-12-16 · AS-P14C [逐拍替换与 GN4 接管](experiments/phase1/p14_cause.md)**。旧 HM128 中 bridge 前三拍约降低 0.115 mrad，完整 12 拍的区间跨零，前三拍未稳定超过 GRU。
 
 **2026-12-16 · AS-P14A [逐拍对照登记](experiments/phase1/p14_protocol.md)**。优先检验共享误差的一次收益能否转化为含回退的闭环收益，分离注意力、训练标签和计算时钟。
+
+</details>
 
 **2026-12-16 · AS-P13Z [本轮总表、限制与下一步](docs/23_P13研究结果与接续.md)**。已对齐新鲜反馈、收益归因、真实时钟和改案风险。P13 的 81 份末步训练与仿真已完成。D54 干净副本的 9 项原检查及 21 项新增公开检查通过。
 
