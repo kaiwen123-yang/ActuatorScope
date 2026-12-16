@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:;">
+<title>ActuatorScope · 联合实验结果</title>
+<style>
+:root{--ink:#16322f;--pine:#00675b;--mint:#d7f0e7;--slate:#49635e;--line:#d6dfda;--warn:#a84220;--paper:#f2f5f0;--blue:#275377}
+*{box-sizing:border-box}
+body{margin:0;font:15px/1.62 "Segoe UI","Microsoft YaHei",sans-serif;color:var(--ink);background:var(--paper);font-variant-numeric:tabular-nums}
+header{background:#102e30;color:#edf8f3;padding:27px 0 31px}
+.wrap{width:min(1160px,93%);margin:auto}
+.top,.line,nav,.selectors{display:flex;align-items:center;flex-wrap:wrap;gap:12px}
+.top,.line{justify-content:space-between}
+.eyebrow{letter-spacing:.14em;text-transform:uppercase;font:600 13px ui-monospace,Consolas,monospace;color:#94cdbc}
+h1{font-size:clamp(24px,3.8vw,40px);letter-spacing:-.035em;line-height:1.24;margin:19px 0 10px}
+h2,h3{line-height:1.35;margin:0}
+h2{font-size:23px}
+h3{font-size:17px}
+p{margin:10px 0}
+header p{margin-bottom:0;color:#b8d6cd}
+nav{gap:3px;margin:20px 0 15px}
+button,select{font:inherit;border:1px solid #b6c9c1;border-radius:7px;padding:7px 12px;background:white;color:var(--ink);cursor:pointer}
+select{margin-left:6px;font-size:14px;max-width:100%}
+button{border-color:transparent;background:transparent;font-weight:600;color:var(--slate)}
+button[aria-pressed=true]{background:var(--pine);color:white}
+button:hover{box-shadow:inset 0 0 0 1px #55897a}
+button:focus-visible,select:focus-visible{outline:3px solid #c07b38}
+main{padding-bottom:40px}
+.panel{background:white;border:1px solid var(--line);padding:24px 28px;border-radius:13px;margin:13px 0}
+.hint,label,details,footer{color:var(--slate);font-size:14px}
+header label{color:white}
+.selectors{margin:18px 0}
+.call{border-left:4px solid var(--pine);background:#e9f4ef;padding:12px 16px;margin:15px 0;font-size:15px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:15px 0}
+.stat{padding:14px 16px;border-radius:8px;background:#edf3f1}
+.stat strong{display:block;font-size:clamp(21px,3vw,30px);letter-spacing:-.03em}
+small{font-size:13px;color:var(--slate)}
+.good{color:var(--pine);font-weight:600}
+.bad{color:var(--warn);font-weight:600}
+.scroll{overflow-x:auto;margin-top:12px}
+table{width:100%;font-size:14px;border-collapse:collapse;white-space:nowrap}
+th,td{padding:9px 12px;text-align:right;border-bottom:1px solid #e2e9e5}
+th{color:var(--slate);font-size:13px;background:#edf3f1;font-weight:600}
+th:first-child,td:first-child{text-align:left}
+tr.active td{background:#e3f4eb;font-weight:600}
+tr:hover td{background:#f0f8f5}
+.bar{display:grid;grid-template-columns:minmax(150px,23%) 1fr 84px;gap:12px;align-items:center;min-height:32px;font-size:14px}
+.bar .track{border-radius:3px;height:12px;background:#eef2f1;overflow:hidden}
+.bar i{display:block;height:100%;background:#92aaa7;border-radius:3px}
+.bar.feature strong,.bar.feature span{color:var(--pine);font-weight:bold}
+.bar.feature i{background:var(--pine)}
+.bar.ref i{background:var(--blue)}
+.bar strong{text-align:right;font-family:Consolas,monospace;font-size:15px}
+details{margin:17px 0}
+summary{cursor:pointer;font-weight:600}
+footer{margin:18px 0;overflow-wrap:anywhere}
+a{color:var(--pine);text-underline-offset:3px}
+@media(max-width:670px){.wrap{width:94%}.panel{padding:15px}.bar{grid-template-columns:113px 1fr 62px;gap:6px;font-size:12px}.bar strong{font-size:13px}.stats{grid-template-columns:1fr;gap:7px}.stat{padding:9px 12px}.stat strong{display:inline;margin-right:12px}button{font-size:14px;padding:6px 9px}label{display:block}th,td{padding:7px 9px}h2{font-size:20px}}
+@media print{nav,select,button{display:none}body,.panel{background:white}.scroll{overflow:visible}.wrap{width:100%}.bar i,header{print-color-adjust:exact}table{font-size:10px}tr{break-inside:avoid}}
+.legend{display:flex;gap:14px;align-items:center;flex-wrap:wrap;font-size:13px}
+.legend b{display:inline-block;width:15px;height:3px;margin-right:6px;vertical-align:middle}
+svg{display:block;width:100%;min-width:555px}
+@media(max-width:670px){.scroll:before{content:"表格和图形可左右滑动";font-size:12px;color:var(--slate)}}
+</style>
+</head><body>
+<header><div class="wrap">
+<div class="top"><div class="eyebrow">ActuatorScope　/　P11　·　2026.12.16</div><label>单轴训练预算<select id="budget"></select></label></div>
+<h1>换一条指令，跟踪会更好吗？</h1>
+<p>未知固件下的 200 ms 预测与选案。模拟、公开实测回放和主机计时分开报告。所有结果均属开发验证。</p>
+</div></header>
+<main class="wrap">
+<nav id="tabs" aria-label="实验主题"></nav>
+<div id="stage"></div>
+<footer>同一父的预载、固件、分支、关节和种子不增加独立样本。NA 表示缺少可用分母或不适用。<br>离线页面不联网，不接设备。按 <a href="19_联合方案与执行判据.md">联合判据</a> 审查证据。原 v1 的 108 条响应及本轮预留确认均未用于这些结果。
+<details><summary>数据表及 SHA-256 前 12 位</summary><div id="sources"></div></details>
+</footer>
+</main>
+<script>
+"use strict";
+const db=__DATA__;
+const $=id=>document.getElementById(id);
+const names={fork:"ForkFormer",transformer:"普通 Transformer",static:"静态混合",naid:"门控适配 48",naid_full:"门控适配 192",gru:"GRU",ssm:"状态空间",mlp:"MLP",wide2:"P07 wide2",wide6:"P07 六步",G0:"G0 已知方程",G1:"G1 固定结构",G2:"G2 机制选择",G3:"G3 移动窗",G4:"G4 有界残差",mix4:"四解释平均轨迹",mix8:"八解释平均轨迹",bank4:"四解释平均代价",blind:"Fork 无新增测量",anchor:"原案",no_bias:"去灵敏度偏置",no_id:"去辨识令牌",no_expert:"单专家",no_innovation:"去新息",no_time:"等间隔时间",no_radii:"常尺度",no_fork:"独立前向",no_delta:"去增量损失",short:"短神经历史",shuffle:"错轴偏置",features80:"80 维手工项",features91:"91 维读出",common:"仅共同新息",physical_only:"物理打分",event_only:"仅事件",no_time_source:"去源时钟",single:"单解释",grid27:"27 网格",cross36:"36 组合",dense36:"36 单项",AT:"AT 式适配"};
+const label=x=>names[x]||x, fmt=(x,n=4)=>x==null?"NA":Number(x).toFixed(n), signed=x=>x==null?"NA":(x>0?"+":"")+fmt(x);
+const sign=x=>x==null?"NA":`<span class="${x<0?'good':x>0?'bad':''}">${signed(x)}</span>`;
+const avg=(a,k)=>a.reduce((n,x)=>n+x[k],0)/a.length;
+const sections=["单轴预测","任务筛查","解释与反馈","风险与回退","跨平台迁移","滚动控制","主机时延","训练过程"];
+const state={tab:0,task:0,metric:"effect",seed:"mean",all:"core",ties:"tolerance",law:"all",risk:"fork",riskseed:"5101",arm:"track200_mrad",against:"local",public:"diff",budgetMS:"2"};
+const tasks=[[0,"全组"],[1,"T1 约束增益"],[2,"T2 换向整形"],[3,"T3 限幅恢复"],[4,"T4 周期修正"]];
+const seeds=[["mean","三种子均值"],...["5101","5102","5103"].map(s=>[s,s])];
+const metrics=[["effect","动作差误差"],["position","完整轨迹误差"],["regret","选案损失"],["tracking","选后跟踪"],["q95_effect","动作差 P95"]];
+const select=(k,title,items)=>`<label>${title}<select data-field="${k}" id="opt-${k}">${items.map(([v,t])=>`<option value="${v}" ${String(state[k])===String(v)?"selected":""}>${t}</option>`).join("")}</select></label>`;
+const box=(h,body)=>`<section class="panel"><h2>${h}</h2>${body}</section>`;
+const controls=(...fields)=>`<div class="selectors">${fields.join("")}</div>`;
+const note=t=>`<p class="hint">${t}</p>`, call=t=>`<div class="call">${t}</div>`;
+const stats=items=>`<div class="stats">${items.map(([x,y])=>`<div class="stat"><strong>${x}</strong><small>${y}</small></div>`).join("")}</div>`;
+const table=(heads,rows)=>`<div class="scroll"><table><thead><tr>${heads.map(h=>`<th>${h}</th>`).join("")}</tr></thead><tbody>${rows.map(row=>`<tr class="${row[0]==="ForkFormer"?"active":""}">${row.map(v=>`<td>${v??"NA"}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`;
+function bars(rows){
+ const max=Math.max(...rows.map(x=>x[1]),1e-8);
+ return rows.map(([k,x])=>`<div class="bar ${k==='fork'?'feature':k==='G0'||k==='bank4'?'ref':''}"><span>${label(k)}</span><div class="track"><i style="width:${x/max*100}%"></i></div><strong>${fmt(x)}</strong></div>`).join("")
+}
+function ranking(d){
+ const core=["fork","transformer","naid","naid_full","gru","static","mlp","ssm","no_bias","G0","mix4","mix8","wide2","G4"];
+ const test=d.models.filter(x=>x.task==state.task&&(x.seed===0||state.seed=="mean"||x.seed==state.seed));
+ const keys=[...new Set(test.map(x=>x.model))].filter(x=>state.all=="all"||core.includes(x));
+ const data=keys.map(k=>[k,avg(test.filter(x=>x.model===k),state.metric)]).sort((a,b)=>a[1]-b[1]);
+ const fork=data.find(x=>x[0]=="fork")[1];
+ const paired=d.pairs.filter(x=>x.metric===state.metric&&keys.includes(x.baseline)&&x.baseline!="fork");
+ const ci=state.task==0&&state.seed==="mean"&&paired.length>0;
+ return box("同一批历史下，哪个模型误差更小？",
+ controls(select("task","任务",tasks),select("metric","指标",metrics),select("seed","种子",seeds),select("all","范围",[["core","关键对照"],["all","全部 38 项"]]))+
+ stats([[state.task==0?128:32,"独立模拟父"],[fmt(fork),"ForkFormer · mrad"],[signed(fork-data[0][1]),"相对本表最低值 · mrad"]])+
+ note("从低到高排列。每父 8 段历史，7 案各 200 点。绿色为 ForkFormer，蓝色为已知方程族 G0。这里每段只选一次。")+bars(data)+
+ (ci?`<details open><summary>ForkFormer 减对照 · 10,000 次整父配对重抽</summary>${table(["对照","差值 mrad","95% 下界","95% 上界"],paired.map(x=>[label(x.baseline),sign(x.change),signed(x.lo),signed(x.hi)]))}</details>`:note("配对区间只在全组三种子均值的主指标上给出。"))+
+ note("原作发布成绩另表。这里的门控适配和 80/91 维读出在新物理头上重训。单轴模型共用四解释，统计头另用 P07 特征。验证用于选模，区间未校正多重比较。"))
+}
+function gate(){
+ let a=db.tasks.filter(x=>x.firmware===state.law&&x.ties===state.ties);
+ const flag=s=>s==="pass"?'<span class="good">通过</span>':s==="fail"?'<span class="bad">未过</span>':"NA";
+ return box("先判断任务有没有可辨认的选择余量",
+ controls(select("law","驱动",[["all","全组"],["PD","PD"],["PID","PID"],["cascade","级联"]]),select("ties","配对",[["strict","严格"],["tolerance","A/A 容差"]]))+
+ call("四任务均未通过联合筛查。原门槛和失败样本保留。T4 的菜单依赖前一周期的可见记录，两个菜单不同就不能算同一对照。")+
+ table(["任务","训练父","最优最大份额","余量 H","模拟 MDD","G1 减 G0","异选 / 匹配","A1","A2","A3","A4"],a.map(x=>["T"+x.task,x.parents,fmt(100*x.max_share,1)+"%",fmt(x.H_mrad),fmt(x.MDD_mrad),fmt(x.G1_minus_G0_mrad),x.matched_pairs?x.different+" / "+x.matched_pairs:"NA / 0",...["A1","A2","A3","A4"].map(k=>flag(x[k]))]))+
+ note("误差为 mrad。A1 要求最优最大份额 ≤50%，A2 要求 H ≥10 MDD，A3 要求 G1 减 G0 ≥0.2H，A4 要求同菜单匹配对中无共同最优 ≥10%。MDD 来自两次合成读出。")+
+ stats([["1,231","另做预载干预后的严格匹配对"],["225","只剩积分记忆不同的配对"],["0","计入 A/A 容差后必须换案"]])+note("独立分母仍为原 512 训练父。实物计量、结构价值、NX 实时与真实闭环均缺现场证据。"))
+}
+function worlds(){
+ const key={none:"不更新",extra_compute:"无新增信息重算",state:"状态",weights:"权重",both:"联合",common:"共同偏移",RLS:"RLS",bounded_RLS:"有界 RLS 与权重"};
+ return box("更多物理解释能否降低选错的代价？",note("128 个验证父。对 96 个解释做历史匹配，取前若干。两种选案顺序在同一组权重下比较。")+
+ table(["解释数","位置误差","动作差误差","平均轨迹后选案损失","平均代价后选案损失","同意仍错 / 全部同意"],db.worlds.map(x=>[x.worlds,fmt(x.position_mrad),fmt(x.effect_mrad),fmt(x.trajectory_regret_mrad),fmt(x.cost_regret_mrad),x.unanimous_wrong+" / "+x.unanimous])))+
+ box("执行 85 ms 共同前段后重新分叉",note("只用实际执行过的仿真反馈，再预测同一切点后的 115 ms。下表使用双精度重新估计状态，不能直接与上方 200 ms 结果相减。")+
+ table(["更新方法","位置误差","动作差误差","选案损失","相对不更新","95% 下界","95% 上界"],db.feedback.map(x=>[key[x.method],fmt(x.position_mrad),fmt(x.effect_mrad),fmt(x.regret_mrad),sign(x.regret_minus_none),signed(x.lo),signed(x.hi)]))+
+ call("仅改状态时预测更准，选择却变差。只改权重对选择更有利，联合更新的损失差区间包含零。单位均为 mrad。"))
+}
+function risk(d){
+ const options=[...new Set(d.risk.map(r=>r.model))].sort((a,b)=>(b==="fork")-(a==="fork")).map(x=>[x,label(x)]);
+ const q=d.risk.filter(x=>x.model===state.risk&&(x.seed==0||x.seed==state.riskseed));
+ const labels={none:"无筛选",constant:"常尺度双界",double:"学习双尺度",direct:"直接代价差",beat_gray:"只比较 G0"};
+ const win=q.find(x=>x.policy==="double")||q.find(x=>x.policy==="constant");
+ return box("联合覆盖后，实际有多少次能确认选择？",
+ controls(select("risk","方法",options),select("riskseed","网络种子",seeds.slice(1)))+
+ stats([[win.covered_parents+" / 128","双界覆盖父"],[win.accepted+" / 1,024","确认最优的段数"],[win.actual_switch,"实际换回 G0 的段数"]])+
+ table(["决策规则","覆盖父","接受段","实际切换","条件损失","接受后劣于 G0","全程跟踪","平均全宽"],q.map(r=>[labels[r.policy],r.covered_parents,r.accepted,r.actual_switch,fmt(r.conditional_regret_mrad),r.accepted_worse_gray,fmt(r.tracking_mrad),r.mean_width==null?"NA":fmt(r.mean_width,2)+" "+(r.width_unit==="mrad2"?"mrad²":"mrad")]))+
+ call("零接受时无法估计条件损失。即使有许多拒绝，模型原本已选 G0 的动作时也不会真正切换。全程跟踪包含回退。")+
+ note("128 个校准父按全部分支最大误差取第 117 小，另在 128 个已参与选模的验证父上评分。双界以轨迹误差定标，宽度为平方代价差的界。直接差和只比 G0 的宽度为 RMS 代价差的界。各规则覆盖对象不同。"))
+}
+function transfer(){
+ const metric=[["track200_mrad","全程跟踪"],["delta_mrad","动作差误差"],["absolute_mrad","轨迹误差"],["regret_mrad","选案损失"]];
+ const other=[["diff","差分岭"],["arx","递推 ARX"],["fork_random_plus","随机同结构"],["transformer_best_plus","普通 Transformer"],["gru_best_plus","GRU"]];
+ const map={same_law:"同分布",payload:"载荷",posture:"姿态",frequency:"频率",waveform:"波形",combined:"联合"};
+ const data=db.arm.filter(x=>x.reference===state.against&&x.metric===state.arm);
+ const pub=db.adapt.filter(x=>x.right===state.public);
+ return box("PiPER-H · 六轴自由空间仿真",controls(select("arm","指标",metric),select("against","相邻图的对照",[["local","本轴门控"],["dense","全连接图"],["chain_flat","去惯量偏置"],["ridge_chain","邻接岭回归"],["shuffle","置乱图"]]))+
+ note("192 训练父，另六种留出各 32 父。每父含单轴、邻轴错相和全臂错相。每组用相同三个种子聚合。低于零表示相邻图更好。")+
+ table(["留出","相邻图","对照","差值 mrad","95% 下界","95% 上界"],data.map(r=>[map[r.split],fmt(r.avg),fmt(r.baseline),sign(r.mean_diff),signed(r.lower95),signed(r.upper95)]))+
+ call("另做单轴迁移，每次只给 24 条合成原案标定。在共用的 192 个评分父上，预选编码器跟踪优于随机初始化的标定子集为 24/24，优于逐轴 ARX 为 0/24。"))+
+ box("公开实测 · 严格历史的逐轴读出",controls(select("public","冻结 Fork 的对照",other))+
+ note(`${pub.filter(x=>x.diff_mrad<0).length}/${pub.length} 个拆分中，仿真预选的冻结 Fork 状态加差分具有更小的 RMSE。仅用切点前可见量。设备、拆分和窗口有重复，不能当作 22 台独立设备。`)+
+ table(["记录 / 留出","文件","切点","冻结 Fork","对照","差值 mrad"],pub.map(r=>[r.dataset+" / "+r.split,r.files,r.cuts,fmt(r.left_mrad),fmt(r.right_mrad),sign(r.diff_mrad)])))
+}
+function rolling(d){
+ const a=d.roll.filter(x=>x.task==state.task&&(x.seed==null||x.seed==state.seed));
+ const z=a.find(x=>x.method==="fork");
+ return box("按已执行的前缀重算是否有帮助？",controls(select("task","任务",tasks),select("seed","种子",seeds))+
+ stats([[fmt(z.first),"ForkFormer 一次选择 · mrad"],[fmt(z.rolling),"每 17 ms 重算 · mrad"],[signed(z.d_first),"重算减一次选择 · mrad"]])+
+ table(["控制模型","单次选择","滚动重算","滚动减单次","95% 下界","95% 上界"],a.map(r=>[label(r.method),fmt(r.first),fmt(r.rolling),sign(r.d_first),signed(r.lo_first),signed(r.hi_first)]))+
+ call(`ForkFormer 滚动减四解释物理滚动为 ${signed(z.d_bank4)} mrad，95% 配对区间 [${signed(z.lo_bank4)}, ${signed(z.hi_bank4)}]。`)+
+ note("一次选择只定一案。滚动时每拍读取该回合自己的模拟反馈，重算剩余动作。按完整 200 ms 跟踪 RMS 计分，未在此表注入主机超时。每个种子和策略复用同一批验证父。"))
+}
+function timing(d){
+ const data=d.cost.filter(x=>x.head_budget_ms==state.budgetMS).sort((a,b)=>a.p99_ms-b.p99_ms);
+ const late=db.early.filter(x=>x.stage==="selected").sort((a,b)=>a.lead-b.lead);
+ return box("提前截止会让结果更好吗？",note("四个物理线程、一个 ONNX 线程。固定 20,000 步预算种子 5101 的预选模型，时间到软件队列。这里的截止窗口与部署时钟须由真实设备另行确定。")+
+ table(["窗口","完整链 P99","采用完整模型","细化 G0","轻量灰箱","含回退跟踪"],late.map(r=>[r.lead+" ms",fmt(db.early.find(x=>x.lead===r.lead&&x.stage==="fork").p99,3)+" ms",r.fork_used,r.fit_used,r.light_used,fmt(r.full_mrad)+" mrad"]))+
+ call("末包到首发仅 1 ms。提前 17 ms 虽能用完整模型，信息也更旧。NX 实发、功耗、真实回退成本均未测。"))+
+ box("只计读出时，哪些模型能及时给出动作？",controls(select("budgetMS","CPU 读出预算",[[1,"1 ms"],[2,"2 ms"],[5,"5 ms"],["unlimited","不限时"]]))+
+ note("下表对应顶部所选训练预算的种子 5101。单工作线程，所有物理特征已准备好。超时即使用已备好的 G0，只检验读出开销。")+
+ table(["模型","P50 ms","P99 ms","及时 / 1,024","实际换回","跟踪 mrad"],data.map(r=>[label(r.model),fmt(r.p50_ms,3),fmt(r.p99_ms,3),r.timely,r.actual_switch,fmt(r.tracking_mrad)])))
+}
+state.series="delta_mrad";
+state.network="gru";
+function training(d){
+ const methods=["fork",state.network,"transformer"];
+ const colors=["#00675b","#b54823","#345d9a"];
+ const selected=d.curve.filter(x=>methods.includes(x.model)&&(state.seed==="mean"||x.seed==state.seed));
+ const steps=[...new Set(selected.map(x=>x.step))].sort((a,b)=>a-b);
+ const tracks=methods.map(m=>steps.map(s=>avg(selected.filter(x=>x.model===m&&x.step===s),state.series)));
+ const top=Math.max(...tracks.flat()),bottom=Math.min(...tracks.flat()),pad=(top-bottom)*.08+.0001;
+ const y=v=>242-220*(v-bottom+pad)/(top-bottom+pad*2),x=i=>70+830*i/(steps.length-1);
+ let art="";
+ for(let i=0;i<=4;i++){
+  const v=bottom+(top-bottom)*i/4;
+  art+=`<path d="M70 ${y(v)} H900" stroke="#d6dfda"/><text x="60" y="${y(v)+5}" text-anchor="end">${fmt(v,2)}</text>`;
+  const k=Math.round((steps.length-1)*i/4);
+  art+=`<text x="${x(k)}" y="269" text-anchor="middle">${steps[k]}</text>`
+ }
+ tracks.forEach((a,j)=>{
+  const path=a.map((v,i)=>x(i)+","+y(v)).join(" ");
+  art+=`<polyline fill="none" stroke="${colors[j]}" stroke-width="3" stroke-linejoin="round" points="${path}"/>`;
+  a.forEach((v,i)=>{art+=`<circle cx="${x(i)}" cy="${y(v)}" r="3" fill="${colors[j]}"><title>${label(methods[j])} · ${steps[i]} 步 · ${fmt(v)} mrad</title></circle>`})
+ });
+ return box("训练越久，验证误差越低吗？",controls(select("network","第三个对照",[["gru","GRU"],["static","静态混合"],["no_bias","无物理偏置"],["naid_full","门控适配 192"]]),select("series","验证指标",[["delta_mrad","动作差"],["validation_mrad","完整轨迹"]]),select("seed","种子",seeds))+
+ note("固定 128 个验证父，纵轴为 mrad，横轴为累计更新次数。每 500 步评估，悬停各点查看数值。")+
+ `<div class="legend">${methods.map((m,i)=>`<span><b style="background:${colors[i]}"></b>${label(m)}</span>`).join("")}</div><div class="scroll"><svg viewBox="0 0 945 286" role="img" aria-label="验证误差随训练更新次数的变化" fill="#49635e" font-size="15">${art}</svg></div>`+
+ table(["配置","图中最低点步数","最低误差","末步误差","末步减最低"],tracks.map((a,i)=>[label(methods[i]),steps[a.indexOf(Math.min(...a))],fmt(Math.min(...a)),fmt(a.at(-1)),signed(a.at(-1)-Math.min(...a))]))+
+ note("图中最低点只看所选指标。主比较按每个种子的轨迹误差加 1.5 倍动作差误差预选检查点，未用校准或预留确认选型。"))
+}
+function draw(){
+ const d=db.runs[$("budget").value];
+ document.querySelectorAll("nav button").forEach((x,i)=>x.setAttribute("aria-pressed",i===state.tab?"true":"false"));
+ const renderSection=[ranking,gate,worlds,risk,transfer,rolling,timing,training][state.tab];
+ $("stage").innerHTML=renderSection(d);
+ $("budget").disabled=[1,2,4].includes(state.tab);
+}
+$("budget").innerHTML=Object.keys(db.runs).reverse().map(k=>`<option value="${k}">${Number(k).toLocaleString("en-US")} 步</option>`).join("");
+$("budget").onchange=draw;
+$("tabs").innerHTML=sections.map((s,i)=>`<button type="button" data-tab="${i}">${s}</button>`).join("");
+$("tabs").onclick=e=>{if(e.target.dataset.tab!=null){state.tab=Number(e.target.dataset.tab);draw()}};
+$("stage").onchange=e=>{const field=e.target.dataset.field;if(field){state[field]=e.target.value;draw();$("opt-"+field)?.focus({preventScroll:true})}};
+for(const [file,hash] of Object.entries(db.inputs)){
+ const line=document.createElement("div"),link=document.createElement("a");
+ link.href="../results/"+file;
+ link.textContent=file;
+ line.append(link," · "+hash);
+ $("sources").append(line)
+}
+draw();
+</script></body></html>

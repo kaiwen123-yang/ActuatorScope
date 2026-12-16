@@ -10,6 +10,7 @@ slprj/
 *_ert_rtw/
 *_grt_rtw/
 # Local measurements, checkpoints and machine configuration
+__pycache__/
 /data/raw/
 /checkpoints/
 /local/
