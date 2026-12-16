@@ -80,22 +80,22 @@ def shifted(h, delay):
     return h.at[:, 0].set(h[j.maximum(0, j.arange(len(h)) + 1 - delay), 0])
 
 
-def start(h):
+def start(h, modes=MODES):
     def one_delay(delay):
         g = shifted(h, delay)
         z = j.pad(d.refine(j.zeros(11), g, 1), (0, 4))
-        return jax.vmap(assimilate, in_axes=(None, None, 0))(z, g, j.asarray(MODES))
+        return jax.vmap(assimilate, in_axes=(None, None, 0))(z, g, j.asarray(modes))
     return jax.vmap(one_delay)(j.asarray(DELAYS))
 
 
-def correct(h, previous):
+def correct(h, previous, modes=MODES):
     def one_delay(delay, zs):
         return jax.vmap(assimilate, in_axes=(0, None, 0))(
-            zs, shifted(h, delay), j.asarray(MODES))
+            zs, shifted(h, delay), j.asarray(modes))
     return jax.vmap(one_delay)(j.asarray(DELAYS), previous)
 
 
-def rollout(h, zs, states, commands):
+def rollout(h, zs, states, commands, modes=MODES):
     def one_delay(delay, estimates, xs):
         def one_mode(z, x, mode):
             _, theta = d.decode(z[:11], h)
@@ -108,7 +108,7 @@ def rollout(h, zs, states, commands):
                     return b, b[2]
                 return jax.lax.scan(advance, x, inputs)[1]
             return jax.vmap(branch)(commands)
-        return jax.vmap(one_mode)(estimates, xs, j.asarray(MODES))
+        return jax.vmap(one_mode)(estimates, xs, j.asarray(modes))
     return jax.vmap(one_delay)(j.asarray(DELAYS), zs, states)
 
 
