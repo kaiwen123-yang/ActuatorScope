@@ -37,6 +37,8 @@
 
 ## 当前状态
 
+**2026-12-16 · AS-P11W [75 项完整训练与校准](experiments/phase1/p11_final.md)**。全部 150 万次更新完成。ForkFormer 预测动作差优于 G0，选择损失却更高，未超过同头 GRU 和普通 Transformer。三种子双尺度界均未确认最优。
+
 **2026-12-16 · AS-P11Y [固定权重的结构干预](experiments/phase1/p11_route.md)**。去掉物理偏置后动作差少 0.0122 mrad，四解释改等权则多 0.5738 mrad。该后验诊断与重训分开，尚未证明敏感度先验有效。
 
 **2026-12-16 · AS-P11T [同预算主机读出](experiments/phase1/p11_cost.md)**。25,600 次中期读出交叉核对，未改选。已备好物理特征时，ForkFormer 与普通 Transformer 的 CPU P99 分别为 3.231 与 2.230 ms。
