@@ -37,6 +37,8 @@
 
 ## 当前状态
 
+**2026-12-16 · AS-P11T [同预算主机读出](experiments/phase1/p11_cost.md)**。25,600 次中期读出交叉核对，未改选。已备好物理特征时，ForkFormer 与普通 Transformer 的 CPU P99 分别为 3.231 与 2.230 ms。
+
 **2026-12-16 · AS-P11PT [8 个公开实测面板的编码器迁移](experiments/phase1/p11_transfer.md)**。冻结历史状态配逐轴读出后，22 个开发拆分中无一同时优于差分岭、随机同结构、普通 Transformer 和 GRU。该比较不含未执行动作的真值。
 
 **2026-12-16 · AS-P11L [重放原 P07 九份权重](experiments/phase1/p11_legacy.md)**。已在新验证折复用原 91 维头、原编码器与 80 项遮罩对照。与 wide2 相比，四种读出的动作差与跟踪差区间均跨零。
