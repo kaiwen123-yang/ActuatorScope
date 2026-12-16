@@ -1,0 +1,74 @@
+{
+  "code": {
+    "p12_gate.py": "f746558706b482409aa8a56411ddb411e71835bb7c7026888bde764abb78edb3",
+    "p11_step.cpp": "d70b5a4c7c1bc8ca4537f7f61a1ed4b08627b10355207b4dcaff4c4ee1d70937",
+    "p11_family.py": "17d1c5202007f9951cddf47eb11c3e7f2720abdd7ccaf57fee172c2b12ad3a39",
+    "p11_physics.py": "4829f41ecb2e49c9d92f6a383d339ab5e4195a93478f68095b60b88d1fc35e0a",
+    "p11_wide.py": "f3683b1e754869e06ad1913c0715301e98cfefee7e0078bbd4a5d48f02c46c9c",
+    "joint_dynamics.py": "5d8f66b39d26e1293232560644a1af86ff4acbb7d0119b91da541ff4942e1bab",
+    "mm_physics.py": "e44e5eb6ed63775f703f5b5d8044a1c977c639447e2f8defe5ae8a64a1f10cea",
+    "identify": "eeb7e4bb6799655fe6a8dc518424ebb74dad18bd40157a628a29a98287821d55"
+  },
+  "score": "ec1850b2fb7b035284aca8e4864c5c880cc3afdfabf2f820a0a695216cbaeabe",
+  "ties": [
+    {
+      "program": "original",
+      "task": 1,
+      "tie_mrad": 0.28197462709461985,
+      "fixed": 1
+    },
+    {
+      "program": "original",
+      "task": 2,
+      "tie_mrad": 0.34922143828767155,
+      "fixed": 0
+    },
+    {
+      "program": "original",
+      "task": 3,
+      "tie_mrad": 0.6948702226532288,
+      "fixed": 0
+    },
+    {
+      "program": "original",
+      "task": 4,
+      "tie_mrad": 0.6729358835512677,
+      "fixed": 1
+    },
+    {
+      "program": "excited",
+      "task": 1,
+      "tie_mrad": 0.27971271910000756,
+      "fixed": 1
+    },
+    {
+      "program": "excited",
+      "task": 2,
+      "tie_mrad": 0.34507372664477953,
+      "fixed": 0
+    },
+    {
+      "program": "excited",
+      "task": 3,
+      "tie_mrad": 0.6927372404322287,
+      "fixed": 0
+    },
+    {
+      "program": "excited",
+      "task": 4,
+      "tie_mrad": 0.6695735677350612,
+      "fixed": 0
+    }
+  ],
+  "main": "GN4",
+  "lags": [
+    0,
+    16,
+    24
+  ],
+  "designs": [
+    "original",
+    "excited"
+  ],
+  "created": "2026-12-16T10:42:40.080045+00:00"
+}
