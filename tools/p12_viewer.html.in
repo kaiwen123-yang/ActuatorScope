@@ -1,0 +1,108 @@
+<!doctype html><html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>ActuatorScope · P12 决策实验对照</title>
+<style>
+__STYLES__
+.pill{border-radius:8px;padding:4px 9px;font-weight:600;display:inline-block}
+.y{background:#d9f1e7;color:#075946}.n{background:#fbe7da;color:#8d3d1d}.na{background:#eef0ef;color:#526159}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.screen{border:1px solid var(--line);border-radius:12px;background:white;padding:17px 19px}
+.screen .line{gap:6px}
+.big{font-size:29px;font-weight:700;letter-spacing:-.02em;line-height:1.25;margin:14px 0 0}
+.interval{background:#edf2f0;height:8px;position:relative;margin:20px 0 9px}
+.interval .band{position:absolute;height:8px;border-radius:7px;background:#69aca3}
+.interval .limit{position:absolute;width:2px;height:18px;top:-5px;background:#c2480f;left:10%}
+.interval .point{background:#07483e;border:2px solid white;position:absolute;width:14px;height:14px;top:-3px;border-radius:50%;transform:translateX(-50%)}
+strong,small{font-variant-numeric:tabular-nums}
+.note{margin:12px 0 0;color:#526661;font-size:13px}
+@media(max-width:970px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:520px){.grid{grid-template-columns:1fr}.screen{padding:13px 17px}.big{font-size:24px}}
+</style></head><body>
+<header><div class="wrap"><div class="eyebrow">ACTUATORSCOPE　/　P12　·　开发仿真</div>
+<h1>历史信息在什么时候改变选择？</h1>
+<p>对照激励、接收时钟和估计器。模拟主任务、交叉诊断和主机回放分别计分。</p></div></header>
+<main class="wrap"><nav id="tabs" aria-label="结果分组"></nav><div id="main"></div>
+<footer>同一父的两段历史、四个机制和七个方案共用实验条件。表中误差为 mrad，越低越好。所有对照为开发阶段，未做真实设备操作或正式外检。
+<br><a href="22_P12研究结果与下一步.md">本轮总报告</a>　<a href="../experiments/phase1/p12_protocol.md">判据与拆分</a>　<a href="联合结果浏览器.html">P11 实验</a></footer></main>
+<script>
+"use strict";
+const data=__TABLES__;
+const state={tab:0,split:"repeat",law:"all",program:"excited",lag:16,rule:"tolerance",model:"GN4",panel:"P12_16",metric:"effect",task:0,fold:"Q",policy:"cost8"};
+const $=k=>document.getElementById(k);
+const tasks=["全部","约束增益","换向整形","限幅恢复","周期修正"];
+const fmt=(x,n=4)=>x==null?"NA":(+x).toFixed(n);
+const pct=x=>x==null?"NA":fmt(100*x,1)+"%";
+const rng=(a,b,f=fmt)=>a==null?"NA":`[${f(a)}, ${f(b)}]`;
+const note=x=>`<p class="note">${x}</p>`;
+const call=x=>`<div class="call">${x}</div>`;
+const card=(t,x)=>`<section class="panel"><h2>${t}</h2>${x}</section>`;
+const todo=(key,txt,options)=>`<label>${txt}<select id="opt_${key}" data-key="${key}">${options.map(([k,n])=>`<option value="${k}" ${String(k)==String(state[key])?"selected":""}>${n}</option>`).join("")}</select></label>`;
+const filters=(...args)=>`<div class="selectors">${args.join("")}</div>`;
+const flag=x=>`<span class="pill ${x=='pass'?'y':x=='fail'?'n':'na'}">${x=='pass'?'达线':x=='fail'?'未过':'缺项'}</span>`;
+const table=(h,rows)=>`<div class="scroll"><table><thead><tr>${h.map(x=>`<th>${x}</th>`).join("")}</tr></thead><tbody>${rows.map(x=>`<tr>${x.map(v=>`<td>${v??"NA"}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`;
+const chooseTask=()=>todo("task","任务",tasks.map((x,i)=>[i,x]));
+function gate(){
+ const st=state;
+ const a=data[st.split].filter(r=>r.program===st.program&&r.law===st.law&&r.rule===st.rule&&r.model===st.model);
+ const b=a.filter(x=>x.lag_ms==st.lag).sort((a,b)=>a.task-b.task);
+ const msgs=b.map(x=>{
+ const percent=x.A4_fraction;
+ const band=percent==null?"":`<i class="band" style="left:${100*x.A4_lo}%;width:${100*(x.A4_hi-x.A4_lo)}%"></i><i class="point" style="left:${percent*100}%"></i>`;
+ return `<div class="screen"><div class="line"><h3>T${x.task}　${tasks[x.task]}</h3>${flag(x.joint)}</div>
+ <div class="big">${pct(percent)}</div><small>异选 ${x.different} / 匹配 ${x.matched} 对</small>
+ <div class="interval"><i class="limit"></i>${band}</div><div class="hint">95% 区间 ${rng(x.A4_lo,x.A4_hi,pct)}</div>
+ <div class="note">匹配父 ${x.matched_parents} / ${x.parents}　·　A3 余量 ${fmt(x.A3_margin,3)}</div></div>`});
+ return card("四项任务是否具有决策区分度？",filters(todo("split","样本",[["dev","开发 1,024 父"],["repeat","锁后重复 512 父"]]),todo("program","激励",[["original","原激励"],["excited","增强激励"]]),todo("lag","额外延迟",[[0,"0 ms"],[16,"16 ms"],[24,"24 ms"]]),todo("model","数值估计",[["G0","G0"],["cost8","原八解释"],["GN1","连续单解"],["GN4","连续四解释"]]),todo("rule","平局",[["strict","严格"],["tolerance","含 A/A 容差"]]),todo("law","固件",["all","PD","PID-A","PID-B","cascade"].map(v=>[v,v==="all"?"全部":v])))+
+ call(`当前条件下，${b.filter(x=>x.joint==="pass").length}/4 个任务同时达到四个点估计门槛。橙线为 A4 的 10% 下限，绿色区段为整父重抽区间。空分母不能通过。`)+
+ note("各延迟层的达线任务数　"+[0,16,24].map(k=>`+${k} ms　${a.filter(r=>r.lag_ms===k&&r.joint==="pass").length}/4`).join("　 ·　 ")))+
+ `<div class="grid">${msgs.join("")}</div>`+
+ card("分别检查最优占比、任务余量和辨识差距",
+ table(["任务","最大份额","H","模拟 MDD","A3 余量","A3 的 95% 区间","A1","A2","A3","A4"],b.map(r=>["T"+r.task,pct(r.max_share),fmt(r.H_mrad),fmt(r.MDD_mrad),fmt(r.A3_margin),rng(r.A3_lo,r.A3_hi),...[r.A1,r.A2,r.A3,r.A4].map(flag)]))+
+ note("A1 要求最大份额 ≤50%。A2 要求事后固定策略余量 H ≥10 MDD。A3 余量为固定结构 G1 的损失减当前模型的损失，再减 0.2H。A4 为同菜单、同近期记录、早期不同的配对中没有共同最优的比例。区间跨阈值时避免作稳健断言。")+
+ note("原始接收年龄 1–3 ms。额外 24 ms 时，差异命令尚未被反馈观测到。识别早期命令的价值与注意力是否必要是两个问题。"))
+}
+function model(){
+ const items=[["signed","有符号修正与偏置"],["signed_plain","有符号修正 · 普通查询"],["signed_uniform_read","有符号修正 · 均匀读取"],["signed_gru","有符号修正 · GRU"],["signed_static","有符号修正 · 静态混合"],["aligned","仅增量方向偏置"],["plain","普通查询"],["physics","四解释物理"],["scalar","物理加一个系数"]];
+ const score=(m,k)=>m==="physics"?data.base.find(r=>r.metric===k&&r.panel===state.panel).control_mrad:data.model.find(r=>r.metric===k&&r.panel===state.panel&&r.method===m).mean_mrad;
+ const a=items.map(([m,label])=>[m,label,score(m,state.metric)]).sort((x,y)=>x[2]-y[2]);
+ return card("有符号修正是否需要物理打分？",
+ filters(todo("panel","开发数据",[["P11","P11 验证"],["P12_0","P12 原时效"],["P12_16","P12 +16 ms"],["P12_24","P12 +24 ms"]]),todo("metric","指标",[["effect","动作差"],["position","绝对轨迹"],["regret","选案遗憾"]]))+
+ note("每个模型各 3 个种子的末步平均。P11 为 128 个验证父，P12 为 512 个相同新激励父的三个时钟。条形从零起。")+
+ a.map(([m,l,x])=>`<div class="bar ${m==="signed"?"feature":m==="scalar"?"ref":""}"><span>${l}</span><div class="track"><i style="width:${100*x/a.at(-1)[2]}%"></i></div><strong>${fmt(x)}</strong></div>`).join("")+
+ table(["方法","位置","动作差","选案遗憾"],a.map(([m,l])=>[l,...["position","effect","regret"].map(k=>fmt(score(m,k)))]))+
+ call("绿色为带有符号修正和几何偏置的网络，蓝色为单系数物理修正。降低动作差误差与降低选案损失并不等价。"))
+}
+function memory(){
+ const names={full:"完整命令与 GN4",direction:"已知脉冲时段和方向一位",lost:"抹去脉冲",reverse:"反转符号",command_only:"无测量拟合的名义模型"};
+ return card("简单的已发命令记录能解释多少收益？",filters(chooseTask())+
+ table(["记忆条件","遗憾","相对完整命令","95% 区间","改选 / 段"],data.cmd.filter(x=>x.task==state.task).map(x=>[names[x.model],fmt(x.regret_mrad),fmt(x.gap_vs_full),rng(x.lo,x.hi),x.changed+" / "+x.histories]))+
+ note("固定 P12 新激励及额外 24 ms 传输时间。前四行只改变切点前 14 个样本的记忆。方向一位仍需知道目标基准和脉冲时段，幅度按设计中点。"))
+}
+function risk(){
+ const labels={raw:"直接选案",absolute:"双边常宽",lower:"单边尺度",harm:"有害切换筛查",half_scale:"0.5 倍尺度",low_V:"低分歧",high_V:"高分歧"};
+ const a=data.risk.filter(x=>x.split===state.fold&&x.proposal===state.policy);
+ return card("筛查能否在保留率和损失之间取得平衡？",filters(todo("fold","数据",[["Q","Q 批 256 父"],["validation","原验证 128 父"]]),todo("policy","提案",[["cost8","前八解释平均代价"],["trajectory8","平均轨迹"],["pair","成对树"],["fork_mean","P11 Fork 平均代价"]]))+
+ table(["规则","争议段","接受段","退步段","受损父","条件遗憾","全量遗憾","相对 G0"],a.map(x=>[labels[x.rule],x.disputed,x.accepted,x.hurt,x.hurt_parents,fmt(x.conditional_regret_mrad),fmt(x.regret_mrad),fmt(x.vs_G0_mrad)]))+
+ note("接受指提案不同于 G0 并实际采用。两者同样选错时，相对筛查也无法识别这种共同错误。Q 批与 Gate A 的 512 父是两组不同实验。"))
+}
+function control(){
+ const methods={G0:"首解",prior:"七案 · 先验",weight:"七案 · 权重更新",joint:"七案 · 联合更新",prior49:"49 组合 · 先验",weight49:"49 组合 · 权重更新",joint49:"49 组合 · 联合更新"};
+ const a=data.window0.filter(x=>x.task==state.task);
+ return card("两次负载时段、同一批滚动控制",filters(chooseTask())+
+ table(["控制器","回合数","忽略时限","时段一跟踪","无输出","时段二跟踪","无输出"],a.map(x=>{const b=data.window1.find(r=>r.method===x.method&&r.task===x.task);return [methods[x.method],x.histories,fmt(x.ideal),fmt(x.tracking),x.failures,fmt(b.tracking),b.failures]}))+
+ note("Q 批 256 个开发父。若有一个回合无输出，真实计时下的全量跟踪填 NA。两个时段重复使用同一批父，主机排队计时不能代表板端实发。")+
+ table(["不计时限的配对比较","差值","95% 区间","改善父"],data.diff.filter(x=>x.task==state.task).map(x=>[x.reference==="weight"?"49 组合减七案，均更新权重":"更新权重减冻结权重，均为 49 组合",fmt(x.delta),rng(x.lo,x.hi),x.better+" / "+x.parents]))+
+ call("搜索空间与反馈更新要分开评价。共同改变权重和动作菜单会混淆贡献。"))
+}
+const pages=[gate,model,memory,risk,control];
+$("tabs").innerHTML=["四任务判据","网络与物理","命令记忆","风险校准","滚动与时延"].map((t,i)=>`<button data-tab="${i}">${t}</button>`).join("");
+function draw(){
+ document.querySelectorAll("nav button").forEach((b,i)=>b.setAttribute("aria-pressed",String(i===state.tab)));
+ const renderer=pages[state.tab];
+ $("main").innerHTML=renderer()
+}
+$("tabs").onclick=e=>{if(e.target.dataset.tab!=null){state.tab=Number(e.target.dataset.tab);draw()}};
+$("main").onchange=e=>{const k=e.target.dataset.key;if(k){state[k]=e.target.value;draw();$("opt_"+k)?.focus({preventScroll:true})}};
+draw();
+</script></body></html>
