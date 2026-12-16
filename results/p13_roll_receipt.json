@@ -1,0 +1,267 @@
+{
+  "config": {
+    "H": [
+      {
+        "code": {
+          "p11_family.py": "17d1c5202007f9951cddf47eb11c3e7f2720abdd7ccaf57fee172c2b12ad3a39",
+          "p11_physics.py": "4829f41ecb2e49c9d92f6a383d339ab5e4195a93478f68095b60b88d1fc35e0a",
+          "p11_step.cpp": "d70b5a4c7c1bc8ca4537f7f61a1ed4b08627b10355207b4dcaff4c4ee1d70937",
+          "p12_core.cpp": "daadfad1fe67e725568a76f294276c1e430d0762404a51755052bce8cb000545",
+          "p13_contact.py": "e624bf2abbc3b198b856f06f6db3f698a3a28d800518354ae627d4c40e8e2331",
+          "p13_core.cpp": "9d316aef4da24b032eb7232f2477f7c56cf3953821481b6aaa6bb860c63e840e",
+          "p13_data.py": "9094b48fb18ec87084a7813a281f1834717857df44171888d37782d7e86b3825",
+          "p13_net_io.py": "20a985a59562d973d1d2a589499a74e81d9b53302598a1205200c80496c17ed3",
+          "p13_neural_roll.py": "ce9480dd546e6d4001a08c2c7b4b528630d259aa86718efe67b63a2801252089",
+          "p13_runtime.py": "9158e31e9268966ec6ac1718f89b941b8f0ccd24ee156b700f392b0be7143fb8",
+          "p13_transfer.py": "dba4c0b0793cc78d9c0c3e4f19e14056022be27f69858ac941c28564161cb417",
+          "p13_views.py": "5815afe473576ed08709310eeed03ed79cc280dbdcce73cab3b0f102f81de720"
+        },
+        "cut": 200,
+        "hardware": false,
+        "methods": [
+          "gn",
+          "signed",
+          "consensus",
+          "projected",
+          "content",
+          "static",
+          "gru"
+        ],
+        "nets": {
+          "content": "0703319288d9d047c8a7b0d1e741b2c616e5a7825d093ad9999d0e4e281ceef5",
+          "gru": "f367bbf057383b4ba3503976eafd305e6a1733500011bd6f0f800151ae5caaa6",
+          "projected": "d00a02f013366870efa4871b9ff9d62925a5e03d96a390c2664f8cbfa6d63060",
+          "static": "e04423f0b219ee6fa0a07bcbd93d650a3f434abddf83660c9752da6061f41ccd"
+        },
+        "panel": "H",
+        "real_time": false,
+        "seed": 5101
+      }
+    ],
+    "HM": [
+      {
+        "driver": "501966987970e7f7639f10fc5c9c2524a2c1eaeab8a19efcc84d0f47f82ad1f3",
+        "fit": "423002754f351935b5e2d1ebdc628c92360b62d4ceecd060d58ec10a191b2b93",
+        "hardware": false,
+        "methods": [
+          "gn",
+          "signed",
+          "consensus",
+          "bridge",
+          "anchor",
+          "plain",
+          "fixed",
+          "rnn"
+        ],
+        "nets": {
+          "anchor": "1f3636a00478afe35b6907d651031f17940233e970e2ca5fee73f34681955b47",
+          "bridge": "663d42b97ab9b1bfa73b0a5bf2e1de800bca5baeff977facd9ed8f9fa3abb06a",
+          "fixed": "b60d4d91b1538c5b61a95a84719630fb10d25c7da30559c00efacfb2299a849f",
+          "plain": "7b9016b3acf03876d0d4546896a2f8e9804bdd3fcb6b2f392280214b86c7c7ae",
+          "rnn": "35d6281efb5a98a4583fe9a41a668ab06b69bb32770a057ca28f40324ec3c663"
+        },
+        "real_time": false,
+        "roller": "ce9480dd546e6d4001a08c2c7b4b528630d259aa86718efe67b63a2801252089",
+        "seed": 5101,
+        "shard": 0,
+        "source": {
+          "cut": 200,
+          "hardware": false,
+          "root": 13121652,
+          "source": {
+            "p11_family.py": "17d1c5202007f9951cddf47eb11c3e7f2720abdd7ccaf57fee172c2b12ad3a39",
+            "p11_physics.py": "4829f41ecb2e49c9d92f6a383d339ab5e4195a93478f68095b60b88d1fc35e0a",
+            "p11_step.cpp": "d70b5a4c7c1bc8ca4537f7f61a1ed4b08627b10355207b4dcaff4c4ee1d70937",
+            "p12_core.cpp": "daadfad1fe67e725568a76f294276c1e430d0762404a51755052bce8cb000545",
+            "p13_contact.py": "e624bf2abbc3b198b856f06f6db3f698a3a28d800518354ae627d4c40e8e2331",
+            "p13_contact_menu.py": "7a8e5c4e974603f243f02824400170f386355c98d00928e2386537d62a662883",
+            "p13_contact_menu_lock.json": "edd9aeec6ef380ba1aaaa4529abc4f582dbf84e3bb850c7d6c40cd064076c7f0",
+            "p13_contact_precision.py": "7c7beaa4cfe1eae4b8c2043c24a57e0cdb312ed41f53d0669973751113fa0a4b",
+            "p13_core.cpp": "9d316aef4da24b032eb7232f2477f7c56cf3953821481b6aaa6bb860c63e840e",
+            "p13_data.py": "9094b48fb18ec87084a7813a281f1834717857df44171888d37782d7e86b3825",
+            "p13_menu_views.py": "e39c48a08e36767313a857c163782985de9a8d3c65f7809be44384cdae4d9207",
+            "p13_runtime.py": "9158e31e9268966ec6ac1718f89b941b8f0ccd24ee156b700f392b0be7143fb8",
+            "p13_views.py": "5815afe473576ed08709310eeed03ed79cc280dbdcce73cab3b0f102f81de720"
+          }
+        }
+      },
+      {
+        "driver": "501966987970e7f7639f10fc5c9c2524a2c1eaeab8a19efcc84d0f47f82ad1f3",
+        "fit": "423002754f351935b5e2d1ebdc628c92360b62d4ceecd060d58ec10a191b2b93",
+        "hardware": false,
+        "methods": [
+          "gn",
+          "signed",
+          "consensus",
+          "bridge",
+          "anchor",
+          "plain",
+          "fixed",
+          "rnn"
+        ],
+        "nets": {
+          "anchor": "1f3636a00478afe35b6907d651031f17940233e970e2ca5fee73f34681955b47",
+          "bridge": "663d42b97ab9b1bfa73b0a5bf2e1de800bca5baeff977facd9ed8f9fa3abb06a",
+          "fixed": "b60d4d91b1538c5b61a95a84719630fb10d25c7da30559c00efacfb2299a849f",
+          "plain": "7b9016b3acf03876d0d4546896a2f8e9804bdd3fcb6b2f392280214b86c7c7ae",
+          "rnn": "35d6281efb5a98a4583fe9a41a668ab06b69bb32770a057ca28f40324ec3c663"
+        },
+        "real_time": false,
+        "roller": "ce9480dd546e6d4001a08c2c7b4b528630d259aa86718efe67b63a2801252089",
+        "seed": 5101,
+        "shard": 1,
+        "source": {
+          "cut": 200,
+          "hardware": false,
+          "root": 13121652,
+          "source": {
+            "p11_family.py": "17d1c5202007f9951cddf47eb11c3e7f2720abdd7ccaf57fee172c2b12ad3a39",
+            "p11_physics.py": "4829f41ecb2e49c9d92f6a383d339ab5e4195a93478f68095b60b88d1fc35e0a",
+            "p11_step.cpp": "d70b5a4c7c1bc8ca4537f7f61a1ed4b08627b10355207b4dcaff4c4ee1d70937",
+            "p12_core.cpp": "daadfad1fe67e725568a76f294276c1e430d0762404a51755052bce8cb000545",
+            "p13_contact.py": "e624bf2abbc3b198b856f06f6db3f698a3a28d800518354ae627d4c40e8e2331",
+            "p13_contact_menu.py": "7a8e5c4e974603f243f02824400170f386355c98d00928e2386537d62a662883",
+            "p13_contact_menu_lock.json": "edd9aeec6ef380ba1aaaa4529abc4f582dbf84e3bb850c7d6c40cd064076c7f0",
+            "p13_contact_precision.py": "7c7beaa4cfe1eae4b8c2043c24a57e0cdb312ed41f53d0669973751113fa0a4b",
+            "p13_core.cpp": "9d316aef4da24b032eb7232f2477f7c56cf3953821481b6aaa6bb860c63e840e",
+            "p13_data.py": "9094b48fb18ec87084a7813a281f1834717857df44171888d37782d7e86b3825",
+            "p13_menu_views.py": "e39c48a08e36767313a857c163782985de9a8d3c65f7809be44384cdae4d9207",
+            "p13_runtime.py": "9158e31e9268966ec6ac1718f89b941b8f0ccd24ee156b700f392b0be7143fb8",
+            "p13_views.py": "5815afe473576ed08709310eeed03ed79cc280dbdcce73cab3b0f102f81de720"
+          }
+        }
+      },
+      {
+        "driver": "501966987970e7f7639f10fc5c9c2524a2c1eaeab8a19efcc84d0f47f82ad1f3",
+        "fit": "423002754f351935b5e2d1ebdc628c92360b62d4ceecd060d58ec10a191b2b93",
+        "hardware": false,
+        "methods": [
+          "gn",
+          "signed",
+          "consensus",
+          "bridge",
+          "anchor",
+          "plain",
+          "fixed",
+          "rnn"
+        ],
+        "nets": {
+          "anchor": "1f3636a00478afe35b6907d651031f17940233e970e2ca5fee73f34681955b47",
+          "bridge": "663d42b97ab9b1bfa73b0a5bf2e1de800bca5baeff977facd9ed8f9fa3abb06a",
+          "fixed": "b60d4d91b1538c5b61a95a84719630fb10d25c7da30559c00efacfb2299a849f",
+          "plain": "7b9016b3acf03876d0d4546896a2f8e9804bdd3fcb6b2f392280214b86c7c7ae",
+          "rnn": "35d6281efb5a98a4583fe9a41a668ab06b69bb32770a057ca28f40324ec3c663"
+        },
+        "real_time": false,
+        "roller": "ce9480dd546e6d4001a08c2c7b4b528630d259aa86718efe67b63a2801252089",
+        "seed": 5101,
+        "shard": 2,
+        "source": {
+          "cut": 200,
+          "hardware": false,
+          "root": 13121652,
+          "source": {
+            "p11_family.py": "17d1c5202007f9951cddf47eb11c3e7f2720abdd7ccaf57fee172c2b12ad3a39",
+            "p11_physics.py": "4829f41ecb2e49c9d92f6a383d339ab5e4195a93478f68095b60b88d1fc35e0a",
+            "p11_step.cpp": "d70b5a4c7c1bc8ca4537f7f61a1ed4b08627b10355207b4dcaff4c4ee1d70937",
+            "p12_core.cpp": "daadfad1fe67e725568a76f294276c1e430d0762404a51755052bce8cb000545",
+            "p13_contact.py": "e624bf2abbc3b198b856f06f6db3f698a3a28d800518354ae627d4c40e8e2331",
+            "p13_contact_menu.py": "7a8e5c4e974603f243f02824400170f386355c98d00928e2386537d62a662883",
+            "p13_contact_menu_lock.json": "edd9aeec6ef380ba1aaaa4529abc4f582dbf84e3bb850c7d6c40cd064076c7f0",
+            "p13_contact_precision.py": "7c7beaa4cfe1eae4b8c2043c24a57e0cdb312ed41f53d0669973751113fa0a4b",
+            "p13_core.cpp": "9d316aef4da24b032eb7232f2477f7c56cf3953821481b6aaa6bb860c63e840e",
+            "p13_data.py": "9094b48fb18ec87084a7813a281f1834717857df44171888d37782d7e86b3825",
+            "p13_menu_views.py": "e39c48a08e36767313a857c163782985de9a8d3c65f7809be44384cdae4d9207",
+            "p13_runtime.py": "9158e31e9268966ec6ac1718f89b941b8f0ccd24ee156b700f392b0be7143fb8",
+            "p13_views.py": "5815afe473576ed08709310eeed03ed79cc280dbdcce73cab3b0f102f81de720"
+          }
+        }
+      },
+      {
+        "driver": "501966987970e7f7639f10fc5c9c2524a2c1eaeab8a19efcc84d0f47f82ad1f3",
+        "fit": "423002754f351935b5e2d1ebdc628c92360b62d4ceecd060d58ec10a191b2b93",
+        "hardware": false,
+        "methods": [
+          "gn",
+          "signed",
+          "consensus",
+          "bridge",
+          "anchor",
+          "plain",
+          "fixed",
+          "rnn"
+        ],
+        "nets": {
+          "anchor": "1f3636a00478afe35b6907d651031f17940233e970e2ca5fee73f34681955b47",
+          "bridge": "663d42b97ab9b1bfa73b0a5bf2e1de800bca5baeff977facd9ed8f9fa3abb06a",
+          "fixed": "b60d4d91b1538c5b61a95a84719630fb10d25c7da30559c00efacfb2299a849f",
+          "plain": "7b9016b3acf03876d0d4546896a2f8e9804bdd3fcb6b2f392280214b86c7c7ae",
+          "rnn": "35d6281efb5a98a4583fe9a41a668ab06b69bb32770a057ca28f40324ec3c663"
+        },
+        "real_time": false,
+        "roller": "ce9480dd546e6d4001a08c2c7b4b528630d259aa86718efe67b63a2801252089",
+        "seed": 5101,
+        "shard": 3,
+        "source": {
+          "cut": 200,
+          "hardware": false,
+          "root": 13121652,
+          "source": {
+            "p11_family.py": "17d1c5202007f9951cddf47eb11c3e7f2720abdd7ccaf57fee172c2b12ad3a39",
+            "p11_physics.py": "4829f41ecb2e49c9d92f6a383d339ab5e4195a93478f68095b60b88d1fc35e0a",
+            "p11_step.cpp": "d70b5a4c7c1bc8ca4537f7f61a1ed4b08627b10355207b4dcaff4c4ee1d70937",
+            "p12_core.cpp": "daadfad1fe67e725568a76f294276c1e430d0762404a51755052bce8cb000545",
+            "p13_contact.py": "e624bf2abbc3b198b856f06f6db3f698a3a28d800518354ae627d4c40e8e2331",
+            "p13_contact_menu.py": "7a8e5c4e974603f243f02824400170f386355c98d00928e2386537d62a662883",
+            "p13_contact_menu_lock.json": "edd9aeec6ef380ba1aaaa4529abc4f582dbf84e3bb850c7d6c40cd064076c7f0",
+            "p13_contact_precision.py": "7c7beaa4cfe1eae4b8c2043c24a57e0cdb312ed41f53d0669973751113fa0a4b",
+            "p13_core.cpp": "9d316aef4da24b032eb7232f2477f7c56cf3953821481b6aaa6bb860c63e840e",
+            "p13_data.py": "9094b48fb18ec87084a7813a281f1834717857df44171888d37782d7e86b3825",
+            "p13_menu_views.py": "e39c48a08e36767313a857c163782985de9a8d3c65f7809be44384cdae4d9207",
+            "p13_runtime.py": "9158e31e9268966ec6ac1718f89b941b8f0ccd24ee156b700f392b0be7143fb8",
+            "p13_views.py": "5815afe473576ed08709310eeed03ed79cc280dbdcce73cab3b0f102f81de720"
+          }
+        }
+      }
+    ],
+    "V": [
+      {
+        "code": {
+          "p11_family.py": "17d1c5202007f9951cddf47eb11c3e7f2720abdd7ccaf57fee172c2b12ad3a39",
+          "p11_physics.py": "4829f41ecb2e49c9d92f6a383d339ab5e4195a93478f68095b60b88d1fc35e0a",
+          "p11_step.cpp": "d70b5a4c7c1bc8ca4537f7f61a1ed4b08627b10355207b4dcaff4c4ee1d70937",
+          "p12_core.cpp": "daadfad1fe67e725568a76f294276c1e430d0762404a51755052bce8cb000545",
+          "p13_contact.py": "e624bf2abbc3b198b856f06f6db3f698a3a28d800518354ae627d4c40e8e2331",
+          "p13_core.cpp": "9d316aef4da24b032eb7232f2477f7c56cf3953821481b6aaa6bb860c63e840e",
+          "p13_data.py": "9094b48fb18ec87084a7813a281f1834717857df44171888d37782d7e86b3825",
+          "p13_net_io.py": "20a985a59562d973d1d2a589499a74e81d9b53302598a1205200c80496c17ed3",
+          "p13_neural_roll.py": "ce9480dd546e6d4001a08c2c7b4b528630d259aa86718efe67b63a2801252089",
+          "p13_runtime.py": "9158e31e9268966ec6ac1718f89b941b8f0ccd24ee156b700f392b0be7143fb8",
+          "p13_transfer.py": "dba4c0b0793cc78d9c0c3e4f19e14056022be27f69858ac941c28564161cb417",
+          "p13_views.py": "5815afe473576ed08709310eeed03ed79cc280dbdcce73cab3b0f102f81de720"
+        },
+        "cut": 200,
+        "hardware": false,
+        "methods": [
+          "gn",
+          "signed",
+          "consensus",
+          "projected",
+          "content",
+          "static",
+          "gru"
+        ],
+        "nets": {
+          "content": "0703319288d9d047c8a7b0d1e741b2c616e5a7825d093ad9999d0e4e281ceef5",
+          "gru": "f367bbf057383b4ba3503976eafd305e6a1733500011bd6f0f800151ae5caaa6",
+          "projected": "d00a02f013366870efa4871b9ff9d62925a5e03d96a390c2664f8cbfa6d63060",
+          "static": "e04423f0b219ee6fa0a07bcbd93d650a3f434abddf83660c9752da6061f41ccd"
+        },
+        "panel": "V",
+        "real_time": false,
+        "seed": 5101
+      }
+    ]
+  },
+  "sha": "b677c00cca9cd53853d435572d10571b183c09653e77af4ac0064eb930070f89"
+}
