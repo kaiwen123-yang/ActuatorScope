@@ -1,0 +1,273 @@
+{
+  "config": [
+    {
+      "root": 14121652,
+      "split": {
+        "code": {
+          "p13_core.cpp": "9d316aef4da24b032eb7232f2477f7c56cf3953821481b6aaa6bb860c63e840e",
+          "p12_core.cpp": "daadfad1fe67e725568a76f294276c1e430d0762404a51755052bce8cb000545",
+          "p11_step.cpp": "d70b5a4c7c1bc8ca4537f7f61a1ed4b08627b10355207b4dcaff4c4ee1d70937",
+          "p13_views.py": "5815afe473576ed08709310eeed03ed79cc280dbdcce73cab3b0f102f81de720",
+          "p13_runtime.py": "9158e31e9268966ec6ac1718f89b941b8f0ccd24ee156b700f392b0be7143fb8",
+          "p13_data.py": "9094b48fb18ec87084a7813a281f1834717857df44171888d37782d7e86b3825",
+          "p11_physics.py": "4829f41ecb2e49c9d92f6a383d339ab5e4195a93478f68095b60b88d1fc35e0a",
+          "p11_family.py": "17d1c5202007f9951cddf47eb11c3e7f2720abdd7ccaf57fee172c2b12ad3a39",
+          "p14_data.py": "e16046af03f652cf1891e79ba05414f932b745b95d235df3e3939eb85a6d8477",
+          "p14_inputs.cpp": "390cd96e4868e8da5ad402be2e5a50f2b4650ec4a38a0b9d3bc24323b3630bac",
+          "p13_menu_views.py": "e39c48a08e36767313a857c163782985de9a8d3c65f7809be44384cdae4d9207",
+          "p13_contact_menu.py": "7a8e5c4e974603f243f02824400170f386355c98d00928e2386537d62a662883",
+          "p13_contact_precision.py": "7c7beaa4cfe1eae4b8c2043c24a57e0cdb312ed41f53d0669973751113fa0a4b",
+          "p13_contact.py": "e624bf2abbc3b198b856f06f6db3f698a3a28d800518354ae627d4c40e8e2331"
+        },
+        "root": 14121652,
+        "parents": 128,
+        "cut": 200,
+        "split": "eval",
+        "hardware": false
+      },
+      "cuts": [
+        177,
+        200
+      ],
+      "methods": [
+        "gn",
+        "fork",
+        "plain",
+        "gru"
+      ],
+      "fields": [
+        "tier",
+        "action",
+        "proposed",
+        "gn",
+        "preview",
+        "backup",
+        "registered",
+        "debt_ns",
+        "ready_ns",
+        "head_ns",
+        "packet_time_ns",
+        "stamp_ns",
+        "started_ns"
+      ],
+      "models": {
+        "fork": "e527bee52c867a8bfa4e814a0ad525060618b7694b082b49cd862f95f2500b47",
+        "plain": "0b199356b7f55b147b1a52ca1b655d2e3147379eb88e3b0e0a21a4343c4a84d2",
+        "gru": "877d0e7b519df7f7e4d0e02a83b4b7d334e9c5597cf0446d1ad9a27e85ce8ba6"
+      },
+      "sha": {
+        "p14_window.py": "dfb515c98812fc74f334274a9ac9eb01ae08b40aa7fbbdbe474563bd2d45f6ac",
+        "p14_head.cpp": "71e2e862d526bbe1c49dc48d1568a205de4a36c93f47741b71b6de7b68ba4d43",
+        "p14_runner.py": "a1670330568b45d01def9b8cae25517f550e855f7afccd402d9b6f4d98a9a205",
+        "p14_native.py": "6abf8e1313f34a738de9249716fbd9759711c3effda4d9368aa2d9a8a3fa62ee",
+        "p13_safequeue.py": "14cb4d40df8f185b9dd42666b037ca4b2ffefb88dae3c775916c3a1199ed217c"
+      },
+      "shard": 0,
+      "seed": 5101,
+      "hardware": false,
+      "thread_limit": "3"
+    },
+    {
+      "root": 14121652,
+      "split": {
+        "code": {
+          "p13_core.cpp": "9d316aef4da24b032eb7232f2477f7c56cf3953821481b6aaa6bb860c63e840e",
+          "p12_core.cpp": "daadfad1fe67e725568a76f294276c1e430d0762404a51755052bce8cb000545",
+          "p11_step.cpp": "d70b5a4c7c1bc8ca4537f7f61a1ed4b08627b10355207b4dcaff4c4ee1d70937",
+          "p13_views.py": "5815afe473576ed08709310eeed03ed79cc280dbdcce73cab3b0f102f81de720",
+          "p13_runtime.py": "9158e31e9268966ec6ac1718f89b941b8f0ccd24ee156b700f392b0be7143fb8",
+          "p13_data.py": "9094b48fb18ec87084a7813a281f1834717857df44171888d37782d7e86b3825",
+          "p11_physics.py": "4829f41ecb2e49c9d92f6a383d339ab5e4195a93478f68095b60b88d1fc35e0a",
+          "p11_family.py": "17d1c5202007f9951cddf47eb11c3e7f2720abdd7ccaf57fee172c2b12ad3a39",
+          "p14_data.py": "e16046af03f652cf1891e79ba05414f932b745b95d235df3e3939eb85a6d8477",
+          "p14_inputs.cpp": "390cd96e4868e8da5ad402be2e5a50f2b4650ec4a38a0b9d3bc24323b3630bac",
+          "p13_menu_views.py": "e39c48a08e36767313a857c163782985de9a8d3c65f7809be44384cdae4d9207",
+          "p13_contact_menu.py": "7a8e5c4e974603f243f02824400170f386355c98d00928e2386537d62a662883",
+          "p13_contact_precision.py": "7c7beaa4cfe1eae4b8c2043c24a57e0cdb312ed41f53d0669973751113fa0a4b",
+          "p13_contact.py": "e624bf2abbc3b198b856f06f6db3f698a3a28d800518354ae627d4c40e8e2331"
+        },
+        "root": 14121652,
+        "parents": 128,
+        "cut": 200,
+        "split": "eval",
+        "hardware": false
+      },
+      "cuts": [
+        177,
+        200
+      ],
+      "methods": [
+        "gn",
+        "fork",
+        "plain",
+        "gru"
+      ],
+      "fields": [
+        "tier",
+        "action",
+        "proposed",
+        "gn",
+        "preview",
+        "backup",
+        "registered",
+        "debt_ns",
+        "ready_ns",
+        "head_ns",
+        "packet_time_ns",
+        "stamp_ns",
+        "started_ns"
+      ],
+      "models": {
+        "fork": "e527bee52c867a8bfa4e814a0ad525060618b7694b082b49cd862f95f2500b47",
+        "plain": "0b199356b7f55b147b1a52ca1b655d2e3147379eb88e3b0e0a21a4343c4a84d2",
+        "gru": "877d0e7b519df7f7e4d0e02a83b4b7d334e9c5597cf0446d1ad9a27e85ce8ba6"
+      },
+      "sha": {
+        "p14_window.py": "dfb515c98812fc74f334274a9ac9eb01ae08b40aa7fbbdbe474563bd2d45f6ac",
+        "p14_head.cpp": "71e2e862d526bbe1c49dc48d1568a205de4a36c93f47741b71b6de7b68ba4d43",
+        "p14_runner.py": "a1670330568b45d01def9b8cae25517f550e855f7afccd402d9b6f4d98a9a205",
+        "p14_native.py": "6abf8e1313f34a738de9249716fbd9759711c3effda4d9368aa2d9a8a3fa62ee",
+        "p13_safequeue.py": "14cb4d40df8f185b9dd42666b037ca4b2ffefb88dae3c775916c3a1199ed217c"
+      },
+      "shard": 1,
+      "seed": 5101,
+      "hardware": false,
+      "thread_limit": "3"
+    },
+    {
+      "root": 14121652,
+      "split": {
+        "code": {
+          "p13_core.cpp": "9d316aef4da24b032eb7232f2477f7c56cf3953821481b6aaa6bb860c63e840e",
+          "p12_core.cpp": "daadfad1fe67e725568a76f294276c1e430d0762404a51755052bce8cb000545",
+          "p11_step.cpp": "d70b5a4c7c1bc8ca4537f7f61a1ed4b08627b10355207b4dcaff4c4ee1d70937",
+          "p13_views.py": "5815afe473576ed08709310eeed03ed79cc280dbdcce73cab3b0f102f81de720",
+          "p13_runtime.py": "9158e31e9268966ec6ac1718f89b941b8f0ccd24ee156b700f392b0be7143fb8",
+          "p13_data.py": "9094b48fb18ec87084a7813a281f1834717857df44171888d37782d7e86b3825",
+          "p11_physics.py": "4829f41ecb2e49c9d92f6a383d339ab5e4195a93478f68095b60b88d1fc35e0a",
+          "p11_family.py": "17d1c5202007f9951cddf47eb11c3e7f2720abdd7ccaf57fee172c2b12ad3a39",
+          "p14_data.py": "e16046af03f652cf1891e79ba05414f932b745b95d235df3e3939eb85a6d8477",
+          "p14_inputs.cpp": "390cd96e4868e8da5ad402be2e5a50f2b4650ec4a38a0b9d3bc24323b3630bac",
+          "p13_menu_views.py": "e39c48a08e36767313a857c163782985de9a8d3c65f7809be44384cdae4d9207",
+          "p13_contact_menu.py": "7a8e5c4e974603f243f02824400170f386355c98d00928e2386537d62a662883",
+          "p13_contact_precision.py": "7c7beaa4cfe1eae4b8c2043c24a57e0cdb312ed41f53d0669973751113fa0a4b",
+          "p13_contact.py": "e624bf2abbc3b198b856f06f6db3f698a3a28d800518354ae627d4c40e8e2331"
+        },
+        "root": 14121652,
+        "parents": 128,
+        "cut": 200,
+        "split": "eval",
+        "hardware": false
+      },
+      "cuts": [
+        177,
+        200
+      ],
+      "methods": [
+        "gn",
+        "fork",
+        "plain",
+        "gru"
+      ],
+      "fields": [
+        "tier",
+        "action",
+        "proposed",
+        "gn",
+        "preview",
+        "backup",
+        "registered",
+        "debt_ns",
+        "ready_ns",
+        "head_ns",
+        "packet_time_ns",
+        "stamp_ns",
+        "started_ns"
+      ],
+      "models": {
+        "fork": "e527bee52c867a8bfa4e814a0ad525060618b7694b082b49cd862f95f2500b47",
+        "plain": "0b199356b7f55b147b1a52ca1b655d2e3147379eb88e3b0e0a21a4343c4a84d2",
+        "gru": "877d0e7b519df7f7e4d0e02a83b4b7d334e9c5597cf0446d1ad9a27e85ce8ba6"
+      },
+      "sha": {
+        "p14_window.py": "dfb515c98812fc74f334274a9ac9eb01ae08b40aa7fbbdbe474563bd2d45f6ac",
+        "p14_head.cpp": "71e2e862d526bbe1c49dc48d1568a205de4a36c93f47741b71b6de7b68ba4d43",
+        "p14_runner.py": "a1670330568b45d01def9b8cae25517f550e855f7afccd402d9b6f4d98a9a205",
+        "p14_native.py": "6abf8e1313f34a738de9249716fbd9759711c3effda4d9368aa2d9a8a3fa62ee",
+        "p13_safequeue.py": "14cb4d40df8f185b9dd42666b037ca4b2ffefb88dae3c775916c3a1199ed217c"
+      },
+      "shard": 2,
+      "seed": 5101,
+      "hardware": false,
+      "thread_limit": "3"
+    },
+    {
+      "root": 14121652,
+      "split": {
+        "code": {
+          "p13_core.cpp": "9d316aef4da24b032eb7232f2477f7c56cf3953821481b6aaa6bb860c63e840e",
+          "p12_core.cpp": "daadfad1fe67e725568a76f294276c1e430d0762404a51755052bce8cb000545",
+          "p11_step.cpp": "d70b5a4c7c1bc8ca4537f7f61a1ed4b08627b10355207b4dcaff4c4ee1d70937",
+          "p13_views.py": "5815afe473576ed08709310eeed03ed79cc280dbdcce73cab3b0f102f81de720",
+          "p13_runtime.py": "9158e31e9268966ec6ac1718f89b941b8f0ccd24ee156b700f392b0be7143fb8",
+          "p13_data.py": "9094b48fb18ec87084a7813a281f1834717857df44171888d37782d7e86b3825",
+          "p11_physics.py": "4829f41ecb2e49c9d92f6a383d339ab5e4195a93478f68095b60b88d1fc35e0a",
+          "p11_family.py": "17d1c5202007f9951cddf47eb11c3e7f2720abdd7ccaf57fee172c2b12ad3a39",
+          "p14_data.py": "e16046af03f652cf1891e79ba05414f932b745b95d235df3e3939eb85a6d8477",
+          "p14_inputs.cpp": "390cd96e4868e8da5ad402be2e5a50f2b4650ec4a38a0b9d3bc24323b3630bac",
+          "p13_menu_views.py": "e39c48a08e36767313a857c163782985de9a8d3c65f7809be44384cdae4d9207",
+          "p13_contact_menu.py": "7a8e5c4e974603f243f02824400170f386355c98d00928e2386537d62a662883",
+          "p13_contact_precision.py": "7c7beaa4cfe1eae4b8c2043c24a57e0cdb312ed41f53d0669973751113fa0a4b",
+          "p13_contact.py": "e624bf2abbc3b198b856f06f6db3f698a3a28d800518354ae627d4c40e8e2331"
+        },
+        "root": 14121652,
+        "parents": 128,
+        "cut": 200,
+        "split": "eval",
+        "hardware": false
+      },
+      "cuts": [
+        177,
+        200
+      ],
+      "methods": [
+        "gn",
+        "fork",
+        "plain",
+        "gru"
+      ],
+      "fields": [
+        "tier",
+        "action",
+        "proposed",
+        "gn",
+        "preview",
+        "backup",
+        "registered",
+        "debt_ns",
+        "ready_ns",
+        "head_ns",
+        "packet_time_ns",
+        "stamp_ns",
+        "started_ns"
+      ],
+      "models": {
+        "fork": "e527bee52c867a8bfa4e814a0ad525060618b7694b082b49cd862f95f2500b47",
+        "plain": "0b199356b7f55b147b1a52ca1b655d2e3147379eb88e3b0e0a21a4343c4a84d2",
+        "gru": "877d0e7b519df7f7e4d0e02a83b4b7d334e9c5597cf0446d1ad9a27e85ce8ba6"
+      },
+      "sha": {
+        "p14_window.py": "dfb515c98812fc74f334274a9ac9eb01ae08b40aa7fbbdbe474563bd2d45f6ac",
+        "p14_head.cpp": "71e2e862d526bbe1c49dc48d1568a205de4a36c93f47741b71b6de7b68ba4d43",
+        "p14_runner.py": "a1670330568b45d01def9b8cae25517f550e855f7afccd402d9b6f4d98a9a205",
+        "p14_native.py": "6abf8e1313f34a738de9249716fbd9759711c3effda4d9368aa2d9a8a3fa62ee",
+        "p13_safequeue.py": "14cb4d40df8f185b9dd42666b037ca4b2ffefb88dae3c775916c3a1199ed217c"
+      },
+      "shard": 3,
+      "seed": 5101,
+      "hardware": false,
+      "thread_limit": "3"
+    }
+  ],
+  "sha": "4c90b4444936699e0a60c29748cef617da29d365db4d051ef007986edefd4a09"
+}

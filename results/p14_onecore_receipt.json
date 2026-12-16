@@ -1,0 +1,141 @@
+{
+  "config": [
+    {
+      "root": 14121652,
+      "shard": 0,
+      "cut": 200,
+      "seed": 5101,
+      "driver": "bb720e134b469c33caef2d9c287fc8c705a5e30731b5cc40b759af3ab1739161",
+      "controller": "a1670330568b45d01def9b8cae25517f550e855f7afccd402d9b6f4d98a9a205",
+      "methods": [
+        "gn",
+        "fork",
+        "plain",
+        "gru"
+      ],
+      "vector": {
+        "driver": "a9e6f4d5a3c985043a5a7e25c79c830512a3d8d502c2ab59eb90aecee42103dd",
+        "integrator": "af4e0ff4ab24cbc2fb201022bebf6380da7cf438bdde62e1be5ae7d195dcd99d",
+        "flags": [
+          "-O3",
+          "-std=c++17",
+          "-ffp-contract=off",
+          "-fPIC",
+          "-shared",
+          "-mavx512f",
+          "-fno-math-errno"
+        ]
+      },
+      "workers": 1,
+      "models": {
+        "fork": "e527bee52c867a8bfa4e814a0ad525060618b7694b082b49cd862f95f2500b47",
+        "plain": "0b199356b7f55b147b1a52ca1b655d2e3147379eb88e3b0e0a21a4343c4a84d2",
+        "gru": "877d0e7b519df7f7e4d0e02a83b4b7d334e9c5597cf0446d1ad9a27e85ce8ba6"
+      },
+      "hardware": false
+    },
+    {
+      "root": 14121652,
+      "shard": 1,
+      "cut": 200,
+      "seed": 5101,
+      "driver": "bb720e134b469c33caef2d9c287fc8c705a5e30731b5cc40b759af3ab1739161",
+      "controller": "a1670330568b45d01def9b8cae25517f550e855f7afccd402d9b6f4d98a9a205",
+      "methods": [
+        "gn",
+        "fork",
+        "plain",
+        "gru"
+      ],
+      "vector": {
+        "driver": "a9e6f4d5a3c985043a5a7e25c79c830512a3d8d502c2ab59eb90aecee42103dd",
+        "integrator": "af4e0ff4ab24cbc2fb201022bebf6380da7cf438bdde62e1be5ae7d195dcd99d",
+        "flags": [
+          "-O3",
+          "-std=c++17",
+          "-ffp-contract=off",
+          "-fPIC",
+          "-shared",
+          "-mavx512f",
+          "-fno-math-errno"
+        ]
+      },
+      "workers": 1,
+      "models": {
+        "fork": "e527bee52c867a8bfa4e814a0ad525060618b7694b082b49cd862f95f2500b47",
+        "plain": "0b199356b7f55b147b1a52ca1b655d2e3147379eb88e3b0e0a21a4343c4a84d2",
+        "gru": "877d0e7b519df7f7e4d0e02a83b4b7d334e9c5597cf0446d1ad9a27e85ce8ba6"
+      },
+      "hardware": false
+    },
+    {
+      "root": 14121652,
+      "shard": 2,
+      "cut": 200,
+      "seed": 5101,
+      "driver": "bb720e134b469c33caef2d9c287fc8c705a5e30731b5cc40b759af3ab1739161",
+      "controller": "a1670330568b45d01def9b8cae25517f550e855f7afccd402d9b6f4d98a9a205",
+      "methods": [
+        "gn",
+        "fork",
+        "plain",
+        "gru"
+      ],
+      "vector": {
+        "driver": "a9e6f4d5a3c985043a5a7e25c79c830512a3d8d502c2ab59eb90aecee42103dd",
+        "integrator": "af4e0ff4ab24cbc2fb201022bebf6380da7cf438bdde62e1be5ae7d195dcd99d",
+        "flags": [
+          "-O3",
+          "-std=c++17",
+          "-ffp-contract=off",
+          "-fPIC",
+          "-shared",
+          "-mavx512f",
+          "-fno-math-errno"
+        ]
+      },
+      "workers": 1,
+      "models": {
+        "fork": "e527bee52c867a8bfa4e814a0ad525060618b7694b082b49cd862f95f2500b47",
+        "plain": "0b199356b7f55b147b1a52ca1b655d2e3147379eb88e3b0e0a21a4343c4a84d2",
+        "gru": "877d0e7b519df7f7e4d0e02a83b4b7d334e9c5597cf0446d1ad9a27e85ce8ba6"
+      },
+      "hardware": false
+    },
+    {
+      "root": 14121652,
+      "shard": 3,
+      "cut": 200,
+      "seed": 5101,
+      "driver": "bb720e134b469c33caef2d9c287fc8c705a5e30731b5cc40b759af3ab1739161",
+      "controller": "a1670330568b45d01def9b8cae25517f550e855f7afccd402d9b6f4d98a9a205",
+      "methods": [
+        "gn",
+        "fork",
+        "plain",
+        "gru"
+      ],
+      "vector": {
+        "driver": "a9e6f4d5a3c985043a5a7e25c79c830512a3d8d502c2ab59eb90aecee42103dd",
+        "integrator": "af4e0ff4ab24cbc2fb201022bebf6380da7cf438bdde62e1be5ae7d195dcd99d",
+        "flags": [
+          "-O3",
+          "-std=c++17",
+          "-ffp-contract=off",
+          "-fPIC",
+          "-shared",
+          "-mavx512f",
+          "-fno-math-errno"
+        ]
+      },
+      "workers": 1,
+      "models": {
+        "fork": "e527bee52c867a8bfa4e814a0ad525060618b7694b082b49cd862f95f2500b47",
+        "plain": "0b199356b7f55b147b1a52ca1b655d2e3147379eb88e3b0e0a21a4343c4a84d2",
+        "gru": "877d0e7b519df7f7e4d0e02a83b4b7d334e9c5597cf0446d1ad9a27e85ce8ba6"
+      },
+      "hardware": false
+    }
+  ],
+  "sha": "ea3db487efb66535b9abf202c0cef3e213fa2b0dd5f2cddb812f70156968d6bc"
+}
