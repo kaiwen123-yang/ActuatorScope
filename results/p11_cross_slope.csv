@@ -1,0 +1,4 @@
+limit_Nm,left_mrad_per_Nm,right_mrad_per_Nm,AD_mrad_per_Nm,kink
+2.8,0.001761313895,0.001761321036,0.001761317466,False
+3.5,0.002203792896,0,0.001101897821,True
+4.2,0,0,0,False
