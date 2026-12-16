@@ -1,0 +1,4 @@
+source,table,rows,byte_equal,changed_cells,max_svd_ratio_delta,max_other_numeric_delta,computed_sha256
+PiPER-L_and_aux,audit,5,0,5,1.057136823e-19,0,8abc907ea7b8db45c8a82aa127fb0fb9e8c3dfcec47872957db9b832d071e3eb
+PiPER-L_and_aux,overlap,12,1,0,0,0,d123c6cf17652497d382ce0867374a42af4dc6dbd3c0b73875b4d0ad6f64b397
+PiPER-L_and_aux,scores,42,1,0,0,0,01bab5d3631e3b5f656b69198e4600de8fb63027253bb82527ebd52c32a13e55

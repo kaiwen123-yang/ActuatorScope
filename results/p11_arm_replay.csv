@@ -1,0 +1,2 @@
+scope,axes,decisions,all_six_visible,stream_packets,verified_duplicates,video_frames,video_visible,triggers,max_sync_us,injected_error_cases,rejected,HW_position_verified,HW_gain_verified
+synthetic,6,1000,999,1260,60,64,59,24,796.3791352,8,8,NA,NA

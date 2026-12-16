@@ -1,0 +1,3 @@
+scope,channel,frames,duration_s,arrival_Hz,p50_gap_ms,p95_gap_ms,p99_gap_ms,p100_gap_ms,p99_adapter_to_host_us,overrun_max,losses,source_repeats,fault_frames,cutoff_s,drift_ppm,sync_n,worst_sync_us,invalid_rejected_total
+synthetic,position_29,10000,9.999043759,999.9956237,1.000786332,1.136658749,1.170926845,1.198795882,300.0170277,1,NA,NA,1,10,73.07186505,40,18.64107545,8
+synthetic,position_2a,1000,9.989925575,100.000745,9.996692581,10.13594342,10.17189357,10.19587787,298.9894851,1,NA,NA,NA,10,73.07186505,40,18.64107545,8

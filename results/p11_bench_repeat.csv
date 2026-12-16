@@ -1,0 +1,7 @@
+scope,days,blocks,trials,aborted_trials,reset_matched,reset_rejected,reset_q_failed,reset_v_failed,reset_T_failed,invalid_pre,incomplete_after_match,usable_blocks,dev_days,eval_days,paired_days,eval_blocks,eval_AA_pairs,paired_samples_per_trace,fixed_plan,median_AA_mrad,median_AB_mrad,ratio,mdd_mrad,power_at_mdd,fixed_rms_mrad,selected_rms_mrad,fixed_minus_selected_mrad,lower95_mrad,upper95_mrad,ratio_threshold,improvement_threshold,hardware_B
+synthetic_resolved,4,32,384,6,26,6,6,0,0,0,5,21,2,2,2,12,12,200,1,0.1351369168,2.796467635,0.04832414834,0.01540000143,1,2.358976704,0.7611141127,1.597862591,1.470841715,1.724883467,1,1,NA
+synthetic_weak,4,32,384,6,26,6,6,0,0,0,5,21,2,2,2,12,12,200,1,0.1328465954,0.0726676158,1.828140278,0.003590024062,1,2.358976704,2.355420885,0.003555818337,-0.008321913255,0.01543354993,0,0,NA
+synthetic_resolved,64,1024,12288,55,885,139,139,0,0,0,49,836,32,32,32,422,422,200,1,0.1160818177,2.813701965,0.04125590384,0.01243476576,0.8126,2.954447758,0.8038065134,2.150641244,2.115088646,2.188983691,1,1,NA
+synthetic_weak,64,1024,12288,55,885,139,139,0,0,0,49,836,32,32,32,422,422,200,0,0.1152171351,0.08238625034,1.398499564,0.01740179283,0.8159,2.954033102,2.955209086,-0.001175984147,-0.007370522522,0.0046642312,0,0,NA
+synthetic_reset_failure,4,32,384,6,0,32,32,32,32,0,0,0,2,2,0,0,0,200,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+synthetic_null,4,32,384,6,26,6,6,0,0,0,5,21,2,2,2,12,12,200,0,0,0,NA,0,NA,61.21997749,61.21997749,0,0,0,NA,NA,NA
