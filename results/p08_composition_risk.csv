@@ -1,0 +1,4 @@
+source,model,parents,threshold,covered,missed,radius_mrad,error_mrad
+x_low,old_weighted,64,10.57662914,56,22,8.507425402,2.074468524
+x_high,old_weighted,64,10.57662914,61,4,9.793980636,1.432212929
+x_out,old_weighted,64,10.57662914,63,1,11.70529699,1.39848833
