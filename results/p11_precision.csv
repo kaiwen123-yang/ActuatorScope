@@ -1,0 +1,5 @@
+init,parents,histories,world_plans,max_delta_mrad,above_001,above_1,changes_G0,G0_tracking_mrad
+rebuilt,128,1024,28672,0,0,0,0,30.05281869
+state_float32,128,1024,28672,9.172586273,390,33,0,30.05281869
+params_float32,128,1024,28672,5.388968864,73,13,0,30.05281869
+both_float32,128,1024,28672,8.963860949,393,36,0,30.05281869
