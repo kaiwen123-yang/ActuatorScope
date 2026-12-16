@@ -35,7 +35,18 @@
 
 ## 当前状态
 
-**2026-12-16 · [AS-P07 独立确认协议](experiments/phase1/p07_protocol.md)**　正开展新指令和两类留出外环的独立仿真。训练仅用比例反馈，重点比较同样标定和两步预算下相对扩展灰箱的选后跟踪损失。
+**2026-12-16 · AS-P07 独立仿真已收尾。** [主结论和对照表](experiments/phase1/p07_results.md) · [事前判据](experiments/phase1/p07_protocol.md) · [台架对照与离线入口](experiments/phase1/p07_gray.md) · [研究计划](docs/09_研究主线与执行计划.md) · [当日日志](logs/daily/2026-12-16.md)
+
+**保留两步扩展灰箱作为下一阶段台架基线，停止本轮扩网。** 全新 64 个父试验、双换向目标、两种训练未见控制器。标称留出摩擦机理下，共享 240 ms 标定后，Transformer 选后跟踪 59.814248 mrad，灰箱 59.818666 mrad。按父配对差 −0.004418 mrad，95% 区间 [−0.012062, +0.000779]，未通过稳定胜出条件。对应选错增益的额外损失下降 17.65%，实际跟踪均值仅下降约 0.0074%。同机理摩擦倍率 MAE 也未胜过灰箱。
+
+- [新工况与时序](experiments/phase1/p07_axis.md) · [软正交和闭环代价差](experiments/phase1/p07_method.md) · [价值探测](experiments/phase1/p07_active.md) · [力矩输出单轴适配](experiments/phase1/p07_torque.md) · [评分前冻结与复算](experiments/phase1/p07_freeze.md)
+- [按父查看错选](experiments/phase1/p07_influence.md) · [四种探测事后回放](experiments/phase1/p07_menu.md) · [单路耗时和超时](experiments/phase1/p07_latency.md) · [MATLAB 核验](experiments/phase1/p07_verify.md) · [34 组判决](results/p07_verdict.csv)
+
+仅用公开数据可运行 `python -B tools/p07_verdict.py`，MATLAB 运行 `addpath('matlab'); verify_p07()`。没有实测或整机实时性结论，P07 已开封的父试验只能用于诊断。
+
+![新外环下的控制与摩擦结果](results/p07_results.png)
+
+### 上一轮 AS-P06
 
 **2026-12-16 · AS-P06 已完成单轴仿真。** [研究决策与下一批验收](docs/09_研究主线与执行计划.md) · [事前判据](experiments/phase1/orth_protocol.md) · [主结果](experiments/phase1/orth_results.md) · [五增益闭环](experiments/phase1/feedback_results.md) · [日记与提交编号](logs/daily/2026-12-16.md)
 
@@ -47,7 +58,7 @@
 
 ![单轴模拟的四个独立指标](results/orth_results.png)
 
-### 上一轮 AS-P05
+### 更早的 AS-P05
 
 **2026-12-16 · [物理失配与自适应辨识的确认结果](experiments/phase1/mm_results.md)**　新取 96 训练父、48 确认父。对训练未见的两种摩擦工况，标称九方案角度 RMSE 为普通两步灰箱 4.018、扩展两步灰箱 2.916、完整模型 2.508、同求解头的官方编码器 2.473 mrad。相对扩展两步灰箱的 14.0% 降幅主要来自传动与滤波同时失配。相同求解头的比较尚未证明专用 Transformer 更好。[六步复查](experiments/phase1/mm_six.md)中，扩展灰箱的选择损失更低。
 
