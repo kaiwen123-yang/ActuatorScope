@@ -1,0 +1,48 @@
+{
+  "seed": 14121631,
+  "parents": 512,
+  "code": "fb8afc51127928ea0db958066e0351f3e55a4c57ace97962218510d8740492cb",
+  "scorer": "71ff848a28368341b7ebd9d252b097ecea2b6b69ccd072e9cf72a7774c042da2",
+  "dev": "13de6e32e23709ccc3fc9f1d1ace530ab68d9d3d589e256eb97e9c60b48a8b69",
+  "output": {
+    "matches": "db1fb995cee7a0ab63acf3de0fe2d4a7b0ee628d63730b6cf94c61a6ee2aeb71",
+    "projected": "a22e243cfc2394d9d044a94284e5fff663405085837c049b5446372c09e8a444",
+    "estimators": "ad7d4c3cf336f047961014ecbb91baed266edf162eb32dc8e7a8f28d9b9f60df",
+    "timing": "2aaf6cadd33c450dc3e731baf3222164b979a3bfc7acd63a40631038a1043541",
+    "pairs": "a062a21de3ffa2775dc1298b664d5663f21571b620bd26fe7bcde6b28dfdbae1"
+  },
+  "repeat_seed": 14121632,
+  "repeat_n": 2048,
+  "methods": [
+    "legacy",
+    "arrival",
+    "thin0",
+    "thin1",
+    "thin2",
+    "timestamp",
+    "grid1",
+    "grid2",
+    "grid3",
+    "fifo1",
+    "fifo2",
+    "fifo3"
+  ],
+  "windows": [
+    "original",
+    "projected",
+    "visible_history",
+    "bounded_history",
+    "bounded_seven"
+  ],
+  "bootstrap_seed": 111217,
+  "bootstrap_n": 10000,
+  "AA95_mrad": {
+    "free_native_1": 1.2516682012350344,
+    "free_native_2": 1.3822772828513252,
+    "free_native_3": 1.2428267959987502,
+    "free_native_4": 1.2225086780125063
+  },
+  "hardware": false,
+  "simultaneous_intervals": false,
+  "projection_is_original": false
+}
