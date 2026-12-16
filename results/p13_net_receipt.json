@@ -1,0 +1,480 @@
+{
+  "seeds": [
+    5101,
+    5102,
+    5103
+  ],
+  "train_parents": 512,
+  "validation_parents": 128,
+  "fresh_parents": 512,
+  "models": {
+    "projected_5101": {
+      "config": {
+        "signature": "e5afd102059adfaf461e53743452df3de5b32d4441b4bad5e44337dcec0c0903",
+        "kind": "projected",
+        "seed": 5101,
+        "sample": "ac4984318158c7cb70ae99c6bfed3c12f4454e8037546f1bfc74c58bb7fadc28",
+        "steps": 1280,
+        "batch": 32,
+        "hardware": false
+      },
+      "parameters": 10162,
+      "hashes": {
+        "last.pt": "d00a02f013366870efa4871b9ff9d62925a5e03d96a390c2664f8cbfa6d63060",
+        "valid.npz": "fd0cdd1c7639091ad23d0166bdcb687a0a147ad15f70b4a3dc69f08c0cf7f209",
+        "curve.json": "307822bd28c4d77aa3018295f963f4a17f5f78c89a52beaf266bd783e6c778c2"
+      }
+    },
+    "projected_5102": {
+      "config": {
+        "signature": "e5afd102059adfaf461e53743452df3de5b32d4441b4bad5e44337dcec0c0903",
+        "kind": "projected",
+        "seed": 5102,
+        "sample": "1b1dd317234ef15cfe3ebb7b9ab5fb15314793ec69a8009dde8ee52b7add1d18",
+        "steps": 1280,
+        "batch": 32,
+        "hardware": false
+      },
+      "parameters": 10162,
+      "hashes": {
+        "last.pt": "5b97086614264cd697c79653c6d09d58bb38922e920d85f878696ed92470da7b",
+        "valid.npz": "29836cec334c9f4a6e48cf1f959535c82a2d1fa473c009a61ac44d507dfc6c71",
+        "curve.json": "48564efd5d0b225263371409852216caf98d630d05fe5764b8eb4013c2b1c3c4"
+      }
+    },
+    "projected_5103": {
+      "config": {
+        "signature": "e5afd102059adfaf461e53743452df3de5b32d4441b4bad5e44337dcec0c0903",
+        "kind": "projected",
+        "seed": 5103,
+        "sample": "bf37afde1e88f1623e03f8af904ba25767cd0668f5774e3fcc70e9a8736a23e5",
+        "steps": 1280,
+        "batch": 32,
+        "hardware": false
+      },
+      "parameters": 10162,
+      "hashes": {
+        "last.pt": "5b5b9fff7ea51f5860fe75d0ea87b6ea38063f42cbf2d455550b676a08d1323c",
+        "valid.npz": "e88538a0c6daface7c61fbc13297c38f367d7dce0ef832bcf0627bd2575c7304",
+        "curve.json": "9b1c7da94347d3646275cd3d79301b895fef99cea04d4198303499c58dc31ecb"
+      }
+    },
+    "content_5101": {
+      "config": {
+        "signature": "e5afd102059adfaf461e53743452df3de5b32d4441b4bad5e44337dcec0c0903",
+        "kind": "content",
+        "seed": 5101,
+        "sample": "ac4984318158c7cb70ae99c6bfed3c12f4454e8037546f1bfc74c58bb7fadc28",
+        "steps": 1280,
+        "batch": 32,
+        "hardware": false
+      },
+      "parameters": 10162,
+      "hashes": {
+        "last.pt": "0703319288d9d047c8a7b0d1e741b2c616e5a7825d093ad9999d0e4e281ceef5",
+        "valid.npz": "69066807c6c0fbcce372f35334142c51e866992b9019c7955e7c93dba7a245d4",
+        "curve.json": "7235e9d840334387ab3d5344f9ec568974a3056df01ee1acd21439212bdec874"
+      }
+    },
+    "content_5102": {
+      "config": {
+        "signature": "e5afd102059adfaf461e53743452df3de5b32d4441b4bad5e44337dcec0c0903",
+        "kind": "content",
+        "seed": 5102,
+        "sample": "1b1dd317234ef15cfe3ebb7b9ab5fb15314793ec69a8009dde8ee52b7add1d18",
+        "steps": 1280,
+        "batch": 32,
+        "hardware": false
+      },
+      "parameters": 10162,
+      "hashes": {
+        "last.pt": "3d754473af753af4db4fc6cd3e831992a9dafd22e2ae1246aec1ce21d54e1f8d",
+        "valid.npz": "1f2c971db0143df29006d00e576e8f73bd42c6177215c1dbf4cd7be2bc051b52",
+        "curve.json": "9c228c82f383cd3dcbb4aef1bc271dca28d975dd311b19d1b9612856c5f66a68"
+      }
+    },
+    "content_5103": {
+      "config": {
+        "signature": "e5afd102059adfaf461e53743452df3de5b32d4441b4bad5e44337dcec0c0903",
+        "kind": "content",
+        "seed": 5103,
+        "sample": "bf37afde1e88f1623e03f8af904ba25767cd0668f5774e3fcc70e9a8736a23e5",
+        "steps": 1280,
+        "batch": 32,
+        "hardware": false
+      },
+      "parameters": 10162,
+      "hashes": {
+        "last.pt": "79318c7d3e594d4c53f7e7bb217732ef3414890fc4ffac74e640283527f5257e",
+        "valid.npz": "f0ba79589f5a6cf8dda78b2e40bddc6311e55e876f75297574198a32e9d07c90",
+        "curve.json": "467c3cf7061b479b9745803b553990a9dabcfae4ea7ce1543b04bf53e11815c3"
+      }
+    },
+    "rotate_5101": {
+      "config": {
+        "signature": "e5afd102059adfaf461e53743452df3de5b32d4441b4bad5e44337dcec0c0903",
+        "kind": "rotate",
+        "seed": 5101,
+        "sample": "ac4984318158c7cb70ae99c6bfed3c12f4454e8037546f1bfc74c58bb7fadc28",
+        "steps": 1280,
+        "batch": 32,
+        "hardware": false
+      },
+      "parameters": 10162,
+      "hashes": {
+        "last.pt": "f7461ac1fb3281c34edcbf23447ac59734cbf20695d8a9e94f044f3527f0e5c2",
+        "valid.npz": "7292fc2fc79b5f79449e292f38f5ce61bac14e36dfea7c8b86a611e3ccaf2738",
+        "curve.json": "d149d66d0cf39d3284b0d2199deb033a37ac37d818c21579c1c79a3bf965e4d3"
+      }
+    },
+    "rotate_5102": {
+      "config": {
+        "signature": "e5afd102059adfaf461e53743452df3de5b32d4441b4bad5e44337dcec0c0903",
+        "kind": "rotate",
+        "seed": 5102,
+        "sample": "1b1dd317234ef15cfe3ebb7b9ab5fb15314793ec69a8009dde8ee52b7add1d18",
+        "steps": 1280,
+        "batch": 32,
+        "hardware": false
+      },
+      "parameters": 10162,
+      "hashes": {
+        "last.pt": "b8feecae9a9c7d5f0c9babc6d5ac7b023bb463bca96bc8a54472b0f94044f457",
+        "valid.npz": "c069896cf9747f7c42d6ef8b90cc3de966448719e00c993ae63988b513bf0793",
+        "curve.json": "313883e36a56b22d9c7823357fb909902ab922837c57e88db2a9776879f4ffec"
+      }
+    },
+    "rotate_5103": {
+      "config": {
+        "signature": "e5afd102059adfaf461e53743452df3de5b32d4441b4bad5e44337dcec0c0903",
+        "kind": "rotate",
+        "seed": 5103,
+        "sample": "bf37afde1e88f1623e03f8af904ba25767cd0668f5774e3fcc70e9a8736a23e5",
+        "steps": 1280,
+        "batch": 32,
+        "hardware": false
+      },
+      "parameters": 10162,
+      "hashes": {
+        "last.pt": "75c93d40375b3f6ad6a70c45e9618c6e7619b855f6fb03420068c8a80cc01590",
+        "valid.npz": "c24a3ce2bd0fc03395435fbcf7aad7833c7dd778ce6f3903b9f05b81f6c142fa",
+        "curve.json": "59a8c33a44cdab3f4dd716f2f54d9e6dd1f606677f83f138b94b81bff6b5323a"
+      }
+    },
+    "uniform_5101": {
+      "config": {
+        "signature": "e5afd102059adfaf461e53743452df3de5b32d4441b4bad5e44337dcec0c0903",
+        "kind": "uniform",
+        "seed": 5101,
+        "sample": "ac4984318158c7cb70ae99c6bfed3c12f4454e8037546f1bfc74c58bb7fadc28",
+        "steps": 1280,
+        "batch": 32,
+        "hardware": false
+      },
+      "parameters": 10162,
+      "hashes": {
+        "last.pt": "053b8d6c15bddc7f798e1467c978119f141d35759864b8075e8443fbfcf7b9cb",
+        "valid.npz": "9a474406e3653cd08e3a39911fda535112f193326bc66e6aff628b8e80036b64",
+        "curve.json": "dc25416e9a71c105ad4b97c2fc49ab02e8502e78980e91709631806e25ce4aef"
+      }
+    },
+    "uniform_5102": {
+      "config": {
+        "signature": "e5afd102059adfaf461e53743452df3de5b32d4441b4bad5e44337dcec0c0903",
+        "kind": "uniform",
+        "seed": 5102,
+        "sample": "1b1dd317234ef15cfe3ebb7b9ab5fb15314793ec69a8009dde8ee52b7add1d18",
+        "steps": 1280,
+        "batch": 32,
+        "hardware": false
+      },
+      "parameters": 10162,
+      "hashes": {
+        "last.pt": "ed877f4272c53bd764d46337cdbf46c97e3175cbfa37fa0dc3b247443aea9f04",
+        "valid.npz": "c71e996ca5bf11cb27e3e45b6ea7e9f681a18f9079c2e82cd50bb5d69954f840",
+        "curve.json": "70c6213a66f14a19148ee6ab057341607b92aaf172d317604e3a844cf33df5e4"
+      }
+    },
+    "uniform_5103": {
+      "config": {
+        "signature": "e5afd102059adfaf461e53743452df3de5b32d4441b4bad5e44337dcec0c0903",
+        "kind": "uniform",
+        "seed": 5103,
+        "sample": "bf37afde1e88f1623e03f8af904ba25767cd0668f5774e3fcc70e9a8736a23e5",
+        "steps": 1280,
+        "batch": 32,
+        "hardware": false
+      },
+      "parameters": 10162,
+      "hashes": {
+        "last.pt": "5c587bd7ca62b9f9de6a5a5c14457b4000be451658e2035965806e75e062494b",
+        "valid.npz": "405958ae268862167ff6b7cc7ab2664ef0cdf8b4e659b36beda44a5a0dfb7d03",
+        "curve.json": "17705c7c9a674a718bbd7fc87f18038aa6fd0b40632e402ee91b4257933a6b9b"
+      }
+    },
+    "gru_5101": {
+      "config": {
+        "signature": "e5afd102059adfaf461e53743452df3de5b32d4441b4bad5e44337dcec0c0903",
+        "kind": "gru",
+        "seed": 5101,
+        "sample": "ac4984318158c7cb70ae99c6bfed3c12f4454e8037546f1bfc74c58bb7fadc28",
+        "steps": 1280,
+        "batch": 32,
+        "hardware": false
+      },
+      "parameters": 7954,
+      "hashes": {
+        "last.pt": "f367bbf057383b4ba3503976eafd305e6a1733500011bd6f0f800151ae5caaa6",
+        "valid.npz": "c34c07f8557e4384fc2c8eac38a96c74891198f105e08d27198b87240a1fcc87",
+        "curve.json": "3f2b19318f2660cf4ac8d32165751ffe6101c37729c27691288bb645640d9354"
+      }
+    },
+    "gru_5102": {
+      "config": {
+        "signature": "e5afd102059adfaf461e53743452df3de5b32d4441b4bad5e44337dcec0c0903",
+        "kind": "gru",
+        "seed": 5102,
+        "sample": "1b1dd317234ef15cfe3ebb7b9ab5fb15314793ec69a8009dde8ee52b7add1d18",
+        "steps": 1280,
+        "batch": 32,
+        "hardware": false
+      },
+      "parameters": 7954,
+      "hashes": {
+        "last.pt": "cbb6a8f6c062692cc81429d4cb4b21bff49fd85ce099a5ccecbecf16a9ae19aa",
+        "valid.npz": "281764d0cdbb508a4552c10c0c023aeed150aa112ea58da9e3e332ce258d12ee",
+        "curve.json": "10f956a11ab4cb811a820800ae3fb3a1b6d7e81138b8216e5cc5f4fa5f86a341"
+      }
+    },
+    "gru_5103": {
+      "config": {
+        "signature": "e5afd102059adfaf461e53743452df3de5b32d4441b4bad5e44337dcec0c0903",
+        "kind": "gru",
+        "seed": 5103,
+        "sample": "bf37afde1e88f1623e03f8af904ba25767cd0668f5774e3fcc70e9a8736a23e5",
+        "steps": 1280,
+        "batch": 32,
+        "hardware": false
+      },
+      "parameters": 7954,
+      "hashes": {
+        "last.pt": "343933886d03acbd896bdfe89920f5a073c3c868ecf9a640830ca34c5af401c9",
+        "valid.npz": "5c64bc0c136456a5247922010f4767ea718ec733e98d2fdd848ed9be32ccabf6",
+        "curve.json": "3c96bf5053e68c43381a82d2dd9488021d670aa403fff08a228abfec2b40525a"
+      }
+    },
+    "static_5101": {
+      "config": {
+        "signature": "e5afd102059adfaf461e53743452df3de5b32d4441b4bad5e44337dcec0c0903",
+        "kind": "static",
+        "seed": 5101,
+        "sample": "ac4984318158c7cb70ae99c6bfed3c12f4454e8037546f1bfc74c58bb7fadc28",
+        "steps": 1280,
+        "batch": 32,
+        "hardware": false
+      },
+      "parameters": 3874,
+      "hashes": {
+        "last.pt": "e04423f0b219ee6fa0a07bcbd93d650a3f434abddf83660c9752da6061f41ccd",
+        "valid.npz": "fcb581dafcdd8c7cea8e58cacf4341408fc07faf24b2f2271798b01ace2bf1b7",
+        "curve.json": "a8d1780bf8eb72f46c0a505ba8132ef892f911ca8d20add9d0e8698fd60fc445"
+      }
+    },
+    "static_5102": {
+      "config": {
+        "signature": "e5afd102059adfaf461e53743452df3de5b32d4441b4bad5e44337dcec0c0903",
+        "kind": "static",
+        "seed": 5102,
+        "sample": "1b1dd317234ef15cfe3ebb7b9ab5fb15314793ec69a8009dde8ee52b7add1d18",
+        "steps": 1280,
+        "batch": 32,
+        "hardware": false
+      },
+      "parameters": 3874,
+      "hashes": {
+        "last.pt": "9c7c0d25ec22a5f44dfd07c12f1b95443b87d5143588fc882bc5dbb17fff1c37",
+        "valid.npz": "8c698ef3ab9725279d1d26b8b7eb8398412b274ee6897aac93c052e9099e9964",
+        "curve.json": "72d04c78f700c2d191788dd8d8f00f425497b4d620a36a3f7c8b07afacc412bf"
+      }
+    },
+    "static_5103": {
+      "config": {
+        "signature": "e5afd102059adfaf461e53743452df3de5b32d4441b4bad5e44337dcec0c0903",
+        "kind": "static",
+        "seed": 5103,
+        "sample": "bf37afde1e88f1623e03f8af904ba25767cd0668f5774e3fcc70e9a8736a23e5",
+        "steps": 1280,
+        "batch": 32,
+        "hardware": false
+      },
+      "parameters": 3874,
+      "hashes": {
+        "last.pt": "63a89f9b009e925922c0540846ab62eb0172a0aa93987d77df3a93f41fc73b76",
+        "valid.npz": "d15495e4e19c4ce1e046097d50c5744ff3971842dace6973858e49713f86f29d",
+        "curve.json": "63d5e4777e710e8044bfc92d344e20e2a2a5a0e5068ecf9b843b75146b1b43dc"
+      }
+    },
+    "weights_5101": {
+      "config": {
+        "signature": "e5afd102059adfaf461e53743452df3de5b32d4441b4bad5e44337dcec0c0903",
+        "kind": "weights",
+        "seed": 5101,
+        "sample": "ac4984318158c7cb70ae99c6bfed3c12f4454e8037546f1bfc74c58bb7fadc28",
+        "steps": 1280,
+        "batch": 32,
+        "hardware": false
+      },
+      "parameters": 10162,
+      "hashes": {
+        "last.pt": "feb6b0996a590f4fe8442ae066bff4f308e9b8e712862dbe1fd4d58a82bee160",
+        "valid.npz": "1c9ad3e1316590c211c52b59bf1c8ab904d2c4bb6f58149a838e7299624f0402",
+        "curve.json": "de69cd222165409309bd111804a660ba7aedd0c40adee579dedf34841ed7ad25"
+      }
+    },
+    "weights_5102": {
+      "config": {
+        "signature": "e5afd102059adfaf461e53743452df3de5b32d4441b4bad5e44337dcec0c0903",
+        "kind": "weights",
+        "seed": 5102,
+        "sample": "1b1dd317234ef15cfe3ebb7b9ab5fb15314793ec69a8009dde8ee52b7add1d18",
+        "steps": 1280,
+        "batch": 32,
+        "hardware": false
+      },
+      "parameters": 10162,
+      "hashes": {
+        "last.pt": "988165294374b0c15965d8357bfb58be286ee676b26b8e2e3b654bd095b70e01",
+        "valid.npz": "4c36ba50d56a7e961f967cc08f40236f07f2a30f75415cfcb9c6450262a2064c",
+        "curve.json": "3d9803503bc233082b0e7ef867b27b89d65c58263f319fb25a712762dd935e43"
+      }
+    },
+    "weights_5103": {
+      "config": {
+        "signature": "e5afd102059adfaf461e53743452df3de5b32d4441b4bad5e44337dcec0c0903",
+        "kind": "weights",
+        "seed": 5103,
+        "sample": "bf37afde1e88f1623e03f8af904ba25767cd0668f5774e3fcc70e9a8736a23e5",
+        "steps": 1280,
+        "batch": 32,
+        "hardware": false
+      },
+      "parameters": 10162,
+      "hashes": {
+        "last.pt": "1cf05b6f7e2f5ed95b5216a29c430880431c5a1d12b82460f8fa39493ed2bd7c",
+        "valid.npz": "288cfe3ab12dd2f8af6060a99ba0f72bf60dbefd74c962b5625d4f6ed4885bf9",
+        "curve.json": "e01447ed494cd76582516d91ed3a490f2161d6cd758845abf68426d5f9381a70"
+      }
+    },
+    "gain_5101": {
+      "config": {
+        "signature": "e5afd102059adfaf461e53743452df3de5b32d4441b4bad5e44337dcec0c0903",
+        "kind": "gain",
+        "seed": 5101,
+        "sample": "ac4984318158c7cb70ae99c6bfed3c12f4454e8037546f1bfc74c58bb7fadc28",
+        "steps": 1280,
+        "batch": 32,
+        "hardware": false
+      },
+      "parameters": 10162,
+      "hashes": {
+        "last.pt": "7ab93fca54aaed36b340ee5a80bb4f623a6b6b5d0a84c4b8d3ce0a37a50b7492",
+        "valid.npz": "d6986e92e73506ba05024dfe27f58ce4da1fbd704ee662637d6543de65e1b6de",
+        "curve.json": "38893c686af22cfb97acbaf858854dd7f03836a0a5777771e099c5f4df4bb309"
+      }
+    },
+    "gain_5102": {
+      "config": {
+        "signature": "e5afd102059adfaf461e53743452df3de5b32d4441b4bad5e44337dcec0c0903",
+        "kind": "gain",
+        "seed": 5102,
+        "sample": "1b1dd317234ef15cfe3ebb7b9ab5fb15314793ec69a8009dde8ee52b7add1d18",
+        "steps": 1280,
+        "batch": 32,
+        "hardware": false
+      },
+      "parameters": 10162,
+      "hashes": {
+        "last.pt": "8cb7fe204287701f6c8faef03ff3b686015ff823a7563e02ba038ac9c5914764",
+        "valid.npz": "20195aa8d8c8be7c9f469c13fd34405e3f9242c219cf3acf7abab3d3190d157a",
+        "curve.json": "fe612e8fbf9949d500e399aff0cf5a5ce8a8f0b99c60db8391eb86d8f34a9eff"
+      }
+    },
+    "gain_5103": {
+      "config": {
+        "signature": "e5afd102059adfaf461e53743452df3de5b32d4441b4bad5e44337dcec0c0903",
+        "kind": "gain",
+        "seed": 5103,
+        "sample": "bf37afde1e88f1623e03f8af904ba25767cd0668f5774e3fcc70e9a8736a23e5",
+        "steps": 1280,
+        "batch": 32,
+        "hardware": false
+      },
+      "parameters": 10162,
+      "hashes": {
+        "last.pt": "42443b49c287000a081ff53c51324c83f1632e1a9164c358497de5a3d77b74ea",
+        "valid.npz": "971aa21f84c0718fcafe39ab4c1685a3404bacfe73be7dfa83f95187ee9ae258",
+        "curve.json": "41132630f4cb3d3fa7ad52a231a45f83444f7b6684255c00dab5cc2b845aa20c"
+      }
+    },
+    "no_loss_5101": {
+      "config": {
+        "signature": "e5afd102059adfaf461e53743452df3de5b32d4441b4bad5e44337dcec0c0903",
+        "kind": "no_loss",
+        "seed": 5101,
+        "sample": "ac4984318158c7cb70ae99c6bfed3c12f4454e8037546f1bfc74c58bb7fadc28",
+        "steps": 1280,
+        "batch": 32,
+        "hardware": false
+      },
+      "parameters": 10162,
+      "hashes": {
+        "last.pt": "22ae017bb3e31e1b04dea370e223be239147a598a41ba8a292b593866c9bb015",
+        "valid.npz": "dc47b13f5ad5cdafff61758807e066896a3694c41daa219a6ac4b345908d6658",
+        "curve.json": "12525f12fee6fc18aceb61ca62049d47583797631cf3d3d3a3d444794472c002"
+      }
+    },
+    "no_loss_5102": {
+      "config": {
+        "signature": "e5afd102059adfaf461e53743452df3de5b32d4441b4bad5e44337dcec0c0903",
+        "kind": "no_loss",
+        "seed": 5102,
+        "sample": "1b1dd317234ef15cfe3ebb7b9ab5fb15314793ec69a8009dde8ee52b7add1d18",
+        "steps": 1280,
+        "batch": 32,
+        "hardware": false
+      },
+      "parameters": 10162,
+      "hashes": {
+        "last.pt": "2f825abb834197b2bfea8cd6a5d7e3bd4f15f131740c6ae14f6a215953e5a1d7",
+        "valid.npz": "384f1ea91ae935176bfc18815084b83f8b02cf19b28c6a1ed032f00de7664433",
+        "curve.json": "43a4ceaad81732dbe5eeebadbbcc28030fad0ca4270c693eb01c2581be8c280c"
+      }
+    },
+    "no_loss_5103": {
+      "config": {
+        "signature": "e5afd102059adfaf461e53743452df3de5b32d4441b4bad5e44337dcec0c0903",
+        "kind": "no_loss",
+        "seed": 5103,
+        "sample": "bf37afde1e88f1623e03f8af904ba25767cd0668f5774e3fcc70e9a8736a23e5",
+        "steps": 1280,
+        "batch": 32,
+        "hardware": false
+      },
+      "parameters": 10162,
+      "hashes": {
+        "last.pt": "72248f15723dc55f4461c05c05b1764a6ffeb2ea3ef75331ba37b3533e9a9f90",
+        "valid.npz": "7300ec30fcd7341fed3a1b981dadcb00653f42370579f38f67787b62ee35464d",
+        "curve.json": "1a43209a31e8843301f4c56e42699496d03fa31dc32e9d7e7240f571266bf06f"
+      }
+    }
+  },
+  "stats": "73deeece9cf958ba3aff30096f9a4befe8e6229fe1779fbe7562cec7417b1c72",
+  "curves": "945f3eac62b596fa5989ab372d06067d789f2a46e41e05448606fe609d137e01",
+  "hardware": false,
+  "metrics": [
+    "position_mrad",
+    "effect_mrad",
+    "centered_cost_mrad",
+    "weight_tv"
+  ]
+}
