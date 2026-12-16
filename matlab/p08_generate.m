@@ -1,4 +1,4 @@
-function m=p08_generate(root,firmware,seed,split,idPrefix,prefix,filename)
+function [m,probe]=p08_generate(root,firmware,seed,split,idPrefix,prefix,filename)
 % Shared simulation source for P08S, P08X and P08H. Keep this file outside
 % +ascope: the original P07 preflight hashes every .m file inside it.
     started=tic;
@@ -15,6 +15,7 @@ function m=p08_generate(root,firmware,seed,split,idPrefix,prefix,filename)
     past=zeros(200,8,total,'single');
     future=past;
     q=zeros(200,branches,total,'single');
+    probe=zeros(205,6,4,total*(split=="hidden"),'single');
     rows=cell(numel(firmware),1);
     for j=1:numel(firmware)
         p=ascope.parameters();
@@ -68,7 +69,10 @@ function m=p08_generate(root,firmware,seed,split,idPrefix,prefix,filename)
             block.aw=repmat(p.aw,n,1);
             block.friction=repmat(p.friction,n,1);
         end
-        [past(:,:,ix),q(:,:,ix),future(:,:,ix)]=simulate(p,block,u,menu);
+        [past(:,:,ix),q(:,:,ix),future(:,:,ix),readback]=simulate(p,block,u,menu);
+        if split=="hidden"
+            probe(:,:,:,ix)=readback;
+        end
         rows{j}=block;
         fprintf('%s: %d histories x %d branches, %.1f s elapsed.\n',firmware(j),n,branches,toc(started));
     end
@@ -202,7 +206,7 @@ function [u,ref]=waveforms(s,layout,tail)
     end
 end
 
-function [past,q,future]=simulate(p,m,u,menu)
+function [past,q,future,probe]=simulate(p,m,u,menu)
     n=height(m);
     branches=size(menu,2);
     assert(p.Ts==.001 && ismember(p.delay,[1 2 3]) && all(m.friction_scale==1));
@@ -252,6 +256,24 @@ function [past,q,future]=simulate(p,m,u,menu)
     assert(isequal(reshape(past(:,1,:),200,[]),u(401:600,:)));
     assert(isequal(future(:,1,:),menu(:,1,:)));
     assert(isequal(past(:,[4 5 8],1:2:end),past(:,[4 5 8],2:2:end)));
+    probe=[];
+    if m.split(1)=="hidden"
+        % A separate calibration trial starts at the same deterministic reset.
+        % Only the observation stream changes. Never expose a true load state.
+        branches=[1 2 4 6];
+        probe=zeros(205,6,4,n,'single');
+        for b=1:4
+            for i=1:n
+                k=i+n*(branches(b)-1);
+                x=[y.a(1:685,k),y.v(1:685,k),y.iSense(1:685,k),y.temp(1:685,k)];
+                z=receivedData(t(1:685),x,m.obs_seed(i)+2000000,cmd(1:685,k));
+                probe(:,:,b,i)=z(481:685,1:6);
+            end
+        end
+        assert(isequal(probe(1:120,:,:,:),repmat(probe(1:120,:,1,:),1,1,4,1)));
+        assert(isequal(reshape(probe(121:end,1,:,:),85,4,n),menu(1:85,branches,:)));
+        assert(isequal(probe(:,4:5,:,:),repmat(probe(:,4:5,1,:),1,1,4,1)));
+    end
 end
 
 function data=receivedData(t,x,seed,cmd)
