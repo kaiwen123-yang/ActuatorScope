@@ -98,9 +98,17 @@ def check_inputs(tag, rows):
     return np.array([same[key(r)] for r in rows[:128]])
 
 
-def plant(cmd, ratio, hz, limit, *, reset=None):
+def plant(cmd, ratio, hz, limit, *, reset=None, telemetry=None, override_inner=None):
     """Pre-step telemetry at k, one tick of command delay, q output at k+1."""
-    require(reset in (None, "outer", "inner", "friction"), "unknown cut intervention")
+    require(reset in (None, "outer", "inner", "friction", "inner_vi", "inner_rx"),
+            "unknown cut intervention")
+    if telemetry is not None:
+        require(telemetry.shape == (600, cmd.shape[1], 2) and telemetry.dtype.kind == "f",
+                "need floating [600, histories, 2] telemetry array")
+    if override_inner is not None:
+        override_inner = np.asarray(override_inner, float)
+        require(reset is None and override_inner.shape == (cmd.shape[1],)
+                and np.isfinite(override_inner).all(), "invalid inner override")
     K, L, R = .5994, 676e-6/2, .595/2
     inertia = .006 * ratio
     kp, ki = 2 * np.pi * hz * L, 2 * np.pi * hz * R
@@ -124,13 +132,31 @@ def plant(cmd, ratio, hz, limit, *, reset=None):
     raw = np.empty_like(cmd)
     voltage_clip = np.zeros_like(cmd, dtype=bool)
     for k in range(800):
+        if telemetry is not None and k < 600:
+            telemetry[k, :, 0] = x[1, :, 0]
+            telemetry[k, :, 1] = x[7, :, 0]
+        # Idealized packet proxy only. At host t=599 with fixed one-tick age,
+        # the latest available rotor angles are from 597/598 and current from 598.
+        # Quantization matches the nominal step sizes; no jitter or random noise.
+        if reset == "inner_rx" and k == 597:
+            previous_angle = np.rint(x[1]/1e-4)*1e-4
+        if reset == "inner_rx" and k == 598:
+            speed_rx = (np.rint(x[1]/1e-4)*1e-4 - previous_angle)/.001
+            current_rx = np.rint(x[7]/.01)*.01
+            estimate_rx = K*speed_rx + R*current_rx
         if k == 600:
             # Optional simulation-only intervention after history, before t=600 update.
             # The audit table always uses the unmodified plant.
-            if reset == "outer":
+            if override_inner is not None:
+                inner[:] = override_inner[:, None]
+            elif reset == "outer":
                 outer.fill(0.)
             elif reset == "inner":
                 inner.fill(0.)
+            elif reset == "inner_vi":
+                inner[:] = K*x[2] + R*x[0]
+            elif reset == "inner_rx":
+                inner[:] = estimate_rx
             elif reset == "friction":
                 x[5].fill(0.)
             cut = np.concatenate((x, outer[None], inner[None]))
