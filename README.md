@@ -37,6 +37,8 @@
 
 ## 当前状态
 
+**2026-12-16 · AS-P11Y [固定权重的结构干预](experiments/phase1/p11_route.md)**。去掉物理偏置后动作差少 0.0122 mrad，四解释改等权则多 0.5738 mrad。该后验诊断与重训分开，尚未证明敏感度先验有效。
+
 **2026-12-16 · AS-P11T [同预算主机读出](experiments/phase1/p11_cost.md)**。25,600 次中期读出交叉核对，未改选。已备好物理特征时，ForkFormer 与普通 Transformer 的 CPU P99 分别为 3.231 与 2.230 ms。
 
 **2026-12-16 · AS-P11PT [8 个公开实测面板的编码器迁移](experiments/phase1/p11_transfer.md)**。冻结历史状态配逐轴读出后，22 个开发拆分中无一同时优于差分岭、随机同结构、普通 Transformer 和 GRU。该比较不含未执行动作的真值。
