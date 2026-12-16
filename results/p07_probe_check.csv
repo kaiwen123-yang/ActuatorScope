@@ -1,0 +1,5 @@
+split,view,parent_sources,fixed,replay_value_changes,replay_info_changes,replay_gap_mean_mrad,replay_gap_median_mrad,replay_gap_le_1e_6,replay_gap_le_1e_4,max_replay_value_loss_mrad,mean_replay_value_loss_mrad
+train,nominal,192,1,0,0,0.00010742211791723483,3.145678318394797e-12,160,181,0.0,0.0
+train,stress,192,1,0,0,2.202105922399456e-05,7.93239084334551e-11,159,181,0.0,0.0
+confirm,nominal,256,1,0,0,3.4143875276912916e-06,1.7983766253150402e-06,106,256,0.0,0.0
+confirm,stress,256,1,0,0,4.8228267607981e-06,2.1117023851686435e-06,94,256,0.0,0.0
