@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';style-src 'unsafe-inline';script-src 'unsafe-inline'">
+<title>ActuatorScope · P14 实时闭环对照</title>
+<style>__CSS__
+header{background:#102c3a;border-color:#64d2ba}nav a{background:#214453}
+.controls{position:sticky;top:0;z-index:4;background:#edf2ef;padding:11px 0;margin-bottom:-11px;display:flex;align-items:center;justify-content:space-between;gap:6px;flex-wrap:wrap}
+.controls label{font-size:15px}.controls small{white-space:normal}.metric b{font-size:22px}
+.chart{height:200px;display:grid;gap:6px;grid-template-columns:repeat(12,1fr);margin:16px 0 34px}.bar{position:relative;background:#f6f9f7;border-radius:5px;cursor:default}.bar:before{position:absolute;top:50%;width:100%;height:1px;background:#819f9c;content:""}.bar i{display:block;position:absolute;left:18%;right:18%;border-radius:3px}.bar small{position:absolute;bottom:-25px;left:0;right:0;text-align:center}.bar b{position:absolute;left:0;right:0;text-align:center;font-size:12px;font-weight:500}.bar:hover{background:#e4eeec}
+.swatch{display:inline-block;border-radius:4px;margin-right:5px;width:10px;height:10px}.progress{display:flex;height:9px;background:#dce7e3;border-radius:2px;width:100%;overflow:hidden;margin-top:3px}.progress i{display:block;background:#00746a}th{font-size:13px}td{padding:8px}
+@media(max-width:720px){.chart{gap:3px}.bar b{display:none}.bar small{font-size:11px}.controls small{display:none}.metric b{font-size:17px}}
+</style></head>
+<body>
+<header><div><aside>ACTUATORSCOPE　 /　 P14　 ·　 2026.12.16</aside>
+<h1>从一次选案到实时闭环</h1><p>四世界 GN4　·　两段 49 组合　·　单关节开发仿真。选择任务后可以逐项查看误差、时限和失效。</p>
+<nav><a href="#window">初始化截止</a><a href="#phase">逐拍归因</a><a href="#run">实际时钟</a><a href="#clock">独立收包</a><a href="#risk">改案风险</a></nav></div></header>
+<main>
+<div class="controls"><label>查看任务<select id="task"><option value="0">四项合计</option><option value="1">T1　有界增益</option><option value="2">T2　换向整形</option><option value="3">T3　强动作恢复</option><option value="4">T4　周期修正</option></select></label><small>角度单位 mrad　·　越低越好　·　表格可横向滚动</small></div>
+<section id="window"><div class="top"><h2><span>01</span>提前准备能换来什么</h2><label>开发组<select id="panel"><option value="repeat">新根重复 · 64 父</option><option value="initial">初次比较 · 32 父</option></select></label></div>
+<p>同一回合内随机轮换两个辨识截止。首发相同，末包仍在截止前 1 ms 更新。提前拟合会少用 23 个观测槽，实际跟踪包含回退。</p>
+<div class="numbers" id="cards"></div><div class="frame" id="wtable"></div><p id="wtext" class="note"></p></section>
+<section id="phase"><div class="top"><h2><span>02</span>旧模型的收益发生在哪一拍</h2><label>原策略<select id="old"><option value="bridge">共享修正</option><option value="plain">普通 Transformer</option><option value="rnn">GRU</option><option value="anchor">关闭共享项</option><option value="signed">有符号修正</option><option value="fixed">静态</option><option value="consensus">三世界门控</option></select></label></div>
+<p>旧 HM128。先执行模型前 k 拍，再由 GN4 根据新观测接管。每个柱表示多执行一拍带来的整段跟踪变化。横轴为发出时刻，单位 ms。</p>
+<div class="key"><span><i style="background:#00766a"></i>误差下降</span><span><i style="background:#b55a31"></i>误差上升</span></div>
+<div class="chart" id="chart"></div><p class="note" id="ptext"></p>
+<details><summary>查看 12 拍配对区间和分歧数</summary><div class="frame" id="phaseTable"></div></details></section>
+<section id="run"><div class="top"><h2><span>03</span>计算时间与按时提交</h2><div class="pick"><label>试验<select id="engine"><option value="cache">预计算随机交错</option><option value="both">单核随机交错</option><option value="stock">三线程时段</option><option value="vector">单核向量时段</option></select></label><label id="learnlabel">训练目标<select id="train"><option value="exact">反馈重规划</option><option value="approx">固定续接</option></select></label></div></div>
+<p id="hint"></p><div class="frame" id="runtime"></div><p class="note">按时率只计指定策略在时限内给出的动作。预置、预排或 GN4 备用有输出时，仍保留主策略迟到这一事实。</p></section>
+<section id="clock"><div class="top"><h2><span>04</span>两次试验的到达时钟独立</h2><div class="pick"><label>规则<select id="ties"><option value="tolerance">容差</option><option value="strict">严格</option></select></label><label>命令史<select id="history"><option value="projected">投影窗口</option><option value="visible_history">回溯支撑观测</option><option value="bounded_seven">共同命令七槽</option></select></label></div></div>
+<p>2,048 父的独立时钟组。对照为原十槽，另两列使用可信时间戳的因果网格或可靠重排。单元格显示异选对数 / 匹配对数。</p><div id="clockTable" class="frame"></div>
+<p class="note warn">原匹配没有分母时显示无法估计。改变测量表示或截短命令历史得到的分母，不可并入原 Gate A。</p></section>
+<section id="risk"><h2><span>05</span>守门抑制了多少误选</h2><p>第一张为 512 父、49 组合的一次选择。相对损害指比 GN4 多损失超过 1 mrad，绝对超标指相对当段最优的遗憾超过 5 mrad。</p><div id="single" class="frame"></div>
+<p>下面是其中 64 父的逐拍闭环。首拍策略从第二拍开始由 GN4 接管。两个表的分母、标签与控制方式不同。</p><div id="closed" class="frame"></div></section>
+<footer>各区间按父配对重抽 10,000 次。全部为已查看的模拟开发数据，主机时钟只到软件队列。实际电机、PiPER-H 和 NX 尚未验证。</footer>
+</main>
+<script>
+"use strict";
+const d=__DATA__, e=k=>document.getElementById(k), val=k=>e(k).value, f=(x,p=3)=>Number(x).toFixed(p), pc=(a,b)=>f(100*a/b,1)+"%";
+const names={gn:"GN4-49",fork:"ForkFormer",plain:"普通 Transformer",gru:"GRU",bridge:"原共享修正",guard:"新守门",legacy:"旧排序",risk_raw:"仅风险分",bridge_first:"仅首拍修正",guard_first:"仅首拍守门",vector:"向量",scalar:"标量"};
+const show=(id,heads,rows)=>e(id).innerHTML="<table><thead><tr>"+heads.map(x=>"<th>"+x+"</th>").join("")+"</tr></thead><tbody>"+rows.map(row=>"<tr>"+row.map(x=>"<td>"+x+"</td>").join("")+"</tr>").join("")+"</tbody></table>";
+const progress=(a,b)=>a+" / "+b+'<div class="progress"><i style="width:'+pc(a,b)+'"></i></div>';
+const pick=r=>r.task===+val("task");
+function refresh(){
+ const w=d.win.filter(r=>r.root===val("panel")&&pick(r));
+ const p=w.find(r=>r.cut===177&&r.method==="fork"),q=w.find(r=>r.cut===200&&r.method==="fork");
+ e("cards").innerHTML=[["主模型首拍 · 177 槽",pc(p.first,p.segments)],["主模型首拍 · 200 槽",pc(q.first,q.segments)],["提前后的跟踪差",f(p.clock-q.clock,4)],["本组独立父",p.parents]].map(([a,b])=>'<div class="metric"><small>'+a+'</small><b>'+b+'</b></div>').join("");
+ show("wtable",["控制器","辨识槽","首拍及时","全部及时","理想 RMS","实际 RMS"],w.map(r=>[names[r.method],r.cut,progress(r.first,r.segments),progress(r.live,r.slots),f(r.ideal),f(r.clock)]));
+ const v=d.delta.find(r=>pick(r)&&r.root===val("panel")&&r.cut===177&&r.reference==="fork");
+ e("wtext").textContent="主模型 177 槽减 200 槽的实际跟踪差为 "+f(v.mean,4)+" mrad，95% 区间 ["+f(v.low,4)+", "+f(v.high,4)+"]。小于零表示提前后的误差较低。";
+ const rows=d.phase.filter(r=>pick(r)&&r.method===val("old")).sort((a,b)=>a.tick-b.tick);
+ const max=Math.max(1e-6,...rows.map(r=>Math.abs(r.delta)));
+ e("chart").innerHTML=rows.map(r=>{let h=Math.abs(r.delta)/max*37,up=r.delta>0;
+ return '<div class="bar" title="'+r.time_ms+' ms · '+f(r.delta,5)+' mrad"><i style="height:'+h+'%;top:'+(up?50-h:50)+'%;background:'+(up?"#b55a31":"#00766a")+'"></i><b style="top:'+(up?38-h:51+h)+'%">'+f(r.delta,3)+'</b><small>'+r.time_ms+'</small></div>'}).join("");
+ const diff=i=>f(rows[i].next_rms-rows[0].prior_rms,4);
+ e("ptext").textContent="仅首拍、前三拍和全部 12 拍相对 GN4 的整段误差差值依次为 "+diff(0)+"、"+diff(2)+"、"+diff(11)+" mrad。";
+ show("phaseTable",["时刻 ms","差值","区间下界","区间上界","不同动作段"],rows.map(r=>[r.time_ms,f(r.delta,5),f(r.low,5),f(r.high,5),r.changed]));
+ const paired=val("engine")==="both",cache=val("engine")==="cache";e("learnlabel").hidden=paired||cache;
+ e("hint").textContent=cache?"新开发根 14121654，同一 200 槽初始化。预计算只使用已承诺命令，仍在收齐观测后排序。":paired?"同回合单核、同一 200 槽截止。两种积分算法和四个策略随机轮换。":"此处显示所选计算时段的全部 32 父。机器负载随时间变化，跨时段差不等于算法贡献。";
+ const sets=cache?d.cache.filter(pick):paired?d.one.filter(pick):d.runtime.filter(r=>r.version===val("train")&&r.backend===val("engine"));
+ show("runtime",["方法","首拍及时","全部及时","登记回退","跟踪 RMS"],sets.map(r=>[(cache?(r.cache?"预计算 · ":"常规 · "):paired?names[r.backend]+" · ":"")+names[r.model||r.method],progress(r.first,r.slots/12),progress(r.live??r.ontime,r.slots),r.registered,f(r.tracking,4)]));
+ const ts=+val("task")?[+val("task")]:[1,2,3,4];
+ show("clockTable",["任务","配对尝试","原窗口","3 ms 网格","3 ms 可靠缓冲"],ts.map(t=>["T"+t,2048,...["legacy","grid3","fifo3"].map(k=>{
+ const a=d.clock.find(r=>r.task===t&&r.receiver===k&&r.ties===val("ties")&&r.window===(k==="legacy"?"original":val("history")));
+ return a.matched?a.different+" / "+a.matched+" · "+pc(a.different,a.matched):"无法估计"})]));
+ show("single",["方法","改案","相对损害段","绝对超标段","平均遗憾","最坏 1%"],d.risk.filter(pick).map(r=>[names[r.method],r.switches,r.relative_over1,r.over5,f(r.regret_mrad,4),f(r.worst1_mrad)]));
+ show("closed",["方法","回合","多损失超过 1 mrad","最大损害","跟踪 RMS"],d.closed.filter(pick).map(r=>[names[r.method],r.episodes,r.worse_over1,f(r.peak_harm_mrad),f(r.tracking_mrad,4)]));
+}
+document.querySelectorAll("select").forEach(s=>s.onchange=refresh);refresh();
+</script></body></html>
