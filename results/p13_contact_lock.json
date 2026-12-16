@@ -1,0 +1,49 @@
+{
+  "code": "48ae591bdb14b9d9eeb60427e00614c0ec6758b8b37bca765a763c8e5c87204f",
+  "scorer": "3e55bfedf284962005352c72bd54536f10eed3394f757fee4d6b7b93235adb1e",
+  "root": 13121631,
+  "dev": "837b1895c4150a5cf1771bf8722c99ea6608930b7b596bb945b77bfd9bf61078",
+  "repeat": [
+    512,
+    1024
+  ],
+  "AA95_mrad": {
+    "held_native_1": 0.28518963673084463,
+    "held_native_2": 0.2964321561562414,
+    "held_native_3": 0.2870445376332581,
+    "held_native_4": 0.41138267771095216,
+    "free_native_1": 1.2516682012350344,
+    "free_native_2": 1.3822772828513252,
+    "free_native_3": 1.2428267959987502,
+    "free_native_4": 1.2225086780125063,
+    "held_lowpass_1": 0.2536631765081866,
+    "held_lowpass_2": 0.30049220773156293,
+    "held_lowpass_3": 0.2996832241993383,
+    "held_lowpass_4": 0.5299815479237472,
+    "free_lowpass_1": 1.368823058738041,
+    "free_lowpass_2": 1.4681987369815694,
+    "free_lowpass_3": 1.3640552143372406,
+    "free_lowpass_4": 1.3900302010364376
+  },
+  "methods": [
+    "G1",
+    "G0",
+    "full4",
+    "order",
+    "bit",
+    "erase",
+    "unseen_order"
+  ],
+  "main": "G1_minus_G0",
+  "primary": "native",
+  "feedback": "1-3 ms, no added delay",
+  "hardware": false,
+  "bootstrap": 10000,
+  "bootstrap_seed": 111217,
+  "outputs": {
+    "gate": "d1ca23dee646c7c478fce975d2fb5279d9e949357c5869e5366c850544bb980a",
+    "controls": "230bc804de6eac8014fed03d2a4e317a6d73d95a5ab4a9365dfab7949fe380a8",
+    "states": "86743ccbfad3eaccb038146abcc69a04b2026298203b64aedf6b7095e76f699f",
+    "parents": "9b6b1ce64017406d5b3a0de13a54767b5fba83dc9f83f9df87a6412ae9ac8b9e"
+  }
+}
