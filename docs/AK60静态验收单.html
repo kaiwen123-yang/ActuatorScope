@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AK60-6 数显供电与静态验收单 · AS-H03</title>
+<style>
+*{box-sizing:border-box}
+body{background:#edf3f5;color:#142e42;margin:0;font:15px/1.58 "Microsoft YaHei",sans-serif}
+main{max-width:960px;margin:24px auto;padding:0 12px}
+section{padding:30px;background:white;border-radius:12px;margin-bottom:16px}
+h1,h2,h3,p{margin:0 0 7px}
+h1{font-size:26px}
+h2{font-size:19px;margin-top:17px}
+h3{font-size:15px;color:#066953;margin-top:12px}
+a{color:#075e96;text-underline-offset:3px}
+header,.actions,.bar,.prices{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+header{font-size:13px;font-weight:bold;letter-spacing:.5px;color:#006c60;margin-bottom:9px}
+.bar{background:#10384d;color:white;padding:13px 17px;border-radius:8px;margin-top:13px}
+.bar strong{display:block;font-size:21px}
+small,footer{font-size:13px;color:#47616d}
+.bar small{color:#d4e4ea}
+.bar .result{color:#a4f1ce}
+button{font:inherit;padding:5px 12px;border:1px solid #92b4b0;color:#00574e;background:#fff;border-radius:5px;cursor:pointer}
+table{border-collapse:collapse;width:100%;margin:8px 0}
+td,th{vertical-align:top;padding:8px 6px;border-bottom:1px solid #dae5e9;text-align:left}
+th{background:#eef5f5;font-size:13px}
+td:nth-child(1){width:31%}
+td:nth-child(2){width:7%;white-space:nowrap}
+td:last-child{width:92px}
+td{font-size:14px}
+td a{display:inline}
+td label{font-weight:bold;cursor:pointer}
+input[type=checkbox]{accent-color:#04766a;width:16px;height:16px;margin:0 6px 0 0;vertical-align:-3px}
+input[type=number]{width:80px;border:1px solid #c3d3da;border-radius:5px;padding:5px;font:inherit;color:#13354c;text-align:right}
+tr.skip{color:#6b797f;background:#f7f9fa}
+tr.skip input[type=number]{opacity:.65}
+aside{border-left:4px solid #b3501d;background:#fff4ec;color:#773610;padding:10px 14px;margin:12px 0;font-size:14px}
+.flow{background:#f2f7f8;margin:7px 0;padding:10px 12px;border-radius:5px}
+.flow b{color:#026353;display:inline-block;min-width:76px}
+.quote{border-left:3px solid #539b93;padding:7px 13px;background:#eef8f6;margin:7px 0}
+footer{margin-top:12px}
+code{font-family:Consolas,monospace;font-size:.95em;overflow-wrap:anywhere}
+.sm{font-size:13px}
+.foot{border-top:1px solid #d5e2e7;margin-top:13px;padding-top:10px}
+
+@media(max-width:670px){main{margin:7px auto;padding:0 5px}
+section{padding:14px}
+h1{font-size:21px}
+.bar{gap:10px}
+table,tbody,tr,td{display:block}
+thead{display:none}
+tr{border-bottom:1px solid #c9dbe0;display:grid;grid-template-columns:1fr auto auto;align-items:center;padding:8px 0}
+tr td:nth-child(1),tr td:nth-child(2),tr td:last-child{width:auto}
+tr td{border:0;padding:3px}
+tr td:nth-child(3){grid-area:2/1/3/4}
+tr td:nth-child(2)::before{content:"×"}
+input[type=number]{width:71px}
+.flow b{display:block}
+}
+
+@page{size:A4;margin:12mm}
+
+@media print{main,body,section{margin:0;padding:0;background:white}
+section{break-after:page}
+section:last-child{break-after:auto}
+header,.bar,th,aside,.flow,.quote{print-color-adjust:exact;-webkit-print-color-adjust:exact}
+body{font-size:10.3pt}
+h1{font-size:17pt}
+h2{font-size:12pt;margin-top:10px}
+h3{font-size:11pt;margin-top:8px}
+td,th,small,footer,aside,.sm{font-size:9pt}
+td,th{padding:4px 4px}
+aside,.flow,.quote{padding:7px 10px}
+button,.actions,.screen{display:none}
+.bar{padding:8px 12px}
+input[type=number]{padding:3px;width:70px}
+tr,aside,blockquote{break-inside:avoid}
+a{color:#18465c;text-decoration:none}
+}
+
+
+.fields{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px 16px;margin:10px 0}
+.fields label{font-size:13px;color:#27485e}
+.fields input,select,textarea{width:100%;font:inherit;color:#142e42;border:1px solid #adc4ce;border-radius:4px;padding:4px;background:#fff}
+.check{display:block;padding:2px 0}
+@media(max-width:670px){.fields{grid-template-columns:1fr 1fr}}
+@media print{.fields{margin:6px 0;gap:5px 10px}.fields label{font-size:9pt}.fields input,select,textarea{padding:2px}}
+</style>
+<main>
+<section>
+<header>AS-H03　/　01 采购与接线
+<div class="actions"><button type="button" id="reset">重置采购项</button><button type="button" onclick="window.print()">打印或存为 PDF</button></div></header>
+<h1>AK60-6 V3.0 KV80　·　数显电源方案</h1>
+<p>一台带驱动板的关节，已含 UART 线和电源 / CAN 合线。第一阶段用 Windows 读状态，第二阶段用 Orin NX 接收 CAN。</p>
+<div class="bar">
+<div><small>已选有价项小计</small><strong class="result" id="sum" aria-live="polite">¥785</strong></div>
+<div><small>已选未计价</small><strong id="pending">2 项</strong></div>
+<div><small>电机静态检查电压</small><strong>24 V DC</strong></div>
+</div>
+<p class="screen sm">按需勾选，已借到或随附可取消。整行金额可改，空白代表待询价。第 2 页的现场记录不会自动保存，请填完后打印。</p>
+<h2>01　数显电源与 Windows 验货</h2>
+<table>
+<thead><tr><th>采购项及购买链接</th><th>数量</th><th>选型要求</th><th>总价 / 元</th></tr></thead>
+<tbody>
+<tr><td><label><input type="checkbox" checked>优利德 UTP1306S</label> <a href="https://item.jd.com/10067291366360.html">京东</a></td>
+<td>1 台</td>
+<td>0–32 V / 0–6 A 单路，标配含电源线及鳄鱼夹。核对独立输出、恒流和过压过流保护。</td>
+<td><input type="number" min="0" max="1000000" step="0.01" aria-label="优利德 UTP1306S整行金额" placeholder="待询价" value="540"></td></tr>
+<tr><td><label><input type="checkbox" checked>原厂 RUBIK LINK V3.0</label> <a href="https://www.cubemars.com/cn/product/rubik-link-v-3-0.html">原厂商城</a></td>
+<td>1 个</td>
+<td>选本体。用来读原厂参数及故障。确认含 AK 三芯调试线及电脑端 USB 连接附件。</td>
+<td><input type="number" min="0" max="1000000" step="0.01" aria-label="原厂 RUBIK LINK V3.0整行金额" placeholder="待询价" value="149"></td></tr>
+<tr><td><label><input type="checkbox">万用表 UT33D+</label> <a href="https://mall.uni-trend.com.cn/products/p000290">优利德</a></td>
+<td>1 块</td>
+<td>有表可借就不用买。断电查线束导通，电机未接时核数显电源输出电压和极性。</td>
+<td><input type="number" min="0" max="1000000" step="0.01" aria-label="万用表 UT33D+整行金额" placeholder="待询价" value="80"></td></tr>
+<tr><td><label><input type="checkbox" checked>固定、绝缘及保护</label> <a href="https://www.cubemars.com/data/cms/202602/ak60-6-v3-0-robotic-actuator-2d-drawing.pdf">机械图</a></td>
+<td>1 套</td>
+<td>备可靠夹具、绝缘帽、固定扎带，直流保护和独立断电须现场落实。裸线分开绝缘。</td>
+<td><input type="number" min="0" max="1000000" step="0.01" aria-label="固定、绝缘及保护整行金额" placeholder="待询价" value=""></td></tr>
+</tbody></table>
+<h2>02　NX 采集</h2>
+<table>
+<thead><tr><th>采购项及购买链接</th><th>数量</th><th>选型要求</th><th>总价 / 元</th></tr></thead>
+<tbody>
+<tr><td><label><input type="checkbox" checked>春风 CANable 2.0 隔离版</label> <a href="https://item.taobao.com/item.htm?id=823689287084&amp;skuId=6034243488152">淘宝</a></td>
+<td>1 个</td>
+<td>选单通道隔离版，实发固件须匹配 NX 的 SocketCAN 驱动。先拿到商家确认，再下单。</td>
+<td><input type="number" min="0" max="1000000" step="0.01" aria-label="春风 CANable 2.0 隔离版整行金额" placeholder="待询价" value="96"></td></tr>
+<tr><td><label><input type="checkbox" checked>USB 数据连接及 CAN 端子</label> <a href="https://socketcan.com/">参数</a></td>
+<td>1 套</td>
+<td>USB-A 可直插或配数据线，H/L 用匹配的端子。随货齐全可取消。确认能夹持原装细线。</td>
+<td><input type="number" min="0" max="1000000" step="0.01" aria-label="USB 数据连接及 CAN 端子整行金额" placeholder="待询价" value=""></td></tr>
+<tr><td><label><input type="checkbox">CAN 终端电阻</label> <a href="https://item.szlcsc.com/754387.html">立创</a></td>
+<td>备 2 只</td>
+<td>120 Ω、±1%、0.5 W。两端各一处，内置或已启用的计入，按缺口补，不叠加。</td>
+<td><input type="number" min="0" max="1000000" step="0.01" aria-label="CAN 终端电阻整行金额" placeholder="待询价" value=""></td></tr>
+</tbody></table>
+<h2>断电核对三条路径</h2>
+<div class="flow"><b>供电</b> UTP1306S 红 +、黑 − → 直流保护和绝缘端接 → 电机粗红、粗黑。绿色 GND 是保护地。</div>
+<div class="flow"><b>串口</b> Windows USB ↔ R-LINK V3.0 ↔ 原配三芯线 ↔ 电机 UART。细黑 GND、黄 RX、绿 TX 按电机端标记。</div>
+<div class="flow"><b>总线</b> NX USB-A ↔ 隔离 USB-CAN ↔ 电机细白 CAN_H、细蓝 CAN_L。不要直连载板 CAN_TX/RX 孔。</div>
+<aside>NX 继续用原配 19 V。24 V 仅供电机。线色须对照实发板号和插头标记。标配鳄鱼夹不能悬空搭在短镀锡头上。固定、绝缘、保护和断电条件未满足时，保持电机断电。</aside>
+<footer>2026-12-18 参考价，未核结算和库存。<a href="https://www.atltest.com.cn/Products/ProductShow.aspx?proId=14877">电源参考报价</a> · <a href="https://socketcan.com/">CAN 起价</a> · <a href="https://www.cubemars.com/images/file/202511/AK54-4810-1C-A2%20Driver%20Installation%20Instructions.pdf#page=7">线束和自检</a> · <a href="https://www.cubemars.com/cn/technical-support-and-software-download.html">上位机</a></footer>
+</section>
+<section>
+<header>AS-H03　/　02 现场填写　·　不含运动测试</header>
+<h1>单轴静态验收记录</h1>
+<p>只勾选已逐项证实的内容。缺测写 NA。使用匿名编号，原图、原始记录和配置保存在受控位置。</p>
+<div class="fields">
+<label>日期与时间（北京时间）<input type="text" maxlength="26"></label>
+<label>匿名设备编号<input type="text" maxlength="26"></label>
+<label>检查人代号<input type="text" maxlength="26"></label>
+<label>驱动板型号<input type="text" maxlength="26"></label>
+<label>固件版本<input type="text" maxlength="26"></label>
+<label>上位机版本<input type="text" maxlength="26"></label>
+</div>
+<h2>一　断电与电源预检</h2>
+<label class="check"><input type="checkbox">已核对型号、配件、外观、接口、线序和端接。未用线头逐根绝缘。</label>
+<label class="check"><input type="checkbox">机壳已固定，输出端空载且周围清空，直流保护和独立断电可用。</label>
+<label class="check"><input type="checkbox">电机未接入时已用电压档复核 24 V 和极性。关输出、核无电压后再连电机。</label>
+<label class="check"><input type="checkbox">启动及保护参数已按实发硬件确认。没有把 6 A 上限或 3.8 A 额定值直接用作启动限流。</label>
+<div class="fields">
+<label>空载实测电压 / V<input type="text" maxlength="26"></label>
+<label>限流设定 / A<input type="text" maxlength="26"></label>
+<label>OVP / V、OCP / A 及依据<input type="text" maxlength="26"></label>
+</div>
+<h2>二　Windows 只读状态</h2>
+<label class="check"><input type="checkbox">已记录自检与故障。对应板型若灯可见，蓝灯常亮，红绿灯约两秒后熄灭。</label>
+<label class="check"><input type="checkbox">已保存原厂参数和约 10 秒静态记录。未使能、回原点、设零、校准、写入或刷机。</label>
+<div class="fields">
+<label>母线电压 / V、输入电流 / A<input type="text" maxlength="26"></label>
+<label>板温 / °C、故障码<input type="text" maxlength="26"></label>
+<label>位置、转速与 Iq 观察<input type="text" maxlength="26"></label>
+</div>
+<h2>三　NX 接收检查</h2>
+<label class="check"><input type="checkbox">换接前已断电，核清 USB 网口、协议、两端端接及反馈方式。没有其他程序发送控制帧。</label>
+<label class="check"><input type="checkbox">已保存原始帧和接口错误计数。问答模式静默或无有效帧时，不判接收通过。</label>
+<div class="fields">
+<label>JetPack、内核与适配器驱动<input type="text" maxlength="26"></label>
+<label>网口、协议与波特率<input type="text" maxlength="26"></label>
+<label>CAN ID、帧格式及反馈模式<input type="text" maxlength="26"></label>
+<label>时长 / s、有效帧数<input type="text" maxlength="26"></label>
+<label>接收时钟来源与间隔<input type="text" maxlength="26"></label>
+<label>错误、丢弃、溢出<input type="text" maxlength="26"></label>
+</div>
+<div class="fields"><label>断电检查 <select><option>未做</option><option>待核</option><option>异常</option><option>通过</option></select></label><label>静态串口 <select><option>未做</option><option>待核</option><option>异常</option><option>通过</option></select></label><label>CAN 接收 <select><option>未做</option><option>待核</option><option>异常</option><option>通过</option></select></label></div>
+<label>异常、停止原因、待核事项与记录索引
+<textarea rows="2"></textarea></label>
+<aside>意外运动、持续故障、异常限流、异味、发热或接线松脱时立即安全断电。运动前另核峰值供电、制动回馈、急停、防护与现场授权。</aside>
+</section>
+</main>
+<script>
+const rows = [...document.querySelectorAll("tbody tr")];
+function calculate() {
+  let cents = 0;
+  let pending = 0;
+  for (const row of rows) {
+    const [selected, amount] = row.querySelectorAll("input");
+    row.classList.toggle("skip", !selected.checked);
+    if (!selected.checked) continue;
+    if (amount.value === "" || !amount.validity.valid) pending++;
+    else cents += Math.round(Number(amount.value) * 100);
+  }
+  document.getElementById("sum").textContent = "¥" + (cents / 100).toFixed(cents % 100 ? 2 : 0);
+  document.getElementById("pending").textContent = pending + " 项";
+}
+document.querySelector("section").addEventListener("input", calculate);
+document.getElementById("reset").onclick = () => {
+  for (const row of rows) {
+    const [selected, amount] = row.querySelectorAll("input");
+    selected.checked = selected.defaultChecked;
+    amount.value = amount.defaultValue;
+  }
+  calculate();
+};
+calculate();
+</script>
+</html>

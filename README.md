@@ -4,6 +4,8 @@
 
 研究执行器在负载、速度和频率变化时的动力学，尤其关注时延、摩擦、限幅和恢复。目标是根据可获得的历史测量和后续指令，预测输出轴响应，以及仿真控制器移到实机后会出现多大偏差。
 
+**单轴台架 · 2026-12-18**　[数显电源采购、接线与静态验收](docs/25_AK60数显供电与接线验收.md) · [离线采购与验收单](docs/AK60静态验收单.html)　AK60-6 V3.0 KV80 已到货，选用 UTP1306S 在 24 V 下静态检查。Windows 读原厂状态，Orin NX 走隔离 USB-CAN。实物验收及运动均未执行。
+
 ## 从这里接续研究
 
 **[P14 实时闭环结果与接续](docs/24_P14实时闭环结果与接续.md)** · **[离线交互页](docs/P14实时闭环对照.html)** · [逐拍干预](experiments/phase1/p14_cause.md) · [轻量读出](experiments/phase1/p14_lite.md) · [真实反馈重训](experiments/phase1/p14_refit.md) · [完整输入预计算](experiments/phase1/p14_cache.md) · [独立时钟](experiments/phase1/p14_clock.md) · [风险](experiments/phase1/p14_risk.md)
@@ -52,7 +54,7 @@ P11B 的离线工作已按新协议执行。继续研究先读上方汇总和最
 
 新对话从本节、下方当前状态和最近日志开始。完整克隆后执行 `python tools/check_history.py` 可核对记录、提交及相对路径。
 
-**台架准备**　[AK60-6 V3.0 KV80 带板版下单前核对及询价文字](docs/11_AK60到货前核对.md) · [实测采集字段模板](experiments/phase1/bench_channels.csv) · [参数换算与未标定量](docs/07_AK60参数核对.md)
+**台架准备**　[当前接线与检查顺序](docs/25_AK60数显供电与接线验收.md) · [到货前核对与协议依据](docs/11_AK60到货前核对.md) · [实测采集字段模板](experiments/phase1/bench_channels.csv) · [参数换算与未标定量](docs/07_AK60参数核对.md)
 
 ## 同一篇论文中的研究问题
 
