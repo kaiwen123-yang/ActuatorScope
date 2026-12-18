@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>AK60-6 数显供电与静态验收单 · AS-H03</title>
+<title>AK60-6 数显供电与静态验收单 · AS-H04</title>
 <style>
 *{box-sizing:border-box}
 body{background:#edf3f5;color:#142e42;margin:0;font:15px/1.58 "Microsoft YaHei",sans-serif}
@@ -88,13 +88,13 @@ a{color:#18465c;text-decoration:none}
 </style>
 <main>
 <section>
-<header>AS-H03　/　01 采购与接线
+<header>AS-H04　/　01 采购与接线
 <div class="actions"><button type="button" id="reset">重置采购项</button><button type="button" onclick="window.print()">打印或存为 PDF</button></div></header>
 <h1>AK60-6 V3.0 KV80　·　数显电源方案</h1>
-<p>一台带驱动板的关节，已含 UART 线和电源 / CAN 合线。第一阶段用 Windows 读状态，第二阶段用 Orin NX 接收 CAN。</p>
+<p>原配 UART 线和电源 / CAN 合线留用。先在 Windows 读状态，再用 Orin NX 采集 CAN。</p>
 <div class="bar">
 <div><small>已选有价项小计</small><strong class="result" id="sum" aria-live="polite">¥785</strong></div>
-<div><small>已选未计价</small><strong id="pending">2 项</strong></div>
+<div><small>已选未计价</small><strong id="pending">3 项</strong></div>
 <div><small>电机静态检查电压</small><strong>24 V DC</strong></div>
 </div>
 <p class="screen sm">按需勾选，已借到或随附可取消。整行金额可改，空白代表待询价。第 2 页的现场记录不会自动保存，请填完后打印。</p>
@@ -127,10 +127,14 @@ a{color:#18465c;text-decoration:none}
 <td>1 个</td>
 <td>选单通道隔离版，实发固件须匹配 NX 的 SocketCAN 驱动。先拿到商家确认，再下单。</td>
 <td><input type="number" min="0" max="1000000" step="0.01" aria-label="春风 CANable 2.0 隔离版整行金额" placeholder="待询价" value="96"></td></tr>
-<tr><td><label><input type="checkbox" checked>USB 数据连接及 CAN 端子</label> <a href="https://socketcan.com/">参数</a></td>
+<tr><td><label><input type="checkbox" checked>绿联 USB-A 转 Type-C</label> <a href="https://item.jd.com/10113862971511.html">京东</a></td>
+<td>1 根</td>
+<td>USB 3.0，磨砂黑，1 米。确认 CANable 的 Type-C 母口。随附同规格数据线可取消。</td>
+<td><input type="number" min="0" max="1000000" step="0.01" aria-label="绿联 1 米 USB 数据线整行金额" placeholder="待询价" value=""></td></tr>
+<tr><td><label><input type="checkbox" checked>CAN 对插端子</label> <a href="https://socketcan.com/">参数</a></td>
 <td>1 套</td>
-<td>USB-A 可直插或配数据线，H/L 用匹配的端子。随货齐全可取消。确认能夹持原装细线。</td>
-<td><input type="number" min="0" max="1000000" step="0.01" aria-label="USB 数据连接及 CAN 端子整行金额" placeholder="待询价" value=""></td></tr>
+<td>选能可靠夹持白蓝细线的 H/L 端子。随货齐全可取消。</td>
+<td><input type="number" min="0" max="1000000" step="0.01" aria-label="CAN 对插端子整行金额" placeholder="待询价" value=""></td></tr>
 <tr><td><label><input type="checkbox">CAN 终端电阻</label> <a href="https://item.szlcsc.com/754387.html">立创</a></td>
 <td>备 2 只</td>
 <td>120 Ω、±1%、0.5 W。两端各一处，内置或已启用的计入，按缺口补，不叠加。</td>
@@ -139,12 +143,12 @@ a{color:#18465c;text-decoration:none}
 <h2>断电核对三条路径</h2>
 <div class="flow"><b>供电</b> UTP1306S 红 +、黑 − → 直流保护和绝缘端接 → 电机粗红、粗黑。绿色 GND 是保护地。</div>
 <div class="flow"><b>串口</b> Windows USB ↔ R-LINK V3.0 ↔ 原配三芯线 ↔ 电机 UART。细黑 GND、黄 RX、绿 TX 按电机端标记。</div>
-<div class="flow"><b>总线</b> NX USB-A ↔ 隔离 USB-CAN ↔ 电机细白 CAN_H、细蓝 CAN_L。不要直连载板 CAN_TX/RX 孔。</div>
+<div class="flow"><b>总线</b> NX USB-A 口 ↔ 1 米数据线 ↔ CANable Type-C 口。H 接细白、L 接细蓝。勿直连 NX 的 TX/RX 孔。</div>
 <aside>NX 继续用原配 19 V。24 V 仅供电机。线色须对照实发板号和插头标记。标配鳄鱼夹不能悬空搭在短镀锡头上。固定、绝缘、保护和断电条件未满足时，保持电机断电。</aside>
 <footer>2026-12-18 参考价，未核结算和库存。<a href="https://www.atltest.com.cn/Products/ProductShow.aspx?proId=14877">电源参考报价</a> · <a href="https://socketcan.com/">CAN 起价</a> · <a href="https://www.cubemars.com/images/file/202511/AK54-4810-1C-A2%20Driver%20Installation%20Instructions.pdf#page=7">线束和自检</a> · <a href="https://www.cubemars.com/cn/technical-support-and-software-download.html">上位机</a></footer>
 </section>
 <section>
-<header>AS-H03　/　02 现场填写　·　不含运动测试</header>
+<header>AS-H04　/　02 现场填写　·　不含运动测试</header>
 <h1>单轴静态验收记录</h1>
 <p>只勾选已逐项证实的内容。缺测写 NA。使用匿名编号，原图、原始记录和配置保存在受控位置。</p>
 <div class="fields">
