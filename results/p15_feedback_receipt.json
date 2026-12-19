@@ -1,0 +1,40 @@
+{
+  "config": {
+    "cut": 200,
+    "hardware": false,
+    "models": [
+      "gn4",
+      "signed",
+      "base_1440k_fork_5101",
+      "base_1440k_plain_5101",
+      "base_1440k_gru_5101",
+      "base_14400k_fork_5101",
+      "base_14400k_plain_5101",
+      "base_14400k_gru_5101",
+      "long_1440k_fork_5101",
+      "long_1440k_plain_5101",
+      "long_1440k_gru_5101",
+      "long_14400k_fork_5101",
+      "long_14400k_plain_5101",
+      "long_14400k_gru_5101",
+      "more_1440k_fork_5101",
+      "more_1440k_plain_5101",
+      "more_1440k_gru_5101",
+      "more_14400k_fork_5101",
+      "more_14400k_plain_5101",
+      "more_14400k_gru_5101",
+      "tuned_1440k_robust_5101",
+      "tuned_1440k_plain_5101",
+      "tuned_1440k_gru_5101",
+      "tuned_14400k_robust_5101",
+      "tuned_14400k_plain_5101",
+      "tuned_14400k_gru_5101"
+    ],
+    "parents": 32,
+    "plan": "7aded7bc2cb0157252879972825b1454b4b8a8d43361668b10d396209f264c57",
+    "root": 15121903,
+    "seed": 5101,
+    "timed": false
+  },
+  "sha": "1b8ee4ef31bc61edfe071ec2611b3b7fd448947be839ff00d699b5ef7caf3042"
+}

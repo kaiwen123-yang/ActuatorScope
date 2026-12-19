@@ -1,0 +1,21 @@
+{
+  "sha": "ac4f3f2c825cd73bd6d68ce16694e67cf64200e4cc03ed9bf09dc5cba2848786",
+  "keys": [
+    "long_1440k_fork_5101",
+    "long_1440k_plain_5101",
+    "long_1440k_gru_5101",
+    "long_14400k_fork_5101",
+    "long_14400k_plain_5101",
+    "long_14400k_gru_5101"
+  ],
+  "variants": [
+    "unchanged",
+    "quarter",
+    "state",
+    "parameters",
+    "both"
+  ],
+  "parents": 32,
+  "weights": "7aded7bc2cb0157252879972825b1454b4b8a8d43361668b10d396209f264c57",
+  "hardware": false
+}
