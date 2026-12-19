@@ -1,0 +1,118 @@
+{
+  "source": "a8563a6dd9107a343b558fd69bc04c5327368dd9bb14a589ecc8f2c76aaf9013",
+  "lock": "f464a87f3d1dce65b3015bc1471746b31b518b4104f0e1e6fc57ef8b82eb8670",
+  "digest": "b34da169a08e432214ce1a31de8692d85ee67137d9a226892ff6cff7fe45004e",
+  "panel": "shift",
+  "generator": "fad3f0021307ef24ba16d2e4064f7187fc19336d5a0259ed4e37fc40b69c6da2",
+  "mismatches": {
+    "gn4": [
+      0,
+      0.0,
+      94
+    ],
+    "signed": [
+      0,
+      0.0,
+      105
+    ],
+    "eight_1440k_fork_5101": [
+      0,
+      0.0,
+      0
+    ],
+    "eight_1440k_fork_5102": [
+      0,
+      0.0,
+      0
+    ],
+    "eight_1440k_fork_5103": [
+      0,
+      0.0,
+      0
+    ],
+    "eight_1440k_plain_5101": [
+      0,
+      0.0,
+      0
+    ],
+    "eight_1440k_plain_5102": [
+      0,
+      0.0,
+      0
+    ],
+    "eight_1440k_plain_5103": [
+      0,
+      0.0,
+      0
+    ],
+    "eight_1440k_gru_5101": [
+      0,
+      0.0,
+      0
+    ],
+    "eight_1440k_gru_5102": [
+      0,
+      0.0,
+      0
+    ],
+    "eight_1440k_gru_5103": [
+      0,
+      0.0,
+      0
+    ],
+    "eight_14400k_fork_5101": [
+      0,
+      0.0,
+      0
+    ],
+    "eight_14400k_fork_5102": [
+      0,
+      0.0,
+      0
+    ],
+    "eight_14400k_fork_5103": [
+      0,
+      0.0,
+      0
+    ],
+    "eight_14400k_plain_5101": [
+      0,
+      0.0,
+      0
+    ],
+    "eight_14400k_plain_5102": [
+      0,
+      0.0,
+      0
+    ],
+    "eight_14400k_plain_5103": [
+      0,
+      0.0,
+      0
+    ],
+    "eight_14400k_gru_5101": [
+      0,
+      0.0,
+      0
+    ],
+    "eight_14400k_gru_5102": [
+      0,
+      0.0,
+      0
+    ],
+    "eight_14400k_gru_5103": [
+      0,
+      0.0,
+      0
+    ]
+  },
+  "torch": "2.8.0+cu128",
+  "numpy": "2.3.2",
+  "seed": [
+    5101,
+    5102,
+    5103
+  ],
+  "trained": false,
+  "hardware": false
+}
