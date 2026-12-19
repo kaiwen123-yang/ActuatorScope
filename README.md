@@ -8,6 +8,10 @@
 
 ## 从这里接续研究
 
+**[P16 从下一拍反馈检验首动作价值](experiments/phase1/p16_protocol.md)** · [P15 交接与启动](experiments/phase1/p16_start.md) · [33 项对照](experiments/phase1/p16_design.csv) · [算法](experiments/phase1/p16_model.md) · [分组与判据](experiments/phase1/p16_validation.md) · [设计依据](experiments/phase1/p16_evidence.md)
+
+已核对 P15 最终结果。P16 从已有模拟开发组的离线复算开始，保留 1.44M 与 14.4M 八遍模型、同头普通 Transformer、GRU、GN4 和 signed。先区分一次选案、首动作限制和后续重规划，检查指令通道与高代价错误。
+
 **[P15 模型容量、隐状态与闭环收益](docs/26_P15模型容量与闭环研究结果.md)** · **[离线交互页](docs/P15模型规模与反事实预测.html)** · [四世界推演](experiments/phase1/p15_world.md) · [训练量对照](experiments/phase1/p15_exposure.md) · [128 组闭环复查](experiments/phase1/p15_replay.md) · [指令通道辨识](experiments/phase1/p15_drive.md)
 
 P15 以 1.44M 为参照，实训 0.10M 至 14.40M 五档模型。用 4,096 个模拟训练组训练八遍后，在 128 个新开发组上，1.44M 和 14.4M ForkFormer 的闭环跟踪误差分别比 GN4-49 低 0.272 和 0.407 mrad。14.4M 相对同规模普通 Transformer 和 GRU 的差值区间仍跨零。收益集中于第一类任务，部分回合出现高代价误选。下一步保留两档容量，重点检验驱动时延、滤波和限幅的辨识能否减少这些误选。
