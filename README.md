@@ -8,11 +8,22 @@
 
 ## 从这里接续研究
 
+**[P15 模型容量、隐状态与闭环收益](docs/26_P15模型容量与闭环研究结果.md)** · **[离线交互页](docs/P15模型规模与反事实预测.html)** · [四世界推演](experiments/phase1/p15_world.md) · [训练量对照](experiments/phase1/p15_exposure.md) · [128 组闭环复查](experiments/phase1/p15_replay.md) · [指令通道辨识](experiments/phase1/p15_drive.md)
+
+P15 以 1.44M 为参照，实训 0.10M 至 14.40M 五档模型。用 4,096 个模拟训练组训练八遍后，在 128 个新开发组上，1.44M 和 14.4M ForkFormer 的闭环跟踪误差分别比 GN4-49 低 0.272 和 0.407 mrad。14.4M 相对同规模普通 Transformer 和 GRU 的差值区间仍跨零。收益集中于第一类任务，部分回合出现高代价误选。下一步保留两档容量，重点检验驱动时延、滤波和限幅的辨识能否减少这些误选。
+
+在干净副本运行 `python -B tools/p15_verify.py --jobs 6` 可复核公开结果。P15 是不设计算截止时间的闭环仿真。实时对照仍见 P14。正式留出保持隔离，未操作单电机、PiPER-H 或 NX。
+
+<details>
+<summary>P14 实时闭环与交互页</summary>
+
 **[P14 实时闭环结果与接续](docs/24_P14实时闭环结果与接续.md)** · **[离线交互页](docs/P14实时闭环对照.html)** · [逐拍干预](experiments/phase1/p14_cause.md) · [轻量读出](experiments/phase1/p14_lite.md) · [真实反馈重训](experiments/phase1/p14_refit.md) · [完整输入预计算](experiments/phase1/p14_cache.md) · [独立时钟](experiments/phase1/p14_clock.md) · [风险](experiments/phase1/p14_risk.md)
 
 P14 以 GN4-49、同头普通 Transformer 和 GRU 为对照，已完成 42 份末步训练与 270,336 个主机模拟时钟决策。保留 200 槽观测、预计算已承诺指令的响应后，轻量主模型与 GN4 各有 3,004/3,072 拍主解按时。实际跟踪差的区间跨零。提前冻结辨识虽能提高及时率，却增加了跟踪误差。继续保留 GN4-49 和 200 槽对照，不据此宣布实物或结构优势。
 
 在干净工作副本运行 `python -B tools/p14_verify.py --jobs 6`。打开仓库内的 P14 HTML 即可切换任务、时窗、读出与风险条件。未开封正式留出；单电机和 PiPER-H 现场运动仍须另行确认。
+
+</details>
 
 <details>
 <summary>P13 开发记录与交互页</summary>
@@ -69,6 +80,11 @@ P11B 的离线工作已按新协议执行。继续研究先读上方汇总和最
 
 ## 当前状态
 
+**2026-12-19 · AS-P15Z**　[P15 总表与复算](docs/26_P15模型容量与闭环研究结果.md)。0.10M 至 14.40M 五档均已实训。新开发组上两档大模型相对 GN4-49 有小幅仿真闭环收益，物理敏感度注意力的独立优势仍待验证。
+
+<details>
+<summary>P15 的 12 项开发记录与逐项证据</summary>
+
 **2026-12-19 · AS-P15V**　[P15 离线交互页](docs/P15模型规模与反事实预测.html)可切换数据分布、任务、容量、训练次数及反馈对照。新增 [P15 公开复核入口](tools/p15_verify.py)。
 
 **2026-12-19 · AS-P15H**　[八遍模型的三种子滚动复查](experiments/phase1/p15_replay.md)。新 128 父上 1.44M 与 14.4M 相对 GN4 的全段 RMS 分别少 0.272 与 0.407 mrad。相对普通 Transformer 仍无稳定优势。
@@ -92,6 +108,8 @@ P11B 的离线工作已按新协议执行。继续研究先读上方汇总和最
 **2026-12-19 · AS-P15D**　[四世界生成与隐状态学习](experiments/phase1/p15_world.md)。完成 451,584 案数据和 11 种结构通路自检。1.44M 参照网络实际 1,441,068 个参数。
 
 **2026-12-19 · AS-P15A**　[P15 多规模性能试验登记](experiments/phase1/p15_protocol.md)。先验证切点状态、动力学与 49 案分叉预测。保留 1.44M 参照、14.4M 大模型与同权限对照。
+
+</details>
 
 **2026-12-16 · AS-P14Z [本轮结果与复算](docs/24_P14实时闭环结果与接续.md)**。同核向量化和预计算改善了控制时序，完整闭环未证明物理注意力独立优势。干净副本的 P11、P13、P14 复核通过。
 
