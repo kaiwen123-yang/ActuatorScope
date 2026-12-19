@@ -1,0 +1,44 @@
+{
+  "config": {
+    "cut": 200,
+    "driver": "44ed2fe9611bfd23378e4be848fe8db17f494e7a9411227a9d522d350225cad6",
+    "hardware": false,
+    "input": "736236da2939ee2429e25b400add80bd681ae9c7673743f4ff24a27a88ac7109",
+    "methods": [
+      "gn4",
+      "signed",
+      "eight_1440k_fork_5101",
+      "eight_1440k_fork_5102",
+      "eight_1440k_fork_5103",
+      "eight_1440k_plain_5101",
+      "eight_1440k_plain_5102",
+      "eight_1440k_plain_5103",
+      "eight_1440k_gru_5101",
+      "eight_1440k_gru_5102",
+      "eight_1440k_gru_5103",
+      "eight_14400k_fork_5101",
+      "eight_14400k_fork_5102",
+      "eight_14400k_fork_5103",
+      "eight_14400k_plain_5101",
+      "eight_14400k_plain_5102",
+      "eight_14400k_plain_5103",
+      "eight_14400k_gru_5101",
+      "eight_14400k_gru_5102",
+      "eight_14400k_gru_5103"
+    ],
+    "paired": true,
+    "parents": 128,
+    "primary": "eight_1440k_fork",
+    "reference": "gn4",
+    "root": 15121911,
+    "seeds": [
+      5101,
+      5102,
+      5103
+    ],
+    "timed": false,
+    "weights": "f464a87f3d1dce65b3015bc1471746b31b518b4104f0e1e6fc57ef8b82eb8670"
+  },
+  "protocol": "6285162741be5dcb26270b66be4eee5c46f22f6d9204642000f2681f563701ce",
+  "sha": "12cf1729863d49757f84eb2d2c167455ea6d15c4b6e015667be1ccc5aabd772d"
+}
