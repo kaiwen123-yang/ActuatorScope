@@ -10,6 +10,8 @@
 
 **[P16 从下一拍反馈检验首动作价值](experiments/phase1/p16_protocol.md)** · [P15 交接与启动](experiments/phase1/p16_start.md) · [33 项对照](experiments/phase1/p16_design.csv) · [算法](experiments/phase1/p16_model.md) · [分组与判据](experiments/phase1/p16_validation.md) · [设计依据](experiments/phase1/p16_evidence.md)
 
+**[C 组首批 32 父反馈推演](experiments/phase1/p16_shadow.md)**　同预算下预测反馈比无新测量平均降低 0.192 mrad，与错配反馈、原 GN4 的差值区间跨零。首 17 ms 的有效反馈仅在 17/256 段可区分动作。下一步用同一开发根剩余父组复查。
+
 **[A/B 离线复算与 43,008 个单拍干预](experiments/phase1/p16_ab.md)**　完成八遍模型和物理对照 61,440 个原生选择核对。增载增摩擦组中，1.44M 相对 GN4 的静态遗憾少 0.380 mrad，其中 0.267 来自首段确定后的尾段。只改第一拍、后续交回 GN4 时，两种容量均未获稳定改善。
 
 **[P15 模型容量、隐状态与闭环收益](docs/26_P15模型容量与闭环研究结果.md)** · **[离线交互页](docs/P15模型规模与反事实预测.html)** · [四世界推演](experiments/phase1/p15_world.md) · [训练量对照](experiments/phase1/p15_exposure.md) · [128 组闭环复查](experiments/phase1/p15_replay.md) · [指令通道辨识](experiments/phase1/p15_drive.md)

@@ -1,0 +1,40 @@
+{
+  "config": {
+    "root": 16000101,
+    "methods": [
+      "gn4",
+      "C2",
+      "C3",
+      "C4",
+      "C3_one",
+      "C3_four"
+    ],
+    "cut": 200,
+    "streams": [
+      1,
+      2,
+      4
+    ],
+    "timed": false,
+    "hardware": false,
+    "source": {
+      "p16_shadow.py": "6cc49d7cbdf2f6b57c7df7064c6ae11171d9571f48f11cc79b047f7a78f1c2e0",
+      "p16_shadow.cpp": "f3e02f19d500c024ec04762a305a08788c1ce829f8966934f23fdd4c5d0b0fc9",
+      "p16_intervene.py": "69d055a99ce38192ca6f5b3297c80a791e8c8c23f2fff50529659e3a5162dd7c",
+      "p15_data.py": "d6509eaaa7b691f62d3d28c671e44ffc7df1ca19d8c9a7735a3fb1df6943df19",
+      "p13_core.cpp": "9d316aef4da24b032eb7232f2477f7c56cf3953821481b6aaa6bb860c63e840e",
+      "p12_core.cpp": "daadfad1fe67e725568a76f294276c1e430d0762404a51755052bce8cb000545",
+      "p11_step.cpp": "d70b5a4c7c1bc8ca4537f7f61a1ed4b08627b10355207b4dcaff4c4ee1d70937",
+      "p13_data.py": "9094b48fb18ec87084a7813a281f1834717857df44171888d37782d7e86b3825",
+      "p13_runtime.py": "9158e31e9268966ec6ac1718f89b941b8f0ccd24ee156b700f392b0be7143fb8",
+      "p14_cause_core.cpp": "cf5e6405617dc6ba0c25f7e46ebbc3f448fac67a96de03792dc8740834b0fc25",
+      "p14_cause_api.py": "8f987d6b071ad5179251fd724515d34718fe6efab5136ddffa082334992975d6",
+      "p13_menu_views.py": "e39c48a08e36767313a857c163782985de9a8d3c65f7809be44384cdae4d9207",
+      "p13_contact_menu.py": "7a8e5c4e974603f243f02824400170f386355c98d00928e2386537d62a662883",
+      "p13_contact_precision.py": "7c7beaa4cfe1eae4b8c2043c24a57e0cdb312ed41f53d0669973751113fa0a4b"
+    }
+  },
+  "sha": "88453d1faeca2b081a82fba8327e3802fcf04da984568b24b9089bc859f2e643",
+  "parents": 32,
+  "replay": true
+}
