@@ -1,0 +1,17 @@
+{
+  "cfg": {
+    "sha": "10664ff2d292baeca56a45df3b287c37401b93845a517c657e4a205fa1ce0c58",
+    "code": "e5b598b85f58ca01c6ab81b782e971251646e2fb93ed10b3c22ec382cf1fc70d",
+    "roots": {
+      "new": 15121909,
+      "load": 15121910
+    },
+    "weights": "7aded7bc2cb0157252879972825b1454b4b8a8d43361668b10d396209f264c57",
+    "ridge": 100,
+    "training": 1024,
+    "parents": 128,
+    "hardware": false
+  },
+  "trained": "2b21768dbe361d45a02e071616e4352fa80f7744ee3e308ef5081795ccf66c75",
+  "stats": "09a5ef60d8983fd4e48b88ed54c35ffee90b98557378cd984ee25f5c9b2c854d"
+}
