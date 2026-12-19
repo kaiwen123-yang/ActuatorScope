@@ -8,6 +8,8 @@
 
 ## 从这里接续研究
 
+**[P16 实验设计与 P15 交接条件](experiments/phase1/p16_protocol.md) · 仅规划，尚未启动。** 等 P15 全部实验与追加验证完成并复核最终结果，再确定基线和预算。主问题是同等搜索下，预测下一拍可见反馈能否让当前动作改善整段控制。 [设计依据](experiments/phase1/p16_evidence.md) · [算法](experiments/phase1/p16_model.md) · [数据与判据](experiments/phase1/p16_validation.md) · [逐项对照](experiments/phase1/p16_design.csv)
+
 **[P14 实时闭环结果与接续](docs/24_P14实时闭环结果与接续.md)** · **[离线交互页](docs/P14实时闭环对照.html)** · [逐拍干预](experiments/phase1/p14_cause.md) · [轻量读出](experiments/phase1/p14_lite.md) · [真实反馈重训](experiments/phase1/p14_refit.md) · [完整输入预计算](experiments/phase1/p14_cache.md) · [独立时钟](experiments/phase1/p14_clock.md) · [风险](experiments/phase1/p14_risk.md)
 
 P14 以 GN4-49、同头普通 Transformer 和 GRU 为对照，已完成 42 份末步训练与 270,336 个主机模拟时钟决策。保留 200 槽观测、预计算已承诺指令的响应后，轻量主模型与 GN4 各有 3,004/3,072 拍主解按时。实际跟踪差的区间跨零。提前冻结辨识虽能提高及时率，却增加了跟踪误差。继续保留 GN4-49 和 200 槽对照，不据此宣布实物或结构优势。
