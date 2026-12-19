@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';style-src 'unsafe-inline';script-src 'unsafe-inline'">
+<title>ActuatorScope · P15 模型规模与反事实预测</title>
+<style>__STYLES__
+header{background:#122e3c;border-color:#6bd5ba}nav a{background:#244756}header p{color:#d6e7e7}
+.controls{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;position:sticky;top:0;background:#edf2ef;z-index:5;gap:10px;padding:12px 0;margin-bottom:-10px}
+.controls label{font-size:15px}.controls small{font-size:12px}.frame svg{display:block;min-width:630px;width:100%}
+.metric b{font-size:21px}.metric{border-top:2px solid #82bcb3}td:first-child{font-weight:600}
+details{margin-top:20px}h3{font-size:17px;margin:25px 0 5px}.muted{color:#6f7976}
+.label{display:flex;gap:14px;align-items:center;flex-wrap:wrap;font-size:13px}.label b{font-size:14px}td.keyval{color:var(--teal);font-weight:bold}
+#scaleTable tr:nth-child(3){background:#f1f8f4}#dataInfo{font-size:14px}
+@media(max-width:700px){.controls small{display:none}.metric b{font-size:16px}.controls label{font-size:13px}section{padding:16px 11px}.controls{position:static}}
+</style></head><body>
+<header><div><aside>ACTUATORSCOPE　 /　 P15　 ·　 2026.12.19</aside>
+<h1>模型更大，动作选得更好吗？</h1>
+<p>五档参数量　·　四个动力学假设　·　49 条反事实轨迹。查看状态辨识、预测误差和真实模拟反馈下的差异。</p>
+<nav><a href="#scale">规模</a><a href="#duration">训练量</a><a href="#sensitivity">物理注意力</a><a href="#feedback">闭环</a><a href="#drive">驱动辨识</a></nav></div></header>
+<main>
+<div class="controls"><div class="pick">
+<label>面板<select id="panel"><option value="repeat">同分布</option><option value="shift">增载与摩擦偏移</option></select></label>
+<label>任务<select id="task"><option value="0">四任务合计</option><option value="1">T1　增益</option><option value="2">T2　换向</option><option value="3">T3　恢复</option><option value="4">T4　周期</option></select></label></div>
+<small>离线模拟开发结果 · 各模型独立决策后再求种子均值</small></div>
+<section id="scale"><div class="top"><h2><span>01</span>五种容量，同样的物理先验</h2>
+<label>查看指标<select id="metric"><option value="regret">一次选案遗憾</option><option value="effect">动作差 RMS</option><option value="position">位置 RMS</option><option value="energy">能量分数</option><option value="cut_load">切点负载角绝对误差</option><option value="state">归一化状态误差</option><option value="worst1">最坏 1% 遗憾</option></select></label></div>
+<p id="dataInfo"></p><div class="label" id="keys"></div>
+<div class="frame" id="plot"></div><div class="frame" id="scaleTable"></div>
+<p id="comparison" class="note" aria-live="polite"></p>
+<details><summary>如何读这组结果</summary>各模型使用相同历史与未来候选。每个世界独立演进，再按后验聚合。位置比较 49 案模拟曲线，动作差比较 48 个非锚点案的相对响应。遗憾是选中案的实际 RMS 减同一段最小 RMS。能量分数同时评估位置与世界分布。每个父含 8 段；区间按父重抽 10,000 次。规模从 0.10M 到 14.40M，横轴是五档类别，纵轴为当前面板范围。均为越低越好。</details></section>
+<section id="duration"><div class="top"><h2><span>02</span>更新次数和训练数据</h2><label>编码器<select id="kind"><option value="fork">ForkFormer</option><option value="plain">普通 Transformer</option><option value="gru">GRU</option></select></label></div>
+<p>第一批独立根。前两行使用 1,024 个训练父，第三行使用 4,096 个训练父。控制总更新次数时，增大数据量会减少每段看过的次数。</p>
+<div class="frame" id="budget"></div>
+<h3>固定 4,096 个训练父，增加完整遍历次数</h3><p>第二批新根单独计分。三行均沿用同一批模型与优化器的训练轨迹。不会按结果挑选最优检查点。</p>
+<div class="frame" id="pass"></div><p class="note" id="passnote"></p></section>
+<section id="sensitivity"><div class="top"><h2><span>03</span>状态和物理敏感度参与了多少</h2>
+<label>参数量<select id="size"><option value="1440k">1.44M</option><option value="14400k">14.4M</option></select></label></div>
+<p>第一批新根的固定权重干预，只覆盖合计。每次仅改变一条连接，不重训。改变首动作的分母含三个种子。</p>
+<div id="route" class="frame"></div>
+<h3>第二批新根的显式状态传播</h3><p>将估计的负载角、速度和有符号作用直接纳入轨迹。下表保留上方任务选择。</p><div class="frame" id="coupled"></div></section>
+<section id="feedback"><div class="top"><h2><span>04</span>逐拍执行后还剩多少收益</h2>
+<label>训练目标<select id="series"><option value="base">主训练</option><option value="tuned">分布损失对照</option></select></label></div>
+<p>单独的 64 父新根，同分布，三种子。每 17 ms 只执行当前动作，真实模拟对象产生反馈后重新规划。这里报告全程跟踪误差，没有计算截止或硬件实发结论。</p>
+<div class="frame" id="closed"></div>
+<h3>八遍训练与显式状态传播的反馈复查</h3>
+<p>取第二批所选面板前 32 父。两类模型分别采用 4,096 训练父八遍与 1,024 训练父四遍，训练预算不同。只与各自同预算模型比较。首次执行计划和滚动跟踪均为 RMS。</p>
+<div class="frame" id="last"></div>
+<h3>固定八遍权重，另取 128 父复查</h3><p>第三组仅为同分布，根 15121911。每个模型只对照同一批真实模拟执行。区间按独立父配对，改善与退步数按父计。</p>
+<div class="frame" id="confirm"></div><p id="pairing" class="note"></p></section>
+<section id="drive"><h2><span>05</span>从可见历史识别指令通道</h2><p>两个独立的 128 父面板。直接替换或仅在相同历史拟合改善时替换四个驱动量。使用训练标签拟合线性头，预测时不提供真值。以下均为一次选案遗憾。</p>
+<div class="frame" id="probes"></div><p class="note">知道设备的真实时延与滤波参数能带来的改善，和可从现有测量获得的改善分别计分。此处不显示特权结果。</p></section>
+<footer>各面板是开发数据。改变种子、时段或物理假设不增加独立父数。没有访问正式留出或控制设备。详情见仓库 P15 总报告。</footer></main>
+<script>
+"use strict";
+const data=__DATA__, el=k=>document.getElementById(k), pick=k=>el(k).value, num=(v,p=4)=>Number(v).toFixed(p);
+const S=["100k","450k","1440k","4800k","14400k"],labels=["0.10M","0.45M","1.44M","4.80M","14.40M"],names={fork:"ForkFormer",plain:"普通 Transformer",gru:"GRU",gn4:"GN4-49",signed:"signed"};
+const hues={fork:"#007569",plain:"#385b96",gru:"#b45029",gn4:"#5f7274"};
+const table=(id,h,rows)=>el(id).innerHTML="<table><thead><tr>"+h.map(a=>"<th>"+a+"</th>").join("")+"</tr></thead><tbody>"+rows.map(row=>"<tr>"+row.map(v=>"<td>"+v+"</td>").join("")+"</tr>").join("")+"</tbody></table>";
+function chart(lines){
+ const values=Object.values(lines).flat(),mi=Math.min(...values),ma=Math.max(...values),pad=Math.max((ma-mi)*.15,.0001),lo=mi-pad,hi=ma+pad;
+ const y=v=>244-213*(v-lo)/(hi-lo),x=i=>120+175*i;
+ let t='<svg viewBox="0 0 910 290" role="img" aria-label="当前指标的五档参数量对照"><rect x="393" y="20" width="154" height="235" rx="5" fill="#eef6f1"/>';
+ for(let i=0;i<5;i++){let v=lo+(hi-lo)*i/4;t+='<path d="M80 '+y(v)+' H880" stroke="#d3e2df"/><text x="69" y="'+(y(v)+5)+'" text-anchor="end" font-size="14" fill="#476461">'+num(v,4)+'</text><text x="'+x(i)+'" y="278" font-size="15" text-anchor="middle" fill="#233d40">'+labels[i]+'</text>'}
+ for(const k of ["gn4","plain","gru","fork"]){t+='<polyline fill="none" stroke="'+hues[k]+'" stroke-width="'+(k==="fork"?3.8:2.2)+'" stroke-dasharray="'+(k==="gn4"?"7 6":"none")+'" points="'+lines[k].map((v,i)=>x(i)+","+y(v)).join(" ")+'"/>';lines[k].forEach((v,i)=>{t+='<circle cx="'+x(i)+'" cy="'+y(v)+'" r="4.4" fill="'+hues[k]+'" stroke="white"><title>'+names[k]+' · '+labels[i]+' · '+num(v,6)+'</title></circle>'})}
+ el("plot").innerHTML=t+"</svg>";
+ el("keys").innerHTML=Object.entries(hues).map(([k,c])=>'<b style="color:'+c+'">● '+names[k]+'</b>').join("");
+}
+function draw(){
+ const panel=pick("panel"),task=+pick("task"),m=pick("metric"),size=pick("size"),kind=pick("kind");
+ const base=k=>data[panel].find(r=>r.task===task&&r.model===k);
+ const deep=k=>data.depth.find(r=>r.panel===panel&&r.task===task&&r.name===k);
+ const gn=base("gn4"),lines={};
+ for(const k of ["fork","plain","gru"])lines[k]=S.map(s=>base("base_"+s+"_"+k)[m]);
+ lines.gn4=S.map(s=>gn[m]);chart(lines);
+ const unit=m==="state"?"归一化单位":"mrad";
+ el("dataInfo").textContent=gn.parents+" 个独立父 · "+gn.segments+" 段 · 1,024 次更新 · 三个种子 · "+unit+"，越低越好。阴影为 NeuralActuator 的参数量参照。";
+ table("scaleTable",["容量","实际参数量","ForkFormer","普通 Transformer","GRU","GN4-49"],S.map((s,i)=>[labels[i],base("base_"+s+"_fork").params.toLocaleString("en-US"),...["fork","plain","gru","gn4"].map(k=>num(lines[k][i],5))]));
+ const c=data[panel+"_pairs"].find(r=>r.model==="base_1440k_fork"&&r.control==="gn4"&&r.metric===m);
+ el("comparison").textContent=!task&&c?"1.44M ForkFormer 减 GN4 为 "+num(c.mean,5)+" "+unit+"，95% 配对区间 ["+num(c.low,5)+", "+num(c.high,5)+"]。":"各项是当前分组的观测均值。请勿从均值排序推断显著性。";
+ const header=["条件","1.44M 位置","动作差","遗憾","14.4M 位置","动作差","遗憾"];
+ const row=(k,f)=>["1440k","14400k"].flatMap(s=>{const r=f(k+"_"+s+"_"+kind);return [num(r.position),num(r.effect),num(r.regret)]});
+ table("budget",header,[["1,024 步 · 原数据",...row("base",base)],["2,048 步 · 原数据",...row("long",base)],["2,048 步 · 四倍数据",...row("more",base)]]);
+ table("pass",header,[["两遍 · 2,048 步",...row("two",deep)],["四遍 · 4,096 步",...row("four",deep)],["八遍 · 8,192 步",...row("eight",deep)]]);
+ const d=s=>deep("eight_"+s+"_"+kind).regret-deep("two_"+s+"_"+kind).regret;
+ el("passnote").textContent="从两遍到八遍，1.44M 与 14.4M 的一次选案遗憾差分别为 "+num(d("1440k"))+"、"+num(d("14400k"))+" mrad。负数表示下降。";
+ const desc={intact:"未改变",memory_zero:"时间记忆清零",state_prior:"恢复先验状态",prior_weight:"恢复原权重",no_route:"去物理偏置",shift_route:"错移偏置",no_sign:"去方向",uniform:"均匀注意力"};
+ table("route",["干预","改变首案 / 总数","位置","动作差","选案遗憾"],data.routes.filter(r=>r.panel===panel&&r.size===size).map(r=>[desc[r.case],r.changed_first+" / "+r.decisions,num(r.position,5),num(r.effect,5),num(r.regret,5)]));
+ const variants=[["原主模型","base","fork"],["显式状态传播","coupled","fork"],["恢复先验状态","prior","fork"],["去强度偏置","noroute","fork"],["同头普通 Transformer","coupled","plain"],["同头 GRU","coupled","gru"]];
+ table("coupled",["构型","位置","动作差","遗憾","切点负载角"],variants.map(([title,e,k])=>{const r=deep(e+"_"+size+"_"+k);return [title,num(r.position),num(r.effect),num(r.regret),num(r.cut_load)]}));
+ const tag=pick("series");
+ table("closed",["方法","父数","跟踪 RMS","最差 5% 父","较 GN4 多损失 1 mrad 以上"],data.roll.filter(r=>r.task===task&&(["gn4","signed"].includes(r.method)||r.method.startsWith(tag+"_"+size+"_"))).map(r=>[names[r.method]||names[r.method.split("_").at(-1)]||({robust:"可靠性路由",energy:"只改能量损失"})[r.method.split("_").at(-1)],r.parents,num(r.tracking),num(r.worst5),r.over1+" / "+(r.seeds*r.histories)]));
+ const probes=data.clock.filter(r=>r.panel===(panel==="repeat"?"new":"load")&&r.task===task);
+ const late=data.final.filter(r=>r.panel===panel&&r.task===task&&(["gn4","signed"].includes(r.model)||r.model.includes("_"+size+"_")));
+ showFeedback(late);
+ const extra=data.replica.filter(r=>r.task===task&&(["gn4","signed"].includes(r.model)||r.model.includes("_"+size+"_")));
+ table("confirm",["同分布复查","父数","跟踪 RMS","最坏 5% 父","多损失超过 1 mrad"],extra.map(r=>[names[r.model]||names[r.model.split("_").at(-1)],r.parents,num(r.tracking),num(r.worst5),r.over1+" / "+(r.segments*r.seeds)]));
+ const contrast=data.diff.find(r=>r.task===task&&r.model==="eight_"+size+"_fork"&&r.control==="gn4");
+ el("pairing").textContent="本组 ForkFormer 减 GN4 为 "+num(contrast.mean,5)+" mrad，95% 区间 ["+num(contrast.low,5)+", "+num(contrast.high,5)+"]。"+contrast.better+" 父改善，"+contrast.worse+" 父退步。";
+ const P=k=>probes.find(r=>r.policy===k);
+ table("probes",["特征","直接遗憾","筛后遗憾","筛后最坏 1%","筛后超 5 mrad"],[["GN4","gn4"],["物理提议","bank"],["原始历史","raw"],...[ "fork","plain","gru"].map(k=>[names[k],size+"_"+k+"_5101"])].map(([l,k])=>{let a=P(k==="gn4"?k:k+"_all"),b=P(k==="gn4"?k:k+"_accept");return [l,num(a.regret),num(b.regret),num(b.worst1),b.over5]}));
+}
+function showFeedback(late){
+ table("last",["方案","首次计划","滚动跟踪","最坏 5% 父","较 GN4 多损失超过 1 mrad"],late.map(r=>{
+ const parts=r.model.split("_"),title=parts.length===1?names[r.model]:(parts[0]==="eight"?"八遍 · ":"显式 · ")+names[parts[2]];
+ return [title,num(r.first),num(r.tracking),num(r.worst5),r.over1+" / "+(r.histories*r.seeds)];
+ }));
+}
+document.querySelectorAll("select").forEach(s=>s.onchange=draw);draw();
+</script></body></html>
