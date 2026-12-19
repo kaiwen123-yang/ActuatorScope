@@ -1,0 +1,27 @@
+{
+  "config": {
+    "parent_receipt": "882a4ab61e31fecc13aef0b949153b200837d236787451b50fabb12d29b89256",
+    "code": "3d2c5ab4fbbcb275c5a5508cdd79d570be44c6ace6f5d89948d77ac71041dc53",
+    "protocol": "b3ae85d967c410eba0f51b996f7b15546a768a21",
+    "first": 32,
+    "count": 96,
+    "root": 16000101,
+    "hardware": false
+  },
+  "verified": true,
+  "sha": "32d8a2dce9bbb7ff17563d098949b70f021c654a6a877ca5586501f80e1847f5",
+  "starts": [
+    32,
+    40,
+    48,
+    56,
+    64,
+    72,
+    80,
+    88,
+    96,
+    104,
+    112,
+    120
+  ]
+}

@@ -13,7 +13,7 @@ ROOT=OUT.parent
 METHODS=("gn4","C2","C3","C4","C3_one","C3_four")
 
 
-def check():
+def check(repeat=False):
     file=OUT/"p16_shadow.npz"
     meta=json.loads(file.with_suffix(".json").read_text())
     cfg=meta["config"]
@@ -27,12 +27,19 @@ def check():
         # two pre-P13 translation units with CRLF on Windows.
         content=paths[0].read_bytes().replace(b"\r\n",b"\n")
         assert hashlib.sha256(content).hexdigest()==digest,name
+    if repeat:
+        from p16_recheck import specification,STARTS
+        file=OUT/"p16_recheck.npz"
+        receipt=json.loads(file.with_suffix(".json").read_text())
+        assert receipt["config"]==specification() and receipt["verified"]
+        assert receipt["starts"]==list(STARTS) and receipt["sha"]==hash_file(file)
+    n=768 if repeat else 256
     with np.load(file,allow_pickle=False) as f:
         data={k:f[k] for k in f.files}
     act,gn,own,y,q,p,ch=[data[k] for k in ("acts","local","choices","tracking","q","opening","changes")]
-    assert act.shape==gn.shape==(256,6,12) and own.shape==(256,6,12,5)
-    assert q.shape==(256,7) and ch.shape==(256,6,12,2)
-    assert p.shape==(256,5,7) and y.shape==(256,6) and data["nodes"].shape==(256,)
+    assert act.shape==gn.shape==(n,6,12) and own.shape==(n,6,12,5)
+    assert q.shape==(n,7) and ch.shape==(n,6,12,2)
+    assert p.shape==(n,5,7) and y.shape==(n,6) and data["nodes"].shape==(n,)
     assert all(np.isfinite(v).all() for v in data.values())
     assert (act>=0).all() and (act<7).all()
     assert 0<=ch.min() and ch.max()<=56 and (ch[:,:,:,1]<=ch[:,:,:,0]).all()
@@ -58,6 +65,7 @@ def check():
 
 
 def observability(d):
+    parents=32
     path=OUT/"p16_visible.npz"
     meta=json.loads(path.with_suffix(".json").read_text())
     assert meta["source"]==hash_file(OUT/"p16_shadow.npz")
@@ -75,7 +83,7 @@ def observability(d):
     np.testing.assert_array_equal(ids,review)
     large=np.ptp(q,axis=1)>1.
     records=[]
-    for task,ix in sets(32):
+    for task,ix in sets(parents):
         for horizon in (17,34,51,100,200):
             rr=t[ix,0]<horizon
             mm=t[ix,1:].min(1)<horizon
@@ -94,14 +102,71 @@ def observability(d):
     return records,cases
 
 
-def run(write):
-    d=check()
+def stratified(d, parents):
+    """Same set of parent draws across the three comparisons and nonlinear risk statistics."""
+    rng=np.random.default_rng(111217)
+    p=parents//4
+    tracking=d["tracking"].reshape(parents,8,6)
+    refs=(1,0,3)
+    k=math.ceil(parents*8*.01)
+    def summarize(y):
+        c=y[:,:,2:3]-y[:,:,refs]
+        avg=c.mean(1)
+        tails=np.partition(y,-k,axis=1)[:,-k:].mean(1)
+        tail=tails[:,2:3]-tails[:,refs]
+        hurt=(y-y[:,:,:1]>1.).mean(1)
+        return np.stack([avg,tail,hurt[:,2:3]-hurt[:,refs]],axis=1)
+    observed=summarize(tracking.reshape(1,-1,6))[0]
+    out=[]
+    for _ in range(100):
+        ids=rng.integers(p,size=(100,p,4))*4+np.arange(4)
+        out.append(summarize(tracking[ids].reshape(100,parents*8,6)))
+    boot=np.concatenate(out,axis=0)
+    lo,hi,cl,ch=np.quantile(boot,[.025,.975,.025/3,1-.025/3],axis=0)
+    return [dict(parents=parents,quantity=q,method="C3",control=METHODS[ref],
+           mean=observed[j,i],low95=lo[j,i],high95=hi[j,i],low_three=cl[j,i],high_three=ch[j,i])
+           for i,ref in enumerate(refs) for j,q in enumerate(("tracking","worst1","rate_delta"))]
+
+
+def upper_once(events,total,alpha=.05):
+    """One-sided exact binomial upper limit for parent-level harm."""
+    if events==total:
+        return 1.
+    low,high=0.,1.
+    for _ in range(72):
+        mid=(low+high)*.5
+        cdf=math.fsum(math.comb(total,i)*mid**i*(1.-mid)**(total-i)
+                      for i in range(events+1))
+        if cdf>alpha:
+            low=mid
+        else:
+            high=mid
+    return high
+
+
+def lag(d):
+    info=json.loads((OUT/"p16_lag.json").read_text())
+    assert (info["root"],info["first"],info["parents"],info["control"])==(16000101,32,96,"tail_0")
+    for k,s in (("source","p16_lag.py"),("visible","p16_visible.py")):
+        assert info[k]==hash_file(ROOT/"tools"/s)
+    t=np.asarray(info["first_valid_ms"])
+    assert t.shape==(768,) and (t>=0).all() and (t<=200).all()
+    big=np.ptp(d["q"],axis=1)>1.
+    return [dict(task=task,parents=len(ix)//8,horizon_ms=h,episodes=len(ix),
+                 visible=int((t[ix]<h).sum()),large=int(big[ix].sum()),
+                 large_visible=int((big[ix]&(t[ix]<h)).sum()))
+            for task,ix in sets(96) for h in (17,34,51,100,200)]
+
+
+def run(write,repeat=False):
+    d=check(repeat)
+    parents=96 if repeat else 32
     y,q,act,ch,own=[d[k] for k in ("tracking","q","acts","changes","choices")]
     # Seven fair choices at the single common opening. Oracle reads are not policies.
     initial=q[np.arange(len(q))[:,None],act[:,:,0]]
     best=q.min(1)
     rows,pairs,opening,timing=[],[],[],[]
-    for task,ix in sets(32):
+    for task,ix in sets(parents):
         n=len(ix)//8
         a=y[ix]
         base=a[:,:1]
@@ -145,7 +210,7 @@ def run(write):
     # Additional attribution, not a stopping criterion. Hold all GN4 prefixes
     # fixed for change counts. Paired full-episode costs always use own feedback.
     diagnostic=[]
-    for task, ix in sets(32):
+    for task, ix in sets(parents):
         for j in (0,1,3,4,5):
             d0=initial[ix,2]-initial[ix,j]
             full=y[ix,2]-y[ix,j]
@@ -160,14 +225,30 @@ def run(write):
                 net_gain=float(np.maximum(-full,0).mean()),net_harm=float(np.maximum(full,0).mean()),
                 harm_gt1=int((full>1).sum()),gain_gt1=int((full< -1).sum()),max_harm=full.max(),
                 max_gain=-full.min()))
-    windows,cases=observability(d)
-    for k,records in (("visibility",windows),("examples",cases),("shadow_attribution",diagnostic),("shadow_summary",rows),("shadow_pairs",pairs),("shadow_oracle",opening),
+    if repeat:
+        risk=[]
+        for j in range(1,len(METHODS)):
+            mask=(y[:,j]-y[:,0]>1.).reshape(parents,8)
+            hits=int(mask.any(1).sum())
+            risk.append(dict(method=METHODS[j],parents=parents,affected=hits,
+                         probability=hits/parents,upper95=upper_once(hits,parents),
+                         episodes=mask.size,over1=int(mask.sum())))
+        table("recheck_risk",risk,write)
+        table("recheck_lag",lag(d),write)
+        table("recheck_stratified",stratified(d,parents),write)
+    else:
+        windows,cases=observability(d)
+        table("visibility",windows,write)
+        table("examples",cases,write)
+    for k,records in (("shadow_attribution",diagnostic),("shadow_summary",rows),("shadow_pairs",pairs),("shadow_oracle",opening),
                       ("shadow_steps",timing)):
-        table(k,records,write)
+        table(k.replace("shadow","recheck") if repeat else k,records,write)
     print("PASS",len(q)*6,"episodes",act.size,"decision positions",int(d["nodes"].sum()),"prefixes")
 
 
 if __name__=="__main__":
     p=argparse.ArgumentParser()
     p.add_argument("--write",action="store_true")
-    run(p.parse_args().write)
+    p.add_argument("--repeat",action="store_true")
+    args=p.parse_args()
+    run(args.write,args.repeat)

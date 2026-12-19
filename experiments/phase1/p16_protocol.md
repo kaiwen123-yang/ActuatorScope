@@ -1,6 +1,6 @@
 # P16 实验方案　下一拍反馈能否改变现在的选择？
 
-**AS-P16S · 2026-12-19 · P15 完成交接，启动 A/B 离线诊断。** [设计快照](https://github.com/kaiwen123-yang/ActuatorScope/commit/a31c6f3eba3c5f43e2c08140f28c7c04925cc3bb)保留原拟定方案。以[启动记录](p16_start.md)的实际范围和后续逐次登记为准。研究主张仍须按锁后数据判断。
+**AS-P16CR · 2026-12-19 · 已完成 [A/B 诊断](p16_ab.md)、[32 父先导](p16_shadow.md)和[96 父复查](p16_recheck.md)。** 同搜索下预测反馈的改善未复现，按条件暂停扩大该路径。C7–C9 和 D–J 尚未执行。 [设计快照](https://github.com/kaiwen123-yang/ActuatorScope/commit/a31c6f3eba3c5f43e2c08140f28c7c04925cc3bb)保留原拟定方案。以[启动记录](p16_start.md)的实际范围和后续逐次登记为准。研究主张仍须按锁后数据判断。
 
 [设计依据与反例](p16_evidence.md) · [算法与信息边界](p16_model.md) · [数据、预算与统计](p16_validation.md) · [逐项对照表](p16_design.csv) · [P15 登记](p15_protocol.md) · [联合研究判据](../../docs/19_联合方案与执行判据.md)
 

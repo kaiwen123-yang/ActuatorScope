@@ -29,4 +29,5 @@ if __name__=="__main__":
         raise SystemExit("enable assertions")
     for script in ("p16_static","p16_feedback_score","p16_shadow_score"):
         run("tools/"+script+".py")
+    run("tools/p16_shadow_score.py --repeat")
     compare()
