@@ -19,3 +19,7 @@ tools/deploy/p14*.cpp text eol=lf
 tools/risk14/** text eol=lf
 results/p14*.json text eol=lf
 results/p14*.npz binary
+tools/p15*.py text eol=lf
+tools/fork/p15*.py text eol=lf
+results/p15*.json text eol=lf
+results/p15*.npz binary
