@@ -77,6 +77,17 @@ def fetch(dst, url, expected, offset=0, length=None):
 
 
 def get(root, source):
+    if source == "kr300":
+        # A verified unpacked copy is already the full input to records.kr300.
+        # Do not retrieve a second representation of those data from the archive.
+        folder = root / "kr300" / "raw_data"
+        manifest = (HERE / "kr_sha256.txt").read_text(encoding="ascii").splitlines()
+        files = [line.split() for line in manifest]
+        if len(files) == 12 and all((folder / name).is_file() for _, name in files):
+            for expected, name in files:
+                if digest(folder / name) != expected:
+                    raise ValueError(f"KR300 SHA-256 mismatch: {name}")
+            return
     if source in SINGLE:
         name, url, expected = SINGLE[source]
         fetch(root / name, url, expected)
