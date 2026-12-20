@@ -8,6 +8,8 @@
 
 ## 从这里接续研究
 
+**[P22 双观测实验登记](experiments/phase1/p22_protocol.md)**　新增 256 组模拟条件，同一电机按两种反馈密度重新辨识。同步核实 NX 与 USB-CAN，电机保持断电。
+
 **[第二阶段 P21 结论与复算](docs/32_P21可辨识性引导实验与接续.md)** · [交互查看消融](docs/P21可辨识性引导消融.html) · [事前登记](experiments/phase1/p21_protocol.md) · [当日日志](logs/daily/2026-12-20.md)　2026-12-20 在 D57 完成 132 份训练，未设实时截止。L1、L2、L3b、L4a 混合开发组上，引导 Transformer 的动作差误差比同信息融合低 2.09%，未达到 10% 目标。相对 GRU 和物理混合均未确立优势。
 
 [主结果](experiments/phase1/p21_main.md) · [留出整层](experiments/phase1/p21_transfer.md) · [门控与偏置](experiments/phase1/p21_gate.md) · [物理投票](experiments/phase1/p21_vote.md) · [另一批父组](experiments/phase1/p21_shift.md)　按机制控制修正幅度值得保留。留层优势不稳定，另一批 L2 的两种摩擦下均落后于物理混合。下一步优先确认实际可观测量和重复误差，并行检查证据不足时怎样回到物理预测。尚未开展实机或神经闭环验证。
