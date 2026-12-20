@@ -8,7 +8,7 @@
 
 ## 从这里接续研究
 
-**[P17 算法优先与实验登记](experiments/phase1/p17_protocol.md)**　先复核首段指令实际生效时间、驱动辨识与滚动代价。暂停计算截止和 NX 适配，保留原 17 ms 因果控制时序。当前为开发登记。
+**[P17 指令生效与控制实验](experiments/phase1/p17_protocol.md)** · [分层诊断](experiments/phase1/p17_lag.md)　复查 768 段，17 ms 内驱动已接收不同指令的有 768 段，限速后目标速度不同的有 299 段，最终收到可区分回包的有 67 段。暂停计算截止和 NX 适配，保留原 17 ms 因果控制时序。
 
 **[P16 复查结论与接续](experiments/phase1/p16_recheck.md)** · [启动方案](experiments/phase1/p16_protocol.md) · [33 项对照](experiments/phase1/p16_design.csv) · [算法](experiments/phase1/p16_model.md) · [数据与判据](experiments/phase1/p16_validation.md) · [P15 交接](experiments/phase1/p16_start.md)
 
