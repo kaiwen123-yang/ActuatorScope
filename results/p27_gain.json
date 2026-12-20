@@ -1,0 +1,14 @@
+{
+  "code": {
+    "p27_gain.cpp": "a5c0df76d90ee03400880e459d3444d52f424fa9f71a59c33c6fb69259af4307",
+    "p27_gain.py": "3941f0fac72c7e746e5f0ca2aaca8d6f30bb42ee1de4e363212a65fc59f74287"
+  },
+  "old": true,
+  "panels": [
+    "repeat/dense",
+    "repeat/coarse",
+    "idset"
+  ],
+  "sha": "3346f4ebe35c1183bc35b8b3c0b4bec24758de957a539365dc49711d799b12a1",
+  "source": "d70b5a4c7c1bc8ca4537f7f61a1ed4b08627b10355207b4dcaff4c4ee1d70937"
+}
