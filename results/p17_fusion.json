@@ -1,0 +1,95 @@
+{
+  "controller": {
+    "hardware": false,
+    "methods": [
+      "gn4",
+      "finite",
+      "full",
+      "local",
+      "grid",
+      "grid_finite",
+      "grid200"
+    ],
+    "panels": {
+      "both": [
+        16000105,
+        256,
+        1.3,
+        1.25
+      ],
+      "friction": [
+        16000105,
+        256,
+        1.0,
+        1.25
+      ],
+      "inertia": [
+        16000105,
+        256,
+        1.3,
+        1.0
+      ],
+      "nominal": [
+        16000105,
+        256,
+        1.0,
+        1.0
+      ],
+      "p15": [
+        15121911,
+        128,
+        1.0,
+        1.0
+      ],
+      "p16": [
+        16000101,
+        128,
+        1.0,
+        1.0
+      ],
+      "validation": [
+        16000102,
+        256,
+        1.0,
+        1.0
+      ]
+    },
+    "sha": {
+      "tools/deploy/p12_core.cpp": "daadfad1fe67e725568a76f294276c1e430d0762404a51755052bce8cb000545",
+      "tools/deploy/p13_core.cpp": "9d316aef4da24b032eb7232f2477f7c56cf3953821481b6aaa6bb860c63e840e",
+      "tools/deploy/p13_data.py": "9094b48fb18ec87084a7813a281f1834717857df44171888d37782d7e86b3825",
+      "tools/deploy/p13_runtime.py": "9158e31e9268966ec6ac1718f89b941b8f0ccd24ee156b700f392b0be7143fb8",
+      "tools/deploy/p14_cause_api.py": "8f987d6b071ad5179251fd724515d34718fe6efab5136ddffa082334992975d6",
+      "tools/deploy/p14_cause_core.cpp": "cf5e6405617dc6ba0c25f7e46ebbc3f448fac67a96de03792dc8740834b0fc25",
+      "tools/deploy/p16_shadow.cpp": "f3e02f19d500c024ec04762a305a08788c1ce829f8966934f23fdd4c5d0b0fc9",
+      "tools/deploy/p17_drive.cpp": "7e8c43b306bb18b4f0ad7398b9dc21a5f63beeda39695e8cf04cf4691efa00b0",
+      "tools/p11_family.py": "17d1c5202007f9951cddf47eb11c3e7f2720abdd7ccaf57fee172c2b12ad3a39",
+      "tools/p11_physics.py": "4829f41ecb2e49c9d92f6a383d339ab5e4195a93478f68095b60b88d1fc35e0a",
+      "tools/p11_step.cpp": "d70b5a4c7c1bc8ca4537f7f61a1ed4b08627b10355207b4dcaff4c4ee1d70937",
+      "tools/p12_gate.py": "f746558706b482409aa8a56411ddb411e71835bb7c7026888bde764abb78edb3",
+      "tools/p13_contact.py": "e624bf2abbc3b198b856f06f6db3f698a3a28d800518354ae627d4c40e8e2331",
+      "tools/p13_contact_menu.py": "7a8e5c4e974603f243f02824400170f386355c98d00928e2386537d62a662883",
+      "tools/p13_contact_precision.py": "7c7beaa4cfe1eae4b8c2043c24a57e0cdb312ed41f53d0669973751113fa0a4b",
+      "tools/p13_menu_views.py": "e39c48a08e36767313a857c163782985de9a8d3c65f7809be44384cdae4d9207",
+      "tools/p15_data.py": "d6509eaaa7b691f62d3d28c671e44ffc7df1ca19d8c9a7735a3fb1df6943df19",
+      "tools/p16_intervene.py": "69d055a99ce38192ca6f5b3297c80a791e8c8c23f2fff50529659e3a5162dd7c",
+      "tools/p16_shadow.py": "6cc49d7cbdf2f6b57c7df7064c6ae11171d9571f48f11cc79b047f7a78f1c2e0",
+      "tools/p17_drive.py": "fff005f134460ce47c8e258996ae761f14d81e74e43c0e24a52400c4d47eb204"
+    },
+    "timed": false
+  },
+  "cpp": "1185d96df8ec9b102651c8870935e273d06029f0d1795659208630d695f0baef",
+  "lock": "3c2c277da4bb3ca2611c478ed8aa56ae6948876cba0819461f3e9d473ec4f9f0",
+  "panels": [
+    "validation",
+    "nominal",
+    "both"
+  ],
+  "rules": [
+    "diff",
+    "rotated",
+    "plain"
+  ],
+  "sha": "65a43490ff6c80d4db8431ee6a4e496a006d1f8ce0bc70516d3b8c850010e192",
+  "src": "4fdefd4340da2a9f45459f0d8880d1171b3d1d15ce550bf49aed71eddb93d317"
+}
