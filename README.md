@@ -8,6 +8,8 @@
 
 ## 从这里接续研究
 
+**[P17 新验证与旧模型配对](experiments/phase1/p17_control.md)** · [七路算法](experiments/phase1/p17_drive.md)　联合辨识驱动时延、滤波、限速和限加速度，在 256 个模拟验证父上相对 GN4 降低动作差误差 39.6%，闭环跟踪改善 0.876 mrad（0.55%）。38/256 父至少一段额外损失超过 1 mrad，风险目标未达。采用已知模拟档位先验，无硬件或网络结构优势结论。
+
 **[P17 指令生效与控制实验](experiments/phase1/p17_protocol.md)** · [分层诊断](experiments/phase1/p17_lag.md)　复查 768 段，17 ms 内驱动已接收不同指令的有 768 段，限速后目标速度不同的有 299 段，最终收到可区分回包的有 67 段。暂停计算截止和 NX 适配，保留原 17 ms 因果控制时序。
 
 **[P16 复查结论与接续](experiments/phase1/p16_recheck.md)** · [启动方案](experiments/phase1/p16_protocol.md) · [33 项对照](experiments/phase1/p16_design.csv) · [算法](experiments/phase1/p16_model.md) · [数据与判据](experiments/phase1/p16_validation.md) · [P15 交接](experiments/phase1/p16_start.md)
