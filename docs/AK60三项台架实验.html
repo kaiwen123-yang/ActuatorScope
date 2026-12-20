@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AK60-6 单轴台架 · 实验准备与记录</title>
+<style>
+:root{--ink:#153448;--sub:#496476;--teal:#066d63;--orange:#984120;--line:#cadade;--mint:#e8f5f1}
+*{box-sizing:border-box}
+body{margin:0;font:15px/1.65 "Microsoft YaHei UI","Noto Sans CJK SC",sans-serif;color:var(--ink);background:#eaf0f3}
+main{max-width:1120px;margin:26px auto 56px;padding:0 20px}
+section{padding:30px 40px;background:white;margin-bottom:20px;border-radius:12px}
+p,h1,h2,h3,ul,ol{margin:0 0 10px}
+h1{font-size:31px;line-height:1.4;margin:8px 0}
+h2{font-size:23px;line-height:1.45;margin:2px 0 12px}
+h3{font-size:17px;margin-top:12px;color:var(--teal)}
+.key{font-weight:700;font-size:13px;letter-spacing:1.2px;color:var(--teal)}
+.flex{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+small,figcaption,.sub{color:var(--sub);font-size:13.5px}
+p:last-child{margin-bottom:0}
+ul,ol{padding-left:1.35em}
+li{padding:.12em 0}
+a{color:var(--teal);text-underline-offset:3px}
+figure{margin:16px 0}
+svg{width:100%;height:auto;display:block}
+svg text{font:15px "Microsoft YaHei UI",sans-serif;fill:var(--ink);text-anchor:middle}
+svg .tag{fill:var(--teal);font-weight:bold}
+svg .note{font-size:13px;fill:var(--sub)}
+.cols,.cols3{display:grid;gap:12px 24px;grid-template-columns:1fr 1fr}
+.cols3{grid-template-columns:repeat(3,1fr);gap:16px}
+aside{border-left:4px solid var(--teal);background:var(--mint);padding:12px 16px;margin:14px 0}
+.warn{background:#fff4eb;border-color:#b04c20;color:#793011}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;font-size:14px;line-height:1.55}
+th,td{border-bottom:1px solid var(--line);text-align:left;padding:9px 10px;vertical-align:top}
+th{background:#edf4f6}
+td:first-child{font-weight:600;min-width:100px}
+label{display:block;font-size:14px;color:var(--sub)}
+input,button,select{font:inherit;border-radius:6px;padding:8px 12px}
+input,select{background:white;border:1px solid #9ab4bc;color:var(--ink);max-width:100%}
+input{margin-top:3px;width:100%}
+button{background:var(--teal);color:white;font-weight:600;cursor:pointer;border:0}
+button:hover{background:#084c47}
+button.alt{background:#e3efef;color:#19475b}
+output{font-weight:bold;font-variant-numeric:tabular-nums;color:var(--teal);font-size:23px;display:block;line-height:1.4}
+.formula{font-size:16px;border-top:1px solid var(--line);padding-top:10px;margin-top:12px}
+.slab{background:#f1f6f7;padding:14px 18px;border-radius:8px;margin:13px 0}
+#plans{margin-top:12px}
+.box{overflow:auto}
+footer{padding-top:14px;font-size:13px;color:var(--sub)}
+footer a{display:inline-block;margin-right:12px}
+@media(max-width:780px){main{margin:0 auto;padding:0 8px}section{padding:18px}h1{font-size:24px}.cols,.cols3{grid-template-columns:1fr}svg{min-width:760px}table{min-width:620px}}
+@page{size:A4;margin:13mm}
+@media print{body{background:white;font-size:10pt}main{margin:0;padding:0}section{margin:0;padding:0;break-after:page}section:last-child{break-after:auto}h1{font-size:20pt}h2{font-size:16pt}h3{font-size:12pt}.sub,small,figcaption,footer{font-size:9pt}table{font-size:9.5pt;min-width:0}th,td{padding:6px}svg{min-width:0}.cols{grid-template-columns:1fr 1fr}.cols3{grid-template-columns:repeat(3,1fr)}.box{overflow:visible}button,select,.noPrint{display:none}a{text-decoration:none}*{print-color-adjust:exact}}
+</style>
+<main>
+<section>
+<div class="flex"><span class="key">ACTUATORSCOPE　/　AS-H06　·　实验设计草案</span><button class="alt" onclick="window.print()">打印准备单</button></div>
+<h1>AK60-6 单轴台架怎么搭</h1>
+<p>先记录原台架的跨日变化，再把负载轴、外置角度测量和受控惯量搭在同一底板上。准备验证轴端转矩时，在传力路径中加入经标定的旋转转矩传感器。</p>
+<figure>
+<div class="box">
+<svg viewBox="0 0 1000 298" role="img" aria-label="电机和旋转转矩传感器通过补偿联轴器连接双轴承支承的负载轴。惯量盘装在两个支承之间，独立编码器测负载端，读头固定在底座上。">
+<rect x="1" y="1" width="998" height="296" rx="11" fill="#f4f8fa"/>
+<rect x="165" y="57" width="806" height="168" rx="14" fill="#f1f7f5" stroke="#78a59c" stroke-width="1.5" stroke-dasharray="7 5"/>
+<g stroke="#183f54" stroke-width="2">
+<rect x="28" y="218" width="936" height="17" rx="3" fill="#456476"/>
+<path d="M66 218V168H160V218M512 218V167H574V218M754 218V167H816V218" fill="#b5cbd2"/>
+<rect x="138" y="134" width="783" height="22" fill="#93b1bb"/>
+<rect x="40" y="94" width="135" height="102" rx="8" fill="#20495e"/>
+<rect x="166" y="87" width="14" height="116" rx="2" fill="#6696a3"/>
+<rect x="180" y="101" width="16" height="88" fill="#accbd1"/>
+<g fill="#9fbdc8"><rect x="214" y="119" width="52" height="52" rx="4"/><rect x="421" y="119" width="52" height="52" rx="4"/></g>
+<path d="M234 119V171M246 119V171M441 119V171M453 119V171" stroke-width="4"/>
+<rect x="296" y="103" width="100" height="84" rx="7" fill="#08796c"/>
+<g fill="#dce7eb"><rect x="514" y="110" width="58" height="70" rx="5"/><rect x="756" y="110" width="58" height="70" rx="5"/></g>
+<g fill="#567988"><circle cx="543" cy="122" r="6"/><circle cx="543" cy="168" r="6"/><circle cx="785" cy="122" r="6"/><circle cx="785" cy="168" r="6"/></g>
+<rect x="630" y="72" width="63" height="142" rx="5" fill="#cf7440"/>
+<rect x="614" y="125" width="95" height="40" rx="3" fill="#e19a6a"/>
+<rect x="870" y="96" width="14" height="98" rx="2" fill="#078a7e"/>
+<rect x="853" y="67" width="48" height="20" rx="3" fill="#164e57"/>
+<path d="M901 76H930V218" stroke-width="6" fill="none"/>
+</g>
+<g stroke="#668a99" stroke-width="1.6" fill="none"><path d="M110 41V91M348 41V99M662 41V69M877 41V64"/><path d="M240 176V205H446V176M543 180V197M785 180V197"/></g>
+<text x="109" y="30" class="tag">固定机壳</text><text x="348" y="30" class="tag">旋转转矩传感器</text>
+<text x="662" y="30" style="fill:#984120;font-weight:bold">同轴惯量盘</text><text x="876" y="30" class="tag">固定读头</text>
+<text x="102" y="141" style="fill:white;font-weight:700">AK60-6</text><text x="102" y="164" style="fill:#d4e3e9;font-size:13px">输出侧在右</text>
+<text x="346" y="150" style="fill:white;font-weight:700">轴矩</text>
+<text x="344" y="199" class="note">两侧联轴器</text>
+<text x="662" y="150" style="font-weight:700">轮毂</text>
+<path d="M543 235V249H785V235M664 249V260M877 195V258M95 235V259" stroke="#668a99" stroke-width="1.5" fill="none"/>
+<text x="94" y="280">共用刚性底板</text><text x="318" y="280" class="note">虚线内的旋转件加封闭防护</text>
+<text x="664" y="280">双支承负载轴</text><text x="877" y="280" class="tag">负载端码环</text>
+</svg>
+</div>
+<figcaption>功能示意，非加工图。支承、联轴器、传感器固定方式和防护罩按具体器件图纸设计。测角位置靠近要验证的负载，读头固定，码环随轴转。</figcaption>
+</figure>
+<div class="cols">
+<div><h3>先解决角度问题</h3><p>借用或选配独立光学编码器、硬件计数器和同步采集模块。若暂不装转矩传感器，可采用与负载轴匹配的联轴器直连。模块内置位置和速度照常记录。</p><p>要验证负载角就把码环装在负载轴。若还要分离联轴器扭转和减速器回差，需在减速器输出法兰另测角度。</p></div>
+<div><h3>再解决惯量和力矩问题</h3><p>让加工方保留轴系和传感器位置，仅更换已知惯量的同轴平衡件。若之后增加传感器，重新建立基线。转矩仪记录它所在截面的扭矩，轴承摩擦和下游惯量也会影响读数。</p><p>编码器若输出 A/B/Z，接匹配的计数器。转矩通道按厂家指定的放大器和采集接口接入。独立数据与 NX 的 CAN 记录按共同时间事件对齐。</p></div>
+</div>
+<aside class="warn"><b>装载前复核。</b> 断电、验电并防止意外启动后再换件。向厂家核对法兰接口、容许轴向与径向力、倾覆力矩、负载惯量和再生制动条件。由有资质的台架人员复核对中、紧固防松、动平衡、转速等级、护罩和独立急停。无法核实前只做原空载方案。空载程序和停机数据不能直接当成带载验收。</aside>
+<footer><b>核对依据</b>　<a href="https://www.cubemars.com/data/cms/202602/ak60-6-v3-0-robotic-actuator-2d-drawing.pdf">原厂机械图</a><a href="https://www.cubemars.com/cn/goods-1174-AK60-6%2BV30.html">模组规格</a><a href="https://www.hbm.com/index.php?L=0&amp;id=4432">转矩传感器安装</a><a href="https://configurable.meanwell.com/newsInfo.aspx?c=5&amp;i=1201">电机制动回馈</a></footer>
+</section>
+<section>
+<div class="key">02　/　选型前的量级核算</div>
+<h2>转矩仪能看清两档惯量的差别吗？</h2>
+<p>先用近似刚性、同一实际角加速度、其余阻力近似相同的情况估算。两档的额外惯性转矩差约为 ΔJ × α，其中 α 用 rad/s²。匀速区间的 α 接近零，惯量信息主要在起步、加减速和换向段。</p>
+<div class="slab">
+<div class="cols3">
+<label>两档惯量差（kg·m²）<input type="number" id="dj" step="any" min="0" value="0.001"></label>
+<label>峰值角加速度（°/s²）<input type="number" id="acc" step="any" min="0" value="16.62866"></label>
+<label>候选仪器误差示例（mN·m）<input type="number" id="unc" step="any" min="0" value="10"></label>
+</div>
+<div class="cols3 formula" aria-live="polite">
+<div><small>角加速度（rad/s²）</small><output id="rad">—</output></div>
+<div><small>惯性转矩差（mN·m）</small><output id="mt">—</output></div>
+<div><small>示例误差 ÷ 惯性差（倍）</small><output id="ratio">—</output></div>
+</div>
+<div class="flex"><span class="sub" id="model">—</span><button id="reset" class="alt">恢复算例</button></div>
+</div>
+<p class="sub">默认加速度来自 P23 多正弦连续参考的数值计算，实际加速度仍需测量。惯量差仅是算例。若满量程基准 10 N·m、某项误差 0.1% FS，该项为 10 mN·m。它不等于重复噪声，也不代表实际仪器。此计算不给出可安装尺寸、质量、转速或合格结论。</p>
+<h3>装夹后三档怎么定</h3>
+<div class="box"><table><thead><tr><th>档位</th><th>保留不动</th><th>需要测量或核对</th></tr></thead>
+<tbody>
+<tr><td>J0　轴系基线</td><td>保留同一连接、轴承、负载轴、传感器与轮毂</td><td>不装附加环，记录轴系的惯量和空转阻力</td></tr>
+<tr><td>J1　较小惯量</td><td>在 J0 上使用经核算的同轴平衡件 A</td><td>称重、测尺寸、按实际几何核对绕轴惯量</td></tr>
+<tr><td>J2　较大惯量</td><td>替换为质量相近、径向分布不同的平衡件 B</td><td>复核动平衡、紧固和对中。回装 J0 测一次漂移</td></tr>
+</tbody></table></div>
+<p class="sub">均匀同心圆环的附加惯量 J = m(R外² + R内²)/2。质量用 kg，半径用 m。有孔、键槽或轮毂时按真实几何的 CAD 质量属性复核，计入更换的紧固件。把附加惯量和固定轴系分列。</p>
+<h3>仪器借用和询价清单</h3>
+<ul>
+<li><b>独立角度。</b> 看装机后误差和重复性，建议综合误差目标不超过 0.01°。询问能否硬件锁存计数、保留整圈计数和零位标志。多圈时验证正反向、丢计数与掉电处理。</li>
+<li><b>旋转转矩。</b> 需双向、能测近零速和稳态转矩。询问可用频带、相移、零漂、同带宽噪声、正反向校准、过载能力、转动惯量和刚度。先借用验证，再定量程。</li>
+<li><b>同步采集。</b> 编码器计数和转矩通道优先共用采样时钟与触发，建议有效更新率从 1 kHz 评估。NX 与采集器记录共同事件，首尾及中间多次测漂移。5°/s 时，1 ms 错位会引入约 0.005° 差异。按实测峰速核算。</li>
+</ul>
+<aside>实际验收先测静止零点、方向和重复性，转矩通道再验正负载荷校准与带宽。若两档差异和同档重复波动或综合不确定度相当，应报告当前条件无法区分。不要靠增加惯量或提高速度硬凑差异。</aside>
+<footer><a href="../experiments/phase1/p23_band.md">P23 波形依据</a><a href="../experiments/phase1/p24_velocity.md">P24 速度一致性复查</a><a href="https://www.renishaw.com/en/the-accuracy-of-rotary-encoders--47130">角度测量精度</a><a href="https://www.hbm.com/fileadmin/mediapool/files/technical-articles-technotes-white-papers/how_to_select_a_rotation_torque_sensor.pdf">旋转转矩传感器选型</a><a href="https://www.ni.com/en/support/documentation/supplemental/06/timing-and-synchronization-features-of-ni-daqmx.html">时钟同步</a></footer>
+</section>
+<section>
+<div class="key">03　/　现场记录表</div>
+<h2>先用三天判断同一动作能否复现</h2>
+<p>现有记录来自同一晚，P23 的运动反馈板温约 33 至 37 °C。把一只探头固定在减速器侧静止机壳的同一位置，另一只测附近空气。保留板温原码。先做不改机械结构的空载组 A。</p>
+<ol>
+<li><b>每天独立准备。</b> 同一模组、固定方式、供电、驱动配置和起点。拍下探头位置，记录环境、断电时长、起始板温与壳温。检查台架和急停后才开始。</li>
+<li><b>冷态。</b> 机壳温度接近环境且稳定。可先试用壳温与环境相差不超过 2 °C、5 分钟内变化不超过 0.5 °C 的分组条件。它们是记录建议，不是安全限值。</li>
+<li><b>温态。</b> 仅用已验证工况正常运行自然升温。先试测再确定能复现的稳定温带，带间差应超过测温不确定度和段内漂移。若无法分开就记录实际连续温度，不强行加热。避免堵转、热风直吹和遮挡散热。</li>
+<li><b>同一短轨迹重复 3 次。</b> 首选已用过的约 34.5 s 多正弦，一次为一条完整记录，包含起止静止段。逐次核对起点和实际温度，记录温漂和异常。第二天可先温后冷，必要时等自然冷却。增加一次冷却后复测有助排查顺序影响。</li>
+</ol>
+<div class="flex" style="margin:16px 0 8px">
+<select aria-label="选择记录表" id="scheme">
+<option value="A">A　原台架空载 · 冷温对照</option>
+<option value="B">B　加载台架 · 匹配温度</option>
+<option value="C">C　加载台架 · 冷温交叉</option>
+</select>
+<button id="download">导出空白 CSV</button>
+</div>
+<p id="count" class="key"></p>
+<div class="box"><table id="plans"><thead><tr><th>独立日期</th><th>安装顺序</th><th>每次安装的温度次序</th><th>当天条数</th></tr></thead><tbody id="body"></tbody></table></div>
+<p class="sub">B 和 C 是两种备选。先做同温的 B 验证可分性，再决定是否需要 C。加载前单独验收，不沿用空载程序直接开机。每天先核对夹具和温度，不将补测覆盖原失败记录。</p>
+<h3>怎么判断这次实验有用</h3>
+<ul>
+<li><b>同档重复。</b> 对齐到同一条目标的起始事件，按完整试次比较 200 ms 位置差 RMS、到达时间、换向误差和 Iq 峰值。把固定对照与跨档差异、温态变化进行比较。</li>
+<li><b>独立参照。</b> 仅用测量时刻已到达的指令和反馈预测未来 200 ms，负载角和轴矩只作评估标签。外部角度对比需另外报告对时残差，力矩对比需报告零漂和有效带宽。</li>
+<li><b>留整天。</b> 前两天用于开发，第三天在定好模型后一次评价。三天只作可行性试验，扩大规模前用日间方差估计需要多少天。额外的温控试验须在合规环境箱内按整套设备允许范围另行审查。</li>
+</ul>
+<footer>离线计划模板，无设备连接与控制功能。CSV 中的编号均为计划编号，现场记录保存在项目受控目录。<br><a href="../experiments/phase1/bench_channels.csv">项目通道字典</a><a href="https://www.mdpi.com/2218-6581/10/1/49">温度与摩擦重复性文献</a></footer>
+</section>
+</main><script>
+"use strict";
+const header=["run_id","日期组","实际日期","本日安装次序","惯量档","目标温度状态","重复序号","轨迹ID","实际时间","设备ID","固件与配置","重装批次","夹具编号","固定轴系惯量_kgm2","附加惯量_kgm2","惯量依据","环境温度_C","初始壳温_C","结束壳温_C","初始板温_C","结束板温_C","预热冷却时长_min","初始角度_deg","起始速度_ERPM","母线实测_V","角度传感器ID","转矩传感器ID","角度标定ID","转矩标定ID","有效角度采样_Hz","有效转矩采样_Hz","对时残差_ms","转矩零漂_Nm","状态","中止或偏差说明","CAN文件","独立参照文件","同步文件","备注"];
+const orders=[["J0","J1","J2"],["J1","J2","J0"],["J2","J0","J1"]];
+function design(key){
+ const rows=[],days=[];
+ for(let day=1;day<=3;day++){
+  const loads=key==="A"?["原台架空载"]:orders[day-1];
+  const temps=key==="B"?["匹配温带"]:day===2?["温态","冷态"]:["冷态","温态"];
+  days.push(["D"+day,loads.join(" → "),temps.join(" → "),String(loads.length*temps.length*3)]);
+  loads.forEach((load,i)=>temps.forEach((temp,j)=>{
+   for(let rep=1;rep<=3;rep++){
+    const row=Array(header.length).fill("");
+    const id=[key,"D"+day,"M"+(i+1),"T"+(j+1),"R"+rep].join("-");
+    [id,"D"+day,"",String(i+1),load,temp,String(rep),key==="A"?"P23多正弦参考":"待锁定同一带载轨迹"].forEach((v,k)=>row[k]=v);
+    row[header.indexOf("状态")]="未执行";
+    rows.push(row);
+   }
+  }));
+ }
+ return {rows,days};
+}
+function csvText(key){
+ const quote=x=>'"'+x.replace(/"/g,'""')+'"';
+ return "\uFEFF"+[header,...design(key).rows].map(line=>line.map(quote).join(",")).join("\r\n")+"\r\n";
+}
+function budget(j,deg,u){
+ const a=deg*Math.PI/180;
+ const m=1000*j*a;
+ if(![j,deg,u,m,u/m].every(x=>Number.isFinite(x)&&x>0))return null;
+ return [a,m,u/m];
+}
+function setup(){
+ const el=id=>document.getElementById(id);
+ function recalc(){
+  const vals=budget(...["dj","acc","unc"].map(id=>el(id).valueAsNumber));
+  ["rad","mt","ratio"].forEach((id,i)=>el(id).textContent=vals?String(Number(vals[i].toPrecision(4))):"—");
+  el("model").textContent=!vals?"请输入三项大于零的有限数值。":vals[2]>=1?"该误差项已达到信号量级，先做台架分辨能力试验。":"仍需核对同档重复波动、带宽、安装误差与过载。";
+ }
+ for(const node of document.querySelectorAll('input'))node.addEventListener('input',recalc);
+ el("reset").onclick=()=>{for(const node of document.querySelectorAll('input'))node.value=node.defaultValue;recalc()};
+ function plan(){
+   const k=el("scheme").value;
+   const {days,rows}=design(k);
+   el("count").textContent=k+" 组  ·  3 天  ·  每格 3 次  ·  共 "+rows.length+" 条计划记录";
+   el("body").replaceChildren();
+   for(const d of days){const tr=document.createElement("tr");for(const v of d){const td=document.createElement("td");td.textContent=v;tr.append(td)}el("body").append(tr)}
+ }
+ el("scheme").onchange=plan;
+ el("download").onclick=()=>{
+   const k=el("scheme").value, link=document.createElement("a");
+   const url=URL.createObjectURL(new Blob([csvText(k)],{type:"text/csv;charset=utf-8"}));
+   link.href=url;link.download="AK60_"+k+"_计划.csv";link.click();setTimeout(()=>URL.revokeObjectURL(url),1500)
+ };
+ plan();recalc();
+}
+if(typeof document!=="undefined")setup();
+</script>
+</html>
