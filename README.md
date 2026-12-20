@@ -8,6 +8,8 @@
 
 ## 从这里接续研究
 
+**[P21 四层混合训练结果](experiments/phase1/p21_main.md)**　已完成 36 份末步训练。引导模型相对同信息特征融合的动作差改善约 2.1%，未达到 10% 目标。与 GRU 和纯物理对照差值区间跨零。保留负结果，另做跨层与门控对照。
+
 **[P21 第二阶段训练与消融登记](experiments/phase1/p21_protocol.md)**　用 L1、L2、L3b、L4a 配对仿真检验可辨识性引导的历史读取，评分不设计算截止。P20 开发父继续只做开发评估。
 
 **[MATLAB 四层仿真交付](docs/31_MATLAB单电机仿真交付.md)** · [一键示例 P20_AK60.m](matlab/P20_AK60.m) · [运行结果](experiments/phase1/p20_results.md) · [AK60 的 28 项标注](experiments/phase1/p20_ak60_channels.csv)　L1–L4 和 L0 刚性参照已运行。L4 包含 PMSM、离散 FOC、平均逆变器及小批开关级机电闭环。主批次每档 14,336 条路径。没有连接样机或开展 L5。
