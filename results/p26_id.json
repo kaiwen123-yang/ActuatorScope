@@ -1,0 +1,342 @@
+{
+  "code": {
+    "p26_id_data.py": "0f8ff8164955c17fd0859bdf3fd81f83f707c581584ceb3776fc5fd871aed098",
+    "p26_id_eval.py": "1ed6c0300745affb77d8b90fed6edc460a2fe107b581af0cf5205bf343b8d503",
+    "p26_id_fit.py": "1de6d3f54a6b8366f2a3591354d854889afc108e8333caa46ac13b6709dff636"
+  },
+  "estimates": [
+    "delay_error_ms",
+    "filter_abs",
+    "speed_log",
+    "accel_log",
+    "wrong_delay",
+    "wrong_filter",
+    "wrong_speed",
+    "wrong_accel",
+    "wrong_tuple",
+    "class_nll",
+    "top4_miss",
+    "speed_limit_error",
+    "accel_limit_error"
+  ],
+  "fields": [
+    "dq_mrad",
+    "q_mrad",
+    "iq_A",
+    "torque_Nm",
+    "regret_mrad",
+    "delay_abs_ms",
+    "filter_abs",
+    "speed_log",
+    "accel_log",
+    "delay_wrong",
+    "limit_speed",
+    "limit_accel",
+    "extra_mass",
+    "anchor_gain_mrad"
+  ],
+  "hardware": false,
+  "inputs": [
+    "e654fac9181e5ad05ae71e19172e7ae12b28717cc102f6d0d177de06f3e2c0a2",
+    "0b3c4342763b7d50dec94d7edeb532194c21362b14dcaef47f0d34c3e69dacf6",
+    "c01d7b71b2abe90693b970c82d118cedbd5fd8c19d84a59340d5ef2ec63ecfa8",
+    "1858c053bbf80be14b0b0e83172561ff858f1611c1be64c1aa6c90e251199af3",
+    "659abd6c9f23fd39e0dc144068b8d70e9f823259f7624b98571a0dffaadef226",
+    "cd895502bbdd200b332e329066ef5ff3e974a0ce9339d7bf17d167468f34d014",
+    "ffd855ae88f516e918240100e3c9ce304277bd0ab9b76caca7982d4cf3ae8501",
+    "48fb9033b02b9d72d3f9bc6ab3f4dac729c6b7c7db46b473eae92b2a791abaed"
+  ],
+  "methods": [
+    "grid",
+    "physical8",
+    "longvote",
+    "longjoint",
+    "separate_weight",
+    "joint_weight",
+    "separate_replay",
+    "joint_replay",
+    "separate_checked",
+    "joint_checked"
+  ],
+  "models": [
+    {
+      "model": "separate",
+      "seed": 5101,
+      "sha": "f926c9b083bcd62762f4599dca6f9720fd7c251f1c4fd32ba3da67fd9e82f099",
+      "trace": [
+        [
+          128,
+          2.6240530014038086
+        ],
+        [
+          256,
+          2.0776052474975586
+        ],
+        [
+          384,
+          1.5684325695037842
+        ],
+        [
+          512,
+          1.436260461807251
+        ],
+        [
+          640,
+          0.8392088413238525
+        ],
+        [
+          768,
+          0.9284176826477051
+        ],
+        [
+          896,
+          0.6036763191223145
+        ],
+        [
+          1024,
+          0.6954740881919861
+        ]
+      ]
+    },
+    {
+      "model": "joint",
+      "seed": 5101,
+      "sha": "e6b61196338a45e0a97acd7d7180998710067237e658ed2c0a768fbfec8b0a71",
+      "trace": [
+        [
+          128,
+          3.396507740020752
+        ],
+        [
+          256,
+          2.8180158138275146
+        ],
+        [
+          384,
+          2.3358592987060547
+        ],
+        [
+          512,
+          2.02484130859375
+        ],
+        [
+          640,
+          1.1828927993774414
+        ],
+        [
+          768,
+          1.1478575468063354
+        ],
+        [
+          896,
+          0.7888066172599792
+        ],
+        [
+          1024,
+          0.6848565340042114
+        ]
+      ]
+    },
+    {
+      "model": "longvote",
+      "seed": 5101,
+      "sha": "38c6b992c812ae5d915d53f1a304633583fde0fbf40dbda52190244f95f7520d",
+      "trace": []
+    },
+    {
+      "model": "longjoint",
+      "seed": 5101,
+      "sha": "4c3d2b1bc48dccaccf7988ed736d718bdeebeaf2d85f23cad0988465f49035ce",
+      "trace": []
+    },
+    {
+      "model": "separate",
+      "seed": 5102,
+      "sha": "dc915533d23905f1e045e84acfc932c79c486c8d96dabd087d446ee1d29114e7",
+      "trace": [
+        [
+          128,
+          3.092935085296631
+        ],
+        [
+          256,
+          1.9186198711395264
+        ],
+        [
+          384,
+          1.5580697059631348
+        ],
+        [
+          512,
+          1.3717186450958252
+        ],
+        [
+          640,
+          1.1816937923431396
+        ],
+        [
+          768,
+          1.0775721073150635
+        ],
+        [
+          896,
+          0.8991889953613281
+        ],
+        [
+          1024,
+          0.6968029737472534
+        ]
+      ]
+    },
+    {
+      "model": "joint",
+      "seed": 5102,
+      "sha": "3683aafb88fdcd49edc9aad6f6fcf4f27d428bd6f3215f296aa3336342fb6191",
+      "trace": [
+        [
+          128,
+          3.401264190673828
+        ],
+        [
+          256,
+          2.6026580333709717
+        ],
+        [
+          384,
+          1.8956971168518066
+        ],
+        [
+          512,
+          1.8215529918670654
+        ],
+        [
+          640,
+          1.361884355545044
+        ],
+        [
+          768,
+          0.9947202801704407
+        ],
+        [
+          896,
+          0.8963959217071533
+        ],
+        [
+          1024,
+          0.8584269881248474
+        ]
+      ]
+    },
+    {
+      "model": "longvote",
+      "seed": 5102,
+      "sha": "bb1d4b34ba6af61661d2ea1e97ad7c6579f39a9b30c57bd1d62d322d2992de0b",
+      "trace": []
+    },
+    {
+      "model": "longjoint",
+      "seed": 5102,
+      "sha": "78c83891027ede721308e57123ea03e816ae52cf1ce41b3c4543c5b8d18d7ff3",
+      "trace": []
+    },
+    {
+      "model": "separate",
+      "seed": 5103,
+      "sha": "7383ea13e83383d372d4153e432104a298a4fcb2d8b12e49b64f66ef26f9e5c7",
+      "trace": [
+        [
+          128,
+          2.8192214965820312
+        ],
+        [
+          256,
+          2.1623799800872803
+        ],
+        [
+          384,
+          1.899591326713562
+        ],
+        [
+          512,
+          1.2268681526184082
+        ],
+        [
+          640,
+          1.1431630849838257
+        ],
+        [
+          768,
+          0.7948747873306274
+        ],
+        [
+          896,
+          0.6066592931747437
+        ],
+        [
+          1024,
+          0.5382431745529175
+        ]
+      ]
+    },
+    {
+      "model": "joint",
+      "seed": 5103,
+      "sha": "29a72306dbb90bb8717656305fb6a26446e90bf72dd1973208477f57db1f64bc",
+      "trace": [
+        [
+          128,
+          3.242018938064575
+        ],
+        [
+          256,
+          2.706895112991333
+        ],
+        [
+          384,
+          2.2514617443084717
+        ],
+        [
+          512,
+          1.681483507156372
+        ],
+        [
+          640,
+          1.5033338069915771
+        ],
+        [
+          768,
+          1.1530818939208984
+        ],
+        [
+          896,
+          0.8006787300109863
+        ],
+        [
+          1024,
+          0.6019425988197327
+        ]
+      ]
+    },
+    {
+      "model": "longvote",
+      "seed": 5103,
+      "sha": "20e77235765fdf9d4821ae0997990daeb257a51615dbbac81f6b970f927f1eb6",
+      "trace": []
+    },
+    {
+      "model": "longjoint",
+      "seed": 5103,
+      "sha": "94c42149219cf9fc581e73a55df15f6c84e3c7759b3cde59a354699fac184094",
+      "trace": []
+    }
+  ],
+  "post": [
+    "grid",
+    "longvote",
+    "longjoint",
+    "separate",
+    "joint"
+  ],
+  "seed": 26122003,
+  "sha": "c8477f73286970297708cbb544bb0b322a246f03361fc8e2d4ea11843b945e40"
+}
