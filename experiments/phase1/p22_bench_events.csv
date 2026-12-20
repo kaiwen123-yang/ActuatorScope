@@ -1,0 +1,1 @@
+run_id,event_id,event,clock_id,elapsed_s,utc,supply_V,supply_A,supply_state,ambient_degC,indicator,observed_motion,fault_code,can_state,rx_packets,tx_packets,rx_errors,tx_errors,rx_dropped,rx_overrun,bus_errors,rx_error_counter,tx_error_counter,source,notes

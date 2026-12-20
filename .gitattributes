@@ -43,3 +43,8 @@ tools/p21*.cpp text eol=lf
 tools/fork/p21*.py text eol=lf
 results/p21*.npz binary
 results/p21*.json text eol=lf
+tools/p22*.py text eol=lf
+tools/bench/p22*.py text eol=lf
+results/p22*.json text eol=lf
+results/p22*.npz binary
+experiments/phase1/p22*.json text eol=lf
