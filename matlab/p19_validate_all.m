@@ -13,7 +13,12 @@ for j=1:numel(splits)
     for offset=0:32:counts(j)-1
         folder = fullfile(root,splits(j),sprintf('%04d',offset));
         assert(isfile(fullfile(folder,"done.json")))
+        receipt = jsondecode(fileread(fullfile(folder,"done.json")));
+        assert(receipt.identity.first == offset && receipt.identity.seed == seeds(j))
         [x,key] = p19_inputs(folder);
+        if isfield(receipt.identity,"steps")
+            assert((x.feedback_step>0)==receipt.identity.digital)
+        end
         assert(isequal(size(x.rx),[256 240 8]))
         assert(all(key(:,1)==seeds(j)) && isequal(double(key(:,2)),repelem((offset:offset+31)',8)))
         r = p19_bench_check(folder,true);

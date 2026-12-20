@@ -32,4 +32,10 @@ rx = cat(3,d.u,angle,velocity,age,double(~valid),iq, ...
     repmat(quant(index),n,240),repmat(double(index==2),n,240));
 assert(all(isfinite(rx),"all") && ~any(valid(:,1:3),"all"))
 inputs = struct("rx",rx,"plan",d.plan,"gain",d.gain,"ref",d.ref);
+if ismember("feedback_step",string(who('-file',fullfile(folder,"inputs.mat"))))
+    setting = load(fullfile(folder,"inputs.mat"),"feedback_step");
+    inputs.feedback_step = setting.feedback_step;
+else
+    inputs.feedback_step = 0;
+end
 end

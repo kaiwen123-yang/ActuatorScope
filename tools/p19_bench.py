@@ -92,7 +92,7 @@ def rollout(e,x,p,b,ext,plan,gain,steps=4):
     args=[np.ascontiguousarray(v,dtype=np.float64) for v in (x,p,b,ext,plan,gain)]
     require([v.shape for v in args]==[(n,19),(n,16),(n,4),(n,t),(n,k,t),(n,k)],"invalid ABI")
     require(n*k*t>0 and all(np.isfinite(a).all() for a in args),"nonfinite or empty")
-    require(steps in (4,8,16,32),"substeps")
+    require(steps in (4,8,16,32,64),"substeps")
     require(np.isin(p[:,7],(1,2,3,4)).all() and np.isin(p[:,8],(0,1,2)).all()
             and np.isin(p[:,9],(0,1,2,3)).all() and np.isin(b[:,2],(0,1,2,3)).all(),
             "unknown category or invalid delay")

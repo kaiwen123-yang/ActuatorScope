@@ -6,10 +6,19 @@ function report = p19_bench_check(fixture, diagnostic)
 if nargin < 2
     diagnostic = false;
 end
+rksteps = 0;
+feedbackStep = 0;
 if isfolder(fixture)
     data = load(fullfile(fixture,"labels.mat"),"params","mech","external","cut","terminal","h","y","key");
     inputs = load(fullfile(fixture,"inputs.mat"),"u","plan","gain","ref","key");
     assert(isequal(data.key,inputs.key),"Input and label groups differ.")
+    if ismember("rksteps",string(who('-file',fullfile(fixture,"labels.mat"))))
+        solver = load(fullfile(fixture,"labels.mat"),"rksteps");
+        setting = load(fullfile(fixture,"inputs.mat"),"feedback_step");
+        rksteps = double(solver.rksteps);
+        feedbackStep = setting.feedback_step;
+        assert(ismember(rksteps,[8 64]) && ismember(feedbackStep,[0 .0001]))
+    end
     data.u = inputs.u;
     data.plan = inputs.plan;
     data.gain = inputs.gain;
@@ -38,12 +47,12 @@ assert(all(ismember(data.mech(:,3),0:3)),"Invalid friction mode.");
 initial = zeros(n,19);
 initial(:,[1 3 7 11:19]) = repmat(data.u(:,1),1,12);
 [cut,hError] = replay(initial,data.params,data.mech,data.u,zeros(n,1), ...
-    data.external(:,1:240),data.h);
+    data.external(:,1:240),data.h,rksteps,feedbackStep);
 % MATLAB packs all n histories of branch 1 first, then those of branch 2.
 parent = repmat((1:n).',k,1);
 [terminal,yError,q,peakRow] = replay(cut(parent,:),data.params(parent,:), ...
     data.mech(parent,:),reshape(data.plan,n*k,200),data.gain(:), ...
-    data.external(parent,241:440),reshape(data.y,n*k,200,6));
+    data.external(parent,241:440),reshape(data.y,n*k,200,6),rksteps,feedbackStep);
 
 channels = {'a_pre','q_pre','iq_pre','shaft_pre','q_post','w_post'};
 report.histories = n;
@@ -83,7 +92,7 @@ assert(diagnostic || report.changed == 0,"Changed %d choices beyond ties. Max re
     report.changed,report.max_regret_rad);
 end
 
-function [s,peak,qout,peakRow] = replay(s,p,mech,plan,gain,external,expected)
+function [s,peak,qout,peakRow] = replay(s,p,mech,plan,gain,external,expected,rksteps,feedbackStep)
 % Vectorize the rows. Keep the time loop causal, including the command FIFO.
 [rows,ticks] = size(plan);
 peak = zeros(1,6);
@@ -109,7 +118,11 @@ alpha = 1-exp(-2*pi*p(:,6)*dt);
 for t = 1:ticks
     u = plan(:,t);
     if mod(t-1,17) == 0
-        command = clip(u+gain.*(u-s(:,16)),.34);
+        seen = s(:,16);
+        if feedbackStep>0
+            seen = round(seen*1e4)*feedbackStep;
+        end
+        command = clip(u+gain.*(u-seen),.34);
         s(feedback,17) = command(feedback);
     end
     u(feedback) = s(feedback,17);
@@ -138,26 +151,31 @@ for t = 1:ticks
     s(:,16) = a;
 
     pre = [a,q,iq];
-    for step = 1:4
-        iq = iq+alpha.*(sat/.5994-iq);
-        g(gap) = tanh((a(gap)-q(gap))./p(gap,7));
-        shaft = mech(:,1).*(a-q-p(:,7).*g)+mech(:,2).*g.*g.*(v-w);
-        if step == 1
-            shaftPre = shaft;
+    if rksteps>0
+        [a,v,q,w,iq,heat,mem,shaftPre] = p19_rkstep( ...
+            a,v,q,w,iq,heat,mem,p,mech,sat,external(:,t),rksteps);
+    else
+        for step = 1:4
+            iq = iq+alpha.*(sat/.5994-iq);
+            g(gap) = tanh((a(gap)-q(gap))./p(gap,7));
+            shaft = mech(:,1).*(a-q-p(:,7).*g)+mech(:,2).*g.*g.*(v-w);
+            if step == 1
+                shaftPre = shaft;
+            end
+            cap = p(:,16).*(.08+.045*exp(-v.*v/.0144)).*(1+p(:,14).*(2*(v>=0)-1));
+            cap(wear) = cap(wear).*max(.5,1-mech(wear,4).*min(1,abs(v(wear))/3));
+            mem(dynamic) = (mem(dynamic)+dt*14*v(dynamic))./ ...
+                (1+dt*14*abs(v(dynamic))./cap(dynamic));
+            mem(smooth) = cap(smooth).*tanh(v(smooth)/.03);
+            mem(viscous) = 0;
+            v = v+dt*(.5994*iq-shaft-mem-.012*v)/.0008766;
+            % Positive shaft torque drives the load. Positive external torque
+            % opposes that direction and stays fixed for all four substeps.
+            w = w+dt*(shaft-external(:,t))./p(:,5);
+            a = a+dt*v;
+            q = q+dt*w;
+            heat = heat+dt*(.2975*iq.*iq-.45*heat)/12;
         end
-        cap = p(:,16).*(.08+.045*exp(-v.*v/.0144)).*(1+p(:,14).*(2*(v>=0)-1));
-        cap(wear) = cap(wear).*max(.5,1-mech(wear,4).*min(1,abs(v(wear))/3));
-        mem(dynamic) = (mem(dynamic)+dt*14*v(dynamic))./ ...
-            (1+dt*14*abs(v(dynamic))./cap(dynamic));
-        mem(smooth) = cap(smooth).*tanh(v(smooth)/.03);
-        mem(viscous) = 0;
-        v = v+dt*(.5994*iq-shaft-mem-.012*v)/.0008766;
-        % Positive shaft torque drives the load. Positive external torque
-        % opposes that direction and stays fixed for all four substeps.
-        w = w+dt*(shaft-external(:,t))./p(:,5);
-        a = a+dt*v;
-        q = q+dt*w;
-        heat = heat+dt*(.2975*iq.*iq-.45*heat)/12;
     end
     qout(:,t) = q;
     trace = [pre,shaftPre,q,w];
