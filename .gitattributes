@@ -48,3 +48,8 @@ tools/bench/p22*.py text eol=lf
 results/p22*.json text eol=lf
 results/p22*.npz binary
 experiments/phase1/p22*.json text eol=lf
+tools/p24*.py text eol=lf
+tools/p24*.cpp text eol=lf
+tools/bench/p24*.py text eol=lf
+results/p24*.json text eol=lf
+results/p24*.npz binary
