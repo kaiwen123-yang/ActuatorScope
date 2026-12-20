@@ -111,7 +111,7 @@ def metrics(rows, info):
                                  for r in tail[-12:]))
 
 
-def paired_legs(rows, info):
+def paired_legs(rows, info, intended=None):
     """Cut the continuous trial at controller turn markers. No interpolation of missing states."""
     segments = []
     starts = [t for _, t in info["legs"]]
@@ -128,7 +128,10 @@ def paired_legs(rows, info):
         goal = commands[-1]["last_target_deg"]
         sign = 1 if i % 2 else -1
         require(all(r["last_speed_setting_erpm"] == speed for r in commands), "mixed settings")
-        require(goal == (34.9 if sign == 1 else 28.9), "unexpected endpoint")
+        if intended is None:
+            require(goal == (34.9 if sign == 1 else 28.9), "unexpected endpoint")
+        else:
+            require((goal, speed) == intended[i], "unexpected endpoint or setting")
         t = np.array([(r["kernel_ns"]-start_tx)/1e6 for r in feedback])
         v = np.array([r["speed_erpm"] for r in feedback])
         q = np.array([r["position_feedback_deg"] for r in feedback])
