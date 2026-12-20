@@ -1,0 +1,101 @@
+{
+  "axes": [
+    "delay",
+    "filter",
+    "speed",
+    "accel"
+  ],
+  "code": {
+    "p25_axis.py": "25580c9fadad02697f359e10a2be2f148a7c5ff230cc06b539f89f13108716ce",
+    "p25_prepare.py": "706dd2e40ea6f43f9403400a41db8921fe4cdc5336bf520477a7f19c5e478c40",
+    "p25_state.py": "4af667ed0b57bca31b3861472edde6c92ec6922e614844a6d325a1360974d77e"
+  },
+  "hardware": false,
+  "methods": [
+    "grid",
+    "full",
+    "quarter",
+    "mechanical",
+    "drive",
+    "gru",
+    "prior_only",
+    "truth6"
+  ],
+  "metrics": [
+    "dq_mrad",
+    "angle_mrad",
+    "iq_A",
+    "shaft_Nm",
+    "regret_mrad",
+    "state_q_mrad",
+    "state_iq_A"
+  ],
+  "seeds": [
+    5101,
+    5102,
+    5103
+  ],
+  "setup": {
+    "base": {
+      "p11_step.cpp": "d70b5a4c7c1bc8ca4537f7f61a1ed4b08627b10355207b4dcaff4c4ee1d70937",
+      "p19_axis.cpp": "5232adc642181067f438636d53b861cb7363f65dea85b5bb7be1a5dcab40afc0",
+      "p19_bench.py": "ea4d8e9eac6173d21b49464b8eb3d52b0d56916dcf0f21b3a358c4a13bc2b3dd",
+      "p19_reference.cpp": "09b153518a985f8de5502397dc84725500f1520b8293d93c671e421ec92bc8b5",
+      "p19_reference.py": "9a4767dcdfe20f3a6e94585d071541d6c43133fce699bfafd6cc7547272e7c2b"
+    },
+    "code": {
+      "p11_family.py": "17d1c5202007f9951cddf47eb11c3e7f2720abdd7ccaf57fee172c2b12ad3a39",
+      "p11_physics.py": "4829f41ecb2e49c9d92f6a383d339ab5e4195a93478f68095b60b88d1fc35e0a",
+      "p11_step.cpp": "d70b5a4c7c1bc8ca4537f7f61a1ed4b08627b10355207b4dcaff4c4ee1d70937",
+      "p12_core.cpp": "daadfad1fe67e725568a76f294276c1e430d0762404a51755052bce8cb000545",
+      "p13_core.cpp": "9d316aef4da24b032eb7232f2477f7c56cf3953821481b6aaa6bb860c63e840e",
+      "p17_drive.cpp": "7e8c43b306bb18b4f0ad7398b9dc21a5f63beeda39695e8cf04cf4691efa00b0",
+      "p19_bench.py": "ea4d8e9eac6173d21b49464b8eb3d52b0d56916dcf0f21b3a358c4a13bc2b3dd",
+      "p21_cache.py": "fbd2086707676ba7d69f7270141b4d802a0c79e9a48ba82f589350327015fa7f",
+      "p21_pack.py": "d4dd8890ca7fd9d68f137a64a6645b8119cdb370a497d417846d1e4d1515c023",
+      "p21_prior.cpp": "e01af2e09a64ab89bcceb3c9663abcd80fd8711cccd51d3016c4bd43856f77cb"
+    },
+    "fresh": "6b0a48de5ce57b7f322aa5ad2fed98fc6e45e434c4aeced33909da9eafc39bf4",
+    "history": 240,
+    "parents": 256,
+    "prepare": "706dd2e40ea6f43f9403400a41db8921fe4cdc5336bf520477a7f19c5e478c40",
+    "seed": 25122001,
+    "steps": 64,
+    "view": "rotor"
+  },
+  "sha": "00601dde22cd60486bc2a42007c4933eba74b9928e4d5ee5da4c621f98498106",
+  "sources": [
+    [
+      "40c5beb14588a35a0ac4f01654a947256f770ff3736ba5db3e05837e562e539c",
+      "773c7cc60625dd0a6e57982155c153333657c90773852dc5805f682b0d9d6b1e"
+    ],
+    [
+      "816e6018d904f6d8ac7acc73e48e6832a9fb12104d93ce72d3a32ff48930ff2c",
+      "619b8cdd14cc909298887efaa870bb71c98577c16712001e28d4283aa6092975"
+    ],
+    [
+      "6ffbaef83458bca62615914986b17f83d9de7768b608550b9ee0f44ef0ca23ad",
+      "d9082592767ade5c603afa27ffc6d1e653ed317e01493401fd9237daabc531c0"
+    ],
+    [
+      "031113fc28d3ac88c09ab361be8aaac345540b65a4bacce361ab7186a0145293",
+      "0f1607251bcd08cb5b120b4c037e5595c934a7b2f8603a37d8ee9c354030893f"
+    ],
+    [
+      "d6b6210a0de3f92ee3f9c79789c0f5b9a984f7a9b3e897a7f0c576d460819fc1",
+      "7768d1cde122ec10a8501e82f3ff6d69e2fcafc9d21aeb39b2a4a7d63277ec27"
+    ],
+    [
+      "f179ee5b086dde502184dbdf34ac2afe9d7b968b6138fb572ed52dcb3470c2d2",
+      "2d34c39ee165a438af174980c75bb0d67a40da3c04cd8186a8f99fbcefe1eecc"
+    ],
+    [
+      "a0bcb0ebcf1b5e02606a107401c4f82120a317cec04f3013ac09373d6fa82979",
+      "b4c7946e4e92ef18ccc76f6d6c6ce3e58deffe8ef6d089b7898d4dd931ddbb4b"
+    ],
+    [
+      "03ea29653948faba72d402f3b08a79657aafee1f6f372e69fd9274a91e011019",
+      "2625daa8eed58513695a2eae512321b8985818fdc75bdc71f71849946f26b691"
+    ]
+  ]
+}
