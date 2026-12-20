@@ -1,0 +1,419 @@
+{
+  "classifiers": [
+    "plain",
+    "responses",
+    "events",
+    "shift"
+  ],
+  "code": {
+    "p26_id_fit.py": "1de6d3f54a6b8366f2a3591354d854889afc108e8333caa46ac13b6709dff636",
+    "p27_natural.py": "4642967eb6a14ce389afe2d40ab9d1ed9ecaa0c0a38ba78e796ca8d88eb6f454",
+    "p27_natural_eval.py": "6d520576be0b632262144003a27a6cf1146b1db1e57161eaca358f388fdc9e5a",
+    "p27_order_fit.py": "905687c79bdce7aad330afce0b4e2a47f5de1f437c833ac84b4062d5ce8c32f8",
+    "p27_recognize.py": "fe59f34a137004921228d5c9c9fc08efade3ed04b3483f6d90a10a2b597c8c15"
+  },
+  "fields": [
+    "delay_error_ms",
+    "filter_error",
+    "speed_log",
+    "accel_log",
+    "lag_error_ms",
+    "delay_wrong",
+    "filter_wrong",
+    "speed_wrong",
+    "accel_wrong",
+    "timing_pair_wrong",
+    "limits_pair_wrong",
+    "tuple_wrong",
+    "speed_high_wrong",
+    "accel_high_wrong",
+    "nll_timing",
+    "nll_limits",
+    "map_wrong",
+    "nll_joint"
+  ],
+  "fits": [
+    {
+      "code": {
+        "p26_id_fit.py": "1de6d3f54a6b8366f2a3591354d854889afc108e8333caa46ac13b6709dff636",
+        "p27_natural.py": "4642967eb6a14ce389afe2d40ab9d1ed9ecaa0c0a38ba78e796ca8d88eb6f454",
+        "p27_order_fit.py": "905687c79bdce7aad330afce0b4e2a47f5de1f437c833ac84b4062d5ce8c32f8",
+        "p27_recognize.py": "fe59f34a137004921228d5c9c9fc08efade3ed04b3483f6d90a10a2b597c8c15"
+      },
+      "inputs": "2a8247111e7664f0db2d2df0c222492352ce420b1a100746d278dcd7ddd12e4e",
+      "mode": "plain",
+      "seed": 5101,
+      "sha": "5c6961e4250995cbf9f1ba0f595364e31442ed797da66e28f85586a6c541a127",
+      "trace": [
+        [
+          128,
+          4.046289443969727
+        ],
+        [
+          256,
+          2.868361711502075
+        ],
+        [
+          384,
+          2.6231203079223633
+        ],
+        [
+          512,
+          2.181661367416382
+        ],
+        [
+          640,
+          2.001462936401367
+        ],
+        [
+          768,
+          1.559993863105774
+        ]
+      ]
+    },
+    {
+      "code": {
+        "p26_id_fit.py": "1de6d3f54a6b8366f2a3591354d854889afc108e8333caa46ac13b6709dff636",
+        "p27_natural.py": "4642967eb6a14ce389afe2d40ab9d1ed9ecaa0c0a38ba78e796ca8d88eb6f454",
+        "p27_order_fit.py": "905687c79bdce7aad330afce0b4e2a47f5de1f437c833ac84b4062d5ce8c32f8",
+        "p27_recognize.py": "fe59f34a137004921228d5c9c9fc08efade3ed04b3483f6d90a10a2b597c8c15"
+      },
+      "inputs": "2a8247111e7664f0db2d2df0c222492352ce420b1a100746d278dcd7ddd12e4e",
+      "mode": "responses",
+      "seed": 5101,
+      "sha": "927a992a39b679968daadb89dcb18ed9166adceea8c08fa4eafe0ba19565dd4e",
+      "trace": [
+        [
+          128,
+          3.118349552154541
+        ],
+        [
+          256,
+          2.830751419067383
+        ],
+        [
+          384,
+          2.121716022491455
+        ],
+        [
+          512,
+          1.9101871252059937
+        ],
+        [
+          640,
+          1.8702083826065063
+        ],
+        [
+          768,
+          1.2422057390213013
+        ]
+      ]
+    },
+    {
+      "code": {
+        "p26_id_fit.py": "1de6d3f54a6b8366f2a3591354d854889afc108e8333caa46ac13b6709dff636",
+        "p27_natural.py": "4642967eb6a14ce389afe2d40ab9d1ed9ecaa0c0a38ba78e796ca8d88eb6f454",
+        "p27_order_fit.py": "905687c79bdce7aad330afce0b4e2a47f5de1f437c833ac84b4062d5ce8c32f8",
+        "p27_recognize.py": "fe59f34a137004921228d5c9c9fc08efade3ed04b3483f6d90a10a2b597c8c15"
+      },
+      "inputs": "2a8247111e7664f0db2d2df0c222492352ce420b1a100746d278dcd7ddd12e4e",
+      "mode": "events",
+      "seed": 5101,
+      "sha": "45e0889d99f6a94a1ac55f85d6403e03083bf6426b55f18004e7b378abfdb92f",
+      "trace": [
+        [
+          128,
+          2.9993762969970703
+        ],
+        [
+          256,
+          2.7333338260650635
+        ],
+        [
+          384,
+          2.248560905456543
+        ],
+        [
+          512,
+          1.8964760303497314
+        ],
+        [
+          640,
+          1.8428295850753784
+        ],
+        [
+          768,
+          1.2612965106964111
+        ]
+      ]
+    },
+    {
+      "code": {
+        "p26_id_fit.py": "1de6d3f54a6b8366f2a3591354d854889afc108e8333caa46ac13b6709dff636",
+        "p27_natural.py": "4642967eb6a14ce389afe2d40ab9d1ed9ecaa0c0a38ba78e796ca8d88eb6f454",
+        "p27_order_fit.py": "905687c79bdce7aad330afce0b4e2a47f5de1f437c833ac84b4062d5ce8c32f8",
+        "p27_recognize.py": "fe59f34a137004921228d5c9c9fc08efade3ed04b3483f6d90a10a2b597c8c15"
+      },
+      "inputs": "2a8247111e7664f0db2d2df0c222492352ce420b1a100746d278dcd7ddd12e4e",
+      "mode": "plain",
+      "seed": 5102,
+      "sha": "d1c4fb59bdd86d872dc3d9be84a21adff9889d7061fb989391cc9918cf9e1b02",
+      "trace": [
+        [
+          128,
+          3.75934100151062
+        ],
+        [
+          256,
+          3.107959270477295
+        ],
+        [
+          384,
+          2.280226469039917
+        ],
+        [
+          512,
+          1.8150991201400757
+        ],
+        [
+          640,
+          1.7592841386795044
+        ],
+        [
+          768,
+          1.3305385112762451
+        ]
+      ]
+    },
+    {
+      "code": {
+        "p26_id_fit.py": "1de6d3f54a6b8366f2a3591354d854889afc108e8333caa46ac13b6709dff636",
+        "p27_natural.py": "4642967eb6a14ce389afe2d40ab9d1ed9ecaa0c0a38ba78e796ca8d88eb6f454",
+        "p27_order_fit.py": "905687c79bdce7aad330afce0b4e2a47f5de1f437c833ac84b4062d5ce8c32f8",
+        "p27_recognize.py": "fe59f34a137004921228d5c9c9fc08efade3ed04b3483f6d90a10a2b597c8c15"
+      },
+      "inputs": "2a8247111e7664f0db2d2df0c222492352ce420b1a100746d278dcd7ddd12e4e",
+      "mode": "responses",
+      "seed": 5102,
+      "sha": "2a48f6098da8674bb87662a7b81c02ea3da3d9bc7fae39076afa40f98d57112b",
+      "trace": [
+        [
+          128,
+          3.2798614501953125
+        ],
+        [
+          256,
+          2.4904520511627197
+        ],
+        [
+          384,
+          2.19157338142395
+        ],
+        [
+          512,
+          1.8822588920593262
+        ],
+        [
+          640,
+          1.9109036922454834
+        ],
+        [
+          768,
+          1.267972707748413
+        ]
+      ]
+    },
+    {
+      "code": {
+        "p26_id_fit.py": "1de6d3f54a6b8366f2a3591354d854889afc108e8333caa46ac13b6709dff636",
+        "p27_natural.py": "4642967eb6a14ce389afe2d40ab9d1ed9ecaa0c0a38ba78e796ca8d88eb6f454",
+        "p27_order_fit.py": "905687c79bdce7aad330afce0b4e2a47f5de1f437c833ac84b4062d5ce8c32f8",
+        "p27_recognize.py": "fe59f34a137004921228d5c9c9fc08efade3ed04b3483f6d90a10a2b597c8c15"
+      },
+      "inputs": "2a8247111e7664f0db2d2df0c222492352ce420b1a100746d278dcd7ddd12e4e",
+      "mode": "events",
+      "seed": 5102,
+      "sha": "57b4d6caee8c8c251331665dc828550e8aa51bb5f961f9cb0905e10464fe18cb",
+      "trace": [
+        [
+          128,
+          3.2390317916870117
+        ],
+        [
+          256,
+          2.303960084915161
+        ],
+        [
+          384,
+          2.2025146484375
+        ],
+        [
+          512,
+          1.8202940225601196
+        ],
+        [
+          640,
+          1.6568708419799805
+        ],
+        [
+          768,
+          1.3614873886108398
+        ]
+      ]
+    },
+    {
+      "code": {
+        "p26_id_fit.py": "1de6d3f54a6b8366f2a3591354d854889afc108e8333caa46ac13b6709dff636",
+        "p27_natural.py": "4642967eb6a14ce389afe2d40ab9d1ed9ecaa0c0a38ba78e796ca8d88eb6f454",
+        "p27_order_fit.py": "905687c79bdce7aad330afce0b4e2a47f5de1f437c833ac84b4062d5ce8c32f8",
+        "p27_recognize.py": "fe59f34a137004921228d5c9c9fc08efade3ed04b3483f6d90a10a2b597c8c15"
+      },
+      "inputs": "2a8247111e7664f0db2d2df0c222492352ce420b1a100746d278dcd7ddd12e4e",
+      "mode": "plain",
+      "seed": 5103,
+      "sha": "1e51e3a5813c6d7c6271c2660f7826364d10b92f76c99fb9a17ade237ced18d1",
+      "trace": [
+        [
+          128,
+          3.720167636871338
+        ],
+        [
+          256,
+          3.0518853664398193
+        ],
+        [
+          384,
+          2.4907639026641846
+        ],
+        [
+          512,
+          2.11297345161438
+        ],
+        [
+          640,
+          1.9931178092956543
+        ],
+        [
+          768,
+          1.555418848991394
+        ]
+      ]
+    },
+    {
+      "code": {
+        "p26_id_fit.py": "1de6d3f54a6b8366f2a3591354d854889afc108e8333caa46ac13b6709dff636",
+        "p27_natural.py": "4642967eb6a14ce389afe2d40ab9d1ed9ecaa0c0a38ba78e796ca8d88eb6f454",
+        "p27_order_fit.py": "905687c79bdce7aad330afce0b4e2a47f5de1f437c833ac84b4062d5ce8c32f8",
+        "p27_recognize.py": "fe59f34a137004921228d5c9c9fc08efade3ed04b3483f6d90a10a2b597c8c15"
+      },
+      "inputs": "2a8247111e7664f0db2d2df0c222492352ce420b1a100746d278dcd7ddd12e4e",
+      "mode": "responses",
+      "seed": 5103,
+      "sha": "e4b2dd9ffca8003f8a06005e8999551db7401b0a5e64ec57cab4e9fd0ff2e8c8",
+      "trace": [
+        [
+          128,
+          2.942272663116455
+        ],
+        [
+          256,
+          2.718039035797119
+        ],
+        [
+          384,
+          2.553603172302246
+        ],
+        [
+          512,
+          2.215872049331665
+        ],
+        [
+          640,
+          1.9088155031204224
+        ],
+        [
+          768,
+          1.3791440725326538
+        ]
+      ]
+    },
+    {
+      "code": {
+        "p26_id_fit.py": "1de6d3f54a6b8366f2a3591354d854889afc108e8333caa46ac13b6709dff636",
+        "p27_natural.py": "4642967eb6a14ce389afe2d40ab9d1ed9ecaa0c0a38ba78e796ca8d88eb6f454",
+        "p27_order_fit.py": "905687c79bdce7aad330afce0b4e2a47f5de1f437c833ac84b4062d5ce8c32f8",
+        "p27_recognize.py": "fe59f34a137004921228d5c9c9fc08efade3ed04b3483f6d90a10a2b597c8c15"
+      },
+      "inputs": "2a8247111e7664f0db2d2df0c222492352ce420b1a100746d278dcd7ddd12e4e",
+      "mode": "events",
+      "seed": 5103,
+      "sha": "157dad0a1f9870c07ecf6203b883e178386637443cb45cad254beb3f9479dbd2",
+      "trace": [
+        [
+          128,
+          2.8391313552856445
+        ],
+        [
+          256,
+          2.52087664604187
+        ],
+        [
+          384,
+          2.248879909515381
+        ],
+        [
+          512,
+          1.9726444482803345
+        ],
+        [
+          640,
+          1.6099574565887451
+        ],
+        [
+          768,
+          1.5611540079116821
+        ]
+      ]
+    }
+  ],
+  "hardware": false,
+  "methods": [
+    "vote",
+    "vote_plain",
+    "vote_responses",
+    "vote_events",
+    "vote_delay",
+    "vote_shift",
+    "joint",
+    "joint_events",
+    "joint_delay"
+  ],
+  "metrics": [
+    "dq",
+    "angle",
+    "regret",
+    "tv"
+  ],
+  "panels": [
+    "new_dense",
+    "new_coarse",
+    "follow_dense",
+    "follow_coarse"
+  ],
+  "roots": {
+    "follow": 27122103,
+    "new": 27122101
+  },
+  "seeds": [
+    5101,
+    5102,
+    5103
+  ],
+  "sha": "39f84f8367c8908f87a1104a9a6aa15d341525c82ea37564691a5b919c263227",
+  "sources": {
+    "follow": "83fed6e9b5dd3759830a8511be2525c1018406cef993277815e0c318ac821ed7",
+    "order": "10299a7b5c4644bb96d8f47cfde69e26a45163d565ec37848ec3b3ef6ee6f005",
+    "results": "a133256b74b096e62f48699a7e1b9e9d6bbe3c4f935d053ad7c68ca627575ced"
+  },
+  "train": 19122001
+}
