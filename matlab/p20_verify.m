@@ -43,6 +43,13 @@ assert(height(t)==8 && all(t.result=="PASS"))
 assert(height(u)==15 && all(u.numerics_ok==1) && max(u.balance_error_W)<1e-4)
 assert(height(e)==11 && all(e.branches==1792) && all(e.max_energy_J<1e-5))
 assert(e.mean_q_mrad(e.label=="match")==0 && e.mean_iq_A(e.label=="load_pulse")>0)
+loop=read("pwm_loop");
+assert(height(loop)==24 && all(loop.balance_J<1e-5) && max(loop.volt_second_error_V)<1e-10)
+assert(all(loop.voltage_limit_periods(loop.profile<=3)==0))
+assert(nnz(loop.voltage_limit_periods)==4 && all(loop.dq_mrad(loop.profile==0)==0))
+assert(max(loop.refine_q_mrad)<.001 && max(loop.refine_iq_A)<.0001 && ...
+    max(loop.refine_shaft_Nm)<.0001)
+fprintf('PASS: 24 closed-loop switching checks.\n')
 fprintf('PASS: %d configurations x 14336 branches x 2 resolutions, %d flagged, %d PWM probes.\n', ...
     numel(names),sum(m.flags),height(u))
 end

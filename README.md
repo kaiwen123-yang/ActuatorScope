@@ -8,7 +8,7 @@
 
 ## 从这里接续研究
 
-**[P20 MATLAB 机电耦合实跑结果](experiments/phase1/p20_results.md)** · [四层示例](matlab/p20_demo.m) · [AK60 能力和测量口径](experiments/phase1/p20_ak60_channels.csv)　L1–L4 与 L0 刚性参照均完成主批次和步长复核。L4 采用 PMSM、离散 FOC 和平均逆变器。L5 实物测试未启动。
+**[MATLAB 四层仿真交付](docs/31_MATLAB单电机仿真交付.md)** · [一键示例 P20_AK60.m](matlab/P20_AK60.m) · [运行结果](experiments/phase1/p20_results.md) · [AK60 的 28 项标注](experiments/phase1/p20_ak60_channels.csv)　L1–L4 和 L0 刚性参照已运行。L4 包含 PMSM、离散 FOC、平均逆变器及小批开关级机电闭环。主批次每档 14,336 条路径。没有连接样机或开展 L5。
 
 **[第一阶段交付与模型选择](docs/30_单电机基准交付与模型选择.md)** · [交互查看单、双、三惯量](docs/P19单电机模型阶次对照.html) · [统一数据集与复算](experiments/phase1/p19_dataset.md)　已完成单电机离线基准。双惯量为当前主模型，刚性与三惯量用于阶次对照。尚无实物辨识结论，后续训练未启动。
 

@@ -44,7 +44,7 @@ for j=1:8
         'voltage_limit_fraction','energy_error_J','momentum_error_Nms'})];
 end
 summary=vertcat(cases{:});
-if nargout<3 && saveTo==""
+if nargout>0 && nargout<3 && saveTo==""
     return
 end
 fig=figure('Visible','off','Color','white','Position',[100,100,1260,900], ...

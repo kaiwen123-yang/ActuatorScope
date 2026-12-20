@@ -18,6 +18,7 @@ writetable(p20_test(),fullfile(out,"p20_tests.csv"))
 pwm=p20_pwm_probe();
 assert(all(pwm.numerics_ok))
 writetable(pwm,fullfile(out,"p20_pwm.csv"))
+writetable(p20_pwm_loop(),fullfile(out,"p20_pwm_loop.csv"))
 result=p20_report(root,work,out);
 writetable(p20_refine(root,work),fullfile(out,"p20_refine.csv"))
 writetable(p20_stress(root,work),fullfile(out,"p20_stress.csv"))
