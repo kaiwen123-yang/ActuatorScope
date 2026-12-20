@@ -1,0 +1,48 @@
+{
+  "code": "c99483f273c6beee39c488c28c698965fb28b0cdecbb08777b36914a30668d10",
+  "hardware": false,
+  "metrics": [
+    "dq",
+    "angle",
+    "regret"
+  ],
+  "names": [
+    "vote",
+    "joint_full",
+    "joint_half",
+    "joint_gate",
+    "joint_roll",
+    "locked_full",
+    "locked_half",
+    "locked_gate",
+    "locked_roll"
+  ],
+  "oracle": [
+    "scale",
+    "zero",
+    "full",
+    "delta_rms",
+    "best_scalar",
+    "best_contrasts"
+  ],
+  "panels": [
+    "new_dense",
+    "new_coarse",
+    "follow_dense",
+    "follow_coarse"
+  ],
+  "roots": {
+    "follow": 27122103,
+    "new": 27122101
+  },
+  "seeds": [
+    5101,
+    5102,
+    5103
+  ],
+  "sha": "d38b3d33a9e7aca619bbb11f54d57f68f7e1cca286e5945c60b16874fa1046ce",
+  "sources": {
+    "follow": "83fed6e9b5dd3759830a8511be2525c1018406cef993277815e0c318ac821ed7",
+    "results": "a133256b74b096e62f48699a7e1b9e9d6bbe3c4f935d053ad7c68ca627575ced"
+  }
+}
