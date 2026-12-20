@@ -10,7 +10,7 @@ RES=ROOT/"results"
 
 def sha(p):
     f=p.read_bytes()
-    return hashlib.sha256(f if p.suffix==".npz" else f.replace(b"\r\n",b"\n")).hexdigest()
+    return hashlib.sha256(f if p.suffix not in (".py",".cpp",".csv",".json",".md") else f.replace(b"\r\n",b"\n")).hexdigest()
 
 
 def table(name,rows,write,out=RES):
