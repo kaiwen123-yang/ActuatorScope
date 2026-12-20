@@ -1,0 +1,14 @@
+{
+  "code": "1d04826026e35750b571ac47754c234cabda397977371afad009a04d02fdd5f0",
+  "hardware": false,
+  "modes": [
+    "grid",
+    "full",
+    "frozen_no_filter",
+    "frozen_filter_only",
+    "prior_only",
+    "prior_only_no_filter"
+  ],
+  "sha": "4099d88e395468f22811e6dc3c4bd3cec98419d8a35a0541fcd2416d6ae15c39",
+  "source": "37b79987e95d648761b1e5c9720324861b77614d60727ae4ec0456abe7ceec50"
+}
