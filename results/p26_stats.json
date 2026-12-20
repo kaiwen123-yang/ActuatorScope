@@ -1,0 +1,56 @@
+{
+  "code": "ff44a4bdf35e7f64e1a738b7933919d40c9b7d4083df72188d07019dbc7c4d18",
+  "fits": "a2df9f1de992da151fb35d048bf81923baee0e42e8edec95313da9f371d543c0",
+  "hardware": false,
+  "inputs": [
+    "0924fef4d9a00b978198302a8dc44b1a3edd481a9c52eb338af436de1df52819",
+    "91cfad79e2335b0e79e8136a418ca4598a7b945f057cbb6a505ececdbb8dd446",
+    "54b2210f61b327da0503648f82dd859bfa62d44d98620a593a5a9ca50e017cc8",
+    "ee130b8f101fc0e93c47d8792083180ee71204d725d85b605579e0b2a3f40bfb",
+    "b5d7ce0577de013b85598132056c4a3ff8972835523e1ba4dc8fe2308be92a83",
+    "57b8d9baee0173c8fea1698cfdb542f9364ab066f59637d0832a39406e524401",
+    "4df8375b887037cc2487a24c22703deb232dca873efcac5bda4d08066733b752",
+    "1ef42a06dbe4253e7e7c3c8fdeda5d6e4b7f80f141a346ee6266c00e3470bcc2"
+  ],
+  "labels": [
+    "grid",
+    "equal8",
+    "physical8",
+    "profiles",
+    "guided",
+    "plain",
+    "gru",
+    "vote",
+    "absolute",
+    "bounded",
+    "weight_only",
+    "state_only",
+    "future_only",
+    "bounded_weight",
+    "bounded_state",
+    "bounded_future"
+  ],
+  "metrics": [
+    "dq_mrad",
+    "q_mrad",
+    "iq_A",
+    "torque_Nm",
+    "regret_mrad",
+    "delay_abs_ms",
+    "filter_abs",
+    "speed_log",
+    "accel_log",
+    "delay_wrong",
+    "limit_speed",
+    "limit_accel",
+    "extra_mass",
+    "anchor_gain_mrad"
+  ],
+  "seed": 26122001,
+  "seeds": [
+    5101,
+    5102,
+    5103
+  ],
+  "sha": "b38aafc5f5412de4d8bce3a933c769345fa4d72c9f2f3ebbba25375cc84a2174"
+}
