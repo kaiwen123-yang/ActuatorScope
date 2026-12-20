@@ -27,3 +27,7 @@ tools/p16*.py text eol=lf
 tools/deploy/p16*.cpp text eol=lf
 results/p16*.json text eol=lf
 results/p16*.npz binary
+tools/p17*.py text eol=lf
+tools/deploy/p17*.cpp text eol=lf
+results/p17*.json text eol=lf
+results/p17*.npz binary

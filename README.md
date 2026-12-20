@@ -8,6 +8,8 @@
 
 ## 从这里接续研究
 
+**[P17 算法优先与实验登记](experiments/phase1/p17_protocol.md)**　先复核首段指令实际生效时间、驱动辨识与滚动代价。暂停计算截止和 NX 适配，保留原 17 ms 因果控制时序。当前为开发登记。
+
 **[P16 复查结论与接续](experiments/phase1/p16_recheck.md)** · [启动方案](experiments/phase1/p16_protocol.md) · [33 项对照](experiments/phase1/p16_design.csv) · [算法](experiments/phase1/p16_model.md) · [数据与判据](experiments/phase1/p16_validation.md) · [P15 交接](experiments/phase1/p16_start.md)
 
 另外 96 个模拟父组上，预测反馈相对等搜索无新测量的平均跟踪差为 +0.061 mrad，95% 区间跨零。与错配反馈的 768 段首拍选择相同。17 ms 内仅有 67 段的有效回包可区分动作。按登记停止扩大当前方案，保留负结果。优先研究指令处理与可见信息的延迟。
