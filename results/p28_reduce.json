@@ -1,0 +1,20 @@
+{
+  "code": {
+    "p28_bank.py": "fe4029dbce4a6ba84f468e3fbaddff8559e6c9a4e8c4b0d18da91bfd33873405",
+    "p28_confirm.py": "818ba4a83334bfc724f582a0b029025ae1b2c201871e0176e942954d5b3f784c",
+    "p28_eval.py": "7d6dc144fcdaf4a83df39a9ebfdc45b577917a98c6c7eac8e0c1187de39d44c2",
+    "p28_reduce.py": "bac2131f1f258f0535b1103f4082e98ee2a385b5e5ea586953d36b4d7558c675"
+  },
+  "hardware": false,
+  "parent": "49358117152e8ef6aaf1178c4d1f95cb005cb3e61e8dfd8086cc66c0b396d414",
+  "peak": 4.440892098500626e-16,
+  "rules": [
+    "gated_mean",
+    "gated_cost",
+    "raw_mean",
+    "raw_cost",
+    "gated_cost41",
+    "raw_cost41"
+  ],
+  "sha": "120dd4c5da3e7f195d4a0c150135727edcd32c28f4395c98afdfb769182b40cd"
+}
