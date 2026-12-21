@@ -1,0 +1,58 @@
+{
+  "alpha": [
+    0.0,
+    0.125,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "cal": [
+    "rep_dense",
+    "fresh4_dense"
+  ],
+  "code": {
+    "p27_features.py": "5151c3fe938cabf3e48aa862058007b7e703bd6f50e8fcffa648942d994a775b",
+    "p29_bank.py": "d8dcd240c25863abce8a5ab3ac586ddaec06bcc68feb6360118a6fc0561f66f9",
+    "p29_fit.py": "4cb7159e2399d8beb6732b854992316dbb6cecfae46d4ddfcd2f6df479698bf8",
+    "p29_path.py": "404cbd7ad8ba1a45daab4f57bdab506f1d86e92c2d5e65741e755eb5016da197",
+    "p29_prices.py": "078cf18d99cb7b20d5f6632423e4c8fd6522bd7ee3e04228efca740f66f38d5a",
+    "p30_features.py": "66c6646544bd923f6a0c920dd467e88a784dade2e3b58661f23c7d9816d52ca3",
+    "p30_generate.py": "10c167fe865f8ecc312cfc64a42c910a85b3a119972d8ffce0d6a973017a169d",
+    "p30_pair.py": "1322a28cd0bac8855d2b6d2c362ceb1810362199577dc04287dd255d9e6b17c9",
+    "p30_pool.py": "a7f06dc73bf68b40779688d80d6f44e6b8dc6882962b5dab13e4d2b26bde1a68"
+  },
+  "fitted": "bb66ae96cd1d0216ceb32557598ac276f1672507aa373c95bc7d4b3fc3694813",
+  "hardware": false,
+  "models": [
+    "all",
+    "no_sens",
+    "vote_only"
+  ],
+  "names": [
+    "base",
+    "selected",
+    "full",
+    "half",
+    "no_sens",
+    "vote_only",
+    "joint"
+  ],
+  "protocol": "d192c5d281984eaca7cf1e89912be23576987cb0ce7944552d553872d900c67e",
+  "roots": {
+    "check1": 30122107,
+    "check2": 30122108
+  },
+  "seeds": [
+    5101,
+    5102,
+    5103
+  ],
+  "sha": "6a564e8ddaba128eb30960c9e75f8062ee4ac2b569a7d2a6e601a5cf5cacc7e9",
+  "train": [
+    "main_dense",
+    "fresh1_dense",
+    "fresh2_dense",
+    "fresh3_dense"
+  ]
+}

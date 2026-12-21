@@ -1,0 +1,42 @@
+{
+  "arms": [
+    "track2",
+    "combo2",
+    "track20",
+    "combo20"
+  ],
+  "code": {
+    "p11_step.cpp": "d70b5a4c7c1bc8ca4537f7f61a1ed4b08627b10355207b4dcaff4c4ee1d70937",
+    "p19_reference.cpp": "09b153518a985f8de5502397dc84725500f1520b8293d93c671e421ec92bc8b5",
+    "p30_effort.cpp": "8b4916745224fba6f707edc4dd24e521e260beb91f204eec6ace6fff478627d1",
+    "p30_effort.py": "214553cf695f1a3c2975091a6deadb1a12e6d70b3aeb4b9a30f8dd2bcbde0ecd",
+    "p30_effort_repeat.py": "8edaad5dec137390f47fbfbb7bfe6d5201172159b11de4abeef48258b0b803b2",
+    "p30_features.py": "66c6646544bd923f6a0c920dd467e88a784dade2e3b58661f23c7d9816d52ca3",
+    "p30_pair_input.py": "efd924da07ac454b342618c15f20801667f0de6756c0bd04b1830feb378cd144",
+    "p30_pool.py": "a7f06dc73bf68b40779688d80d6f44e6b8dc6882962b5dab13e4d2b26bde1a68",
+    "p30_roll.cpp": "e085e911efb6da1165f31917a97d4cc31b2f77402ecfd511d275e215163356be",
+    "p30_roll.py": "93fd0a1eb93edf7597b99c4d63017c593696bb11783c9ca89b4578c8916a3f6b",
+    "p30_roll_input.py": "ea370c9898b999adcbdbe85019853fb7121425fd64d64e45d8d738448d3384e5"
+  },
+  "fields": [
+    "tracking_mrad",
+    "max_mrad",
+    "peak_iq_A",
+    "peak_shaft_Nm",
+    "saturation",
+    "nonzero",
+    "switches"
+  ],
+  "hardware": false,
+  "plan": "d1fb5c0eaca0decd9fb002e82628b144ce967d1ba02d19cab70cbd9d6f8af889",
+  "roots": {
+    "check1": 30122107,
+    "check2": 30122108
+  },
+  "seeds": [
+    5101,
+    5102,
+    5103
+  ],
+  "sha": "1e90b44a3f19fb6b855bea366bd295eb6d3ceff3c55d0876a48ef7019752868a"
+}
