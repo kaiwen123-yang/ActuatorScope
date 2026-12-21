@@ -1,0 +1,19 @@
+{
+  "code": {
+    "p28_ak.py": "075fdfe72e6b183ecd153de5f6486dfdade350033d1e1bfc2d94a90c6b2eb542",
+    "p31_ak.py": "0d625dbb5de8954d7d5c446f58e558cd1835d970c8acbd537e577312fb387ea6",
+    "p31_public.py": "776fae08cdcf9cd0cfb9d9d971bf956f8f727d4d8dad7116c1b8320b98e84132",
+    "p33_feedback.py": "612cc0630b72f39822fae58a5bfffbb5da64aa09f929c0768c913499e36bf4ae"
+  },
+  "hardware": false,
+  "methods": [
+    "open",
+    "hold",
+    "fit",
+    "stale",
+    "age_fit"
+  ],
+  "part": "motor",
+  "sha": "763597b89ad7015c2ca9b345108df2175e28dfe4d1e3ff93c8a57a7d8e4776f5",
+  "source": "d11a1511c326b6c4fe84585261d27f87e9f9889285f990bede464b824f84316e"
+}
