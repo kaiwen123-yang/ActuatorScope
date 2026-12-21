@@ -1,0 +1,3 @@
+phase,cpu,quota,nice,load_start,load_end,periods,throttled
+concurrent,Intel(R) Xeon(R) Platinum 8470Q,2500000 100000,0,55.829101562,37.669921875,1083,1083
+after,Intel(R) Xeon(R) Platinum 8470Q,2500000 100000,0,32.018066406,41.926757812,610,610

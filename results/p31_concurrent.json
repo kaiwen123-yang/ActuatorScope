@@ -1,0 +1,53 @@
+{
+  "code": {
+    "p11_step.cpp": "d70b5a4c7c1bc8ca4537f7f61a1ed4b08627b10355207b4dcaff4c4ee1d70937",
+    "p19_bench.py": "ea4d8e9eac6173d21b49464b8eb3d52b0d56916dcf0f21b3a358c4a13bc2b3dd",
+    "p19_reference.cpp": "09b153518a985f8de5502397dc84725500f1520b8293d93c671e421ec92bc8b5",
+    "p29_fit.py": "4cb7159e2399d8beb6732b854992316dbb6cecfae46d4ddfcd2f6df479698bf8",
+    "p29_path.py": "404cbd7ad8ba1a45daab4f57bdab506f1d86e92c2d5e65741e755eb5016da197",
+    "p30_features.py": "66c6646544bd923f6a0c920dd467e88a784dade2e3b58661f23c7d9816d52ca3",
+    "p30_pool.py": "a7f06dc73bf68b40779688d80d6f44e6b8dc6882962b5dab13e4d2b26bde1a68",
+    "p30_roll.py": "93fd0a1eb93edf7597b99c4d63017c593696bb11783c9ca89b4578c8916a3f6b",
+    "p31_control.cpp": "c8342b215d9df86696a3fa1e6f756eb6a79c9ead5c4a8ceec5bfa44e896ac2ff",
+    "p31_control.py": "2c986967b7e82d022a412046c98d42814f748b5cba5b97649f90be158fffb556",
+    "p31_core.cpp": "0458ed828e59e45f0d2decb6eb6baa6600f92e9e4120a582edc403633078fe85",
+    "p31_data.py": "94eb1687385cf396cb15f663f0a15b70b0958aed32a8dc075183de965c232f52",
+    "p31_fit.py": "8a586a37ebaa4b722c56aaa29ac5fac70539162b168fcc2dd57e61de40e6c800",
+    "p31_inputs.py": "43a05bd733be115595c8e82c8fe25027d32e68b6f9098d1211d9346bdad3d454",
+    "p31_latency.py": "a6a55aa48c4f1a0ec5a3d518a2f17664a4763a014367d96b3c205a5a22c2d798",
+    "p31_prepare.py": "75319fc9ff016f3897840a98e6b6744030f8a935be29092ecefbc8e4f7ad4259",
+    "p31_stream.cpp": "1f12e05505965b3ced8673728b682dfe4b0696de37cf1c9cf00bcc38b7e7445d",
+    "p31_stream.py": "b55063a92c7c3400b8caadd03796438097aad1ab1173c22e8bbcf2168e8b8bc2"
+  },
+  "env": {
+    "cgroup": {
+      "nr_periods": 1083,
+      "nr_throttled": 1083,
+      "system_usec": 846969579,
+      "throttled_usec": 4177437380,
+      "usage_usec": 2707155902,
+      "user_usec": 1860186322
+    },
+    "cpu_model": "Intel(R) Xeon(R) Platinum 8470Q",
+    "load_end": [
+      37.669921875,
+      46.9658203125,
+      47.86474609375
+    ],
+    "load_start": [
+      55.8291015625,
+      53.67236328125,
+      49.876953125
+    ],
+    "nice": 0,
+    "platform": "x86_64",
+    "quota": "2500000 100000"
+  },
+  "hardware": false,
+  "phase": "concurrent",
+  "root": 31122101,
+  "seed": 5101,
+  "sha": "e0d458482f8d0daf37dbf0b49e6403365a622fbcd5f4f6d07db91ff270096dae",
+  "shard": 0,
+  "weights": "bdf1b196536b19a0896f43b0274ea20cffca1384f744fe9d90d22d5ac7696d56"
+}
