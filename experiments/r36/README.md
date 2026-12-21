@@ -99,3 +99,5 @@
 ## AS-R36E9Q · [登记按时间和测点加权的可微物理更新](e_reliability_plan.md)
 
 ## AS-R36E7 · [六个新源种子复核首块及V和输出投影的移交](e_repeat.md)
+
+## AS-R36E8 · [配对拆开时间队列与不可预知外力](e_queue.md)
