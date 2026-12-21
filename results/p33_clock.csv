@@ -1,0 +1,3 @@
+phase,epochs,ready,handoffs,over200,cold_compute,quota_periods,throttled,kept,offered
+busy,72,71,71,0,190.061239,288,288,34,65
+after,72,71,71,0,114.775979,288,288,34,65
