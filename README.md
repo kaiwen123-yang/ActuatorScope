@@ -4,9 +4,11 @@
 
 **[固定算法与阶段](RESEARCH.md) · [开发进展及复算](experiments/r36/README.md) · [源域与迁移判据](docs/58_AK60-6到PiPER-H迁移验证.md)**
 
-**离线开发已启动。** [240 项空载迁移](experiments/r36/pilot.md) · [128 世界与六轴](experiments/r36/stage3.md) · [16 步与新模拟父](experiments/r36/stage4.md) · [多步训练队列](experiments/r36/queue.md)
+**[第二轮开发判决与下一步](experiments/r36/revision.md) · [轨迹与峰值双输出](experiments/r36/tworeads.md) · [AK 同机换波形](experiments/r36/wave.md) · [PiPER-H 整类运动留出](experiments/r36/samehorizon.md) · [每日记录](logs/daily/2026-12-21.md)**
 
-加入 AK 实测的部分电流预报有改善，角度和不同结构的收益不一致。物理分叉中，同损失普通主干仍是强对照。六轴换姿有跟踪与行程反例。未确认真实牵引或带载控制增益。下方保留启动前的设计与历史判决。授权范围不含实物操作或正式外检。
+2026-12-21，AS-R36B 阶段 2、3 离线开发。原四档 96 个适配头和 D0–D19 的开发复核完成。AK 真实时间对应对同机换波形及部分 H 空载峰值任务有帮助，未确认跨运动族的机电机理迁移或专用读出领先。新基线保持原轨迹头，另算各轴峰值。全量 96 条标定、12 个旧验证文件、367 块，已录目标条件下 signed T6 直接峰值读出 MAE 41.79 mA，普通 T6 42.02，signed 随机 41.93。未实测负载或控制收益。
+
+下一步固定普通因果通路和完整物理分支，分开检验驱动与传动修正、动作间差和尾部风险。未授权新实物、受力交互或正式外检。下方保留设计登记及历史判决。
 
 **Control-oriented neural actuator identification and sim-to-real validation**
 
