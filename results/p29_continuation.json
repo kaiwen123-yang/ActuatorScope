@@ -1,0 +1,22 @@
+{
+  "code": {
+    "p25_prepare.py": "706dd2e40ea6f43f9403400a41db8921fe4cdc5336bf520477a7f19c5e478c40",
+    "p27_features.py": "5151c3fe938cabf3e48aa862058007b7e703bd6f50e8fcffa648942d994a775b",
+    "p28_bank.py": "fe4029dbce4a6ba84f468e3fbaddff8559e6c9a4e8c4b0d18da91bfd33873405",
+    "p29_continuation.py": "154babfa714a68de93f7eca78604677e2c96e39200bf1d0635b744ad55387859",
+    "p29_generate.py": "aaf8508753b4e21afab2d2080884c6d7dfe62c2a00e1e89febc42e14b92f1c2c"
+  },
+  "hardware": false,
+  "seed": 29122104,
+  "seeds": [
+    5101,
+    5102,
+    5103
+  ],
+  "sha": "60c1fcc878a41702d77fec837ae783168c690f8c4f2f94dc9cbf6a813edafca7",
+  "source": "0bc67a98db61d23c3ba972309a87c96aea5ae6e03094c1dcf8e6c501b00313d4",
+  "views": [
+    "dense",
+    "coarse"
+  ]
+}
