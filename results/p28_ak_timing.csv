@@ -1,0 +1,4 @@
+equal_iq,equal_moving,equal_payload,equal_q,erpm_step,frames,intervals,iq_step_A,max_ms,median_ms,min_ms,over_30ms,p95_ms,q_step_deg,replies,sample,speed_nonzero_pairs
+23283,386,21000,27106,10,35646,35561,0.01,20.414,20,19.681,0,20.171,0.1,84,P22,13084
+4830,1219,3519,11254,10,14134,14126,0.01,20.309,20,19.691,0,20.167,0.1,7,P23-band,8041
+3239,123,438,1906,10,22014,22010,0.01,20.278,20,19.742,0,20.169,0.1,3,P23-turn,21678
