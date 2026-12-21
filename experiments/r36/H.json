@@ -1,0 +1,72 @@
+{
+  "design": "AS-R36B",
+  "force_observations": 0,
+  "hardware": false,
+  "scope": "development_only",
+  "sealed": false,
+  "splits": {
+    "train": {
+      "axes": 6,
+      "cmd_ms": [
+        25.176969999999997,
+        50.414322999999996,
+        50.924339599999996,
+        76.218818
+      ],
+      "first_six_channel_age_ms": [
+        0.11784,
+        2.9840845,
+        5.16671325,
+        6.857716
+      ],
+      "hold_current_A": 0.03662656620144844,
+      "hold_mrad": 0.7059529423713684,
+      "intervals": 47183,
+      "moving_axes_histogram": [
+        8,
+        24,
+        16,
+        24,
+        24,
+        0,
+        0
+      ],
+      "steps": 45812,
+      "target_mrad": 0.36626479029655457,
+      "traces": 96,
+      "valid": 47181
+    },
+    "validation": {
+      "axes": 6,
+      "cmd_ms": [
+        31.07839,
+        50.415435,
+        50.90400675,
+        69.648909
+      ],
+      "first_six_channel_age_ms": [
+        0.18195699999999998,
+        2.9804375,
+        5.178445549999999,
+        6.551226
+      ],
+      "hold_current_A": 0.03699859604239464,
+      "hold_mrad": 0.7268961668014526,
+      "intervals": 6102,
+      "moving_axes_histogram": [
+        1,
+        3,
+        2,
+        3,
+        3,
+        0,
+        0
+      ],
+      "steps": 5946,
+      "target_mrad": 0.37920016050338745,
+      "traces": 12,
+      "valid": 6102
+    }
+  },
+  "unique_goal_streams": 108
+}

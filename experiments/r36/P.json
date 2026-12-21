@@ -1,0 +1,33 @@
+{
+  "archive_index_entries": 622,
+  "design": "AS-R36B",
+  "groups": 5,
+  "hardware": false,
+  "input_dt_ms": [
+    0.09999999999976694,
+    0.09999999999976694,
+    0.09999999999976694,
+    0.09999999999976694
+  ],
+  "scope": "development_only",
+  "sealed": false,
+  "sets": {
+    "P": {
+      "axes": 1,
+      "hold_current_A": 2.718425989151001,
+      "hold_mrad": 78.95294189453125,
+      "steps": 15339,
+      "target_mrad": 103.85365295410156,
+      "traces": 12
+    },
+    "PX": {
+      "axes": 1,
+      "hold_current_A": 3.7885890007019043,
+      "hold_mrad": 76.9942398071289,
+      "steps": 3856,
+      "target_mrad": 110.81249237060547,
+      "traces": 3
+    }
+  },
+  "verified_files": 15
+}

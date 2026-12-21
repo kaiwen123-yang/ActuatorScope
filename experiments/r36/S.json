@@ -1,0 +1,47 @@
+{
+  "design": "AS-R36B",
+  "example54": [
+    [
+      3.736992728897131,
+      3.745231450565047,
+      3.800984325595037
+    ],
+    [
+      3.4955554769108224,
+      3.4375299615403834,
+      3.4294023050259095
+    ]
+  ],
+  "hardware": false,
+  "scope": "development_only",
+  "sealed": false,
+  "sets": {
+    "S": {
+      "changed_gt1": 4901,
+      "cold_state_regret_mrad": 0.16468404161272807,
+      "oracle_room_mrad": 0.9283749467935344,
+      "parents": 12288,
+      "reset_cost_mae_mrad": 2.719036902918723,
+      "reset_torque_peak_mae_Nm": 0.09622551250194217,
+      "windows": 442368
+    },
+    "dev": {
+      "changed_gt1": 812,
+      "cold_state_regret_mrad": 0.13947251251162135,
+      "oracle_room_mrad": 0.9138229616598389,
+      "parents": 2048,
+      "reset_cost_mae_mrad": 2.6583694611329953,
+      "reset_torque_peak_mae_Nm": 0.0961555076043538,
+      "windows": 73728
+    },
+    "shift": {
+      "changed_gt1": 907,
+      "cold_state_regret_mrad": 0.27222811069965147,
+      "oracle_room_mrad": 1.126239811933904,
+      "parents": 2048,
+      "reset_cost_mae_mrad": 4.110160119242855,
+      "reset_torque_peak_mae_Nm": 0.13156927200503352,
+      "windows": 73728
+    }
+  }
+}
