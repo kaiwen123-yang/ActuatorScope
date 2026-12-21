@@ -1,0 +1,68 @@
+{
+  "version": "AS-R36B",
+  "design": "7b4c4ce6d8f2cefbaf1663ae03be8f78a4c4e345",
+  "sha256": {
+    "docs/53_B阶段研究总纲.md": "a03c2f28ce50cbece5f868d7114aafc319982886deedeeef443a2560f0f83f1d",
+    "docs/54_AK60-6换向与控制算例.md": "ac429fef045e7fafdbf19f74b451012c7c01c7c9a231c3e79073ad3edbc9be21",
+    "docs/55_机电耦合Transformer与结构审查.md": "fdf4b861a69dc55f13a64d4532e8389cacf318b05d9a1a82ca577c41c7ba9485",
+    "docs/56_PiPER-H全臂牵引与受限交互.md": "518b69ccc6880a17376b76a5b24eca1c446118137fd12d7c554e009a93e71e68",
+    "docs/57_异构执行器与可组合机电世界模型.md": "0e664eabdd79a98aed28d87108110ff447116747bf1c4988d60e02bb0afeac28",
+    "docs/58_AK60-6到PiPER-H迁移验证.md": "be45c5978c5a5d4c85e9de9d39e2188191a5d4e22cbc485f769b53c69dfa1d50",
+    "RESEARCH.md": "ec7275cedfb4b411a276b1c18a69fb3ea4f7b644be236eb38bee8555b8b31088"
+  },
+  "stages": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6a",
+    "6b",
+    "6c"
+  ],
+  "offline_only": true,
+  "hardware": false,
+  "sealed": false,
+  "source": {
+    "S": "synthetic",
+    "P": "public_non_AK",
+    "K": "AK60-6",
+    "H": "PiPER-H"
+  },
+  "H_splits": [
+    "train",
+    "validation"
+  ],
+  "primary": [
+    "T5",
+    "T6"
+  ],
+  "arms": [
+    "T0",
+    "T1",
+    "T1-F",
+    "T2",
+    "T3",
+    "T4",
+    "T5",
+    "T5-X",
+    "T6",
+    "T7-K",
+    "T7"
+  ],
+  "seeds": [
+    3601,
+    3602,
+    3603
+  ],
+  "budget_percent": [
+    1,
+    5,
+    10,
+    25,
+    50,
+    100
+  ],
+  "preregistered_hardware": false
+}
