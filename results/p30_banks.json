@@ -1,0 +1,24 @@
+{
+  "branches": [
+    "vote_value",
+    "control"
+  ],
+  "hardware": false,
+  "methods": [
+    "impact",
+    "cover",
+    "fit"
+  ],
+  "panels": [
+    "first_dense",
+    "first_coarse",
+    "second_dense",
+    "second_coarse",
+    "shift_dense",
+    "shift_coarse",
+    "feedback_dense",
+    "feedback_coarse"
+  ],
+  "sha": "bf303d83efce312f5d991bcd592c4ac68e096af3129cdc590ca2531744cbf576",
+  "source": "166c107477b51e2cf068f868bfdc3ce4788823656c649061fe7e1730bb82d27f"
+}
