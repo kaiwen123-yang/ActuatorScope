@@ -1,0 +1,76 @@
+{
+  "block": 128,
+  "design": "AS-R36B",
+  "dt": 0.0025,
+  "hardware": false,
+  "history": 24,
+  "refine_verified_per_split": 8,
+  "scope": "development_only",
+  "sealed": false,
+  "splits": {
+    "fit": {
+      "best_action": [
+        3745,
+        4003,
+        4540
+      ],
+      "max_abs": [
+        0.20603215404281927,
+        6.246987528444213,
+        2.444894152805552
+      ],
+      "n": 12288,
+      "no_change_regret": 1.1273001276165429,
+      "seed": 366101,
+      "sha": "4e3d9c9976da28142afc5e0bd0907bc1519d1f05ade35d0e845481fbb2a97cdd"
+    },
+    "load": {
+      "best_action": [
+        489,
+        796,
+        763
+      ],
+      "max_abs": [
+        0.25603793788423695,
+        7.225842599231699,
+        3.4644901156138785
+      ],
+      "n": 2048,
+      "no_change_regret": 1.5751310106494407,
+      "seed": 366103,
+      "sha": "5fb4e07adeb075a2987e54ff04c4a02e91575e83eaa5633c3ecee1d8ac6688b5"
+    },
+    "nominal": {
+      "best_action": [
+        610,
+        708,
+        730
+      ],
+      "max_abs": [
+        0.19520782640864226,
+        4.73646939064664,
+        2.1196626903520226
+      ],
+      "n": 2048,
+      "no_change_regret": 1.1266430074772387,
+      "seed": 366102,
+      "sha": "16ddf14c3cb33b2eb6df2f98bd47fb146140118123f27dd976982de402cc2bab"
+    },
+    "stress": {
+      "best_action": [
+        412,
+        800,
+        836
+      ],
+      "max_abs": [
+        0.24025459844494465,
+        8.336177522072852,
+        3.5247269459597845
+      ],
+      "n": 2048,
+      "no_change_regret": 1.666248221520322,
+      "seed": 366104,
+      "sha": "394090683191bdbe488f1c42cd6718f00dc6033ad277fe9d1e5a2bcbc835ab39"
+    }
+  }
+}
