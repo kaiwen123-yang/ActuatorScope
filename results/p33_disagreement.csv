@@ -1,0 +1,16 @@
+model,reference,group,points,different,better_action,worse_regret,better_action_worse_decision,gap_regret
+joint,weight,all,61440,4209,37250,1770,897,-0.0038892341779
+joint,weight,changed,4209,4209,2351,1770,897,-0.056772285078
+joint,weight,better_action,37250,2351,37250,897,897,-0.020661816273
+joint,weight,small_margin,27488,3313,15213,1353,680,-0.00069873994147
+joint,weight,large_margin,33952,896,22037,417,217,-0.0064723016135
+corrected_joint,weight,all,61440,5356,37601,2042,1076,-0.037012442288
+corrected_joint,weight,changed,5356,5356,3112,2042,1076,-0.42457887494
+corrected_joint,weight,better_action,37601,3112,37601,1076,1076,-0.054651016724
+corrected_joint,weight,small_margin,27488,4019,15458,1514,790,-0.031176460631
+corrected_joint,weight,large_margin,33952,1337,22143,528,286,-0.041737332245
+corrected_joint,joint,all,61440,2267,30671,789,424,-0.03312320811
+corrected_joint,joint,changed,2267,2267,1282,789,424,-0.89770176723
+corrected_joint,joint,better_action,30671,1282,30671,424,424,-0.047866307728
+corrected_joint,joint,small_margin,27634,1591,11915,549,301,-0.034279098689
+corrected_joint,joint,large_margin,33806,676,18756,240,123,-0.032178349794
