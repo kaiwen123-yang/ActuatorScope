@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 505" width="1200" height="505" role="img">
+<title>P30 组合代价对照，下降为正，误差线为 95% 配对区间</title>
+<rect width="1200" height="505" fill="#f5f8fb"/>
+<g font-family="Noto Sans CJK SC,Microsoft YaHei,PingFang SC,Arial,sans-serif">
+<text x="35" y="44" font-size="27" fill="#182e43" font-weight="700" text-anchor="start">P30    |    每 17 ms 重选，增加电流与饱和代价后的变化</text>
+<text x="35" y="76" font-size="16" fill="#46617c" font-weight="400" text-anchor="start">两批独立仿真，各 256 个父样本。点是平均下降量，横线是 95% 配对区间，零在每列左端。</text>
+<rect x="23" y="101" width="1154" height="315" rx="12" fill="#fff"/>
+<text x="40" y="138" font-size="17" fill="#182e43" font-weight="700" text-anchor="start">模拟根 / 反馈年龄</text>
+<text x="232" y="138" font-size="17" fill="#182e43" font-weight="700" text-anchor="start">跟踪 RMS 下降</text>
+<text x="232" y="164" font-size="14" fill="#566f87" font-weight="400" text-anchor="start">0</text>
+<text x="427" y="164" font-size="14" fill="#566f87" font-weight="400" text-anchor="end">0.25 mrad</text>
+<path d="M232.00 177 L232.00 391" fill="none" stroke="#8197ac" stroke-width="1"/>
+<path d="M427.00 177 L427.00 391" fill="none" stroke="#d5e1ec" stroke-width="1"/>
+<text x="40" y="208" font-size="16" fill="#00786b" font-weight="600" text-anchor="start">30122107 / 2 ms</text>
+<path d="M232.00 202 L427.00 202" fill="none" stroke="#dce5ec" stroke-width="1"/>
+<path d="M254.97 202 L377.61 202" fill="none" stroke="#00786b" stroke-width="3"/>
+<path d="M254.97 197 L254.97 207" fill="none" stroke="#00786b" stroke-width="2"/>
+<path d="M377.61 197 L377.61 207" fill="none" stroke="#00786b" stroke-width="2"/>
+<circle cx="316.05" cy="202" r="6" fill="#00786b"/>
+<text x="441" y="208" font-size="17" fill="#00786b" font-weight="700" text-anchor="start">0.108</text>
+<text x="40" y="261" font-size="16" fill="#00786b" font-weight="600" text-anchor="start">30122108 / 2 ms</text>
+<path d="M232.00 255 L427.00 255" fill="none" stroke="#dce5ec" stroke-width="1"/>
+<path d="M290.02 255 L395.39 255" fill="none" stroke="#00786b" stroke-width="3"/>
+<path d="M290.02 250 L290.02 260" fill="none" stroke="#00786b" stroke-width="2"/>
+<path d="M395.39 250 L395.39 260" fill="none" stroke="#00786b" stroke-width="2"/>
+<circle cx="341.69" cy="255" r="6" fill="#00786b"/>
+<text x="441" y="261" font-size="17" fill="#00786b" font-weight="700" text-anchor="start">0.141</text>
+<text x="40" y="314" font-size="16" fill="#3159ac" font-weight="600" text-anchor="start">30122107 / 20 ms</text>
+<path d="M232.00 308 L427.00 308" fill="none" stroke="#dce5ec" stroke-width="1"/>
+<path d="M258.68 308 L386.27 308" fill="none" stroke="#3159ac" stroke-width="3"/>
+<path d="M258.68 303 L258.68 313" fill="none" stroke="#3159ac" stroke-width="2"/>
+<path d="M386.27 303 L386.27 313" fill="none" stroke="#3159ac" stroke-width="2"/>
+<circle cx="322.01" cy="308" r="6" fill="#3159ac"/>
+<text x="441" y="314" font-size="17" fill="#3159ac" font-weight="700" text-anchor="start">0.115</text>
+<text x="40" y="367" font-size="16" fill="#3159ac" font-weight="600" text-anchor="start">30122108 / 20 ms</text>
+<path d="M232.00 361 L427.00 361" fill="none" stroke="#dce5ec" stroke-width="1"/>
+<path d="M314.69 361 L414.41 361" fill="none" stroke="#3159ac" stroke-width="3"/>
+<path d="M314.69 356 L314.69 366" fill="none" stroke="#3159ac" stroke-width="2"/>
+<path d="M414.41 356 L414.41 366" fill="none" stroke="#3159ac" stroke-width="2"/>
+<circle cx="363.86" cy="361" r="6" fill="#3159ac"/>
+<text x="441" y="367" font-size="17" fill="#3159ac" font-weight="700" text-anchor="start">0.169</text>
+<text x="547" y="138" font-size="17" fill="#182e43" font-weight="700" text-anchor="start">峰值绝对 Iq 下降</text>
+<text x="547" y="164" font-size="14" fill="#566f87" font-weight="400" text-anchor="start">0</text>
+<text x="742" y="164" font-size="14" fill="#566f87" font-weight="400" text-anchor="end">0.18 A</text>
+<path d="M547.00 177 L547.00 391" fill="none" stroke="#8197ac" stroke-width="1"/>
+<path d="M742.00 177 L742.00 391" fill="none" stroke="#d5e1ec" stroke-width="1"/>
+<path d="M547.00 202 L742.00 202" fill="none" stroke="#dce5ec" stroke-width="1"/>
+<path d="M662.73 202 L719.27 202" fill="none" stroke="#00786b" stroke-width="3"/>
+<path d="M662.73 197 L662.73 207" fill="none" stroke="#00786b" stroke-width="2"/>
+<path d="M719.27 197 L719.27 207" fill="none" stroke="#00786b" stroke-width="2"/>
+<circle cx="689.48" cy="202" r="6" fill="#00786b"/>
+<text x="756" y="208" font-size="17" fill="#00786b" font-weight="700" text-anchor="start">0.132</text>
+<path d="M547.00 255 L742.00 255" fill="none" stroke="#dce5ec" stroke-width="1"/>
+<path d="M659.11 255 L716.31 255" fill="none" stroke="#00786b" stroke-width="3"/>
+<path d="M659.11 250 L659.11 260" fill="none" stroke="#00786b" stroke-width="2"/>
+<path d="M716.31 250 L716.31 260" fill="none" stroke="#00786b" stroke-width="2"/>
+<circle cx="686.50" cy="255" r="6" fill="#00786b"/>
+<text x="756" y="261" font-size="17" fill="#00786b" font-weight="700" text-anchor="start">0.129</text>
+<path d="M547.00 308 L742.00 308" fill="none" stroke="#dce5ec" stroke-width="1"/>
+<path d="M655.11 308 L709.60 308" fill="none" stroke="#3159ac" stroke-width="3"/>
+<path d="M655.11 303 L655.11 313" fill="none" stroke="#3159ac" stroke-width="2"/>
+<path d="M709.60 303 L709.60 313" fill="none" stroke="#3159ac" stroke-width="2"/>
+<circle cx="681.03" cy="308" r="6" fill="#3159ac"/>
+<text x="756" y="314" font-size="17" fill="#3159ac" font-weight="700" text-anchor="start">0.124</text>
+<path d="M547.00 361 L742.00 361" fill="none" stroke="#dce5ec" stroke-width="1"/>
+<path d="M658.21 361 L715.57 361" fill="none" stroke="#3159ac" stroke-width="3"/>
+<path d="M658.21 356 L658.21 366" fill="none" stroke="#3159ac" stroke-width="2"/>
+<path d="M715.57 356 L715.57 366" fill="none" stroke="#3159ac" stroke-width="2"/>
+<circle cx="685.23" cy="361" r="6" fill="#3159ac"/>
+<text x="756" y="367" font-size="17" fill="#3159ac" font-weight="700" text-anchor="start">0.128</text>
+<text x="862" y="138" font-size="17" fill="#182e43" font-weight="700" text-anchor="start">饱和占比下降</text>
+<text x="862" y="164" font-size="14" fill="#566f87" font-weight="400" text-anchor="start">0</text>
+<text x="1057" y="164" font-size="14" fill="#566f87" font-weight="400" text-anchor="end">2 个百分点</text>
+<path d="M862.00 177 L862.00 391" fill="none" stroke="#8197ac" stroke-width="1"/>
+<path d="M1057.00 177 L1057.00 391" fill="none" stroke="#d5e1ec" stroke-width="1"/>
+<path d="M862.00 202 L1057.00 202" fill="none" stroke="#dce5ec" stroke-width="1"/>
+<path d="M958.98 202 L1008.40 202" fill="none" stroke="#00786b" stroke-width="3"/>
+<path d="M958.98 197 L958.98 207" fill="none" stroke="#00786b" stroke-width="2"/>
+<path d="M1008.40 197 L1008.40 207" fill="none" stroke="#00786b" stroke-width="2"/>
+<circle cx="982.99" cy="202" r="6" fill="#00786b"/>
+<text x="1071" y="208" font-size="17" fill="#00786b" font-weight="700" text-anchor="start">1.241</text>
+<path d="M862.00 255 L1057.00 255" fill="none" stroke="#dce5ec" stroke-width="1"/>
+<path d="M965.44 255 L1013.13 255" fill="none" stroke="#00786b" stroke-width="3"/>
+<path d="M965.44 250 L965.44 260" fill="none" stroke="#00786b" stroke-width="2"/>
+<path d="M1013.13 250 L1013.13 260" fill="none" stroke="#00786b" stroke-width="2"/>
+<circle cx="988.33" cy="255" r="6" fill="#00786b"/>
+<text x="1071" y="261" font-size="17" fill="#00786b" font-weight="700" text-anchor="start">1.296</text>
+<path d="M862.00 308 L1057.00 308" fill="none" stroke="#dce5ec" stroke-width="1"/>
+<path d="M959.45 308 L1010.97 308" fill="none" stroke="#3159ac" stroke-width="3"/>
+<path d="M959.45 303 L959.45 313" fill="none" stroke="#3159ac" stroke-width="2"/>
+<path d="M1010.97 303 L1010.97 313" fill="none" stroke="#3159ac" stroke-width="2"/>
+<circle cx="984.31" cy="308" r="6" fill="#3159ac"/>
+<text x="1071" y="314" font-size="17" fill="#3159ac" font-weight="700" text-anchor="start">1.254</text>
+<path d="M862.00 361 L1057.00 361" fill="none" stroke="#dce5ec" stroke-width="1"/>
+<path d="M965.59 361 L1010.96 361" fill="none" stroke="#3159ac" stroke-width="3"/>
+<path d="M965.59 356 L965.59 366" fill="none" stroke="#3159ac" stroke-width="2"/>
+<path d="M1010.96 356 L1010.96 366" fill="none" stroke="#3159ac" stroke-width="2"/>
+<circle cx="987.79" cy="361" r="6" fill="#3159ac"/>
+<text x="1071" y="367" font-size="17" fill="#3159ac" font-weight="700" text-anchor="start">1.290</text>
+<text x="36" y="448" font-size="15" fill="#415976" font-weight="400" text-anchor="start">与只考虑跟踪的同一控制器相比。每列单位与横轴上限不同，数值来自同一批父的配对差。</text>
+<text x="36" y="477" font-size="15" fill="#415976" font-weight="400" text-anchor="start">两批短反馈年龄下仍有 5 和 1 个父的跟踪、峰值电流同时变差。仅为仿真，不能作为实机限流保证。</text>
+</g></svg>
