@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1220" height="950" viewBox="0 0 1220 950" role="img">
+<title>P32 控制对照及计算超期。代价差为负表示改善。</title>
+<rect width="1220" height="950" fill="#f1f5f6"/>
+<g font-family="Noto Sans CJK SC,Microsoft YaHei,PingFang SC,Arial,sans-serif">
+<rect x="24" y="96" width="1172" height="512" fill="white" rx="12"/>
+<rect x="24" y="625" width="1172" height="278" fill="white" rx="12"/>
+<text x="40" y="43" text-anchor="start" font-size="27" fill="#132f44" font-weight="700">P32    |    联合辨识能否改善选案，快路径能否按时交付</text>
+<text x="41" y="76" text-anchor="start" font-size="17" fill="#526b7b" font-weight="400">每行按 256 个独立父工况配对。点为平均代价差，线为 95% 区间。负值表示改善，单位为 mrad 等价。</text>
+<text x="53" y="136" text-anchor="start" font-size="17" fill="#132f44" font-weight="600">对照</text>
+<text x="295" y="136" text-anchor="start" font-size="17" fill="#132f44" font-weight="600">开发工况</text>
+<text x="507" y="136" text-anchor="start" font-size="17" fill="#132f44" font-weight="600">平均代价差</text>
+<text x="816" y="136" text-anchor="start" font-size="17" fill="#132f44" font-weight="600">差值  [95% 区间]</text>
+<text x="1048" y="136" text-anchor="start" font-size="17" fill="#132f44" font-weight="600">最差 13 父差</text>
+<path d="M423.00 173.00 L423.00 553.00" stroke="#d5e2e7" stroke-width="1" fill="none"/>
+<text x="423.0" y="163" text-anchor="middle" font-size="14" fill="#526b7b" font-weight="400">-0.63</text>
+<path d="M512.50 173.00 L512.50 553.00" stroke="#d5e2e7" stroke-width="1" fill="none"/>
+<text x="512.5" y="163" text-anchor="middle" font-size="14" fill="#526b7b" font-weight="400">-0.32</text>
+<path d="M602.00 173.00 L602.00 553.00" stroke="#526b7b" stroke-width="2" fill="none"/>
+<text x="602.0" y="163" text-anchor="middle" font-size="14" fill="#526b7b" font-weight="400">0</text>
+<path d="M691.50 173.00 L691.50 553.00" stroke="#d5e2e7" stroke-width="1" fill="none"/>
+<text x="691.5" y="163" text-anchor="middle" font-size="14" fill="#526b7b" font-weight="400">+0.32</text>
+<path d="M781.00 173.00 L781.00 553.00" stroke="#d5e2e7" stroke-width="1" fill="none"/>
+<text x="781.0" y="163" text-anchor="middle" font-size="14" fill="#526b7b" font-weight="400">+0.63</text>
+<text x="50" y="199" text-anchor="start" font-size="15" fill="#526b7b" font-weight="600">17 ms  ·  主试验</text>
+<text x="50" y="229" text-anchor="start" font-size="17" fill="#132f44" font-weight="600">联合更新  −  仅权重</text>
+<text x="296" y="201" text-anchor="start" font-size="16" fill="#132f44" font-weight="400">标称与重载</text>
+<path d="M596.60 195.00 L620.76 195.00" stroke="#526b7b" stroke-width="3" fill="none"/>
+<path d="M596.60 189.00 L596.60 201.00" stroke="#526b7b" stroke-width="2" fill="none"/>
+<path d="M620.76 189.00 L620.76 201.00" stroke="#526b7b" stroke-width="2" fill="none"/>
+<circle cx="609.13" cy="195" r="5" fill="#526b7b"/>
+<text x="898" y="201" text-anchor="middle" font-size="16" fill="#526b7b" font-weight="600">+0.025  [-0.019, +0.066]</text>
+<text x="1102" y="201" text-anchor="middle" font-size="17" fill="#006c60" font-weight="600">-0.225</text>
+<text x="296" y="248" text-anchor="start" font-size="16" fill="#132f44" font-weight="400">传动偏移</text>
+<path d="M579.09 242.00 L615.03 242.00" stroke="#526b7b" stroke-width="3" fill="none"/>
+<path d="M579.09 236.00 L579.09 248.00" stroke="#526b7b" stroke-width="2" fill="none"/>
+<path d="M615.03 236.00 L615.03 248.00" stroke="#526b7b" stroke-width="2" fill="none"/>
+<circle cx="597.38" cy="242" r="5" fill="#526b7b"/>
+<text x="898" y="248" text-anchor="middle" font-size="16" fill="#526b7b" font-weight="600">-0.016  [-0.081, +0.046]</text>
+<text x="1102" y="248" text-anchor="middle" font-size="17" fill="#006c60" font-weight="600">-0.107</text>
+<path d="M45.00 269.00 L1175.00 269.00" stroke="#d5e2e7" stroke-width="1" fill="none"/>
+<text x="50" y="301" text-anchor="start" font-size="15" fill="#526b7b" font-weight="600">17 ms  ·  主试验</text>
+<text x="50" y="331" text-anchor="start" font-size="17" fill="#132f44" font-weight="600">整段读出  −  原策略</text>
+<text x="296" y="303" text-anchor="start" font-size="16" fill="#132f44" font-weight="400">标称与重载</text>
+<path d="M546.14 297.00 L595.37 297.00" stroke="#006c60" stroke-width="3" fill="none"/>
+<path d="M546.14 291.00 L546.14 303.00" stroke="#006c60" stroke-width="2" fill="none"/>
+<path d="M595.37 291.00 L595.37 303.00" stroke="#006c60" stroke-width="2" fill="none"/>
+<circle cx="574.06" cy="297" r="5" fill="#006c60"/>
+<text x="898" y="303" text-anchor="middle" font-size="16" fill="#006c60" font-weight="600">-0.099  [-0.197, -0.023]</text>
+<text x="1102" y="303" text-anchor="middle" font-size="17" fill="#ac461b" font-weight="600">+0.222</text>
+<text x="296" y="350" text-anchor="start" font-size="16" fill="#132f44" font-weight="400">传动偏移</text>
+<path d="M559.73 344.00 L612.95 344.00" stroke="#526b7b" stroke-width="3" fill="none"/>
+<path d="M559.73 338.00 L559.73 350.00" stroke="#526b7b" stroke-width="2" fill="none"/>
+<path d="M612.95 338.00 L612.95 350.00" stroke="#526b7b" stroke-width="2" fill="none"/>
+<circle cx="588.91" cy="344" r="5" fill="#526b7b"/>
+<text x="898" y="350" text-anchor="middle" font-size="16" fill="#526b7b" font-weight="600">-0.046  [-0.149, +0.039]</text>
+<text x="1102" y="350" text-anchor="middle" font-size="17" fill="#006c60" font-weight="600">-0.564</text>
+<path d="M45.00 371.00 L1175.00 371.00" stroke="#d5e2e7" stroke-width="1" fill="none"/>
+<text x="50" y="403" text-anchor="start" font-size="15" fill="#526b7b" font-weight="600">20 ms  ·  独立复核</text>
+<text x="50" y="433" text-anchor="start" font-size="17" fill="#132f44" font-weight="600">六拍读出  −  原策略</text>
+<text x="296" y="405" text-anchor="start" font-size="16" fill="#132f44" font-weight="400">标称与重载</text>
+<path d="M550.06 399.00 L600.97 399.00" stroke="#006c60" stroke-width="3" fill="none"/>
+<path d="M550.06 393.00 L550.06 405.00" stroke="#006c60" stroke-width="2" fill="none"/>
+<path d="M600.97 393.00 L600.97 405.00" stroke="#006c60" stroke-width="2" fill="none"/>
+<circle cx="576.44" cy="399" r="5" fill="#006c60"/>
+<text x="898" y="405" text-anchor="middle" font-size="16" fill="#006c60" font-weight="600">-0.090  [-0.183, -0.004]</text>
+<text x="1102" y="405" text-anchor="middle" font-size="17" fill="#ac461b" font-weight="600">+0.218</text>
+<text x="296" y="452" text-anchor="start" font-size="16" fill="#132f44" font-weight="400">传动偏移</text>
+<path d="M436.26 446.00 L592.51 446.00" stroke="#006c60" stroke-width="3" fill="none"/>
+<path d="M436.26 440.00 L436.26 452.00" stroke="#006c60" stroke-width="2" fill="none"/>
+<path d="M592.51 440.00 L592.51 452.00" stroke="#006c60" stroke-width="2" fill="none"/>
+<circle cx="526.63" cy="446" r="5" fill="#006c60"/>
+<text x="898" y="452" text-anchor="middle" font-size="16" fill="#006c60" font-weight="600">-0.266  [-0.585, -0.033]</text>
+<text x="1102" y="452" text-anchor="middle" font-size="17" fill="#ac461b" font-weight="600">+0.237</text>
+<path d="M45.00 473.00 L1175.00 473.00" stroke="#d5e2e7" stroke-width="1" fill="none"/>
+<text x="50" y="505" text-anchor="start" font-size="15" fill="#526b7b" font-weight="600">20 ms  ·  独立复核</text>
+<text x="50" y="535" text-anchor="start" font-size="17" fill="#132f44" font-weight="600">联合  −  仅权重，均加六拍</text>
+<text x="296" y="507" text-anchor="start" font-size="16" fill="#132f44" font-weight="400">标称与重载</text>
+<path d="M599.91 501.00 L627.83 501.00" stroke="#526b7b" stroke-width="3" fill="none"/>
+<path d="M599.91 495.00 L599.91 507.00" stroke="#526b7b" stroke-width="2" fill="none"/>
+<path d="M627.83 495.00 L627.83 507.00" stroke="#526b7b" stroke-width="2" fill="none"/>
+<circle cx="613.24" cy="501" r="5" fill="#526b7b"/>
+<text x="898" y="507" text-anchor="middle" font-size="16" fill="#526b7b" font-weight="600">+0.040  [-0.007, +0.091]</text>
+<text x="1102" y="507" text-anchor="middle" font-size="17" fill="#006c60" font-weight="600">-0.117</text>
+<text x="296" y="554" text-anchor="start" font-size="16" fill="#132f44" font-weight="400">传动偏移</text>
+<path d="M603.41 548.00 L653.72 548.00" stroke="#ac461b" stroke-width="3" fill="none"/>
+<path d="M603.41 542.00 L603.41 554.00" stroke="#ac461b" stroke-width="2" fill="none"/>
+<path d="M653.72 542.00 L653.72 554.00" stroke="#ac461b" stroke-width="2" fill="none"/>
+<circle cx="626.28" cy="548" r="5" fill="#ac461b"/>
+<text x="898" y="554" text-anchor="middle" font-size="16" fill="#ac461b" font-weight="600">+0.086  [+0.005, +0.182]</text>
+<text x="1102" y="554" text-anchor="middle" font-size="17" fill="#ac461b" font-weight="600">+0.525</text>
+<text x="49" y="585" text-anchor="start" font-size="16" fill="#526b7b" font-weight="400">尾部按各自代价排序。追加复核使用新的模拟根。两个阶段的控制周期和对照条件不同，不能把两阶段的均值直接相减。</text>
+<text x="48" y="662" text-anchor="start" font-size="22" fill="#132f44" font-weight="700">D57    |    后台辨识开启时，从计划释放到选案输出</text>
+<text x="48" y="691" text-anchor="start" font-size="16" fill="#526b7b" font-weight="400">每行按该周期的时间预算归一化。圆点为中位响应，线段右端为 P99。竖线表示刚好用完整个周期。</text>
+<path d="M286.00 730.00 L286.00 882.00" stroke="#d5e2e7" stroke-width="1" fill="none"/>
+<text x="286" y="722" text-anchor="middle" font-size="14" fill="#526b7b" font-weight="400">0</text>
+<path d="M581.00 730.00 L581.00 882.00" stroke="#ac461b" stroke-width="2" fill="none"/>
+<text x="581" y="722" text-anchor="middle" font-size="14" fill="#526b7b" font-weight="400">一个周期</text>
+<path d="M728.00 730.00 L728.00 882.00" stroke="#d5e2e7" stroke-width="1" fill="none"/>
+<text x="728" y="722" text-anchor="middle" font-size="14" fill="#526b7b" font-weight="400">1.5 倍</text>
+<text x="897" y="722" text-anchor="middle" font-size="16" fill="#526b7b" font-weight="500">中位 / P99 (ms)</text>
+<text x="1100" y="722" text-anchor="middle" font-size="16" fill="#526b7b" font-weight="500">超期 / 总数</text>
+<text x="49" y="754" text-anchor="start" font-size="17" fill="#132f44" font-weight="400">17 ms   ·   首测</text>
+<path d="M329.24 748.00 L373.39 748.00" stroke="#006c60" stroke-width="4" fill="none"/>
+<circle cx="329.24" cy="748" r="5" fill="#132f44"/>
+<path d="M373.39 742.00 L373.39 754.00" stroke="#132f44" stroke-width="2" fill="none"/>
+<text x="897" y="754" text-anchor="middle" font-size="17" fill="#132f44" font-weight="500">2.49 / 5.04</text>
+<text x="1102" y="754" text-anchor="middle" font-size="17" fill="#006c60" font-weight="600">0 / 864</text>
+<text x="49" y="793" text-anchor="start" font-size="17" fill="#132f44" font-weight="400">17 ms   ·   复测</text>
+<path d="M364.26 787.00 L581.00 787.00" stroke="#006c60" stroke-width="4" fill="none"/>
+<path d="M581.00 787.00 L695.52 787.00" stroke="#ac461b" stroke-width="4" fill="none"/>
+<circle cx="364.26" cy="787" r="5" fill="#132f44"/>
+<path d="M695.52 781.00 L695.52 793.00" stroke="#132f44" stroke-width="2" fill="none"/>
+<text x="897" y="793" text-anchor="middle" font-size="17" fill="#132f44" font-weight="500">4.51 / 23.60</text>
+<text x="1102" y="793" text-anchor="middle" font-size="17" fill="#ac461b" font-weight="600">39 / 864</text>
+<text x="49" y="832" text-anchor="start" font-size="17" fill="#132f44" font-weight="400">20 ms   ·   首测</text>
+<path d="M323.53 826.00 L581.00 826.00" stroke="#006c60" stroke-width="4" fill="none"/>
+<path d="M581.00 826.00 L614.42 826.00" stroke="#ac461b" stroke-width="4" fill="none"/>
+<circle cx="323.53" cy="826" r="5" fill="#132f44"/>
+<path d="M614.42 820.00 L614.42 832.00" stroke="#132f44" stroke-width="2" fill="none"/>
+<text x="897" y="832" text-anchor="middle" font-size="17" fill="#132f44" font-weight="500">2.54 / 22.27</text>
+<text x="1102" y="832" text-anchor="middle" font-size="17" fill="#ac461b" font-weight="600">8 / 720</text>
+<text x="49" y="871" text-anchor="start" font-size="17" fill="#132f44" font-weight="400">20 ms   ·   复测</text>
+<path d="M349.48 865.00 L563.17 865.00" stroke="#006c60" stroke-width="4" fill="none"/>
+<circle cx="349.48" cy="865" r="5" fill="#132f44"/>
+<path d="M563.17 859.00 L563.17 871.00" stroke="#132f44" stroke-width="2" fill="none"/>
+<text x="897" y="871" text-anchor="middle" font-size="17" fill="#132f44" font-weight="500">4.30 / 18.79</text>
+<text x="1102" y="871" text-anchor="middle" font-size="17" fill="#ac461b" font-weight="600">3 / 720</text>
+<text x="43" y="932" text-anchor="start" font-size="16" fill="#526b7b" font-weight="400">D57 共享主机，无电机和总线。表中不包括慢进程的准备时间。运行中接入新物理状态的首拍计时另见切换表。</text>
+</g></svg>
