@@ -1,0 +1,106 @@
+{
+  "arms": [
+    [
+      "reference",
+      0,
+      0,
+      0
+    ],
+    [
+      "once",
+      0,
+      0,
+      1
+    ],
+    [
+      "fixed",
+      0,
+      0,
+      2
+    ],
+    [
+      "iq2",
+      0,
+      2,
+      5
+    ],
+    [
+      "cost2",
+      0,
+      2,
+      4
+    ],
+    [
+      "iq8",
+      0,
+      2,
+      6
+    ],
+    [
+      "cost20",
+      0,
+      20,
+      4
+    ],
+    [
+      "sat10",
+      0,
+      2,
+      7
+    ],
+    [
+      "sat40",
+      0,
+      2,
+      8
+    ],
+    [
+      "both",
+      0,
+      2,
+      9
+    ]
+  ],
+  "code": {
+    "p11_step.cpp": "d70b5a4c7c1bc8ca4537f7f61a1ed4b08627b10355207b4dcaff4c4ee1d70937",
+    "p19_reference.cpp": "09b153518a985f8de5502397dc84725500f1520b8293d93c671e421ec92bc8b5",
+    "p30_effort.cpp": "8b4916745224fba6f707edc4dd24e521e260beb91f204eec6ace6fff478627d1",
+    "p30_effort.py": "214553cf695f1a3c2975091a6deadb1a12e6d70b3aeb4b9a30f8dd2bcbde0ecd",
+    "p30_features.py": "66c6646544bd923f6a0c920dd467e88a784dade2e3b58661f23c7d9816d52ca3",
+    "p30_pool.py": "a7f06dc73bf68b40779688d80d6f44e6b8dc6882962b5dab13e4d2b26bde1a68",
+    "p30_roll.cpp": "e085e911efb6da1165f31917a97d4cc31b2f77402ecfd511d275e215163356be",
+    "p30_roll.py": "93fd0a1eb93edf7597b99c4d63017c593696bb11783c9ca89b4578c8916a3f6b",
+    "p30_roll_input.py": "ea370c9898b999adcbdbe85019853fb7121425fd64d64e45d8d738448d3384e5"
+  },
+  "fields": [
+    "tracking_mrad",
+    "max_mrad",
+    "peak_iq_A",
+    "peak_shaft_Nm",
+    "saturation",
+    "nonzero",
+    "switches"
+  ],
+  "hardware": false,
+  "holds": [
+    17
+  ],
+  "plan": "358babd35c710fb1d43895e0c375de9bea58cb9626a43cb592464fa642e82ebf",
+  "seed": 30122106,
+  "seeds": [
+    5101,
+    5102,
+    5103
+  ],
+  "sha": "08eb9d6a1b733ff29759fd5300b66f3a0660e0b59d473d6d9cfaa11c425d5dee",
+  "source": [
+    "f8f73b6e92d3fb709c2e573ec5aa8bcd355ab4035a2ca6b5f9d2a20a12d31140",
+    "fb385e24afa866948c73e7615bee37ff53ff36bd9493b0102e17e4f761a1ec1f",
+    "371c40cfc8ce7ac6d23aab88777ab51081425d1ddb3b618a630ceab324a77f49",
+    "fefb4abb83ae63ae95c069e478d380b691b268de2ba30c3d7027c3c1f7276c51",
+    "724634c99fd8915fc4460efe81e6fbef9864918f685db785a2bbc1be1c9a97fd",
+    "5c4ee7abf43f3ca7c53011c92c3750f33a91891fa442b8d361e32c68ba2d33b0",
+    "1090f841624a15448367e38811f0f95917db9548dbab7b6983542437ae9f195e",
+    "2f2774450eefae20496b3992b36478afdfb9e3e81d8eec9b8c2213401721f25d"
+  ]
+}
