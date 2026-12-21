@@ -1,0 +1,390 @@
+{
+  "code": {
+    "p11_step.cpp": "d70b5a4c7c1bc8ca4537f7f61a1ed4b08627b10355207b4dcaff4c4ee1d70937",
+    "p26_core.py": "f3571eec4cb268ebc3dd18123883e7a182e018f6256a8911133fb60aa9019b2b",
+    "p26_joint.cpp": "9b2a7a727638c3d31e8bb6c1af6f242a86dff96787f4597f621a011f5c3d7ab4",
+    "p27_features.py": "5151c3fe938cabf3e48aa862058007b7e703bd6f50e8fcffa648942d994a775b",
+    "p27_model.py": "83b8d9b95c35b0e05aa50e12b155c94c9f0946e8400c2eb30300e1388005523e",
+    "p27_probe.cpp": "67563ac13d0c8f1719eefb9bf50cbb750b566b8934834eb74242a0dd57b7dc66",
+    "p27_train.py": "bce40cf73861a5bd1a2f2dc9c2675a8816d7703773293ea744f298c6aa3555c6",
+    "p28_bank.cpp": "a372d0193ed268d0e43e9892acec3d87c0910c9d7bc83096595e9c91c4d963b6",
+    "p28_bank.py": "fe4029dbce4a6ba84f468e3fbaddff8559e6c9a4e8c4b0d18da91bfd33873405",
+    "p28_eval.py": "7d6dc144fcdaf4a83df39a9ebfdc45b577917a98c6c7eac8e0c1187de39d44c2",
+    "p28_extension.py": "2b53ea9408964810a0aea81c25fe3b64aa62ad209f2871ac3224b0f29172ae46",
+    "p28_fit.py": "f661f81a50b5897b46c0340f2ee6420ecf77bbe43a79b8c5ff9d54f4d3fccb5a",
+    "p28_generate.py": "504d8ff12b9a0c82e87f889f6412f128c2aae7104d02829559e3895be0b4822f"
+  },
+  "hardware": false,
+  "models": [
+    {
+      "code": {
+        "p11_step.cpp": "d70b5a4c7c1bc8ca4537f7f61a1ed4b08627b10355207b4dcaff4c4ee1d70937",
+        "p26_core.py": "f3571eec4cb268ebc3dd18123883e7a182e018f6256a8911133fb60aa9019b2b",
+        "p26_joint.cpp": "9b2a7a727638c3d31e8bb6c1af6f242a86dff96787f4597f621a011f5c3d7ab4",
+        "p27_features.py": "5151c3fe938cabf3e48aa862058007b7e703bd6f50e8fcffa648942d994a775b",
+        "p27_model.py": "83b8d9b95c35b0e05aa50e12b155c94c9f0946e8400c2eb30300e1388005523e",
+        "p27_probe.cpp": "67563ac13d0c8f1719eefb9bf50cbb750b566b8934834eb74242a0dd57b7dc66",
+        "p27_train.py": "bce40cf73861a5bd1a2f2dc9c2675a8816d7703773293ea744f298c6aa3555c6",
+        "p28_bank.cpp": "a372d0193ed268d0e43e9892acec3d87c0910c9d7bc83096595e9c91c4d963b6",
+        "p28_bank.py": "fe4029dbce4a6ba84f468e3fbaddff8559e6c9a4e8c4b0d18da91bfd33873405",
+        "p28_eval.py": "7d6dc144fcdaf4a83df39a9ebfdc45b577917a98c6c7eac8e0c1187de39d44c2",
+        "p28_extension.py": "2b53ea9408964810a0aea81c25fe3b64aa62ad209f2871ac3224b0f29172ae46",
+        "p28_fit.py": "f661f81a50b5897b46c0340f2ee6420ecf77bbe43a79b8c5ff9d54f4d3fccb5a",
+        "p28_generate.py": "504d8ff12b9a0c82e87f889f6412f128c2aae7104d02829559e3895be0b4822f"
+      },
+      "name": "vote1280",
+      "order": "cc4cd7265c27f814480ff03a8bd8106ba382ddf02d4f7dc0cae4e3512dae23c8",
+      "seed": 5101,
+      "sha": "4e9199ba3a75256009d5fed235463ca7c25e6071abe3a97fb8fd48c261f7909e",
+      "trace": [
+        [
+          1088,
+          1.0033912658691406
+        ],
+        [
+          1152,
+          1.6077886819839478
+        ],
+        [
+          1216,
+          2.2187163829803467
+        ],
+        [
+          1280,
+          1.6940518617630005
+        ]
+      ]
+    },
+    {
+      "code": {
+        "p11_step.cpp": "d70b5a4c7c1bc8ca4537f7f61a1ed4b08627b10355207b4dcaff4c4ee1d70937",
+        "p26_core.py": "f3571eec4cb268ebc3dd18123883e7a182e018f6256a8911133fb60aa9019b2b",
+        "p26_joint.cpp": "9b2a7a727638c3d31e8bb6c1af6f242a86dff96787f4597f621a011f5c3d7ab4",
+        "p27_features.py": "5151c3fe938cabf3e48aa862058007b7e703bd6f50e8fcffa648942d994a775b",
+        "p27_model.py": "83b8d9b95c35b0e05aa50e12b155c94c9f0946e8400c2eb30300e1388005523e",
+        "p27_probe.cpp": "67563ac13d0c8f1719eefb9bf50cbb750b566b8934834eb74242a0dd57b7dc66",
+        "p27_train.py": "bce40cf73861a5bd1a2f2dc9c2675a8816d7703773293ea744f298c6aa3555c6",
+        "p28_bank.cpp": "a372d0193ed268d0e43e9892acec3d87c0910c9d7bc83096595e9c91c4d963b6",
+        "p28_bank.py": "fe4029dbce4a6ba84f468e3fbaddff8559e6c9a4e8c4b0d18da91bfd33873405",
+        "p28_eval.py": "7d6dc144fcdaf4a83df39a9ebfdc45b577917a98c6c7eac8e0c1187de39d44c2",
+        "p28_extension.py": "2b53ea9408964810a0aea81c25fe3b64aa62ad209f2871ac3224b0f29172ae46",
+        "p28_fit.py": "f661f81a50b5897b46c0340f2ee6420ecf77bbe43a79b8c5ff9d54f4d3fccb5a",
+        "p28_generate.py": "504d8ff12b9a0c82e87f889f6412f128c2aae7104d02829559e3895be0b4822f"
+      },
+      "name": "residual1280",
+      "order": "cc4cd7265c27f814480ff03a8bd8106ba382ddf02d4f7dc0cae4e3512dae23c8",
+      "seed": 5101,
+      "sha": "d09859595d9069f1ccf0441f075d312b0f5e835125a1cfc20df33fe64dbb797f",
+      "trace": [
+        [
+          1088,
+          1.0039311647415161
+        ],
+        [
+          1152,
+          1.6083444356918335
+        ],
+        [
+          1216,
+          2.2352535724639893
+        ],
+        [
+          1280,
+          1.6941993236541748
+        ]
+      ]
+    },
+    {
+      "code": {
+        "p11_step.cpp": "d70b5a4c7c1bc8ca4537f7f61a1ed4b08627b10355207b4dcaff4c4ee1d70937",
+        "p26_core.py": "f3571eec4cb268ebc3dd18123883e7a182e018f6256a8911133fb60aa9019b2b",
+        "p26_joint.cpp": "9b2a7a727638c3d31e8bb6c1af6f242a86dff96787f4597f621a011f5c3d7ab4",
+        "p27_features.py": "5151c3fe938cabf3e48aa862058007b7e703bd6f50e8fcffa648942d994a775b",
+        "p27_model.py": "83b8d9b95c35b0e05aa50e12b155c94c9f0946e8400c2eb30300e1388005523e",
+        "p27_probe.cpp": "67563ac13d0c8f1719eefb9bf50cbb750b566b8934834eb74242a0dd57b7dc66",
+        "p27_train.py": "bce40cf73861a5bd1a2f2dc9c2675a8816d7703773293ea744f298c6aa3555c6",
+        "p28_bank.cpp": "a372d0193ed268d0e43e9892acec3d87c0910c9d7bc83096595e9c91c4d963b6",
+        "p28_bank.py": "fe4029dbce4a6ba84f468e3fbaddff8559e6c9a4e8c4b0d18da91bfd33873405",
+        "p28_eval.py": "7d6dc144fcdaf4a83df39a9ebfdc45b577917a98c6c7eac8e0c1187de39d44c2",
+        "p28_extension.py": "2b53ea9408964810a0aea81c25fe3b64aa62ad209f2871ac3224b0f29172ae46",
+        "p28_fit.py": "f661f81a50b5897b46c0340f2ee6420ecf77bbe43a79b8c5ff9d54f4d3fccb5a",
+        "p28_generate.py": "504d8ff12b9a0c82e87f889f6412f128c2aae7104d02829559e3895be0b4822f"
+      },
+      "name": "joint1280",
+      "order": "cc4cd7265c27f814480ff03a8bd8106ba382ddf02d4f7dc0cae4e3512dae23c8",
+      "seed": 5101,
+      "sha": "912c11b816a5941597d9b4c114013522f005cb01f03d410b68fcb9f38d3992b7",
+      "trace": [
+        [
+          1088,
+          0.9865255355834961
+        ],
+        [
+          1152,
+          1.63351571559906
+        ],
+        [
+          1216,
+          2.2129311561584473
+        ],
+        [
+          1280,
+          1.728245735168457
+        ]
+      ]
+    },
+    {
+      "code": {
+        "p11_step.cpp": "d70b5a4c7c1bc8ca4537f7f61a1ed4b08627b10355207b4dcaff4c4ee1d70937",
+        "p26_core.py": "f3571eec4cb268ebc3dd18123883e7a182e018f6256a8911133fb60aa9019b2b",
+        "p26_joint.cpp": "9b2a7a727638c3d31e8bb6c1af6f242a86dff96787f4597f621a011f5c3d7ab4",
+        "p27_features.py": "5151c3fe938cabf3e48aa862058007b7e703bd6f50e8fcffa648942d994a775b",
+        "p27_model.py": "83b8d9b95c35b0e05aa50e12b155c94c9f0946e8400c2eb30300e1388005523e",
+        "p27_probe.cpp": "67563ac13d0c8f1719eefb9bf50cbb750b566b8934834eb74242a0dd57b7dc66",
+        "p27_train.py": "bce40cf73861a5bd1a2f2dc9c2675a8816d7703773293ea744f298c6aa3555c6",
+        "p28_bank.cpp": "a372d0193ed268d0e43e9892acec3d87c0910c9d7bc83096595e9c91c4d963b6",
+        "p28_bank.py": "fe4029dbce4a6ba84f468e3fbaddff8559e6c9a4e8c4b0d18da91bfd33873405",
+        "p28_eval.py": "7d6dc144fcdaf4a83df39a9ebfdc45b577917a98c6c7eac8e0c1187de39d44c2",
+        "p28_extension.py": "2b53ea9408964810a0aea81c25fe3b64aa62ad209f2871ac3224b0f29172ae46",
+        "p28_fit.py": "f661f81a50b5897b46c0340f2ee6420ecf77bbe43a79b8c5ff9d54f4d3fccb5a",
+        "p28_generate.py": "504d8ff12b9a0c82e87f889f6412f128c2aae7104d02829559e3895be0b4822f"
+      },
+      "name": "vote1280",
+      "order": "ae941d99ea5f13ab870206e6cf805ffcec8fa40e6a626ea3c8875e3a80b8e973",
+      "seed": 5102,
+      "sha": "21c33bf6de8ea64a682de7979b32f709b52686cdf0481fb321c2f0747fb3cd82",
+      "trace": [
+        [
+          1088,
+          2.0291080474853516
+        ],
+        [
+          1152,
+          1.2665692567825317
+        ],
+        [
+          1216,
+          2.7512192726135254
+        ],
+        [
+          1280,
+          2.6480937004089355
+        ]
+      ]
+    },
+    {
+      "code": {
+        "p11_step.cpp": "d70b5a4c7c1bc8ca4537f7f61a1ed4b08627b10355207b4dcaff4c4ee1d70937",
+        "p26_core.py": "f3571eec4cb268ebc3dd18123883e7a182e018f6256a8911133fb60aa9019b2b",
+        "p26_joint.cpp": "9b2a7a727638c3d31e8bb6c1af6f242a86dff96787f4597f621a011f5c3d7ab4",
+        "p27_features.py": "5151c3fe938cabf3e48aa862058007b7e703bd6f50e8fcffa648942d994a775b",
+        "p27_model.py": "83b8d9b95c35b0e05aa50e12b155c94c9f0946e8400c2eb30300e1388005523e",
+        "p27_probe.cpp": "67563ac13d0c8f1719eefb9bf50cbb750b566b8934834eb74242a0dd57b7dc66",
+        "p27_train.py": "bce40cf73861a5bd1a2f2dc9c2675a8816d7703773293ea744f298c6aa3555c6",
+        "p28_bank.cpp": "a372d0193ed268d0e43e9892acec3d87c0910c9d7bc83096595e9c91c4d963b6",
+        "p28_bank.py": "fe4029dbce4a6ba84f468e3fbaddff8559e6c9a4e8c4b0d18da91bfd33873405",
+        "p28_eval.py": "7d6dc144fcdaf4a83df39a9ebfdc45b577917a98c6c7eac8e0c1187de39d44c2",
+        "p28_extension.py": "2b53ea9408964810a0aea81c25fe3b64aa62ad209f2871ac3224b0f29172ae46",
+        "p28_fit.py": "f661f81a50b5897b46c0340f2ee6420ecf77bbe43a79b8c5ff9d54f4d3fccb5a",
+        "p28_generate.py": "504d8ff12b9a0c82e87f889f6412f128c2aae7104d02829559e3895be0b4822f"
+      },
+      "name": "residual1280",
+      "order": "ae941d99ea5f13ab870206e6cf805ffcec8fa40e6a626ea3c8875e3a80b8e973",
+      "seed": 5102,
+      "sha": "2807dfdd2be5ac593b78fd5a0746aacaa8d1db97577c41a66320f103d78fa0b6",
+      "trace": [
+        [
+          1088,
+          2.0308845043182373
+        ],
+        [
+          1152,
+          1.3199710845947266
+        ],
+        [
+          1216,
+          2.726731538772583
+        ],
+        [
+          1280,
+          2.634514331817627
+        ]
+      ]
+    },
+    {
+      "code": {
+        "p11_step.cpp": "d70b5a4c7c1bc8ca4537f7f61a1ed4b08627b10355207b4dcaff4c4ee1d70937",
+        "p26_core.py": "f3571eec4cb268ebc3dd18123883e7a182e018f6256a8911133fb60aa9019b2b",
+        "p26_joint.cpp": "9b2a7a727638c3d31e8bb6c1af6f242a86dff96787f4597f621a011f5c3d7ab4",
+        "p27_features.py": "5151c3fe938cabf3e48aa862058007b7e703bd6f50e8fcffa648942d994a775b",
+        "p27_model.py": "83b8d9b95c35b0e05aa50e12b155c94c9f0946e8400c2eb30300e1388005523e",
+        "p27_probe.cpp": "67563ac13d0c8f1719eefb9bf50cbb750b566b8934834eb74242a0dd57b7dc66",
+        "p27_train.py": "bce40cf73861a5bd1a2f2dc9c2675a8816d7703773293ea744f298c6aa3555c6",
+        "p28_bank.cpp": "a372d0193ed268d0e43e9892acec3d87c0910c9d7bc83096595e9c91c4d963b6",
+        "p28_bank.py": "fe4029dbce4a6ba84f468e3fbaddff8559e6c9a4e8c4b0d18da91bfd33873405",
+        "p28_eval.py": "7d6dc144fcdaf4a83df39a9ebfdc45b577917a98c6c7eac8e0c1187de39d44c2",
+        "p28_extension.py": "2b53ea9408964810a0aea81c25fe3b64aa62ad209f2871ac3224b0f29172ae46",
+        "p28_fit.py": "f661f81a50b5897b46c0340f2ee6420ecf77bbe43a79b8c5ff9d54f4d3fccb5a",
+        "p28_generate.py": "504d8ff12b9a0c82e87f889f6412f128c2aae7104d02829559e3895be0b4822f"
+      },
+      "name": "joint1280",
+      "order": "ae941d99ea5f13ab870206e6cf805ffcec8fa40e6a626ea3c8875e3a80b8e973",
+      "seed": 5102,
+      "sha": "d9f063ebaed3fb111029ecfaefee8d39bd513d19d898facd7619f824ef0b886f",
+      "trace": [
+        [
+          1088,
+          2.0397560596466064
+        ],
+        [
+          1152,
+          1.2764719724655151
+        ],
+        [
+          1216,
+          2.7349345684051514
+        ],
+        [
+          1280,
+          2.620664119720459
+        ]
+      ]
+    },
+    {
+      "code": {
+        "p11_step.cpp": "d70b5a4c7c1bc8ca4537f7f61a1ed4b08627b10355207b4dcaff4c4ee1d70937",
+        "p26_core.py": "f3571eec4cb268ebc3dd18123883e7a182e018f6256a8911133fb60aa9019b2b",
+        "p26_joint.cpp": "9b2a7a727638c3d31e8bb6c1af6f242a86dff96787f4597f621a011f5c3d7ab4",
+        "p27_features.py": "5151c3fe938cabf3e48aa862058007b7e703bd6f50e8fcffa648942d994a775b",
+        "p27_model.py": "83b8d9b95c35b0e05aa50e12b155c94c9f0946e8400c2eb30300e1388005523e",
+        "p27_probe.cpp": "67563ac13d0c8f1719eefb9bf50cbb750b566b8934834eb74242a0dd57b7dc66",
+        "p27_train.py": "bce40cf73861a5bd1a2f2dc9c2675a8816d7703773293ea744f298c6aa3555c6",
+        "p28_bank.cpp": "a372d0193ed268d0e43e9892acec3d87c0910c9d7bc83096595e9c91c4d963b6",
+        "p28_bank.py": "fe4029dbce4a6ba84f468e3fbaddff8559e6c9a4e8c4b0d18da91bfd33873405",
+        "p28_eval.py": "7d6dc144fcdaf4a83df39a9ebfdc45b577917a98c6c7eac8e0c1187de39d44c2",
+        "p28_extension.py": "2b53ea9408964810a0aea81c25fe3b64aa62ad209f2871ac3224b0f29172ae46",
+        "p28_fit.py": "f661f81a50b5897b46c0340f2ee6420ecf77bbe43a79b8c5ff9d54f4d3fccb5a",
+        "p28_generate.py": "504d8ff12b9a0c82e87f889f6412f128c2aae7104d02829559e3895be0b4822f"
+      },
+      "name": "vote1280",
+      "order": "365cca9269f1c2c895a9e89582042b66babb457d9aaa8da5614ef498a24af10b",
+      "seed": 5103,
+      "sha": "e50a6f6e743d2c461bb507103e98691acdb1981f91a81c40581e972064b863cf",
+      "trace": [
+        [
+          1088,
+          2.7815775871276855
+        ],
+        [
+          1152,
+          1.7625185251235962
+        ],
+        [
+          1216,
+          0.8687032461166382
+        ],
+        [
+          1280,
+          0.6556111574172974
+        ]
+      ]
+    },
+    {
+      "code": {
+        "p11_step.cpp": "d70b5a4c7c1bc8ca4537f7f61a1ed4b08627b10355207b4dcaff4c4ee1d70937",
+        "p26_core.py": "f3571eec4cb268ebc3dd18123883e7a182e018f6256a8911133fb60aa9019b2b",
+        "p26_joint.cpp": "9b2a7a727638c3d31e8bb6c1af6f242a86dff96787f4597f621a011f5c3d7ab4",
+        "p27_features.py": "5151c3fe938cabf3e48aa862058007b7e703bd6f50e8fcffa648942d994a775b",
+        "p27_model.py": "83b8d9b95c35b0e05aa50e12b155c94c9f0946e8400c2eb30300e1388005523e",
+        "p27_probe.cpp": "67563ac13d0c8f1719eefb9bf50cbb750b566b8934834eb74242a0dd57b7dc66",
+        "p27_train.py": "bce40cf73861a5bd1a2f2dc9c2675a8816d7703773293ea744f298c6aa3555c6",
+        "p28_bank.cpp": "a372d0193ed268d0e43e9892acec3d87c0910c9d7bc83096595e9c91c4d963b6",
+        "p28_bank.py": "fe4029dbce4a6ba84f468e3fbaddff8559e6c9a4e8c4b0d18da91bfd33873405",
+        "p28_eval.py": "7d6dc144fcdaf4a83df39a9ebfdc45b577917a98c6c7eac8e0c1187de39d44c2",
+        "p28_extension.py": "2b53ea9408964810a0aea81c25fe3b64aa62ad209f2871ac3224b0f29172ae46",
+        "p28_fit.py": "f661f81a50b5897b46c0340f2ee6420ecf77bbe43a79b8c5ff9d54f4d3fccb5a",
+        "p28_generate.py": "504d8ff12b9a0c82e87f889f6412f128c2aae7104d02829559e3895be0b4822f"
+      },
+      "name": "residual1280",
+      "order": "365cca9269f1c2c895a9e89582042b66babb457d9aaa8da5614ef498a24af10b",
+      "seed": 5103,
+      "sha": "83d492dcfcc23853da195acbb779ce21881d8243f14d577e5cf1dd4bb9d40ce1",
+      "trace": [
+        [
+          1088,
+          2.854642152786255
+        ],
+        [
+          1152,
+          1.7601217031478882
+        ],
+        [
+          1216,
+          0.8630543947219849
+        ],
+        [
+          1280,
+          0.6318399310112
+        ]
+      ]
+    },
+    {
+      "code": {
+        "p11_step.cpp": "d70b5a4c7c1bc8ca4537f7f61a1ed4b08627b10355207b4dcaff4c4ee1d70937",
+        "p26_core.py": "f3571eec4cb268ebc3dd18123883e7a182e018f6256a8911133fb60aa9019b2b",
+        "p26_joint.cpp": "9b2a7a727638c3d31e8bb6c1af6f242a86dff96787f4597f621a011f5c3d7ab4",
+        "p27_features.py": "5151c3fe938cabf3e48aa862058007b7e703bd6f50e8fcffa648942d994a775b",
+        "p27_model.py": "83b8d9b95c35b0e05aa50e12b155c94c9f0946e8400c2eb30300e1388005523e",
+        "p27_probe.cpp": "67563ac13d0c8f1719eefb9bf50cbb750b566b8934834eb74242a0dd57b7dc66",
+        "p27_train.py": "bce40cf73861a5bd1a2f2dc9c2675a8816d7703773293ea744f298c6aa3555c6",
+        "p28_bank.cpp": "a372d0193ed268d0e43e9892acec3d87c0910c9d7bc83096595e9c91c4d963b6",
+        "p28_bank.py": "fe4029dbce4a6ba84f468e3fbaddff8559e6c9a4e8c4b0d18da91bfd33873405",
+        "p28_eval.py": "7d6dc144fcdaf4a83df39a9ebfdc45b577917a98c6c7eac8e0c1187de39d44c2",
+        "p28_extension.py": "2b53ea9408964810a0aea81c25fe3b64aa62ad209f2871ac3224b0f29172ae46",
+        "p28_fit.py": "f661f81a50b5897b46c0340f2ee6420ecf77bbe43a79b8c5ff9d54f4d3fccb5a",
+        "p28_generate.py": "504d8ff12b9a0c82e87f889f6412f128c2aae7104d02829559e3895be0b4822f"
+      },
+      "name": "joint1280",
+      "order": "365cca9269f1c2c895a9e89582042b66babb457d9aaa8da5614ef498a24af10b",
+      "seed": 5103,
+      "sha": "1b6b8eeaf6f11e0e4af99adadbb64d7b45bb69de6b7d1cef5ae39d02b3ba6269",
+      "trace": [
+        [
+          1088,
+          2.794265031814575
+        ],
+        [
+          1152,
+          1.7579816579818726
+        ],
+        [
+          1216,
+          0.863357663154602
+        ],
+        [
+          1280,
+          0.6483936309814453
+        ]
+      ]
+    }
+  ],
+  "names": [
+    "base",
+    "vote1280",
+    "residual1280",
+    "joint1280"
+  ],
+  "panels": [
+    "first_dense",
+    "first_coarse",
+    "repeat_dense",
+    "repeat_coarse"
+  ],
+  "seeds": [
+    5101,
+    5102,
+    5103
+  ],
+  "sha": "26871469433332205c3ff57db15b5f6a6ca66e3156bae4f7f274b06660195645",
+  "source": "73914b4e1ac02c7d5f254691af24efc3d87314c208d1e7b16e18305058cc74ee"
+}

@@ -1,0 +1,50 @@
+{
+  "code": {
+    "p28_bank.py": "fe4029dbce4a6ba84f468e3fbaddff8559e6c9a4e8c4b0d18da91bfd33873405",
+    "p28_confirm.py": "818ba4a83334bfc724f582a0b029025ae1b2c201871e0176e942954d5b3f784c",
+    "p28_confirm_generate.py": "62d18cd53425a383efe2aabf045c6b648643d22b012e62b663839741503a3caf",
+    "p28_eval.py": "7d6dc144fcdaf4a83df39a9ebfdc45b577917a98c6c7eac8e0c1187de39d44c2",
+    "p28_value.py": "357f876e0ead3b83de829e67e70d3a942d9ac5b39fa760ba75b169545bf80e07"
+  },
+  "hardware": false,
+  "methods": [
+    "vote",
+    "point",
+    "expectation",
+    "negative",
+    "learned",
+    "joint",
+    "joint_point",
+    "exact41",
+    "joint41"
+  ],
+  "panels": [
+    "extra1_dense",
+    "extra1_coarse",
+    "extra2_dense",
+    "extra2_coarse"
+  ],
+  "roots": {
+    "extra1": 28122104,
+    "extra2": 28122105
+  },
+  "seeds": [
+    5101,
+    5102,
+    5103
+  ],
+  "sha": "a3f0999e8b94458eac466a7d54387f89c17bf3031d3f2226d424aeb17c36e72a",
+  "source": "92589e48a2fd13a39b7f8d8fe7824a54dd954c8707884e4217ea8561977a37b1",
+  "thresholds": [
+    [
+      -0.233263241634224,
+      -0.2055755038746858,
+      -0.21796634286744565
+    ],
+    [
+      -0.2822225845933369,
+      -0.21620725444375122,
+      -0.2951530367551498
+    ]
+  ]
+}
