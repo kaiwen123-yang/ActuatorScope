@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="504" viewBox="0 0 1160 504" role="img">
+<title>P29 追加常规仿真复核，逐世界计价与联合训练对两种误差的影响</title>
+<rect width="1160" height="504" fill="#f8fafc"/>
+<g font-family="Noto Sans CJK SC,Microsoft YaHei,PingFang SC,Arial,sans-serif" fill="#183146">
+<text x="38" y="43" text-anchor="start" font-size="26" font-weight="700" fill="#183146">P29    |    逐世界计价与联合训练分别改善了什么</text>
+<text x="38" y="76" text-anchor="start" font-size="16" font-weight="400" fill="#45627a">四批新仿真，每批 256 个父样本。正值为改善，负值为退步。各列横轴刻度不同。</text>
+<rect x="24" y="103" width="1112" height="330" rx="12" fill="white"/>
+<text x="43" y="144" text-anchor="start" font-size="17" font-weight="600" fill="#183146">开发根</text>
+<text x="325" y="135" text-anchor="middle" font-size="18" font-weight="700" fill="#183146">选案遗憾</text>
+<text x="325" y="162" text-anchor="middle" font-size="14" font-weight="400" fill="#466376">P28 逐世界计价 vs 先平均</text>
+<text x="325" y="187" text-anchor="middle" font-size="13" font-weight="400" fill="#718497">±12%</text>
+<text x="638" y="135" text-anchor="middle" font-size="18" font-weight="700" fill="#183146">动作差误差</text>
+<text x="638" y="162" text-anchor="middle" font-size="14" font-weight="400" fill="#466376">P29 联合 vs 同损失投票</text>
+<text x="638" y="187" text-anchor="middle" font-size="13" font-weight="400" fill="#718497">±1%</text>
+<text x="951" y="135" text-anchor="middle" font-size="18" font-weight="700" fill="#183146">选案遗憾</text>
+<text x="951" y="162" text-anchor="middle" font-size="14" font-weight="400" fill="#466376">P29 联合 vs 同损失投票</text>
+<text x="951" y="187" text-anchor="middle" font-size="13" font-weight="400" fill="#718497">±3%</text>
+<rect x="27" y="376" width="1106" height="50" rx="6" fill="#eaf0f5"/>
+<path d="M325 194 L325 421" stroke="#c9d6df" stroke-width="1"/>
+<path d="M638 194 L638 421" stroke="#c9d6df" stroke-width="1"/>
+<path d="M951 194 L951 421" stroke="#c9d6df" stroke-width="1"/>
+<path d="M39 194 L1119 194" stroke="#c9d6df" stroke-width="1"/>
+<text x="43" y="224" text-anchor="start" font-size="16" font-weight="400" fill="#183146">29122105</text>
+<rect x="325.00" y="209" width="75.84" height="18" rx="3" fill="#00776a"/>
+<text x="407" y="224" text-anchor="start" font-size="15" font-weight="700" fill="#00776a">+10.83%</text>
+<rect x="638.00" y="209" width="57.01" height="18" rx="3" fill="#00776a"/>
+<text x="701" y="224" text-anchor="start" font-size="15" font-weight="700" fill="#00776a">+0.68%</text>
+<rect x="931.82" y="209" width="19.18" height="18" rx="3" fill="#b04422"/>
+<text x="926" y="224" text-anchor="end" font-size="15" font-weight="700" fill="#b04422">-0.69%</text>
+<text x="43" y="269" text-anchor="start" font-size="16" font-weight="400" fill="#183146">29122106</text>
+<rect x="325.00" y="254" width="48.98" height="18" rx="3" fill="#00776a"/>
+<text x="380" y="269" text-anchor="start" font-size="15" font-weight="700" fill="#00776a">+7.00%</text>
+<rect x="638.00" y="254" width="70.33" height="18" rx="3" fill="#00776a"/>
+<text x="714" y="269" text-anchor="start" font-size="15" font-weight="700" fill="#00776a">+0.84%</text>
+<rect x="873.62" y="254" width="77.38" height="18" rx="3" fill="#b04422"/>
+<text x="868" y="269" text-anchor="end" font-size="15" font-weight="700" fill="#b04422">-2.76%</text>
+<text x="43" y="314" text-anchor="start" font-size="16" font-weight="400" fill="#183146">29122107</text>
+<rect x="325.00" y="299" width="46.11" height="18" rx="3" fill="#00776a"/>
+<text x="377" y="314" text-anchor="start" font-size="15" font-weight="700" fill="#00776a">+6.59%</text>
+<rect x="638.00" y="299" width="45.41" height="18" rx="3" fill="#00776a"/>
+<text x="689" y="314" text-anchor="start" font-size="15" font-weight="700" fill="#00776a">+0.54%</text>
+<rect x="933.98" y="299" width="17.02" height="18" rx="3" fill="#b04422"/>
+<text x="928" y="314" text-anchor="end" font-size="15" font-weight="700" fill="#b04422">-0.61%</text>
+<text x="43" y="359" text-anchor="start" font-size="16" font-weight="400" fill="#183146">29122108</text>
+<rect x="325.00" y="344" width="34.80" height="18" rx="3" fill="#00776a"/>
+<text x="366" y="359" text-anchor="start" font-size="15" font-weight="700" fill="#00776a">+4.97%</text>
+<rect x="638.00" y="344" width="50.24" height="18" rx="3" fill="#00776a"/>
+<text x="694" y="359" text-anchor="start" font-size="15" font-weight="700" fill="#00776a">+0.60%</text>
+<rect x="885.41" y="344" width="65.59" height="18" rx="3" fill="#b04422"/>
+<text x="879" y="359" text-anchor="end" font-size="15" font-weight="700" fill="#b04422">-2.34%</text>
+<text x="43" y="404" text-anchor="start" font-size="16" font-weight="700" fill="#183146">合并</text>
+<rect x="325.00" y="389" width="52.08" height="18" rx="3" fill="#00776a"/>
+<text x="383" y="404" text-anchor="start" font-size="15" font-weight="700" fill="#00776a">+7.44%</text>
+<rect x="638.00" y="389" width="55.40" height="18" rx="3" fill="#00776a"/>
+<text x="699" y="404" text-anchor="start" font-size="15" font-weight="700" fill="#00776a">+0.66%</text>
+<rect x="908.85" y="389" width="42.15" height="18" rx="3" fill="#b04422"/>
+<text x="903" y="404" text-anchor="end" font-size="15" font-weight="700" fill="#b04422">-1.51%</text>
+<text x="38" y="470" text-anchor="start" font-size="15" font-weight="400" fill="#45627a">相对改善 = 1 − 新方法误差 / 对照误差。合并行先对样本取均值再计算比例。P29 两种模型均逐世界计价。</text>
+</g></svg>
