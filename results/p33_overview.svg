@@ -1,0 +1,169 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1220" height="918" viewBox="0 0 1220 918" role="img">
+<title>P33 相对仅权重的动作差和控制代价，六拍风险预算在两批开发组的仿真表现</title>
+<rect width="1220" height="918" fill="#f3f7f8"/>
+<g font-family="Noto Sans CJK SC,Microsoft YaHei,PingFang SC,Arial,sans-serif">
+<rect x="24" y="93" width="1172" height="434" rx="12" fill="white"/>
+<rect x="24" y="542" width="1172" height="331" rx="12" fill="white"/>
+<text x="42" y="46" font-size="28" fill="#132f44" font-weight="700" text-anchor="start">P33   |   动作响应预测更准，控制代价仍可能升高</text>
+<text x="42" y="76" font-size="16" fill="#52677a" font-weight="400" text-anchor="start">相对仅学习权重的三目标控制器。点为平均变化，横线为 95% 配对区间。负值代表改善。每行 256 个独立父工况。</text>
+<text x="48" y="131" font-size="18" fill="#132f44" font-weight="700" text-anchor="start">物理更新</text>
+<text x="199" y="131" font-size="18" fill="#132f44" font-weight="700" text-anchor="start">负载</text>
+<text x="485" y="131" font-size="17" fill="#132f44" font-weight="700" text-anchor="middle">七案动作差 RMS 变化 (mrad)</text>
+<path d="M327.00 168 L327.00 479" stroke="#d4e0e8" stroke-width="1" fill="none"/>
+<text x="327.0" y="158" font-size="14" fill="#52677a" font-weight="400" text-anchor="middle">-0.2</text>
+<path d="M413.50 168 L413.50 479" stroke="#d4e0e8" stroke-width="1" fill="none"/>
+<text x="413.5" y="158" font-size="14" fill="#52677a" font-weight="400" text-anchor="middle">-0.1</text>
+<path d="M500.00 168 L500.00 479" stroke="#52677a" stroke-width="2" fill="none"/>
+<text x="500" y="158" font-size="14" fill="#52677a" font-weight="400" text-anchor="middle">0</text>
+<path d="M586.50 168 L586.50 479" stroke="#d4e0e8" stroke-width="1" fill="none"/>
+<text x="586.5" y="158" font-size="14" fill="#52677a" font-weight="400" text-anchor="middle">+0.1</text>
+<path d="M629.75 168 L629.75 479" stroke="#d4e0e8" stroke-width="1" fill="none"/>
+<text x="629.75" y="158" font-size="14" fill="#52677a" font-weight="400" text-anchor="middle">+0.15</text>
+<text x="47" y="210" font-size="16" fill="#132f44" font-weight="600" text-anchor="start">P32 原联合</text>
+<text x="197" y="192" font-size="16" fill="#52677a" font-weight="400" text-anchor="start">合并</text>
+<path d="M344.61 187 L454.39 187" stroke="#00725f" stroke-width="3" fill="none"/>
+<path d="M344.61 182 L344.61 192" stroke="#00725f" stroke-width="2" fill="none"/>
+<path d="M454.39 182 L454.39 192" stroke="#00725f" stroke-width="2" fill="none"/>
+<circle cx="403.23" cy="187" r="5" fill="#00725f"/>
+<text x="708" y="192" font-size="16" fill="#00725f" font-weight="600" text-anchor="end">-0.112</text>
+<text x="197" y="227" font-size="16" fill="#52677a" font-weight="400" text-anchor="start">偏移</text>
+<path d="M393.28 222 L452.39 222" stroke="#00725f" stroke-width="3" fill="none"/>
+<path d="M393.28 217 L393.28 227" stroke="#00725f" stroke-width="2" fill="none"/>
+<path d="M452.39 217 L452.39 227" stroke="#00725f" stroke-width="2" fill="none"/>
+<circle cx="423.28" cy="222" r="5" fill="#00725f"/>
+<text x="708" y="227" font-size="16" fill="#00725f" font-weight="600" text-anchor="end">-0.089</text>
+<text x="47" y="291" font-size="16" fill="#132f44" font-weight="600" text-anchor="start">仅驱动</text>
+<path d="M40.00 246 L1180.00 246" stroke="#d4e0e8" stroke-width="1" fill="none"/>
+<text x="197" y="273" font-size="16" fill="#52677a" font-weight="400" text-anchor="start">合并</text>
+<path d="M466.43 268 L532.86 268" stroke="#52677a" stroke-width="3" fill="none"/>
+<path d="M466.43 263 L466.43 273" stroke="#52677a" stroke-width="2" fill="none"/>
+<path d="M532.86 263 L532.86 273" stroke="#52677a" stroke-width="2" fill="none"/>
+<circle cx="498.67" cy="268" r="5" fill="#52677a"/>
+<text x="708" y="273" font-size="16" fill="#52677a" font-weight="600" text-anchor="end">-0.002</text>
+<text x="197" y="308" font-size="16" fill="#52677a" font-weight="400" text-anchor="start">偏移</text>
+<path d="M483.98 303 L537.55 303" stroke="#52677a" stroke-width="3" fill="none"/>
+<path d="M483.98 298 L483.98 308" stroke="#52677a" stroke-width="2" fill="none"/>
+<path d="M537.55 298 L537.55 308" stroke="#52677a" stroke-width="2" fill="none"/>
+<circle cx="509.21" cy="303" r="5" fill="#52677a"/>
+<text x="708" y="308" font-size="16" fill="#52677a" font-weight="600" text-anchor="end">+0.011</text>
+<text x="47" y="372" font-size="16" fill="#132f44" font-weight="600" text-anchor="start">仅机械</text>
+<path d="M40.00 327 L1180.00 327" stroke="#d4e0e8" stroke-width="1" fill="none"/>
+<text x="197" y="354" font-size="16" fill="#52677a" font-weight="400" text-anchor="start">合并</text>
+<path d="M354.38 349 L442.01 349" stroke="#00725f" stroke-width="3" fill="none"/>
+<path d="M354.38 344 L354.38 354" stroke="#00725f" stroke-width="2" fill="none"/>
+<path d="M442.01 344 L442.01 354" stroke="#00725f" stroke-width="2" fill="none"/>
+<circle cx="401.65" cy="349" r="5" fill="#00725f"/>
+<text x="708" y="354" font-size="16" fill="#00725f" font-weight="600" text-anchor="end">-0.114</text>
+<text x="197" y="389" font-size="16" fill="#52677a" font-weight="400" text-anchor="start">偏移</text>
+<path d="M382.04 384 L434.77 384" stroke="#00725f" stroke-width="3" fill="none"/>
+<path d="M382.04 379 L382.04 389" stroke="#00725f" stroke-width="2" fill="none"/>
+<path d="M434.77 379 L434.77 389" stroke="#00725f" stroke-width="2" fill="none"/>
+<circle cx="409.05" cy="384" r="5" fill="#00725f"/>
+<text x="708" y="389" font-size="16" fill="#00725f" font-weight="600" text-anchor="end">-0.105</text>
+<text x="47" y="453" font-size="16" fill="#132f44" font-weight="600" text-anchor="start">P33 局部联合</text>
+<path d="M40.00 408 L1180.00 408" stroke="#d4e0e8" stroke-width="1" fill="none"/>
+<text x="197" y="435" font-size="16" fill="#52677a" font-weight="400" text-anchor="start">合并</text>
+<path d="M345.85 430 L456.93 430" stroke="#00725f" stroke-width="3" fill="none"/>
+<path d="M345.85 425 L345.85 435" stroke="#00725f" stroke-width="2" fill="none"/>
+<path d="M456.93 425 L456.93 435" stroke="#00725f" stroke-width="2" fill="none"/>
+<circle cx="405.49" cy="430" r="5" fill="#00725f"/>
+<text x="708" y="435" font-size="16" fill="#00725f" font-weight="600" text-anchor="end">-0.109</text>
+<text x="197" y="470" font-size="16" fill="#52677a" font-weight="400" text-anchor="start">偏移</text>
+<path d="M396.28 465 L456.64 465" stroke="#00725f" stroke-width="3" fill="none"/>
+<path d="M396.28 460 L396.28 470" stroke="#00725f" stroke-width="2" fill="none"/>
+<path d="M456.64 460 L456.64 470" stroke="#00725f" stroke-width="2" fill="none"/>
+<circle cx="426.60" cy="465" r="5" fill="#00725f"/>
+<text x="708" y="470" font-size="16" fill="#00725f" font-weight="600" text-anchor="end">-0.085</text>
+<text x="928" y="131" font-size="17" fill="#132f44" font-weight="700" text-anchor="middle">整段控制代价变化 (mrad 等价)</text>
+<path d="M770.00 168 L770.00 479" stroke="#d4e0e8" stroke-width="1" fill="none"/>
+<text x="770.0" y="158" font-size="14" fill="#52677a" font-weight="400" text-anchor="middle">-0.2</text>
+<path d="M856.50 168 L856.50 479" stroke="#d4e0e8" stroke-width="1" fill="none"/>
+<text x="856.5" y="158" font-size="14" fill="#52677a" font-weight="400" text-anchor="middle">-0.1</text>
+<path d="M943.00 168 L943.00 479" stroke="#52677a" stroke-width="2" fill="none"/>
+<text x="943" y="158" font-size="14" fill="#52677a" font-weight="400" text-anchor="middle">0</text>
+<path d="M1029.50 168 L1029.50 479" stroke="#d4e0e8" stroke-width="1" fill="none"/>
+<text x="1029.5" y="158" font-size="14" fill="#52677a" font-weight="400" text-anchor="middle">+0.1</text>
+<path d="M1072.75 168 L1072.75 479" stroke="#d4e0e8" stroke-width="1" fill="none"/>
+<text x="1072.75" y="158" font-size="14" fill="#52677a" font-weight="400" text-anchor="middle">+0.15</text>
+<path d="M922.39 187 L1002.75 187" stroke="#52677a" stroke-width="3" fill="none"/>
+<path d="M922.39 182 L922.39 192" stroke="#52677a" stroke-width="2" fill="none"/>
+<path d="M1002.75 182 L1002.75 192" stroke="#52677a" stroke-width="2" fill="none"/>
+<circle cx="962.77" cy="187" r="5" fill="#52677a"/>
+<text x="1151" y="192" font-size="16" fill="#52677a" font-weight="600" text-anchor="end">+0.023</text>
+<path d="M931.54 222 L1026.58 222" stroke="#52677a" stroke-width="3" fill="none"/>
+<path d="M931.54 217 L931.54 227" stroke="#52677a" stroke-width="2" fill="none"/>
+<path d="M1026.58 217 L1026.58 227" stroke="#52677a" stroke-width="2" fill="none"/>
+<circle cx="978.37" cy="222" r="5" fill="#52677a"/>
+<text x="1151" y="227" font-size="16" fill="#52677a" font-weight="600" text-anchor="end">+0.041</text>
+<path d="M901.62 268 L972.59 268" stroke="#52677a" stroke-width="3" fill="none"/>
+<path d="M901.62 263 L901.62 273" stroke="#52677a" stroke-width="2" fill="none"/>
+<path d="M972.59 263 L972.59 273" stroke="#52677a" stroke-width="2" fill="none"/>
+<circle cx="938.18" cy="268" r="5" fill="#52677a"/>
+<text x="1151" y="273" font-size="16" fill="#52677a" font-weight="600" text-anchor="end">-0.006</text>
+<path d="M931.65 303 L985.44 303" stroke="#52677a" stroke-width="3" fill="none"/>
+<path d="M931.65 298 L931.65 308" stroke="#52677a" stroke-width="2" fill="none"/>
+<path d="M985.44 298 L985.44 308" stroke="#52677a" stroke-width="2" fill="none"/>
+<circle cx="958.17" cy="303" r="5" fill="#52677a"/>
+<text x="1151" y="308" font-size="16" fill="#52677a" font-weight="600" text-anchor="end">+0.018</text>
+<path d="M942.96 349 L1002.53 349" stroke="#52677a" stroke-width="3" fill="none"/>
+<path d="M942.96 344 L942.96 354" stroke="#52677a" stroke-width="2" fill="none"/>
+<path d="M1002.53 344 L1002.53 354" stroke="#52677a" stroke-width="2" fill="none"/>
+<circle cx="970.76" cy="349" r="5" fill="#52677a"/>
+<text x="1151" y="354" font-size="16" fill="#52677a" font-weight="600" text-anchor="end">+0.032</text>
+<path d="M944.13 384 L1038.51 384" stroke="#a8431c" stroke-width="3" fill="none"/>
+<path d="M944.13 379 L944.13 389" stroke="#a8431c" stroke-width="2" fill="none"/>
+<path d="M1038.51 379 L1038.51 389" stroke="#a8431c" stroke-width="2" fill="none"/>
+<circle cx="986.36" cy="384" r="5" fill="#a8431c"/>
+<text x="1151" y="389" font-size="16" fill="#a8431c" font-weight="600" text-anchor="end">+0.050</text>
+<path d="M925.20 430 L1005.91 430" stroke="#52677a" stroke-width="3" fill="none"/>
+<path d="M925.20 425 L925.20 435" stroke="#52677a" stroke-width="2" fill="none"/>
+<path d="M1005.91 425 L1005.91 435" stroke="#52677a" stroke-width="2" fill="none"/>
+<circle cx="964.91" cy="430" r="5" fill="#52677a"/>
+<text x="1151" y="435" font-size="16" fill="#52677a" font-weight="600" text-anchor="end">+0.025</text>
+<path d="M954.55 465 L1053.25 465" stroke="#a8431c" stroke-width="3" fill="none"/>
+<path d="M954.55 460 L954.55 470" stroke="#a8431c" stroke-width="2" fill="none"/>
+<path d="M1053.25 460 L1053.25 470" stroke="#a8431c" stroke-width="2" fill="none"/>
+<circle cx="998.90" cy="465" r="5" fill="#a8431c"/>
+<text x="1151" y="470" font-size="16" fill="#a8431c" font-weight="600" text-anchor="end">+0.065</text>
+<text x="47" y="509" font-size="15" fill="#52677a" font-weight="400" text-anchor="start">合并组使用同父的标称与重载，偏移组另加传动变化和外力。颜色只标区间方向。次级比较没有进行多重校正。</text>
+<text x="47" y="582" font-size="23" fill="#132f44" font-weight="700" text-anchor="start">受限六拍降低了大额退步次数，首批偏移的最差 13 父仍有损失</text>
+<text x="47" y="613" font-size="16" fill="#52677a" font-weight="400" text-anchor="start">相对精简策略额外损失超过 1 mrad 等价的父数。灰色为未筛选六拍，绿色为受限六拍。最右列与未筛选六拍比较。</text>
+<text x="48" y="654" font-size="16" fill="#132f44" font-weight="600" text-anchor="start">开发组</text>
+<text x="400" y="654" font-size="16" fill="#132f44" font-weight="600" text-anchor="middle">每组共 256 父</text>
+<text x="794" y="654" font-size="16" fill="#132f44" font-weight="600" text-anchor="middle">平均代价差，相对精简</text>
+<text x="1058" y="654" font-size="16" fill="#132f44" font-weight="600" text-anchor="middle">最差 13 父差，相对未筛选</text>
+<text x="48" y="695" font-size="17" fill="#132f44" font-weight="400" text-anchor="start">首批 · 合并</text>
+<path d="M214.00 684 L349.00 684" stroke="#90a3b3" stroke-width="7" fill="none"/>
+<circle cx="349.00" cy="684" r="4" fill="#90a3b3"/>
+<path d="M214.00 696 L214.00 696" stroke="#00725f" stroke-width="7" fill="none"/>
+<circle cx="214.00" cy="696" r="4" fill="#00725f"/>
+<text x="604" y="696" font-size="17" fill="#132f44" font-weight="600" text-anchor="middle">5 → 0</text>
+<text x="794" y="696" font-size="17" fill="#00725f" font-weight="600" text-anchor="middle">-0.1023</text>
+<text x="1058" y="696" font-size="17" fill="#00725f" font-weight="600" text-anchor="middle">-0.0131</text>
+<text x="48" y="736" font-size="17" fill="#132f44" font-weight="400" text-anchor="start">首批 · 偏移</text>
+<path d="M214.00 725 L349.00 725" stroke="#90a3b3" stroke-width="7" fill="none"/>
+<circle cx="349.00" cy="725" r="4" fill="#90a3b3"/>
+<path d="M214.00 737 L295.00 737" stroke="#00725f" stroke-width="7" fill="none"/>
+<circle cx="295.00" cy="737" r="4" fill="#00725f"/>
+<text x="604" y="737" font-size="17" fill="#132f44" font-weight="600" text-anchor="middle">5 → 3</text>
+<text x="794" y="737" font-size="17" fill="#00725f" font-weight="600" text-anchor="middle">-0.0897</text>
+<text x="1058" y="737" font-size="17" fill="#a8431c" font-weight="600" text-anchor="middle">+0.3039</text>
+<text x="48" y="777" font-size="17" fill="#132f44" font-weight="400" text-anchor="start">复核 · 合并</text>
+<path d="M214.00 766 L349.00 766" stroke="#90a3b3" stroke-width="7" fill="none"/>
+<circle cx="349.00" cy="766" r="4" fill="#90a3b3"/>
+<path d="M214.00 778 L322.00 778" stroke="#00725f" stroke-width="7" fill="none"/>
+<circle cx="322.00" cy="778" r="4" fill="#00725f"/>
+<text x="604" y="778" font-size="17" fill="#132f44" font-weight="600" text-anchor="middle">5 → 4</text>
+<text x="794" y="778" font-size="17" fill="#00725f" font-weight="600" text-anchor="middle">-0.0823</text>
+<text x="1058" y="778" font-size="17" fill="#00725f" font-weight="600" text-anchor="middle">-0.1212</text>
+<text x="48" y="818" font-size="17" fill="#132f44" font-weight="400" text-anchor="start">复核 · 偏移</text>
+<path d="M214.00 807 L538.00 807" stroke="#90a3b3" stroke-width="7" fill="none"/>
+<circle cx="538.00" cy="807" r="4" fill="#90a3b3"/>
+<path d="M214.00 819 L322.00 819" stroke="#00725f" stroke-width="7" fill="none"/>
+<circle cx="322.00" cy="819" r="4" fill="#00725f"/>
+<text x="604" y="819" font-size="17" fill="#132f44" font-weight="600" text-anchor="middle">12 → 4</text>
+<text x="794" y="819" font-size="17" fill="#00725f" font-weight="600" text-anchor="middle">-0.0970</text>
+<text x="1058" y="819" font-size="17" fill="#00725f" font-weight="600" text-anchor="middle">-0.1297</text>
+<text x="48" y="853" font-size="15" fill="#52677a" font-weight="400" text-anchor="start">校准分位数固定于旧数据。最差 13 父按各方法独立排序，和同父的大额退步数衡量不同问题。</text>
+<text x="45" y="902" font-size="16" fill="#52677a" font-weight="400" text-anchor="start">单轴 L2 开发仿真，20 ms 控制周期，200 ms 任务。未进行实物带载闭环。</text>
+</g></svg>
