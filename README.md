@@ -4,7 +4,9 @@
 
 **[固定算法与阶段](RESEARCH.md) · [开发进展及复算](experiments/r36/README.md) · [源域与迁移判据](docs/58_AK60-6到PiPER-H迁移验证.md)**
 
-已从阶段 0 启动离线开发。下方保留启动前的设计与历史判决。授权范围不含实物操作或正式外检。
+**离线开发已启动。** [240 项空载迁移](experiments/r36/pilot.md) · [128 世界与六轴](experiments/r36/stage3.md) · [16 步与新模拟父](experiments/r36/stage4.md) · [多步训练队列](experiments/r36/queue.md)
+
+加入 AK 实测的部分电流预报有改善，角度和不同结构的收益不一致。物理分叉中，同损失普通主干仍是强对照。六轴换姿有跟踪与行程反例。未确认真实牵引或带载控制增益。下方保留启动前的设计与历史判决。授权范围不含实物操作或正式外检。
 
 **Control-oriented neural actuator identification and sim-to-real validation**
 
