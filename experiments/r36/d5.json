@@ -1,0 +1,132 @@
+{
+  "design": "AS-R36B",
+  "hardware": false,
+  "parents_per_group": 2048,
+  "scope": "development_only",
+  "sealed": false,
+  "splits": {
+    "offset": {
+      "integration_differences": [
+        0.015687014954664846,
+        0.0018045089646729906,
+        0.004525992178658456
+      ],
+      "methods": {
+        "P19": {
+          "ess": 3.7999430352171215,
+          "mean_net_gain": 0.13394798680881226,
+          "peak_under_mae": 0.38438391350949724,
+          "regret": 0.2251558417474064,
+          "regret_delta_ci": [
+            -0.22956094817478814,
+            -0.04904963977073771
+          ],
+          "tail": 4.084450209607913,
+          "unavoidable": 9,
+          "under_chosen": 1278,
+          "upper_miss_fraction": 0.00830078125
+        },
+        "S": {
+          "ess": 4.710746687531133,
+          "mean_net_gain": -0.001076341132110626,
+          "peak_under_mae": 0.7059058840447796,
+          "regret": 0.36018016968832933,
+          "tail": 5.782597246201905,
+          "unavoidable": 80,
+          "under_chosen": 1466,
+          "upper_miss_fraction": 0.047037760416666664
+        },
+        "mix": {
+          "ess": 3.3763233110642266,
+          "mean_net_gain": 0.1033058163511184,
+          "peak_under_mae": 0.3827397083635265,
+          "regret": 0.2557980122051003,
+          "regret_delta_ci": [
+            -0.19674112777669245,
+            -0.021753135378180175
+          ],
+          "tail": 4.71166809050044,
+          "unavoidable": 3,
+          "under_chosen": 1234,
+          "upper_miss_fraction": 0.0027669270833333335
+        },
+        "mix2": {
+          "ess": 3.5755296960392053,
+          "mean_net_gain": 0.11568756557458293,
+          "peak_under_mae": 0.40349290281629124,
+          "regret": 0.24341626298163577,
+          "regret_delta_ci": [
+            -0.1921852082615761,
+            -0.048974441415038476
+          ],
+          "tail": 4.358358976900565,
+          "unavoidable": 18,
+          "under_chosen": 1227,
+          "upper_miss_fraction": 0.011393229166666666
+        }
+      }
+    },
+    "standard": {
+      "integration_differences": [
+        0.02038781736251849,
+        0.0024598844146623833,
+        0.002902464967863505
+      ],
+      "methods": {
+        "P19": {
+          "ess": 3.278436520480476,
+          "mean_net_gain": 0.2363534736503768,
+          "peak_under_mae": 0.24977861801742113,
+          "regret": 0.23923887874019856,
+          "regret_delta_ci": [
+            -0.32844855881926216,
+            -0.12483160369423386
+          ],
+          "tail": 4.365620378835495,
+          "unavoidable": 2,
+          "under_chosen": 945,
+          "upper_miss_fraction": 0.00390625
+        },
+        "S": {
+          "ess": 4.413296849048312,
+          "mean_net_gain": 0.014800737715874836,
+          "peak_under_mae": 0.7554795172243974,
+          "regret": 0.46079161467470053,
+          "tail": 7.0991265639221,
+          "unavoidable": 68,
+          "under_chosen": 1560,
+          "upper_miss_fraction": 0.0400390625
+        },
+        "mix": {
+          "ess": 3.0259440515250393,
+          "mean_net_gain": 0.19700347440306704,
+          "peak_under_mae": 0.27735838430612625,
+          "regret": 0.2785888779875083,
+          "regret_delta_ci": [
+            -0.2900600128017167,
+            -0.08534687033779892
+          ],
+          "tail": 5.116314550883233,
+          "unavoidable": 2,
+          "under_chosen": 1000,
+          "upper_miss_fraction": 0.0027669270833333335
+        },
+        "mix2": {
+          "ess": 2.955642595057548,
+          "mean_net_gain": 0.14741835630724803,
+          "peak_under_mae": 0.3000163374767839,
+          "regret": 0.3281739960833273,
+          "regret_delta_ci": [
+            -0.25358916035566864,
+            -0.006306511657461072
+          ],
+          "tail": 5.8288949101438865,
+          "unavoidable": 14,
+          "under_chosen": 1068,
+          "upper_miss_fraction": 0.011067708333333334
+        }
+      }
+    }
+  },
+  "worlds": 128
+}
