@@ -1,0 +1,2022 @@
+{
+  "banks": [
+    "p28",
+    "fit",
+    "impact"
+  ],
+  "banks_sha": [
+    "2ff79ca8e4c1097553e6acd584088644f3deae37ac73c5dba13549e9dd8eca1d",
+    "fd324d35eb132f5ae5d9f28aae88aa6cfca2c629a2cbc31a16203f683a13b145",
+    "2b6da9f4f4981abff931c8df85ce1eef1ef77385ba1afaf8db164f0c64a9c0a7",
+    "3b9965fa6fc100472f5c67c21ebb609586e7885d47d22e8c24b2e8b3212f1aa5",
+    "13faace0407e712092cfce2833c60713605906de76a25a3b0f093779087123ac",
+    "5dacfe81a3dd94b3e90af3267abd712ef88640f2a6958bcada10d48c9785679e",
+    "2e510dacf2a1ee2df7e5388a3671ea681146beaf6ed32f6c55beb201b7c943d5",
+    "428fdabfe3cff26b01c1a3fed04fff1e8dffd638e77bbdafa381833baa86df96",
+    "7cbbc4b6bf883749e187025e0773989c8eb72904115a5f50e1ed2398c5ed3dd6",
+    "975688689163b1cd00c107ea5d06b925231a5f9dcd0ac282fe820df8a1823aa3",
+    "9806072b15c18ca63f25a22b9241f3b2c6c50812defc6064aad02ccd4dcbeea0",
+    "7f00880680eeca6bdff7218ef3e71810776bfa758fe3385a3932f4747d461b3f",
+    "83c80fe2f48cd8475e942742ecb17003df479e6a1f5f40c1db6560cd0befe74a",
+    "20e0779e2910f6bccac31f0ff5edeff2a196ec97115ac2d30fc375f7861e9b54",
+    "9e27e98fac511104f130e40ff0056d1784b34dca381545ed61c28fb14bddf0d7",
+    "d63d7f6102f418e4904162584be2c9210492f572011ca4cc7545252926e6f528",
+    "5e7503f4f00d93f0a9322df3d5177d1b8406e54d50c2b68be027cea3fbc0ac2f",
+    "f14a4d8ec9c5a010bfba5f32a693ba197ba2c22a910af3a3c25d4081bd1abf81",
+    "d9316b33e7405c73ed7dff8f5e7150890505cd09efc65defc3df4774a0de7fbb",
+    "16f614f12b6c088e72e393c8b79fdb43aab48ee625cecaa0ca50be68e68cbe68",
+    "599580c535d398a97ac33f610d792d1d066a044ff3897e9110c618bffdfeb7e7",
+    "774ef253a1ef6baec3acec74a1dce333ae82cb57b5a47b891de7ab1d9258388a",
+    "0facab5d445bf5af04bbc994647f196da2a4413ff19c1a9ec7a9e5dc43c27e3e",
+    "564e4a5f729135204abf15cacd566df4bbd09445e033e5fb43f5286b5511ab15",
+    "5fe7b2a1b433a765bc3f70d3071f840a8742303823d7eea31ff090c60978e656",
+    "d454175d4cab0d1095a59e703fb3dff7ea5300dcbee0de4bb8b429379c1dd4b2",
+    "1bec7ef3df2f99c9d3ce302e1af61e78a90a3a840a1236157372159860e08a4d",
+    "58d99b067858a56c3a6da15c7e846cc4e4575e916c9d4b1a1daf70a07c780cdb",
+    "d1184f4d42916355cad24d8ba349456e198217d88580cbddb3a0ae65bee2ecf4",
+    "eeb5ffb5008b77befee580c54588bc2b211f197df8ccab1916421210eec34e91",
+    "1c298676c29701b131dae3261a8b48774c682043c1ce98e259ebae5c2230d481",
+    "357e74556a9330bd5e7c9c8e12673b305dd2ccba03021710cb356543a007cbaf",
+    "78b68b27550f01b2234cdb521d2d406dfb205afaeb7f27c87a9e3e1f28b007be",
+    "7c6ec076cc2f47af72a0882ca0c0f8b89ba9f48fdf717bb48e8f6b7b43e4b937",
+    "fd7307e22caadb11c42ed7362522d2969ccb92c157507895dddad124ea98ffba",
+    "4c621f47a4738a479e8171c00af11fb7ea9fb70578118ee712766fd70527ecdc",
+    "9c01e792065f95d4cf9ac54d8704eac8f2e2d9bf4c2094c5180558b3c7b7c955",
+    "49df5d909df176706dbaac503dc96d641cff267c2d71a9fba065a9aa7559ff4b",
+    "8e644fabf466fb88e8f14af85ee5a5651244751619ed70aef79c2dc32da9605f",
+    "5e14c4ca3cc1e71adc11179912db1fdf5a40facbe7f4b532760d58d26249e59c",
+    "d83757b60f64e29d26f6f3516ec34f9f74e7c81fe2d61d54c5bcec83033ebfdd",
+    "7e123867b4d09e4ada57d37269318cff77912718ebcf585329ff2403db0b696a",
+    "c59c8f5c9c52091c2f95214a6fca6fea816db4e0617933de7ea02b4aea32ffcc",
+    "7f58a91b258995bcb595eda0027b202b858a29b4ceb51828a0cf9fe007907d97",
+    "cca028c16705bd9b320d14eaff70c4b86581a426574f8d88808e9a52e32ae33e",
+    "5b5aa31b6484d74b46f222fa0156d4669e0e7170d0b436ea7d71a9ac3487c6fa",
+    "f41aa6f5e318ba8054095d1b39aa382c8eb42fb09dd27cd2d2de8e3e5180b29d",
+    "6ef65b7c4bf9331968dcd12f9235a234419c50c9c66fce1039d2727727588fea",
+    "aba0866039cf1cd81f0f64a5629f1f80c4dfbca8ac090914e3be95aabf656ef1",
+    "ea0f8f92894b286b1a0e3b753253ec9c99cb36d20b6d21d5f35704eacae26db8",
+    "3e645d74f163a12868bde28780adc17f143e356fbbab641675fc066ed4c6d2ab",
+    "aa59ed3381589ce1c51c5402d5d1d5fe60ecacc6e5fb187ca994362b4bbc0d23",
+    "73cd7ee11de6325067d59db05e9c136f6886371e5b7d79916c2b2bc3a2d6feb1",
+    "051b70c49958d43c20cb18e24de8c08d6db9c53a79f248b1def511957f9cbb7d",
+    "7fad94b1bd7aa1e97d76ed1ae066d3fcab6c67d46d8a5875e4d088de37d967e4",
+    "6c64df8942e3e7e7f72f30861c9a3b8f1bf7eb6d96130eb105aaeb61ada17e57",
+    "38d386de89004340628a0408ed3a787432d6eef65ce9918abeede48a1680f6a1",
+    "fe4b196a845ff4e80e9cd7875b3298241235f8aaad982a732443e44a8abe79d5",
+    "6dd298d41e426cc03d18e35102378e093c064f1fce55ed9f9e30ea4e68738cdd",
+    "ec381c7d9ae9bf65c05bc1a5251bc1d44fe935b5770783c8040d3b69ab8a3898",
+    "b82ebfdb7c7d0bc4763ae2436c10e899a3fb649e4871fccef531680ed0681a19",
+    "793ddda8e6ac21e4320ba0fc33374786c3c52ed1ead838cb217f3621ac812610",
+    "a659b346b5ffbb66f5fac1543dfc9b8be27c9f4b68a63598aa5fbe731246b683",
+    "84f77dc5d39f2d7cc8660d6e2912e388ccb803a13aba17b63bd1c1ed62d1fb64"
+  ],
+  "code": {
+    "p11_step.cpp": "d70b5a4c7c1bc8ca4537f7f61a1ed4b08627b10355207b4dcaff4c4ee1d70937",
+    "p25_prepare.py": "706dd2e40ea6f43f9403400a41db8921fe4cdc5336bf520477a7f19c5e478c40",
+    "p26_core.py": "f3571eec4cb268ebc3dd18123883e7a182e018f6256a8911133fb60aa9019b2b",
+    "p26_joint.cpp": "9b2a7a727638c3d31e8bb6c1af6f242a86dff96787f4597f621a011f5c3d7ab4",
+    "p27_features.py": "5151c3fe938cabf3e48aa862058007b7e703bd6f50e8fcffa648942d994a775b",
+    "p27_model.py": "83b8d9b95c35b0e05aa50e12b155c94c9f0946e8400c2eb30300e1388005523e",
+    "p27_probe.cpp": "67563ac13d0c8f1719eefb9bf50cbb750b566b8934834eb74242a0dd57b7dc66",
+    "p27_train.py": "bce40cf73861a5bd1a2f2dc9c2675a8816d7703773293ea744f298c6aa3555c6",
+    "p28_bank.cpp": "a372d0193ed268d0e43e9892acec3d87c0910c9d7bc83096595e9c91c4d963b6",
+    "p28_bank.py": "fe4029dbce4a6ba84f468e3fbaddff8559e6c9a4e8c4b0d18da91bfd33873405",
+    "p28_fit.py": "f661f81a50b5897b46c0340f2ee6420ecf77bbe43a79b8c5ff9d54f4d3fccb5a",
+    "p28_generate.py": "504d8ff12b9a0c82e87f889f6412f128c2aae7104d02829559e3895be0b4822f",
+    "p29_bank.py": "d8dcd240c25863abce8a5ab3ac586ddaec06bcc68feb6360118a6fc0561f66f9",
+    "p29_eval.py": "f44e19cc8bd299d1db4f861231f3d5cf1fc089fcb25c77a154533b32ec457f72",
+    "p29_fit.py": "4cb7159e2399d8beb6732b854992316dbb6cecfae46d4ddfcd2f6df479698bf8",
+    "p29_generate.py": "aaf8508753b4e21afab2d2080884c6d7dfe62c2a00e1e89febc42e14b92f1c2c",
+    "p29_path.cpp": "b596b1920469d4ee4745119e726dbc22fd7c9307d12fee0102214a46cbd25d4e",
+    "p29_path.py": "404cbd7ad8ba1a45daab4f57bdab506f1d86e92c2d5e65741e755eb5016da197",
+    "p29_prices.py": "078cf18d99cb7b20d5f6632423e4c8fd6522bd7ee3e04228efca740f66f38d5a"
+  },
+  "hardware": false,
+  "models": [
+    {
+      "cfg": {
+        "code": {
+          "p11_step.cpp": "d70b5a4c7c1bc8ca4537f7f61a1ed4b08627b10355207b4dcaff4c4ee1d70937",
+          "p25_prepare.py": "706dd2e40ea6f43f9403400a41db8921fe4cdc5336bf520477a7f19c5e478c40",
+          "p26_core.py": "f3571eec4cb268ebc3dd18123883e7a182e018f6256a8911133fb60aa9019b2b",
+          "p26_joint.cpp": "9b2a7a727638c3d31e8bb6c1af6f242a86dff96787f4597f621a011f5c3d7ab4",
+          "p27_features.py": "5151c3fe938cabf3e48aa862058007b7e703bd6f50e8fcffa648942d994a775b",
+          "p27_model.py": "83b8d9b95c35b0e05aa50e12b155c94c9f0946e8400c2eb30300e1388005523e",
+          "p27_probe.cpp": "67563ac13d0c8f1719eefb9bf50cbb750b566b8934834eb74242a0dd57b7dc66",
+          "p27_train.py": "bce40cf73861a5bd1a2f2dc9c2675a8816d7703773293ea744f298c6aa3555c6",
+          "p28_bank.cpp": "a372d0193ed268d0e43e9892acec3d87c0910c9d7bc83096595e9c91c4d963b6",
+          "p28_bank.py": "fe4029dbce4a6ba84f468e3fbaddff8559e6c9a4e8c4b0d18da91bfd33873405",
+          "p28_fit.py": "f661f81a50b5897b46c0340f2ee6420ecf77bbe43a79b8c5ff9d54f4d3fccb5a",
+          "p28_generate.py": "504d8ff12b9a0c82e87f889f6412f128c2aae7104d02829559e3895be0b4822f",
+          "p29_bank.py": "d8dcd240c25863abce8a5ab3ac586ddaec06bcc68feb6360118a6fc0561f66f9",
+          "p29_fit.py": "4cb7159e2399d8beb6732b854992316dbb6cecfae46d4ddfcd2f6df479698bf8",
+          "p29_generate.py": "aaf8508753b4e21afab2d2080884c6d7dfe62c2a00e1e89febc42e14b92f1c2c",
+          "p29_path.cpp": "b596b1920469d4ee4745119e726dbc22fd7c9307d12fee0102214a46cbd25d4e",
+          "p29_path.py": "404cbd7ad8ba1a45daab4f57bdab506f1d86e92c2d5e65741e755eb5016da197"
+        },
+        "inputs": "a63c35e7795c69f3a95b0fdff683e45304314328d3730200c48fab07c47e99c3",
+        "mode": "control",
+        "order": "792a5b4d7f0baaa41e8e6d1853d55ef36b0b559e45ce84e12ffaeae7ca3215e5",
+        "seed": 5101,
+        "steps": 1024,
+        "train": 19122001
+      },
+      "curve": [
+        [
+          128,
+          2.708263122010976,
+          0.33284448627819074,
+          0.9161486867815256,
+          0.0655517578125
+        ],
+        [
+          256,
+          2.3140369122847915,
+          0.5495008839061484,
+          0.9938631812110543,
+          0.0438232421875
+        ],
+        [
+          384,
+          2.5782502447254956,
+          0.5898545075324364,
+          0.9977339161559939,
+          0.05511474609375
+        ],
+        [
+          512,
+          2.3819150482304394,
+          0.5295001375488937,
+          0.9984972518868744,
+          0.05181884765625
+        ],
+        [
+          640,
+          2.562229790724814,
+          0.5914436131715775,
+          0.99824747024104,
+          0.0628662109375
+        ],
+        [
+          768,
+          2.3764340300112963,
+          0.5705804983153939,
+          0.9989719423465431,
+          0.0477294921875
+        ],
+        [
+          896,
+          2.2763820509426296,
+          0.6019141402794048,
+          0.9990602708421648,
+          0.0498046875
+        ],
+        [
+          1024,
+          2.647888967767358,
+          0.6413451675907709,
+          0.9720536833629012,
+          0.0572509765625
+        ]
+      ],
+      "parameters": 37949,
+      "sha": "806b3885bb12dc9e7ce4e21c510a1f35c31d88bd85a27bff780234371913f0da",
+      "state": "6602343e546d70e22a7855b368603f2115a63b8fff7eb22c991ac311253b4ddc"
+    },
+    {
+      "cfg": {
+        "code": {
+          "p11_step.cpp": "d70b5a4c7c1bc8ca4537f7f61a1ed4b08627b10355207b4dcaff4c4ee1d70937",
+          "p25_prepare.py": "706dd2e40ea6f43f9403400a41db8921fe4cdc5336bf520477a7f19c5e478c40",
+          "p26_core.py": "f3571eec4cb268ebc3dd18123883e7a182e018f6256a8911133fb60aa9019b2b",
+          "p26_joint.cpp": "9b2a7a727638c3d31e8bb6c1af6f242a86dff96787f4597f621a011f5c3d7ab4",
+          "p27_features.py": "5151c3fe938cabf3e48aa862058007b7e703bd6f50e8fcffa648942d994a775b",
+          "p27_model.py": "83b8d9b95c35b0e05aa50e12b155c94c9f0946e8400c2eb30300e1388005523e",
+          "p27_probe.cpp": "67563ac13d0c8f1719eefb9bf50cbb750b566b8934834eb74242a0dd57b7dc66",
+          "p27_train.py": "bce40cf73861a5bd1a2f2dc9c2675a8816d7703773293ea744f298c6aa3555c6",
+          "p28_bank.cpp": "a372d0193ed268d0e43e9892acec3d87c0910c9d7bc83096595e9c91c4d963b6",
+          "p28_bank.py": "fe4029dbce4a6ba84f468e3fbaddff8559e6c9a4e8c4b0d18da91bfd33873405",
+          "p28_fit.py": "f661f81a50b5897b46c0340f2ee6420ecf77bbe43a79b8c5ff9d54f4d3fccb5a",
+          "p28_generate.py": "504d8ff12b9a0c82e87f889f6412f128c2aae7104d02829559e3895be0b4822f",
+          "p29_bank.py": "d8dcd240c25863abce8a5ab3ac586ddaec06bcc68feb6360118a6fc0561f66f9",
+          "p29_fit.py": "4cb7159e2399d8beb6732b854992316dbb6cecfae46d4ddfcd2f6df479698bf8",
+          "p29_generate.py": "aaf8508753b4e21afab2d2080884c6d7dfe62c2a00e1e89febc42e14b92f1c2c",
+          "p29_path.cpp": "b596b1920469d4ee4745119e726dbc22fd7c9307d12fee0102214a46cbd25d4e",
+          "p29_path.py": "404cbd7ad8ba1a45daab4f57bdab506f1d86e92c2d5e65741e755eb5016da197"
+        },
+        "inputs": "a63c35e7795c69f3a95b0fdff683e45304314328d3730200c48fab07c47e99c3",
+        "mode": "vote_value",
+        "order": "792a5b4d7f0baaa41e8e6d1853d55ef36b0b559e45ce84e12ffaeae7ca3215e5",
+        "seed": 5101,
+        "steps": 1024,
+        "train": 19122001
+      },
+      "curve": [
+        [
+          128,
+          2.7171876737847924,
+          0.2553236375679262,
+          0.9094546702690423,
+          0.0
+        ],
+        [
+          256,
+          2.3251650407910347,
+          0.4402325528790243,
+          0.9938039076514542,
+          0.0
+        ],
+        [
+          384,
+          2.590265004429966,
+          0.5617895532923285,
+          0.9910246818326414,
+          0.0
+        ],
+        [
+          512,
+          2.3895155610516667,
+          0.47346523840678856,
+          0.9850564887747169,
+          0.0
+        ],
+        [
+          640,
+          2.5764629412442446,
+          0.5599447882559616,
+          0.9669821788556874,
+          0.0
+        ],
+        [
+          768,
+          2.3849376258440316,
+          0.5643323775730096,
+          0.9700905061326921,
+          0.0
+        ],
+        [
+          896,
+          2.2956324038095772,
+          0.6248257657862268,
+          0.975749475415796,
+          0.0
+        ],
+        [
+          1024,
+          2.6487584076821804,
+          0.6449604816152714,
+          0.9703727834858,
+          0.0
+        ]
+      ],
+      "parameters": 37949,
+      "sha": "77ec62329ccac69a87c8def559af073eea7ba23f36c566025c3e5b4f54705747",
+      "state": "508e28bd9bbd6b30266b6b677104178c89759e059c5a42370b16434179a19354"
+    },
+    {
+      "cfg": {
+        "code": {
+          "p11_step.cpp": "d70b5a4c7c1bc8ca4537f7f61a1ed4b08627b10355207b4dcaff4c4ee1d70937",
+          "p25_prepare.py": "706dd2e40ea6f43f9403400a41db8921fe4cdc5336bf520477a7f19c5e478c40",
+          "p26_core.py": "f3571eec4cb268ebc3dd18123883e7a182e018f6256a8911133fb60aa9019b2b",
+          "p26_joint.cpp": "9b2a7a727638c3d31e8bb6c1af6f242a86dff96787f4597f621a011f5c3d7ab4",
+          "p27_features.py": "5151c3fe938cabf3e48aa862058007b7e703bd6f50e8fcffa648942d994a775b",
+          "p27_model.py": "83b8d9b95c35b0e05aa50e12b155c94c9f0946e8400c2eb30300e1388005523e",
+          "p27_probe.cpp": "67563ac13d0c8f1719eefb9bf50cbb750b566b8934834eb74242a0dd57b7dc66",
+          "p27_train.py": "bce40cf73861a5bd1a2f2dc9c2675a8816d7703773293ea744f298c6aa3555c6",
+          "p28_bank.cpp": "a372d0193ed268d0e43e9892acec3d87c0910c9d7bc83096595e9c91c4d963b6",
+          "p28_bank.py": "fe4029dbce4a6ba84f468e3fbaddff8559e6c9a4e8c4b0d18da91bfd33873405",
+          "p28_fit.py": "f661f81a50b5897b46c0340f2ee6420ecf77bbe43a79b8c5ff9d54f4d3fccb5a",
+          "p28_generate.py": "504d8ff12b9a0c82e87f889f6412f128c2aae7104d02829559e3895be0b4822f",
+          "p29_bank.py": "d8dcd240c25863abce8a5ab3ac586ddaec06bcc68feb6360118a6fc0561f66f9",
+          "p29_fit.py": "4cb7159e2399d8beb6732b854992316dbb6cecfae46d4ddfcd2f6df479698bf8",
+          "p29_generate.py": "aaf8508753b4e21afab2d2080884c6d7dfe62c2a00e1e89febc42e14b92f1c2c",
+          "p29_path.cpp": "b596b1920469d4ee4745119e726dbc22fd7c9307d12fee0102214a46cbd25d4e",
+          "p29_path.py": "404cbd7ad8ba1a45daab4f57bdab506f1d86e92c2d5e65741e755eb5016da197"
+        },
+        "inputs": "a63c35e7795c69f3a95b0fdff683e45304314328d3730200c48fab07c47e99c3",
+        "mode": "joint",
+        "order": "792a5b4d7f0baaa41e8e6d1853d55ef36b0b559e45ce84e12ffaeae7ca3215e5",
+        "seed": 5101,
+        "steps": 1024,
+        "train": 19122001
+      },
+      "curve": [
+        [
+          128,
+          2.4456773619167507,
+          0.3019085442647338,
+          0.8698151251301169,
+          0.06549072265625
+        ],
+        [
+          256,
+          2.0943843447603285,
+          0.5187996276654303,
+          0.9601487671025097,
+          0.04327392578125
+        ],
+        [
+          384,
+          2.3253766363486648,
+          0.5693206090363674,
+          0.9908946105279028,
+          0.05364990234375
+        ],
+        [
+          512,
+          2.1501777595840394,
+          0.49761624954408035,
+          0.9945824425667524,
+          0.0526123046875
+        ],
+        [
+          640,
+          2.314477321691811,
+          0.6227797354804352,
+          0.9950799462385476,
+          0.06085205078125
+        ],
+        [
+          768,
+          2.144010608550161,
+          0.5593793186708353,
+          0.9902138756588101,
+          0.04669189453125
+        ],
+        [
+          896,
+          2.05102152377367,
+          0.6056734380545095,
+          0.9880721461959183,
+          0.04791259765625
+        ],
+        [
+          1024,
+          2.386048521846533,
+          0.6534148391801864,
+          0.9923696829937398,
+          0.05706787109375
+        ]
+      ],
+      "parameters": 37949,
+      "sha": "f880f06614dd7d95486d1c7c77404e4073a69a1a81a87e0123490ede1a8f0435",
+      "state": "4bb293dbe2234a04410617c4f605744318f8ecfc353b6bb9cbe612f8785ba302"
+    },
+    {
+      "cfg": {
+        "code": {
+          "p11_step.cpp": "d70b5a4c7c1bc8ca4537f7f61a1ed4b08627b10355207b4dcaff4c4ee1d70937",
+          "p25_prepare.py": "706dd2e40ea6f43f9403400a41db8921fe4cdc5336bf520477a7f19c5e478c40",
+          "p26_core.py": "f3571eec4cb268ebc3dd18123883e7a182e018f6256a8911133fb60aa9019b2b",
+          "p26_joint.cpp": "9b2a7a727638c3d31e8bb6c1af6f242a86dff96787f4597f621a011f5c3d7ab4",
+          "p27_features.py": "5151c3fe938cabf3e48aa862058007b7e703bd6f50e8fcffa648942d994a775b",
+          "p27_model.py": "83b8d9b95c35b0e05aa50e12b155c94c9f0946e8400c2eb30300e1388005523e",
+          "p27_probe.cpp": "67563ac13d0c8f1719eefb9bf50cbb750b566b8934834eb74242a0dd57b7dc66",
+          "p27_train.py": "bce40cf73861a5bd1a2f2dc9c2675a8816d7703773293ea744f298c6aa3555c6",
+          "p28_bank.cpp": "a372d0193ed268d0e43e9892acec3d87c0910c9d7bc83096595e9c91c4d963b6",
+          "p28_bank.py": "fe4029dbce4a6ba84f468e3fbaddff8559e6c9a4e8c4b0d18da91bfd33873405",
+          "p28_fit.py": "f661f81a50b5897b46c0340f2ee6420ecf77bbe43a79b8c5ff9d54f4d3fccb5a",
+          "p28_generate.py": "504d8ff12b9a0c82e87f889f6412f128c2aae7104d02829559e3895be0b4822f",
+          "p29_bank.py": "d8dcd240c25863abce8a5ab3ac586ddaec06bcc68feb6360118a6fc0561f66f9",
+          "p29_fit.py": "4cb7159e2399d8beb6732b854992316dbb6cecfae46d4ddfcd2f6df479698bf8",
+          "p29_generate.py": "aaf8508753b4e21afab2d2080884c6d7dfe62c2a00e1e89febc42e14b92f1c2c",
+          "p29_path.cpp": "b596b1920469d4ee4745119e726dbc22fd7c9307d12fee0102214a46cbd25d4e",
+          "p29_path.py": "404cbd7ad8ba1a45daab4f57bdab506f1d86e92c2d5e65741e755eb5016da197"
+        },
+        "inputs": "a63c35e7795c69f3a95b0fdff683e45304314328d3730200c48fab07c47e99c3",
+        "mode": "raw_grad",
+        "order": "792a5b4d7f0baaa41e8e6d1853d55ef36b0b559e45ce84e12ffaeae7ca3215e5",
+        "seed": 5101,
+        "steps": 1024,
+        "train": 19122001
+      },
+      "curve": [
+        [
+          128,
+          2.7084731506183743,
+          0.3393961315960041,
+          0.9170145909301937,
+          0.06396484375
+        ],
+        [
+          256,
+          2.3155464474111795,
+          0.55947980878409,
+          0.995199684984982,
+          0.04345703125
+        ],
+        [
+          384,
+          2.575531303882599,
+          0.652914292528294,
+          0.9979047277010977,
+          0.05548095703125
+        ],
+        [
+          512,
+          2.38261193735525,
+          0.5411673375638202,
+          0.9986718082800508,
+          0.05181884765625
+        ],
+        [
+          640,
+          2.5634667738340795,
+          0.642567460774444,
+          0.9985887110233307,
+          0.05877685546875
+        ],
+        [
+          768,
+          2.374190571717918,
+          0.6124422329594381,
+          0.9974416196346283,
+          0.04522705078125
+        ],
+        [
+          896,
+          2.272627880331129,
+          0.6233197068213485,
+          0.9994180668145418,
+          0.04718017578125
+        ],
+        [
+          1024,
+          2.6454759230837226,
+          0.705181140685454,
+          0.9993595350533724,
+          0.05828857421875
+        ]
+      ],
+      "parameters": 37949,
+      "sha": "e2dbfa19cf3fcb376e3109989fc1d5a8b6ef438648d9fb2f7d4a060e1584241a",
+      "state": "5628328d098d568c99fa83d28aafbf01c69bc3145031a63a5d2fca9612f72c91"
+    },
+    {
+      "cfg": {
+        "code": {
+          "p11_step.cpp": "d70b5a4c7c1bc8ca4537f7f61a1ed4b08627b10355207b4dcaff4c4ee1d70937",
+          "p25_prepare.py": "706dd2e40ea6f43f9403400a41db8921fe4cdc5336bf520477a7f19c5e478c40",
+          "p26_core.py": "f3571eec4cb268ebc3dd18123883e7a182e018f6256a8911133fb60aa9019b2b",
+          "p26_joint.cpp": "9b2a7a727638c3d31e8bb6c1af6f242a86dff96787f4597f621a011f5c3d7ab4",
+          "p27_features.py": "5151c3fe938cabf3e48aa862058007b7e703bd6f50e8fcffa648942d994a775b",
+          "p27_model.py": "83b8d9b95c35b0e05aa50e12b155c94c9f0946e8400c2eb30300e1388005523e",
+          "p27_probe.cpp": "67563ac13d0c8f1719eefb9bf50cbb750b566b8934834eb74242a0dd57b7dc66",
+          "p27_train.py": "bce40cf73861a5bd1a2f2dc9c2675a8816d7703773293ea744f298c6aa3555c6",
+          "p28_bank.cpp": "a372d0193ed268d0e43e9892acec3d87c0910c9d7bc83096595e9c91c4d963b6",
+          "p28_bank.py": "fe4029dbce4a6ba84f468e3fbaddff8559e6c9a4e8c4b0d18da91bfd33873405",
+          "p28_fit.py": "f661f81a50b5897b46c0340f2ee6420ecf77bbe43a79b8c5ff9d54f4d3fccb5a",
+          "p28_generate.py": "504d8ff12b9a0c82e87f889f6412f128c2aae7104d02829559e3895be0b4822f",
+          "p29_bank.py": "d8dcd240c25863abce8a5ab3ac586ddaec06bcc68feb6360118a6fc0561f66f9",
+          "p29_fit.py": "4cb7159e2399d8beb6732b854992316dbb6cecfae46d4ddfcd2f6df479698bf8",
+          "p29_generate.py": "aaf8508753b4e21afab2d2080884c6d7dfe62c2a00e1e89febc42e14b92f1c2c",
+          "p29_path.cpp": "b596b1920469d4ee4745119e726dbc22fd7c9307d12fee0102214a46cbd25d4e",
+          "p29_path.py": "404cbd7ad8ba1a45daab4f57bdab506f1d86e92c2d5e65741e755eb5016da197"
+        },
+        "inputs": "a63c35e7795c69f3a95b0fdff683e45304314328d3730200c48fab07c47e99c3",
+        "mode": "no_risk",
+        "order": "792a5b4d7f0baaa41e8e6d1853d55ef36b0b559e45ce84e12ffaeae7ca3215e5",
+        "seed": 5101,
+        "steps": 1024,
+        "train": 19122001
+      },
+      "curve": [
+        [
+          128,
+          2.61683129100129,
+          0.319505287669017,
+          0.8867871165275574,
+          0.0673828125
+        ],
+        [
+          256,
+          2.225640304852277,
+          0.5532490889891051,
+          0.973280833568424,
+          0.04327392578125
+        ],
+        [
+          384,
+          2.482535322662443,
+          0.6299191534053534,
+          0.9929412011988461,
+          0.05615234375
+        ],
+        [
+          512,
+          2.2963698245584965,
+          0.5439592848415487,
+          0.9931136984378099,
+          0.05352783203125
+        ],
+        [
+          640,
+          2.4747606362216175,
+          0.6161474800901487,
+          0.9959452510811388,
+          0.05950927734375
+        ],
+        [
+          768,
+          2.287733649369329,
+          0.6019409275613725,
+          0.994583373889327,
+          0.0452880859375
+        ],
+        [
+          896,
+          2.1870922052767128,
+          0.6263629929162562,
+          0.9925678693689406,
+          0.04888916015625
+        ],
+        [
+          1024,
+          2.5520643573254347,
+          0.7058606481878087,
+          0.996346224565059,
+          0.05938720703125
+        ]
+      ],
+      "parameters": 37949,
+      "sha": "0171d483035a8bb5ffd68e43005b7da8fb22f9b5104465c3b3120f2c4a1b2f61",
+      "state": "336ce98ce1afd67ce274b1c09f811b03ce974ac01db5170db0cfa10082230911"
+    },
+    {
+      "cfg": {
+        "code": {
+          "p11_step.cpp": "d70b5a4c7c1bc8ca4537f7f61a1ed4b08627b10355207b4dcaff4c4ee1d70937",
+          "p25_prepare.py": "706dd2e40ea6f43f9403400a41db8921fe4cdc5336bf520477a7f19c5e478c40",
+          "p26_core.py": "f3571eec4cb268ebc3dd18123883e7a182e018f6256a8911133fb60aa9019b2b",
+          "p26_joint.cpp": "9b2a7a727638c3d31e8bb6c1af6f242a86dff96787f4597f621a011f5c3d7ab4",
+          "p27_features.py": "5151c3fe938cabf3e48aa862058007b7e703bd6f50e8fcffa648942d994a775b",
+          "p27_model.py": "83b8d9b95c35b0e05aa50e12b155c94c9f0946e8400c2eb30300e1388005523e",
+          "p27_probe.cpp": "67563ac13d0c8f1719eefb9bf50cbb750b566b8934834eb74242a0dd57b7dc66",
+          "p27_train.py": "bce40cf73861a5bd1a2f2dc9c2675a8816d7703773293ea744f298c6aa3555c6",
+          "p28_bank.cpp": "a372d0193ed268d0e43e9892acec3d87c0910c9d7bc83096595e9c91c4d963b6",
+          "p28_bank.py": "fe4029dbce4a6ba84f468e3fbaddff8559e6c9a4e8c4b0d18da91bfd33873405",
+          "p28_fit.py": "f661f81a50b5897b46c0340f2ee6420ecf77bbe43a79b8c5ff9d54f4d3fccb5a",
+          "p28_generate.py": "504d8ff12b9a0c82e87f889f6412f128c2aae7104d02829559e3895be0b4822f",
+          "p29_bank.py": "d8dcd240c25863abce8a5ab3ac586ddaec06bcc68feb6360118a6fc0561f66f9",
+          "p29_fit.py": "4cb7159e2399d8beb6732b854992316dbb6cecfae46d4ddfcd2f6df479698bf8",
+          "p29_generate.py": "aaf8508753b4e21afab2d2080884c6d7dfe62c2a00e1e89febc42e14b92f1c2c",
+          "p29_path.cpp": "b596b1920469d4ee4745119e726dbc22fd7c9307d12fee0102214a46cbd25d4e",
+          "p29_path.py": "404cbd7ad8ba1a45daab4f57bdab506f1d86e92c2d5e65741e755eb5016da197"
+        },
+        "inputs": "a63c35e7795c69f3a95b0fdff683e45304314328d3730200c48fab07c47e99c3",
+        "mode": "vote",
+        "order": "792a5b4d7f0baaa41e8e6d1853d55ef36b0b559e45ce84e12ffaeae7ca3215e5",
+        "seed": 5101,
+        "steps": 1024,
+        "train": 19122001
+      },
+      "curve": [
+        [
+          128,
+          2.4533408749848604,
+          0.2430664735729806,
+          0.9176431191153824,
+          0.0
+        ],
+        [
+          256,
+          2.102032719179988,
+          0.4328044526046142,
+          0.996837206184864,
+          0.0
+        ],
+        [
+          384,
+          2.33700002823025,
+          0.5819660118140746,
+          0.9737544041126966,
+          0.0
+        ],
+        [
+          512,
+          2.1588278426788747,
+          0.45863639455637895,
+          0.9507145932875574,
+          0.0
+        ],
+        [
+          640,
+          2.327905503101647,
+          0.5394753867585678,
+          0.9590440313331783,
+          0.0
+        ],
+        [
+          768,
+          2.1530931079760194,
+          0.5294412772054784,
+          0.9516243846155703,
+          0.0
+        ],
+        [
+          896,
+          2.0713341697119176,
+          0.6023576075094752,
+          0.9647322855889797,
+          0.0
+        ],
+        [
+          1024,
+          2.389136985875666,
+          0.616197390598245,
+          0.954620935022831,
+          0.0
+        ]
+      ],
+      "parameters": 37949,
+      "sha": "61d564a397848f6d25447c061375dfd757812a8de881edca7f7e3e644b3b3444",
+      "state": "6ac4ff2e8cbde2a4598d3215be99e08a5759bea320361bab1062ed2aa03e84e2"
+    },
+    {
+      "cfg": {
+        "code": {
+          "p11_step.cpp": "d70b5a4c7c1bc8ca4537f7f61a1ed4b08627b10355207b4dcaff4c4ee1d70937",
+          "p25_prepare.py": "706dd2e40ea6f43f9403400a41db8921fe4cdc5336bf520477a7f19c5e478c40",
+          "p26_core.py": "f3571eec4cb268ebc3dd18123883e7a182e018f6256a8911133fb60aa9019b2b",
+          "p26_joint.cpp": "9b2a7a727638c3d31e8bb6c1af6f242a86dff96787f4597f621a011f5c3d7ab4",
+          "p27_features.py": "5151c3fe938cabf3e48aa862058007b7e703bd6f50e8fcffa648942d994a775b",
+          "p27_model.py": "83b8d9b95c35b0e05aa50e12b155c94c9f0946e8400c2eb30300e1388005523e",
+          "p27_probe.cpp": "67563ac13d0c8f1719eefb9bf50cbb750b566b8934834eb74242a0dd57b7dc66",
+          "p27_train.py": "bce40cf73861a5bd1a2f2dc9c2675a8816d7703773293ea744f298c6aa3555c6",
+          "p28_bank.cpp": "a372d0193ed268d0e43e9892acec3d87c0910c9d7bc83096595e9c91c4d963b6",
+          "p28_bank.py": "fe4029dbce4a6ba84f468e3fbaddff8559e6c9a4e8c4b0d18da91bfd33873405",
+          "p28_fit.py": "f661f81a50b5897b46c0340f2ee6420ecf77bbe43a79b8c5ff9d54f4d3fccb5a",
+          "p28_generate.py": "504d8ff12b9a0c82e87f889f6412f128c2aae7104d02829559e3895be0b4822f",
+          "p29_bank.py": "d8dcd240c25863abce8a5ab3ac586ddaec06bcc68feb6360118a6fc0561f66f9",
+          "p29_fit.py": "4cb7159e2399d8beb6732b854992316dbb6cecfae46d4ddfcd2f6df479698bf8",
+          "p29_generate.py": "aaf8508753b4e21afab2d2080884c6d7dfe62c2a00e1e89febc42e14b92f1c2c",
+          "p29_path.cpp": "b596b1920469d4ee4745119e726dbc22fd7c9307d12fee0102214a46cbd25d4e",
+          "p29_path.py": "404cbd7ad8ba1a45daab4f57bdab506f1d86e92c2d5e65741e755eb5016da197"
+        },
+        "inputs": "a63c35e7795c69f3a95b0fdff683e45304314328d3730200c48fab07c47e99c3",
+        "mode": "fit_vote",
+        "order": "792a5b4d7f0baaa41e8e6d1853d55ef36b0b559e45ce84e12ffaeae7ca3215e5",
+        "seed": 5101,
+        "steps": 1024,
+        "train": 19122001
+      },
+      "curve": [
+        [
+          128,
+          2.455731577705592,
+          0.29153830282302806,
+          0.9153900076635182,
+          0.0
+        ],
+        [
+          256,
+          2.1057404978200793,
+          0.3589026886911597,
+          0.9944991059601307,
+          0.0
+        ],
+        [
+          384,
+          2.340258200187236,
+          0.5013457049499266,
+          0.9716647430323064,
+          0.0
+        ],
+        [
+          512,
+          2.160813553724438,
+          0.44455664488486946,
+          0.938837552908808,
+          0.0
+        ],
+        [
+          640,
+          2.3314088443294168,
+          0.5256007074785884,
+          0.9451002851128578,
+          0.0
+        ],
+        [
+          768,
+          2.1549996435642242,
+          0.5227916629810352,
+          0.9534847112372518,
+          0.0
+        ],
+        [
+          896,
+          2.0793705240357667,
+          0.4960745574790053,
+          0.9761616745963693,
+          0.0
+        ],
+        [
+          1024,
+          2.39281557360664,
+          0.6434316379018128,
+          0.9369116532616317,
+          0.0
+        ]
+      ],
+      "parameters": 37949,
+      "sha": "f5b77d17b450efe4f28cadef2204d233ff76cc11c445c498f7aa9ccc136abdcc",
+      "state": "c1d8b2b3be0f84eda68112cf7f5ea3b936305abdfd2ef27c3f5e8eee406b56b5"
+    },
+    {
+      "cfg": {
+        "code": {
+          "p11_step.cpp": "d70b5a4c7c1bc8ca4537f7f61a1ed4b08627b10355207b4dcaff4c4ee1d70937",
+          "p25_prepare.py": "706dd2e40ea6f43f9403400a41db8921fe4cdc5336bf520477a7f19c5e478c40",
+          "p26_core.py": "f3571eec4cb268ebc3dd18123883e7a182e018f6256a8911133fb60aa9019b2b",
+          "p26_joint.cpp": "9b2a7a727638c3d31e8bb6c1af6f242a86dff96787f4597f621a011f5c3d7ab4",
+          "p27_features.py": "5151c3fe938cabf3e48aa862058007b7e703bd6f50e8fcffa648942d994a775b",
+          "p27_model.py": "83b8d9b95c35b0e05aa50e12b155c94c9f0946e8400c2eb30300e1388005523e",
+          "p27_probe.cpp": "67563ac13d0c8f1719eefb9bf50cbb750b566b8934834eb74242a0dd57b7dc66",
+          "p27_train.py": "bce40cf73861a5bd1a2f2dc9c2675a8816d7703773293ea744f298c6aa3555c6",
+          "p28_bank.cpp": "a372d0193ed268d0e43e9892acec3d87c0910c9d7bc83096595e9c91c4d963b6",
+          "p28_bank.py": "fe4029dbce4a6ba84f468e3fbaddff8559e6c9a4e8c4b0d18da91bfd33873405",
+          "p28_fit.py": "f661f81a50b5897b46c0340f2ee6420ecf77bbe43a79b8c5ff9d54f4d3fccb5a",
+          "p28_generate.py": "504d8ff12b9a0c82e87f889f6412f128c2aae7104d02829559e3895be0b4822f",
+          "p29_bank.py": "d8dcd240c25863abce8a5ab3ac586ddaec06bcc68feb6360118a6fc0561f66f9",
+          "p29_fit.py": "4cb7159e2399d8beb6732b854992316dbb6cecfae46d4ddfcd2f6df479698bf8",
+          "p29_generate.py": "aaf8508753b4e21afab2d2080884c6d7dfe62c2a00e1e89febc42e14b92f1c2c",
+          "p29_path.cpp": "b596b1920469d4ee4745119e726dbc22fd7c9307d12fee0102214a46cbd25d4e",
+          "p29_path.py": "404cbd7ad8ba1a45daab4f57bdab506f1d86e92c2d5e65741e755eb5016da197"
+        },
+        "inputs": "a63c35e7795c69f3a95b0fdff683e45304314328d3730200c48fab07c47e99c3",
+        "mode": "control",
+        "order": "a3151f9eb02552fe1434c4fc1c10aab3b265bb9f209c901953ee476a21f80cf3",
+        "seed": 5102,
+        "steps": 1024,
+        "train": 19122001
+      },
+      "curve": [
+        [
+          128,
+          2.5652039810083807,
+          0.25465010421612533,
+          0.8449360742233694,
+          0.06195068359375
+        ],
+        [
+          256,
+          2.4745027949102223,
+          0.5425545503967442,
+          0.8858816414140165,
+          0.0460205078125
+        ],
+        [
+          384,
+          2.536902397405356,
+          0.593640428443905,
+          0.9318242794834077,
+          0.0570068359375
+        ],
+        [
+          512,
+          2.4225812889635563,
+          0.50785034627188,
+          0.9665421033278108,
+          0.04974365234375
+        ],
+        [
+          640,
+          2.5228170384652913,
+          0.6219370198668912,
+          0.9726885673590004,
+          0.054931640625
+        ],
+        [
+          768,
+          2.425552344415337,
+          0.5149978918489069,
+          0.9691796000115573,
+          0.05242919921875
+        ],
+        [
+          896,
+          2.416938930749893,
+          0.5516673011588864,
+          0.986146985553205,
+          0.05169677734375
+        ],
+        [
+          1024,
+          2.5130543089471757,
+          0.5672762467875145,
+          0.9907689820975065,
+          0.0537109375
+        ]
+      ],
+      "parameters": 37949,
+      "sha": "25a339d96770b3d13cacc321317e2bab63c5965597d269389875f2db03a174b2",
+      "state": "b3ea78b6dfaa3d1177f2507986c1c0c081d52ffa55d48066650baee3fdbe2e37"
+    },
+    {
+      "cfg": {
+        "code": {
+          "p11_step.cpp": "d70b5a4c7c1bc8ca4537f7f61a1ed4b08627b10355207b4dcaff4c4ee1d70937",
+          "p25_prepare.py": "706dd2e40ea6f43f9403400a41db8921fe4cdc5336bf520477a7f19c5e478c40",
+          "p26_core.py": "f3571eec4cb268ebc3dd18123883e7a182e018f6256a8911133fb60aa9019b2b",
+          "p26_joint.cpp": "9b2a7a727638c3d31e8bb6c1af6f242a86dff96787f4597f621a011f5c3d7ab4",
+          "p27_features.py": "5151c3fe938cabf3e48aa862058007b7e703bd6f50e8fcffa648942d994a775b",
+          "p27_model.py": "83b8d9b95c35b0e05aa50e12b155c94c9f0946e8400c2eb30300e1388005523e",
+          "p27_probe.cpp": "67563ac13d0c8f1719eefb9bf50cbb750b566b8934834eb74242a0dd57b7dc66",
+          "p27_train.py": "bce40cf73861a5bd1a2f2dc9c2675a8816d7703773293ea744f298c6aa3555c6",
+          "p28_bank.cpp": "a372d0193ed268d0e43e9892acec3d87c0910c9d7bc83096595e9c91c4d963b6",
+          "p28_bank.py": "fe4029dbce4a6ba84f468e3fbaddff8559e6c9a4e8c4b0d18da91bfd33873405",
+          "p28_fit.py": "f661f81a50b5897b46c0340f2ee6420ecf77bbe43a79b8c5ff9d54f4d3fccb5a",
+          "p28_generate.py": "504d8ff12b9a0c82e87f889f6412f128c2aae7104d02829559e3895be0b4822f",
+          "p29_bank.py": "d8dcd240c25863abce8a5ab3ac586ddaec06bcc68feb6360118a6fc0561f66f9",
+          "p29_fit.py": "4cb7159e2399d8beb6732b854992316dbb6cecfae46d4ddfcd2f6df479698bf8",
+          "p29_generate.py": "aaf8508753b4e21afab2d2080884c6d7dfe62c2a00e1e89febc42e14b92f1c2c",
+          "p29_path.cpp": "b596b1920469d4ee4745119e726dbc22fd7c9307d12fee0102214a46cbd25d4e",
+          "p29_path.py": "404cbd7ad8ba1a45daab4f57bdab506f1d86e92c2d5e65741e755eb5016da197"
+        },
+        "inputs": "a63c35e7795c69f3a95b0fdff683e45304314328d3730200c48fab07c47e99c3",
+        "mode": "vote_value",
+        "order": "a3151f9eb02552fe1434c4fc1c10aab3b265bb9f209c901953ee476a21f80cf3",
+        "seed": 5102,
+        "steps": 1024,
+        "train": 19122001
+      },
+      "curve": [
+        [
+          128,
+          2.5688346913084388,
+          0.14857463164662477,
+          0.863691046833992,
+          0.0
+        ],
+        [
+          256,
+          2.483776825014502,
+          0.38281000035931356,
+          0.9775926186703146,
+          0.0
+        ],
+        [
+          384,
+          2.544607202988118,
+          0.4779026573232841,
+          0.9819992491975427,
+          0.0
+        ],
+        [
+          512,
+          2.435049418825656,
+          0.42644182936055586,
+          0.9770539300516248,
+          0.0
+        ],
+        [
+          640,
+          2.5350471064448357,
+          0.5000399708515033,
+          0.9794033588841558,
+          0.0
+        ],
+        [
+          768,
+          2.428219636902213,
+          0.4440134384203702,
+          0.9686164767481387,
+          0.0
+        ],
+        [
+          896,
+          2.4231566935777664,
+          0.4847332203062251,
+          0.941046126652509,
+          0.0
+        ],
+        [
+          1024,
+          2.521334083750844,
+          0.47111133724683896,
+          0.9292381689883769,
+          0.0
+        ]
+      ],
+      "parameters": 37949,
+      "sha": "d141e2e8a2562e1189ede00b946bd87cfd371f17b000a568f9dd54eaa78c7e59",
+      "state": "3d8e7aa6c2718383416781854efd59c9ccecfe187c4fe55b0499092ecc2ba6a1"
+    },
+    {
+      "cfg": {
+        "code": {
+          "p11_step.cpp": "d70b5a4c7c1bc8ca4537f7f61a1ed4b08627b10355207b4dcaff4c4ee1d70937",
+          "p25_prepare.py": "706dd2e40ea6f43f9403400a41db8921fe4cdc5336bf520477a7f19c5e478c40",
+          "p26_core.py": "f3571eec4cb268ebc3dd18123883e7a182e018f6256a8911133fb60aa9019b2b",
+          "p26_joint.cpp": "9b2a7a727638c3d31e8bb6c1af6f242a86dff96787f4597f621a011f5c3d7ab4",
+          "p27_features.py": "5151c3fe938cabf3e48aa862058007b7e703bd6f50e8fcffa648942d994a775b",
+          "p27_model.py": "83b8d9b95c35b0e05aa50e12b155c94c9f0946e8400c2eb30300e1388005523e",
+          "p27_probe.cpp": "67563ac13d0c8f1719eefb9bf50cbb750b566b8934834eb74242a0dd57b7dc66",
+          "p27_train.py": "bce40cf73861a5bd1a2f2dc9c2675a8816d7703773293ea744f298c6aa3555c6",
+          "p28_bank.cpp": "a372d0193ed268d0e43e9892acec3d87c0910c9d7bc83096595e9c91c4d963b6",
+          "p28_bank.py": "fe4029dbce4a6ba84f468e3fbaddff8559e6c9a4e8c4b0d18da91bfd33873405",
+          "p28_fit.py": "f661f81a50b5897b46c0340f2ee6420ecf77bbe43a79b8c5ff9d54f4d3fccb5a",
+          "p28_generate.py": "504d8ff12b9a0c82e87f889f6412f128c2aae7104d02829559e3895be0b4822f",
+          "p29_bank.py": "d8dcd240c25863abce8a5ab3ac586ddaec06bcc68feb6360118a6fc0561f66f9",
+          "p29_fit.py": "4cb7159e2399d8beb6732b854992316dbb6cecfae46d4ddfcd2f6df479698bf8",
+          "p29_generate.py": "aaf8508753b4e21afab2d2080884c6d7dfe62c2a00e1e89febc42e14b92f1c2c",
+          "p29_path.cpp": "b596b1920469d4ee4745119e726dbc22fd7c9307d12fee0102214a46cbd25d4e",
+          "p29_path.py": "404cbd7ad8ba1a45daab4f57bdab506f1d86e92c2d5e65741e755eb5016da197"
+        },
+        "inputs": "a63c35e7795c69f3a95b0fdff683e45304314328d3730200c48fab07c47e99c3",
+        "mode": "joint",
+        "order": "a3151f9eb02552fe1434c4fc1c10aab3b265bb9f209c901953ee476a21f80cf3",
+        "seed": 5102,
+        "steps": 1024,
+        "train": 19122001
+      },
+      "curve": [
+        [
+          128,
+          2.3160933116450906,
+          0.23811564850620925,
+          0.8433297909796238,
+          0.063720703125
+        ],
+        [
+          256,
+          2.2356796259991825,
+          0.5070330679300241,
+          0.8612585938535631,
+          0.044921875
+        ],
+        [
+          384,
+          2.2954662893898785,
+          0.5630993531085551,
+          0.8925719694234431,
+          0.0572509765625
+        ],
+        [
+          512,
+          2.184200796764344,
+          0.48202829097863287,
+          0.9453596007078886,
+          0.051025390625
+        ],
+        [
+          640,
+          2.2744050407782197,
+          0.590472889249213,
+          0.9479665872640908,
+          0.056396484375
+        ],
+        [
+          768,
+          2.193503121379763,
+          0.49170316965319216,
+          0.9433859456330538,
+          0.052001953125
+        ],
+        [
+          896,
+          2.1811005785129964,
+          0.5079401998664252,
+          0.9732768544927239,
+          0.0516357421875
+        ],
+        [
+          1024,
+          2.2710400165524334,
+          0.5236818707198836,
+          0.9826399791054428,
+          0.055419921875
+        ]
+      ],
+      "parameters": 37949,
+      "sha": "08c517ef1a522deee7b07c5e9ba7cb452bc0fd09f3009aa4486372d5bafb45fc",
+      "state": "2ea5962da2b0a707033c9805774fbb01b7d6acc2d06f6083c70dab5e75d8c8e6"
+    },
+    {
+      "cfg": {
+        "code": {
+          "p11_step.cpp": "d70b5a4c7c1bc8ca4537f7f61a1ed4b08627b10355207b4dcaff4c4ee1d70937",
+          "p25_prepare.py": "706dd2e40ea6f43f9403400a41db8921fe4cdc5336bf520477a7f19c5e478c40",
+          "p26_core.py": "f3571eec4cb268ebc3dd18123883e7a182e018f6256a8911133fb60aa9019b2b",
+          "p26_joint.cpp": "9b2a7a727638c3d31e8bb6c1af6f242a86dff96787f4597f621a011f5c3d7ab4",
+          "p27_features.py": "5151c3fe938cabf3e48aa862058007b7e703bd6f50e8fcffa648942d994a775b",
+          "p27_model.py": "83b8d9b95c35b0e05aa50e12b155c94c9f0946e8400c2eb30300e1388005523e",
+          "p27_probe.cpp": "67563ac13d0c8f1719eefb9bf50cbb750b566b8934834eb74242a0dd57b7dc66",
+          "p27_train.py": "bce40cf73861a5bd1a2f2dc9c2675a8816d7703773293ea744f298c6aa3555c6",
+          "p28_bank.cpp": "a372d0193ed268d0e43e9892acec3d87c0910c9d7bc83096595e9c91c4d963b6",
+          "p28_bank.py": "fe4029dbce4a6ba84f468e3fbaddff8559e6c9a4e8c4b0d18da91bfd33873405",
+          "p28_fit.py": "f661f81a50b5897b46c0340f2ee6420ecf77bbe43a79b8c5ff9d54f4d3fccb5a",
+          "p28_generate.py": "504d8ff12b9a0c82e87f889f6412f128c2aae7104d02829559e3895be0b4822f",
+          "p29_bank.py": "d8dcd240c25863abce8a5ab3ac586ddaec06bcc68feb6360118a6fc0561f66f9",
+          "p29_fit.py": "4cb7159e2399d8beb6732b854992316dbb6cecfae46d4ddfcd2f6df479698bf8",
+          "p29_generate.py": "aaf8508753b4e21afab2d2080884c6d7dfe62c2a00e1e89febc42e14b92f1c2c",
+          "p29_path.cpp": "b596b1920469d4ee4745119e726dbc22fd7c9307d12fee0102214a46cbd25d4e",
+          "p29_path.py": "404cbd7ad8ba1a45daab4f57bdab506f1d86e92c2d5e65741e755eb5016da197"
+        },
+        "inputs": "a63c35e7795c69f3a95b0fdff683e45304314328d3730200c48fab07c47e99c3",
+        "mode": "raw_grad",
+        "order": "a3151f9eb02552fe1434c4fc1c10aab3b265bb9f209c901953ee476a21f80cf3",
+        "seed": 5102,
+        "steps": 1024,
+        "train": 19122001
+      },
+      "curve": [
+        [
+          128,
+          2.564926626160741,
+          0.26501354865467874,
+          0.8345373454503715,
+          0.0611572265625
+        ],
+        [
+          256,
+          2.475257331971079,
+          0.5264516602619551,
+          0.8539959858171642,
+          0.045654296875
+        ],
+        [
+          384,
+          2.5397535702213645,
+          0.5460635937342886,
+          0.8874636138789356,
+          0.05615234375
+        ],
+        [
+          512,
+          2.4230518308468163,
+          0.4910433591576293,
+          0.9349417495541275,
+          0.05078125
+        ],
+        [
+          640,
+          2.5219937176443636,
+          0.6328449967550114,
+          0.9571084743365645,
+          0.0562744140625
+        ],
+        [
+          768,
+          2.4265502896159887,
+          0.5249573727487586,
+          0.9533991613425314,
+          0.0513916015625
+        ],
+        [
+          896,
+          2.4161894568242133,
+          0.5933789752307348,
+          0.9752428713254631,
+          0.05108642578125
+        ],
+        [
+          1024,
+          2.5128810084424913,
+          0.572690557455644,
+          0.9781075958162546,
+          0.0557861328125
+        ]
+      ],
+      "parameters": 37949,
+      "sha": "4b610c536f12a404f1054261a4e0ff5a426a27549f8881289a940a5078d6624f",
+      "state": "0f256763a19eff241d12fe0dad7fe77a939c39a4a4e7fedf33d242aeaef1fc8e"
+    },
+    {
+      "cfg": {
+        "code": {
+          "p11_step.cpp": "d70b5a4c7c1bc8ca4537f7f61a1ed4b08627b10355207b4dcaff4c4ee1d70937",
+          "p25_prepare.py": "706dd2e40ea6f43f9403400a41db8921fe4cdc5336bf520477a7f19c5e478c40",
+          "p26_core.py": "f3571eec4cb268ebc3dd18123883e7a182e018f6256a8911133fb60aa9019b2b",
+          "p26_joint.cpp": "9b2a7a727638c3d31e8bb6c1af6f242a86dff96787f4597f621a011f5c3d7ab4",
+          "p27_features.py": "5151c3fe938cabf3e48aa862058007b7e703bd6f50e8fcffa648942d994a775b",
+          "p27_model.py": "83b8d9b95c35b0e05aa50e12b155c94c9f0946e8400c2eb30300e1388005523e",
+          "p27_probe.cpp": "67563ac13d0c8f1719eefb9bf50cbb750b566b8934834eb74242a0dd57b7dc66",
+          "p27_train.py": "bce40cf73861a5bd1a2f2dc9c2675a8816d7703773293ea744f298c6aa3555c6",
+          "p28_bank.cpp": "a372d0193ed268d0e43e9892acec3d87c0910c9d7bc83096595e9c91c4d963b6",
+          "p28_bank.py": "fe4029dbce4a6ba84f468e3fbaddff8559e6c9a4e8c4b0d18da91bfd33873405",
+          "p28_fit.py": "f661f81a50b5897b46c0340f2ee6420ecf77bbe43a79b8c5ff9d54f4d3fccb5a",
+          "p28_generate.py": "504d8ff12b9a0c82e87f889f6412f128c2aae7104d02829559e3895be0b4822f",
+          "p29_bank.py": "d8dcd240c25863abce8a5ab3ac586ddaec06bcc68feb6360118a6fc0561f66f9",
+          "p29_fit.py": "4cb7159e2399d8beb6732b854992316dbb6cecfae46d4ddfcd2f6df479698bf8",
+          "p29_generate.py": "aaf8508753b4e21afab2d2080884c6d7dfe62c2a00e1e89febc42e14b92f1c2c",
+          "p29_path.cpp": "b596b1920469d4ee4745119e726dbc22fd7c9307d12fee0102214a46cbd25d4e",
+          "p29_path.py": "404cbd7ad8ba1a45daab4f57bdab506f1d86e92c2d5e65741e755eb5016da197"
+        },
+        "inputs": "a63c35e7795c69f3a95b0fdff683e45304314328d3730200c48fab07c47e99c3",
+        "mode": "no_risk",
+        "order": "a3151f9eb02552fe1434c4fc1c10aab3b265bb9f209c901953ee476a21f80cf3",
+        "seed": 5102,
+        "steps": 1024,
+        "train": 19122001
+      },
+      "curve": [
+        [
+          128,
+          2.4728598850779235,
+          0.2319542563345749,
+          0.8231870564632118,
+          0.0615234375
+        ],
+        [
+          256,
+          2.383329671341926,
+          0.5371071220724843,
+          0.8511141152121127,
+          0.04571533203125
+        ],
+        [
+          384,
+          2.4482248639687896,
+          0.5630904927384108,
+          0.8872654354199767,
+          0.05609130859375
+        ],
+        [
+          512,
+          2.3326773424632847,
+          0.5007447506068274,
+          0.9264551838859916,
+          0.0494384765625
+        ],
+        [
+          640,
+          2.4306817245669663,
+          0.6037673829123378,
+          0.9299988420680165,
+          0.05682373046875
+        ],
+        [
+          768,
+          2.339570616837591,
+          0.5009689168073237,
+          0.9309473400935531,
+          0.0521240234375
+        ],
+        [
+          896,
+          2.3277943218126893,
+          0.53574006393319,
+          0.9580312250182033,
+          0.0523681640625
+        ],
+        [
+          1024,
+          2.42458502529189,
+          0.5537717508268543,
+          0.968435465823859,
+          0.0557861328125
+        ]
+      ],
+      "parameters": 37949,
+      "sha": "bacf7e9d959735f4c6b2e324e0be375c11e5bd06adca17dc12f671e85aca840a",
+      "state": "78ebe73dd81be7d8225ccc961f9cd61c69ff93bb9c05a3ef84bd7e184bccfccc"
+    },
+    {
+      "cfg": {
+        "code": {
+          "p11_step.cpp": "d70b5a4c7c1bc8ca4537f7f61a1ed4b08627b10355207b4dcaff4c4ee1d70937",
+          "p25_prepare.py": "706dd2e40ea6f43f9403400a41db8921fe4cdc5336bf520477a7f19c5e478c40",
+          "p26_core.py": "f3571eec4cb268ebc3dd18123883e7a182e018f6256a8911133fb60aa9019b2b",
+          "p26_joint.cpp": "9b2a7a727638c3d31e8bb6c1af6f242a86dff96787f4597f621a011f5c3d7ab4",
+          "p27_features.py": "5151c3fe938cabf3e48aa862058007b7e703bd6f50e8fcffa648942d994a775b",
+          "p27_model.py": "83b8d9b95c35b0e05aa50e12b155c94c9f0946e8400c2eb30300e1388005523e",
+          "p27_probe.cpp": "67563ac13d0c8f1719eefb9bf50cbb750b566b8934834eb74242a0dd57b7dc66",
+          "p27_train.py": "bce40cf73861a5bd1a2f2dc9c2675a8816d7703773293ea744f298c6aa3555c6",
+          "p28_bank.cpp": "a372d0193ed268d0e43e9892acec3d87c0910c9d7bc83096595e9c91c4d963b6",
+          "p28_bank.py": "fe4029dbce4a6ba84f468e3fbaddff8559e6c9a4e8c4b0d18da91bfd33873405",
+          "p28_fit.py": "f661f81a50b5897b46c0340f2ee6420ecf77bbe43a79b8c5ff9d54f4d3fccb5a",
+          "p28_generate.py": "504d8ff12b9a0c82e87f889f6412f128c2aae7104d02829559e3895be0b4822f",
+          "p29_bank.py": "d8dcd240c25863abce8a5ab3ac586ddaec06bcc68feb6360118a6fc0561f66f9",
+          "p29_fit.py": "4cb7159e2399d8beb6732b854992316dbb6cecfae46d4ddfcd2f6df479698bf8",
+          "p29_generate.py": "aaf8508753b4e21afab2d2080884c6d7dfe62c2a00e1e89febc42e14b92f1c2c",
+          "p29_path.cpp": "b596b1920469d4ee4745119e726dbc22fd7c9307d12fee0102214a46cbd25d4e",
+          "p29_path.py": "404cbd7ad8ba1a45daab4f57bdab506f1d86e92c2d5e65741e755eb5016da197"
+        },
+        "inputs": "a63c35e7795c69f3a95b0fdff683e45304314328d3730200c48fab07c47e99c3",
+        "mode": "vote",
+        "order": "a3151f9eb02552fe1434c4fc1c10aab3b265bb9f209c901953ee476a21f80cf3",
+        "seed": 5102,
+        "steps": 1024,
+        "train": 19122001
+      },
+      "curve": [
+        [
+          128,
+          2.31880320655182,
+          0.15134598957229173,
+          0.8897285046987236,
+          0.0
+        ],
+        [
+          256,
+          2.243427934125066,
+          0.37377373885829,
+          0.9912088513374329,
+          0.0
+        ],
+        [
+          384,
+          2.3018121481873095,
+          0.46159742449526675,
+          0.9895150153897703,
+          0.0
+        ],
+        [
+          512,
+          2.1962214400991797,
+          0.4066845632623881,
+          0.9900144240818918,
+          0.0
+        ],
+        [
+          640,
+          2.288013778626919,
+          0.46203672065166757,
+          0.9719731444492936,
+          0.0
+        ],
+        [
+          768,
+          2.1982525517232716,
+          0.43336491263471544,
+          0.9589950642548501,
+          0.0
+        ],
+        [
+          896,
+          2.193797843530774,
+          0.4485561535693705,
+          0.9658220265991986,
+          0.0
+        ],
+        [
+          1024,
+          2.2832444910891354,
+          0.4019864247238729,
+          0.9472837205976248,
+          0.0
+        ]
+      ],
+      "parameters": 37949,
+      "sha": "ff5bb938de4e8762ba57ff6875d63b569715b4884431b98ab67a96f19ef07352",
+      "state": "2fdbdfd519515bd36c23bb514d29ae6ef78f7766c54254c320abbbb52ec12fd0"
+    },
+    {
+      "cfg": {
+        "code": {
+          "p11_step.cpp": "d70b5a4c7c1bc8ca4537f7f61a1ed4b08627b10355207b4dcaff4c4ee1d70937",
+          "p25_prepare.py": "706dd2e40ea6f43f9403400a41db8921fe4cdc5336bf520477a7f19c5e478c40",
+          "p26_core.py": "f3571eec4cb268ebc3dd18123883e7a182e018f6256a8911133fb60aa9019b2b",
+          "p26_joint.cpp": "9b2a7a727638c3d31e8bb6c1af6f242a86dff96787f4597f621a011f5c3d7ab4",
+          "p27_features.py": "5151c3fe938cabf3e48aa862058007b7e703bd6f50e8fcffa648942d994a775b",
+          "p27_model.py": "83b8d9b95c35b0e05aa50e12b155c94c9f0946e8400c2eb30300e1388005523e",
+          "p27_probe.cpp": "67563ac13d0c8f1719eefb9bf50cbb750b566b8934834eb74242a0dd57b7dc66",
+          "p27_train.py": "bce40cf73861a5bd1a2f2dc9c2675a8816d7703773293ea744f298c6aa3555c6",
+          "p28_bank.cpp": "a372d0193ed268d0e43e9892acec3d87c0910c9d7bc83096595e9c91c4d963b6",
+          "p28_bank.py": "fe4029dbce4a6ba84f468e3fbaddff8559e6c9a4e8c4b0d18da91bfd33873405",
+          "p28_fit.py": "f661f81a50b5897b46c0340f2ee6420ecf77bbe43a79b8c5ff9d54f4d3fccb5a",
+          "p28_generate.py": "504d8ff12b9a0c82e87f889f6412f128c2aae7104d02829559e3895be0b4822f",
+          "p29_bank.py": "d8dcd240c25863abce8a5ab3ac586ddaec06bcc68feb6360118a6fc0561f66f9",
+          "p29_fit.py": "4cb7159e2399d8beb6732b854992316dbb6cecfae46d4ddfcd2f6df479698bf8",
+          "p29_generate.py": "aaf8508753b4e21afab2d2080884c6d7dfe62c2a00e1e89febc42e14b92f1c2c",
+          "p29_path.cpp": "b596b1920469d4ee4745119e726dbc22fd7c9307d12fee0102214a46cbd25d4e",
+          "p29_path.py": "404cbd7ad8ba1a45daab4f57bdab506f1d86e92c2d5e65741e755eb5016da197"
+        },
+        "inputs": "a63c35e7795c69f3a95b0fdff683e45304314328d3730200c48fab07c47e99c3",
+        "mode": "fit_vote",
+        "order": "a3151f9eb02552fe1434c4fc1c10aab3b265bb9f209c901953ee476a21f80cf3",
+        "seed": 5102,
+        "steps": 1024,
+        "train": 19122001
+      },
+      "curve": [
+        [
+          128,
+          2.32097190245986,
+          0.1467155059945071,
+          0.8909881017170846,
+          0.0
+        ],
+        [
+          256,
+          2.241394287440926,
+          0.3783852541237138,
+          0.989862410351634,
+          0.0
+        ],
+        [
+          384,
+          2.3026095959357917,
+          0.4655874644522555,
+          0.9873558767139912,
+          0.0
+        ],
+        [
+          512,
+          2.1970884897746146,
+          0.4133663889952004,
+          0.9882637467235327,
+          0.0
+        ],
+        [
+          640,
+          2.2892147665843368,
+          0.47377487493213266,
+          0.9541612225584686,
+          0.0
+        ],
+        [
+          768,
+          2.1998302596621215,
+          0.4505243059829809,
+          0.970904819201678,
+          0.0
+        ],
+        [
+          896,
+          2.194364634808153,
+          0.47360366000793874,
+          0.97114118328318,
+          0.0
+        ],
+        [
+          1024,
+          2.282801001565531,
+          0.41899038379779086,
+          0.9278342011384666,
+          0.0
+        ]
+      ],
+      "parameters": 37949,
+      "sha": "d278476c4e4bc0f0a4e268f594a50456ca6ce600cd1509d2cf92edcebb91e6a1",
+      "state": "883b97be2d63ff3db25720e5b0ff6a28f0a8677766b6b54fe54c70fc74d62095"
+    },
+    {
+      "cfg": {
+        "code": {
+          "p11_step.cpp": "d70b5a4c7c1bc8ca4537f7f61a1ed4b08627b10355207b4dcaff4c4ee1d70937",
+          "p25_prepare.py": "706dd2e40ea6f43f9403400a41db8921fe4cdc5336bf520477a7f19c5e478c40",
+          "p26_core.py": "f3571eec4cb268ebc3dd18123883e7a182e018f6256a8911133fb60aa9019b2b",
+          "p26_joint.cpp": "9b2a7a727638c3d31e8bb6c1af6f242a86dff96787f4597f621a011f5c3d7ab4",
+          "p27_features.py": "5151c3fe938cabf3e48aa862058007b7e703bd6f50e8fcffa648942d994a775b",
+          "p27_model.py": "83b8d9b95c35b0e05aa50e12b155c94c9f0946e8400c2eb30300e1388005523e",
+          "p27_probe.cpp": "67563ac13d0c8f1719eefb9bf50cbb750b566b8934834eb74242a0dd57b7dc66",
+          "p27_train.py": "bce40cf73861a5bd1a2f2dc9c2675a8816d7703773293ea744f298c6aa3555c6",
+          "p28_bank.cpp": "a372d0193ed268d0e43e9892acec3d87c0910c9d7bc83096595e9c91c4d963b6",
+          "p28_bank.py": "fe4029dbce4a6ba84f468e3fbaddff8559e6c9a4e8c4b0d18da91bfd33873405",
+          "p28_fit.py": "f661f81a50b5897b46c0340f2ee6420ecf77bbe43a79b8c5ff9d54f4d3fccb5a",
+          "p28_generate.py": "504d8ff12b9a0c82e87f889f6412f128c2aae7104d02829559e3895be0b4822f",
+          "p29_bank.py": "d8dcd240c25863abce8a5ab3ac586ddaec06bcc68feb6360118a6fc0561f66f9",
+          "p29_fit.py": "4cb7159e2399d8beb6732b854992316dbb6cecfae46d4ddfcd2f6df479698bf8",
+          "p29_generate.py": "aaf8508753b4e21afab2d2080884c6d7dfe62c2a00e1e89febc42e14b92f1c2c",
+          "p29_path.cpp": "b596b1920469d4ee4745119e726dbc22fd7c9307d12fee0102214a46cbd25d4e",
+          "p29_path.py": "404cbd7ad8ba1a45daab4f57bdab506f1d86e92c2d5e65741e755eb5016da197"
+        },
+        "inputs": "a63c35e7795c69f3a95b0fdff683e45304314328d3730200c48fab07c47e99c3",
+        "mode": "control",
+        "order": "9076e7af10eb0a4769448f083e107f72550ac139db876330bc118aa498cefdf3",
+        "seed": 5103,
+        "steps": 1024,
+        "train": 19122001
+      },
+      "curve": [
+        [
+          128,
+          2.5889252959750593,
+          0.3435003778868122,
+          0.8866816428489983,
+          0.058349609375
+        ],
+        [
+          256,
+          2.4250425095669925,
+          0.5900236149609555,
+          0.9868495296686888,
+          0.05133056640625
+        ],
+        [
+          384,
+          2.475194877013564,
+          0.6033795942203142,
+          0.990401744376868,
+          0.0511474609375
+        ],
+        [
+          512,
+          2.4843438751995564,
+          0.596854109200649,
+          0.987848243676126,
+          0.0560302734375
+        ],
+        [
+          640,
+          2.543747689574957,
+          0.622914727369789,
+          0.9977739159949124,
+          0.05755615234375
+        ],
+        [
+          768,
+          2.3968298584222794,
+          0.5354881877428852,
+          0.9904929734766483,
+          0.04931640625
+        ],
+        [
+          896,
+          2.321043610572815,
+          0.5576840038993396,
+          0.9958904832601547,
+          0.053466796875
+        ],
+        [
+          1024,
+          2.614511175546795,
+          0.6284823434543796,
+          0.9971062391996384,
+          0.05560302734375
+        ]
+      ],
+      "parameters": 37949,
+      "sha": "92039be46e3fcef27f5f92a78bee1e668400624b0e35ea878415300a89544250",
+      "state": "6dbead0036cc388cf05fd00f1ae96933c018919bc43bb223143c28bffbb07f83"
+    },
+    {
+      "cfg": {
+        "code": {
+          "p11_step.cpp": "d70b5a4c7c1bc8ca4537f7f61a1ed4b08627b10355207b4dcaff4c4ee1d70937",
+          "p25_prepare.py": "706dd2e40ea6f43f9403400a41db8921fe4cdc5336bf520477a7f19c5e478c40",
+          "p26_core.py": "f3571eec4cb268ebc3dd18123883e7a182e018f6256a8911133fb60aa9019b2b",
+          "p26_joint.cpp": "9b2a7a727638c3d31e8bb6c1af6f242a86dff96787f4597f621a011f5c3d7ab4",
+          "p27_features.py": "5151c3fe938cabf3e48aa862058007b7e703bd6f50e8fcffa648942d994a775b",
+          "p27_model.py": "83b8d9b95c35b0e05aa50e12b155c94c9f0946e8400c2eb30300e1388005523e",
+          "p27_probe.cpp": "67563ac13d0c8f1719eefb9bf50cbb750b566b8934834eb74242a0dd57b7dc66",
+          "p27_train.py": "bce40cf73861a5bd1a2f2dc9c2675a8816d7703773293ea744f298c6aa3555c6",
+          "p28_bank.cpp": "a372d0193ed268d0e43e9892acec3d87c0910c9d7bc83096595e9c91c4d963b6",
+          "p28_bank.py": "fe4029dbce4a6ba84f468e3fbaddff8559e6c9a4e8c4b0d18da91bfd33873405",
+          "p28_fit.py": "f661f81a50b5897b46c0340f2ee6420ecf77bbe43a79b8c5ff9d54f4d3fccb5a",
+          "p28_generate.py": "504d8ff12b9a0c82e87f889f6412f128c2aae7104d02829559e3895be0b4822f",
+          "p29_bank.py": "d8dcd240c25863abce8a5ab3ac586ddaec06bcc68feb6360118a6fc0561f66f9",
+          "p29_fit.py": "4cb7159e2399d8beb6732b854992316dbb6cecfae46d4ddfcd2f6df479698bf8",
+          "p29_generate.py": "aaf8508753b4e21afab2d2080884c6d7dfe62c2a00e1e89febc42e14b92f1c2c",
+          "p29_path.cpp": "b596b1920469d4ee4745119e726dbc22fd7c9307d12fee0102214a46cbd25d4e",
+          "p29_path.py": "404cbd7ad8ba1a45daab4f57bdab506f1d86e92c2d5e65741e755eb5016da197"
+        },
+        "inputs": "a63c35e7795c69f3a95b0fdff683e45304314328d3730200c48fab07c47e99c3",
+        "mode": "vote_value",
+        "order": "9076e7af10eb0a4769448f083e107f72550ac139db876330bc118aa498cefdf3",
+        "seed": 5103,
+        "steps": 1024,
+        "train": 19122001
+      },
+      "curve": [
+        [
+          128,
+          2.5982030048035085,
+          0.22715310931380372,
+          0.8788360203616321,
+          0.0
+        ],
+        [
+          256,
+          2.435952184256166,
+          0.4923174300347455,
+          0.9880556296557188,
+          0.0
+        ],
+        [
+          384,
+          2.4838637355715036,
+          0.48925964639056474,
+          0.9720544051378965,
+          0.0
+        ],
+        [
+          512,
+          2.4976008934900165,
+          0.5091253098507877,
+          0.9425056762993336,
+          0.0
+        ],
+        [
+          640,
+          2.5594070982187986,
+          0.5864694462507032,
+          0.9872811534442008,
+          0.0
+        ],
+        [
+          768,
+          2.4063003584742546,
+          0.42773394379764795,
+          0.9469949374906719,
+          0.0
+        ],
+        [
+          896,
+          2.3316310443915427,
+          0.4927363909664564,
+          0.9679739540442824,
+          0.0
+        ],
+        [
+          1024,
+          2.6231951131485403,
+          0.5784222193760797,
+          0.9505749414674938,
+          0.0
+        ]
+      ],
+      "parameters": 37949,
+      "sha": "e2a538b207779dedc23eaa2313acfec02190586af1efc60886c96f46fcb52f04",
+      "state": "90fa36fada5a50d08eaf2e5e20a02f3b3ff354e0e3e39d401d8306b2d6f92341"
+    },
+    {
+      "cfg": {
+        "code": {
+          "p11_step.cpp": "d70b5a4c7c1bc8ca4537f7f61a1ed4b08627b10355207b4dcaff4c4ee1d70937",
+          "p25_prepare.py": "706dd2e40ea6f43f9403400a41db8921fe4cdc5336bf520477a7f19c5e478c40",
+          "p26_core.py": "f3571eec4cb268ebc3dd18123883e7a182e018f6256a8911133fb60aa9019b2b",
+          "p26_joint.cpp": "9b2a7a727638c3d31e8bb6c1af6f242a86dff96787f4597f621a011f5c3d7ab4",
+          "p27_features.py": "5151c3fe938cabf3e48aa862058007b7e703bd6f50e8fcffa648942d994a775b",
+          "p27_model.py": "83b8d9b95c35b0e05aa50e12b155c94c9f0946e8400c2eb30300e1388005523e",
+          "p27_probe.cpp": "67563ac13d0c8f1719eefb9bf50cbb750b566b8934834eb74242a0dd57b7dc66",
+          "p27_train.py": "bce40cf73861a5bd1a2f2dc9c2675a8816d7703773293ea744f298c6aa3555c6",
+          "p28_bank.cpp": "a372d0193ed268d0e43e9892acec3d87c0910c9d7bc83096595e9c91c4d963b6",
+          "p28_bank.py": "fe4029dbce4a6ba84f468e3fbaddff8559e6c9a4e8c4b0d18da91bfd33873405",
+          "p28_fit.py": "f661f81a50b5897b46c0340f2ee6420ecf77bbe43a79b8c5ff9d54f4d3fccb5a",
+          "p28_generate.py": "504d8ff12b9a0c82e87f889f6412f128c2aae7104d02829559e3895be0b4822f",
+          "p29_bank.py": "d8dcd240c25863abce8a5ab3ac586ddaec06bcc68feb6360118a6fc0561f66f9",
+          "p29_fit.py": "4cb7159e2399d8beb6732b854992316dbb6cecfae46d4ddfcd2f6df479698bf8",
+          "p29_generate.py": "aaf8508753b4e21afab2d2080884c6d7dfe62c2a00e1e89febc42e14b92f1c2c",
+          "p29_path.cpp": "b596b1920469d4ee4745119e726dbc22fd7c9307d12fee0102214a46cbd25d4e",
+          "p29_path.py": "404cbd7ad8ba1a45daab4f57bdab506f1d86e92c2d5e65741e755eb5016da197"
+        },
+        "inputs": "a63c35e7795c69f3a95b0fdff683e45304314328d3730200c48fab07c47e99c3",
+        "mode": "joint",
+        "order": "9076e7af10eb0a4769448f083e107f72550ac139db876330bc118aa498cefdf3",
+        "seed": 5103,
+        "steps": 1024,
+        "train": 19122001
+      },
+      "curve": [
+        [
+          128,
+          2.340349913109094,
+          0.31210893768729875,
+          0.9055002788081765,
+          0.05609130859375
+        ],
+        [
+          256,
+          2.1887284624390304,
+          0.5465490431524813,
+          0.9904462937265635,
+          0.0513916015625
+        ],
+        [
+          384,
+          2.234275166876614,
+          0.5591220835922286,
+          0.9931036755442619,
+          0.05230712890625
+        ],
+        [
+          512,
+          2.2434402205981314,
+          0.5500795282423496,
+          0.9710433520376682,
+          0.056884765625
+        ],
+        [
+          640,
+          2.2959852926433086,
+          0.5662031699321233,
+          0.9947776151821017,
+          0.05657958984375
+        ],
+        [
+          768,
+          2.1653167442418635,
+          0.48373469966463745,
+          0.9901621295139194,
+          0.0487060546875
+        ],
+        [
+          896,
+          2.0960541372187436,
+          0.5259505257708952,
+          0.9935011053457856,
+          0.05340576171875
+        ],
+        [
+          1024,
+          2.352066741324961,
+          0.6630611790460534,
+          0.9959638533182442,
+          0.05487060546875
+        ]
+      ],
+      "parameters": 37949,
+      "sha": "972c74b732d61ec7d10693cd2e7b317509cab7c472536129f64a154ab163686e",
+      "state": "2362647c22420c3d4c17904b5c31356ccf7be21ab6731f7561d570725378bc0c"
+    },
+    {
+      "cfg": {
+        "code": {
+          "p11_step.cpp": "d70b5a4c7c1bc8ca4537f7f61a1ed4b08627b10355207b4dcaff4c4ee1d70937",
+          "p25_prepare.py": "706dd2e40ea6f43f9403400a41db8921fe4cdc5336bf520477a7f19c5e478c40",
+          "p26_core.py": "f3571eec4cb268ebc3dd18123883e7a182e018f6256a8911133fb60aa9019b2b",
+          "p26_joint.cpp": "9b2a7a727638c3d31e8bb6c1af6f242a86dff96787f4597f621a011f5c3d7ab4",
+          "p27_features.py": "5151c3fe938cabf3e48aa862058007b7e703bd6f50e8fcffa648942d994a775b",
+          "p27_model.py": "83b8d9b95c35b0e05aa50e12b155c94c9f0946e8400c2eb30300e1388005523e",
+          "p27_probe.cpp": "67563ac13d0c8f1719eefb9bf50cbb750b566b8934834eb74242a0dd57b7dc66",
+          "p27_train.py": "bce40cf73861a5bd1a2f2dc9c2675a8816d7703773293ea744f298c6aa3555c6",
+          "p28_bank.cpp": "a372d0193ed268d0e43e9892acec3d87c0910c9d7bc83096595e9c91c4d963b6",
+          "p28_bank.py": "fe4029dbce4a6ba84f468e3fbaddff8559e6c9a4e8c4b0d18da91bfd33873405",
+          "p28_fit.py": "f661f81a50b5897b46c0340f2ee6420ecf77bbe43a79b8c5ff9d54f4d3fccb5a",
+          "p28_generate.py": "504d8ff12b9a0c82e87f889f6412f128c2aae7104d02829559e3895be0b4822f",
+          "p29_bank.py": "d8dcd240c25863abce8a5ab3ac586ddaec06bcc68feb6360118a6fc0561f66f9",
+          "p29_fit.py": "4cb7159e2399d8beb6732b854992316dbb6cecfae46d4ddfcd2f6df479698bf8",
+          "p29_generate.py": "aaf8508753b4e21afab2d2080884c6d7dfe62c2a00e1e89febc42e14b92f1c2c",
+          "p29_path.cpp": "b596b1920469d4ee4745119e726dbc22fd7c9307d12fee0102214a46cbd25d4e",
+          "p29_path.py": "404cbd7ad8ba1a45daab4f57bdab506f1d86e92c2d5e65741e755eb5016da197"
+        },
+        "inputs": "a63c35e7795c69f3a95b0fdff683e45304314328d3730200c48fab07c47e99c3",
+        "mode": "raw_grad",
+        "order": "9076e7af10eb0a4769448f083e107f72550ac139db876330bc118aa498cefdf3",
+        "seed": 5103,
+        "steps": 1024,
+        "train": 19122001
+      },
+      "curve": [
+        [
+          128,
+          2.5922279627993703,
+          0.3605146592017263,
+          0.8777564838528633,
+          0.05718994140625
+        ],
+        [
+          256,
+          2.4302717885002494,
+          0.5523470718762837,
+          0.9813343682326376,
+          0.05096435546875
+        ],
+        [
+          384,
+          2.4757830440066755,
+          0.623976634175051,
+          0.991594051476568,
+          0.05023193359375
+        ],
+        [
+          512,
+          2.485659941099584,
+          0.5948850029380992,
+          0.9907205901108682,
+          0.05523681640625
+        ],
+        [
+          640,
+          2.5445183645933867,
+          0.6135122633422725,
+          0.9979405947960913,
+          0.05694580078125
+        ],
+        [
+          768,
+          2.396745780482888,
+          0.5281735447351821,
+          0.9906768100336194,
+          0.04876708984375
+        ],
+        [
+          896,
+          2.320290277712047,
+          0.5593883486581035,
+          0.9958744822070003,
+          0.05279541015625
+        ],
+        [
+          1024,
+          2.614819206763059,
+          0.6591102743404917,
+          0.997752005700022,
+          0.05242919921875
+        ]
+      ],
+      "parameters": 37949,
+      "sha": "dd25d6bd13476081b91142c95753125b176e635cc5448b310d524fdad8a875f8",
+      "state": "e51f8347b483ba74a94c1950dcbb11d5385c7811476e54347573d5cec48f0979"
+    },
+    {
+      "cfg": {
+        "code": {
+          "p11_step.cpp": "d70b5a4c7c1bc8ca4537f7f61a1ed4b08627b10355207b4dcaff4c4ee1d70937",
+          "p25_prepare.py": "706dd2e40ea6f43f9403400a41db8921fe4cdc5336bf520477a7f19c5e478c40",
+          "p26_core.py": "f3571eec4cb268ebc3dd18123883e7a182e018f6256a8911133fb60aa9019b2b",
+          "p26_joint.cpp": "9b2a7a727638c3d31e8bb6c1af6f242a86dff96787f4597f621a011f5c3d7ab4",
+          "p27_features.py": "5151c3fe938cabf3e48aa862058007b7e703bd6f50e8fcffa648942d994a775b",
+          "p27_model.py": "83b8d9b95c35b0e05aa50e12b155c94c9f0946e8400c2eb30300e1388005523e",
+          "p27_probe.cpp": "67563ac13d0c8f1719eefb9bf50cbb750b566b8934834eb74242a0dd57b7dc66",
+          "p27_train.py": "bce40cf73861a5bd1a2f2dc9c2675a8816d7703773293ea744f298c6aa3555c6",
+          "p28_bank.cpp": "a372d0193ed268d0e43e9892acec3d87c0910c9d7bc83096595e9c91c4d963b6",
+          "p28_bank.py": "fe4029dbce4a6ba84f468e3fbaddff8559e6c9a4e8c4b0d18da91bfd33873405",
+          "p28_fit.py": "f661f81a50b5897b46c0340f2ee6420ecf77bbe43a79b8c5ff9d54f4d3fccb5a",
+          "p28_generate.py": "504d8ff12b9a0c82e87f889f6412f128c2aae7104d02829559e3895be0b4822f",
+          "p29_bank.py": "d8dcd240c25863abce8a5ab3ac586ddaec06bcc68feb6360118a6fc0561f66f9",
+          "p29_fit.py": "4cb7159e2399d8beb6732b854992316dbb6cecfae46d4ddfcd2f6df479698bf8",
+          "p29_generate.py": "aaf8508753b4e21afab2d2080884c6d7dfe62c2a00e1e89febc42e14b92f1c2c",
+          "p29_path.cpp": "b596b1920469d4ee4745119e726dbc22fd7c9307d12fee0102214a46cbd25d4e",
+          "p29_path.py": "404cbd7ad8ba1a45daab4f57bdab506f1d86e92c2d5e65741e755eb5016da197"
+        },
+        "inputs": "a63c35e7795c69f3a95b0fdff683e45304314328d3730200c48fab07c47e99c3",
+        "mode": "no_risk",
+        "order": "9076e7af10eb0a4769448f083e107f72550ac139db876330bc118aa498cefdf3",
+        "seed": 5103,
+        "steps": 1024,
+        "train": 19122001
+      },
+      "curve": [
+        [
+          128,
+          2.501310978550464,
+          0.3358069922833238,
+          0.8883598283864558,
+          0.05682373046875
+        ],
+        [
+          256,
+          2.332392457872629,
+          0.5756760476797353,
+          0.9835465406067669,
+          0.05145263671875
+        ],
+        [
+          384,
+          2.386844579130411,
+          0.6059269524703268,
+          0.9871851829811931,
+          0.049560546875
+        ],
+        [
+          512,
+          2.393700424581766,
+          0.5802901772549376,
+          0.9749366301111877,
+          0.05841064453125
+        ],
+        [
+          640,
+          2.455402723979205,
+          0.6105777794145979,
+          0.9945971611887217,
+          0.05841064453125
+        ],
+        [
+          768,
+          2.308431826531887,
+          0.5094706706004217,
+          0.9760854616761208,
+          0.04815673828125
+        ],
+        [
+          896,
+          2.233688373118639,
+          0.5496619304758497,
+          0.9904857794754207,
+          0.05242919921875
+        ],
+        [
+          1024,
+          2.5191447935067117,
+          0.623080883466173,
+          0.9937080638483167,
+          0.0543212890625
+        ]
+      ],
+      "parameters": 37949,
+      "sha": "4263930b88b927315827f12ffd9230311079707bfc02a04b896f72561601d099",
+      "state": "66cd54f507be39c81b967070f6349363b130d1a4337eacdff7a948f9accdebd4"
+    },
+    {
+      "cfg": {
+        "code": {
+          "p11_step.cpp": "d70b5a4c7c1bc8ca4537f7f61a1ed4b08627b10355207b4dcaff4c4ee1d70937",
+          "p25_prepare.py": "706dd2e40ea6f43f9403400a41db8921fe4cdc5336bf520477a7f19c5e478c40",
+          "p26_core.py": "f3571eec4cb268ebc3dd18123883e7a182e018f6256a8911133fb60aa9019b2b",
+          "p26_joint.cpp": "9b2a7a727638c3d31e8bb6c1af6f242a86dff96787f4597f621a011f5c3d7ab4",
+          "p27_features.py": "5151c3fe938cabf3e48aa862058007b7e703bd6f50e8fcffa648942d994a775b",
+          "p27_model.py": "83b8d9b95c35b0e05aa50e12b155c94c9f0946e8400c2eb30300e1388005523e",
+          "p27_probe.cpp": "67563ac13d0c8f1719eefb9bf50cbb750b566b8934834eb74242a0dd57b7dc66",
+          "p27_train.py": "bce40cf73861a5bd1a2f2dc9c2675a8816d7703773293ea744f298c6aa3555c6",
+          "p28_bank.cpp": "a372d0193ed268d0e43e9892acec3d87c0910c9d7bc83096595e9c91c4d963b6",
+          "p28_bank.py": "fe4029dbce4a6ba84f468e3fbaddff8559e6c9a4e8c4b0d18da91bfd33873405",
+          "p28_fit.py": "f661f81a50b5897b46c0340f2ee6420ecf77bbe43a79b8c5ff9d54f4d3fccb5a",
+          "p28_generate.py": "504d8ff12b9a0c82e87f889f6412f128c2aae7104d02829559e3895be0b4822f",
+          "p29_bank.py": "d8dcd240c25863abce8a5ab3ac586ddaec06bcc68feb6360118a6fc0561f66f9",
+          "p29_fit.py": "4cb7159e2399d8beb6732b854992316dbb6cecfae46d4ddfcd2f6df479698bf8",
+          "p29_generate.py": "aaf8508753b4e21afab2d2080884c6d7dfe62c2a00e1e89febc42e14b92f1c2c",
+          "p29_path.cpp": "b596b1920469d4ee4745119e726dbc22fd7c9307d12fee0102214a46cbd25d4e",
+          "p29_path.py": "404cbd7ad8ba1a45daab4f57bdab506f1d86e92c2d5e65741e755eb5016da197"
+        },
+        "inputs": "a63c35e7795c69f3a95b0fdff683e45304314328d3730200c48fab07c47e99c3",
+        "mode": "vote",
+        "order": "9076e7af10eb0a4769448f083e107f72550ac139db876330bc118aa498cefdf3",
+        "seed": 5103,
+        "steps": 1024,
+        "train": 19122001
+      },
+      "curve": [
+        [
+          128,
+          2.349581894464791,
+          0.208331892530623,
+          0.8975293729454279,
+          0.0
+        ],
+        [
+          256,
+          2.2001661686226726,
+          0.4748804339906201,
+          0.9914031373336911,
+          0.0
+        ],
+        [
+          384,
+          2.2416185289621353,
+          0.4734289009356871,
+          0.9876563558354974,
+          0.0
+        ],
+        [
+          512,
+          2.256105603184551,
+          0.45592668268363923,
+          0.9278470696881413,
+          0.0
+        ],
+        [
+          640,
+          2.312600215896964,
+          0.5262930542812683,
+          0.9698538267984986,
+          0.0
+        ],
+        [
+          768,
+          2.1723214723169804,
+          0.4082406570960302,
+          0.9328770632855594,
+          0.0
+        ],
+        [
+          896,
+          2.104891497641802,
+          0.4760144894826226,
+          0.9450768041424453,
+          0.0
+        ],
+        [
+          1024,
+          2.363877353258431,
+          0.5608219979912974,
+          0.9232414667494595,
+          0.0
+        ]
+      ],
+      "parameters": 37949,
+      "sha": "ed7aef45caeac0d4d8e27d054c106e0a2378b29ca0cd013315277cbb3b90b1f0",
+      "state": "c5cc46053a8948ca8c91d9c80a0eb3ece418c5e0c00e7a900a0ccbd0644a6789"
+    },
+    {
+      "cfg": {
+        "code": {
+          "p11_step.cpp": "d70b5a4c7c1bc8ca4537f7f61a1ed4b08627b10355207b4dcaff4c4ee1d70937",
+          "p25_prepare.py": "706dd2e40ea6f43f9403400a41db8921fe4cdc5336bf520477a7f19c5e478c40",
+          "p26_core.py": "f3571eec4cb268ebc3dd18123883e7a182e018f6256a8911133fb60aa9019b2b",
+          "p26_joint.cpp": "9b2a7a727638c3d31e8bb6c1af6f242a86dff96787f4597f621a011f5c3d7ab4",
+          "p27_features.py": "5151c3fe938cabf3e48aa862058007b7e703bd6f50e8fcffa648942d994a775b",
+          "p27_model.py": "83b8d9b95c35b0e05aa50e12b155c94c9f0946e8400c2eb30300e1388005523e",
+          "p27_probe.cpp": "67563ac13d0c8f1719eefb9bf50cbb750b566b8934834eb74242a0dd57b7dc66",
+          "p27_train.py": "bce40cf73861a5bd1a2f2dc9c2675a8816d7703773293ea744f298c6aa3555c6",
+          "p28_bank.cpp": "a372d0193ed268d0e43e9892acec3d87c0910c9d7bc83096595e9c91c4d963b6",
+          "p28_bank.py": "fe4029dbce4a6ba84f468e3fbaddff8559e6c9a4e8c4b0d18da91bfd33873405",
+          "p28_fit.py": "f661f81a50b5897b46c0340f2ee6420ecf77bbe43a79b8c5ff9d54f4d3fccb5a",
+          "p28_generate.py": "504d8ff12b9a0c82e87f889f6412f128c2aae7104d02829559e3895be0b4822f",
+          "p29_bank.py": "d8dcd240c25863abce8a5ab3ac586ddaec06bcc68feb6360118a6fc0561f66f9",
+          "p29_fit.py": "4cb7159e2399d8beb6732b854992316dbb6cecfae46d4ddfcd2f6df479698bf8",
+          "p29_generate.py": "aaf8508753b4e21afab2d2080884c6d7dfe62c2a00e1e89febc42e14b92f1c2c",
+          "p29_path.cpp": "b596b1920469d4ee4745119e726dbc22fd7c9307d12fee0102214a46cbd25d4e",
+          "p29_path.py": "404cbd7ad8ba1a45daab4f57bdab506f1d86e92c2d5e65741e755eb5016da197"
+        },
+        "inputs": "a63c35e7795c69f3a95b0fdff683e45304314328d3730200c48fab07c47e99c3",
+        "mode": "fit_vote",
+        "order": "9076e7af10eb0a4769448f083e107f72550ac139db876330bc118aa498cefdf3",
+        "seed": 5103,
+        "steps": 1024,
+        "train": 19122001
+      },
+      "curve": [
+        [
+          128,
+          2.3511588969267905,
+          0.21519654067560623,
+          0.8984760255552828,
+          0.0
+        ],
+        [
+          256,
+          2.202560673933476,
+          0.4951328884344548,
+          0.9883947460912168,
+          0.0
+        ],
+        [
+          384,
+          2.2515194383449852,
+          0.4501293837092817,
+          0.971525605302304,
+          0.0
+        ],
+        [
+          512,
+          2.2487932820804417,
+          0.5102366126375273,
+          0.9138271133415401,
+          0.0
+        ],
+        [
+          640,
+          2.312362490221858,
+          0.5146820310037583,
+          0.9257822167128325,
+          0.0
+        ],
+        [
+          768,
+          2.1742375288158655,
+          0.40224375459365547,
+          0.9155115205794573,
+          0.0
+        ],
+        [
+          896,
+          2.10870779491961,
+          0.4988898543815594,
+          0.923997379373759,
+          0.0
+        ],
+        [
+          1024,
+          2.3602549242787063,
+          0.583920972479973,
+          0.9118432439863682,
+          0.0
+        ]
+      ],
+      "parameters": 37949,
+      "sha": "66056ac39635ef911fc0290e3b20c47885ad9a5da1584cf05d38f2ed716e7643",
+      "state": "c7f559fabbadb7de77ba6b853aa5ef4837517f85194f2b6b78445902f666732c"
+    }
+  ],
+  "names": [
+    "control",
+    "vote_value",
+    "joint",
+    "raw_grad",
+    "no_risk",
+    "vote",
+    "fit_vote",
+    "weights_only",
+    "path_only"
+  ],
+  "panels": [
+    "main_dense",
+    "main_coarse",
+    "rep_dense",
+    "rep_coarse",
+    "shift_dense",
+    "shift_coarse",
+    "feedback_dense",
+    "feedback_coarse"
+  ],
+  "roots": {
+    "feedback": 29122104,
+    "main": 29122101,
+    "rep": 29122102,
+    "shift": 29122103
+  },
+  "seeds": [
+    5101,
+    5102,
+    5103
+  ],
+  "sha": "f6e10c34aab2733dcc5656cd5023ad288f9b217a08ff6a69cee6900e4214e5f8",
+  "source": "0bc67a98db61d23c3ba972309a87c96aea5ae6e03094c1dcf8e6c501b00313d4",
+  "training": 19122001
+}
