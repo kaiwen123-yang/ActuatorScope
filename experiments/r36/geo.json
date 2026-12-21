@@ -1,0 +1,32 @@
+{
+  "J3_per_unit_X": [
+    0.3083050803559802,
+    0.1580774815398077
+  ],
+  "candidate_count_min_med_p95_max": [
+    79.0,
+    99.0,
+    107.0,
+    116.0
+  ],
+  "candidates": 128,
+  "design": "AS-R36B",
+  "dual_strict_improvement": 7698,
+  "fd_error": 4.928057961706145e-11,
+  "hardware": false,
+  "lowered_info": 8007,
+  "mean_information_m2": [
+    0.17420544841154206,
+    0.1526178146303167,
+    0.17596401307611845
+  ],
+  "mean_max_arm_m": [
+    0.3001276663383638,
+    0.27349257067614613,
+    0.2939833770451667
+  ],
+  "parents": 8192,
+  "scope": "development_only",
+  "sealed": false,
+  "seed": 361411
+}

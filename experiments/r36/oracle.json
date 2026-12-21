@@ -1,0 +1,315 @@
+{
+  "actions": 7,
+  "design": "AS-R36B",
+  "hardware": false,
+  "independent": 4096,
+  "paired_nominal_heavy": true,
+  "parents_per_view": 2048,
+  "scope": "development_only",
+  "sealed": false,
+  "sets": {
+    "external": {
+      "all_prior": {
+        "avg_worst_i_under_A": 0.36008757641796557,
+        "avg_worst_shaft_under_Nm": 0.43848312190919964,
+        "cost_mae": 41.429438010446184,
+        "effect_mae": 0.7378710024224646,
+        "harmed_gt1": 211,
+        "p95_regret": 4.717600654588545,
+        "peak_shaft_mae_Nm": 0.5849939935956581,
+        "regret": 0.8333005136672689,
+        "room": 1.036700497698758
+      },
+      "both_prior": {
+        "avg_worst_i_under_A": 0.056282264508641926,
+        "avg_worst_shaft_under_Nm": 0.22515936829673647,
+        "cost_mae": 28.658985829469263,
+        "effect_mae": 0.7312693071171146,
+        "harmed_gt1": 217,
+        "p95_regret": 4.86576290174197,
+        "peak_shaft_mae_Nm": 0.4041025941682143,
+        "regret": 0.9619475981807888,
+        "room": 1.036700497698758
+      },
+      "coarse": {
+        "avg_worst_i_under_A": 1.2375712586773675e-07,
+        "avg_worst_shaft_under_Nm": 1.1991669794762664e-06,
+        "cost_mae": 9.114057914067947e-06,
+        "effect_mae": 6.2348263531527965e-06,
+        "harmed_gt1": 0,
+        "p95_regret": 0.0,
+        "peak_shaft_mae_Nm": 2.479383281820511e-06,
+        "regret": 3.5388358909926865e-16,
+        "room": 1.036700497698758
+      },
+      "drive_prior": {
+        "avg_worst_i_under_A": -0.20658020205099664,
+        "avg_worst_shaft_under_Nm": -0.03743767484789407,
+        "cost_mae": 9.540358504105573,
+        "effect_mae": 0.7161929060591647,
+        "harmed_gt1": 202,
+        "p95_regret": 5.04093096691349,
+        "peak_shaft_mae_Nm": 0.3213302328702753,
+        "regret": 0.8752067229414254,
+        "room": 1.036700497698758
+      },
+      "fine": {
+        "avg_worst_i_under_A": 0.0,
+        "avg_worst_shaft_under_Nm": 0.0,
+        "cost_mae": 0.0,
+        "effect_mae": 0.0,
+        "harmed_gt1": 0,
+        "p95_regret": 0.0,
+        "peak_shaft_mae_Nm": 0.0,
+        "regret": 0.0,
+        "room": 1.036700497698758
+      },
+      "mechanical_prior": {
+        "avg_worst_i_under_A": 0.3324088743421203,
+        "avg_worst_shaft_under_Nm": 0.2775560031294133,
+        "cost_mae": 20.939002829086103,
+        "effect_mae": 0.5194248005261889,
+        "harmed_gt1": 74,
+        "p95_regret": 0.5020010481408412,
+        "peak_shaft_mae_Nm": 0.3149478977923586,
+        "regret": 0.23833909333342906,
+        "room": 1.036700497698758
+      },
+      "reset": {
+        "avg_worst_i_under_A": -0.0006628542434976148,
+        "avg_worst_shaft_under_Nm": 0.011207851902806244,
+        "cost_mae": 3.9416394567210626,
+        "effect_mae": 0.24797702569171676,
+        "harmed_gt1": 41,
+        "p95_regret": 2.842170943040401e-14,
+        "peak_shaft_mae_Nm": 0.022235441154246704,
+        "regret": 0.1830850813297084,
+        "room": 1.036700497698758
+      },
+      "unseen_memory": {
+        "avg_worst_i_under_A": 0.2716548607045754,
+        "avg_worst_shaft_under_Nm": 0.23445504351346172,
+        "cost_mae": 34.99386202068392,
+        "effect_mae": 1.319491128435125,
+        "harmed_gt1": 183,
+        "p95_regret": 3.0756194367203795,
+        "peak_shaft_mae_Nm": 0.2947147993426874,
+        "regret": 0.6953198205839841,
+        "room": 1.036700497698758
+      },
+      "wrong_clock": {
+        "avg_worst_i_under_A": -0.023070547003420747,
+        "avg_worst_shaft_under_Nm": 0.004050619197954717,
+        "cost_mae": 6.068794056788633,
+        "effect_mae": 0.5534788141706914,
+        "harmed_gt1": 100,
+        "p95_regret": 0.8656586833332707,
+        "peak_shaft_mae_Nm": 0.05993050939505402,
+        "regret": 0.31604745843889753,
+        "room": 1.036700497698758
+      }
+    },
+    "heavy": {
+      "all_prior": {
+        "avg_worst_i_under_A": 0.36815044938884023,
+        "avg_worst_shaft_under_Nm": 0.47071869032133296,
+        "cost_mae": 41.85228899146712,
+        "effect_mae": 0.5930579917859327,
+        "harmed_gt1": 196,
+        "p95_regret": 3.8701134582023693,
+        "peak_shaft_mae_Nm": 0.6128725389998844,
+        "regret": 0.8638184594062368,
+        "room": 0.7581272929480498
+      },
+      "both_prior": {
+        "avg_worst_i_under_A": 0.03210073745683268,
+        "avg_worst_shaft_under_Nm": 0.10812807719147223,
+        "cost_mae": 28.562528319485224,
+        "effect_mae": 0.5824815938493818,
+        "harmed_gt1": 193,
+        "p95_regret": 4.052163853529066,
+        "peak_shaft_mae_Nm": 0.4385084945591766,
+        "regret": 0.9173607768369239,
+        "room": 0.7581272929480498
+      },
+      "coarse": {
+        "avg_worst_i_under_A": 1.2482471346332048e-07,
+        "avg_worst_shaft_under_Nm": 1.8371676935218049e-06,
+        "cost_mae": 2.143222925961752e-05,
+        "effect_mae": 8.824695176294873e-06,
+        "harmed_gt1": 0,
+        "p95_regret": 0.0,
+        "peak_shaft_mae_Nm": 2.411929613701599e-06,
+        "regret": 2.8449465006019636e-16,
+        "room": 0.7581272929480498
+      },
+      "drive_prior": {
+        "avg_worst_i_under_A": -0.2014830449726681,
+        "avg_worst_shaft_under_Nm": -0.0463291060603738,
+        "cost_mae": 8.657058120267443,
+        "effect_mae": 0.5624963486869546,
+        "harmed_gt1": 173,
+        "p95_regret": 3.0653100569264873,
+        "peak_shaft_mae_Nm": 0.3167725285844772,
+        "regret": 0.722526074081119,
+        "room": 0.7581272929480498
+      },
+      "fine": {
+        "avg_worst_i_under_A": 0.0,
+        "avg_worst_shaft_under_Nm": 0.0,
+        "cost_mae": 0.0,
+        "effect_mae": 0.0,
+        "harmed_gt1": 0,
+        "p95_regret": 0.0,
+        "peak_shaft_mae_Nm": 0.0,
+        "regret": 0.0,
+        "room": 0.7581272929480498
+      },
+      "mechanical_prior": {
+        "avg_worst_i_under_A": 0.31106141757467176,
+        "avg_worst_shaft_under_Nm": 0.17703610292850722,
+        "cost_mae": 21.426462210840512,
+        "effect_mae": 0.38535197360338913,
+        "harmed_gt1": 76,
+        "p95_regret": 0.6269566775901689,
+        "peak_shaft_mae_Nm": 0.36294573477258946,
+        "regret": 0.18476240232230678,
+        "room": 0.7581272929480498
+      },
+      "reset": {
+        "avg_worst_i_under_A": -0.00458082638280336,
+        "avg_worst_shaft_under_Nm": 0.007586306077281035,
+        "cost_mae": 3.7471081339126284,
+        "effect_mae": 0.210221018916533,
+        "harmed_gt1": 42,
+        "p95_regret": 0.00014175205563657438,
+        "peak_shaft_mae_Nm": 0.022800638422450083,
+        "regret": 0.1986105494881922,
+        "room": 0.7581272929480498
+      },
+      "unseen_memory": {
+        "avg_worst_i_under_A": 0.31014848702358677,
+        "avg_worst_shaft_under_Nm": 0.26459650127375584,
+        "cost_mae": 35.24737230037901,
+        "effect_mae": 1.1406124375996443,
+        "harmed_gt1": 180,
+        "p95_regret": 2.7494548355937076,
+        "peak_shaft_mae_Nm": 0.33258410321412,
+        "regret": 0.7413327294825818,
+        "room": 0.7581272929480498
+      },
+      "wrong_clock": {
+        "avg_worst_i_under_A": -0.02423296247357344,
+        "avg_worst_shaft_under_Nm": 0.002823326735326272,
+        "cost_mae": 5.863628276676722,
+        "effect_mae": 0.4710082177262273,
+        "harmed_gt1": 89,
+        "p95_regret": 0.6514348644543029,
+        "peak_shaft_mae_Nm": 0.06450385425427177,
+        "regret": 0.30926647932580614,
+        "room": 0.7581272929480498
+      }
+    },
+    "nominal": {
+      "all_prior": {
+        "avg_worst_i_under_A": -0.1522464839860425,
+        "avg_worst_shaft_under_Nm": 0.0506445082593221,
+        "cost_mae": 23.00439340917621,
+        "effect_mae": 0.701998457043487,
+        "harmed_gt1": 204,
+        "p95_regret": 3.6932080553796287,
+        "peak_shaft_mae_Nm": 0.5834208039485616,
+        "regret": 0.9333902738738392,
+        "room": 0.943579066497001
+      },
+      "both_prior": {
+        "avg_worst_i_under_A": -0.3232913670080277,
+        "avg_worst_shaft_under_Nm": -0.15708664545200227,
+        "cost_mae": 13.468665048297096,
+        "effect_mae": 0.6910222471744444,
+        "harmed_gt1": 210,
+        "p95_regret": 3.7268225200316025,
+        "peak_shaft_mae_Nm": 0.5158660523419712,
+        "regret": 0.9476432801373651,
+        "room": 0.943579066497001
+      },
+      "coarse": {
+        "avg_worst_i_under_A": 2.3626964376697972e-07,
+        "avg_worst_shaft_under_Nm": 3.4814266236804503e-06,
+        "cost_mae": 1.657043649717075e-05,
+        "effect_mae": 6.343708434175409e-06,
+        "harmed_gt1": 0,
+        "p95_regret": 0.0,
+        "peak_shaft_mae_Nm": 3.11159583842577e-06,
+        "regret": 2.1510571102112408e-16,
+        "room": 0.943579066497001
+      },
+      "drive_prior": {
+        "avg_worst_i_under_A": -0.27490112067862554,
+        "avg_worst_shaft_under_Nm": -0.03951870365037612,
+        "cost_mae": 10.46675315317237,
+        "effect_mae": 0.6870901360015882,
+        "harmed_gt1": 206,
+        "p95_regret": 3.404083586765782,
+        "peak_shaft_mae_Nm": 0.4165162223785905,
+        "regret": 0.9593008079004295,
+        "room": 0.943579066497001
+      },
+      "fine": {
+        "avg_worst_i_under_A": 0.0,
+        "avg_worst_shaft_under_Nm": 0.0,
+        "cost_mae": 0.0,
+        "effect_mae": 0.0,
+        "harmed_gt1": 0,
+        "p95_regret": 0.0,
+        "peak_shaft_mae_Nm": 0.0,
+        "regret": 0.0,
+        "room": 0.943579066497001
+      },
+      "mechanical_prior": {
+        "avg_worst_i_under_A": -0.025187865941776116,
+        "avg_worst_shaft_under_Nm": -0.08980768375915114,
+        "cost_mae": 6.16383748997816,
+        "effect_mae": 0.23891264190630704,
+        "harmed_gt1": 25,
+        "p95_regret": 0.18324657060426425,
+        "peak_shaft_mae_Nm": 0.24400198369588652,
+        "regret": 0.06842256196833113,
+        "room": 0.943579066497001
+      },
+      "reset": {
+        "avg_worst_i_under_A": 0.002897675372650628,
+        "avg_worst_shaft_under_Nm": 0.010318117046121433,
+        "cost_mae": 2.181341571500749,
+        "effect_mae": 0.251301801249388,
+        "harmed_gt1": 37,
+        "p95_regret": 0.0,
+        "peak_shaft_mae_Nm": 0.014220116253829664,
+        "regret": 0.32612709971251097,
+        "room": 0.943579066497001
+      },
+      "unseen_memory": {
+        "avg_worst_i_under_A": 0.2649462793154984,
+        "avg_worst_shaft_under_Nm": 0.21682966062026546,
+        "cost_mae": 22.010616761057992,
+        "effect_mae": 1.2297193343804975,
+        "harmed_gt1": 190,
+        "p95_regret": 2.75648080041829,
+        "peak_shaft_mae_Nm": 0.3058605159559449,
+        "regret": 0.7226928791673438,
+        "room": 0.943579066497001
+      },
+      "wrong_clock": {
+        "avg_worst_i_under_A": -0.018075107382189995,
+        "avg_worst_shaft_under_Nm": 0.00453777583259271,
+        "cost_mae": 4.659817687435771,
+        "effect_mae": 0.5231137233740162,
+        "harmed_gt1": 90,
+        "p95_regret": 0.7670224970256527,
+        "peak_shaft_mae_Nm": 0.07733768386648872,
+        "regret": 0.38746932152599806,
+        "room": 0.943579066497001
+      }
+    }
+  }
+}
