@@ -67,3 +67,5 @@
 ## AS-R36D13 · [分开检验AK跨波形预测与跨设备条件增量](innovation.md)
 
 ## AS-R36D14 · [在本机强对照上配平主干与预训练来源](increment.md)
+
+## AS-R36D15 · [分离物理状态校正与选案遗憾](corrector.md)
