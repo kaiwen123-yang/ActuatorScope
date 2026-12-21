@@ -1,0 +1,49 @@
+{
+  "hardware": false,
+  "models": [
+    "plain",
+    "responses",
+    "events",
+    "shift"
+  ],
+  "names": [
+    "SSRR",
+    "RSRS",
+    "swap",
+    "reverse",
+    "release",
+    "packed"
+  ],
+  "old": "10299a7b5c4644bb96d8f47cfde69e26a45163d565ec37848ec3b3ef6ee6f005",
+  "sha": "fc94149b17e24e0774f72757eede7733409b3f2e7a8ae47664cce2cbed264b6d",
+  "tag": {
+    "code": {
+      "p27_excitation.py": "53bfb2f9b3e79d0b44b6613fd44b8faa0b6116c76e171b16ec2bf2e7a59917ce",
+      "p27_natural.py": "4642967eb6a14ce389afe2d40ab9d1ed9ecaa0c0a38ba78e796ca8d88eb6f454",
+      "p27_order.py": "558e82bbaf79468565c8dc0d8b3d67bd0a536b1f17f1ebfaf27ab6f8fc59e01c",
+      "p27_order_fit.py": "905687c79bdce7aad330afce0b4e2a47f5de1f437c833ac84b4062d5ce8c32f8",
+      "p27_recognize.py": "fe59f34a137004921228d5c9c9fc08efade3ed04b3483f6d90a10a2b597c8c15",
+      "p28_excitation.py": "39cc013795d6bb165361471ee4bf83219e0d481d9cae803601784dc3e54b9861"
+    },
+    "probes": [
+      "original",
+      "SSRR",
+      "RSRS",
+      "swap",
+      "reverse",
+      "release",
+      "packed"
+    ],
+    "recipe": "53bfb2f9b3e79d0b44b6613fd44b8faa0b6116c76e171b16ec2bf2e7a59917ce",
+    "source": {
+      "p11_step.cpp": "d70b5a4c7c1bc8ca4537f7f61a1ed4b08627b10355207b4dcaff4c4ee1d70937",
+      "p19_axis.cpp": "5232adc642181067f438636d53b861cb7363f65dea85b5bb7be1a5dcab40afc0",
+      "p19_bench.py": "ea4d8e9eac6173d21b49464b8eb3d52b0d56916dcf0f21b3a358c4a13bc2b3dd",
+      "p19_reference.cpp": "09b153518a985f8de5502397dc84725500f1520b8293d93c671e421ec92bc8b5",
+      "p19_reference.py": "9a4767dcdfe20f3a6e94585d071541d6c43133fce699bfafd6cc7547272e7c2b"
+    },
+    "step": 64,
+    "test": 28122102,
+    "train": 19122001
+  }
+}
