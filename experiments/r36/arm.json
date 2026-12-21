@@ -1,0 +1,203 @@
+{
+  "design": "AS-R36B",
+  "episodes": 8192,
+  "hardware": false,
+  "paired_loads": [
+    0,
+    0.3
+  ],
+  "parents": 1024,
+  "results": {
+    "free": {
+      "hold": {
+        "applied_max": 0.47092265328120125,
+        "clipped": 19,
+        "clipped_fraction": 0.004474051339285714,
+        "demand_gain": -0.0,
+        "demand_hold": 0.44785521437860304,
+        "demand_max": 0.49000658081931064,
+        "diff95": [
+          0.0,
+          0.0
+        ],
+        "duty_squared_s": 0.09120159611829907,
+        "excursion_mm": 2.2825600380468902,
+        "higher": 0,
+        "info": 0.17668769968825224,
+        "info_lower": 0,
+        "lever": 0.3365030670254539,
+        "lower": 0,
+        "over_40mm": 8,
+        "predicted_static": 0.4262438207538741,
+        "release_max_rad_s": 0.29797745582601104,
+        "rms_mrad": 1.1443662762860516
+      },
+      "lever": {
+        "applied_max": 0.46082360109714454,
+        "clipped": 12,
+        "clipped_fraction": 0.0026074218750000004,
+        "demand_gain": 0.018219603506460003,
+        "demand_hold": 0.42242301952032674,
+        "demand_max": 0.4717869773128511,
+        "diff95": [
+          -0.02381252439552777,
+          -0.0134034456404993
+        ],
+        "duty_squared_s": 0.08888440881097008,
+        "excursion_mm": 30.80396594310398,
+        "higher": 433,
+        "info": 0.15952905231875955,
+        "info_lower": 970,
+        "lever": 0.2969875768205965,
+        "lower": 591,
+        "over_40mm": 213,
+        "predicted_static": 0.4075973800982958,
+        "release_max_rad_s": 0.25918956017266787,
+        "rms_mrad": 6.665288993988559
+      },
+      "sense": {
+        "applied_max": 0.46789098141989116,
+        "clipped": 17,
+        "clipped_fraction": 0.0035909598214285713,
+        "demand_gain": 0.00668602942115787,
+        "demand_hold": 0.43077095140212773,
+        "demand_max": 0.4833205513981532,
+        "diff95": [
+          -0.009271945738008266,
+          -0.004407216412953451
+        ],
+        "duty_squared_s": 0.0896451017301934,
+        "excursion_mm": 23.74631364233147,
+        "higher": 445,
+        "info": 0.18207742953597486,
+        "info_lower": 0,
+        "lever": 0.33656580419887433,
+        "lower": 536,
+        "over_40mm": 90,
+        "predicted_static": 0.41187978057794966,
+        "release_max_rad_s": 0.2894469724850771,
+        "rms_mrad": 6.471443808479854
+      },
+      "static": {
+        "applied_max": 0.4567037907584305,
+        "clipped": 12,
+        "clipped_fraction": 0.0025251116071428573,
+        "demand_gain": 0.021437580567233768,
+        "demand_hold": 0.41060488719941124,
+        "demand_max": 0.46856900025207704,
+        "diff95": [
+          -0.026889281710938653,
+          -0.01685041817119131
+        ],
+        "duty_squared_s": 0.08692779650694932,
+        "excursion_mm": 33.83136190657628,
+        "higher": 428,
+        "info": 0.1655906157551236,
+        "info_lower": 777,
+        "lever": 0.3163146997806609,
+        "lower": 595,
+        "over_40mm": 294,
+        "predicted_static": 0.3954188882490188,
+        "release_max_rad_s": 0.270848829031456,
+        "rms_mrad": 6.913014050147483
+      }
+    },
+    "payload": {
+      "hold": {
+        "applied_max": 0.5619165154778947,
+        "clipped": 43,
+        "clipped_fraction": 0.01485212053571429,
+        "demand_gain": -0.0,
+        "demand_hold": 0.563362870362061,
+        "demand_max": 0.6284723918049696,
+        "diff95": [
+          0.0,
+          0.0
+        ],
+        "duty_squared_s": 0.1434180180430896,
+        "excursion_mm": 4.143582093369824,
+        "higher": 0,
+        "info": 0.17668769968825224,
+        "info_lower": 0,
+        "lever": 0.3365030670254539,
+        "lower": 0,
+        "over_40mm": 25,
+        "predicted_static": 0.49648991011726057,
+        "release_max_rad_s": 0.2777867659717915,
+        "rms_mrad": 2.6784718602602777
+      },
+      "lever": {
+        "applied_max": 0.5627468666712829,
+        "clipped": 34,
+        "clipped_fraction": 0.010146484375,
+        "demand_gain": 0.022316217556427875,
+        "demand_hold": 0.5369595846959099,
+        "demand_max": 0.6061561742485436,
+        "diff95": [
+          -0.032235570662581474,
+          -0.013352453689555682
+        ],
+        "duty_squared_s": 0.14009201084648448,
+        "excursion_mm": 33.707039353552695,
+        "higher": 578,
+        "info": 0.15952905231875955,
+        "info_lower": 970,
+        "lever": 0.2969875768205965,
+        "lower": 446,
+        "over_40mm": 358,
+        "predicted_static": 0.4815651687452749,
+        "release_max_rad_s": 0.23978493709400273,
+        "rms_mrad": 8.172481168362744
+      },
+      "sense": {
+        "applied_max": 0.5614370527630967,
+        "clipped": 37,
+        "clipped_fraction": 0.012424665178571428,
+        "demand_gain": 0.011346458596297376,
+        "demand_hold": 0.5389853144798974,
+        "demand_max": 0.6171259332086729,
+        "diff95": [
+          -0.015585094850167116,
+          -0.007434234631696248
+        ],
+        "duty_squared_s": 0.1397942383842575,
+        "excursion_mm": 28.29382821137731,
+        "higher": 486,
+        "info": 0.18396975327282702,
+        "info_lower": 0,
+        "lever": 0.34063658799470375,
+        "lower": 514,
+        "over_40mm": 236,
+        "predicted_static": 0.4783094735607474,
+        "release_max_rad_s": 0.26605627866692344,
+        "rms_mrad": 8.12086741566472
+      },
+      "static": {
+        "applied_max": 0.5537833056058157,
+        "clipped": 29,
+        "clipped_fraction": 0.009274553571428572,
+        "demand_gain": 0.03419137600434906,
+        "demand_hold": 0.51198618379409,
+        "demand_max": 0.594281015800621,
+        "diff95": [
+          -0.04462683918694686,
+          -0.02481035781990607
+        ],
+        "duty_squared_s": 0.1356361407238839,
+        "excursion_mm": 36.85698900091159,
+        "higher": 500,
+        "info": 0.17016710114714775,
+        "info_lower": 685,
+        "lever": 0.3242154346031027,
+        "lower": 524,
+        "over_40mm": 473,
+        "predicted_static": 0.462784002470138,
+        "release_max_rad_s": 0.24175873827852506,
+        "rms_mrad": 8.274244898644765
+      }
+    }
+  },
+  "scope": "development_only",
+  "sealed": false,
+  "steps": 700
+}

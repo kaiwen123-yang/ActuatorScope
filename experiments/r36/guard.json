@@ -1,0 +1,106 @@
+{
+  "design": "AS-R36B",
+  "hardware": false,
+  "parents": 1024,
+  "results": {
+    "aware": {
+      "changed": 1008,
+      "ci": [
+        -0.012357570115351347,
+        -0.004444082331659453
+      ],
+      "clipped": 32,
+      "delta": -0.008250895963491772,
+      "exceeded_40mm": 231,
+      "higher": 499,
+      "info_lower": 0,
+      "lower": 509,
+      "max_demand": 0.5997592093112157,
+      "release_rad_s": 0.24052615924979368,
+      "tracking_mrad": 7.729109094404887
+    },
+    "guarded": {
+      "changed": 460,
+      "ci": [
+        -0.008668682116167744,
+        -0.006873261691728492
+      ],
+      "clipped": 32,
+      "delta": -0.007731754577806049,
+      "exceeded_40mm": 18,
+      "higher": 41,
+      "info_lower": 0,
+      "lower": 419,
+      "max_demand": 0.6002783506969015,
+      "release_rad_s": 0.2478055873161301,
+      "tracking_mrad": 4.507020076139696
+    },
+    "hold": {
+      "changed": 0,
+      "ci": [
+        0.0,
+        0.0
+      ],
+      "clipped": 37,
+      "delta": 0.0,
+      "exceeded_40mm": 18,
+      "higher": 0,
+      "info_lower": 0,
+      "lower": 0,
+      "max_demand": 0.6080101052747076,
+      "release_rad_s": 0.25169382007025565,
+      "tracking_mrad": 2.1116319299703616
+    },
+    "predicted": {
+      "changed": 585,
+      "ci": [
+        -0.02184733334693801,
+        -0.014391261970602027
+      ],
+      "clipped": 31,
+      "delta": -0.017927251700594195,
+      "exceeded_40mm": 54,
+      "higher": 56,
+      "info_lower": 0,
+      "lower": 529,
+      "max_demand": 0.5900828535741134,
+      "release_rad_s": 0.23376308609041024,
+      "tracking_mrad": 4.980675243702185
+    },
+    "short": {
+      "changed": 989,
+      "ci": [
+        -0.011260187035688537,
+        -0.005565311239244699
+      ],
+      "clipped": 33,
+      "delta": -0.008233001900456685,
+      "exceeded_40mm": 17,
+      "higher": 474,
+      "info_lower": 0,
+      "lower": 515,
+      "max_demand": 0.5997771033742507,
+      "release_rad_s": 0.24383859345477915,
+      "tracking_mrad": 7.178083261647837
+    },
+    "static": {
+      "changed": 1024,
+      "ci": [
+        -0.037243540117183054,
+        -0.01923664228766171
+      ],
+      "clipped": 22,
+      "delta": -0.02771519672816075,
+      "exceeded_40mm": 484,
+      "higher": 508,
+      "info_lower": 701,
+      "lower": 516,
+      "max_demand": 0.5802949085465468,
+      "release_rad_s": 0.22259305685187014,
+      "tracking_mrad": 8.013670668337465
+    }
+  },
+  "scope": "development_only",
+  "sealed": false,
+  "seed": 361491
+}
