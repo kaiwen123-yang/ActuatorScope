@@ -6,6 +6,8 @@
 
 ## 当前研究结论　2026-12-21
 
+**[P33 物理梯度和分组训练](experiments/phase1/p33_gradient.md)**　偏移组动作差 RMS 下降 0.77%，控制代价却增加 0.0646。机械更新再现主要预测收益。另行登记[风险与状态校正复核](experiments/phase1/p33_repeat_plan.md)。
+
 **[P33 追加风险预算](experiments/phase1/p33_budget_plan.md)**　原校准目标放行全部 4,028 次提议。保留该结果，按已见校准工况单列大额退步限制和同数量对照。
 
 **[P33 六项预先登记](experiments/phase1/p33_protocol.md)**　分开检验物理导数、连续状态和六拍干预的尾部风险。已见第 110 父用于解释，新根用于开发验收。
