@@ -1,0 +1,5 @@
+phase,period,epochs,ready,finished_over_200,late_poll_max,after_first,no_update,quota_periods,throttled
+primary,17,72,72,0,0.083151,792,126,613,82
+repeat,17,72,72,0,0.075655,792,126,853,823
+primary,20,72,72,0,0.087174,648,10,613,82
+repeat,20,72,72,0,0.094986,648,10,853,823
