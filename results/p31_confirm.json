@@ -1,0 +1,48 @@
+{
+  "code": {
+    "p11_step.cpp": "d70b5a4c7c1bc8ca4537f7f61a1ed4b08627b10355207b4dcaff4c4ee1d70937",
+    "p19_bench.py": "ea4d8e9eac6173d21b49464b8eb3d52b0d56916dcf0f21b3a358c4a13bc2b3dd",
+    "p19_reference.cpp": "09b153518a985f8de5502397dc84725500f1520b8293d93c671e421ec92bc8b5",
+    "p29_fit.py": "4cb7159e2399d8beb6732b854992316dbb6cecfae46d4ddfcd2f6df479698bf8",
+    "p29_path.py": "404cbd7ad8ba1a45daab4f57bdab506f1d86e92c2d5e65741e755eb5016da197",
+    "p30_features.py": "66c6646544bd923f6a0c920dd467e88a784dade2e3b58661f23c7d9816d52ca3",
+    "p30_pool.py": "a7f06dc73bf68b40779688d80d6f44e6b8dc6882962b5dab13e4d2b26bde1a68",
+    "p30_roll.py": "93fd0a1eb93edf7597b99c4d63017c593696bb11783c9ca89b4578c8916a3f6b",
+    "p31_confirm.py": "1c55cacc8b77d7bbb115d81b41fb52d7fdc9c37ef145b4b5fbd2e8e432bd8290",
+    "p31_control.cpp": "c8342b215d9df86696a3fa1e6f756eb6a79c9ead5c4a8ceec5bfa44e896ac2ff",
+    "p31_control.py": "2c986967b7e82d022a412046c98d42814f748b5cba5b97649f90be158fffb556",
+    "p31_core.cpp": "0458ed828e59e45f0d2decb6eb6baa6600f92e9e4120a582edc403633078fe85",
+    "p31_data.py": "94eb1687385cf396cb15f663f0a15b70b0958aed32a8dc075183de965c232f52",
+    "p31_fit.py": "8a586a37ebaa4b722c56aaa29ac5fac70539162b168fcc2dd57e61de40e6c800",
+    "p31_inputs.py": "43a05bd733be115595c8e82c8fe25027d32e68b6f9098d1211d9346bdad3d454",
+    "p31_prepare.py": "75319fc9ff016f3897840a98e6b6744030f8a935be29092ecefbc8e4f7ad4259"
+  },
+  "fitted": "bdf1b196536b19a0896f43b0274ea20cffca1384f744fe9d90d22d5ac7696d56",
+  "hardware": false,
+  "models": [
+    "base",
+    "risk",
+    "blind",
+    "fixed",
+    "risk_q20",
+    "blind_q20"
+  ],
+  "plan": "053357a1d313d115eded05ce108416e8cc0bfce6a69543cb889ced3f13d559e2",
+  "seed": 31122103,
+  "seeds": [
+    5101,
+    5102,
+    5103
+  ],
+  "sha": "04aa6cf6f1c743133d6414a82b0b1d208dfb014fbfec49c55940865321f96e41",
+  "source": [
+    "a5e7fedda1d1699eddcfa5b4288829dc4b6a5e1f3dd5ed0292b3b80300c18174",
+    "b6989c8f21c4ad95e3a82375175aa9cae96b0df30629ac26e96ab95667646aa2",
+    "9a7db6ec8a548cf1af8381583255bd9091a66289e7662de6ddf55dd872f9962d",
+    "def6c4c3a1c3a5ddc0a5aba60991bd58e075b0b8265895bf55b6c85379f427f2",
+    "a9d4c3cfd5d948f42f4591b14926b4ec8aa66ad852bb6df150e19eb42bdbf051",
+    "1c5febb9bdfaa5ee4cbe9ac3d86582973d6f542b6c9ae6ad1f85eea38a277492",
+    "c4ea62e3d3fe1dce696786fae8878f75be4a2c8d6f0d3b35566192d9741e43a5",
+    "93a2beb9cbe62dca4dcc4df3068af4bbcb78f4c81ee2ef8516ca70955c35e965"
+  ]
+}
