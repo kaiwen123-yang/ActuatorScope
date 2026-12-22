@@ -211,3 +211,5 @@
 ## AS-R36ABC1O · [分离惯量和限幅的七变量信息试验](abc_orthogonal.md)
 
 ## AS-R36ABC1Z · [独立复位标定、完整对照回查与单轴阶段结论](abc_conclusion.md)
+
+## AS-R36ABC2Q · [连续机电世界与零增负担控制开发登记](b2_protocol.md)
