@@ -105,3 +105,5 @@
 ## AS-R36E9 · [验证测点加权进入物理求解及三次非线性强对照](e_reliability.md)
 
 ## AS-R36E10 · [恢复后核对冻结网络的新根与迭代预算](e_fresh.md)
+
+## AS-R36E11 · [补完断电前的MLP与GRU对照评分](e_architecture.md)
