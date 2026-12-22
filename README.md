@@ -4,11 +4,13 @@
 
 **[固定算法与阶段](RESEARCH.md) · [开发进展及复算](experiments/r36/README.md) · [源域与迁移判据](docs/58_AK60-6到PiPER-H迁移验证.md)**
 
-**[2026-12-22 阶段 2、3 判决及接续](experiments/r36/e_summary.md) · [机电方程](experiments/r36/e_dynamics.md) · [新工况复核](experiments/r36/e_retest.md) · [AK 首块迁移](experiments/r36/e_holdfamily.md) · [持续时间反例](experiments/r36/e_grid.md) · [今日记录](logs/daily/2026-12-22.md)**
+**[2026-12-22 E20–E25 最新判决与接续](experiments/r36/e20_summary.md) · [独立复核](experiments/r36/e20_recheck.md) · [六轴双侧方程](experiments/r36/e21_arm.md) · [六维协同分配](experiments/r36/e25_allocation.md) · [今日记录](logs/daily/2026-12-22.md)**
 
-E0–E19 本轮离线任务完成。单轴仿真保留首次按时间和测点加权，继续迭代时用新的物理残差重新赋权。普通主干、随机编码器和非学习估计器继续做对照。MLP 与 GRU 也能受益，尚无专用 Transformer 普遍领先的证据。
+阶段 2、3 和 6a 的离线开发推进到 E20F / E25R。单轴把受力起点、幅度、卸载时刻和两项机电偏差共同纳入筛选。新根 4,096 父、同 17 案参照下，动作改变率 9.17%，平均遗憾 0.26721 降至 0.22528 mrad 等价。这一批网格上没有观察到峰值上升，未证明连续域保护。
 
-PiPER-H 旧空载实录中，第一因果块是移交候选。保持独立轨迹和峰值读出。尚未证明跨负载或实机控制收益。单轴仿真的受力时长筛查仍有峰值反例，下一项检验幅度估计及模型不确定性与改动率的取舍。新实物、正式外检和受力交互仍须另行安排。
+六轴已把独立电驱与弹性传动接入一个多体动力学系统。新根带载 128 父，允许使用每轴剩余合成容量的 5% 时，单方向改变 34 父，六维改变 78 父。要求每一轴峰值都不升时改动为零。下一项在整臂仿真标定不确定性并检验逐轴负担与卸载。未验证真实可牵引力、电流限额或热边界。新实物、受力交互与正式外检仍须另行安排。
+
+[前期 E0–E19](experiments/r36/e_summary.md) · [单轴测点加权](experiments/r36/e_retest.md) · [AK 首块迁移](experiments/r36/e_holdfamily.md) · [持续时间反例](experiments/r36/e_grid.md)。新六轴结果没有把 AK 参数移交给 PiPER-H，也未证明专用 Transformer 普遍领先。
 
 [上轮 D 系列](experiments/r36/revision.md) · [轨迹与峰值双输出](experiments/r36/tworeads.md) · [AK 同机换波形](experiments/r36/wave.md) · [H 短时电流跨运动族](experiments/r36/samehorizon.md)。下方保留原始登记与历史判决。
 

@@ -2,7 +2,9 @@
 
 [固定研究入口](../../RESEARCH.md) · [实验定义与迁移对照](../../docs/58_AK60-6到PiPER-H迁移验证.md) · [逐日工作](../../logs/daily/)
 
-**当前先读 [E 系列阶段判决和接续](e_summary.md)**。优先核对 [物理辨识](e_retest.md)、[AK 迁移](e_holdfamily.md)、[外力反馈](e_feedback.md) 和 [峰值反例](e_grid.md)。E5 随 E4 发布。E10、E11 已在恢复后复算。
+**当前先读 [E20–E25 接续](e20_summary.md)**。独立复核见 [E20F 和 E25R](e20_recheck.md)，另看[等数量对照](e25_recheck.md)、[连续幅度](e20_continuous.md)和[卸载网格通道更正](e20_phase.md)。固定研究总纲不变。
+
+[前期 E0–E19](e_summary.md)。优先核对 [物理辨识](e_retest.md)、[AK 迁移](e_holdfamily.md)、[外力反馈](e_feedback.md) 和 [峰值反例](e_grid.md)。E5 随 E4 发布。E10、E11 已在恢复后复算。
 
 [第二轮判决与复算](revision.md)。旧 M 队列和第二轮开发对照都已结束。分开看 [峰值训练](peakloss.md)、[AK 源端](wave.md)、[H 目标端](samehorizon.md)、[独立读出](tworeads.md) 和 [物理选案](corrector.md)。D7 收在 D5，D8 收在 D6。事件编号与阶段编号分开。
 
@@ -155,3 +157,5 @@
 ## AS-R36E20FQ · [冻结修正后版本并登记两条新根复核](e20_recheck_plan.md)
 
 ## AS-R36E20F · [冻结单轴和六轴策略后换新仿真根复核](e20_recheck.md)
+
+## AS-R36R3 · [固定E20至E25判决与六轴接续及回归核验](e20_summary.md)
