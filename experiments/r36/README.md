@@ -227,3 +227,5 @@
 ## AS-R36ABC2U · [连续后验更新和任务内主动辨识](b2_online.md)
 
 ## AS-R36ABC2H · [未触发限幅时的物理相容区间](b2_censoring.md)
+
+## AS-R36ABC2I · [连续限幅信息与逐点负担限制的差异](b2_bound.md)
