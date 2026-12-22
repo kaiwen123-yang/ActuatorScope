@@ -203,3 +203,5 @@
 ## AS-R36ABC1S · [配对连续条件下的世界覆盖与学习抽样](abc_lattice.md)
 
 ## AS-R36ABC1L · [连续十拍控制与反馈来源独立复演](abc_closed.md)
+
+## AS-R36ABC1A · [按历史分配世界范围及五组机电信息价值分解](abc_adaptation.md)
