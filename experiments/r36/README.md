@@ -1,5 +1,9 @@
 # AS-R36B 运行记录
 
+**[AS-R36ABC3B1　从 0.09 A 报文走到下一次制动](abc3_b_case.md)** · [三类 Q/K/V、机电耦合与自主推演](abc3_b_algorithm.md) · [创新及撤回条件](abc3_b_evaluation.md) · [项目规则](../../AGENTS.md)
+
+仅设计与教学推导。下列 ABC3D 文件描述总体研究路径，本次进一步规定 B 的读写、分支和训练边界。
+
 **[AS-R36ABC3D　怎样预测和控制](abc3_loop.md)** · [方案总览](abc3_design.md) · [已有证据](abc3_evidence.md) · [B 的生成与更新](abc3_worlds.md) · [A 与 C 怎样使用 B](abc3_control.md) · [验证顺序](abc3_protocol.md)
 
 2026-12-22 研究讨论稿。未开始开发或新实验。先验证给定指令的自主预测，再验证未见控制律的闭环预报，最后验证同一外层控制器下的净增量。以下为原阶段报告。

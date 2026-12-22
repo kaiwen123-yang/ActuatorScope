@@ -2,6 +2,10 @@
 
 ## 开发接续 · AS-R36B
 
+**[B 的专用 Transformer　用一次换向手算 Q、K、V](experiments/r36/abc3_b_case.md)** · [算法与物理耦合](experiments/r36/abc3_b_algorithm.md) · [学习目标和创新边界](experiments/r36/abc3_b_evaluation.md) · [研究接续规则](AGENTS.md)
+
+AS-R36ABC3B1 是讨论稿。先用实际已经到达的反馈形成状态，预测新指令下的电流、传动轴矩和运动，再检验未见控制律及真实闭环价值。可手算的证据重权只作对账。事件记忆、动力学修正和专用结构仍须分别验证。项目保持暂停。
+
 **[AS-R36ABC3D　一次电机换向，从发指令到预测再到闭环](experiments/r36/abc3_loop.md)** · [研究设计总览](experiments/r36/abc3_design.md) · [世界生成与更新](experiments/r36/abc3_worlds.md) · [峰值与双重干预](experiments/r36/abc3_control.md) · [实验方案](experiments/r36/abc3_protocol.md)
 
 2026-12-22 讨论稿。先让 B 仅凭已到反馈和未来指令，独立生成电流、传动轴矩和负载运动。再接入未参与辨识的控制律，预报完整闭环，最后固定外层控制器检验换用 B 的实际价值。[五档分歧和峰值误拒](experiments/r36/abc3_evidence.md)保留为原因诊断。滚动参考整形与新的读写结构均为提案。开发、训练、仿真、正式外检与实物保持暂停。
