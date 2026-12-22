@@ -1,6 +1,10 @@
 # AS-R36B 运行记录
 
-**[当前阶段结论与复核](abc_conclusion.md)** · [闭环](abc_closed.md) · [世界覆盖](abc_lattice.md) · [控制信息分解](abc_orthogonal.md) · [初始学习器](abc_finite.md)
+**[AS-R36ABC2 本轮检查页](abc2_review.md)** · [配对结果 CSV](abc2_comparisons.csv) · [整机分布及消融](b4_posterior.md) · [控制交叉比较](b4_interval.md) · [原始事件日志](../../logs/daily/2026-12-22.md)
+
+本轮已暂停。以下保留此前各阶段和本轮分项索引，独立复核和已见模拟池分别标记。
+
+**[AS-R36ABC1 阶段结论与复核](abc_conclusion.md)** · [闭环](abc_closed.md) · [世界覆盖](abc_lattice.md) · [控制信息分解](abc_orthogonal.md) · [初始学习器](abc_finite.md)
 
 **[AS-R36ABC1 · 下一阶段联合研究方案](abc_design.md)** · [算法推导](abc_worlds.md) · [实验与判定](abc_protocol.md)。原设计与各项实跑分列。
 
@@ -285,3 +289,5 @@
 ## AS-R36ABC2N3 · [固定估计器与固定区间的交叉核验](b4_interval.md)
 
 ## AS-R36ABC2N4 · [核验整机六版三种子和十四份分布结果](b4_posterior.md)
+
+## AS-R36ABC2END · [完成已排队实验并暂停，交付单轴检查页](abc2_review.md)

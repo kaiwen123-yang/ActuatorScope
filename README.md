@@ -2,13 +2,17 @@
 
 ## 开发接续 · AS-R36B
 
+**2026-12-22　单轴联合研究已暂停。** [本轮检查页](experiments/r36/abc2_review.md) · [60 项配对结果 CSV](experiments/r36/abc2_comparisons.csv) · [逐日记录](logs/daily/2026-12-22.md)
+
+本轮全部离线模拟、训练与评分已结束。完整反馈预演有明确的平均控制收益。三种表示下，专用 Transformer 均未证明可以在六种过渡中稳定超过同表示强物理模型，并使电流和轴矩负担同时不升。分项结果见[整机分布](experiments/r36/b4_posterior.md)、[均值点](experiments/r36/b4_point.md)、[八个整机世界](experiments/r36/b4_cloud.md)、[相容限幅区间](experiments/r36/b4_interval.md)、[主动辨识全程](experiments/r36/b3_paid.md)和[一次干预后交回原策略](experiments/r36/b4_recourse.md)。
+
 **[非同步变化的配对诊断](experiments/r36/b5_pairs.md)** · [整机更新协议](experiments/r36/b4_model.md) · [真实参数及未来噪声的诊断](experiments/r36/b3_privileged.md) · [连续分布核验](experiments/r36/b3_calibration.md)
 
-按本轮结束后暂停的安排，现有队列完成后仅做核验、记录与同步。非同步换载与漂移只做同历史模拟配对，尚未训练新控制器。新训练、独立新根和实物均不自动开始。
+非同步换载与漂移只完成同历史配对诊断。预留的新训练根未启动，正式外检和实物保持未启用。以下按各阶段的策略版本与样本范围阅读。
 
 **[联合后验与首次控制分歧](experiments/r36/b3_disagreement.md)** · [连续世界生成](experiments/r36/b3_law.md) · [同史条件几何](experiments/r36/b3_geometry.md) · [主动辨识的全段核算](experiments/r36/b3_recovery.md)
 
-已见两组各 2048 个模拟父。直接用联合后验替换原八世界均值，跟踪多 0.04303、0.01198 mrad，多数平均损失来自首处分歧之后的后续命令。增加一次性交接规则后，物理和学习方法均能改善部分指标。六工况与负担同时检验仍未证明专用 Transformer 稳定领先。
+已见两组各 2048 个模拟父。直接用联合后验替换原八世界均值，跟踪多 0.04303、0.01198 mrad，在固定未来命令的分解中，多数平均损失落在首处分歧之后。改为交回原策略重新规划后，首拍本身也能通过反馈改变后续命令。增加一次性交接规则后，物理和学习方法均能改善部分指标。六工况与负担同时检验仍未证明专用 Transformer 稳定领先。
 
 **[持续反馈中的多次干预和 24 个读出模型](experiments/r36/b3_closed.md)** · [联合限幅与漂移方案](experiments/r36/b3_protocol.md)
 
