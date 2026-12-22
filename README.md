@@ -2,9 +2,13 @@
 
 ## 开发接续 · AS-R36B
 
+**[ABC2 十二拍持续更新](experiments/r36/b2_live.md)** · [机制和动作干预](experiments/r36/b2_suffix.md) · [多世界虚拟反馈](experiments/r36/b2_virtual.md) · [时机与专用学习器](experiments/r36/b2_timing.md) · [条件余量](experiments/r36/b2_wait_room.md)
+
+已见两组各 2048 个模拟父。相容世界内让控制器接收自己产生的报文再重算，比逐拍点重拟合平均改善 1.08929 和 0.97455 mrad，八项负担均值下降。开发组仍有 538/12288 个条件至少一项升高。收益来自虚拟闭环控制，专用网络的稳定增量待检验。
+
 **[ABC2 两个新根的固定复核](experiments/r36/b2_results.md)** · [程序及权重签收](experiments/r36/b2_registry.md) · [多拍接续](experiments/r36/b2_long_plan.md)
 
-同一物理级联下，专用决策读出在两批各 2048 个模拟父的跟踪 RMS 多 0.01202 与 0.00958 mrad，八项零增负担条件未通过。保留两批反例。下一项检验连续更新与多拍控制。
+同一物理级联下，专用决策读出在两批各 2048 个模拟父的跟踪 RMS 多 0.01202 与 0.00958 mrad，八项零增负担条件未通过。保留两批反例。延伸的连续更新与多拍控制见上。
 
 **[AS-R36ABC2 连续机电世界与控制判据](experiments/r36/b2_stable.md)** · [当前协议](experiments/r36/b2_protocol.md) · [强物理拟合](experiments/r36/b2_points.md) · [主动探测](experiments/r36/b2_probe.md) · [连续提议](experiments/r36/b2_worlds.md) · [新反馈](experiments/r36/b2_online.md) · [限幅相容区间](experiments/r36/b2_censoring.md) · [信息价值](experiments/r36/b2_bound.md)
 
