@@ -193,3 +193,5 @@
 ## AS-R36REV1 · [科学问题、创新假设与闭环证据审查](science_review.md)
 
 ## AS-R36ABC1V · [单轴信息、点估计和分支反馈的第一次复核](abc_value.md)
+
+## AS-R36ABC1B · [完成 24 份有限支撑联合学习与复核前签收](abc_finite.md)
