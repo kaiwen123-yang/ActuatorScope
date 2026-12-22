@@ -215,3 +215,5 @@
 ## AS-R36ABC2Q · [连续机电世界与零增负担控制开发登记](b2_protocol.md)
 
 ## AS-R36ABC2V · [连续机电模拟与同等负担下的跟踪余量](b2_space.md)
+
+## AS-R36ABC2D · [连续隐量、干预配对与学习前核验](b2_learning.md)
