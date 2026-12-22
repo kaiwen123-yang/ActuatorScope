@@ -1,0 +1,54 @@
+{
+  "code": [
+    "fc0dbe897cca32e6f1d963298d4267d12e2862ff4db7495c19c1f1a35bfcb911",
+    "763fc8b114c2ab845a55bf6dd5e319bb97543c7923e4ac94cfe9113ee75d729c",
+    "ba0f255e013339568936ae01f8f14628fde88806c08470a741a91d17fa06ce5a",
+    "666dc8a0baf90bc3f8d5cc621ce3b0678c424fa3d44b145a96a7a17c2c85ff8d",
+    "eb9ef736dcf459b266f8889a8f59b708939e187f76032f34b2bd0518b74a545c",
+    "a145add81cc631cdb3fb0284646f3a02206f7bfad4782e5ebfae15753b950f9f",
+    "13962a3c5c0bc1a0ca0ea0823f50144b38a59e16854227492ebc4cdd3ef65319",
+    "4b593cde10852760eecaae8716a8fd3022f63b69ef167f89cf70cc0cbf6fa125",
+    "5191b9b5d8442e5ab11f0840c3d434dfd6ddd41b0fef6c5cc065723e88f08b6d"
+  ],
+  "hardware": false,
+  "results": {
+    "id1": {
+      "clock_profiles": 10985,
+      "exactly_one": 15,
+      "lower": 1.0327581749921415,
+      "mean_estimator": 1.0380628893674446,
+      "minimum_pooled": 1.3214336851332484,
+      "n": 2048,
+      "source": "4fb074f88cf18c9e2f01d87b686b1c340d0d94a6e761f4eb35ea8bc038d401ef"
+    },
+    "id2": {
+      "clock_profiles": 10916,
+      "exactly_one": 22,
+      "lower": 1.0374603004076772,
+      "mean_estimator": 1.0425358122059003,
+      "minimum_pooled": 1.3355017991758766,
+      "n": 2048,
+      "source": "754441b36948166f0bf103531f4d9774ff8c19045b359160f5ed7a3719444322"
+    },
+    "ood1": {
+      "clock_profiles": 7100,
+      "exactly_one": 57,
+      "lower": 0.46460919988445804,
+      "mean_estimator": 0.4719797158473486,
+      "minimum_pooled": 0.6159468192808717,
+      "n": 2048,
+      "source": "a18eac26f5e933a17f57c4c447fb607c3f941d26f3487f330b3a961db2c121f4"
+    },
+    "ood2": {
+      "clock_profiles": 7131,
+      "exactly_one": 63,
+      "lower": 0.4639889093490859,
+      "mean_estimator": 0.4713905378884726,
+      "minimum_pooled": 0.617755521672484,
+      "n": 2048,
+      "source": "4eb84caf18ae2e64ec3f4c96a268f03ccb055c071b02cb12aaee5c94f924d451"
+    }
+  },
+  "scope": "synthetic oracle, diagnostics only",
+  "sealed": false
+}

@@ -1,5 +1,7 @@
 # ActuatorScope 实验记录与复算入口
 
+**AS-R36P1HR**　[证据图结果、时钟条件下界与耗时](p1h_review.md) · [冻结拓宽对照](p1i_plan.md)。
+
 **AS-R36P1H1**　[怎样用十组机理证据形成一份可推演的物理状态分布](p1h_method.md)。
 
 **AS-R36P1GR**　[P1G 结果及特权诊断](p1g_review.md) · [P1H 登记](p1h_plan.md)。直接有符号传递没有稳定优于强对照。
