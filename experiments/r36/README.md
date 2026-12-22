@@ -1,5 +1,7 @@
 # AS-R36B 运行记录
 
+**[AS-R36ABC1 · 下一阶段联合研究方案](abc_design.md)** · [算法推导](abc_worlds.md) · [实验与判定](abc_protocol.md)。2026-12-22 仅登记待讨论设计。下一轮仍需另行安排，已有结果以对应运行记录为准。
+
 [固定研究入口](../../RESEARCH.md) · [实验定义与迁移对照](../../docs/58_AK60-6到PiPER-H迁移验证.md) · [逐日工作](../../logs/daily/)
 
 **[2026-12-22 阶段审查与复算](science_review.md)** · [E26J 十秒牵引与双退出](e26_reserve.md) · [E26B 六轴联合辨识](e26_model.md) · [E26D 动作差与 E26J 控制归因](review_effects.json)。主问题、技术验证与任务结果分别列示。建议与原登记分列。

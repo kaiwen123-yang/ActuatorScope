@@ -2,6 +2,10 @@
 
 ## 开发接续 · AS-R36B
 
+**[下一阶段联合研究方案 · AS-R36ABC1](experiments/r36/abc_design.md)** · [B 的世界生成与新反馈更新](experiments/r36/abc_worlds.md) · [训练、干预与闭环验收](experiments/r36/abc_protocol.md)
+
+2026-12-22 的当前工作限于方案讨论。以 B 为核心，A 识别有限历史中的有效证据及剩余歧义，B 生成相容的整机解释并从同一切点推演，C 通过机制与动作双重干预学习，并在相同控制器下检验整段控制增量。先看单轴信息价值与多解必要性，再验证六轴组合。跨设备权重迁移单列。新方案尚未开发或实跑，原 R36B 冻结文件与实验记录保留。
+
 **[2026-12-22 阶段审查 · AS-R36REV1](experiments/r36/science_review.md)** · [E26J 十秒牵引](experiments/r36/e26_reserve.md) · [动作差与控制归因](experiments/r36/review_effects.json)
 
 当前要检验的是有限反馈能否支持对未执行控制的运动、受力与电流差异作出可靠判断，并改善闭环。AK60-6 用于分离机电机制，PiPER-H 用于验证多关节组合。T5/T6 单列检验加入 AK 实测数据的增量。
