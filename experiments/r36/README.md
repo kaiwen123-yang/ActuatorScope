@@ -213,3 +213,5 @@
 ## AS-R36ABC1Z · [独立复位标定、完整对照回查与单轴阶段结论](abc_conclusion.md)
 
 ## AS-R36ABC2Q · [连续机电世界与零增负担控制开发登记](b2_protocol.md)
+
+## AS-R36ABC2V · [连续机电模拟与同等负担下的跟踪余量](b2_space.md)
