@@ -199,3 +199,5 @@
 ## AS-R36ABC1R · [同族与库外的固定版本复核](abc_frozen.md)
 
 ## AS-R36ABC1LQ · [登记十拍反馈的实际执行分支对照](abc_loop_plan.md)
+
+## AS-R36ABC1S · [配对连续条件下的世界覆盖与学习抽样](abc_lattice.md)
