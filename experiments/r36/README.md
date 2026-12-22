@@ -1,5 +1,7 @@
 # ActuatorScope 实验记录与复算入口
 
+**AS-R36P1H1**　[怎样用十组机理证据形成一份可推演的物理状态分布](p1h_method.md)。
+
 **AS-R36P1GR**　[P1G 结果及特权诊断](p1g_review.md) · [P1H 登记](p1h_plan.md)。直接有符号传递没有稳定优于强对照。
 
 **AS-R36P1G2**　[连续双惯量与时钟](p1g_method.md) · [按机理分歧传递历史证据](p1g_model.md)。仅合成 P1。
