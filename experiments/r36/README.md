@@ -233,3 +233,5 @@
 ## AS-R36ABC2C · [反馈数值更正与控制器强对照](b2_stable.md)
 
 ## AS-R36ABC2F · [登记相同强控制器的两根独立复核](b2_confirmation.md)
+
+## AS-R36ABC2K · [完成第二组 24 份作用读出并锁定复核版本](b2_registry.md)
