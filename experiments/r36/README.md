@@ -231,3 +231,5 @@
 ## AS-R36ABC2I · [连续限幅信息与逐点负担限制的差异](b2_bound.md)
 
 ## AS-R36ABC2C · [反馈数值更正与控制器强对照](b2_stable.md)
+
+## AS-R36ABC2F · [登记相同强控制器的两根独立复核](b2_confirmation.md)
