@@ -197,3 +197,5 @@
 ## AS-R36ABC1B · [完成 24 份有限支撑联合学习与复核前签收](abc_finite.md)
 
 ## AS-R36ABC1R · [同族与库外的固定版本复核](abc_frozen.md)
+
+## AS-R36ABC1LQ · [登记十拍反馈的实际执行分支对照](abc_loop_plan.md)
