@@ -217,3 +217,5 @@
 ## AS-R36ABC2V · [连续机电模拟与同等负担下的跟踪余量](b2_space.md)
 
 ## AS-R36ABC2D · [连续隐量、干预配对与学习前核验](b2_learning.md)
+
+## AS-R36ABC2P · [稳健物理点估计与八项负担反例](b2_points.md)
