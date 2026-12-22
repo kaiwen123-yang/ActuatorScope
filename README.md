@@ -2,6 +2,10 @@
 
 ## 开发接续 · AS-R36B
 
+**[AS-R36ABC3D　一次电机换向，从发指令到预测再到闭环](experiments/r36/abc3_loop.md)** · [研究设计总览](experiments/r36/abc3_design.md) · [世界生成与更新](experiments/r36/abc3_worlds.md) · [峰值与双重干预](experiments/r36/abc3_control.md) · [实验方案](experiments/r36/abc3_protocol.md)
+
+2026-12-22 讨论稿。先让 B 仅凭已到反馈和未来指令，独立生成电流、传动轴矩和负载运动。再接入未参与辨识的控制律，预报完整闭环，最后固定外层控制器检验换用 B 的实际价值。[五档分歧和峰值误拒](experiments/r36/abc3_evidence.md)保留为原因诊断。滚动参考整形与新的读写结构均为提案。开发、训练、仿真、正式外检与实物保持暂停。
+
 **2026-12-22　单轴联合研究已暂停。** [本轮检查页](experiments/r36/abc2_review.md) · [60 项配对结果 CSV](experiments/r36/abc2_comparisons.csv) · [逐日记录](logs/daily/2026-12-22.md)
 
 本轮全部离线模拟、训练与评分已结束。完整反馈预演有明确的平均控制收益。三种表示下，专用 Transformer 均未证明可以在六种过渡中稳定超过同表示强物理模型，并使电流和轴矩负担同时不升。分项结果见[整机分布](experiments/r36/b4_posterior.md)、[均值点](experiments/r36/b4_point.md)、[八个整机世界](experiments/r36/b4_cloud.md)、[相容限幅区间](experiments/r36/b4_interval.md)、[主动辨识全程](experiments/r36/b3_paid.md)和[一次干预后交回原策略](experiments/r36/b4_recourse.md)。
