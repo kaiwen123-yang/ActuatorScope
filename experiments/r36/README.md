@@ -277,3 +277,5 @@
 ## AS-R36ABC2C2 · [一次干预后交还原策略的全部分支复核](b4_recourse.md)
 
 ## AS-R36ABC2L7 · [分离限幅水平和漂移率分布更新的控制效果](b3_refresh.md)
+
+## AS-R36ABC2N1 · [整机后验均值的同控制器比较](b4_point.md)
