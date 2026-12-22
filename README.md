@@ -2,6 +2,10 @@
 
 ## 开发接续 · AS-R36B
 
+**[ABC2 两个新根的固定复核](experiments/r36/b2_results.md)** · [程序及权重签收](experiments/r36/b2_registry.md) · [多拍接续](experiments/r36/b2_long_plan.md)
+
+同一物理级联下，专用决策读出在两批各 2048 个模拟父的跟踪 RMS 多 0.01202 与 0.00958 mrad，八项零增负担条件未通过。保留两批反例。下一项检验连续更新与多拍控制。
+
 **[AS-R36ABC2 连续机电世界与控制判据](experiments/r36/b2_stable.md)** · [当前协议](experiments/r36/b2_protocol.md) · [强物理拟合](experiments/r36/b2_points.md) · [主动探测](experiments/r36/b2_probe.md) · [连续提议](experiments/r36/b2_worlds.md) · [新反馈](experiments/r36/b2_online.md) · [限幅相容区间](experiments/r36/b2_censoring.md) · [信息价值](experiments/r36/b2_bound.md)
 
 从 1892602 启动新离线阶段。复位误差、换载、参数漂移与连续运行配对，电流及轴矩分别检查任务段、含辨识的全段峰值和 RMS。开发组的控制规则已有改进，专用网络相对强物理基线尚未获得稳定增益。反馈后按逐世界差值作双精度汇总，早期数值更正见当前报告。实物与正式封存仍未启用。
