@@ -1,5 +1,7 @@
 # ActuatorScope
 
+**AS-R36P1C · 合成 P1**　[物理起点、同信息神经对照及早期转折](experiments/r36/p1c_review.md)。预载记忆有用。专用 Transformer 未过主判，冻结物理加 GRU 候选进行新根复核，保持外检与硬件关闭。
+
 **AS-R36P1R · D57 离线 P1**　[带载换向结果与后续对照](experiments/r36/p1_results.md)。在已知力学和前史转折的模拟中，三种子专用 Transformer 的动作差误差在四个开发根均高于物理模型平均与 GRU。下一项用相同物理先验比较修正能力。没有实物结论。
 
 **AS-R36P1Q · 已恢复 D57 离线 P1。** [50 Hz 带载换向、预载和静置松弛的开发登记](experiments/r36/p1_plan.md)。仅开展给定命令的前向验证。旧设计页的暂停状态按原日期理解。实物和正式外检保持关闭。

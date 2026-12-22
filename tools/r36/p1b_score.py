@@ -4,6 +4,7 @@ import numpy as np, torch as t, json, time, os
 import concurrent.futures as cf
 import p1_data as a,p1b_data as b,p1_net as old,p1b_net as net,p1_score as sc
 H=b.FOLDER
+(H/'pred_v2').mkdir(exist_ok=True)
 TAGS=(*b.ROOTS,*b.STRESS)
 REFERENCES=('physical','plain','gru','mlp','wrong','noalign')
 LEGACY=('signed','plain','gru')
@@ -13,7 +14,7 @@ def status():
     r=json.loads((H/'state'/'trained.json').read_text())
     assert {a.hashfile(net.path(m,s))for m in net.MODES for s in a.SEEDS}=={x['sha']for x in r['models']}
     return r
-def file(tag,k,s):return H/'pred'/f'{tag}_{k}_{s}.npz'
+def file(tag,k,s):return H/'pred_v2'/f'{tag}_{k}_{s}.npz'
 def sig(tag,k,s):
     f=old.path(k[4:],s)if k.startswith('old_')else net.path(k,s)
     return [a.hashfile(f),a.hashfile(H/'data'/('prior_'+tag+'.npz')),a.hashfile(__file__)]
@@ -27,6 +28,12 @@ def predict():
     data={}
     for tag in TAGS:
         x,w,j=net.inputs(tag,'cuda')
+        if tag=='short':
+            # Inactive rows have a numerical variance sentinel for the physics solve only.
+            # Neither this sentinel nor an invented observation is an input token.
+            assert not x[:,:4,:37].any()
+            x[:,:4]=0.
+        assert bool(t.isfinite(x).all()) and x.abs().max()<100
         data[tag]=(x,w,net.features(w))
     for k in (*net.MODES,*('old_'+x for x in LEGACY)):
         for s in a.SEEDS:
@@ -43,7 +50,7 @@ def predict():
                     else:out=m(x,w,phi)
                     blocks.append(out)
                 val=t.cat(blocks).cpu().numpy()
-                assert np.min(val)>=0 and np.isfinite(val).all()
+                assert np.min(val)>=0 and np.isfinite(val).all(),(tag,k,s)
                 a.co.save(file(tag,k,s),weights=val,sig=np.array(sig(tag,k,s)))
             print('PRED',k,s,flush=True)
 def seq(tag):
