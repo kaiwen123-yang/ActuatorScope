@@ -1,0 +1,47 @@
+{
+  "calibration_counts": [
+    0,
+    1,
+    2
+  ],
+  "hardware": false,
+  "hold_frames": 1000,
+  "identical_first_three": true,
+  "maximum_abs_deg_erpm_A": [
+    4.348326143599479e-10,
+    3.459294504182253e-07,
+    7.589251449502399e-11
+  ],
+  "ode_cases": 150,
+  "scope": "offline synthetic only",
+  "sealed": false,
+  "signed_weights": [
+    [
+      -2.999999999999998,
+      1.9999999999999971
+    ],
+    [
+      1.0,
+      0.5000000000000006
+    ]
+  ],
+  "sources": [
+    "8d8cad7319850500cc5d2fbdc529a9afb25fe2a9eaa03e46f47999977f58cda6",
+    "763fc8b114c2ab845a55bf6dd5e319bb97543c7923e4ac94cfe9113ee75d729c",
+    "599b13c3dbad9eb127507a1a23ddde31092d46b67601687c9f8875db7d4d9016",
+    "ba0f255e013339568936ae01f8f14628fde88806c08470a741a91d17fa06ce5a",
+    "e26e56b2b3c37b1174941b218d88453649c07ad5593499b8d9bd7a5da9fb9fea"
+  ],
+  "switch_gamma": 0.6377478912722259,
+  "terminal_deg": [
+    [
+      0.49132436738166774,
+      1.6377478912722259
+    ],
+    [
+      0.49132436738166774,
+      1.817583538798002
+    ]
+  ],
+  "version": "AS-R36P1A"
+}
