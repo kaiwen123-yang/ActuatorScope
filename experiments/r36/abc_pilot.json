@@ -1,0 +1,3619 @@
+{
+  "design": "AS-R36B",
+  "groups": {
+    "burst": {
+      "-1": {
+        "ambiguous": 2,
+        "difference": {
+          "MAP-V1": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V0-V1": {
+            "better": 7,
+            "changed": 14,
+            "delta": [
+              0.050397704588249326,
+              -0.07127926253015175,
+              0.18923387564136632
+            ],
+            "worse": 7,
+            "worst5": -0.9585914611816406
+          },
+          "V0-V2_clock": {
+            "better": 2,
+            "changed": 2,
+            "delta": [
+              0.011799206957221031,
+              0.0,
+              0.03253115713596344
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V0-V3_state": {
+            "better": 12,
+            "changed": 12,
+            "delta": [
+              0.17760909791104496,
+              0.05477054866496474,
+              0.33427497645025134
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V0-V4_partial": {
+            "better": 7,
+            "changed": 8,
+            "delta": [
+              0.12735113757662475,
+              0.0006923987821210178,
+              0.28653066267142985
+            ],
+            "worse": 1,
+            "worst5": -0.27706354004996164
+          },
+          "V1-V5": {
+            "better": 12,
+            "changed": 12,
+            "delta": [
+              0.12721139332279563,
+              0.02898693921742961,
+              0.2590217634104192
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V1-replan": {
+            "better": 8,
+            "changed": 8,
+            "delta": [
+              0.049503402318805456,
+              0.01266479465411976,
+              0.09807536724256351
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V5-V6": {
+            "better": 21,
+            "changed": null,
+            "delta": [
+              0.07363849284593016,
+              0.033245900776819326,
+              0.12254292958241418
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "coarse_full-coarse_live": {
+            "better": 8,
+            "changed": 8,
+            "delta": [
+              0.049503402318805456,
+              0.01266479465411976,
+              0.09807536724256351
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "coarse_full-robust": {
+            "better": 10,
+            "changed": 10,
+            "delta": [
+              0.12511774012818933,
+              0.02644779075635597,
+              0.2571629210258833
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "coarse_map-coarse_full": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "coarse_mean-coarse_full": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "mean-V1": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "median_world-V1": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "prior-V1": {
+            "better": 25,
+            "changed": 27,
+            "delta": [
+              0.20746012101881206,
+              0.04808295810944401,
+              0.367438846710138
+            ],
+            "worse": 2,
+            "worst5": -0.9441240855625698
+          }
+        },
+        "exact_multiple": 1,
+        "means": {
+          "EVPI": 0.00342410310884185,
+          "MAP": 27.83222856745124,
+          "V0": 27.882626272039488,
+          "V1": 27.83222856745124,
+          "V2_clock": 27.870827065082267,
+          "V3_state": 27.705017174128443,
+          "V4_partial": 27.755275134462863,
+          "V5": 27.705017174128443,
+          "V6": 27.631378681282513,
+          "angle_only": 27.82328174309805,
+          "coarse_full": 27.83222856745124,
+          "coarse_live": 27.782725165132433,
+          "coarse_map": 27.83222856745124,
+          "coarse_mean": 27.83222856745124,
+          "conflict": 0.006192400914250402,
+          "ess": 1.3426858711923253,
+          "exact_match": 1.0078125,
+          "gap": 2.128951552519265,
+          "keep": 33.26283586793579,
+          "map_risk": 0.0,
+          "mean": 27.83222856745124,
+          "mean_risk": 0.0,
+          "median_world": 27.83222856745124,
+          "mode": 15.53125,
+          "preload": 27.868871833896264,
+          "prior": 28.03968868847005,
+          "ptrue": 0.27221258581380964,
+          "replan": 27.782725165132433,
+          "robust": 27.70711082732305,
+          "task": 1.5
+        },
+        "n": 128
+      },
+      "0": {
+        "ambiguous": 1,
+        "difference": {
+          "MAP-V1": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V0-V1": {
+            "better": 2,
+            "changed": 3,
+            "delta": [
+              0.016292087733745575
+            ],
+            "worse": 1,
+            "worst5": -0.07366728782653809
+          },
+          "V0-V2_clock": {
+            "better": 1,
+            "changed": 1,
+            "delta": [
+              0.011465854942798615
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V0-V3_state": {
+            "better": 3,
+            "changed": 3,
+            "delta": [
+              0.20549298077821732
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V0-V4_partial": {
+            "better": 3,
+            "changed": 3,
+            "delta": [
+              0.20549298077821732
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V1-V5": {
+            "better": 2,
+            "changed": 2,
+            "delta": [
+              0.18920089304447174
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V1-replan": {
+            "better": 1,
+            "changed": 1,
+            "delta": [
+              0.00460420548915863
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V5-V6": {
+            "better": 6,
+            "changed": null,
+            "delta": [
+              0.12027103081345558
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "coarse_full-coarse_live": {
+            "better": 1,
+            "changed": 1,
+            "delta": [
+              0.00460420548915863
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "coarse_full-robust": {
+            "better": 2,
+            "changed": 2,
+            "delta": [
+              0.18920089304447174
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "coarse_map-coarse_full": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "coarse_mean-coarse_full": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "mean-V1": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "median_world-V1": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "prior-V1": {
+            "better": 8,
+            "changed": 9,
+            "delta": [
+              0.08309580385684967
+            ],
+            "worse": 1,
+            "worst5": -2.9535470008850098
+          }
+        },
+        "exact_multiple": 0,
+        "means": {
+          "EVPI": 0.0016510498728763146,
+          "MAP": 29.1168551328592,
+          "V0": 29.133147220592946,
+          "V1": 29.1168551328592,
+          "V2_clock": 29.121681365650147,
+          "V3_state": 28.92765423981473,
+          "V4_partial": 28.92765423981473,
+          "V5": 28.92765423981473,
+          "V6": 28.807383209001273,
+          "angle_only": 29.126285571139306,
+          "coarse_full": 29.1168551328592,
+          "coarse_live": 29.11225092737004,
+          "coarse_map": 29.1168551328592,
+          "coarse_mean": 29.1168551328592,
+          "conflict": 0.011082082777948168,
+          "ess": 1.365224079225679,
+          "exact_match": 1.0,
+          "gap": 1.6627040161601254,
+          "keep": 34.16822087718174,
+          "map_risk": 0.0,
+          "mean": 29.1168551328592,
+          "mean_risk": 0.0,
+          "median_world": 29.1168551328592,
+          "mode": 14.75,
+          "preload": 29.121681365650147,
+          "prior": 29.19995093671605,
+          "ptrue": 0.42676141083703345,
+          "replan": 29.11225092737004,
+          "robust": 28.92765423981473,
+          "task": 0.0
+        },
+        "n": 32
+      },
+      "1": {
+        "ambiguous": 0,
+        "difference": {
+          "MAP-V1": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V0-V1": {
+            "better": 1,
+            "changed": 3,
+            "delta": [
+              -0.022498250007629395
+            ],
+            "worse": 2,
+            "worst5": -0.60531085729599
+          },
+          "V0-V2_clock": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V0-V3_state": {
+            "better": 3,
+            "changed": 3,
+            "delta": [
+              0.038070546463131905
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V0-V4_partial": {
+            "better": 1,
+            "changed": 1,
+            "delta": [
+              0.01533367857336998
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V1-V5": {
+            "better": 4,
+            "changed": 4,
+            "delta": [
+              0.0605687964707613
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V1-replan": {
+            "better": 2,
+            "changed": 2,
+            "delta": [
+              0.03398194722831249
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V5-V6": {
+            "better": 4,
+            "changed": null,
+            "delta": [
+              0.05465780384838581
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "coarse_full-coarse_live": {
+            "better": 2,
+            "changed": 2,
+            "delta": [
+              0.03398194722831249
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "coarse_full-robust": {
+            "better": 4,
+            "changed": 4,
+            "delta": [
+              0.0605687964707613
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "coarse_map-coarse_full": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "coarse_mean-coarse_full": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "mean-V1": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "median_world-V1": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "prior-V1": {
+            "better": 2,
+            "changed": 2,
+            "delta": [
+              0.091770782135427
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          }
+        },
+        "exact_multiple": 0,
+        "means": {
+          "EVPI": 0.0042017909556765765,
+          "MAP": 28.053052485454828,
+          "V0": 28.030554235447198,
+          "V1": 28.053052485454828,
+          "V2_clock": 28.030554235447198,
+          "V3_state": 27.992483688984066,
+          "V4_partial": 28.015220556873828,
+          "V5": 27.992483688984066,
+          "V6": 27.93782588513568,
+          "angle_only": 28.17707316065207,
+          "coarse_full": 28.053052485454828,
+          "coarse_live": 28.019070538226515,
+          "coarse_map": 28.053052485454828,
+          "coarse_mean": 28.053052485454828,
+          "conflict": 0.002706368177109581,
+          "ess": 1.4204831057242582,
+          "exact_match": 1.0,
+          "gap": 2.4757683261968366,
+          "keep": 33.45272451732308,
+          "map_risk": 0.0,
+          "mean": 28.053052485454828,
+          "mean_risk": 0.0,
+          "median_world": 28.053052485454828,
+          "mode": 15.0,
+          "preload": 28.030554235447198,
+          "prior": 28.144823267590255,
+          "ptrue": 0.18218220372622412,
+          "replan": 28.019070538226515,
+          "robust": 27.992483688984066,
+          "task": 1.0
+        },
+        "n": 32
+      },
+      "2": {
+        "ambiguous": 1,
+        "difference": {
+          "MAP-V1": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V0-V1": {
+            "better": 2,
+            "changed": 4,
+            "delta": [
+              0.1930908067151904
+            ],
+            "worse": 2,
+            "worst5": -0.13399380445480347
+          },
+          "V0-V2_clock": {
+            "better": 1,
+            "changed": 1,
+            "delta": [
+              0.03573097288608551
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V0-V3_state": {
+            "better": 2,
+            "changed": 2,
+            "delta": [
+              0.20146541949361563
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V0-V4_partial": {
+            "better": 2,
+            "changed": 2,
+            "delta": [
+              0.20146541949361563
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V1-V5": {
+            "better": 2,
+            "changed": 2,
+            "delta": [
+              0.008374612778425217
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V1-replan": {
+            "better": 1,
+            "changed": 1,
+            "delta": [
+              0.004060283303260803
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V5-V6": {
+            "better": 7,
+            "changed": null,
+            "delta": [
+              0.09422681387513876
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "coarse_full-coarse_live": {
+            "better": 1,
+            "changed": 1,
+            "delta": [
+              0.004060283303260803
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "coarse_full-robust": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "coarse_map-coarse_full": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "coarse_mean-coarse_full": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "mean-V1": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "median_world-V1": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "prior-V1": {
+            "better": 7,
+            "changed": 7,
+            "delta": [
+              0.3002558574080467
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          }
+        },
+        "exact_multiple": 1,
+        "means": {
+          "EVPI": 0.007478092666330621,
+          "MAP": 26.635209714993834,
+          "V0": 26.828300521709025,
+          "V1": 26.635209714993834,
+          "V2_clock": 26.79256954882294,
+          "V3_state": 26.62683510221541,
+          "V4_partial": 26.62683510221541,
+          "V5": 26.62683510221541,
+          "V6": 26.53260828834027,
+          "angle_only": 26.67094068787992,
+          "coarse_full": 26.635209714993834,
+          "coarse_live": 26.631149431690574,
+          "coarse_map": 26.635209714993834,
+          "coarse_mean": 26.635209714993834,
+          "conflict": 0.00592024436074565,
+          "ess": 1.2858289718189815,
+          "exact_match": 1.03125,
+          "gap": 2.1417060089526547,
+          "keep": 31.306098403874785,
+          "map_risk": 0.0,
+          "mean": 26.635209714993834,
+          "mean_risk": 0.0,
+          "median_world": 26.635209714993834,
+          "mode": 16.71875,
+          "preload": 26.878634517081082,
+          "prior": 26.93546557240188,
+          "ptrue": 0.3780043765782566,
+          "replan": 26.631149431690574,
+          "robust": 26.635209714993834,
+          "task": 2.0
+        },
+        "n": 32
+      },
+      "3": {
+        "ambiguous": 0,
+        "difference": {
+          "MAP-V1": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V0-V1": {
+            "better": 2,
+            "changed": 4,
+            "delta": [
+              0.014706173911690712
+            ],
+            "worse": 2,
+            "worst5": -2.5420981645584106
+          },
+          "V0-V2_clock": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V0-V3_state": {
+            "better": 4,
+            "changed": 4,
+            "delta": [
+              0.265407444909215
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V0-V4_partial": {
+            "better": 1,
+            "changed": 2,
+            "delta": [
+              0.08711247146129608
+            ],
+            "worse": 1,
+            "worst5": -0.9697223901748657
+          },
+          "V1-V5": {
+            "better": 4,
+            "changed": 4,
+            "delta": [
+              0.25070127099752426
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V1-replan": {
+            "better": 4,
+            "changed": 4,
+            "delta": [
+              0.1553671732544899
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V5-V6": {
+            "better": 4,
+            "changed": null,
+            "delta": [
+              0.025398322846740484
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "coarse_full-coarse_live": {
+            "better": 4,
+            "changed": 4,
+            "delta": [
+              0.1553671732544899
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "coarse_full-robust": {
+            "better": 4,
+            "changed": 4,
+            "delta": [
+              0.25070127099752426
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "coarse_map-coarse_full": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "coarse_mean-coarse_full": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "mean-V1": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "median_world-V1": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "prior-V1": {
+            "better": 8,
+            "changed": 9,
+            "delta": [
+              0.35471804067492485
+            ],
+            "worse": 1,
+            "worst5": -0.3508872985839844
+          }
+        },
+        "exact_multiple": 0,
+        "means": {
+          "EVPI": 0.0003654789404838876,
+          "MAP": 27.523796936497092,
+          "V0": 27.538503110408783,
+          "V1": 27.523796936497092,
+          "V2_clock": 27.538503110408783,
+          "V3_state": 27.273095665499568,
+          "V4_partial": 27.451390638947487,
+          "V5": 27.273095665499568,
+          "V6": 27.247697342652828,
+          "angle_only": 27.318827552720904,
+          "coarse_full": 27.523796936497092,
+          "coarse_live": 27.368429763242602,
+          "coarse_map": 27.523796936497092,
+          "coarse_mean": 27.523796936497092,
+          "conflict": 0.005060908341198208,
+          "ess": 1.2992073280003826,
+          "exact_match": 1.0,
+          "gap": 2.235627858767444,
+          "keep": 34.124299673363566,
+          "map_risk": 0.0,
+          "mean": 27.523796936497092,
+          "mean_risk": 0.0,
+          "median_world": 27.523796936497092,
+          "mode": 15.65625,
+          "preload": 27.44461721740663,
+          "prior": 27.878514977172017,
+          "ptrue": 0.10190235211372459,
+          "replan": 27.368429763242602,
+          "robust": 27.273095665499568,
+          "task": 3.0
+        },
+        "n": 32
+      }
+    },
+    "clean": {
+      "-1": {
+        "ambiguous": 4,
+        "difference": {
+          "MAP-V1": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V0-V1": {
+            "better": 3,
+            "changed": 4,
+            "delta": [
+              0.01860504038631916,
+              -0.001812126487493515,
+              0.05630941619165218
+            ],
+            "worse": 1,
+            "worst5": -0.019722649029323032
+          },
+          "V0-V2_clock": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V0-V3_state": {
+            "better": 3,
+            "changed": 3,
+            "delta": [
+              0.019683622755110264,
+              0.0,
+              0.058024379471316806
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V0-V4_partial": {
+            "better": 1,
+            "changed": 1,
+            "delta": [
+              0.004186672158539295,
+              0.0,
+              0.012560016475617886
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V1-V5": {
+            "better": 1,
+            "changed": 1,
+            "delta": [
+              0.0010785823687911034,
+              0.0,
+              0.00323574710637331
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V1-replan": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V5-V6": {
+            "better": 21,
+            "changed": null,
+            "delta": [
+              0.07363849284593016,
+              0.033245900776819326,
+              0.12254292958241418
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "coarse_full-coarse_live": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "coarse_full-robust": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "coarse_map-coarse_full": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "coarse_mean-coarse_full": {
+            "better": 1,
+            "changed": 2,
+            "delta": [
+              -6.351154297590256e-05,
+              -0.00323574710637331,
+              0.0030452124774456024
+            ],
+            "worse": 1,
+            "worst5": -0.019722649029323032
+          },
+          "mean-V1": {
+            "better": 1,
+            "changed": 2,
+            "delta": [
+              -6.351154297590256e-05,
+              -0.00323574710637331,
+              0.0030452124774456024
+            ],
+            "worse": 1,
+            "worst5": -0.019722649029323032
+          },
+          "median_world-V1": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "prior-V1": {
+            "better": 34,
+            "changed": 34,
+            "delta": [
+              0.3335929319728166,
+              0.1995486772095319,
+              0.48549719977308975
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          }
+        },
+        "exact_multiple": 1,
+        "means": {
+          "EVPI": 0.005370050498341265,
+          "MAP": 27.706095756497234,
+          "V0": 27.724700796883553,
+          "V1": 27.706095756497234,
+          "V2_clock": 27.724700796883553,
+          "V3_state": 27.705017174128443,
+          "V4_partial": 27.720514124725014,
+          "V5": 27.705017174128443,
+          "V6": 27.631378681282513,
+          "angle_only": 27.710267135407776,
+          "coarse_full": 27.706095756497234,
+          "coarse_live": 27.706095756497234,
+          "coarse_map": 27.706095756497234,
+          "coarse_mean": 27.706032244954258,
+          "conflict": 0.008241403372026689,
+          "ess": 1.798936111192198,
+          "exact_match": 1.0078125,
+          "gap": 2.299664374014569,
+          "keep": 33.26283586793579,
+          "map_risk": 0.0,
+          "mean": 27.706032244954258,
+          "mean_risk": 0.0005930359626163673,
+          "median_world": 27.706095756497234,
+          "mode": 15.53125,
+          "preload": 27.70954888453707,
+          "prior": 28.03968868847005,
+          "ptrue": 0.664776564382811,
+          "replan": 27.706095756497234,
+          "robust": 27.706095756497234,
+          "task": 1.5
+        },
+        "n": 128
+      },
+      "0": {
+        "ambiguous": 0,
+        "difference": {
+          "MAP-V1": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V0-V1": {
+            "better": 1,
+            "changed": 1,
+            "delta": [
+              0.01674668863415718
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V0-V2_clock": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V0-V3_state": {
+            "better": 1,
+            "changed": 1,
+            "delta": [
+              0.01674668863415718
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V0-V4_partial": {
+            "better": 1,
+            "changed": 1,
+            "delta": [
+              0.01674668863415718
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V1-V5": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V1-replan": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V5-V6": {
+            "better": 6,
+            "changed": null,
+            "delta": [
+              0.12027103081345558
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "coarse_full-coarse_live": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "coarse_full-robust": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "coarse_map-coarse_full": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "coarse_mean-coarse_full": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "mean-V1": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "median_world-V1": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "prior-V1": {
+            "better": 9,
+            "changed": 9,
+            "delta": [
+              0.2722966969013214
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          }
+        },
+        "exact_multiple": 0,
+        "means": {
+          "EVPI": 0.000669507705445771,
+          "MAP": 28.92765423981473,
+          "V0": 28.944400928448886,
+          "V1": 28.92765423981473,
+          "V2_clock": 28.944400928448886,
+          "V3_state": 28.92765423981473,
+          "V4_partial": 28.92765423981473,
+          "V5": 28.92765423981473,
+          "V6": 28.807383209001273,
+          "angle_only": 28.92765423981473,
+          "coarse_full": 28.92765423981473,
+          "coarse_live": 28.92765423981473,
+          "coarse_map": 28.92765423981473,
+          "coarse_mean": 28.92765423981473,
+          "conflict": 0.002168348948859651,
+          "ess": 1.6483318718818076,
+          "exact_match": 1.0,
+          "gap": 1.8857540339050325,
+          "keep": 34.16822087718174,
+          "map_risk": 0.0,
+          "mean": 28.92765423981473,
+          "mean_risk": 0.0,
+          "median_world": 28.92765423981473,
+          "mode": 14.75,
+          "preload": 28.944400928448886,
+          "prior": 29.19995093671605,
+          "ptrue": 0.6264894472554172,
+          "replan": 28.92765423981473,
+          "robust": 28.92765423981473,
+          "task": 0.0
+        },
+        "n": 32
+      },
+      "1": {
+        "ambiguous": 0,
+        "difference": {
+          "MAP-V1": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V0-V1": {
+            "better": 1,
+            "changed": 1,
+            "delta": [
+              0.0013801530003547668
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V0-V2_clock": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V0-V3_state": {
+            "better": 1,
+            "changed": 1,
+            "delta": [
+              0.0013801530003547668
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V0-V4_partial": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V1-V5": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V1-replan": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V5-V6": {
+            "better": 4,
+            "changed": null,
+            "delta": [
+              0.05465780384838581
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "coarse_full-coarse_live": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "coarse_full-robust": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "coarse_map-coarse_full": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "coarse_mean-coarse_full": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "mean-V1": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "median_world-V1": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "prior-V1": {
+            "better": 6,
+            "changed": 6,
+            "delta": [
+              0.1523395786061883
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          }
+        },
+        "exact_multiple": 0,
+        "means": {
+          "EVPI": 0.0012247626919568155,
+          "MAP": 27.992483688984066,
+          "V0": 27.99386384198442,
+          "V1": 27.992483688984066,
+          "V2_clock": 27.99386384198442,
+          "V3_state": 27.992483688984066,
+          "V4_partial": 27.99386384198442,
+          "V5": 27.992483688984066,
+          "V6": 27.93782588513568,
+          "angle_only": 28.00510892132297,
+          "coarse_full": 27.992483688984066,
+          "coarse_live": 27.992483688984066,
+          "coarse_map": 27.992483688984066,
+          "coarse_mean": 27.992483688984066,
+          "conflict": 0.0013083881670702437,
+          "ess": 1.6303614626973832,
+          "exact_match": 1.0,
+          "gap": 3.1421965466931554,
+          "keep": 33.45272451732308,
+          "map_risk": 0.0,
+          "mean": 27.992483688984066,
+          "mean_risk": 0.0,
+          "median_world": 27.992483688984066,
+          "mode": 15.0,
+          "preload": 27.99386384198442,
+          "prior": 28.144823267590255,
+          "ptrue": 0.7664920888916114,
+          "replan": 27.992483688984066,
+          "robust": 27.992483688984066,
+          "task": 1.0
+        },
+        "n": 32
+      },
+      "2": {
+        "ambiguous": 3,
+        "difference": {
+          "MAP-V1": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V0-V1": {
+            "better": 0,
+            "changed": 1,
+            "delta": [
+              -0.0043143294751644135
+            ],
+            "worse": 1,
+            "worst5": -0.06902927160263062
+          },
+          "V0-V2_clock": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V0-V3_state": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V0-V4_partial": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V1-V5": {
+            "better": 1,
+            "changed": 1,
+            "delta": [
+              0.0043143294751644135
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V1-replan": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V5-V6": {
+            "better": 7,
+            "changed": null,
+            "delta": [
+              0.09422681387513876
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "coarse_full-coarse_live": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "coarse_full-robust": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "coarse_map-coarse_full": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "coarse_mean-coarse_full": {
+            "better": 1,
+            "changed": 2,
+            "delta": [
+              -0.00025404617190361023
+            ],
+            "worse": 1,
+            "worst5": -0.06902927160263062
+          },
+          "mean-V1": {
+            "better": 1,
+            "changed": 2,
+            "delta": [
+              -0.00025404617190361023
+            ],
+            "worse": 1,
+            "worst5": -0.06902927160263062
+          },
+          "median_world-V1": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "prior-V1": {
+            "better": 8,
+            "changed": 8,
+            "delta": [
+              0.3043161407113075
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          }
+        },
+        "exact_multiple": 1,
+        "means": {
+          "EVPI": 0.017255824530527014,
+          "MAP": 26.631149431690574,
+          "V0": 26.62683510221541,
+          "V1": 26.631149431690574,
+          "V2_clock": 26.62683510221541,
+          "V3_state": 26.62683510221541,
+          "V4_partial": 26.62683510221541,
+          "V5": 26.62683510221541,
+          "V6": 26.53260828834027,
+          "angle_only": 26.635209714993834,
+          "coarse_full": 26.631149431690574,
+          "coarse_live": 26.631149431690574,
+          "coarse_map": 26.631149431690574,
+          "coarse_mean": 26.63089538551867,
+          "conflict": 0.024839037404469497,
+          "ess": 1.8148526811726842,
+          "exact_match": 1.03125,
+          "gap": 1.9616441761819972,
+          "keep": 31.306098403874785,
+          "map_risk": 0.0,
+          "mean": 26.63089538551867,
+          "mean_risk": 0.002372143850465469,
+          "median_world": 26.631149431690574,
+          "mode": 16.71875,
+          "preload": 26.62683510221541,
+          "prior": 26.93546557240188,
+          "ptrue": 0.6670029657494738,
+          "replan": 26.631149431690574,
+          "robust": 26.631149431690574,
+          "task": 2.0
+        },
+        "n": 32
+      },
+      "3": {
+        "ambiguous": 1,
+        "difference": {
+          "MAP-V1": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V0-V1": {
+            "better": 1,
+            "changed": 1,
+            "delta": [
+              0.06060764938592911
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V0-V2_clock": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V0-V3_state": {
+            "better": 1,
+            "changed": 1,
+            "delta": [
+              0.06060764938592911
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V0-V4_partial": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V1-V5": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V1-replan": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V5-V6": {
+            "better": 4,
+            "changed": null,
+            "delta": [
+              0.025398322846740484
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "coarse_full-coarse_live": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "coarse_full-robust": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "coarse_map-coarse_full": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "coarse_mean-coarse_full": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "mean-V1": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "median_world-V1": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "prior-V1": {
+            "better": 11,
+            "changed": 11,
+            "delta": [
+              0.6054193116724491
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          }
+        },
+        "exact_multiple": 0,
+        "means": {
+          "EVPI": 0.0023301070654354605,
+          "MAP": 27.273095665499568,
+          "V0": 27.333703314885497,
+          "V1": 27.273095665499568,
+          "V2_clock": 27.333703314885497,
+          "V3_state": 27.273095665499568,
+          "V4_partial": 27.333703314885497,
+          "V5": 27.273095665499568,
+          "V6": 27.247697342652828,
+          "angle_only": 27.273095665499568,
+          "coarse_full": 27.273095665499568,
+          "coarse_live": 27.273095665499568,
+          "coarse_map": 27.273095665499568,
+          "coarse_mean": 27.273095665499568,
+          "conflict": 0.004649838967707369,
+          "ess": 2.1021984290169176,
+          "exact_match": 1.0,
+          "gap": 2.2090627392780915,
+          "keep": 34.124299673363566,
+          "map_risk": 0.0,
+          "mean": 27.273095665499568,
+          "mean_risk": 0.0,
+          "median_world": 27.273095665499568,
+          "mode": 15.65625,
+          "preload": 27.273095665499568,
+          "prior": 27.878514977172017,
+          "ptrue": 0.5991217556347419,
+          "replan": 27.273095665499568,
+          "robust": 27.273095665499568,
+          "task": 3.0
+        },
+        "n": 32
+      }
+    },
+    "coarse": {
+      "-1": {
+        "ambiguous": 30,
+        "difference": {
+          "MAP-V1": {
+            "better": 4,
+            "changed": 8,
+            "delta": [
+              0.0834547586273402,
+              -0.006486397236585617,
+              0.20736340999719682
+            ],
+            "worse": 4,
+            "worst5": -0.26656900133405415
+          },
+          "V0-V1": {
+            "better": 4,
+            "changed": 6,
+            "delta": [
+              0.0509416414424777,
+              -0.01996404118835926,
+              0.15918723784852767
+            ],
+            "worse": 2,
+            "worst5": -0.22505508150373185
+          },
+          "V0-V2_clock": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V0-V3_state": {
+            "better": 10,
+            "changed": 10,
+            "delta": [
+              0.09221385046839714,
+              0.02017546254210174,
+              0.20311100885737682
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V0-V4_partial": {
+            "better": 6,
+            "changed": 6,
+            "delta": [
+              0.08168356399983168,
+              0.009630462154746056,
+              0.19344169506803152
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V1-V5": {
+            "better": 8,
+            "changed": 8,
+            "delta": [
+              0.04127220902591944,
+              0.00890887926798314,
+              0.08430089743342248
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V1-replan": {
+            "better": 6,
+            "changed": 6,
+            "delta": [
+              0.03984858840703964,
+              0.007612563669681549,
+              0.0825304765254259
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V5-V6": {
+            "better": 21,
+            "changed": null,
+            "delta": [
+              0.07363849284593016,
+              0.033245900776819326,
+              0.12254292958241418
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "coarse_full-coarse_live": {
+            "better": 6,
+            "changed": 6,
+            "delta": [
+              0.03984858840703964,
+              0.007612563669681549,
+              0.0825304765254259
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "coarse_full-robust": {
+            "better": 1,
+            "changed": 3,
+            "delta": [
+              0.0005228864029049873,
+              -0.012448994442820549,
+              0.016257021576166153
+            ],
+            "worse": 2,
+            "worst5": -0.09924519062042236
+          },
+          "coarse_map-coarse_full": {
+            "better": 4,
+            "changed": 8,
+            "delta": [
+              0.0834547586273402,
+              -0.006486397236585617,
+              0.20736340999719682
+            ],
+            "worse": 4,
+            "worst5": -0.26656900133405415
+          },
+          "coarse_mean-coarse_full": {
+            "better": 0,
+            "changed": 2,
+            "delta": [
+              -0.018434222787618637,
+              -0.050846412777900696,
+              0.0
+            ],
+            "worse": 2,
+            "worst5": -0.3370829309735979
+          },
+          "mean-V1": {
+            "better": 0,
+            "changed": 2,
+            "delta": [
+              -0.018434222787618637,
+              -0.050846412777900696,
+              0.0
+            ],
+            "worse": 2,
+            "worst5": -0.3370829309735979
+          },
+          "median_world-V1": {
+            "better": 5,
+            "changed": 9,
+            "delta": [
+              0.08836751501075923,
+              -0.001015634089708328,
+              0.21235426324419668
+            ],
+            "worse": 4,
+            "worst5": -0.26656900133405415
+          },
+          "prior-V1": {
+            "better": 29,
+            "changed": 31,
+            "delta": [
+              0.29339930531568825,
+              0.15168105497723447,
+              0.4502312166383487
+            ],
+            "worse": 2,
+            "worst5": -0.46209090096609934
+          }
+        },
+        "exact_multiple": 1,
+        "means": {
+          "EVPI": 0.07665626201289985,
+          "MAP": 27.829744141781703,
+          "V0": 27.79723102459684,
+          "V1": 27.746289383154362,
+          "V2_clock": 27.79723102459684,
+          "V3_state": 27.705017174128443,
+          "V4_partial": 27.71554746059701,
+          "V5": 27.705017174128443,
+          "V6": 27.631378681282513,
+          "angle_only": 27.76463234378025,
+          "coarse_full": 27.746289383154362,
+          "coarse_live": 27.706440794747323,
+          "coarse_map": 27.829744141781703,
+          "coarse_mean": 27.727855160366744,
+          "conflict": 0.07595368490954382,
+          "ess": 3.7692825321738703,
+          "exact_match": 1.0078125,
+          "gap": 2.1976473783153616,
+          "keep": 33.26283586793579,
+          "map_risk": 0.02807753618353917,
+          "mean": 27.727855160366744,
+          "mean_risk": 0.006468508053161542,
+          "median_world": 27.83465689816512,
+          "mode": 15.53125,
+          "preload": 27.741451390553266,
+          "prior": 28.03968868847005,
+          "ptrue": 0.36418097690969237,
+          "replan": 27.706440794747323,
+          "robust": 27.745766496751457,
+          "task": 1.5
+        },
+        "n": 128
+      },
+      "0": {
+        "ambiguous": 7,
+        "difference": {
+          "MAP-V1": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V0-V1": {
+            "better": 1,
+            "changed": 1,
+            "delta": [
+              0.1845966875553131
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V0-V2_clock": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V0-V3_state": {
+            "better": 1,
+            "changed": 1,
+            "delta": [
+              0.1845966875553131
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V0-V4_partial": {
+            "better": 1,
+            "changed": 1,
+            "delta": [
+              0.1845966875553131
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V1-V5": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V1-replan": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V5-V6": {
+            "better": 6,
+            "changed": null,
+            "delta": [
+              0.12027103081345558
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "coarse_full-coarse_live": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "coarse_full-robust": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "coarse_map-coarse_full": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "coarse_mean-coarse_full": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "mean-V1": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "median_world-V1": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "prior-V1": {
+            "better": 9,
+            "changed": 9,
+            "delta": [
+              0.2722966969013214
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          }
+        },
+        "exact_multiple": 0,
+        "means": {
+          "EVPI": 0.03377219091621714,
+          "MAP": 28.92765423981473,
+          "V0": 29.11225092737004,
+          "V1": 28.92765423981473,
+          "V2_clock": 29.11225092737004,
+          "V3_state": 28.92765423981473,
+          "V4_partial": 28.92765423981473,
+          "V5": 28.92765423981473,
+          "V6": 28.807383209001273,
+          "angle_only": 28.92765423981473,
+          "coarse_full": 28.92765423981473,
+          "coarse_live": 28.92765423981473,
+          "coarse_map": 28.92765423981473,
+          "coarse_mean": 28.92765423981473,
+          "conflict": 0.047523922856881326,
+          "ess": 2.8574573417445226,
+          "exact_match": 1.0,
+          "gap": 2.0321706145671294,
+          "keep": 34.16822087718174,
+          "map_risk": 0.0,
+          "mean": 28.92765423981473,
+          "mean_risk": 0.0,
+          "median_world": 28.92765423981473,
+          "mode": 14.75,
+          "preload": 28.92765423981473,
+          "prior": 29.19995093671605,
+          "ptrue": 0.38723834165156035,
+          "replan": 28.92765423981473,
+          "robust": 28.92765423981473,
+          "task": 0.0
+        },
+        "n": 32
+      },
+      "1": {
+        "ambiguous": 8,
+        "difference": {
+          "MAP-V1": {
+            "better": 1,
+            "changed": 2,
+            "delta": [
+              0.16848108731210232
+            ],
+            "worse": 1,
+            "worst5": -0.20200371742248535
+          },
+          "V0-V1": {
+            "better": 1,
+            "changed": 1,
+            "delta": [
+              0.01533367857336998
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V0-V2_clock": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V0-V3_state": {
+            "better": 3,
+            "changed": 3,
+            "delta": [
+              0.02933906391263008
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V0-V4_partial": {
+            "better": 1,
+            "changed": 1,
+            "delta": [
+              0.01533367857336998
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V1-V5": {
+            "better": 2,
+            "changed": 2,
+            "delta": [
+              0.014005385339260101
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V1-replan": {
+            "better": 1,
+            "changed": 1,
+            "delta": [
+              0.012625232338905334
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V5-V6": {
+            "better": 4,
+            "changed": null,
+            "delta": [
+              0.05465780384838581
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "coarse_full-coarse_live": {
+            "better": 1,
+            "changed": 1,
+            "delta": [
+              0.012625232338905334
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "coarse_full-robust": {
+            "better": 0,
+            "changed": 1,
+            "delta": [
+              -0.01533367857336998
+            ],
+            "worse": 1,
+            "worst5": -0.24533885717391968
+          },
+          "coarse_map-coarse_full": {
+            "better": 1,
+            "changed": 2,
+            "delta": [
+              0.16848108731210232
+            ],
+            "worse": 1,
+            "worst5": -0.20200371742248535
+          },
+          "coarse_mean-coarse_full": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "mean-V1": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "median_world-V1": {
+            "better": 2,
+            "changed": 3,
+            "delta": [
+              0.18813211284577847
+            ],
+            "worse": 1,
+            "worst5": -0.20200371742248535
+          },
+          "prior-V1": {
+            "better": 4,
+            "changed": 4,
+            "delta": [
+              0.1383341932669282
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          }
+        },
+        "exact_multiple": 0,
+        "means": {
+          "EVPI": 0.09397963237922172,
+          "MAP": 28.17497016163543,
+          "V0": 28.021822752896696,
+          "V1": 28.006489074323326,
+          "V2_clock": 28.021822752896696,
+          "V3_state": 27.992483688984066,
+          "V4_partial": 28.006489074323326,
+          "V5": 27.992483688984066,
+          "V6": 27.93782588513568,
+          "angle_only": 28.021822752896696,
+          "coarse_full": 28.006489074323326,
+          "coarse_live": 27.99386384198442,
+          "coarse_map": 28.17497016163543,
+          "coarse_mean": 28.006489074323326,
+          "conflict": 0.08228008816194153,
+          "ess": 3.9856026228495747,
+          "exact_match": 1.0,
+          "gap": 2.896107340174338,
+          "keep": 33.45272451732308,
+          "map_risk": 0.016774602815418538,
+          "mean": 28.006489074323326,
+          "mean_risk": 0.0,
+          "median_world": 28.194621187169105,
+          "mode": 15.0,
+          "preload": 28.021822752896696,
+          "prior": 28.144823267590255,
+          "ptrue": 0.37245136062299405,
+          "replan": 27.99386384198442,
+          "robust": 28.021822752896696,
+          "task": 1.0
+        },
+        "n": 32
+      },
+      "2": {
+        "ambiguous": 9,
+        "difference": {
+          "MAP-V1": {
+            "better": 2,
+            "changed": 3,
+            "delta": [
+              0.13894569594413042
+            ],
+            "worse": 1,
+            "worst5": -0.06496453285217285
+          },
+          "V0-V1": {
+            "better": 1,
+            "changed": 3,
+            "delta": [
+              -0.010708950459957123
+            ],
+            "worse": 2,
+            "worst5": -0.7876927852630615
+          },
+          "V0-V2_clock": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V0-V3_state": {
+            "better": 2,
+            "changed": 2,
+            "delta": [
+              0.042836178094148636
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V0-V4_partial": {
+            "better": 1,
+            "changed": 1,
+            "delta": [
+              0.03852184861898422
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V1-V5": {
+            "better": 3,
+            "changed": 3,
+            "delta": [
+              0.05354512855410576
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V1-replan": {
+            "better": 2,
+            "changed": 2,
+            "delta": [
+              0.049230799078941345
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V5-V6": {
+            "better": 7,
+            "changed": null,
+            "delta": [
+              0.09422681387513876
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "coarse_full-coarse_live": {
+            "better": 2,
+            "changed": 2,
+            "delta": [
+              0.049230799078941345
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "coarse_full-robust": {
+            "better": 0,
+            "changed": 1,
+            "delta": [
+              -0.006376206874847412
+            ],
+            "worse": 1,
+            "worst5": -0.1020193099975586
+          },
+          "coarse_map-coarse_full": {
+            "better": 2,
+            "changed": 3,
+            "delta": [
+              0.13894569594413042
+            ],
+            "worse": 1,
+            "worst5": -0.06496453285217285
+          },
+          "coarse_mean-coarse_full": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "mean-V1": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "median_world-V1": {
+            "better": 2,
+            "changed": 3,
+            "delta": [
+              0.13894569594413042
+            ],
+            "worse": 1,
+            "worst5": -0.06496453285217285
+          },
+          "prior-V1": {
+            "better": 7,
+            "changed": 8,
+            "delta": [
+              0.2550853416323662
+            ],
+            "worse": 1,
+            "worst5": -0.7227282524108887
+          }
+        },
+        "exact_multiple": 1,
+        "means": {
+          "EVPI": 0.0801504241237829,
+          "MAP": 26.819325926713645,
+          "V0": 26.669671280309558,
+          "V1": 26.680380230769515,
+          "V2_clock": 26.669671280309558,
+          "V3_state": 26.62683510221541,
+          "V4_partial": 26.631149431690574,
+          "V5": 26.62683510221541,
+          "V6": 26.53260828834027,
+          "angle_only": 26.756243417039514,
+          "coarse_full": 26.680380230769515,
+          "coarse_live": 26.631149431690574,
+          "coarse_map": 26.819325926713645,
+          "coarse_mean": 26.680380230769515,
+          "conflict": 0.09955525641701497,
+          "ess": 3.5939336733769363,
+          "exact_match": 1.03125,
+          "gap": 1.9244453477848265,
+          "keep": 31.306098403874785,
+          "map_risk": 0.04469945164486322,
+          "mean": 26.680380230769515,
+          "mean_risk": 0.0,
+          "median_world": 26.819325926713645,
+          "mode": 16.71875,
+          "preload": 26.631149431690574,
+          "prior": 26.93546557240188,
+          "ptrue": 0.4138793759522502,
+          "replan": 26.631149431690574,
+          "robust": 26.686756437644362,
+          "task": 2.0
+        },
+        "n": 32
+      },
+      "3": {
+        "ambiguous": 6,
+        "difference": {
+          "MAP-V1": {
+            "better": 1,
+            "changed": 3,
+            "delta": [
+              0.026392251253128052
+            ],
+            "worse": 2,
+            "worst5": -0.6660232543945312
+          },
+          "V0-V1": {
+            "better": 1,
+            "changed": 1,
+            "delta": [
+              0.014545150101184845
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V0-V2_clock": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V0-V3_state": {
+            "better": 4,
+            "changed": 4,
+            "delta": [
+              0.11208347231149673
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V0-V4_partial": {
+            "better": 3,
+            "changed": 3,
+            "delta": [
+              0.0882820412516594
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V1-V5": {
+            "better": 3,
+            "changed": 3,
+            "delta": [
+              0.09753832221031189
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V1-replan": {
+            "better": 3,
+            "changed": 3,
+            "delta": [
+              0.09753832221031189
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V5-V6": {
+            "better": 4,
+            "changed": null,
+            "delta": [
+              0.025398322846740484
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "coarse_full-coarse_live": {
+            "better": 3,
+            "changed": 3,
+            "delta": [
+              0.09753832221031189
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "coarse_full-robust": {
+            "better": 1,
+            "changed": 1,
+            "delta": [
+              0.02380143105983734
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "coarse_map-coarse_full": {
+            "better": 1,
+            "changed": 3,
+            "delta": [
+              0.026392251253128052
+            ],
+            "worse": 2,
+            "worst5": -0.6660232543945312
+          },
+          "coarse_mean-coarse_full": {
+            "better": 0,
+            "changed": 2,
+            "delta": [
+              -0.07373689115047455
+            ],
+            "worse": 2,
+            "worst5": -1.1797902584075928
+          },
+          "mean-V1": {
+            "better": 0,
+            "changed": 2,
+            "delta": [
+              -0.07373689115047455
+            ],
+            "worse": 2,
+            "worst5": -1.1797902584075928
+          },
+          "median_world-V1": {
+            "better": 1,
+            "changed": 3,
+            "delta": [
+              0.026392251253128052
+            ],
+            "worse": 2,
+            "worst5": -0.6660232543945312
+          },
+          "prior-V1": {
+            "better": 9,
+            "changed": 10,
+            "delta": [
+              0.5078809894621372
+            ],
+            "worse": 1,
+            "worst5": -0.894589900970459
+          }
+        },
+        "exact_multiple": 0,
+        "means": {
+          "EVPI": 0.09872280063237765,
+          "MAP": 27.397026238963008,
+          "V0": 27.385179137811065,
+          "V1": 27.37063398770988,
+          "V2_clock": 27.385179137811065,
+          "V3_state": 27.273095665499568,
+          "V4_partial": 27.296897096559405,
+          "V5": 27.273095665499568,
+          "V6": 27.247697342652828,
+          "angle_only": 27.35280896537006,
+          "coarse_full": 27.37063398770988,
+          "coarse_live": 27.273095665499568,
+          "coarse_map": 27.397026238963008,
+          "coarse_mean": 27.296897096559405,
+          "conflict": 0.07445547220233745,
+          "ess": 4.640136490724448,
+          "exact_match": 1.0,
+          "gap": 1.9378662107351527,
+          "keep": 34.124299673363566,
+          "map_risk": 0.05083609027387492,
+          "mean": 27.296897096559405,
+          "mean_risk": 0.02587403221264617,
+          "median_world": 27.397026238963008,
+          "mode": 15.65625,
+          "preload": 27.385179137811065,
+          "prior": 27.878514977172017,
+          "ptrue": 0.2831548294119649,
+          "replan": 27.273095665499568,
+          "robust": 27.346832556650043,
+          "task": 3.0
+        },
+        "n": 32
+      }
+    },
+    "stale": {
+      "-1": {
+        "ambiguous": 4,
+        "difference": {
+          "MAP-V1": {
+            "better": 0,
+            "changed": 1,
+            "delta": [
+              -0.0010150708258152008,
+              -0.0030452124774456024,
+              0.0
+            ],
+            "worse": 1,
+            "worst5": -0.018561295100620816
+          },
+          "V0-V1": {
+            "better": 6,
+            "changed": 10,
+            "delta": [
+              0.07621762459166348,
+              -0.03585195464547723,
+              0.21610028992872665
+            ],
+            "worse": 4,
+            "worst5": -0.594204489673887
+          },
+          "V0-V2_clock": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V0-V3_state": {
+            "better": 7,
+            "changed": 7,
+            "delta": [
+              0.1346495692851022,
+              0.023499185824766764,
+              0.27308029325213284
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V0-V4_partial": {
+            "better": 4,
+            "changed": 4,
+            "delta": [
+              0.11320226092357188,
+              0.004186672158539295,
+              0.24923760630190372
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V1-V5": {
+            "better": 5,
+            "changed": 5,
+            "delta": [
+              0.05843194469343871,
+              0.002093653194606304,
+              0.1362729741114887
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V1-replan": {
+            "better": 2,
+            "changed": 2,
+            "delta": [
+              0.012307699769735336,
+              0.0,
+              0.03692309930920601
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V5-V6": {
+            "better": 21,
+            "changed": null,
+            "delta": [
+              0.07363849284593016,
+              0.033245900776819326,
+              0.12254292958241418
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "coarse_full-coarse_live": {
+            "better": 2,
+            "changed": 2,
+            "delta": [
+              0.012307699769735336,
+              0.0,
+              0.03692309930920601
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "coarse_full-robust": {
+            "better": 2,
+            "changed": 2,
+            "delta": [
+              0.04504566255491227,
+              0.0,
+              0.11602771177422255
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "coarse_map-coarse_full": {
+            "better": 0,
+            "changed": 1,
+            "delta": [
+              -0.0010150708258152008,
+              -0.0030452124774456024,
+              0.0
+            ],
+            "worse": 1,
+            "worst5": -0.018561295100620816
+          },
+          "coarse_mean-coarse_full": {
+            "better": 0,
+            "changed": 1,
+            "delta": [
+              -0.0010785823687911034,
+              -0.00323574710637331,
+              0.0
+            ],
+            "worse": 1,
+            "worst5": -0.019722649029323032
+          },
+          "mean-V1": {
+            "better": 0,
+            "changed": 1,
+            "delta": [
+              -0.0010785823687911034,
+              -0.00323574710637331,
+              0.0
+            ],
+            "worse": 1,
+            "worst5": -0.019722649029323032
+          },
+          "median_world-V1": {
+            "better": 0,
+            "changed": 1,
+            "delta": [
+              -0.0010150708258152008,
+              -0.0030452124774456024,
+              0.0
+            ],
+            "worse": 1,
+            "worst5": -0.018561295100620816
+          },
+          "prior-V1": {
+            "better": 32,
+            "changed": 34,
+            "delta": [
+              0.276239569648169,
+              0.1276526324596489,
+              0.43746594257827337
+            ],
+            "worse": 2,
+            "worst5": -0.6807591425521033
+          }
+        },
+        "exact_multiple": 1,
+        "means": {
+          "EVPI": 0.006269753956849547,
+          "MAP": 27.762434047996067,
+          "V0": 27.839666743413545,
+          "V1": 27.76344911882188,
+          "V2_clock": 27.839666743413545,
+          "V3_state": 27.705017174128443,
+          "V4_partial": 27.726464482489973,
+          "V5": 27.705017174128443,
+          "V6": 27.631378681282513,
+          "angle_only": 27.832553444779478,
+          "coarse_full": 27.76344911882188,
+          "coarse_live": 27.751141419052146,
+          "coarse_map": 27.762434047996067,
+          "coarse_mean": 27.76237053645309,
+          "conflict": 0.013381500138403118,
+          "ess": 1.749668541858758,
+          "exact_match": 1.0078125,
+          "gap": 2.225207100425578,
+          "keep": 33.26283586793579,
+          "map_risk": 0.0046288871988773295,
+          "mean": 27.76237053645309,
+          "mean_risk": 3.3127474735716866e-05,
+          "median_world": 27.762434047996067,
+          "mode": 15.53125,
+          "preload": 27.848599486635067,
+          "prior": 28.03968868847005,
+          "ptrue": 0.5530178014900047,
+          "replan": 27.751141419052146,
+          "robust": 27.71840345626697,
+          "task": 1.5
+        },
+        "n": 128
+      },
+      "0": {
+        "ambiguous": 2,
+        "difference": {
+          "MAP-V1": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V0-V1": {
+            "better": 2,
+            "changed": 2,
+            "delta": [
+              0.2013433761894703
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V0-V2_clock": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V0-V3_state": {
+            "better": 3,
+            "changed": 3,
+            "delta": [
+              0.30508892284706235
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V0-V4_partial": {
+            "better": 3,
+            "changed": 3,
+            "delta": [
+              0.30508892284706235
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V1-V5": {
+            "better": 1,
+            "changed": 1,
+            "delta": [
+              0.10374554665759206
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V1-replan": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V5-V6": {
+            "better": 6,
+            "changed": null,
+            "delta": [
+              0.12027103081345558
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "coarse_full-coarse_live": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "coarse_full-robust": {
+            "better": 1,
+            "changed": 1,
+            "delta": [
+              0.10374554665759206
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "coarse_map-coarse_full": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "coarse_mean-coarse_full": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "mean-V1": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "median_world-V1": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "prior-V1": {
+            "better": 9,
+            "changed": 10,
+            "delta": [
+              0.16855115024372935
+            ],
+            "worse": 1,
+            "worst5": -1.659928746521473
+          }
+        },
+        "exact_multiple": 0,
+        "means": {
+          "EVPI": 0.011213554740015008,
+          "MAP": 29.03139978647232,
+          "V0": 29.23274316266179,
+          "V1": 29.03139978647232,
+          "V2_clock": 29.23274316266179,
+          "V3_state": 28.92765423981473,
+          "V4_partial": 28.92765423981473,
+          "V5": 28.92765423981473,
+          "V6": 28.807383209001273,
+          "angle_only": 29.215996474027634,
+          "coarse_full": 29.03139978647232,
+          "coarse_live": 29.03139978647232,
+          "coarse_map": 29.03139978647232,
+          "coarse_mean": 29.03139978647232,
+          "conflict": 0.014695158265791833,
+          "ess": 1.5852801206667162,
+          "exact_match": 1.0,
+          "gap": 1.8322599976240497,
+          "keep": 34.16822087718174,
+          "map_risk": 0.0,
+          "mean": 29.03139978647232,
+          "mean_risk": 0.0,
+          "median_world": 29.03139978647232,
+          "mode": 14.75,
+          "preload": 29.23274316266179,
+          "prior": 29.19995093671605,
+          "ptrue": 0.4441120694114816,
+          "replan": 29.03139978647232,
+          "robust": 28.92765423981473,
+          "task": 0.0
+        },
+        "n": 32
+      },
+      "1": {
+        "ambiguous": 0,
+        "difference": {
+          "MAP-V1": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V0-V1": {
+            "better": 1,
+            "changed": 2,
+            "delta": [
+              -0.07505695056170225
+            ],
+            "worse": 1,
+            "worst5": -1.2229936569929123
+          },
+          "V0-V2_clock": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V0-V3_state": {
+            "better": 1,
+            "changed": 1,
+            "delta": [
+              0.0013801530003547668
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V0-V4_partial": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V1-V5": {
+            "better": 1,
+            "changed": 1,
+            "delta": [
+              0.07643710356205702
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V1-replan": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V5-V6": {
+            "better": 4,
+            "changed": null,
+            "delta": [
+              0.05465780384838581
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "coarse_full-coarse_live": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "coarse_full-robust": {
+            "better": 1,
+            "changed": 1,
+            "delta": [
+              0.07643710356205702
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "coarse_map-coarse_full": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "coarse_mean-coarse_full": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "mean-V1": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "median_world-V1": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "prior-V1": {
+            "better": 5,
+            "changed": 5,
+            "delta": [
+              0.07590247504413128
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          }
+        },
+        "exact_multiple": 0,
+        "means": {
+          "EVPI": 0.001329813077124875,
+          "MAP": 28.068920792546123,
+          "V0": 27.99386384198442,
+          "V1": 28.068920792546123,
+          "V2_clock": 27.99386384198442,
+          "V3_state": 27.992483688984066,
+          "V4_partial": 27.99386384198442,
+          "V5": 27.992483688984066,
+          "V6": 27.93782588513568,
+          "angle_only": 28.08154602488503,
+          "coarse_full": 28.068920792546123,
+          "coarse_live": 28.068920792546123,
+          "coarse_map": 28.068920792546123,
+          "coarse_mean": 28.068920792546123,
+          "conflict": 0.0012887919530602601,
+          "ess": 1.7561317560269867,
+          "exact_match": 1.0,
+          "gap": 2.8381013910163477,
+          "keep": 33.45272451732308,
+          "map_risk": 0.0,
+          "mean": 28.068920792546123,
+          "mean_risk": 0.0,
+          "median_world": 28.068920792546123,
+          "mode": 15.0,
+          "preload": 27.99386384198442,
+          "prior": 28.144823267590255,
+          "ptrue": 0.5633526535746651,
+          "replan": 28.068920792546123,
+          "robust": 27.992483688984066,
+          "task": 1.0
+        },
+        "n": 32
+      },
+      "2": {
+        "ambiguous": 2,
+        "difference": {
+          "MAP-V1": {
+            "better": 0,
+            "changed": 1,
+            "delta": [
+              -0.004060283303260803
+            ],
+            "worse": 1,
+            "worst5": -0.06496453285217285
+          },
+          "V0-V1": {
+            "better": 0,
+            "changed": 3,
+            "delta": [
+              -0.05354512855410576
+            ],
+            "worse": 3,
+            "worst5": -0.7917575240135193
+          },
+          "V0-V2_clock": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V0-V3_state": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V0-V4_partial": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V1-V5": {
+            "better": 3,
+            "changed": 3,
+            "delta": [
+              0.05354512855410576
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V1-replan": {
+            "better": 2,
+            "changed": 2,
+            "delta": [
+              0.049230799078941345
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V5-V6": {
+            "better": 7,
+            "changed": null,
+            "delta": [
+              0.09422681387513876
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "coarse_full-coarse_live": {
+            "better": 2,
+            "changed": 2,
+            "delta": [
+              0.049230799078941345
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "coarse_full-robust": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "coarse_map-coarse_full": {
+            "better": 0,
+            "changed": 1,
+            "delta": [
+              -0.004060283303260803
+            ],
+            "worse": 1,
+            "worst5": -0.06496453285217285
+          },
+          "coarse_mean-coarse_full": {
+            "better": 0,
+            "changed": 1,
+            "delta": [
+              -0.0043143294751644135
+            ],
+            "worse": 1,
+            "worst5": -0.06902927160263062
+          },
+          "mean-V1": {
+            "better": 0,
+            "changed": 1,
+            "delta": [
+              -0.0043143294751644135
+            ],
+            "worse": 1,
+            "worst5": -0.06902927160263062
+          },
+          "median_world-V1": {
+            "better": 0,
+            "changed": 1,
+            "delta": [
+              -0.004060283303260803
+            ],
+            "worse": 1,
+            "worst5": -0.06496453285217285
+          },
+          "prior-V1": {
+            "better": 7,
+            "changed": 8,
+            "delta": [
+              0.2550853416323662
+            ],
+            "worse": 1,
+            "worst5": -0.7227282524108887
+          }
+        },
+        "exact_multiple": 1,
+        "means": {
+          "EVPI": 0.01024442653006663,
+          "MAP": 26.676319947466254,
+          "V0": 26.62683510221541,
+          "V1": 26.680380230769515,
+          "V2_clock": 26.62683510221541,
+          "V3_state": 26.62683510221541,
+          "V4_partial": 26.62683510221541,
+          "V5": 26.62683510221541,
+          "V6": 26.53260828834027,
+          "angle_only": 26.714315185323358,
+          "coarse_full": 26.680380230769515,
+          "coarse_live": 26.631149431690574,
+          "coarse_map": 26.676319947466254,
+          "coarse_mean": 26.67606590129435,
+          "conflict": 0.03188592698905081,
+          "ess": 1.7497170976352248,
+          "exact_match": 1.03125,
+          "gap": 2.013608175520343,
+          "keep": 31.306098403874785,
+          "map_risk": 0.018515548795509318,
+          "mean": 26.67606590129435,
+          "mean_risk": 0.00013250989894286747,
+          "median_world": 26.676319947466254,
+          "mode": 16.71875,
+          "preload": 26.662566075101495,
+          "prior": 26.93546557240188,
+          "ptrue": 0.6429701181932722,
+          "replan": 26.631149431690574,
+          "robust": 26.680380230769515,
+          "task": 2.0
+        },
+        "n": 32
+      },
+      "3": {
+        "ambiguous": 0,
+        "difference": {
+          "MAP-V1": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V0-V1": {
+            "better": 3,
+            "changed": 3,
+            "delta": [
+              0.23212920129299164
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V0-V2_clock": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V0-V3_state": {
+            "better": 3,
+            "changed": 3,
+            "delta": [
+              0.23212920129299164
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V0-V4_partial": {
+            "better": 1,
+            "changed": 1,
+            "delta": [
+              0.1477201208472252
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V1-V5": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V1-replan": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "V5-V6": {
+            "better": 4,
+            "changed": null,
+            "delta": [
+              0.025398322846740484
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "coarse_full-coarse_live": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "coarse_full-robust": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "coarse_map-coarse_full": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "coarse_mean-coarse_full": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "mean-V1": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "median_world-V1": {
+            "better": 0,
+            "changed": 0,
+            "delta": [
+              0.0
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          },
+          "prior-V1": {
+            "better": 11,
+            "changed": 11,
+            "delta": [
+              0.6054193116724491
+            ],
+            "worse": 0,
+            "worst5": 0.0
+          }
+        },
+        "exact_multiple": 0,
+        "means": {
+          "EVPI": 0.002291221480191674,
+          "MAP": 27.273095665499568,
+          "V0": 27.50522486679256,
+          "V1": 27.273095665499568,
+          "V2_clock": 27.50522486679256,
+          "V3_state": 27.273095665499568,
+          "V4_partial": 27.357504745945334,
+          "V5": 27.273095665499568,
+          "V6": 27.247697342652828,
+          "angle_only": 27.318356094881892,
+          "coarse_full": 27.273095665499568,
+          "coarse_live": 27.273095665499568,
+          "coarse_map": 27.273095665499568,
+          "coarse_mean": 27.273095665499568,
+          "conflict": 0.0056561233457095746,
+          "ess": 1.9075451931061052,
+          "exact_match": 1.0,
+          "gap": 2.2168588375415696,
+          "keep": 34.124299673363566,
+          "map_risk": 0.0,
+          "mean": 27.273095665499568,
+          "mean_risk": 0.0,
+          "median_world": 27.273095665499568,
+          "mode": 15.65625,
+          "preload": 27.50522486679256,
+          "prior": 27.878514977172017,
+          "ptrue": 0.5616363647805991,
+          "replan": 27.273095665499568,
+          "robust": 27.273095665499568,
+          "task": 3.0
+        },
+        "n": 32
+      }
+    }
+  },
+  "hardware": false,
+  "scope": "development_only",
+  "score": "bdfe6a7fc0c0e8a970db500aa7e6509298c9f2dc5c15248190cfac2a10acb30f",
+  "sealed": false,
+  "seed": 370100,
+  "source": "634fa3c20f2a4023eafb450b0e633cbdc9c7c0204b4752ae75f0cfd467c4ff7a"
+}
