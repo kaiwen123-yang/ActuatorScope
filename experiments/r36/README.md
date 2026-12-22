@@ -237,3 +237,5 @@
 ## AS-R36ABC2K · [完成第二组 24 份作用读出并锁定复核版本](b2_registry.md)
 
 ## AS-R36ABC2R · [同控制预算的独立双根与两拍反向案例](b2_results.md)
+
+## AS-R36ABC2G · [十二拍更新与替换一拍的余量](b2_live.md)
