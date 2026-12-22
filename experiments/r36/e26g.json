@@ -1,0 +1,1720 @@
+{
+  "design": "AS-R36B",
+  "groups": {
+    "burst": {
+      "B": {
+        "10ms": {
+          "angle_fail": 0,
+          "cases_fail": [
+            28,
+            28,
+            28
+          ],
+          "clip": 0,
+          "effective_by_seed": [
+            17.7902839094009,
+            17.7902839094009,
+            17.7902839094009
+          ],
+          "exited_at_least_once": 28,
+          "lateral_fail": 11,
+          "max_recoil_mm": 49.64201925225478,
+          "max_v": 5.632772345676629,
+          "mean_recoil_mm": 25.92470520769853,
+          "mean_v": 2.4650048040443244,
+          "pass_rate": 0.7083333333333334,
+          "score_N": 17.790283909400905,
+          "v_fail": 21
+        },
+        "1ms": {
+          "angle_fail": 0,
+          "cases_fail": [
+            20,
+            20,
+            20
+          ],
+          "clip": 0,
+          "effective_by_seed": [
+            20.983652599163328,
+            20.983652599163328,
+            20.987267345686746
+          ],
+          "exited_at_least_once": 20,
+          "lateral_fail": 1,
+          "max_recoil_mm": 49.62274196265382,
+          "max_v": 5.609433803312683,
+          "mean_recoil_mm": 21.753808605445773,
+          "mean_v": 2.272667292863035,
+          "pass_rate": 0.7916666666666666,
+          "score_N": 20.984857514671134,
+          "v_fail": 20
+        },
+        "5ms": {
+          "angle_fail": 0,
+          "cases_fail": [
+            22,
+            22,
+            22
+          ],
+          "clip": 0,
+          "effective_by_seed": [
+            20.249398787501804,
+            20.249398787501804,
+            20.249398787501804
+          ],
+          "exited_at_least_once": 22,
+          "lateral_fail": 3,
+          "max_recoil_mm": 49.631061875187356,
+          "max_v": 5.632772345676629,
+          "mean_recoil_mm": 23.049047352600073,
+          "mean_v": 2.3759126723837665,
+          "pass_rate": 0.7708333333333334,
+          "score_N": 20.249398787501807,
+          "v_fail": 21
+        },
+        "passive": {
+          "angle_fail": 41,
+          "cases_fail": [
+            96,
+            96,
+            96
+          ],
+          "clip": 5,
+          "effective_by_seed": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "exited_at_least_once": 96,
+          "lateral_fail": 92,
+          "max_recoil_mm": 227.4138036622327,
+          "max_v": 5.632772345676629,
+          "mean_recoil_mm": 125.95181978071264,
+          "mean_v": 3.0265641918480717,
+          "pass_rate": 0.0,
+          "score_N": 0.0,
+          "v_fail": 35
+        }
+      },
+      "gn3": {
+        "10ms": {
+          "angle_fail": 0,
+          "cases_fail": [
+            29,
+            29,
+            29
+          ],
+          "clip": 0,
+          "effective_by_seed": [
+            17.3049675286742,
+            17.3049675286742,
+            17.3049675286742
+          ],
+          "exited_at_least_once": 29,
+          "lateral_fail": 11,
+          "max_recoil_mm": 49.64201925225478,
+          "max_v": 5.632772345676629,
+          "mean_recoil_mm": 25.91688794039427,
+          "mean_v": 2.4692062279200044,
+          "pass_rate": 0.6979166666666666,
+          "score_N": 17.3049675286742,
+          "v_fail": 22
+        },
+        "1ms": {
+          "angle_fail": 0,
+          "cases_fail": [
+            21,
+            21,
+            21
+          ],
+          "clip": 0,
+          "effective_by_seed": [
+            20.49833621843663,
+            20.49833621843663,
+            20.49833621843663
+          ],
+          "exited_at_least_once": 21,
+          "lateral_fail": 1,
+          "max_recoil_mm": 49.62274196265382,
+          "max_v": 5.609433803312683,
+          "mean_recoil_mm": 21.76260541336042,
+          "mean_v": 2.2751384454743837,
+          "pass_rate": 0.78125,
+          "score_N": 20.498336218436627,
+          "v_fail": 21
+        },
+        "5ms": {
+          "angle_fail": 0,
+          "cases_fail": [
+            23,
+            23,
+            23
+          ],
+          "clip": 0,
+          "effective_by_seed": [
+            19.764082406775106,
+            19.764082406775106,
+            19.764082406775106
+          ],
+          "exited_at_least_once": 23,
+          "lateral_fail": 3,
+          "max_recoil_mm": 49.631061875187356,
+          "max_v": 5.632772345676629,
+          "mean_recoil_mm": 23.05105436588705,
+          "mean_v": 2.3791319445296244,
+          "pass_rate": 0.7604166666666666,
+          "score_N": 19.764082406775103,
+          "v_fail": 22
+        },
+        "passive": {
+          "angle_fail": 42,
+          "cases_fail": [
+            96,
+            96,
+            96
+          ],
+          "clip": 5,
+          "effective_by_seed": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "exited_at_least_once": 96,
+          "lateral_fail": 92,
+          "max_recoil_mm": 227.4138036622327,
+          "max_v": 5.632772345676629,
+          "mean_recoil_mm": 126.02321955568105,
+          "mean_v": 3.0313126823737786,
+          "pass_rate": 0.0,
+          "score_N": 0.0,
+          "v_fail": 34
+        }
+      },
+      "irls": {
+        "10ms": {
+          "angle_fail": 0,
+          "cases_fail": [
+            30,
+            30,
+            30
+          ],
+          "clip": 0,
+          "effective_by_seed": [
+            16.98573328391736,
+            16.98573328391736,
+            16.98573328391736
+          ],
+          "exited_at_least_once": 30,
+          "lateral_fail": 12,
+          "max_recoil_mm": 49.64201925225478,
+          "max_v": 5.632772345676629,
+          "mean_recoil_mm": 25.957710412718857,
+          "mean_v": 2.470967722821932,
+          "pass_rate": 0.6875,
+          "score_N": 16.98573328391736,
+          "v_fail": 22
+        },
+        "1ms": {
+          "angle_fail": 0,
+          "cases_fail": [
+            21,
+            21,
+            21
+          ],
+          "clip": 0,
+          "effective_by_seed": [
+            20.515952058818502,
+            20.515952058818502,
+            20.515952058818502
+          ],
+          "exited_at_least_once": 21,
+          "lateral_fail": 1,
+          "max_recoil_mm": 49.62274196265382,
+          "max_v": 5.609433803312683,
+          "mean_recoil_mm": 21.783090190590407,
+          "mean_v": 2.2745182324568853,
+          "pass_rate": 0.78125,
+          "score_N": 20.515952058818502,
+          "v_fail": 21
+        },
+        "5ms": {
+          "angle_fail": 0,
+          "cases_fail": [
+            23,
+            23,
+            23
+          ],
+          "clip": 0,
+          "effective_by_seed": [
+            19.78169824715698,
+            19.78169824715698,
+            19.78169824715698
+          ],
+          "exited_at_least_once": 23,
+          "lateral_fail": 3,
+          "max_recoil_mm": 49.631061875187356,
+          "max_v": 5.632772345676629,
+          "mean_recoil_mm": 23.082708263078352,
+          "mean_v": 2.3792815771758495,
+          "pass_rate": 0.7604166666666666,
+          "score_N": 19.781698247156985,
+          "v_fail": 22
+        },
+        "passive": {
+          "angle_fail": 42,
+          "cases_fail": [
+            96,
+            96,
+            96
+          ],
+          "clip": 5,
+          "effective_by_seed": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "exited_at_least_once": 96,
+          "lateral_fail": 92,
+          "max_recoil_mm": 227.4138036622327,
+          "max_v": 5.632772345676629,
+          "mean_recoil_mm": 126.20456608606622,
+          "mean_v": 3.0348117785317665,
+          "pass_rate": 0.0,
+          "score_N": 0.0,
+          "v_fail": 34
+        }
+      },
+      "nominal": {
+        "10ms": {
+          "angle_fail": 1,
+          "cases_fail": [
+            39,
+            39,
+            39
+          ],
+          "clip": 1,
+          "effective_by_seed": [
+            14.133736869852344,
+            14.133736869852344,
+            14.133736869852344
+          ],
+          "exited_at_least_once": 39,
+          "lateral_fail": 17,
+          "max_recoil_mm": 279.3263071134562,
+          "max_v": 5.632772345676629,
+          "mean_recoil_mm": 29.097629269825315,
+          "mean_v": 2.4532103445086344,
+          "pass_rate": 0.59375,
+          "score_N": 14.133736869852346,
+          "v_fail": 20
+        },
+        "1ms": {
+          "angle_fail": 1,
+          "cases_fail": [
+            30,
+            30,
+            30
+          ],
+          "clip": 1,
+          "effective_by_seed": [
+            17.61856616029678,
+            17.61856616029678,
+            17.61856616029678
+          ],
+          "exited_at_least_once": 30,
+          "lateral_fail": 7,
+          "max_recoil_mm": 279.3421018431224,
+          "max_v": 5.609433803312683,
+          "mean_recoil_mm": 24.741693487598923,
+          "mean_v": 2.2643477086294763,
+          "pass_rate": 0.6875,
+          "score_N": 17.618566160296783,
+          "v_fail": 18
+        },
+        "5ms": {
+          "angle_fail": 1,
+          "cases_fail": [
+            32,
+            32,
+            32
+          ],
+          "clip": 1,
+          "effective_by_seed": [
+            16.968285807684605,
+            16.968285807684605,
+            16.968285807684605
+          ],
+          "exited_at_least_once": 32,
+          "lateral_fail": 7,
+          "max_recoil_mm": 279.3344417513171,
+          "max_v": 5.632772345676629,
+          "mean_recoil_mm": 26.13413513959749,
+          "mean_v": 2.3659031505946055,
+          "pass_rate": 0.6666666666666666,
+          "score_N": 16.968285807684605,
+          "v_fail": 20
+        },
+        "passive": {
+          "angle_fail": 47,
+          "cases_fail": [
+            93,
+            93,
+            93
+          ],
+          "clip": 9,
+          "effective_by_seed": [
+            0.688826096688841,
+            0.688826096688841,
+            0.688826096688841
+          ],
+          "exited_at_least_once": 93,
+          "lateral_fail": 89,
+          "max_recoil_mm": 285.9421670896535,
+          "max_v": 7.743017622556341,
+          "mean_recoil_mm": 127.53703883227601,
+          "mean_v": 2.9957319184969586,
+          "pass_rate": 0.03125,
+          "score_N": 0.6888260966888411,
+          "v_fail": 31
+        }
+      },
+      "plain": {
+        "10ms": {
+          "angle_fail": 0,
+          "cases_fail": [
+            30,
+            31,
+            30
+          ],
+          "clip": 0,
+          "effective_by_seed": [
+            17.03587175359186,
+            16.70414470704711,
+            16.996013688265915
+          ],
+          "exited_at_least_once": 31,
+          "lateral_fail": 14,
+          "max_recoil_mm": 49.64201925225478,
+          "max_v": 5.632772345676629,
+          "mean_recoil_mm": 25.978880559929408,
+          "mean_v": 2.46867366984131,
+          "pass_rate": 0.6840277777777778,
+          "score_N": 16.91201004963496,
+          "v_fail": 22
+        },
+        "1ms": {
+          "angle_fail": 0,
+          "cases_fail": [
+            22,
+            22,
+            22
+          ],
+          "clip": 0,
+          "effective_by_seed": [
+            20.229240443354286,
+            20.267974003753835,
+            20.18938237802834
+          ],
+          "exited_at_least_once": 22,
+          "lateral_fail": 3,
+          "max_recoil_mm": 49.62274196265382,
+          "max_v": 5.609433803312683,
+          "mean_recoil_mm": 21.785807885855547,
+          "mean_v": 2.2791969807460415,
+          "pass_rate": 0.7708333333333334,
+          "score_N": 20.228865608378822,
+          "v_fail": 21
+        },
+        "5ms": {
+          "angle_fail": 0,
+          "cases_fail": [
+            24,
+            24,
+            24
+          ],
+          "clip": 0,
+          "effective_by_seed": [
+            19.494986631692765,
+            19.533720192092314,
+            19.45512856636682
+          ],
+          "exited_at_least_once": 24,
+          "lateral_fail": 5,
+          "max_recoil_mm": 49.631061875187356,
+          "max_v": 5.632772345676629,
+          "mean_recoil_mm": 23.104624640354622,
+          "mean_v": 2.3807212999896925,
+          "pass_rate": 0.75,
+          "score_N": 19.494611796717297,
+          "v_fail": 22
+        },
+        "passive": {
+          "angle_fail": 46,
+          "cases_fail": [
+            96,
+            96,
+            96
+          ],
+          "clip": 7,
+          "effective_by_seed": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "exited_at_least_once": 96,
+          "lateral_fail": 91,
+          "max_recoil_mm": 231.55288139050276,
+          "max_v": 5.632772345676629,
+          "mean_recoil_mm": 126.33754701000852,
+          "mean_v": 3.023244085540484,
+          "pass_rate": 0.0,
+          "score_N": 0.0,
+          "v_fail": 34
+        }
+      },
+      "random": {
+        "10ms": {
+          "angle_fail": 0,
+          "cases_fail": [
+            29,
+            29,
+            29
+          ],
+          "clip": 0,
+          "effective_by_seed": [
+            17.304171247954233,
+            17.3036666578282,
+            17.303812712389497
+          ],
+          "exited_at_least_once": 29,
+          "lateral_fail": 12,
+          "max_recoil_mm": 49.64201925225478,
+          "max_v": 5.632772345676629,
+          "mean_recoil_mm": 25.981735784837717,
+          "mean_v": 2.473573084991342,
+          "pass_rate": 0.6979166666666666,
+          "score_N": 17.30388353939064,
+          "v_fail": 22
+        },
+        "1ms": {
+          "angle_fail": 0,
+          "cases_fail": [
+            21,
+            21,
+            21
+          ],
+          "clip": 0,
+          "effective_by_seed": [
+            20.497539937716663,
+            20.500650094114043,
+            20.49718140215192
+          ],
+          "exited_at_least_once": 21,
+          "lateral_fail": 2,
+          "max_recoil_mm": 49.62274196265382,
+          "max_v": 5.609433803312683,
+          "mean_recoil_mm": 21.811647213371895,
+          "mean_v": 2.2803378914874246,
+          "pass_rate": 0.78125,
+          "score_N": 20.498457144660872,
+          "v_fail": 21
+        },
+        "5ms": {
+          "angle_fail": 0,
+          "cases_fail": [
+            23,
+            23,
+            23
+          ],
+          "clip": 0,
+          "effective_by_seed": [
+            19.76328612605514,
+            19.762781535929104,
+            19.762927590490396
+          ],
+          "exited_at_least_once": 23,
+          "lateral_fail": 4,
+          "max_recoil_mm": 49.631061875187356,
+          "max_v": 5.632772345676629,
+          "mean_recoil_mm": 23.10589786158683,
+          "mean_v": 2.3844083748634692,
+          "pass_rate": 0.7604166666666666,
+          "score_N": 19.762998417491545,
+          "v_fail": 22
+        },
+        "passive": {
+          "angle_fail": 41,
+          "cases_fail": [
+            96,
+            96,
+            96
+          ],
+          "clip": 6,
+          "effective_by_seed": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "exited_at_least_once": 96,
+          "lateral_fail": 92,
+          "max_recoil_mm": 231.55288139050276,
+          "max_v": 5.632772345676629,
+          "mean_recoil_mm": 126.32175481529482,
+          "mean_v": 3.0300734045721023,
+          "pass_rate": 0.0,
+          "score_N": 0.0,
+          "v_fail": 35
+        }
+      }
+    },
+    "clean": {
+      "B": {
+        "10ms": {
+          "angle_fail": 0,
+          "cases_fail": [
+            33,
+            32,
+            33
+          ],
+          "clip": 0,
+          "effective_by_seed": [
+            15.853242798262263,
+            16.288304504396365,
+            15.853242798262263
+          ],
+          "exited_at_least_once": 33,
+          "lateral_fail": 14,
+          "max_recoil_mm": 50.108719031323304,
+          "max_v": 6.442183854087378,
+          "mean_recoil_mm": 26.346129880987974,
+          "mean_v": 2.697460340060453,
+          "pass_rate": 0.6597222222222222,
+          "score_N": 15.99826336697363,
+          "v_fail": 29
+        },
+        "1ms": {
+          "angle_fail": 0,
+          "cases_fail": [
+            28,
+            28,
+            29
+          ],
+          "clip": 0,
+          "effective_by_seed": [
+            18.165700054882482,
+            18.165797908660267,
+            17.74619401490256
+          ],
+          "exited_at_least_once": 29,
+          "lateral_fail": 5,
+          "max_recoil_mm": 50.075920607058805,
+          "max_v": 6.409017769641438,
+          "mean_recoil_mm": 22.648869654557856,
+          "mean_v": 2.5148883952800767,
+          "pass_rate": 0.7048611111111112,
+          "score_N": 18.02589732614844,
+          "v_fail": 28
+        },
+        "5ms": {
+          "angle_fail": 0,
+          "cases_fail": [
+            29,
+            29,
+            30
+          ],
+          "clip": 0,
+          "effective_by_seed": [
+            17.75232345039683,
+            17.75242130417461,
+            17.332817410416908
+          ],
+          "exited_at_least_once": 30,
+          "lateral_fail": 8,
+          "max_recoil_mm": 50.08971090657847,
+          "max_v": 6.442183854087378,
+          "mean_recoil_mm": 23.85616945437147,
+          "mean_v": 2.6111838224796795,
+          "pass_rate": 0.6944444444444444,
+          "score_N": 17.61252072166278,
+          "v_fail": 28
+        },
+        "passive": {
+          "angle_fail": 42,
+          "cases_fail": [
+            96,
+            96,
+            96
+          ],
+          "clip": 3,
+          "effective_by_seed": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "exited_at_least_once": 96,
+          "lateral_fail": 92,
+          "max_recoil_mm": 224.09605377831633,
+          "max_v": 6.442183854087378,
+          "mean_recoil_mm": 118.00498204958866,
+          "mean_v": 3.1245815637188423,
+          "pass_rate": 0.0,
+          "score_N": 0.0,
+          "v_fail": 35
+        }
+      },
+      "gn3": {
+        "10ms": {
+          "angle_fail": 0,
+          "cases_fail": [
+            32,
+            32,
+            32
+          ],
+          "clip": 0,
+          "effective_by_seed": [
+            16.275382138595024,
+            16.275382138595024,
+            16.275382138595024
+          ],
+          "exited_at_least_once": 32,
+          "lateral_fail": 14,
+          "max_recoil_mm": 50.108719031323304,
+          "max_v": 6.442183854087378,
+          "mean_recoil_mm": 26.359757513412383,
+          "mean_v": 2.690268900776922,
+          "pass_rate": 0.6666666666666666,
+          "score_N": 16.27538213859502,
+          "v_fail": 27
+        },
+        "1ms": {
+          "angle_fail": 0,
+          "cases_fail": [
+            28,
+            28,
+            28
+          ],
+          "clip": 0,
+          "effective_by_seed": [
+            18.160426338568186,
+            18.160426338568186,
+            18.160426338568186
+          ],
+          "exited_at_least_once": 28,
+          "lateral_fail": 5,
+          "max_recoil_mm": 50.075920607058805,
+          "max_v": 6.409017769641438,
+          "mean_recoil_mm": 22.672582664840036,
+          "mean_v": 2.5106482599954325,
+          "pass_rate": 0.7083333333333334,
+          "score_N": 18.160426338568186,
+          "v_fail": 27
+        },
+        "5ms": {
+          "angle_fail": 0,
+          "cases_fail": [
+            29,
+            29,
+            29
+          ],
+          "clip": 0,
+          "effective_by_seed": [
+            17.747049734082527,
+            17.747049734082527,
+            17.747049734082527
+          ],
+          "exited_at_least_once": 29,
+          "lateral_fail": 8,
+          "max_recoil_mm": 50.08971090657847,
+          "max_v": 6.442183854087378,
+          "mean_recoil_mm": 23.87537486884119,
+          "mean_v": 2.6062125159213383,
+          "pass_rate": 0.6979166666666666,
+          "score_N": 17.747049734082527,
+          "v_fail": 27
+        },
+        "passive": {
+          "angle_fail": 39,
+          "cases_fail": [
+            96,
+            96,
+            96
+          ],
+          "clip": 3,
+          "effective_by_seed": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "exited_at_least_once": 96,
+          "lateral_fail": 91,
+          "max_recoil_mm": 224.09605377831633,
+          "max_v": 6.442183854087378,
+          "mean_recoil_mm": 116.92114332110607,
+          "mean_v": 3.1106063806885285,
+          "pass_rate": 0.0,
+          "score_N": 0.0,
+          "v_fail": 34
+        }
+      },
+      "irls": {
+        "10ms": {
+          "angle_fail": 0,
+          "cases_fail": [
+            31,
+            31,
+            31
+          ],
+          "clip": 0,
+          "effective_by_seed": [
+            16.64505987611018,
+            16.64505987611018,
+            16.64505987611018
+          ],
+          "exited_at_least_once": 31,
+          "lateral_fail": 14,
+          "max_recoil_mm": 50.108719031323304,
+          "max_v": 6.442183854087378,
+          "mean_recoil_mm": 26.418401846347862,
+          "mean_v": 2.677735642990752,
+          "pass_rate": 0.6770833333333334,
+          "score_N": 16.64505987611018,
+          "v_fail": 26
+        },
+        "1ms": {
+          "angle_fail": 0,
+          "cases_fail": [
+            27,
+            27,
+            27
+          ],
+          "clip": 0,
+          "effective_by_seed": [
+            18.530104076083344,
+            18.530104076083344,
+            18.530104076083344
+          ],
+          "exited_at_least_once": 27,
+          "lateral_fail": 5,
+          "max_recoil_mm": 50.075920607058805,
+          "max_v": 6.409017769641438,
+          "mean_recoil_mm": 22.746488730333176,
+          "mean_v": 2.4955721462840987,
+          "pass_rate": 0.71875,
+          "score_N": 18.53010407608334,
+          "v_fail": 26
+        },
+        "5ms": {
+          "angle_fail": 0,
+          "cases_fail": [
+            28,
+            28,
+            28
+          ],
+          "clip": 0,
+          "effective_by_seed": [
+            18.116727471597684,
+            18.116727471597684,
+            18.116727471597684
+          ],
+          "exited_at_least_once": 28,
+          "lateral_fail": 8,
+          "max_recoil_mm": 50.08971090657847,
+          "max_v": 6.442183854087378,
+          "mean_recoil_mm": 23.953727222159095,
+          "mean_v": 2.5916948848677848,
+          "pass_rate": 0.7083333333333334,
+          "score_N": 18.116727471597684,
+          "v_fail": 26
+        },
+        "passive": {
+          "angle_fail": 40,
+          "cases_fail": [
+            96,
+            96,
+            96
+          ],
+          "clip": 3,
+          "effective_by_seed": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "exited_at_least_once": 96,
+          "lateral_fail": 92,
+          "max_recoil_mm": 224.09605377831633,
+          "max_v": 6.442183854087378,
+          "mean_recoil_mm": 117.23694745247634,
+          "mean_v": 3.1082147213681575,
+          "pass_rate": 0.0,
+          "score_N": 0.0,
+          "v_fail": 33
+        }
+      },
+      "nominal": {
+        "10ms": {
+          "angle_fail": 5,
+          "cases_fail": [
+            41,
+            41,
+            41
+          ],
+          "clip": 5,
+          "effective_by_seed": [
+            13.51938113631821,
+            13.51938113631821,
+            13.51938113631821
+          ],
+          "exited_at_least_once": 41,
+          "lateral_fail": 18,
+          "max_recoil_mm": 301.50718555833834,
+          "max_v": 5.6181732591679365,
+          "mean_recoil_mm": 38.42206165242803,
+          "mean_v": 2.5946522994767007,
+          "pass_rate": 0.5729166666666666,
+          "score_N": 13.51938113631821,
+          "v_fail": 27
+        },
+        "1ms": {
+          "angle_fail": 5,
+          "cases_fail": [
+            38,
+            38,
+            38
+          ],
+          "clip": 5,
+          "effective_by_seed": [
+            14.977985996980742,
+            14.977985996980742,
+            14.977985996980742
+          ],
+          "exited_at_least_once": 38,
+          "lateral_fail": 10,
+          "max_recoil_mm": 301.496849750502,
+          "max_v": 5.596452742926183,
+          "mean_recoil_mm": 34.68089803941873,
+          "mean_v": 2.3833666817650703,
+          "pass_rate": 0.6041666666666666,
+          "score_N": 14.977985996980742,
+          "v_fail": 26
+        },
+        "5ms": {
+          "angle_fail": 5,
+          "cases_fail": [
+            39,
+            39,
+            39
+          ],
+          "clip": 5,
+          "effective_by_seed": [
+            14.564609392495086,
+            14.564609392495086,
+            14.564609392495086
+          ],
+          "exited_at_least_once": 39,
+          "lateral_fail": 11,
+          "max_recoil_mm": 301.5011723694868,
+          "max_v": 5.6181732591679365,
+          "mean_recoil_mm": 35.93832204286729,
+          "mean_v": 2.4905731104920914,
+          "pass_rate": 0.59375,
+          "score_N": 14.564609392495084,
+          "v_fail": 27
+        },
+        "passive": {
+          "angle_fail": 38,
+          "cases_fail": [
+            96,
+            96,
+            96
+          ],
+          "clip": 9,
+          "effective_by_seed": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "exited_at_least_once": 96,
+          "lateral_fail": 89,
+          "max_recoil_mm": 306.33150922603164,
+          "max_v": 9.908632509802416,
+          "mean_recoil_mm": 124.3785750229721,
+          "mean_v": 3.233018008427104,
+          "pass_rate": 0.0,
+          "score_N": 0.0,
+          "v_fail": 37
+        }
+      },
+      "plain": {
+        "10ms": {
+          "angle_fail": 0,
+          "cases_fail": [
+            32,
+            32,
+            31
+          ],
+          "clip": 0,
+          "effective_by_seed": [
+            16.288304504396365,
+            16.288304504396365,
+            16.63189932645712
+          ],
+          "exited_at_least_once": 32,
+          "lateral_fail": 14,
+          "max_recoil_mm": 50.108719031323304,
+          "max_v": 6.442183854087378,
+          "mean_recoil_mm": 26.371666913633124,
+          "mean_v": 2.686862783618951,
+          "pass_rate": 0.6701388888888888,
+          "score_N": 16.40283611174995,
+          "v_fail": 28
+        },
+        "1ms": {
+          "angle_fail": 0,
+          "cases_fail": [
+            28,
+            29,
+            27
+          ],
+          "clip": 0,
+          "effective_by_seed": [
+            18.173348704369523,
+            17.7420267711348,
+            18.51694352643028
+          ],
+          "exited_at_least_once": 29,
+          "lateral_fail": 5,
+          "max_recoil_mm": 50.075920607058805,
+          "max_v": 6.409017769641438,
+          "mean_recoil_mm": 22.68549200202008,
+          "mean_v": 2.50718489474899,
+          "pass_rate": 0.7083333333333334,
+          "score_N": 18.1441063339782,
+          "v_fail": 28
+        },
+        "5ms": {
+          "angle_fail": 0,
+          "cases_fail": [
+            29,
+            30,
+            28
+          ],
+          "clip": 0,
+          "effective_by_seed": [
+            17.759972099883868,
+            17.328650166649144,
+            18.103566921944623
+          ],
+          "exited_at_least_once": 30,
+          "lateral_fail": 8,
+          "max_recoil_mm": 50.08971090657847,
+          "max_v": 6.442183854087378,
+          "mean_recoil_mm": 23.89088726205172,
+          "mean_v": 2.6027334437015446,
+          "pass_rate": 0.6979166666666666,
+          "score_N": 17.730729729492545,
+          "v_fail": 28
+        },
+        "passive": {
+          "angle_fail": 41,
+          "cases_fail": [
+            96,
+            96,
+            96
+          ],
+          "clip": 3,
+          "effective_by_seed": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "exited_at_least_once": 96,
+          "lateral_fail": 92,
+          "max_recoil_mm": 224.09605377831633,
+          "max_v": 6.442183854087378,
+          "mean_recoil_mm": 117.11869158226435,
+          "mean_v": 3.1066385471076865,
+          "pass_rate": 0.0,
+          "score_N": 0.0,
+          "v_fail": 35
+        }
+      },
+      "random": {
+        "10ms": {
+          "angle_fail": 0,
+          "cases_fail": [
+            32,
+            32,
+            32
+          ],
+          "clip": 0,
+          "effective_by_seed": [
+            16.288304504396365,
+            16.288304504396365,
+            16.288304504396365
+          ],
+          "exited_at_least_once": 32,
+          "lateral_fail": 14,
+          "max_recoil_mm": 50.108719031323304,
+          "max_v": 6.442183854087378,
+          "mean_recoil_mm": 26.339616398484615,
+          "mean_v": 2.6929928132612386,
+          "pass_rate": 0.6666666666666666,
+          "score_N": 16.288304504396365,
+          "v_fail": 28
+        },
+        "1ms": {
+          "angle_fail": 0,
+          "cases_fail": [
+            28,
+            28,
+            28
+          ],
+          "clip": 0,
+          "effective_by_seed": [
+            18.173348704369523,
+            18.165797908660267,
+            18.17006300620581
+          ],
+          "exited_at_least_once": 29,
+          "lateral_fail": 5,
+          "max_recoil_mm": 50.075920607058805,
+          "max_v": 6.409017769641438,
+          "mean_recoil_mm": 22.642682514832064,
+          "mean_v": 2.5110402220215544,
+          "pass_rate": 0.7083333333333334,
+          "score_N": 18.169736539745198,
+          "v_fail": 28
+        },
+        "5ms": {
+          "angle_fail": 0,
+          "cases_fail": [
+            29,
+            29,
+            29
+          ],
+          "clip": 0,
+          "effective_by_seed": [
+            17.759972099883868,
+            17.75242130417461,
+            17.756686401720156
+          ],
+          "exited_at_least_once": 30,
+          "lateral_fail": 8,
+          "max_recoil_mm": 50.08971090657847,
+          "max_v": 6.442183854087378,
+          "mean_recoil_mm": 23.84984743171425,
+          "mean_v": 2.6069875297649485,
+          "pass_rate": 0.6979166666666666,
+          "score_N": 17.756359935259542,
+          "v_fail": 28
+        },
+        "passive": {
+          "angle_fail": 41,
+          "cases_fail": [
+            96,
+            96,
+            96
+          ],
+          "clip": 3,
+          "effective_by_seed": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "exited_at_least_once": 96,
+          "lateral_fail": 92,
+          "max_recoil_mm": 224.09605377831633,
+          "max_v": 6.442183854087378,
+          "mean_recoil_mm": 117.64090209191357,
+          "mean_v": 3.1199914236794615,
+          "pass_rate": 0.0,
+          "score_N": 0.0,
+          "v_fail": 35
+        }
+      }
+    },
+    "stale": {
+      "B": {
+        "10ms": {
+          "angle_fail": 1,
+          "cases_fail": [
+            37,
+            37,
+            37
+          ],
+          "clip": 0,
+          "effective_by_seed": [
+            14.793515642173878,
+            14.839394538679718,
+            14.812046919124967
+          ],
+          "exited_at_least_once": 37,
+          "lateral_fail": 18,
+          "max_recoil_mm": 51.307712753010165,
+          "max_v": 6.917127166192898,
+          "mean_recoil_mm": 27.913311873009576,
+          "mean_v": 2.7498065601163413,
+          "pass_rate": 0.6145833333333334,
+          "score_N": 14.814985699992853,
+          "v_fail": 25
+        },
+        "1ms": {
+          "angle_fail": 1,
+          "cases_fail": [
+            26,
+            26,
+            26
+          ],
+          "clip": 0,
+          "effective_by_seed": [
+            19.828519748549287,
+            19.874398645055127,
+            19.847051025500374
+          ],
+          "exited_at_least_once": 26,
+          "lateral_fail": 4,
+          "max_recoil_mm": 51.10398764298038,
+          "max_v": 6.891728459757522,
+          "mean_recoil_mm": 23.909952555124605,
+          "mean_v": 2.571012596233809,
+          "pass_rate": 0.7291666666666666,
+          "score_N": 19.849989806368267,
+          "v_fail": 24
+        },
+        "5ms": {
+          "angle_fail": 1,
+          "cases_fail": [
+            32,
+            32,
+            32
+          ],
+          "clip": 0,
+          "effective_by_seed": [
+            17.400103726524176,
+            17.445982623030016,
+            17.418635003475263
+          ],
+          "exited_at_least_once": 32,
+          "lateral_fail": 10,
+          "max_recoil_mm": 51.19474424949944,
+          "max_v": 6.917127166192898,
+          "mean_recoil_mm": 25.20413075572262,
+          "mean_v": 2.6768508771243416,
+          "pass_rate": 0.6666666666666666,
+          "score_N": 17.421573784343153,
+          "v_fail": 25
+        },
+        "passive": {
+          "angle_fail": 44,
+          "cases_fail": [
+            92,
+            92,
+            92
+          ],
+          "clip": 6,
+          "effective_by_seed": [
+            1.278331300201577,
+            1.278331300201577,
+            1.278331300201577
+          ],
+          "exited_at_least_once": 92,
+          "lateral_fail": 87,
+          "max_recoil_mm": 240.88449000661802,
+          "max_v": 6.917127166192898,
+          "mean_recoil_mm": 119.77249670227619,
+          "mean_v": 3.155781869377493,
+          "pass_rate": 0.041666666666666664,
+          "score_N": 1.2783313002015773,
+          "v_fail": 30
+        }
+      },
+      "gn3": {
+        "10ms": {
+          "angle_fail": 1,
+          "cases_fail": [
+            38,
+            38,
+            38
+          ],
+          "clip": 0,
+          "effective_by_seed": [
+            14.451570729625793,
+            14.451570729625793,
+            14.451570729625793
+          ],
+          "exited_at_least_once": 38,
+          "lateral_fail": 19,
+          "max_recoil_mm": 58.329933541795896,
+          "max_v": 6.917127166192898,
+          "mean_recoil_mm": 28.29093776009661,
+          "mean_v": 2.7586522522862436,
+          "pass_rate": 0.6041666666666666,
+          "score_N": 14.451570729625795,
+          "v_fail": 25
+        },
+        "1ms": {
+          "angle_fail": 1,
+          "cases_fail": [
+            27,
+            27,
+            27
+          ],
+          "clip": 0,
+          "effective_by_seed": [
+            19.486574836001207,
+            19.486574836001207,
+            19.486574836001207
+          ],
+          "exited_at_least_once": 27,
+          "lateral_fail": 5,
+          "max_recoil_mm": 58.30269861589771,
+          "max_v": 6.891728459757522,
+          "mean_recoil_mm": 24.28187756701224,
+          "mean_v": 2.577564649745637,
+          "pass_rate": 0.71875,
+          "score_N": 19.486574836001207,
+          "v_fail": 24
+        },
+        "5ms": {
+          "angle_fail": 1,
+          "cases_fail": [
+            33,
+            33,
+            33
+          ],
+          "clip": 0,
+          "effective_by_seed": [
+            17.058158813976092,
+            17.058158813976092,
+            17.058158813976092
+          ],
+          "exited_at_least_once": 33,
+          "lateral_fail": 11,
+          "max_recoil_mm": 58.31474080555617,
+          "max_v": 6.917127166192898,
+          "mean_recoil_mm": 25.579332877883296,
+          "mean_v": 2.683923483689755,
+          "pass_rate": 0.65625,
+          "score_N": 17.058158813976092,
+          "v_fail": 25
+        },
+        "passive": {
+          "angle_fail": 42,
+          "cases_fail": [
+            93,
+            93,
+            93
+          ],
+          "clip": 5,
+          "effective_by_seed": [
+            0.8972673278666935,
+            0.8972673278666935,
+            0.8972673278666935
+          ],
+          "exited_at_least_once": 93,
+          "lateral_fail": 87,
+          "max_recoil_mm": 240.88449000661802,
+          "max_v": 6.917127166192898,
+          "mean_recoil_mm": 119.83543102509589,
+          "mean_v": 3.161241248695172,
+          "pass_rate": 0.03125,
+          "score_N": 0.8972673278666934,
+          "v_fail": 30
+        }
+      },
+      "irls": {
+        "10ms": {
+          "angle_fail": 1,
+          "cases_fail": [
+            38,
+            38,
+            38
+          ],
+          "clip": 0,
+          "effective_by_seed": [
+            14.458806554749522,
+            14.458806554749522,
+            14.458806554749522
+          ],
+          "exited_at_least_once": 38,
+          "lateral_fail": 19,
+          "max_recoil_mm": 58.329933541795896,
+          "max_v": 6.917127166192898,
+          "mean_recoil_mm": 28.401409052863542,
+          "mean_v": 2.7496721203279666,
+          "pass_rate": 0.6041666666666666,
+          "score_N": 14.458806554749522,
+          "v_fail": 25
+        },
+        "1ms": {
+          "angle_fail": 1,
+          "cases_fail": [
+            27,
+            27,
+            27
+          ],
+          "clip": 0,
+          "effective_by_seed": [
+            19.493810661124932,
+            19.493810661124932,
+            19.493810661124932
+          ],
+          "exited_at_least_once": 27,
+          "lateral_fail": 5,
+          "max_recoil_mm": 58.30269861589771,
+          "max_v": 6.891728459757522,
+          "mean_recoil_mm": 24.39135246003083,
+          "mean_v": 2.5713803360945593,
+          "pass_rate": 0.71875,
+          "score_N": 19.493810661124932,
+          "v_fail": 24
+        },
+        "5ms": {
+          "angle_fail": 1,
+          "cases_fail": [
+            33,
+            33,
+            33
+          ],
+          "clip": 0,
+          "effective_by_seed": [
+            17.06539463909982,
+            17.06539463909982,
+            17.06539463909982
+          ],
+          "exited_at_least_once": 33,
+          "lateral_fail": 11,
+          "max_recoil_mm": 58.31474080555617,
+          "max_v": 6.917127166192898,
+          "mean_recoil_mm": 25.690131804965315,
+          "mean_v": 2.6763661662358182,
+          "pass_rate": 0.65625,
+          "score_N": 17.065394639099818,
+          "v_fail": 25
+        },
+        "passive": {
+          "angle_fail": 42,
+          "cases_fail": [
+            93,
+            93,
+            93
+          ],
+          "clip": 5,
+          "effective_by_seed": [
+            0.8972673278666935,
+            0.8972673278666935,
+            0.8972673278666935
+          ],
+          "exited_at_least_once": 93,
+          "lateral_fail": 87,
+          "max_recoil_mm": 240.88449000661802,
+          "max_v": 6.917127166192898,
+          "mean_recoil_mm": 119.98138021450362,
+          "mean_v": 3.1617150393526083,
+          "pass_rate": 0.03125,
+          "score_N": 0.8972673278666934,
+          "v_fail": 30
+        }
+      },
+      "nominal": {
+        "10ms": {
+          "angle_fail": 8,
+          "cases_fail": [
+            47,
+            47,
+            47
+          ],
+          "clip": 5,
+          "effective_by_seed": [
+            11.989462462742338,
+            11.989462462742338,
+            11.989462462742338
+          ],
+          "exited_at_least_once": 47,
+          "lateral_fail": 25,
+          "max_recoil_mm": 314.25005020044216,
+          "max_v": 6.187982585548523,
+          "mean_recoil_mm": 42.82780964781146,
+          "mean_v": 2.7388266950565265,
+          "pass_rate": 0.5104166666666666,
+          "score_N": 11.98946246274234,
+          "v_fail": 25
+        },
+        "1ms": {
+          "angle_fail": 8,
+          "cases_fail": [
+            39,
+            39,
+            39
+          ],
+          "clip": 5,
+          "effective_by_seed": [
+            15.602435749866848,
+            15.602435749866848,
+            15.602435749866848
+          ],
+          "exited_at_least_once": 39,
+          "lateral_fail": 14,
+          "max_recoil_mm": 314.15627744359216,
+          "max_v": 5.800447567699778,
+          "mean_recoil_mm": 39.02679761194307,
+          "mean_v": 2.539899414632553,
+          "pass_rate": 0.59375,
+          "score_N": 15.602435749866844,
+          "v_fail": 23
+        },
+        "5ms": {
+          "angle_fail": 8,
+          "cases_fail": [
+            43,
+            43,
+            43
+          ],
+          "clip": 5,
+          "effective_by_seed": [
+            14.032612267270544,
+            14.032612267270544,
+            14.032612267270544
+          ],
+          "exited_at_least_once": 43,
+          "lateral_fail": 17,
+          "max_recoil_mm": 314.19470047276485,
+          "max_v": 6.167909694137877,
+          "mean_recoil_mm": 40.33531635884041,
+          "mean_v": 2.6506321723209574,
+          "pass_rate": 0.5520833333333334,
+          "score_N": 14.032612267270544,
+          "v_fail": 25
+        },
+        "passive": {
+          "angle_fail": 47,
+          "cases_fail": [
+            96,
+            96,
+            96
+          ],
+          "clip": 7,
+          "effective_by_seed": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "exited_at_least_once": 96,
+          "lateral_fail": 91,
+          "max_recoil_mm": 314.2239952958615,
+          "max_v": 8.1007847656446,
+          "mean_recoil_mm": 126.4727316532103,
+          "mean_v": 3.3572239946144014,
+          "pass_rate": 0.0,
+          "score_N": 0.0,
+          "v_fail": 37
+        }
+      },
+      "plain": {
+        "10ms": {
+          "angle_fail": 2,
+          "cases_fail": [
+            39,
+            40,
+            39
+          ],
+          "clip": 0,
+          "effective_by_seed": [
+            14.636565038498688,
+            14.13494667833826,
+            14.63125725565102
+          ],
+          "exited_at_least_once": 40,
+          "lateral_fail": 20,
+          "max_recoil_mm": 118.94717796603527,
+          "max_v": 6.917127166192898,
+          "mean_recoil_mm": 29.403646858134657,
+          "mean_v": 2.7278481405133745,
+          "pass_rate": 0.5902777777777778,
+          "score_N": 14.46758965749599,
+          "v_fail": 25
+        },
+        "1ms": {
+          "angle_fail": 2,
+          "cases_fail": [
+            28,
+            29,
+            29
+          ],
+          "clip": 0,
+          "effective_by_seed": [
+            19.67151234474119,
+            19.169950784713674,
+            19.25081166758272
+          ],
+          "exited_at_least_once": 30,
+          "lateral_fail": 7,
+          "max_recoil_mm": 118.91420281028509,
+          "max_v": 6.891728459757522,
+          "mean_recoil_mm": 25.367157967878864,
+          "mean_v": 2.544680255565588,
+          "pass_rate": 0.7013888888888888,
+          "score_N": 19.36409159901253,
+          "v_fail": 23
+        },
+        "5ms": {
+          "angle_fail": 2,
+          "cases_fail": [
+            34,
+            35,
+            34
+          ],
+          "clip": 0,
+          "effective_by_seed": [
+            17.243153122848984,
+            16.74153476268856,
+            17.237845340001318
+          ],
+          "exited_at_least_once": 35,
+          "lateral_fail": 12,
+          "max_recoil_mm": 118.92674113649541,
+          "max_v": 6.917127166192898,
+          "mean_recoil_mm": 26.683923426794905,
+          "mean_v": 2.648431820785059,
+          "pass_rate": 0.6423611111111112,
+          "score_N": 17.074177741846288,
+          "v_fail": 24
+        },
+        "passive": {
+          "angle_fail": 42,
+          "cases_fail": [
+            93,
+            93,
+            93
+          ],
+          "clip": 5,
+          "effective_by_seed": [
+            0.8972673278666935,
+            0.8967978470054607,
+            0.8967978470054607
+          ],
+          "exited_at_least_once": 93,
+          "lateral_fail": 89,
+          "max_recoil_mm": 236.16984149973834,
+          "max_v": 6.917127166192898,
+          "mean_recoil_mm": 122.02750596888008,
+          "mean_v": 3.148571096929347,
+          "pass_rate": 0.03125,
+          "score_N": 0.8969543406258715,
+          "v_fail": 31
+        }
+      },
+      "random": {
+        "10ms": {
+          "angle_fail": 2,
+          "cases_fail": [
+            37,
+            36,
+            39
+          ],
+          "clip": 0,
+          "effective_by_seed": [
+            14.859054084453952,
+            15.261400707902908,
+            14.195590167067683
+          ],
+          "exited_at_least_once": 40,
+          "lateral_fail": 19,
+          "max_recoil_mm": 118.94717796603527,
+          "max_v": 6.917127166192898,
+          "mean_recoil_mm": 28.263447820768715,
+          "mean_v": 2.7510274506474968,
+          "pass_rate": 0.6111111111111112,
+          "score_N": 14.772014986474849,
+          "v_fail": 26
+        },
+        "1ms": {
+          "angle_fail": 2,
+          "cases_fail": [
+            26,
+            25,
+            28
+          ],
+          "clip": 0,
+          "effective_by_seed": [
+            19.894001390696456,
+            20.29640481427832,
+            19.230594273443096
+          ],
+          "exited_at_least_once": 29,
+          "lateral_fail": 5,
+          "max_recoil_mm": 118.91420281028509,
+          "max_v": 6.891728459757522,
+          "mean_recoil_mm": 24.255363798018575,
+          "mean_v": 2.5716605252745626,
+          "pass_rate": 0.7256944444444444,
+          "score_N": 19.807000159472626,
+          "v_fail": 25
+        },
+        "5ms": {
+          "angle_fail": 2,
+          "cases_fail": [
+            32,
+            31,
+            34
+          ],
+          "clip": 0,
+          "effective_by_seed": [
+            17.465642168804248,
+            17.867988792253207,
+            16.802178251417985
+          ],
+          "exited_at_least_once": 35,
+          "lateral_fail": 11,
+          "max_recoil_mm": 118.92674113649541,
+          "max_v": 6.917127166192898,
+          "mean_recoil_mm": 25.550102326268,
+          "mean_v": 2.6768568105747357,
+          "pass_rate": 0.6631944444444444,
+          "score_N": 17.378603070825147,
+          "v_fail": 26
+        },
+        "passive": {
+          "angle_fail": 44,
+          "cases_fail": [
+            92,
+            92,
+            92
+          ],
+          "clip": 6,
+          "effective_by_seed": [
+            1.278331300201577,
+            1.2778618193403444,
+            1.278331300201577
+          ],
+          "exited_at_least_once": 92,
+          "lateral_fail": 88,
+          "max_recoil_mm": 240.88449000661802,
+          "max_v": 6.917127166192898,
+          "mean_recoil_mm": 120.35260706136995,
+          "mean_v": 3.1645613680863445,
+          "pass_rate": 0.041666666666666664,
+          "score_N": 1.2781748065811662,
+          "v_fail": 32
+        }
+      }
+    }
+  },
+  "hardware": false,
+  "latencies": [
+    1,
+    5,
+    10
+  ],
+  "models": [
+    "B",
+    "plain",
+    "gn3",
+    "random",
+    "nominal",
+    "irls"
+  ],
+  "parents_each": 96,
+  "scope": "development_only",
+  "sealed": false
+}
