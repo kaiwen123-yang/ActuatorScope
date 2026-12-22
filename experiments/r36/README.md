@@ -263,3 +263,5 @@
 ## AS-R36ABC2L4 · [定位控制分歧与后续反馈造成的损失](b3_disagreement.md)
 
 ## AS-R36ABC2L5 · [完成连续分布 24 模型的截断识别核验](b3_calibration.md)
+
+## AS-R36ABC2L6 · [真值权限分解与逐拍改进恒等式](b3_privileged.md)
