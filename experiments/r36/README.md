@@ -205,3 +205,5 @@
 ## AS-R36ABC1L · [连续十拍控制与反馈来源独立复演](abc_closed.md)
 
 ## AS-R36ABC1A · [按历史分配世界范围及五组机电信息价值分解](abc_adaptation.md)
+
+## AS-R36ABC1O · [分离惯量和限幅的七变量信息试验](abc_orthogonal.md)
