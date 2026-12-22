@@ -1,5 +1,7 @@
 # 单轴仿真与盲测协议 v1
 
+> **封存协议与历史开发结果。** 保留原 v1 数据权限。当前研究暂停，现行顺序见[研究主线](../../RESEARCH.md)与[接续规则](../../AGENTS.md)。
+
 [后续 v2 检查](development_v2.md) · [连续参数与运动起步 v3](development_v3.md) · [本机 GPU 测试](compute.md)
 
 [第一阶段计划](../../docs/05_第一阶段执行计划.md) · [工况清单](scenarios.csv) · [生成程序](../../matlab/plan_phase1.m) · [噪声预实验](../../results/README.md)
