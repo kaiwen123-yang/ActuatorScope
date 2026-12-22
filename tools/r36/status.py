@@ -20,6 +20,19 @@ def main():
         if not source.exists() or not public.exists() or sha(source)!=sha(public):
             pending.append(name)
     print("D matching reports",len(summaries)-len(pending),"/",len(summaries),"missing or different",pending)
+    for stage,pattern,goal in (("layers_strict","*.npz",36),("fit","*.json",33),("repeat","*.npz",12),
+                              ("gates","*.json",18),("e10","rows_*.npz",8),("control","*.json",12),
+                              ("factor12","*.npz",8),("retest13","rows_*.npz",8),("clock14","*.json",2),
+                              ("held15","*.npz",72),("feedback17","choices*.npz",2),
+                              ("veto18","results*.npz",3),("grid19","results*.npz",3)):
+        print("E",stage,pattern,"artifacts",len(list((RUN/"er"/stage).glob(pattern))),"/",goal)
+    expected=[f"e{i}" for i in range(1,20)]+["e9robust","e19audit"]
+    missing=[]
+    for key in expected:
+        a=OUT/(key+".json")
+        b=TOP/"experiments/r36"/a.name
+        if not a.exists() or not b.exists() or sha(a)!=sha(b):missing.append(key)
+    print("E matching reports",len(expected)-len(missing),"/",len(expected),"missing or different",missing)
     print("last source revision", (RUN/"base").read_text().strip() if (RUN/"base").exists() else "local only")
     for p in sorted(state.glob("AS-R36*.published")):print(p.stem,p.read_text().strip())
 if __name__=="__main__":main()

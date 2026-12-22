@@ -2,7 +2,9 @@
 
 [固定研究入口](../../RESEARCH.md) · [实验定义与迁移对照](../../docs/58_AK60-6到PiPER-H迁移验证.md) · [逐日工作](../../logs/daily/)
 
-**当前先读 [第二轮判决与复算](revision.md)**。旧 M 队列和第二轮开发对照都已结束。分开看 [峰值训练](peakloss.md)、[AK 源端](wave.md)、[H 目标端](samehorizon.md)、[独立读出](tworeads.md) 和 [物理选案](corrector.md)。D7 收在 D5，D8 收在 D6。事件编号与阶段编号分开。
+**当前先读 [E 系列阶段判决和接续](e_summary.md)**。优先核对 [物理辨识](e_retest.md)、[AK 迁移](e_holdfamily.md)、[外力反馈](e_feedback.md) 和 [峰值反例](e_grid.md)。E5 随 E4 发布。E10、E11 已在恢复后复算。
+
+[第二轮判决与复算](revision.md)。旧 M 队列和第二轮开发对照都已结束。分开看 [峰值训练](peakloss.md)、[AK 源端](wave.md)、[H 目标端](samehorizon.md)、[独立读出](tworeads.md) 和 [物理选案](corrector.md)。D7 收在 D5，D8 收在 D6。事件编号与阶段编号分开。
 
 ## AS-R36L · 离线开发登记
 
@@ -123,3 +125,5 @@
 ## AS-R36E18 · [用两种受力时长共同判别动作及峰值负担](e_duration.md)
 
 ## AS-R36E19 · [跨十二种持续时间复核并定位第6518号父的反例](e_grid.md)
+
+## AS-R36R2 · [固定阶段2和3的证据边界及断电恢复后的复核入口](e_summary.md)

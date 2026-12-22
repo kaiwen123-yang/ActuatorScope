@@ -4,11 +4,13 @@
 
 **[固定算法与阶段](RESEARCH.md) · [开发进展及复算](experiments/r36/README.md) · [源域与迁移判据](docs/58_AK60-6到PiPER-H迁移验证.md)**
 
-**[第二轮开发判决与下一步](experiments/r36/revision.md) · [轨迹与峰值双输出](experiments/r36/tworeads.md) · [AK 同机换波形](experiments/r36/wave.md) · [PiPER-H 整类运动留出](experiments/r36/samehorizon.md) · [每日记录](logs/daily/2026-12-21.md)**
+**[2026-12-22 阶段 2、3 判决及接续](experiments/r36/e_summary.md) · [机电方程](experiments/r36/e_dynamics.md) · [新工况复核](experiments/r36/e_retest.md) · [AK 首块迁移](experiments/r36/e_holdfamily.md) · [持续时间反例](experiments/r36/e_grid.md) · [今日记录](logs/daily/2026-12-22.md)**
 
-2026-12-21，AS-R36B 阶段 2、3 离线开发。原四档 96 个适配头和 D0–D19 的开发复核完成。AK 真实时间对应对同机换波形及部分 H 空载峰值任务有帮助，未确认跨运动族的机电机理迁移或专用读出领先。新基线保持原轨迹头，另算各轴峰值。全量 96 条标定、12 个旧验证文件、367 块，已录目标条件下 signed T6 直接峰值读出 MAE 41.79 mA，普通 T6 42.02，signed 随机 41.93。未实测负载或控制收益。
+E0–E19 本轮离线任务完成。单轴仿真保留首次按时间和测点加权，继续迭代时用新的物理残差重新赋权。普通主干、随机编码器和非学习估计器继续做对照。MLP 与 GRU 也能受益，尚无专用 Transformer 普遍领先的证据。
 
-下一步固定普通因果通路和完整物理分支，分开检验驱动与传动修正、动作间差和尾部风险。未授权新实物、受力交互或正式外检。下方保留设计登记及历史判决。
+PiPER-H 旧空载实录中，第一因果块是移交候选。保持独立轨迹和峰值读出。尚未证明跨负载或实机控制收益。单轴仿真的受力时长筛查仍有峰值反例，下一项检验幅度估计及模型不确定性与改动率的取舍。新实物、正式外检和受力交互仍须另行安排。
+
+[上轮 D 系列](experiments/r36/revision.md) · [轨迹与峰值双输出](experiments/r36/tworeads.md) · [AK 同机换波形](experiments/r36/wave.md) · [H 短时电流跨运动族](experiments/r36/samehorizon.md)。下方保留原始登记与历史判决。
 
 **Control-oriented neural actuator identification and sim-to-real validation**
 
