@@ -195,3 +195,5 @@
 ## AS-R36ABC1V · [单轴信息、点估计和分支反馈的第一次复核](abc_value.md)
 
 ## AS-R36ABC1B · [完成 24 份有限支撑联合学习与复核前签收](abc_finite.md)
+
+## AS-R36ABC1R · [同族与库外的固定版本复核](abc_frozen.md)
