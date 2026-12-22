@@ -229,3 +229,5 @@
 ## AS-R36ABC2H · [未触发限幅时的物理相容区间](b2_censoring.md)
 
 ## AS-R36ABC2I · [连续限幅信息与逐点负担限制的差异](b2_bound.md)
+
+## AS-R36ABC2C · [反馈数值更正与控制器强对照](b2_stable.md)

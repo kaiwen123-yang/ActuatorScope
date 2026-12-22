@@ -2,6 +2,10 @@
 
 ## 开发接续 · AS-R36B
 
+**[AS-R36ABC2 连续机电世界与控制判据](experiments/r36/b2_stable.md)** · [当前协议](experiments/r36/b2_protocol.md) · [强物理拟合](experiments/r36/b2_points.md) · [主动探测](experiments/r36/b2_probe.md) · [连续提议](experiments/r36/b2_worlds.md) · [新反馈](experiments/r36/b2_online.md) · [限幅相容区间](experiments/r36/b2_censoring.md) · [信息价值](experiments/r36/b2_bound.md)
+
+从 1892602 启动新离线阶段。复位误差、换载、参数漂移与连续运行配对，电流及轴矩分别检查任务段、含辨识的全段峰值和 RMS。开发组的控制规则已有改进，专用网络相对强物理基线尚未获得稳定增益。反馈后按逐世界差值作双精度汇总，早期数值更正见当前报告。实物与正式封存仍未启用。
+
 **[2026-12-22 单轴联合研究结论与复算](experiments/r36/abc_conclusion.md)** · [七变量信息分解与同史下界](experiments/r36/abc_orthogonal.md) · [连续十拍及反馈归因](experiments/r36/abc_closed.md) · [世界范围与抽样](experiments/r36/abc_lattice.md) · [直接物理拟合和自适应加权](experiments/r36/abc_adaptation.md)
 
 AS-R36ABC1 已完成一轮离线仿真。相同历史下，参考修正越大，不能由原观测分开的内部限幅越可能改变控制。独立复位标定可降低大动作选案遗憾，但增加标定负担。十拍中使用反馈改善平均综合代价，峰值电流和轴矩略升。专用学习器相对稳健物理尚无稳定控制优势。继续保留后验均值与直接拟合对照，下一项优先检验标定与使用之间的初态、负载和时变失配。未接入实物或正式外检。
