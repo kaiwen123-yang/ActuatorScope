@@ -259,3 +259,5 @@
 ## AS-R36ABC2L3 · [联合分布的硬截面控制与连续软证据训练](b3_law.md)
 
 ## AS-R36ABC2A2 · [回摆期间的付费主动辨识与全条件重建](b3_recovery.md)
+
+## AS-R36ABC2L4 · [定位控制分歧与后续反馈造成的损失](b3_disagreement.md)
