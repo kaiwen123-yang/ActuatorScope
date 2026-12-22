@@ -249,3 +249,5 @@
 ## AS-R36ABC2Y · [相对强物理首次改案的等待价值](b2_wait_room.md)
 
 ## AS-R36ABC2M · [已到观测下的时机学习与同父检验](b2_clock.md)
+
+## AS-R36ABC2L0 · [多次真实反馈与联合机电相容区域的试验协议](b3_protocol.md)
