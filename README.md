@@ -2,6 +2,10 @@
 
 ## 开发接续 · AS-R36B
 
+**[非同步变化的配对诊断](experiments/r36/b5_pairs.md)** · [整机更新协议](experiments/r36/b4_model.md) · [真实参数及未来噪声的诊断](experiments/r36/b3_privileged.md) · [连续分布核验](experiments/r36/b3_calibration.md)
+
+按本轮结束后暂停的安排，现有队列完成后仅做核验、记录与同步。非同步换载与漂移只做同历史模拟配对，尚未训练新控制器。新训练、独立新根和实物均不自动开始。
+
 **[联合后验与首次控制分歧](experiments/r36/b3_disagreement.md)** · [连续世界生成](experiments/r36/b3_law.md) · [同史条件几何](experiments/r36/b3_geometry.md) · [主动辨识的全段核算](experiments/r36/b3_recovery.md)
 
 已见两组各 2048 个模拟父。直接用联合后验替换原八世界均值，跟踪多 0.04303、0.01198 mrad，多数平均损失来自首处分歧之后的后续命令。增加一次性交接规则后，物理和学习方法均能改善部分指标。六工况与负担同时检验仍未证明专用 Transformer 稳定领先。
