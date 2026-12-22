@@ -281,3 +281,5 @@
 ## AS-R36ABC2N1 · [整机后验均值的同控制器比较](b4_point.md)
 
 ## AS-R36ABC2N2 · [相关整机世界执行的同预算负例](b4_cloud.md)
+
+## AS-R36ABC2N3 · [固定估计器与固定区间的交叉核验](b4_interval.md)
