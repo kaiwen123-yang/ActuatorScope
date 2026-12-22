@@ -1,6 +1,8 @@
 # 在发指令以前，预报电机会怎样带动负载
 
-**AS-R36ABC3I · 2026-12-22 · 现行研究主线。** 研究目标和验收顺序已明确，方法仍待验证。当前暂停。[接续规则](AGENTS.md) · [恢复后怎样做](docs/09_研究主线与执行计划.md) · [历史证据与论文](experiments/r36/abc3_map.md)
+**AS-R36P1Q · 已恢复 D57 离线 P1。** [50 Hz 带载换向、预载和静置松弛的开发登记](experiments/r36/p1_plan.md)。仅开展给定命令的前向验证。旧设计页的暂停状态按原日期理解。实物和正式外检保持关闭。
+
+**AS-R36ABC3I · 2026-12-22 · 现行研究主线。** 研究目标和验收顺序已明确，方法仍待验证。当前范围见上方 P1 登记。[接续规则](AGENTS.md) · [恢复后怎样做](docs/09_研究主线与执行计划.md) · [历史证据与论文](experiments/r36/abc3_map.md)
 
 [50 Hz 能辨识什么](experiments/r36/abc3_sampling.md) · [带载换向推导](experiments/r36/abc3_memory.md) · [联合算法](experiments/r36/abc3_joint.md) · [开发前清单](experiments/r36/abc3_ready.md)
 
