@@ -2,7 +2,9 @@
 
 [固定研究入口](../../RESEARCH.md) · [实验定义与迁移对照](../../docs/58_AK60-6到PiPER-H迁移验证.md) · [逐日工作](../../logs/daily/)
 
-**当前先读 [E20–E25 接续](e20_summary.md)**。独立复核见 [E20F 和 E25R](e20_recheck.md)，另看[等数量对照](e25_recheck.md)、[连续幅度](e20_continuous.md)和[卸载网格通道更正](e20_phase.md)。固定研究总纲不变。
+**[2026-12-22 阶段审查与复算](science_review.md)** · [E26J 十秒牵引与双退出](e26_reserve.md) · [E26B 六轴联合辨识](e26_model.md) · [E26D 动作差与 E26J 控制归因](review_effects.json)。主问题、技术验证与任务结果分别列示。建议与原登记分列。
+
+**前一阶段 [E20–E25 接续](e20_summary.md)**。独立复核见 [E20F 和 E25R](e20_recheck.md)，另看[等数量对照](e25_recheck.md)、[连续幅度](e20_continuous.md)和[卸载网格通道更正](e20_phase.md)。固定研究总纲不变。
 
 [前期 E0–E19](e_summary.md)。优先核对 [物理辨识](e_retest.md)、[AK 迁移](e_holdfamily.md)、[外力反馈](e_feedback.md) 和 [峰值反例](e_grid.md)。E5 随 E4 发布。E10、E11 已在恢复后复算。
 
@@ -185,3 +187,5 @@
 ## AS-R36E26L · [在共同轴向力与握点位置下复核力臂及瓶颈变化](e26_lever.md)
 
 ## AS-R36E26J · [独立根复核退出余量、十秒牵引和模型增量](e26_reserve.md)
+
+## AS-R36REV1 · [科学问题、创新假设与闭环证据审查](science_review.md)
