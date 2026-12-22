@@ -283,3 +283,5 @@
 ## AS-R36ABC2N2 · [相关整机世界执行的同预算负例](b4_cloud.md)
 
 ## AS-R36ABC2N3 · [固定估计器与固定区间的交叉核验](b4_interval.md)
+
+## AS-R36ABC2N4 · [核验整机六版三种子和十四份分布结果](b4_posterior.md)
