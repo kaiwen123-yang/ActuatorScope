@@ -1,0 +1,250 @@
+{
+  "batch_pairs": 96,
+  "blocks": 512,
+  "code": [
+    "4e09d05a4738711047bd554221768910efe31c97dca5edaad8365b2c160b5837",
+    "634fa3c20f2a4023eafb450b0e633cbdc9c7c0204b4752ae75f0cfd467c4ff7a",
+    "ac312245d7f9e63c53bb30c7413168b2a86093a4c5e1dccf325030e66eab09ac",
+    "52dc4d3c38f19d983bb4d0d05536dfa2353a8d706c8656cec5b482edcccc6b54",
+    "4497b3c5d9711a6c0c1ea7c4d48b2b7e45e60001eb1946cbef5f40b0dd7fa93b",
+    "e111b19c5585e3b964b0fde52f6521e34ab56d37fee4cc238b38aab4a8b7e2e9",
+    "4e09d05a4738711047bd554221768910efe31c97dca5edaad8365b2c160b5837",
+    "634fa3c20f2a4023eafb450b0e633cbdc9c7c0204b4752ae75f0cfd467c4ff7a",
+    "ac312245d7f9e63c53bb30c7413168b2a86093a4c5e1dccf325030e66eab09ac",
+    "52dc4d3c38f19d983bb4d0d05536dfa2353a8d706c8656cec5b482edcccc6b54",
+    "e111b19c5585e3b964b0fde52f6521e34ab56d37fee4cc238b38aab4a8b7e2e9",
+    "df8308aabe7e84d77da0e4a7fc825df739a49b46015297c0ecf325494a847f52",
+    "c0ddc2dc639cf25e1f37ba5d31f523be44c95c439da0ae9a6d44c08843968d01",
+    "67823b4b36de3525978a5072a082ef42ee5a8e109e7b7d3913d4dc169f55eef2",
+    "9d225f59199b666c73640cfacb3ccc39d401fd06de25000130322b6bfedbc880"
+  ],
+  "design": "AS-R36B",
+  "fit_digest": "3f1ae74c1334f3b699309a75cb7357f27109b69dc6495a9e2bcc33067ccc0da2",
+  "hardware": false,
+  "models": [
+    {
+      "loss": -0.11325407028198242,
+      "name": "plain",
+      "parameters": 168588,
+      "seed": 4101,
+      "sha": "31d36980f2d25a18f05acbc28a83400e9f4a8dd81a8cde811e64888e6b79534b",
+      "steps": 2304,
+      "trainable": 168588
+    },
+    {
+      "loss": -0.10599161684513092,
+      "name": "plain",
+      "parameters": 168588,
+      "seed": 4102,
+      "sha": "e0166719b45ee9d7498432536e215e62f33dd856a7eeef9772af2e311150a1d1",
+      "steps": 2304,
+      "trainable": 168588
+    },
+    {
+      "loss": -0.12568692862987518,
+      "name": "plain",
+      "parameters": 168588,
+      "seed": 4103,
+      "sha": "0613697afdcb34fd255957162901eaf7935f2b5a286cccd062997aed9d4f6ebb",
+      "steps": 2304,
+      "trainable": 168588
+    },
+    {
+      "loss": -0.11331287026405334,
+      "name": "query",
+      "parameters": 168588,
+      "seed": 4101,
+      "sha": "2f9dc9900b049302ac4492d1b8c3b66dc492a527b80a40630502b131880372e6",
+      "steps": 2304,
+      "trainable": 168588
+    },
+    {
+      "loss": -0.10704740881919861,
+      "name": "query",
+      "parameters": 168588,
+      "seed": 4102,
+      "sha": "fa10f8f58e91cb617c61ebdc3e658ee3962c7110e2b4c760c0c2dba45392b57a",
+      "steps": 2304,
+      "trainable": 168588
+    },
+    {
+      "loss": -0.12789300084114075,
+      "name": "query",
+      "parameters": 168588,
+      "seed": 4103,
+      "sha": "234ddf606dc9a5c9206dcb3e0bf13e6bab1d5ec597cd04870da82a88f12d6d48",
+      "steps": 2304,
+      "trainable": 168588
+    },
+    {
+      "loss": -0.025743037462234497,
+      "name": "effect",
+      "parameters": 168588,
+      "seed": 4101,
+      "sha": "f4020319009025e7294f3649cc43c827b7fdef6c7ae19436e55e69b603ad8b3e",
+      "steps": 2304,
+      "trainable": 168588
+    },
+    {
+      "loss": -0.019719678908586502,
+      "name": "effect",
+      "parameters": 168588,
+      "seed": 4102,
+      "sha": "6c3be9ce5ec7914263264fb815996c116d69a6c2cc1e937c44e895e2f1c3ce5f",
+      "steps": 2304,
+      "trainable": 168588
+    },
+    {
+      "loss": -0.04052935168147087,
+      "name": "effect",
+      "parameters": 168588,
+      "seed": 4103,
+      "sha": "b0a90933cfa1f2b863d05bb20a0cdff879c5d25f2718f07feecb8d3c9670b3f3",
+      "steps": 2304,
+      "trainable": 168588
+    },
+    {
+      "loss": 0.011686173267662525,
+      "name": "cross",
+      "parameters": 168588,
+      "seed": 4101,
+      "sha": "6391479a52010ee40175af4f7e4c2a3d5c930dae0a95764d7440d8beab365ce9",
+      "steps": 2304,
+      "trainable": 168588
+    },
+    {
+      "loss": 0.016911666840314865,
+      "name": "cross",
+      "parameters": 168588,
+      "seed": 4102,
+      "sha": "855e230c38a9de848c48a41d2b7e197240c3ce76a028b1ab8a56c69065e71bfa",
+      "steps": 2304,
+      "trainable": 168588
+    },
+    {
+      "loss": -0.0037612137384712696,
+      "name": "cross",
+      "parameters": 168588,
+      "seed": 4103,
+      "sha": "6ffd90a0c2939e5c2ad33df72a1409b18c5abbd81fa4507c7b45879430c3cfe7",
+      "steps": 2304,
+      "trainable": 168588
+    },
+    {
+      "loss": 0.026909779757261276,
+      "name": "joint",
+      "parameters": 168588,
+      "seed": 4101,
+      "sha": "8e2603cbd632414d3b847f6cc9c692293293d559c0cf65d89bc5dca42ffdfdef",
+      "steps": 2304,
+      "trainable": 168588
+    },
+    {
+      "loss": 0.031211771070957184,
+      "name": "joint",
+      "parameters": 168588,
+      "seed": 4102,
+      "sha": "4e90440db21cb684d935ae9c3811eb57bab08bfa9a72e203d3eab2416fa288e9",
+      "steps": 2304,
+      "trainable": 168588
+    },
+    {
+      "loss": 0.012289946898818016,
+      "name": "joint",
+      "parameters": 168588,
+      "seed": 4103,
+      "sha": "daca473f93634b6b0dc9efead6bb1abdb73c62bcb17cb5872fb072d92d441d96",
+      "steps": 2304,
+      "trainable": 168588
+    },
+    {
+      "loss": 0.02738969214260578,
+      "name": "reverse",
+      "parameters": 168588,
+      "seed": 4101,
+      "sha": "6c8d01d67ab03f4ea70b1d1bb88369eaba1131390c9aa6d8806ff27d1d3a42d5",
+      "steps": 2304,
+      "trainable": 168588
+    },
+    {
+      "loss": 0.031224489212036133,
+      "name": "reverse",
+      "parameters": 168588,
+      "seed": 4102,
+      "sha": "12db61c2bc480ae0734a0cf6f104ede1655f56afe532487d9f591d538f69f5eb",
+      "steps": 2304,
+      "trainable": 168588
+    },
+    {
+      "loss": 0.015056846663355827,
+      "name": "reverse",
+      "parameters": 168588,
+      "seed": 4103,
+      "sha": "069072ee3cc3956d13fcccc6014aa9fd6df09a5d5962921497b1b4580aa47329",
+      "steps": 2304,
+      "trainable": 168588
+    },
+    {
+      "loss": 0.03459257632493973,
+      "name": "frozen",
+      "parameters": 168588,
+      "seed": 4101,
+      "sha": "de7799b7871d0c9331ab7a50f350066056ecc200957e96abe8bdd5580c254754",
+      "steps": 2304,
+      "trainable": 64204
+    },
+    {
+      "loss": 0.03163883090019226,
+      "name": "frozen",
+      "parameters": 168588,
+      "seed": 4102,
+      "sha": "9d6b729fda1390b31d9374d0254faa6258f2005bb15a7b9b6309596551718aa5",
+      "steps": 2304,
+      "trainable": 64204
+    },
+    {
+      "loss": 0.021932417526841164,
+      "name": "frozen",
+      "parameters": 168588,
+      "seed": 4103,
+      "sha": "f4ab6aeab8e8a2a5764ae6ca11566f706cd85bee84728f4143b764b3d135952c",
+      "steps": 2304,
+      "trainable": 64204
+    },
+    {
+      "loss": 0.0009165340452454984,
+      "name": "gru",
+      "parameters": 186028,
+      "seed": 4101,
+      "sha": "097a948ce3fdd616be877582ed2b561abcdcd6436a7904081fe974dca53f4493",
+      "steps": 2304,
+      "trainable": 186028
+    },
+    {
+      "loss": 0.010318662971258163,
+      "name": "gru",
+      "parameters": 186028,
+      "seed": 4102,
+      "sha": "47365667db91e353f2176d6d401a1b17de6b16bdb6c79a3eaaea71047ded243a",
+      "steps": 2304,
+      "trainable": 186028
+    },
+    {
+      "loss": -0.007494525983929634,
+      "name": "gru",
+      "parameters": 186028,
+      "seed": 4103,
+      "sha": "82f170f045b59c7503e6985c8a537180ce7d8a8af8b2d62c1ee3238f8497cd0c",
+      "steps": 2304,
+      "trainable": 186028
+    }
+  ],
+  "scope": "development_only",
+  "sealed": false,
+  "seeds": [
+    4101,
+    4102,
+    4103
+  ],
+  "training_root": 380010
+}

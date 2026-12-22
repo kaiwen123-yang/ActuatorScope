@@ -221,3 +221,5 @@
 ## AS-R36ABC2P · [稳健物理点估计与八项负担反例](b2_points.md)
 
 ## AS-R36ABC2A · [主动激励的全段负担与信息动作上限](b2_probe.md)
+
+## AS-R36ABC2B · [连续物理提议、联合训练和首批开发选择](b2_worlds.md)
