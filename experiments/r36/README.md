@@ -265,3 +265,5 @@
 ## AS-R36ABC2L5 · [完成连续分布 24 模型的截断识别核验](b3_calibration.md)
 
 ## AS-R36ABC2L6 · [真值权限分解与逐拍改进恒等式](b3_privileged.md)
+
+## AS-R36ABC2N0 · [六种机制条件下 16 维连续世界生成和更新](b4_model.md)
