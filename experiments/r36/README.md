@@ -223,3 +223,5 @@
 ## AS-R36ABC2A · [主动激励的全段负担与信息动作上限](b2_probe.md)
 
 ## AS-R36ABC2B · [连续物理提议、联合训练和首批开发选择](b2_worlds.md)
+
+## AS-R36ABC2U · [连续后验更新和任务内主动辨识](b2_online.md)
