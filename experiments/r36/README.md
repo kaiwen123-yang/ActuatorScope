@@ -243,3 +243,5 @@
 ## AS-R36ABC2J · [机制与首动作双干预、真实后续反馈控制标签](b2_suffix.md)
 
 ## AS-R36ABC2W · [相容机电世界内的虚拟闭环与首次干预](b2_virtual.md)
+
+## AS-R36ABC2T · [控制时机与真实续策学习入口](b2_timing.md)
