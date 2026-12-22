@@ -1,6 +1,8 @@
 # AS-R36B 运行记录
 
-**[AS-R36ABC1 · 下一阶段联合研究方案](abc_design.md)** · [算法推导](abc_worlds.md) · [实验与判定](abc_protocol.md)。2026-12-22 仅登记待讨论设计。下一轮仍需另行安排，已有结果以对应运行记录为准。
+**[当前阶段结论与复核](abc_conclusion.md)** · [闭环](abc_closed.md) · [世界覆盖](abc_lattice.md) · [控制信息分解](abc_orthogonal.md) · [初始学习器](abc_finite.md)
+
+**[AS-R36ABC1 · 下一阶段联合研究方案](abc_design.md)** · [算法推导](abc_worlds.md) · [实验与判定](abc_protocol.md)。原设计与各项实跑分列。
 
 [固定研究入口](../../RESEARCH.md) · [实验定义与迁移对照](../../docs/58_AK60-6到PiPER-H迁移验证.md) · [逐日工作](../../logs/daily/)
 
@@ -207,3 +209,5 @@
 ## AS-R36ABC1A · [按历史分配世界范围及五组机电信息价值分解](abc_adaptation.md)
 
 ## AS-R36ABC1O · [分离惯量和限幅的七变量信息试验](abc_orthogonal.md)
+
+## AS-R36ABC1Z · [独立复位标定、完整对照回查与单轴阶段结论](abc_conclusion.md)
