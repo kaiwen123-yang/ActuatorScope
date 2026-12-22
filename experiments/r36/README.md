@@ -109,3 +109,5 @@
 ## AS-R36E11 · [补完断电前的MLP与GRU对照评分](e_architecture.md)
 
 ## AS-R36E12 · [交叉检验初始估计和后续用权并登记新根](e_release.md)
+
+## AS-R36E13 · [两组新仿真复核首次用权及迭代后释放](e_retest.md)
