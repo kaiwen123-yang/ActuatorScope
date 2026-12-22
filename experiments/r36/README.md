@@ -247,3 +247,5 @@
 ## AS-R36ABC2T · [控制时机与真实续策学习入口](b2_timing.md)
 
 ## AS-R36ABC2Y · [相对强物理首次改案的等待价值](b2_wait_room.md)
+
+## AS-R36ABC2M · [已到观测下的时机学习与同父检验](b2_clock.md)
