@@ -1,5 +1,7 @@
 # ABC3D　怎样定位失效环节并验收实际控制收益
 
+> **AS-R36ABC3I · 理论设计，暂停。** 现行[联合算法](abc3_joint.md)和[开发前清单](abc3_ready.md)区分 50 Hz 可观测响应与帧间机理。前者先查[路径记忆](abc3_memory.md)，高频修正待独立依据。下文的旧实施顺序服从此分层。[观测边界](abc3_sampling.md)
+
 > **AS-R36ABC3H 接续说明 · 研究暂停。** 保留 P1–P4 的验收顺序。恢复原参考、固定已录后缀和反馈续策的作用必须分表。相同输入不能强制逐例恢复不同机理。 [现行算法](../../RESEARCH.md) · [只读复核](abc3_audit.md) · [下一步](../../docs/09_研究主线与执行计划.md)
 
 [方案首页](abc3_design.md) · [已有分歧](abc3_evidence.md) · [世界生成与更新](abc3_worlds.md) · [峰值与干预](abc3_control.md)
