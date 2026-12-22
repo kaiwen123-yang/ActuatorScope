@@ -253,3 +253,5 @@
 ## AS-R36ABC2L0 · [多次真实反馈与联合机电相容区域的试验协议](b3_protocol.md)
 
 ## AS-R36ABC2L1 · [逐拍真实反馈重新执行与三种子八版读出核验](b3_closed.md)
+
+## AS-R36ABC2L2 · [联合限幅与漂移的连续相容区域和误诊](b3_geometry.md)
