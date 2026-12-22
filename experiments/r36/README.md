@@ -225,3 +225,5 @@
 ## AS-R36ABC2B · [连续物理提议、联合训练和首批开发选择](b2_worlds.md)
 
 ## AS-R36ABC2U · [连续后验更新和任务内主动辨识](b2_online.md)
+
+## AS-R36ABC2H · [未触发限幅时的物理相容区间](b2_censoring.md)
