@@ -107,3 +107,5 @@
 ## AS-R36E10 · [恢复后核对冻结网络的新根与迭代预算](e_fresh.md)
 
 ## AS-R36E11 · [补完断电前的MLP与GRU对照评分](e_architecture.md)
+
+## AS-R36E12 · [交叉检验初始估计和后续用权并登记新根](e_release.md)
