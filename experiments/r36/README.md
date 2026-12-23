@@ -1,6 +1,6 @@
 # ActuatorScope 实验记录与复算入口
 
-**AS-R36P1S9 · 2026-12-23 · P1 离线研究。** 先读[联合算法与三组验收入口](p1_joint.md)和[S 主结果](p1s_first.md)。原组消融与 T 仍在训练，U 的新输入已核验，等待 T 权重。D57 运行 `python -B tools/r36/p1_status.py`，保持已启动作业。实物、外检、P2 关闭。
+**AS-R36P1S10 · 2026-12-23 · P1 离线开发。** [联合算法和接续](p1_joint.md) · [S 主成绩](p1s_first.md) · [状态写入和付费信息](p1s_value.md) · [时钟反例](p1u_diagnosis.md)。S 主动比较 3/12，改善跟踪但未证明信息有净收益，长静置不能简单清空状态。S 消融和 T 训练继续，U 等对应权重。D57 用 `python -B tools/r36/p1_status.py`，不进入实物、外检或 P2。
 
 ## P1 从给定命令向前预报
 

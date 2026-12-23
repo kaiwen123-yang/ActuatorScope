@@ -3,7 +3,7 @@ import sys,os,json,subprocess as sp,shutil,time
 from pathlib import Path
 ROOT=Path(os.environ['RUN']).resolve()
 BATCH={'p1s':(29,29,15),'p1t':(22,28,18),'p1u':(12,18,0)}
-REPLACED={'p1slegacy':'p1slegacy2','p1sscore':'p1sscore2',
+REPLACED={'p1smaintable':'p1smaintable2','p1slegacy':'p1slegacy2','p1sscore':'p1sscore2',
     'p1tscore':'p1tscore3','p1tscore2':'p1tscore3','p1uroots':'p1uroots2','p1upack':'p1upack2','p1uscoretest':'p1uscoretest2'}
 def read(f):return json.loads(f.read_text())
 def sessions():
