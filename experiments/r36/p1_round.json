@@ -1,0 +1,476 @@
+{
+  "allowed": "P1 synthetic only. Close these existing queues and stop for user review.",
+  "previous": "766a642f2ad2c27717f2fbdf9201e4697b57da6d",
+  "registered": {
+    "s": {
+      "active_evaluation_models": 15,
+      "entries": [
+        {
+          "epochs": 24,
+          "id": "abc_1_24_4911",
+          "mode": "abc",
+          "seed": 4911,
+          "steps": 4608
+        },
+        {
+          "epochs": 24,
+          "id": "gru_1_24_4911",
+          "mode": "gru",
+          "seed": 4911,
+          "steps": 4608
+        },
+        {
+          "epochs": 24,
+          "id": "abc_1_24_4912",
+          "mode": "abc",
+          "seed": 4912,
+          "steps": 4608
+        },
+        {
+          "epochs": 24,
+          "id": "gru_1_24_4912",
+          "mode": "gru",
+          "seed": 4912,
+          "steps": 4608
+        },
+        {
+          "epochs": 24,
+          "id": "abc_1_24_4913",
+          "mode": "abc",
+          "seed": 4913,
+          "steps": 4608
+        },
+        {
+          "epochs": 24,
+          "id": "gru_1_24_4913",
+          "mode": "gru",
+          "seed": 4913,
+          "steps": 4608
+        },
+        {
+          "epochs": 24,
+          "id": "flat_1_24_4911",
+          "mode": "flat",
+          "seed": 4911,
+          "steps": 4608
+        },
+        {
+          "epochs": 24,
+          "id": "untyped_1_24_4911",
+          "mode": "untyped",
+          "seed": 4911,
+          "steps": 4608
+        },
+        {
+          "epochs": 24,
+          "id": "noaux_1_24_4911",
+          "mode": "noaux",
+          "seed": 4911,
+          "steps": 4608
+        },
+        {
+          "epochs": 24,
+          "id": "detach_1_24_4911",
+          "mode": "detach",
+          "seed": 4911,
+          "steps": 4608
+        },
+        {
+          "epochs": 24,
+          "id": "unpaired_1_24_4911",
+          "mode": "unpaired",
+          "seed": 4911,
+          "steps": 4608
+        },
+        {
+          "epochs": 24,
+          "id": "flat_1_24_4912",
+          "mode": "flat",
+          "seed": 4912,
+          "steps": 4608
+        },
+        {
+          "epochs": 24,
+          "id": "untyped_1_24_4912",
+          "mode": "untyped",
+          "seed": 4912,
+          "steps": 4608
+        },
+        {
+          "epochs": 24,
+          "id": "noaux_1_24_4912",
+          "mode": "noaux",
+          "seed": 4912,
+          "steps": 4608
+        },
+        {
+          "epochs": 24,
+          "id": "detach_1_24_4912",
+          "mode": "detach",
+          "seed": 4912,
+          "steps": 4608
+        },
+        {
+          "epochs": 24,
+          "id": "unpaired_1_24_4912",
+          "mode": "unpaired",
+          "seed": 4912,
+          "steps": 4608
+        },
+        {
+          "epochs": 24,
+          "id": "flat_1_24_4913",
+          "mode": "flat",
+          "seed": 4913,
+          "steps": 4608
+        },
+        {
+          "epochs": 24,
+          "id": "untyped_1_24_4913",
+          "mode": "untyped",
+          "seed": 4913,
+          "steps": 4608
+        },
+        {
+          "epochs": 24,
+          "id": "noaux_1_24_4913",
+          "mode": "noaux",
+          "seed": 4913,
+          "steps": 4608
+        },
+        {
+          "epochs": 24,
+          "id": "detach_1_24_4913",
+          "mode": "detach",
+          "seed": 4913,
+          "steps": 4608
+        },
+        {
+          "epochs": 24,
+          "id": "unpaired_1_24_4913",
+          "mode": "unpaired",
+          "seed": 4913,
+          "steps": 4608
+        },
+        {
+          "epochs": 24,
+          "id": "noquiet_1_24_4911",
+          "mode": "noquiet",
+          "seed": 4911,
+          "steps": 4608
+        },
+        {
+          "epochs": 24,
+          "id": "rigid_1_24_4911",
+          "mode": "rigid",
+          "seed": 4911,
+          "steps": 4608
+        },
+        {
+          "epochs": 24,
+          "id": "nosense_1_24_4911",
+          "mode": "nosense",
+          "seed": 4911,
+          "steps": 4608
+        },
+        {
+          "epochs": 24,
+          "id": "direct_1_24_4911",
+          "mode": "direct",
+          "seed": 4911,
+          "steps": 4608
+        },
+        {
+          "epochs": 24,
+          "id": "abc_0_24_4911",
+          "mode": "abc",
+          "seed": 4911,
+          "steps": 4608
+        },
+        {
+          "epochs": 24,
+          "id": "gru_0_24_4911",
+          "mode": "gru",
+          "seed": 4911,
+          "steps": 4608
+        },
+        {
+          "epochs": 24,
+          "id": "abc_2_24_4911",
+          "mode": "abc",
+          "seed": 4911,
+          "steps": 4608
+        },
+        {
+          "epochs": 24,
+          "id": "gru_2_24_4911",
+          "mode": "gru",
+          "seed": 4911,
+          "steps": 4608
+        }
+      ],
+      "forecast_count": 29,
+      "forecast_sha256": "85f2d72d6c6a22ded2711b7039b4e0ca8c875a465144e63bb3f688c1a97a97f3",
+      "queue_sha256": "98d45dc6aac45542797bd2898abca53f1faa5112c7876fc330981412cf0e5e13",
+      "training_steps": 133632
+    },
+    "t": {
+      "active_evaluation_models": 18,
+      "entries": [
+        {
+          "epochs": 28,
+          "id": "joint_28_5011",
+          "mode": "joint",
+          "seed": 5011,
+          "steps": 7168
+        },
+        {
+          "epochs": 28,
+          "id": "gru_28_5011",
+          "mode": "gru",
+          "seed": 5011,
+          "steps": 7168
+        },
+        {
+          "epochs": 28,
+          "id": "joint_28_5012",
+          "mode": "joint",
+          "seed": 5012,
+          "steps": 7168
+        },
+        {
+          "epochs": 28,
+          "id": "gru_28_5012",
+          "mode": "gru",
+          "seed": 5012,
+          "steps": 7168
+        },
+        {
+          "epochs": 28,
+          "id": "joint_28_5013",
+          "mode": "joint",
+          "seed": 5013,
+          "steps": 7168
+        },
+        {
+          "epochs": 28,
+          "id": "gru_28_5013",
+          "mode": "gru",
+          "seed": 5013,
+          "steps": 7168
+        },
+        {
+          "epochs": 28,
+          "id": "equal_28_5011",
+          "mode": "equal",
+          "seed": 5011,
+          "steps": 7168
+        },
+        {
+          "epochs": 28,
+          "id": "nochart_28_5011",
+          "mode": "nochart",
+          "seed": 5011,
+          "steps": 7168
+        },
+        {
+          "epochs": 28,
+          "id": "noc_28_5011",
+          "mode": "noc",
+          "seed": 5011,
+          "steps": 7168
+        },
+        {
+          "epochs": 28,
+          "id": "nopeak_28_5011",
+          "mode": "nopeak",
+          "seed": 5011,
+          "steps": 7168
+        },
+        {
+          "epochs": 28,
+          "id": "equal_28_5012",
+          "mode": "equal",
+          "seed": 5012,
+          "steps": 7168
+        },
+        {
+          "epochs": 28,
+          "id": "nochart_28_5012",
+          "mode": "nochart",
+          "seed": 5012,
+          "steps": 7168
+        },
+        {
+          "epochs": 28,
+          "id": "noc_28_5012",
+          "mode": "noc",
+          "seed": 5012,
+          "steps": 7168
+        },
+        {
+          "epochs": 28,
+          "id": "nopeak_28_5012",
+          "mode": "nopeak",
+          "seed": 5012,
+          "steps": 7168
+        },
+        {
+          "epochs": 28,
+          "id": "equal_28_5013",
+          "mode": "equal",
+          "seed": 5013,
+          "steps": 7168
+        },
+        {
+          "epochs": 28,
+          "id": "nochart_28_5013",
+          "mode": "nochart",
+          "seed": 5013,
+          "steps": 7168
+        },
+        {
+          "epochs": 28,
+          "id": "noc_28_5013",
+          "mode": "noc",
+          "seed": 5013,
+          "steps": 7168
+        },
+        {
+          "epochs": 28,
+          "id": "nopeak_28_5013",
+          "mode": "nopeak",
+          "seed": 5013,
+          "steps": 7168
+        },
+        {
+          "epochs": 28,
+          "id": "nolabel_28_5011",
+          "mode": "nolabel",
+          "seed": 5011,
+          "steps": 7168
+        },
+        {
+          "epochs": 28,
+          "id": "single_28_5011",
+          "mode": "single",
+          "seed": 5011,
+          "steps": 7168
+        },
+        {
+          "epochs": 28,
+          "id": "norest_28_5011",
+          "mode": "norest",
+          "seed": 5011,
+          "steps": 7168
+        },
+        {
+          "epochs": 28,
+          "id": "unpaired_28_5011",
+          "mode": "unpaired",
+          "seed": 5011,
+          "steps": 7168
+        }
+      ],
+      "forecast_count": 28,
+      "forecast_sha256": "5dee6c160b12a5cfaf824039b9ee8cab6b7d42afcb295c37676b299605a4dcbc",
+      "queue_sha256": "08ba13d5b5531350ac5ea1a074c4e23bfb3e0280d647b76e14f258846008274a",
+      "training_steps": 157696
+    },
+    "u": {
+      "active_evaluation_models": 0,
+      "entries": [
+        {
+          "epochs": 14,
+          "id": "phase_14_5011",
+          "mode": "phase",
+          "seed": 5011,
+          "steps": 3584
+        },
+        {
+          "epochs": 14,
+          "id": "gru_14_5011",
+          "mode": "gru",
+          "seed": 5011,
+          "steps": 3584
+        },
+        {
+          "epochs": 14,
+          "id": "phase_14_5012",
+          "mode": "phase",
+          "seed": 5012,
+          "steps": 3584
+        },
+        {
+          "epochs": 14,
+          "id": "gru_14_5012",
+          "mode": "gru",
+          "seed": 5012,
+          "steps": 3584
+        },
+        {
+          "epochs": 14,
+          "id": "phase_14_5013",
+          "mode": "phase",
+          "seed": 5013,
+          "steps": 3584
+        },
+        {
+          "epochs": 14,
+          "id": "gru_14_5013",
+          "mode": "gru",
+          "seed": 5013,
+          "steps": 3584
+        },
+        {
+          "epochs": 14,
+          "id": "point_14_5011",
+          "mode": "point",
+          "seed": 5011,
+          "steps": 3584
+        },
+        {
+          "epochs": 14,
+          "id": "separate_14_5011",
+          "mode": "separate",
+          "seed": 5011,
+          "steps": 3584
+        },
+        {
+          "epochs": 14,
+          "id": "point_14_5012",
+          "mode": "point",
+          "seed": 5012,
+          "steps": 3584
+        },
+        {
+          "epochs": 14,
+          "id": "separate_14_5012",
+          "mode": "separate",
+          "seed": 5012,
+          "steps": 3584
+        },
+        {
+          "epochs": 14,
+          "id": "point_14_5013",
+          "mode": "point",
+          "seed": 5013,
+          "steps": 3584
+        },
+        {
+          "epochs": 14,
+          "id": "separate_14_5013",
+          "mode": "separate",
+          "seed": 5013,
+          "steps": 3584
+        }
+      ],
+      "forecast_count": 18,
+      "forecast_sha256": "13127e384be37fbb4401221839eff1f43a027f08a8c08b0949f59dcd199f1b14",
+      "queue_sha256": "8b4b2b54e211aab2744f6f207c015454282d1f15ba6abf5b985ce5c72ce95d99",
+      "training_steps": 43008
+    }
+  },
+  "scope": "no new searches, tasks, seeds, or hardware; no automatic restart after close",
+  "version": "AS-R36P1S11"
+}
