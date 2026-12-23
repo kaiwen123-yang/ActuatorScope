@@ -1,6 +1,6 @@
 # ActuatorScope
 
-**AS-R36P1KL · 2026-12-23 · P1J–O 离线推进中。** [算法和训练入口](experiments/r36/p1l_method.md) · [60 份训练登记](experiments/r36/p1k_schedule.md) · [总判据](experiments/r36/p1jo_plan.md) · [H/I 旧比例更正](experiments/r36/p1j_review.md)。先在 D57 核对 as-p1ktrain、RUN/p1jo/state 与最近日志。六路队列按回执推进，保留正在进行和可恢复的工作。带物理重拟合版本和直接增量版本分开验收。未宣布优胜。实物单独报告，外检与 P2 关闭。
+**AS-R36P1NO · 2026-12-23 · D57 离线 P1。** [持续运行、预压反例和复算](experiments/r36/p1n_review.md) · [联合更新](experiments/r36/p1l_method.md) · [判据](experiments/r36/p1jo_plan.md) · [旧比例更正](experiments/r36/p1j_review.md)。主组 33 份与首批 15 份扫描签收，队列继续放大。先运行 python -Bu tools/r36/p1jo.py status 并核对 tmux 的 as-p1ktrain、as-p1oscore、as-p1oaudit。连续换载和长静置仍会失败。不得仅凭速度认定准确。无后台截止，实物、外检和 P2 未开启。
 
 **AS-R36P1I · 2026-12-22 · 多机理 P1 已完成本批离线复核。** [研究结果和图](experiments/r36/p1i_summary.md) · [统一证据图算法](experiments/r36/p1h_method.md) · [时钟边界](experiments/r36/p1h_review.md)。已完成 45 份训练和 12 个主评估根，冻结复核未稳定超过同输入普通网络。只读 50 Hz 合成报文，不推断已获真实台架增量。实物、外检和 P2 继续关闭。
 
