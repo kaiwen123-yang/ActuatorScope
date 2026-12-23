@@ -1,6 +1,12 @@
 # ActuatorScope 实验记录与复算入口
 
-**AS-R36P1S8 · 2026-12-23 · 已完成 S 主组，T 和消融在训，U 等待对应 T 权重。** [主结果与反例](p1s_first.md) · [多机理 T](p1t_train.md) · [七种时钟与 U 风险](p1u_diagnosis.md)。S 在 14/17 个条件上超过同信息 GRU，三项长静置未过，决策尚无相对 GRU 的独立优势。D57 先用 `python -B tools/r36/p1_status.py`，不要重复启动。保持 P1 离线范围。
+**AS-R36P1S9 · 2026-12-23 · P1 离线研究。** 先读[联合算法与三组验收入口](p1_joint.md)和[S 主结果](p1s_first.md)。原组消融与 T 仍在训练，U 的新输入已核验，等待 T 权重。D57 运行 `python -B tools/r36/p1_status.py`，保持已启动作业。实物、外检、P2 关闭。
+
+## P1 从给定命令向前预报
+
+[统一检索](p1_joint.md) · [S 结果及不支持的条件](p1s_first.md) · [同输入决策](p1s_eval.md) · [T 机理对照](p1t_validation.md) · [T 多分支实验](p1t_acquisition.md) · [U 采样和时钟反例](p1u_diagnosis.md) · [U 新根核验](p1u_eval.md) · [早期连续运行](p1r_review.md)
+
+## 按原事件追溯的历史入口
 
 **AS-R36P1I · 2026-12-22 · 多机理 P1 已完成本批离线复核。** [研究结果和图](p1i_summary.md) · [统一证据图算法](p1h_method.md) · [时钟边界](p1h_review.md)。已完成 45 份训练和 12 个主评估根，冻结复核未稳定超过同输入普通网络。只读 50 Hz 合成报文，不推断已获真实台架增量。实物、外检和 P2 继续关闭。
 

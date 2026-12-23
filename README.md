@@ -1,8 +1,6 @@
 # ActuatorScope
 
-**AS-R36P1S8 · 2026-12-23 · 已完成 S 主组，T 和消融在训，U 等待对应 T 权重。** [主结果与反例](experiments/r36/p1s_first.md) · [多机理 T](experiments/r36/p1t_train.md) · [七种时钟与 U 风险](experiments/r36/p1u_diagnosis.md)。S 在 14/17 个条件上超过同信息 GRU，三项长静置未过，决策尚无相对 GRU 的独立优势。D57 先用 `python -B tools/r36/p1_status.py`，不要重复启动。保持 P1 离线范围。
-
-**AS-R36P1I · 2026-12-22 · 多机理 P1 已完成本批离线复核。** [研究结果和图](experiments/r36/p1i_summary.md) · [统一证据图算法](experiments/r36/p1h_method.md) · [时钟边界](experiments/r36/p1h_review.md)。已完成 45 份训练和 12 个主评估根，冻结复核未稳定超过同输入普通网络。只读 50 Hz 合成报文，不推断已获真实台架增量。实物、外检和 P2 继续关闭。
+**AS-R36P1S9 · 2026-12-23 · P1 离线研究。** 先读[联合算法与三组验收入口](experiments/r36/p1_joint.md)和[S 主结果](experiments/r36/p1s_first.md)。原组消融与 T 仍在训练，U 的新输入已核验，等待 T 权重。D57 运行 `python -B tools/r36/p1_status.py`，保持已启动作业。实物、外检、P2 关闭。
 
 **机械臂要把一件东西停在目标位置。现在就刹，还是再走一点再刹？** 同一条指令，空载时可能刚好，换了重物就会冲过头。我们想让控制器在指令发出前，先预演几种做法，选出能停得更准、又不额外增加电流和传动轴矩负担的做法。
 
@@ -12,7 +10,15 @@
 
 [用两个仿真反例看懂问题](experiments/r36/abc3_audit.md) · [研究主线与算法](RESEARCH.md) · [下一轮具体怎么做](docs/09_研究主线与执行计划.md) · [接续规则](AGENTS.md)
 
-## 当前的连续 ABC
+## 从一次带载换向看懂联合算法
+
+[用同一条历史走完 A、B、C](experiments/r36/p1_joint.md) · [S 的冻结结果](experiments/r36/p1s_first.md) · [T 的机理解释](experiments/r36/p1t_physics.md) · [U 的采样与帧间反例](experiments/r36/p1u_diagnosis.md)
+
+A 判断新报文可否区分换载、摩擦与形变。B 让同一份机电状态连续向前走，按不同动作预报十拍。C 比较每种解释下的跟踪收益和电流、传动负担，也把错误后果反馈给运动模型。主动探测先让三个部分一起算，随后只吸收选中分支的报文。每次按相同对象、相同时间和相同动作权限核查是否值得。
+
+![S 阶段相对同条件 GRU 的优势与失败](experiments/r36/p1s_structured.svg)
+
+## 历史 P1R 连续预报
 
 过去的命令和 50 Hz 报文只写入一次。保留八种惯量解释，同一个机电转移先走过 112 拍真实时间顺序的模拟历史，再从三个切点独立预演四案。探测报文的收益与探测动作成本分别核算。换载后的重复修正显著减轻，长静置和约束风险未解决，未稳定超过同条件 GRU。
 
@@ -20,7 +26,7 @@
 
 ![P1R 连续预报与换载](experiments/r36/p1r_outcomes.svg)
 
-## 上一批 P1P
+## 历史 P1P
 
 [主组逐项成绩](experiments/r36/p1p_tables.md) · [连续换载与静置](experiments/r36/p1p_first.md) · [额外新根复核](experiments/r36/p1p_supplement.md) · [代码与复算](experiments/r36/p1p_run.md)
 
@@ -28,7 +34,7 @@
 
 用 50 Hz 历史生成未来 200 ms 的动作响应。当前带载组合和更远外推已优于两套原物理预测，480 ms 静置时仍会多保留预压影响，连续变载还存在重复修正的风险。尚未用未见控制器或实物验证。
 
-## 上一批 J–O
+## 历史 J–O
 
 给定过去 48 帧已发位置指令与量化的驱动角、转速和电流，先从同一段历史重估未知负载、弹性、回差、摩擦和时延，再预报四个新参考未来 200 ms 的负载角、电流和传动轴矩。不同控制动作从同一个切点出发。
 
@@ -38,11 +44,13 @@
 
 ## 早期 P1G–I
 
+**AS-R36P1I · 2026-12-22 · 多机理 P1 已完成本批离线复核。** [研究结果和图](experiments/r36/p1i_summary.md) · [统一证据图算法](experiments/r36/p1h_method.md) · [时钟边界](experiments/r36/p1h_review.md)。已完成 45 份训练和 12 个主评估根，冻结复核未稳定超过同输入普通网络。只读 50 Hz 合成报文，不推断已获真实台架增量。实物、外检和 P2 继续关闭。
+
 [旧版判决](experiments/r36/p1i_summary.md) · [原研究登记](experiments/r36/p1g_plan.md) · [推理代码](tools/r36/p1h_forward.py) · [自动队列](tools/r36/p1ghi.sh)
 
 ![50 Hz 多机理预测对照](experiments/r36/p1h_summary.svg)
 
-## 上一批单一松弛结果
+## 历史单一松弛结果
 
 **AS-R36P1F · 2026-12-22 · D57 离线 P1 本批已结束。** [69 份权重、16 个开发根和 200 ms 曲线](experiments/r36/p1_final.md) · [原登记](experiments/r36/p1_plan.md)。保留增强物理为强对照，GRU 校正为预测候选。专用 Transformer 未通过稳定优胜判据。没有接入硬件、开封外检或进入 P2。
 
