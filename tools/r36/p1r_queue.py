@@ -11,7 +11,7 @@ def jobs():
     return ([spec(mode,j)for mode in ('joint','gru')for j in tr.SEEDS]+
          [spec(mode,j)for j in tr.SEEDS for mode in ('fixed','nopair')]+
          [spec(k)for k in ('carry','norest','open')]+[spec(k,level=0)for k in ('joint','gru')])
-def sig():return [co.sha(__file__),co.sha(tr.REG),*tr.signature()]
+def sig():return [co.sha(__file__),co.sha(co.TOP/'experiments/r36/p1r_train.md'),*tr.signature()]
 def pilot(s):
     name,level=s[:2]
     a=json.loads((D/'reports'/f'pilot_{name}_{level}.json').read_text())
@@ -48,4 +48,20 @@ def main():
         if failures:raise RuntimeError(failures)
         co.write(D/'state'/'trained.json',dict(source=sig(),models={tr.key(s):tr.receipt(s)['sha']for s in jobs()}))
         print('TRAINED',len(jobs()),flush=True)
-if __name__=='__main__':main()
+def finalize():
+    """Reconstruct the aggregate receipt from signed weights. Never launch a trainer."""
+    co.verify()
+    with (D/'state'/'training.lock').open('a')as lock:
+        fcntl.flock(lock,fcntl.LOCK_EX|fcntl.LOCK_NB)
+        rows={}
+        for s in jobs():
+            rec=json.loads((D/'state'/(tr.key(s)+'.json')).read_text())
+            assert rec['rc']==0 and rec['spec']==list(s)
+            pilot(s)
+            rows[tr.key(s)]=tr.receipt(s)['sha']
+        assert len(set(rows.values()))==17
+        co.write(D/'state'/'trained.json',dict(source=sig(),models=rows))
+        print('REVERIFIED',len(rows),flush=True)
+if __name__=='__main__':
+    if sys.argv[1:]==['finalize']:finalize()
+    else:main()

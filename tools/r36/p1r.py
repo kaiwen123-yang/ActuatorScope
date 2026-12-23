@@ -1,0 +1,49 @@
+"""D57 reproducible entry. Put all in tmux with a fresh exported RUN, or use status on an existing one."""
+import sys,time,json,fcntl,os,subprocess as sp
+from concurrent.futures import ThreadPoolExecutor
+from pathlib import Path
+import common as co
+D=co.RUN/'p1r'
+HERE=Path(__file__).resolve().parent
+def status():
+    print(time.strftime('%F %T'),'Beijing')
+    for k in ('generated','base','bend','world','packed','trained','scored','probed','audit','reported'):
+        print(k,'signed'if (D/'state'/(k+'.json')).is_file()else 'pending',end='   ')
+    print()
+    models=[json.loads(f.read_text())for f in (D/'models').glob('*.json')]
+    print('Weight records',len(models),'/17, signed updates',sum(x['steps']for x in models),'/34816')
+    for p in sorted((D/'logs').glob('*_16_48*.log')):
+        if not (D/'models'/(p.stem+'.json')).exists():print(p.stem,(p.read_text().splitlines()or ['starting'])[-1][:110])
+    print('Nonzero launcher history',[(p.stem,p.read_text().strip())for p in (D/'state').glob('*.rc')if p.read_text().strip()!='0'])
+    print('Nonzero workers',[p.stem for p in (D/'state').glob('*.json')if json.loads(p.read_text()).get('rc',0)])
+def run(name,*args,cpu=1):
+    tag='job_'+'_'.join([name,*args]);log=D/'logs'/(tag+'.log')
+    env=dict(os.environ,OMP_NUM_THREADS=str(cpu),OPENBLAS_NUM_THREADS='1',MKL_NUM_THREADS='1')
+    with log.open('a')as f:
+        job=sp.run([sys.executable,'-Bu',str(HERE/('p1r_'+name+'.py')),*args],env=env,stdout=f,stderr=f)
+    co.write(D/'state'/(tag+'.json'),dict(job=tag,rc=job.returncode,ended=time.strftime('%F %T')))
+    print(tag,job.returncode,flush=True)
+    if job.returncode:raise RuntimeError(tag)
+def main(mode):
+    co.verify()
+    if mode=='status':return status()
+    assert mode in ('all','verify','report')
+    for name in ('state','logs'):(D/name).mkdir(exist_ok=True,parents=True)
+    with (D/'state'/'master.lock').open('a')as f:
+        fcntl.flock(f,fcntl.LOCK_EX|fcntl.LOCK_NB)
+        if mode!='all':return run(mode)
+        for path in (D/'state').glob('*.lock'):
+            if path.stem!='master':
+                with path.open('a')as check:fcntl.flock(check,fcntl.LOCK_EX|fcntl.LOCK_NB)
+        run('data',cpu=22)
+        with ThreadPoolExecutor(2)as pool:
+            list(pool.map(lambda k:run('fit',k),('base','bend')))
+        run('world');run('filter')
+        smoke=[(k,'1')for k in ('joint','gru','fixed','nopair','norest','carry','open')]+[(k,'0')for k in ('joint','gru')]
+        def pilot(item):
+            k,l=item
+            if not (D/'reports'/f'pilot_{k}_{l}.json').exists():run('train','smoke',k,l)
+        with ThreadPoolExecutor(4)as pool:list(pool.map(pilot,smoke))
+        run('evidence');run('queue');run('score');run('online');run('probe')
+        run('verify');run('report');status()
+if __name__=='__main__':main(sys.argv[1]if len(sys.argv)>1 else 'status')

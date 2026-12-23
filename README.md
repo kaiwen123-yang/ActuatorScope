@@ -1,6 +1,6 @@
 # ActuatorScope
 
-**AS-R36P1R2 · 2026-12-23 · D57 连续 ABC 训练已启动。** [同一机电转移与联合监督](experiments/r36/p1r_train.md) · [主判和数据](experiments/r36/p1r_plan.md)。先核对 as-p1rtrain、RUN/p1r/logs 和 state。17 份是登记数量，无固定截止时间。A 依据先验与到达报文更新，B 复用同一转移，C 监督跨机制动作差。动作和探测仅在离线分支上评估，实物、P2、外检未开。
+**AS-R36P1R3 · 2026-12-23 · D57 的 ABC 联合 P1 在运行。** [联合运行、探测与接续](experiments/r36/p1r_run.md) · [转移与训练](experiments/r36/p1r_train.md) · [数据和主判](experiments/r36/p1r_plan.md)。先用 python -B tools/r36/p1r.py status 并核对 RUN/p1r/state。旧调度汇总问题已加独立核验任务，不能由历史退出码重复启动。动作选择为仿真分叉诊断。实物、P2 和正式外检关闭。
 
 **AS-R36P1I · 2026-12-22 · 多机理 P1 已完成本批离线复核。** [研究结果和图](experiments/r36/p1i_summary.md) · [统一证据图算法](experiments/r36/p1h_method.md) · [时钟边界](experiments/r36/p1h_review.md)。已完成 45 份训练和 12 个主评估根，冻结复核未稳定超过同输入普通网络。只读 50 Hz 合成报文，不推断已获真实台架增量。实物、外检和 P2 继续关闭。
 
