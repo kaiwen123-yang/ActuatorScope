@@ -36,3 +36,23 @@ test -n "$RUN" && mkdir -p "$RUN" && tmux new-session -d -s as-p1srun "env RUN='
 ## 限制
 
 先导仅作接口验证。多种假设的合成报文是试算，不能当作新测量。空换案、零信息、负担增加、某个负载或静置长度的退步都要保留。仿真负担仅用采样时点，无封存外检、实物或真实闭环。
+
+## AS-R36P1S7 追加复算
+
+完成上面的主流程后，再在同一 RUN 依次执行下列命令。本项与主训练并行登记，独立于 72、52、12 项。按实际会话核对 as-p1sstrictdata、as-p1sstrictfeat、as-p1sstrict、as-p1swrites、as-p1scheckgru、as-p1scheckabc、as-p1sreusegru 和 as-p1sreuseabc。结果在 RUN/p1s/reports、RUN/p1s/intervention 和 RUN/p1s/strict 下。
+
+```bash
+OMP_NUM_THREADS=18 python -Bu tools/r36/p1s_strictdata.py raw
+python -Bu tools/r36/p1s_strictdata.py pack
+python -Bu tools/r36/p1s_strict.py
+python -Bu tools/r36/p1s_writes.py
+for model in gru abc
+do
+  python -Bu tools/r36/p1s_streamaudit.py "$model"
+  python -Bu tools/r36/p1s_reuse.py "$model"
+done
+```
+
+[p1s_writes.py](../../tools/r36/p1s_writes.py) 保持 ABC 的三份主权重、已编码报文、所有物理参考、C 阈值和其余状态更新路径。只在 observe 时把惯量、干摩擦、接触参数、快形变四种权限分别置零，另加全部置零。此处只阻止测量驱动的专用槽写入，快路径仍然能吸收报文，传播中的内部交换仍在。逐拍检查指定槽写入量为零，并对完整路径逐点核对归档。以完整方法相对干预方法的增益计算，独立比较含正确物理族的 18 个预报切点及每根末次交互、收益和越界，五种干预共 285 项。以单侧 0.025/285 给出配对 t 下界，这是离线诊断。
+
+[p1s_reuse.py](../../tools/r36/p1s_reuse.py) 从已维护的时钟、八世界状态、四拍回放起点、最近命令队列、方向矩阵和已同化神经状态直接计算候选。GRU 先导 5 父的[重用计时与误差](p1s_reuse_gru.json)对应 D57 六路训练时的共享 GPU。原接口在 CPU 做神经传播，重用接口在 GPU 批处理，不能把时间差单独归于消除重放。两条路径均需检查首个探测索引、信息值和候选共享状态，不部署实物。

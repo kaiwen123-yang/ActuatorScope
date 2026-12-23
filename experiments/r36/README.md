@@ -1,6 +1,6 @@
 # ActuatorScope 实验记录与复算入口
 
-**AS-R36P1S6 · 2026-12-23 · P1 离线训练中。** [逐拍入口和首批 GRU 对照](p1s_stream.md) · [接续复算](p1s_run.md) · [联合结构](p1s_train.md) · [等时信息](p1s_acquisition.md)。同信息 GRU 加 C 在独立核验混合组通过风险判据，仍有个体越界，长静置预测差于无效应。等全部末步再比较。D57 用 `python -B tools/r36/p1s.py status`。实物、外检、P2 关闭。
+**AS-R36P1S7 · 2026-12-23 · D57 P1 联合训练中。** [同权重逐方向干预与接续](p1s_run.md) · [独立风险补充](p1s_strict.md) · [GRU 和流式单例](p1s_stream.md) · [原评分](p1s_eval.md)。等时探测、动作选择、结构消融分别验收。原 72、52、12 项不变。已导出 RUN 时先看 `python -B tools/r36/p1s.py status` 和 tmux。实物、P2、外检关闭。
 
 **AS-R36P1I · 2026-12-22 · 多机理 P1 已完成本批离线复核。** [研究结果和图](p1i_summary.md) · [统一证据图算法](p1h_method.md) · [时钟边界](p1h_review.md)。已完成 45 份训练和 12 个主评估根，冻结复核未稳定超过同输入普通网络。只读 50 Hz 合成报文，不推断已获真实台架增量。实物、外检和 P2 继续关闭。
 
