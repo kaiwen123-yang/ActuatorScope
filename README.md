@@ -1,6 +1,6 @@
 # ActuatorScope
 
-**AS-R36P1R7 · 2026-12-23 · 连续 ABC 本轮已签收，离线合成 P1。** [结果与图](experiments/r36/p1r_review.md) · [主表](experiments/r36/p1r_tables.md) · [新根](experiments/r36/p1r_support_table.md) · [探测与选择](experiments/r36/p1r_decision.md) · [复算与纠错](experiments/r36/p1r_run.md)。17+6 份权重完成，主判 22/38、追加 19/36。训练与推理一致有助换载。超长静置、同输入 GRU 和个体负担风险未解决。旧队列无待续训练。实物、P2、正式外检未开。
+**AS-R36P1S1 · 2026-12-23 · D57 离线 ABC 联合 P1S 已启动。** [新组、可辨识方向与收益风险判据](experiments/r36/p1s_plan.md) · [上一批的失败](experiments/r36/p1r_review.md)。72,960 个独立父已生成，历史从一次标定连续推进。旧四案继续验预测，八案另验等换案率负担。先查 RUN/p1s/state、logs 及现有 tmux，不重复运行。实物另报，P2、正式外检未开。
 
 **AS-R36P1I · 2026-12-22 · 多机理 P1 已完成本批离线复核。** [研究结果和图](experiments/r36/p1i_summary.md) · [统一证据图算法](experiments/r36/p1h_method.md) · [时钟边界](experiments/r36/p1h_review.md)。已完成 45 份训练和 12 个主评估根，冻结复核未稳定超过同输入普通网络。只读 50 Hz 合成报文，不推断已获真实台架增量。实物、外检和 P2 继续关闭。
 
