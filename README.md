@@ -1,6 +1,6 @@
 # ActuatorScope
 
-**AS-R36P1T1 · 2026-12-23 · P1 双线并行。** [P1S 原训练与接续](experiments/r36/p1s_run.md)按原判据继续。[P1T 追加对象](experiments/r36/p1t_plan.md)已生成，计划比较多机理解释持续更新、先验相同的 GRU 和独立物理。先查 as-p1strain、as-p1tfit、RUN/p1s/state 与 RUN/p1t/state。保持同一套 A、B、C，测量到达后才更新。无固定结束时间。实物、P2、封存外检关闭。
+**AS-R36P1T2 · 2026-12-23 · P1 两组离线工作并行。** [P1S 会话](experiments/r36/p1s_run.md) · [跟踪改善却漏判轴矩峰值](experiments/r36/p1s_strict_first.md) · [P1T 新分组](experiments/r36/p1t_plan.md) · [八种持续物理解释](experiments/r36/p1t_physics.md)。先核对两组 state 和 tmux。P1S 仍按原计划训练。P1T 检查相同证据如何改变 B 内部状态与 C 的动作。无设备、封存或 P2 权限。
 
 **AS-R36P1I · 2026-12-22 · 多机理 P1 已完成本批离线复核。** [研究结果和图](experiments/r36/p1i_summary.md) · [统一证据图算法](experiments/r36/p1h_method.md) · [时钟边界](experiments/r36/p1h_review.md)。已完成 45 份训练和 12 个主评估根，冻结复核未稳定超过同输入普通网络。只读 50 Hz 合成报文，不推断已获真实台架增量。实物、外检和 P2 继续关闭。
 
