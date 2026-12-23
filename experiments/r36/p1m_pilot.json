@@ -1,0 +1,9 @@
+{
+  "code": "8f92da1c8c2a52177f01262e6ca4cb216f91b4202e5e9bee4d62f1be33060ac9",
+  "convergence_q_max_mrad": 0.019128761287283413,
+  "convergence_q_rms_mrad": 0.0016169303350147782,
+  "m8_n": 1024,
+  "max_tau_discretization_Nm": 0.008900596021008456,
+  "n": 256,
+  "reference_max": 3.290423489232808e-14
+}

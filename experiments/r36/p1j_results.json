@@ -1,0 +1,182 @@
+{
+  "code": "fed20d31b427162fbd843380a8e4d13e1697f1612d862d1910f362acb1243118",
+  "rows": {
+    "id3_expanded": {
+      "aligned": {
+        "best_mixture": 0.10734125415134482,
+        "best_vertex": 0.13338081991473044,
+        "graph": 0.1541464379605313,
+        "max_kkt_gap": 1.785708083137938e-15,
+        "nonzero_floor_gt_01": 375,
+        "parents": 1024,
+        "potential": 0.04680518380918645
+      },
+      "root": 394012,
+      "sha": "8db60c5eba464c991024f28a56a7a8c17c53528f3ac27a47e4ab0db0cfde16c3",
+      "truth": {
+        "best_mixture": 1.0385613024585818,
+        "best_vertex": 1.0459812858142992,
+        "graph": 1.0797312762733386,
+        "max_kkt_gap": 8.881784197001252e-15,
+        "nonzero_floor_gt_01": 972,
+        "parents": 1024,
+        "potential": 0.04116997381475678
+      }
+    },
+    "id3_original": {
+      "aligned": {
+        "best_mixture": 0.10897403413721225,
+        "best_vertex": 0.12574025597656924,
+        "graph": 0.15059278134607146,
+        "max_kkt_gap": 5.020723420345874e-15,
+        "nonzero_floor_gt_01": 384,
+        "parents": 1024,
+        "potential": 0.04161874720885925
+      },
+      "root": 394012,
+      "sha": "de844666fedf6ec96562a6f13c89c58b18502cc4ede3bfe8fe1ac6724c5f4735",
+      "truth": {
+        "best_mixture": 1.0437855763818313,
+        "best_vertex": 1.0485077323586962,
+        "graph": 1.0787339649394294,
+        "max_kkt_gap": 3.552713678800501e-15,
+        "nonzero_floor_gt_01": 973,
+        "parents": 1024,
+        "potential": 0.03494838855759809
+      }
+    },
+    "id4_expanded": {
+      "aligned": {
+        "best_mixture": 0.10338939159971239,
+        "best_vertex": 0.12868957230132028,
+        "graph": 0.15298080955108906,
+        "max_kkt_gap": 6.203371150093062e-15,
+        "nonzero_floor_gt_01": 339,
+        "parents": 1024,
+        "potential": 0.049591417951376664
+      },
+      "root": 394013,
+      "sha": "2641347baba73f2f0939329cd027054139ded44db6f3f87129276f80e42fbea7",
+      "truth": {
+        "best_mixture": 1.0226176718173765,
+        "best_vertex": 1.0309441866452271,
+        "graph": 1.0660879265036916,
+        "max_kkt_gap": 3.552713678800501e-15,
+        "nonzero_floor_gt_01": 984,
+        "parents": 1024,
+        "potential": 0.043470254686315046
+      }
+    },
+    "id4_original": {
+      "aligned": {
+        "best_mixture": 0.1066810596952862,
+        "best_vertex": 0.12399616582413012,
+        "graph": 0.1514461864672575,
+        "max_kkt_gap": 1.4944642745540193e-15,
+        "nonzero_floor_gt_01": 352,
+        "parents": 1024,
+        "potential": 0.0447651267719713
+      },
+      "root": 394013,
+      "sha": "a82657941f67270699ef140566664404235166c945342860d54130ab7d21909d",
+      "truth": {
+        "best_mixture": 1.02872203767933,
+        "best_vertex": 1.0339743815829439,
+        "graph": 1.0653540328075075,
+        "max_kkt_gap": 1.7763568394002505e-15,
+        "nonzero_floor_gt_01": 986,
+        "parents": 1024,
+        "potential": 0.036631995128177594
+      }
+    },
+    "ood3_expanded": {
+      "aligned": {
+        "best_mixture": 0.10039376404136377,
+        "best_vertex": 0.1478131262096309,
+        "graph": 0.17986423666628382,
+        "max_kkt_gap": 2.7408630920433552e-15,
+        "nonzero_floor_gt_01": 333,
+        "parents": 1024,
+        "potential": 0.07947047262492007
+      },
+      "root": 394014,
+      "sha": "6ccf42ffb032dd084e4d9e4ed8f2869301e1750da8e200242f67f21292be92ab",
+      "truth": {
+        "best_mixture": 0.45705419989183504,
+        "best_vertex": 0.4830301838567785,
+        "graph": 0.5299512021907307,
+        "max_kkt_gap": 1.3322676295501878e-15,
+        "nonzero_floor_gt_01": 855,
+        "parents": 1024,
+        "potential": 0.07289700229889551
+      }
+    },
+    "ood3_original": {
+      "aligned": {
+        "best_mixture": 0.20918885108318094,
+        "best_vertex": 0.2131277873491632,
+        "graph": 0.2861913838643525,
+        "max_kkt_gap": 3.3306690738754696e-16,
+        "nonzero_floor_gt_01": 731,
+        "parents": 1024,
+        "potential": 0.07700253278117153
+      },
+      "root": 394014,
+      "sha": "a39e481d69c83212a2901e9c05bdd8788ed2257b67a6d9d449ab4218c618b1c4",
+      "truth": {
+        "best_mixture": 0.5359823549781102,
+        "best_vertex": 0.5401190384126702,
+        "graph": 0.5968574214623368,
+        "max_kkt_gap": 6.661338147750939e-16,
+        "nonzero_floor_gt_01": 952,
+        "parents": 1024,
+        "potential": 0.06087506648422672
+      }
+    },
+    "ood4_expanded": {
+      "aligned": {
+        "best_mixture": 0.10141824998222634,
+        "best_vertex": 0.15684681717822196,
+        "graph": 0.1911323328136179,
+        "max_kkt_gap": 1.605486577016535e-15,
+        "nonzero_floor_gt_01": 335,
+        "parents": 1024,
+        "potential": 0.08971408283139157
+      },
+      "root": 394015,
+      "sha": "b50bb23481a662aac9137be7d27cf849a4a9be826c15260e826677e6826a6baa",
+      "truth": {
+        "best_mixture": 0.46190413758334403,
+        "best_vertex": 0.4914564377415797,
+        "graph": 0.5419423582924953,
+        "max_kkt_gap": 5.495603971894525e-15,
+        "nonzero_floor_gt_01": 837,
+        "parents": 1024,
+        "potential": 0.08003822070915126
+      }
+    },
+    "ood4_original": {
+      "aligned": {
+        "best_mixture": 0.22299899407001694,
+        "best_vertex": 0.2269361281017862,
+        "graph": 0.30822547421943786,
+        "max_kkt_gap": 3.3306690738754696e-16,
+        "nonzero_floor_gt_01": 746,
+        "parents": 1024,
+        "potential": 0.08522648014942091
+      },
+      "root": 394015,
+      "sha": "a75bda94bee09634189c6e4e04cc60f468b0990e6f9c0f16efa7b181dabf2c62",
+      "truth": {
+        "best_mixture": 0.5524850734713593,
+        "best_vertex": 0.5564075358709204,
+        "graph": 0.6206829238431957,
+        "max_kkt_gap": 8.881784197001252e-16,
+        "nonzero_floor_gt_01": 959,
+        "parents": 1024,
+        "potential": 0.0681978503718364
+      }
+    }
+  },
+  "scope": "P1J diagnostic only, uses truth, no training"
+}
