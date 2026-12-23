@@ -16,7 +16,7 @@ def execute(name,*args,cpu=1):
     print('OK',key,time.strftime('%F %T'),flush=True)
 def status():
     print(time.strftime('%F %T'),'Beijing time')
-    for r in ('generated','base','bend','packed','online','trained','scored','stream','audit','reported'):
+    for r in ('generated','base','bend','packed','online','trained','scored','stream','audit','reported','supplement'):
         print(r, 'signed' if (D/'state'/(r+'.json')).exists()else 'pending',end='   ')
     print()
     rows=[json.loads(f.read_text())for f in (D/'models').glob('*.json')]
@@ -25,7 +25,16 @@ def status():
     for f in sorted((D/'logs').glob('*.log')):
         if not f.stem.endswith(('4711','4712','4713'))or (D/'models'/(f.stem+'.json')).exists() or (D/'moment'/'models'/(f.stem+'.json')).exists():continue
         print(f.stem,(f.read_text().splitlines()or ['pending'])[ -1][:170])
-    print('failed returns',[(f.stem,f.read_text().strip())for f in (D/'state').glob('*.rc')if f.read_text().strip()!='0'],
+    recovered={}
+    if (D/'moment'/'scored.json').is_file() and (D/'state'/'supplement.json').is_file():
+        for name in ('p1pmscore','p1pextra'):
+            old=D/'state'/(name+'.rc')
+            retry=D/'state'/(name+'2.rc')
+            if old.is_file()and retry.is_file()and old.read_text().strip()!='0'and retry.read_text().strip()=='0':
+                recovered[name]=name+'2'
+    print('historical nonzero returns with verified recovery',recovered)
+    print('outstanding nonzero returns',[(f.stem,f.read_text().strip())for f in (D/'state').glob('*.rc')
+            if f.read_text().strip()!='0'and f.stem not in recovered],
           [f.stem for f in (D/'state').glob('*.json')if json.loads(f.read_text()).get('rc',0)])
 def extra():
     assert (D/'state'/'trained.json').exists() and (D/'state'/'scored.json').exists()
@@ -36,13 +45,16 @@ def extra():
     execute('moment_train','pilot')
     execute('moment_train','queue')
     execute('moment_score')
+    execute('refresh',cpu=12)
+    execute('supplement')
 def main(mode):
     co.verify()
     if mode=='status':return status()
-    assert mode in ('all','verify','previous','report','supplement','plot','full')
+    assert mode in ('all','verify','previous','report','supplement','plot','full','check-extra')
     for sub in ('state','logs'):(D/sub).mkdir(exist_ok=True,parents=True)
     with (D/'state'/'master.lock').open('a')as lock:
         fcntl.flock(lock,fcntl.LOCK_EX|fcntl.LOCK_NB)
+        if mode=='check-extra':return execute('supplement')
         if mode not in ('all','supplement','full'):return execute(mode)
         # Prevent a second launch while separate staged tmux tasks are using this RUN.
         for f in (D/'state').glob('*.lock'):

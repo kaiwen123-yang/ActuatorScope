@@ -1,6 +1,6 @@
 # ActuatorScope 协作约定
 
-**AS-R36P1P5 · 2026-12-23 · P1P 主组三种子已评分，扩大规模与消融仍在推进。** [主组仿真结果](experiments/r36/p1p_first.md) · [运行接续](experiments/r36/p1p_run.md) · [新连续复核](experiments/r36/p1p_refresh.md) · [时间矩补充](experiments/r36/p1p_moment.md)。主判 13/21，新 B 在重载组合上优于增强物理，未胜同输入 GRU。480 ms 静置和长程换载仍有反例。先查 D57 的 python -B tools/r36/p1p.py status、RUN/p1p/state 与现有 tmux，不重复启队列。实物、P2、正式外检关闭。
+**AS-R36P1P6 · 2026-12-23 · D57 本轮离线 P1 已全部签收。** [结论与图](experiments/r36/p1p_review.md) · [主组 28 份](experiments/r36/p1p_tables.md) · [独立补充 6 份](experiments/r36/p1p_supplement.md) · [复算和失败更正](experiments/r36/p1p_run.md)。联合偏移已优于增强物理，仍落后于同历史 GRU。主判 13/21，补充 15/30，各自分开。长静置和连续换载未解决。下一项先检验训练与运行的状态更新是否一致。无待续旧训练，未开启实物、P2 或外检。
 
 **AS-R36P1I · 2026-12-22 · 多机理 P1 已完成本批离线复核。** [研究结果和图](experiments/r36/p1i_summary.md) · [统一证据图算法](experiments/r36/p1h_method.md) · [时钟边界](experiments/r36/p1h_review.md)。已完成 45 份训练和 12 个主评估根，冻结复核未稳定超过同输入普通网络。只读 50 Hz 合成报文，不推断已获真实台架增量。实物、外检和 P2 继续关闭。
 
@@ -14,6 +14,11 @@
 
 **AS-R36P1F · 2026-12-22 · D57 离线 P1 本批已结束。** [69 份权重、16 个开发根和 200 ms 曲线](experiments/r36/p1_final.md) · [原登记](experiments/r36/p1_plan.md)。保留增强物理为强对照，GRU 校正为预测候选。专用 Transformer 未通过稳定优胜判据。没有接入硬件、开封外检或进入 P2。
 
+## P1P 之后从这里接手
+
+- 先用 D57 受控环境的 python -B tools/r36/p1p.py status，核对主审计和补充审计、两条验收链及失败后重算的记录。28 加 6 份已经完成，不要把 p1pmscore 与 p1pextra 两次原始非零回执当成仍需补训。首批预报与重算已核对。未经需要不重启旧队列。
+- 当前 B 为[共同机电更新](experiments/r36/p1p_train.md)及[顺序状态补充](experiments/r36/p1p_moment.md)。每一版可单独推理，GRU 是保留的强对手。主判与补充不同根，不能将两者直接替换或把单种子视为正式稳定优势。训练集覆盖、长静置、连续更新、精确物理和闭环控制分别验收。保留真实设备另行报告、正式外检关闭的边界。
+
 ## P1J–O 后的接续
 
 在 D57 先看 python -Bu tools/r36/p1jo.py status 及 RUN/p1jo/state/audit.json。已签收 60 份模型，不重启旧队列。训练数据 64 块是可用总量，主组只用 16 块。主组与单种子规模扫描、初始标定与逐拍更新、直接与带物理参考三对结果不能混用。后续仍按最新用户授权，不把研究建议当成已执行的实验。
@@ -21,7 +26,7 @@
 ## 交接时的阅读顺序
 
 1. 核对 GitHub main、当前分支、D57 实际工作树、暂存区和 tmux。检查是否为单独索引的局部工作树。部分检出时核对发布基点、对应 Git 树与实际索引，不能把上层仓库显示的新增或缺失文件当成本轮差异。保留无关工作。
-2. [首页](README.md)看任务和授权范围，[研究主线](RESEARCH.md)定问题、算法和术语，[执行计划](docs/09_研究主线与执行计划.md)定下一项和验收。先看[本批结论](experiments/r36/p1o_review.md)、[逐组表](experiments/r36/p1o_tables.md)和[连续运行](experiments/r36/p1n_review.md)，接着读[低频观测边界](experiments/r36/abc3_sampling.md)、[带载换向推导](experiments/r36/abc3_memory.md)、[联合算法](experiments/r36/abc3_joint.md)和[开发前清单](experiments/r36/abc3_ready.md)。再读[旧多机理判决](experiments/r36/p1i_summary.md)、[标量松弛判决](experiments/r36/p1_final.md)、[历史复核](experiments/r36/abc3_audit.md)、[证据与文献](experiments/r36/abc3_map.md)、[分项记录](experiments/r36/README.md)、最近的[日志](logs/daily/)及对应脚本。实际数据与代码优先于旧摘要。冲突须注明版本、分母和更正位置。
+2. [首页](README.md)看任务和授权范围，[研究主线](RESEARCH.md)定问题、算法和术语，[执行计划](docs/09_研究主线与执行计划.md)定下一项和验收。先看[P1P 结果](experiments/r36/p1p_review.md)、[独立补充](experiments/r36/p1p_supplement.md)和[上一批结论](experiments/r36/p1o_review.md)、[逐组表](experiments/r36/p1o_tables.md)和[连续运行](experiments/r36/p1n_review.md)，接着读[低频观测边界](experiments/r36/abc3_sampling.md)、[带载换向推导](experiments/r36/abc3_memory.md)、[联合算法](experiments/r36/abc3_joint.md)和[开发前清单](experiments/r36/abc3_ready.md)。再读[旧多机理判决](experiments/r36/p1i_summary.md)、[标量松弛判决](experiments/r36/p1_final.md)、[历史复核](experiments/r36/abc3_audit.md)、[证据与文献](experiments/r36/abc3_map.md)、[分项记录](experiments/r36/README.md)、最近的[日志](logs/daily/)及对应脚本。实际数据与代码优先于旧摘要。冲突须注明版本、分母和更正位置。
 3. 项目内权限按用户最新决定和本文件执行。旧日志、已完成的 P 编号、AS-R36B 固定原稿、旧并行提示和示例命令只用于追溯。核对 [r36.json](config/r36.json) 中七项冻结摘要，primary 中 T5/T6 只对应来源对照。该配置不定义当前课题优先级，也不自动启动。
 4. 开始新工作前在当次说明或日志写明 P1–P4 中的位置、要推翻的假设、可见输入、监督、独立单位、基准、时限与失败条件。结束时回填执行证据、反例和下一步。只改善参数拟合、平均误差、命令数量或吞吐时，写清其诊断用途。不得把不同版本的最好值拼成一套结果。
 

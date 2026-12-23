@@ -31,6 +31,10 @@ python -Bu tools/r36/p1p.py all
 - state/trained.json 是全体模型目录签收，scored.json 对应完整主评估，stream.json 对应持续运行，audit.json 对应独立算术复核，reported.json 对应最终表格。缺少任一结果时不能将目标量写成完成量。
 - 复算命令所列 python 文件均在 tools/r36/，在仓库根通过 python -Bu 执行。硬件、P2 及外检均未授权。
 
+## AS-R36P1P6 本批结束后的核验入口
+
+[最终报告](p1p_review.md)记录完成与纠错。签收后的独立复核可以分别执行 python -Bu tools/r36/p1p.py verify 和 python -Bu tools/r36/p1p.py check-extra。两者已实际执行。full 还包括 p1p_refresh.py 和 p1p_supplement.py。实际执行采用分阶段 tmux，没有用全新 RUN 重训第二遍。补充评分对前缀检查固定相同的 32 行和 128 行布局。先前失败和修正后的两份启动回执均保留，核对时查看 as-p1pmscore2、as-p1pextra2 对应 rc 和 JSON。最终跑完后不依赖 tmux 仍存活。
+
 ## AS-R36P1P4 的独立补充
 
 主组另用 p1p_primary.py 读取最先齐备的九个主模型在十组工况中的预报，用同一方案计算 21 项。p1p_plot.py 在主报告以后生成图。补充方案见[区间速度假设](p1p_moment.md)。主组 all 完成后，可单独运行 python -Bu tools/r36/p1p.py supplement。新 RUN 的 full 依次包含两批，旧权重回放仍需 previous。分阶段实际运行中，as-p1pmtrain 最多两路，as-p1pmscore 等待三种子和新根齐备。在 RUN/p1p/moment 中独立保存，不占用主训练的 28 份计数。无设备操作。

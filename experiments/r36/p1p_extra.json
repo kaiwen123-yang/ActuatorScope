@@ -1,0 +1,13 @@
+{
+  "check": "f044224ffedb6fb57a93653e60b5f6d0c262c1ee517dacb69da67fbd10675653",
+  "checks": 30,
+  "code": "a2dbeeed1e79f4a90a851f8ce026227fc1f6239fa8328022a8b91892bc77a6c5",
+  "correct": true,
+  "extra_parents": 7168,
+  "extra_roots": 8,
+  "extra_updates": 36864,
+  "positive": 15,
+  "primary": "6a2debba92f84ddfddaa997fccfba7e191799f6b11929d828355fda143b59c9d",
+  "summary": "faadcc8968cdaa39932255379caf95dd91fd003502ee06bb992c40d3679a120b",
+  "verified_estimators_per_root": 17
+}

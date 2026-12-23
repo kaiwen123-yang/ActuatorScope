@@ -54,13 +54,14 @@ def main():
     truth=[tab[tag]['metrics']['port'][x]['target']for tag in ('idle1','idle2')for x in ('short','long')]
     a[2].scatter(range(4),truth,marker='_',s=500,lw=2,color='#101520')
     a[2].set_ylim(top=max(max(truth)*1.09,a[2].get_ylim()[1]))
-    a[2].text(.96,.94,'Black marks: predict zero effect',ha='right',va='top',transform=a[2].transAxes,color='#1a293a',fontsize=9)
+    a[2].text(.96,.78,'Black marks show the zero-effect error',ha='right',va='top',transform=a[2].transAxes,color='#1a293a',fontsize=9)
     bars(a[3],'Continuous motion with inertia updates',['Before','1–8','9–40','Over 40'],
          {k:[stream['results'][('physics'if k=='best'else k)+'_adaptive'][name]['average']
           for name in ('before','early','settling','late')]for k in methods})
     a[3].set_xlabel('Reports since the change')
     save(fig,'p1p_overview',a[0],'Synthetic development. Three optimization seeds per network. Ordinary groups contain 2,048 parents, paired groups 1,024 each, continuous motion 128.')
     fig,a=frame('Training scale and memory release','Fixed final checkpoints   /   comparisons across networks use the same histories')
+    fig.subplots_adjust(left=.112,wspace=.30)
     for k in methods[1:]:
         run=reg[tr.name(q.job(k))]
         a[0].plot(range(1,25),[z['valid'][1]for z in run['curve']],lw=2,color=colors[k],label=title[k])

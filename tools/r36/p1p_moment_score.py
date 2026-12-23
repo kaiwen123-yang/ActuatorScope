@@ -27,7 +27,7 @@ def run():
     modes=(*mt.MODES,*s.q.PRIMARY)
     sha={k:[origin(k,j)for j in s.tr.SEEDS]for k in modes}
     models={k:[mt.load(k,j)if k in mt.MODES else s.tr.load(s.q.job(k,seed=j))for j in s.tr.SEEDS]for k in modes}
-    tags={};total=won=0
+    tags={};total=won=0;checks={}
     for tag in fresh.TAGS:
         item=fresh.fetch(tag)
         assert data['hashes'][tag]==co.sha(fresh.file(tag))
@@ -38,12 +38,22 @@ def run():
         predictions={}
         for k,variants in models.items():
             yy=[]
-            for m in variants:
+            for seed,m in zip(s.tr.SEEDS,variants):
                 y=t.cat([m(*row)for row in zip(x.split(128),c.split(128),v.split(128))])
                 assert t.isfinite(y).all()
                 t.testing.assert_close(y[:,1,:2],y[:,3,:2],atol=.0001,rtol=.0001)
-                y2=v[:32].clone();y2[:,:,6:]*=-1
-                t.testing.assert_close(m(x[:32],c[:32],y2)[:,:,:6],y[:32,:,:6],atol=.0002,rtol=.0002)
+                # Keep the inference layout fixed for causality. Separately quantify cross-layout drift.
+                prefix={}
+                for block in (32,128):
+                    changed=v[:block].clone();changed[:,:,6:]*=-1.
+                    before=m(x[:block],c[:block],v[:block])
+                    after=m(x[:block],c[:block],changed)
+                    t.testing.assert_close(before[:,:,:6],after[:,:,:6],atol=0.,rtol=0.)
+                    if block==128:t.testing.assert_close(before,y[:128],atol=0.,rtol=0.)
+                    prefix[block]=before[:32]
+                drift=(prefix[32]-prefix[128]).abs()
+                checks[f'{tag}_{k}_{seed}']=dict(prefix32=0.,prefix128=0.,
+                   max_normalized=float(drift.max()),max_load_mrad=float(80*drift[...,3].max()))
                 yy.append(y.cpu().numpy()*s.SCALES)
             predictions[k]=np.stack(yy)
         truth=item['truth'].astype(float);metrics={};raw={}
@@ -70,7 +80,7 @@ def run():
     guard=exact['moment']['primary']<=exact['best']['primary']*1.05
     out=E/'reports'/'check.json'
     co.write(out,dict(source=co.sha(__file__),scope='P1P secondary synthetic hypothesis, separate new roots',
-          weights=sha,data=data,primary=tags,total=total,positive=won,protected=guard,
+          weights=sha,data=data,batch_diagnostics=checks,primary=tags,total=total,positive=won,protected=guard,
           model_records={mt.key(k,j):mt.receipt(k,j)for k in mt.MODES for j in s.tr.SEEDS}))
     co.write(E/'scored.json',dict(sha=co.sha(out),positive=won,total=total,protected=guard))
     print('VERIFIED',won,total,guard,flush=True)

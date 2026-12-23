@@ -1,0 +1,48 @@
+{
+  "code": "a84327d70f8c92b8dad4afee93f8c5d62c8b112c5ff3cc3225719973083a4301",
+  "comparisons": 21,
+  "eligible": false,
+  "evidence": {
+    "main": "49373d6022ad8974cbd2c1f195aa7227032108b988803f9bbc20e117d484ec60",
+    "numerics": "7ddfffba24c2f69acd195b9bbd2d73085f884953f6c330be92349bff216f9a86",
+    "pilot": "a017c3c889a375cf4c31d0538149f92ebdc80e48e6701a020e361bbc6304df5f",
+    "runs": "327c66ef693519771d431447ae65552620bb99b98476eac731d2941ebe73d082",
+    "stream": "798c9516a5a719bad855fa982582172e51c1e5944d6932757b8a5c597271f027"
+  },
+  "high_bend": {
+    "coupled": 0,
+    "exact": 0,
+    "far": 2030,
+    "idle1": 4091,
+    "idle2": 4092,
+    "load1": 1,
+    "load2": 1581,
+    "mix1": 2043,
+    "mix2": 2044,
+    "normal": 14,
+    "ordinary": 1282,
+    "rich": 93359
+  },
+  "models": 28,
+  "passed": 13,
+  "root_models": 280,
+  "sample": {
+    "ordinary": {
+      "paired_rows": 0,
+      "parents": 131072,
+      "rows": 131072
+    },
+    "rich": {
+      "paired_rows": 65536,
+      "parents": 212992,
+      "rows": 262144
+    },
+    "test": {
+      "paired_rows": 8192,
+      "parents": 18432,
+      "rows": 24576
+    }
+  },
+  "seen": 163577856,
+  "updates": 159744
+}

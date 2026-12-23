@@ -1,6 +1,6 @@
 # ActuatorScope
 
-**AS-R36P1P5 · 2026-12-23 · P1P 主组三种子已评分，扩大规模与消融仍在推进。** [主组仿真结果](experiments/r36/p1p_first.md) · [运行接续](experiments/r36/p1p_run.md) · [新连续复核](experiments/r36/p1p_refresh.md) · [时间矩补充](experiments/r36/p1p_moment.md)。主判 13/21，新 B 在重载组合上优于增强物理，未胜同输入 GRU。480 ms 静置和长程换载仍有反例。先查 D57 的 python -B tools/r36/p1p.py status、RUN/p1p/state 与现有 tmux，不重复启队列。实物、P2、正式外检关闭。
+**AS-R36P1P6 · 2026-12-23 · D57 本轮离线 P1 已全部签收。** [结论与图](experiments/r36/p1p_review.md) · [主组 28 份](experiments/r36/p1p_tables.md) · [独立补充 6 份](experiments/r36/p1p_supplement.md) · [复算和失败更正](experiments/r36/p1p_run.md)。联合偏移已优于增强物理，仍落后于同历史 GRU。主判 13/21，补充 15/30，各自分开。长静置和连续换载未解决。下一项先检验训练与运行的状态更新是否一致。无待续旧训练，未开启实物、P2 或外检。
 
 **AS-R36P1I · 2026-12-22 · 多机理 P1 已完成本批离线复核。** [研究结果和图](experiments/r36/p1i_summary.md) · [统一证据图算法](experiments/r36/p1h_method.md) · [时钟边界](experiments/r36/p1h_review.md)。已完成 45 份训练和 12 个主评估根，冻结复核未稳定超过同输入普通网络。只读 50 Hz 合成报文，不推断已获真实台架增量。实物、外检和 P2 继续关闭。
 
@@ -14,9 +14,17 @@
 
 ## 当前能做什么
 
+[主组逐项成绩](experiments/r36/p1p_tables.md) · [连续换载与静置](experiments/r36/p1p_first.md) · [额外新根复核](experiments/r36/p1p_supplement.md) · [代码与复算](experiments/r36/p1p_run.md)
+
+![P1P 主结果和连续换载](experiments/r36/p1p_overview.svg)
+
+用 50 Hz 历史生成未来 200 ms 的动作响应。当前带载组合和更远外推已优于两套原物理预测，480 ms 静置时仍会多保留预压影响，连续变载还存在重复修正的风险。尚未用未见控制器或实物验证。
+
+## 上一批 J–O
+
 给定过去 48 帧已发位置指令与量化的驱动角、转速和电流，先从同一段历史重估未知负载、弹性、回差、摩擦和时延，再预报四个新参考未来 200 ms 的负载角、电流和传动轴矩。不同控制动作从同一个切点出发。
 
-[本轮 J–O 结论与反例](experiments/r36/p1o_review.md) · [四案换向曲线](experiments/r36/p1o_branches.svg) · [当前复算入口](tools/r36/p1jo.py)
+[上一批 J–O 结论与反例](experiments/r36/p1o_review.md) · [四案换向曲线](experiments/r36/p1o_branches.svg) · [当前复算入口](tools/r36/p1jo.py)
 
 ![参数与数据扫描](experiments/r36/p1o_scale.svg)
 
