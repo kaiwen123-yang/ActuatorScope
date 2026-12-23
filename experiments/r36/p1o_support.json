@@ -1,0 +1,87 @@
+{
+  "code": "95f00a432d7b70abdffd25def59583c17f5d4523781b5aa5b1d49fba15670249",
+  "cost95": 0.8827491402626038,
+  "inertia95_kg_m2": 0.015428074181079866,
+  "inertia95_normalized": 0.46212637424468994,
+  "rows": {
+    "joint2": {
+      "bend": 1021,
+      "both": 1020,
+      "high_cost": 111,
+      "high_inertia": 1023,
+      "n": 1024
+    },
+    "m1": {
+      "bend": 3,
+      "both": 3,
+      "high_cost": 0,
+      "high_inertia": 1021,
+      "n": 1024
+    },
+    "m2": {
+      "bend": 19,
+      "both": 0,
+      "high_cost": 0,
+      "high_inertia": 0,
+      "n": 1024
+    },
+    "m3": {
+      "bend": 0,
+      "both": 0,
+      "high_cost": 0,
+      "high_inertia": 0,
+      "n": 1024
+    },
+    "m4": {
+      "bend": 528,
+      "both": 0,
+      "high_cost": 1,
+      "high_inertia": 1,
+      "n": 1024
+    },
+    "m5": {
+      "bend": 974,
+      "both": 63,
+      "high_cost": 2,
+      "high_inertia": 65,
+      "n": 1024
+    },
+    "m6": {
+      "bend": 5,
+      "both": 1,
+      "high_cost": 136,
+      "high_inertia": 2,
+      "n": 1024
+    },
+    "m7": {
+      "bend": 1021,
+      "both": 1020,
+      "high_cost": 87,
+      "high_inertia": 1023,
+      "n": 1024
+    },
+    "m8": {
+      "bend": 0,
+      "both": 0,
+      "high_cost": 0,
+      "high_inertia": 0,
+      "n": 1024
+    },
+    "train16": {
+      "bend": 32708,
+      "both": 1336,
+      "high_cost": 6055,
+      "high_inertia": 5687,
+      "n": 131072
+    },
+    "valid": {
+      "bend": 564,
+      "both": 30,
+      "high_cost": 103,
+      "high_inertia": 103,
+      "n": 2048
+    }
+  },
+  "scope": "exploratory, selected after inspecting the development conditions, no prediction changes",
+  "source": "4feb34f8d6f5d8fec8be637ea36de1137933e39e7640c6460d789bf504bdffd7"
+}

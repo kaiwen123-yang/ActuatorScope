@@ -1,0 +1,315 @@
+{
+  "code": [
+    "a6084c263129cf25d7f26a2e63ef3e7eee03c33cbee6b5f7125287f355b81220",
+    "8f92da1c8c2a52177f01262e6ca4cb216f91b4202e5e9bee4d62f1be33060ac9",
+    "ba201efd7d539a8e79e0625226d7158772c60280e4e2d746df6a5605d5e63682"
+  ],
+  "hardware": false,
+  "scope": "oracle retrospective only, no switched loads",
+  "table": {
+    "joint2": {
+      "methods": {
+        "attention": {
+          "beyond_clock": 72.60100225206838,
+          "clock_fraction": 0.0034706104549441933,
+          "conditional_mse": 72.85384958411794,
+          "integrated_rms": 7.181557234789388
+        },
+        "best": {
+          "beyond_clock": 21.472624188645003,
+          "clock_fraction": 0.011638289728658914,
+          "conditional_mse": 21.725471520694573,
+          "integrated_rms": 3.947843196493626
+        },
+        "cold": {
+          "beyond_clock": 79.9927354267487,
+          "clock_fraction": 0.003150919008334434,
+          "conditional_mse": 80.24558275879826,
+          "integrated_rms": 7.778612217329667
+        },
+        "gru": {
+          "beyond_clock": 42.63672465017642,
+          "clock_fraction": 0.00589531022026414,
+          "conditional_mse": 42.88957198222599,
+          "integrated_rms": 5.259062693640193
+        },
+        "joint": {
+          "beyond_clock": 88.88412321796675,
+          "clock_fraction": 0.002836615721730125,
+          "conditional_mse": 89.1369705500163,
+          "integrated_rms": 7.639803658036969
+        }
+      },
+      "n": 1024,
+      "profiles": 3565,
+      "triangle": 0.37836618122659293,
+      "variance": 0.2528473320495714
+    },
+    "m1": {
+      "methods": {
+        "attention": {
+          "beyond_clock": 0.4053856501086783,
+          "clock_fraction": 0.7309017286689419,
+          "conditional_mse": 1.5064595105107632,
+          "integrated_rms": 1.0009443538441651
+        },
+        "best": {
+          "beyond_clock": 0.1664381133075194,
+          "clock_fraction": 0.8686891195036146,
+          "conditional_mse": 1.2675119737096043,
+          "integrated_rms": 0.9038381197489997
+        },
+        "cold": {
+          "beyond_clock": 23.993808023624307,
+          "clock_fraction": 0.04387643127752476,
+          "conditional_mse": 25.09488188402639,
+          "integrated_rms": 4.2598530628044955
+        },
+        "gru": {
+          "beyond_clock": 0.49059174741403955,
+          "clock_fraction": 0.6917746133327807,
+          "conditional_mse": 1.5916656078161244,
+          "integrated_rms": 1.0023159498368848
+        },
+        "joint": {
+          "beyond_clock": 0.4183058127637107,
+          "clock_fraction": 0.7246864492453526,
+          "conditional_mse": 1.5193796731657958,
+          "integrated_rms": 0.9870050485758978
+        }
+      },
+      "n": 1024,
+      "profiles": 5482,
+      "triangle": 0.8217206323652713,
+      "variance": 1.1010738604020849
+    },
+    "m2": {
+      "methods": {
+        "attention": {
+          "beyond_clock": 2.3026192459087174,
+          "clock_fraction": 0.45872542582293657,
+          "conditional_mse": 4.254068740268366,
+          "integrated_rms": 1.7581498619475344
+        },
+        "best": {
+          "beyond_clock": 1.4269783657506874,
+          "clock_fraction": 0.5776205901569604,
+          "conditional_mse": 3.3784278601103366,
+          "integrated_rms": 1.5631682168177663
+        },
+        "cold": {
+          "beyond_clock": 31.636253842035938,
+          "clock_fraction": 0.05810011702244202,
+          "conditional_mse": 33.58770333639558,
+          "integrated_rms": 5.301044491537463
+        },
+        "gru": {
+          "beyond_clock": 2.287758059815323,
+          "clock_fraction": 0.4603335574918406,
+          "conditional_mse": 4.239207554174972,
+          "integrated_rms": 1.7394269918077219
+        },
+        "joint": {
+          "beyond_clock": 2.5775565402460052,
+          "clock_fraction": 0.4308780954250958,
+          "conditional_mse": 4.529006034605653,
+          "integrated_rms": 1.812619653289956
+        }
+      },
+      "n": 1024,
+      "profiles": 5520,
+      "triangle": 1.0892906716865784,
+      "variance": 1.9514494943596494
+    },
+    "m3": {
+      "methods": {
+        "attention": {
+          "beyond_clock": 8.69556121851262,
+          "clock_fraction": 0.17009304839780925,
+          "conditional_mse": 10.477754405750256,
+          "integrated_rms": 2.699719252494536
+        },
+        "best": {
+          "beyond_clock": 4.432019284205637,
+          "clock_fraction": 0.28679308849311297,
+          "conditional_mse": 6.2142124714432745,
+          "integrated_rms": 2.207133015475655
+        },
+        "cold": {
+          "beyond_clock": 25.001041485655765,
+          "clock_fraction": 0.06654137220555167,
+          "conditional_mse": 26.78323467289341,
+          "integrated_rms": 4.673143505476005
+        },
+        "gru": {
+          "beyond_clock": 8.612561228361598,
+          "clock_fraction": 0.17145120663583255,
+          "conditional_mse": 10.394754415599236,
+          "integrated_rms": 2.6989384645238665
+        },
+        "joint": {
+          "beyond_clock": 8.530250786957646,
+          "clock_fraction": 0.1728196722035242,
+          "conditional_mse": 10.312443974195283,
+          "integrated_rms": 2.708958865875227
+        }
+      },
+      "n": 1024,
+      "profiles": 5473,
+      "triangle": 1.0361169772541534,
+      "variance": 1.7821931872376373
+    },
+    "m4": {
+      "methods": {
+        "attention": {
+          "beyond_clock": 14.614100925610709,
+          "clock_fraction": 0.0918997788753893,
+          "conditional_mse": 16.093048526639816,
+          "integrated_rms": 3.259020240832804
+        },
+        "best": {
+          "beyond_clock": 21.51718628855455,
+          "clock_fraction": 0.06431288007498571,
+          "conditional_mse": 22.99613388958366,
+          "integrated_rms": 4.1142852398826335
+        },
+        "cold": {
+          "beyond_clock": 17.716752707018628,
+          "clock_fraction": 0.0770457746940894,
+          "conditional_mse": 19.19570030804774,
+          "integrated_rms": 3.995834286202134
+        },
+        "gru": {
+          "beyond_clock": 8.20262050464025,
+          "clock_fraction": 0.1527590969651975,
+          "conditional_mse": 9.681568105669358,
+          "integrated_rms": 2.7035484606090865
+        },
+        "joint": {
+          "beyond_clock": 14.768845708526612,
+          "clock_fraction": 0.0910245208596606,
+          "conditional_mse": 16.24779330955572,
+          "integrated_rms": 3.354045986042776
+        }
+      },
+      "n": 1024,
+      "profiles": 5461,
+      "triangle": 0.9536277933134396,
+      "variance": 1.4789476010291087
+    },
+    "m5": {
+      "methods": {
+        "attention": {
+          "beyond_clock": 17.03263470540438,
+          "clock_fraction": 0.029847378561428634,
+          "conditional_mse": 17.55665482833812,
+          "integrated_rms": 3.2783519738719336
+        },
+        "best": {
+          "beyond_clock": 9.62234257564568,
+          "clock_fraction": 0.051646105949584194,
+          "conditional_mse": 10.146362698579422,
+          "integrated_rms": 2.515291668775382
+        },
+        "cold": {
+          "beyond_clock": 34.86226194417788,
+          "clock_fraction": 0.014808566832195452,
+          "conditional_mse": 35.386282067111615,
+          "integrated_rms": 5.103707919306136
+        },
+        "gru": {
+          "beyond_clock": 16.221724750911786,
+          "clock_fraction": 0.03129273298270456,
+          "conditional_mse": 16.745744873845528,
+          "integrated_rms": 3.2243561864665105
+        },
+        "joint": {
+          "beyond_clock": 14.435953849612696,
+          "clock_fraction": 0.03502814402587793,
+          "conditional_mse": 14.959973972546436,
+          "integrated_rms": 3.11916131407343
+        }
+      },
+      "n": 1024,
+      "profiles": 3564,
+      "triangle": 0.5467392839872789,
+      "variance": 0.5240201229337418
+    },
+    "m7": {
+      "methods": {
+        "attention": {
+          "beyond_clock": 76.7021453130821,
+          "clock_fraction": 0.00319877820735599,
+          "conditional_mse": 76.94828581283359,
+          "integrated_rms": 7.445560814020112
+        },
+        "best": {
+          "beyond_clock": 20.383017325476295,
+          "clock_fraction": 0.011931679510953292,
+          "conditional_mse": 20.629157825227786,
+          "integrated_rms": 3.912708600828283
+        },
+        "cold": {
+          "beyond_clock": 81.52778370078744,
+          "clock_fraction": 0.003010012080964435,
+          "conditional_mse": 81.77392420053893,
+          "integrated_rms": 7.8430376797632455
+        },
+        "gru": {
+          "beyond_clock": 40.14830646240508,
+          "clock_fraction": 0.006093424177389734,
+          "conditional_mse": 40.39444696215657,
+          "integrated_rms": 5.263016111786883
+        },
+        "joint": {
+          "beyond_clock": 87.73832558265515,
+          "clock_fraction": 0.0027975449611861696,
+          "conditional_mse": 87.98446608240664,
+          "integrated_rms": 7.814405908627101
+        }
+      },
+      "n": 1024,
+      "profiles": 3569,
+      "triangle": 0.37578248272762743,
+      "variance": 0.24614049975149216
+    },
+    "m8": {
+      "methods": {
+        "attention": {
+          "beyond_clock": 0.5038739087896408,
+          "clock_fraction": 0.7878522787131285,
+          "conditional_mse": 2.3751087484380258,
+          "integrated_rms": 1.2395592074721171
+        },
+        "best": {
+          "beyond_clock": 0.12082243154951773,
+          "clock_fraction": 0.9393479126848283,
+          "conditional_mse": 1.992057271197903,
+          "integrated_rms": 1.1269241960930236
+        },
+        "cold": {
+          "beyond_clock": 18.652408743949945,
+          "clock_fraction": 0.09117459246582321,
+          "conditional_mse": 20.52364358359833,
+          "integrated_rms": 4.085874917142038
+        },
+        "gru": {
+          "beyond_clock": 0.5644066810809,
+          "clock_fraction": 0.7682718592710212,
+          "conditional_mse": 2.435641520729285,
+          "integrated_rms": 1.2544633526679527
+        },
+        "joint": {
+          "beyond_clock": 0.42645511208575,
+          "clock_fraction": 0.8143983213383983,
+          "conditional_mse": 2.297689951734135,
+          "integrated_rms": 1.2318863870238899
+        }
+      },
+      "n": 1024,
+      "profiles": 5464,
+      "triangle": 1.0679951692733551,
+      "variance": 1.871234839648385
+    }
+  }
+}

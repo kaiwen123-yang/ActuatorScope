@@ -1,0 +1,780 @@
+{
+  "code": "71b0e40df2f6ca3f5d390f811f309445eae158e8de233c4b86d894796301f318",
+  "roots": {
+    "joint2": {
+      "bend_won": 1021,
+      "n": 1024,
+      "scores": {
+        "attention": {
+          "adverse": 332,
+          "cosine": 0.1587533540695234,
+          "increment_mse": 62.56643766061014,
+          "lost_mrad": 3.2362353267351405,
+          "output_mse": 72.44301371380324,
+          "physics_mse": 21.529708932673753,
+          "twice_alignment": 11.65313287948065,
+          "worse": 887
+        },
+        "gru": {
+          "adverse": 313,
+          "cosine": 0.20348904525540487,
+          "increment_mse": 31.723069873731326,
+          "lost_mrad": 1.3125637982040612,
+          "output_mse": 42.616793885457376,
+          "physics_mse": 21.529708932673753,
+          "twice_alignment": 10.635984920947703,
+          "worse": 665
+        },
+        "joint": {
+          "adverse": 318,
+          "cosine": 0.12828013745381214,
+          "increment_mse": 77.69164036275122,
+          "lost_mrad": 3.694526947903415,
+          "output_mse": 88.72844680347781,
+          "physics_mse": 21.529708932673753,
+          "twice_alignment": 10.49290249194715,
+          "worse": 770
+        },
+        "nomemory": {
+          "adverse": 323,
+          "cosine": 0.20543454774356665,
+          "increment_mse": 99.20036427946889,
+          "lost_mrad": 4.996862352324517,
+          "output_mse": 101.7420747136596,
+          "physics_mse": 21.529708932673753,
+          "twice_alignment": 18.98799849848304,
+          "worse": 968
+        },
+        "point": {
+          "adverse": 286,
+          "cosine": 0.13430718098830685,
+          "increment_mse": 42.23887457397893,
+          "lost_mrad": 2.380394774313496,
+          "output_mse": 55.66822057364932,
+          "physics_mse": 21.529708932673753,
+          "twice_alignment": 8.100362933003364,
+          "worse": 886
+        },
+        "residual": {
+          "adverse": 250,
+          "cosine": 0.2521864962873784,
+          "increment_mse": 75.85171015123625,
+          "lost_mrad": 3.146921402444832,
+          "output_mse": 76.99910023184466,
+          "physics_mse": 21.529708932673753,
+          "twice_alignment": 20.382318852065332,
+          "worse": 814
+        },
+        "ssm": {
+          "adverse": 294,
+          "cosine": 0.135930720845047,
+          "increment_mse": 113.8670203846978,
+          "lost_mrad": 4.798803149579715,
+          "output_mse": 121.93609044142545,
+          "physics_mse": 21.529708932673753,
+          "twice_alignment": 13.460638875946081,
+          "worse": 796
+        },
+        "untied": {
+          "adverse": 374,
+          "cosine": 0.15790473040429318,
+          "increment_mse": 66.08167277609735,
+          "lost_mrad": 3.3941101872382733,
+          "output_mse": 75.69938048237526,
+          "physics_mse": 21.529708932673753,
+          "twice_alignment": 11.912001226395837,
+          "worse": 890
+        }
+      }
+    },
+    "m1": {
+      "bend_won": 3,
+      "n": 1024,
+      "scores": {
+        "attention": {
+          "adverse": 524,
+          "cosine": 0.030440670615518143,
+          "increment_mse": 0.27929116066693,
+          "lost_mrad": 0.10595635089659072,
+          "output_mse": 1.4967252005875982,
+          "physics_mse": 1.2534560011020013,
+          "twice_alignment": 0.03602196118133301,
+          "worse": 636
+        },
+        "gru": {
+          "adverse": 523,
+          "cosine": 0.017656605601840382,
+          "increment_mse": 0.3501975525185757,
+          "lost_mrad": 0.10885726282679645,
+          "output_mse": 1.5802571927110105,
+          "physics_mse": 1.2534560011020013,
+          "twice_alignment": 0.023396360909566476,
+          "worse": 639
+        },
+        "joint": {
+          "adverse": 522,
+          "cosine": 0.021415893504245782,
+          "increment_mse": 0.279453091712515,
+          "lost_mrad": 0.08895665236240774,
+          "output_mse": 1.507559254098088,
+          "physics_mse": 1.2534560011020013,
+          "twice_alignment": 0.02534983871642834,
+          "worse": 603
+        },
+        "nomemory": {
+          "adverse": 516,
+          "cosine": 0.016651236140405895,
+          "increment_mse": 0.2124433613365283,
+          "lost_mrad": 0.07511470858559968,
+          "output_mse": 1.4487142410318816,
+          "physics_mse": 1.2534560011020013,
+          "twice_alignment": 0.017185121406648064,
+          "worse": 598
+        },
+        "point": {
+          "adverse": 525,
+          "cosine": 0.03675340257835382,
+          "increment_mse": 0.20526115459195526,
+          "lost_mrad": 0.08227642936279836,
+          "output_mse": 1.4214320414597783,
+          "physics_mse": 1.2534560011020013,
+          "twice_alignment": 0.03728511423417821,
+          "worse": 634
+        },
+        "residual": {
+          "adverse": 525,
+          "cosine": 0.022518327616310483,
+          "increment_mse": 0.21287374627462768,
+          "lost_mrad": 0.08234062134512188,
+          "output_mse": 1.4430658899519917,
+          "physics_mse": 1.2534560011020013,
+          "twice_alignment": 0.02326385742463707,
+          "worse": 617
+        },
+        "ssm": {
+          "adverse": 518,
+          "cosine": 0.03056056058760307,
+          "increment_mse": 0.35937595894175783,
+          "lost_mrad": 0.1316134903418512,
+          "output_mse": 1.5718096257372862,
+          "physics_mse": 1.2534560011020013,
+          "twice_alignment": 0.041022334306472924,
+          "worse": 643
+        },
+        "untied": {
+          "adverse": 511,
+          "cosine": 0.020723545657086537,
+          "increment_mse": 0.1609903632037544,
+          "lost_mrad": 0.06401705059156877,
+          "output_mse": 1.395827699001752,
+          "physics_mse": 1.2534560011020013,
+          "twice_alignment": 0.018618665304003548,
+          "worse": 608
+        }
+      }
+    },
+    "m2": {
+      "bend_won": 19,
+      "n": 1024,
+      "scores": {
+        "attention": {
+          "adverse": 427,
+          "cosine": 0.10802330499324238,
+          "increment_mse": 1.3631031836907253,
+          "lost_mrad": 0.1981999746895326,
+          "output_mse": 4.191620108718711,
+          "physics_mse": 3.285740316281155,
+          "twice_alignment": 0.45722339125316996,
+          "worse": 632
+        },
+        "gru": {
+          "adverse": 405,
+          "cosine": 0.12393287938792587,
+          "increment_mse": 1.468607934714743,
+          "lost_mrad": 0.18779963443229242,
+          "output_mse": 4.209863038848614,
+          "physics_mse": 3.285740316281155,
+          "twice_alignment": 0.5444852121472848,
+          "worse": 598
+        },
+        "joint": {
+          "adverse": 441,
+          "cosine": 0.06254463791151406,
+          "increment_mse": 1.4945754440999992,
+          "lost_mrad": 0.2535601172205626,
+          "output_mse": 4.503114233682131,
+          "physics_mse": 3.285740316281155,
+          "twice_alignment": 0.27720152669902404,
+          "worse": 673
+        },
+        "nomemory": {
+          "adverse": 429,
+          "cosine": 0.11051744473510983,
+          "increment_mse": 0.4215835656583638,
+          "lost_mrad": 0.05251020873097395,
+          "output_mse": 3.4471766043635297,
+          "physics_mse": 3.285740316281155,
+          "twice_alignment": 0.26014727757598916,
+          "worse": 542
+        },
+        "point": {
+          "adverse": 409,
+          "cosine": 0.11274331181031277,
+          "increment_mse": 0.5075683356534113,
+          "lost_mrad": 0.07818098394707085,
+          "output_mse": 3.502113149803817,
+          "physics_mse": 3.285740316281155,
+          "twice_alignment": 0.29119550213074913,
+          "worse": 581
+        },
+        "residual": {
+          "adverse": 435,
+          "cosine": 0.09355638024490412,
+          "increment_mse": 0.8268242181504724,
+          "lost_mrad": 0.1323182133940159,
+          "output_mse": 3.804155835821367,
+          "physics_mse": 3.285740316281155,
+          "twice_alignment": 0.30840869861026093,
+          "worse": 602
+        },
+        "ssm": {
+          "adverse": 426,
+          "cosine": 0.07906746637004988,
+          "increment_mse": 1.7789104746387683,
+          "lost_mrad": 0.24554306726245173,
+          "output_mse": 4.682335663335256,
+          "physics_mse": 3.285740316281155,
+          "twice_alignment": 0.3823151275846665,
+          "worse": 627
+        },
+        "untied": {
+          "adverse": 420,
+          "cosine": 0.1054471755426031,
+          "increment_mse": 1.0795775939819887,
+          "lost_mrad": 0.15860293521572227,
+          "output_mse": 3.9681185899827613,
+          "physics_mse": 3.285740316281155,
+          "twice_alignment": 0.3971993202803821,
+          "worse": 619
+        }
+      }
+    },
+    "m3": {
+      "bend_won": 0,
+      "n": 1024,
+      "scores": {
+        "attention": {
+          "adverse": 631,
+          "cosine": -0.07663477064047061,
+          "increment_mse": 3.544939925658383,
+          "lost_mrad": 0.5029700282008475,
+          "output_mse": 10.395003136953013,
+          "physics_mse": 6.135275103973241,
+          "twice_alignment": -0.7147881073213889,
+          "worse": 760
+        },
+        "gru": {
+          "adverse": 615,
+          "cosine": -0.07813858713532525,
+          "increment_mse": 3.450322125677293,
+          "lost_mrad": 0.5009487594933699,
+          "output_mse": 10.304619582823369,
+          "physics_mse": 6.135275103973241,
+          "twice_alignment": -0.7190223531728358,
+          "worse": 762
+        },
+        "joint": {
+          "adverse": 609,
+          "cosine": -0.06156556205826998,
+          "increment_mse": 3.555597936494193,
+          "lost_mrad": 0.5118313384923532,
+          "output_mse": 10.265970153765627,
+          "physics_mse": 6.135275103973241,
+          "twice_alignment": -0.5750971132981931,
+          "worse": 750
+        },
+        "nomemory": {
+          "adverse": 629,
+          "cosine": -0.08525032670116114,
+          "increment_mse": 2.4168139668790225,
+          "lost_mrad": 0.4021840049089954,
+          "output_mse": 9.20863434449705,
+          "physics_mse": 6.135275103973241,
+          "twice_alignment": -0.6565452736447867,
+          "worse": 749
+        },
+        "point": {
+          "adverse": 629,
+          "cosine": -0.09732057446561496,
+          "increment_mse": 1.3382558739801507,
+          "lost_mrad": 0.30564606824074586,
+          "output_mse": 8.031257451009042,
+          "physics_mse": 6.135275103973241,
+          "twice_alignment": -0.5577264730556498,
+          "worse": 754
+        },
+        "residual": {
+          "adverse": 591,
+          "cosine": -0.09965055818608906,
+          "increment_mse": 1.6798793202871858,
+          "lost_mrad": 0.33452341670593777,
+          "output_mse": 8.454986184356308,
+          "physics_mse": 6.135275103973241,
+          "twice_alignment": -0.6398317600958806,
+          "worse": 698
+        },
+        "ssm": {
+          "adverse": 608,
+          "cosine": -0.09354732888502942,
+          "increment_mse": 3.657574929471875,
+          "lost_mrad": 0.545543159286706,
+          "output_mse": 10.679138348434297,
+          "physics_mse": 6.135275103973241,
+          "twice_alignment": -0.8862883149891818,
+          "worse": 751
+        },
+        "untied": {
+          "adverse": 605,
+          "cosine": -0.0700818558460865,
+          "increment_mse": 2.0640335471020386,
+          "lost_mrad": 0.380306107149834,
+          "output_mse": 8.698090896484619,
+          "physics_mse": 6.135275103973241,
+          "twice_alignment": -0.4987822454093396,
+          "worse": 733
+        }
+      }
+    },
+    "m4": {
+      "bend_won": 528,
+      "n": 1024,
+      "scores": {
+        "attention": {
+          "adverse": 59,
+          "cosine": 0.5689942184707139,
+          "increment_mse": 11.700841623283086,
+          "lost_mrad": -0.8562342684988358,
+          "output_mse": 16.145215315589475,
+          "physics_mse": 23.18976955231863,
+          "twice_alignment": 18.745395860012245,
+          "worse": 191
+        },
+        "gru": {
+          "adverse": 37,
+          "cosine": 0.7659505386796959,
+          "increment_mse": 10.77876805527171,
+          "lost_mrad": -1.4190955855070828,
+          "output_mse": 9.749130837773727,
+          "physics_mse": 23.18976955231863,
+          "twice_alignment": 24.219406769816608,
+          "worse": 139
+        },
+        "joint": {
+          "adverse": 78,
+          "cosine": 0.5533323128086157,
+          "increment_mse": 10.428653665117574,
+          "lost_mrad": -0.75747792871552,
+          "output_mse": 16.40852242393788,
+          "physics_mse": 23.18976955231863,
+          "twice_alignment": 17.20990079349832,
+          "worse": 230
+        },
+        "nomemory": {
+          "adverse": 231,
+          "cosine": 0.2466416319422223,
+          "increment_mse": 6.280817483470616,
+          "lost_mrad": -0.05676162330261243,
+          "output_mse": 23.517356728515434,
+          "physics_mse": 23.18976955231863,
+          "twice_alignment": 5.953230307273811,
+          "worse": 365
+        },
+        "point": {
+          "adverse": 101,
+          "cosine": 0.4353201581384049,
+          "increment_mse": 4.748173447804213,
+          "lost_mrad": -0.4380550708057764,
+          "output_mse": 18.80206528395047,
+          "physics_mse": 23.18976955231863,
+          "twice_alignment": 9.135877716172374,
+          "worse": 227
+        },
+        "residual": {
+          "adverse": 71,
+          "cosine": 0.5061316085252942,
+          "increment_mse": 7.796759844069661,
+          "lost_mrad": -0.6596347588181168,
+          "output_mse": 17.375256194867177,
+          "physics_mse": 23.18976955231863,
+          "twice_alignment": 13.611273201521115,
+          "worse": 183
+        },
+        "ssm": {
+          "adverse": 70,
+          "cosine": 0.5630490344818516,
+          "increment_mse": 11.853218102655903,
+          "lost_mrad": -0.7980047364257257,
+          "output_mse": 16.37306288434121,
+          "physics_mse": 23.18976955231863,
+          "twice_alignment": 18.669924770633322,
+          "worse": 212
+        },
+        "untied": {
+          "adverse": 81,
+          "cosine": 0.5439856911902893,
+          "increment_mse": 8.720603611709238,
+          "lost_mrad": -0.6924893596471545,
+          "output_mse": 16.438640179571543,
+          "physics_mse": 23.18976955231863,
+          "twice_alignment": 15.471732984456326,
+          "worse": 233
+        }
+      }
+    },
+    "m5": {
+      "bend_won": 974,
+      "n": 1024,
+      "scores": {
+        "attention": {
+          "adverse": 472,
+          "cosine": 0.11417070034738945,
+          "increment_mse": 9.569396173469428,
+          "lost_mrad": 0.7426311525533863,
+          "output_mse": 17.547399003545134,
+          "physics_mse": 10.238155574946079,
+          "twice_alignment": 2.260152744870372,
+          "worse": 779
+        },
+        "gru": {
+          "adverse": 436,
+          "cosine": 0.11528170997893075,
+          "increment_mse": 8.62884522464462,
+          "lost_mrad": 0.6852463061626792,
+          "output_mse": 16.69990751017124,
+          "physics_mse": 10.238155574946079,
+          "twice_alignment": 2.167093289419457,
+          "worse": 732
+        },
+        "joint": {
+          "adverse": 427,
+          "cosine": 0.16669385015301458,
+          "increment_mse": 7.718889339274808,
+          "lost_mrad": 0.5889053395075132,
+          "output_mse": 14.993320327413443,
+          "physics_mse": 10.238155574946079,
+          "twice_alignment": 2.9637245868074418,
+          "worse": 700
+        },
+        "nomemory": {
+          "adverse": 464,
+          "cosine": 0.08863409214361617,
+          "increment_mse": 7.48176182079821,
+          "lost_mrad": 0.5990011234611758,
+          "output_mse": 16.16844662539132,
+          "physics_mse": 10.238155574946079,
+          "twice_alignment": 1.5514707703529704,
+          "worse": 693
+        },
+        "point": {
+          "adverse": 460,
+          "cosine": 0.09685886070349606,
+          "increment_mse": 3.7943168159185285,
+          "lost_mrad": 0.3350060840934511,
+          "output_mse": 12.82508396141757,
+          "physics_mse": 10.238155574946079,
+          "twice_alignment": 1.2073884294470376,
+          "worse": 675
+        },
+        "residual": {
+          "adverse": 495,
+          "cosine": 0.10744495824400943,
+          "increment_mse": 5.105156220558658,
+          "lost_mrad": 0.46352202655782143,
+          "output_mse": 13.789739680320539,
+          "physics_mse": 10.238155574946079,
+          "twice_alignment": 1.5535721151841977,
+          "worse": 722
+        },
+        "ssm": {
+          "adverse": 410,
+          "cosine": 0.12161365514658859,
+          "increment_mse": 15.385837614429663,
+          "lost_mrad": 1.0740641505979003,
+          "output_mse": 22.57129568401685,
+          "physics_mse": 10.238155574946079,
+          "twice_alignment": 3.05269750535889,
+          "worse": 745
+        },
+        "untied": {
+          "adverse": 395,
+          "cosine": 0.195369052818701,
+          "increment_mse": 7.870084130728218,
+          "lost_mrad": 0.54109162152196,
+          "output_mse": 14.600831477775188,
+          "physics_mse": 10.238155574946079,
+          "twice_alignment": 3.50740822789911,
+          "worse": 699
+        }
+      }
+    },
+    "m6": {
+      "bend_won": 5,
+      "n": 1024,
+      "scores": {
+        "attention": {
+          "adverse": 242,
+          "cosine": 0.7298628193960113,
+          "increment_mse": 157.01327314147457,
+          "lost_mrad": -6.094203964716478,
+          "output_mse": 179.3230643520145,
+          "physics_mse": 377.8660943426521,
+          "twice_alignment": 355.55630313211213,
+          "worse": 262
+        },
+        "gru": {
+          "adverse": 69,
+          "cosine": 0.9047390089096154,
+          "increment_mse": 255.31859194064714,
+          "lost_mrad": -10.743527772127464,
+          "output_mse": 71.14951458369093,
+          "physics_mse": 377.8660943426521,
+          "twice_alignment": 562.0351716996083,
+          "worse": 74
+        },
+        "joint": {
+          "adverse": 204,
+          "cosine": 0.776562026738265,
+          "increment_mse": 145.13583697635647,
+          "lost_mrad": -6.764137775453073,
+          "output_mse": 159.28590389453674,
+          "physics_mse": 377.8660943426521,
+          "twice_alignment": 363.7160274244718,
+          "worse": 211
+        },
+        "nomemory": {
+          "adverse": 438,
+          "cosine": 0.6019786007940722,
+          "increment_mse": 64.28282410135176,
+          "lost_mrad": -3.145221887067737,
+          "output_mse": 254.50802797328774,
+          "physics_mse": 377.8660943426521,
+          "twice_alignment": 187.6408904707161,
+          "worse": 454
+        },
+        "point": {
+          "adverse": 395,
+          "cosine": 0.5457412934696911,
+          "increment_mse": 40.70307146314428,
+          "lost_mrad": -2.046076395420471,
+          "output_mse": 283.20635462025933,
+          "physics_mse": 377.8660943426521,
+          "twice_alignment": 135.36281118553705,
+          "worse": 422
+        },
+        "residual": {
+          "adverse": 375,
+          "cosine": 0.6016773875488028,
+          "increment_mse": 96.33635590425003,
+          "lost_mrad": -3.573681985533093,
+          "output_mse": 244.60991951445897,
+          "physics_mse": 377.8660943426521,
+          "twice_alignment": 229.59253073244315,
+          "worse": 391
+        },
+        "ssm": {
+          "adverse": 223,
+          "cosine": 0.7834178117775134,
+          "increment_mse": 154.779012843017,
+          "lost_mrad": -6.837263560386719,
+          "output_mse": 153.72431577265937,
+          "physics_mse": 377.8660943426521,
+          "twice_alignment": 378.9207914130098,
+          "worse": 235
+        },
+        "untied": {
+          "adverse": 226,
+          "cosine": 0.7424072281504166,
+          "increment_mse": 144.66328950356356,
+          "lost_mrad": -6.267882610434414,
+          "output_mse": 175.3768673820023,
+          "physics_mse": 377.8660943426521,
+          "twice_alignment": 347.1525164642133,
+          "worse": 233
+        }
+      }
+    },
+    "m7": {
+      "bend_won": 1021,
+      "n": 1024,
+      "scores": {
+        "attention": {
+          "adverse": 325,
+          "cosine": 0.1568034562897698,
+          "increment_mse": 67.74137238597062,
+          "lost_mrad": 3.5180276919868927,
+          "output_mse": 76.67839548976411,
+          "physics_mse": 20.672816192733407,
+          "twice_alignment": 11.735793088939909,
+          "worse": 893
+        },
+        "gru": {
+          "adverse": 316,
+          "cosine": 0.20199607268231295,
+          "increment_mse": 29.59637823464379,
+          "lost_mrad": 1.3418864792779732,
+          "output_mse": 40.27628324365907,
+          "physics_mse": 20.672816192733407,
+          "twice_alignment": 9.992911183718121,
+          "worse": 678
+        },
+        "joint": {
+          "adverse": 337,
+          "cosine": 0.12526319659299895,
+          "increment_mse": 77.20648571599386,
+          "lost_mrad": 3.8877278922605805,
+          "output_mse": 87.87054364944736,
+          "physics_mse": 20.672816192733407,
+          "twice_alignment": 10.008758259279901,
+          "worse": 802
+        },
+        "nomemory": {
+          "adverse": 334,
+          "cosine": 0.1944376674995102,
+          "increment_mse": 99.29769042744738,
+          "lost_mrad": 5.124277954583514,
+          "output_mse": 102.35156593408344,
+          "physics_mse": 20.672816192733407,
+          "twice_alignment": 17.618940686097364,
+          "worse": 970
+        },
+        "point": {
+          "adverse": 278,
+          "cosine": 0.14003087737731063,
+          "increment_mse": 42.842386128493054,
+          "lost_mrad": 2.4224315360158184,
+          "output_mse": 55.18049310267363,
+          "physics_mse": 20.672816192733407,
+          "twice_alignment": 8.334709218552833,
+          "worse": 882
+        },
+        "residual": {
+          "adverse": 244,
+          "cosine": 0.25850571327428834,
+          "increment_mse": 79.79398839984924,
+          "lost_mrad": 3.305402922773827,
+          "output_mse": 79.46846041393228,
+          "physics_mse": 20.672816192733407,
+          "twice_alignment": 20.998344178650374,
+          "worse": 803
+        },
+        "ssm": {
+          "adverse": 314,
+          "cosine": 0.1479663794652388,
+          "increment_mse": 122.27528229976666,
+          "lost_mrad": 5.248047289548859,
+          "output_mse": 128.06949392040744,
+          "physics_mse": 20.672816192733407,
+          "twice_alignment": 14.878604572092627,
+          "worse": 829
+        },
+        "untied": {
+          "adverse": 379,
+          "cosine": 0.15359124409533947,
+          "increment_mse": 70.68557792053564,
+          "lost_mrad": 3.6745235209024214,
+          "output_mse": 79.61586401465826,
+          "physics_mse": 20.672816192733407,
+          "twice_alignment": 11.742530098610795,
+          "worse": 897
+        }
+      }
+    },
+    "m8": {
+      "bend_won": 0,
+      "n": 1024,
+      "scores": {
+        "attention": {
+          "adverse": 514,
+          "cosine": 0.028201436265751702,
+          "increment_mse": 0.43170825804483715,
+          "lost_mrad": 0.1081252936695632,
+          "output_mse": 2.383094822324924,
+          "physics_mse": 2.003846606710175,
+          "twice_alignment": 0.05246004243008791,
+          "worse": 618
+        },
+        "gru": {
+          "adverse": 508,
+          "cosine": 0.010190743135159558,
+          "increment_mse": 0.4920700529626941,
+          "lost_mrad": 0.1279922596263837,
+          "output_mse": 2.4756780089741963,
+          "physics_mse": 2.003846606710175,
+          "twice_alignment": 0.02023865069867284,
+          "worse": 646
+        },
+        "joint": {
+          "adverse": 521,
+          "cosine": 0.008291340781256307,
+          "increment_mse": 0.34473501446234783,
+          "lost_mrad": 0.1072811128237454,
+          "output_mse": 2.334799067382897,
+          "physics_mse": 2.003846606710175,
+          "twice_alignment": 0.013782553789625871,
+          "worse": 622
+        },
+        "nomemory": {
+          "adverse": 519,
+          "cosine": 0.010649716569729843,
+          "increment_mse": 0.18475773941886983,
+          "lost_mrad": 0.061187365422419884,
+          "output_mse": 2.1756444475760097,
+          "physics_mse": 2.003846606710175,
+          "twice_alignment": 0.01295989855303474,
+          "worse": 580
+        },
+        "point": {
+          "adverse": 523,
+          "cosine": 0.000993042298828598,
+          "increment_mse": 0.26166539873017963,
+          "lost_mrad": 0.09036564240635298,
+          "output_mse": 2.2640738589394553,
+          "physics_mse": 2.003846606710175,
+          "twice_alignment": 0.0014381465008990956,
+          "worse": 616
+        },
+        "residual": {
+          "adverse": 517,
+          "cosine": 0.013240335371868495,
+          "increment_mse": 0.24875664512595283,
+          "lost_mrad": 0.0825611551940168,
+          "output_mse": 2.233907257679233,
+          "physics_mse": 2.003846606710175,
+          "twice_alignment": 0.01869599415689456,
+          "worse": 601
+        },
+        "ssm": {
+          "adverse": 520,
+          "cosine": 0.008098208916773719,
+          "increment_mse": 0.4568296054034579,
+          "lost_mrad": 0.14259404613469379,
+          "output_mse": 2.445179900911963,
+          "physics_mse": 2.003846606710175,
+          "twice_alignment": 0.01549631120166995,
+          "worse": 647
+        },
+        "untied": {
+          "adverse": 523,
+          "cosine": 0.0054015477274155415,
+          "increment_mse": 0.2773402240096336,
+          "lost_mrad": 0.09459837612628758,
+          "output_mse": 2.273133289585678,
+          "physics_mse": 2.003846606710175,
+          "twice_alignment": 0.008053541134130367,
+          "worse": 610
+        }
+      }
+    }
+  },
+  "source": "ba201efd7d539a8e79e0625226d7158772c60280e4e2d746df6a5605d5e63682"
+}

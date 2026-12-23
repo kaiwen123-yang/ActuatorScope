@@ -1,6 +1,6 @@
 # 在发指令以前，预报电机会怎样带动负载
 
-**AS-R36P1NO · 2026-12-23 · D57 离线 P1。** [持续运行、预压反例和复算](experiments/r36/p1n_review.md) · [联合更新](experiments/r36/p1l_method.md) · [判据](experiments/r36/p1jo_plan.md) · [旧比例更正](experiments/r36/p1j_review.md)。主组 33 份与首批 15 份扫描签收，队列继续放大。先运行 python -Bu tools/r36/p1jo.py status 并核对 tmux 的 as-p1ktrain、as-p1oscore、as-p1oaudit。连续换载和长静置仍会失败。不得仅凭速度认定准确。无后台截止，实物、外检和 P2 未开启。
+**AS-R36P1OR · 2026-12-23 · P1J–O 离线合成开发已结束。** [完整结果和图](experiments/r36/p1o_review.md) · [分组表](experiments/r36/p1o_tables.md) · [新架构](experiments/r36/p1l_method.md) · [连续与配对反例](experiments/r36/p1n_review.md) · [旧比例更正](experiments/r36/p1j_review.md)。60 份权重、184,320 次更新、540 组预测复核完毕。主比较 4/18，未稳定胜过增强物理及 GRU。扩容有益，下一项先验证稀少工况下何时应保留物理解。未开 P2、正式外检或实物。
 
 **AS-R36P1I · 2026-12-22 · 多机理 P1 已完成本批离线复核。** [研究结果和图](experiments/r36/p1i_summary.md) · [统一证据图算法](experiments/r36/p1h_method.md) · [时钟边界](experiments/r36/p1h_review.md)。已完成 45 份训练和 12 个主评估根，冻结复核未稳定超过同输入普通网络。只读 50 Hz 合成报文，不推断已获真实台架增量。实物、外检和 P2 继续关闭。
 
@@ -11,6 +11,10 @@
 [50 Hz 能辨识什么](experiments/r36/abc3_sampling.md) · [带载换向推导](experiments/r36/abc3_memory.md) · [联合算法](experiments/r36/abc3_joint.md) · [开发前清单](experiments/r36/abc3_ready.md)
 
 **本轮明确两项边界。** 现有 AK60-6 的约 20 ms 报文间隔足以研究一部分跨拍效应。电流环的真实时间常数、帧间峰值和独立负载轴矩仍待验证。第一批合成研究检验的是，改变过去的加载路线和静置时间，能否预测同一新命令下的响应差。
+
+## 共同传动与可持续记忆
+
+[最新 P1J–O](experiments/r36/p1o_review.md)把神经网络放入每 20 ms 的增量方程。机电模型给出名义轨迹，形变记忆和共享传动作用推进两侧，所有动作沿用同一切点。容量改善了预测，当前更新仍会损害正确物理解。下一项检验何时应该更新及何时应保持原预测。A、B、C 和单轴至六轴的总目标不变。
 
 ## 从单一松弛到多机理
 

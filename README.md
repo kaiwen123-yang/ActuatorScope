@@ -1,6 +1,6 @@
 # ActuatorScope
 
-**AS-R36P1NO · 2026-12-23 · D57 离线 P1。** [持续运行、预压反例和复算](experiments/r36/p1n_review.md) · [联合更新](experiments/r36/p1l_method.md) · [判据](experiments/r36/p1jo_plan.md) · [旧比例更正](experiments/r36/p1j_review.md)。主组 33 份与首批 15 份扫描签收，队列继续放大。先运行 python -Bu tools/r36/p1jo.py status 并核对 tmux 的 as-p1ktrain、as-p1oscore、as-p1oaudit。连续换载和长静置仍会失败。不得仅凭速度认定准确。无后台截止，实物、外检和 P2 未开启。
+**AS-R36P1OR · 2026-12-23 · P1J–O 离线合成开发已结束。** [完整结果和图](experiments/r36/p1o_review.md) · [分组表](experiments/r36/p1o_tables.md) · [新架构](experiments/r36/p1l_method.md) · [连续与配对反例](experiments/r36/p1n_review.md) · [旧比例更正](experiments/r36/p1j_review.md)。60 份权重、184,320 次更新、540 组预测复核完毕。主比较 4/18，未稳定胜过增强物理及 GRU。扩容有益，下一项先验证稀少工况下何时应保留物理解。未开 P2、正式外检或实物。
 
 **AS-R36P1I · 2026-12-22 · 多机理 P1 已完成本批离线复核。** [研究结果和图](experiments/r36/p1i_summary.md) · [统一证据图算法](experiments/r36/p1h_method.md) · [时钟边界](experiments/r36/p1h_review.md)。已完成 45 份训练和 12 个主评估根，冻结复核未稳定超过同输入普通网络。只读 50 Hz 合成报文，不推断已获真实台架增量。实物、外检和 P2 继续关闭。
 
@@ -16,7 +16,13 @@
 
 给定过去 48 帧已发位置指令与量化的驱动角、转速和电流，先从同一段历史重估未知负载、弹性、回差、摩擦和时延，再预报四个新参考未来 200 ms 的负载角、电流和传动轴矩。不同控制动作从同一个切点出发。
 
-[本轮完整判决](experiments/r36/p1i_summary.md) · [原研究登记](experiments/r36/p1g_plan.md) · [推理代码](tools/r36/p1h_forward.py) · [自动队列](tools/r36/p1ghi.sh)
+[本轮 J–O 结论与反例](experiments/r36/p1o_review.md) · [四案换向曲线](experiments/r36/p1o_branches.svg) · [当前复算入口](tools/r36/p1jo.py)
+
+![参数与数据扫描](experiments/r36/p1o_scale.svg)
+
+## 早期 P1G–I
+
+[旧版判决](experiments/r36/p1i_summary.md) · [原研究登记](experiments/r36/p1g_plan.md) · [推理代码](tools/r36/p1h_forward.py) · [自动队列](tools/r36/p1ghi.sh)
 
 ![50 Hz 多机理预测对照](experiments/r36/p1h_summary.svg)
 
