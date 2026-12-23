@@ -57,7 +57,7 @@ def make_after(a):
         results.append((x,o,suffix,m[:,-1]))
     return tuple(np.stack(w,1)for w in zip(*results))
 def join(prefix,y):
-    return np.concatenate([np.broadcast_to(prefix[:,None],(len(y),4,4,6)),y],2)
+    return np.concatenate([np.broadcast_to(prefix[:,None],(len(y),y.shape[1],prefix.shape[1],6)),y],2)
 def open_physics(a):
     return a['prior'][:,0,:,:,1:7]*SCALE
 def convert(v):return t.from_numpy(np.ascontiguousarray(v)).cuda()

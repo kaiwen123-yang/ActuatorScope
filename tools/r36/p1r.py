@@ -7,14 +7,20 @@ D=co.RUN/'p1r'
 HERE=Path(__file__).resolve().parent
 def status():
     print(time.strftime('%F %T'),'Beijing')
-    for k in ('generated','base','bend','world','packed','trained','scored','probed','audit','reported'):
+    for k in ('generated','base','bend','world','packed','trained','scored','probed','audit','reported','value','secondary'):
         print(k,'signed'if (D/'state'/(k+'.json')).is_file()else 'pending',end='   ')
     print()
     models=[json.loads(f.read_text())for f in (D/'models').glob('*.json')]
     print('Weight records',len(models),'/17, signed updates',sum(x['steps']for x in models),'/34816')
     for p in sorted((D/'logs').glob('*_16_48*.log')):
         if not (D/'models'/(p.stem+'.json')).exists():print(p.stem,(p.read_text().splitlines()or ['starting'])[-1][:110])
-    print('Nonzero launcher history',[(p.stem,p.read_text().strip())for p in (D/'state').glob('*.rc')if p.read_text().strip()!='0'])
+    history=[p.stem for p in (D/'state').glob('*.rc')if p.read_text().strip()!='0']
+    fixed={'p1rtrain':'p1rrecover','p1rpack':'p1rpack2','p1rscore':'p1rscore2',
+        'p1rlive':'p1rlive2','p1raudit':'p1raudit2','p1rreport':'p1rreport2'}
+    recovered={k:v for k,v in fixed.items()if k in history and (D/'state'/(v+'.rc')).is_file()
+               and (D/'state'/(v+'.rc')).read_text().strip()=='0'}
+    print('Historical returns with passed replacement',recovered)
+    print('Unresolved launchers',[k for k in history if k not in recovered])
     print('Nonzero workers',[p.stem for p in (D/'state').glob('*.json')if json.loads(p.read_text()).get('rc',0)])
 def run(name,*args,cpu=1):
     tag='job_'+'_'.join([name,*args]);log=D/'logs'/(tag+'.log')
@@ -27,11 +33,11 @@ def run(name,*args,cpu=1):
 def main(mode):
     co.verify()
     if mode=='status':return status()
-    assert mode in ('all','verify','report')
+    assert mode in ('all','verify','report','full','value_verify')
     for name in ('state','logs'):(D/name).mkdir(exist_ok=True,parents=True)
     with (D/'state'/'master.lock').open('a')as f:
         fcntl.flock(f,fcntl.LOCK_EX|fcntl.LOCK_NB)
-        if mode!='all':return run(mode)
+        if mode not in ('all','full'):return run(mode)
         for path in (D/'state').glob('*.lock'):
             if path.stem!='master':
                 with path.open('a')as check:fcntl.flock(check,fcntl.LOCK_EX|fcntl.LOCK_NB)
@@ -45,5 +51,8 @@ def main(mode):
             if not (D/'reports'/f'pilot_{k}_{l}.json').exists():run('train','smoke',k,l)
         with ThreadPoolExecutor(4)as pool:list(pool.map(pilot,smoke))
         run('evidence');run('queue');run('score');run('online');run('probe')
-        run('verify');run('report');status()
+        run('first');run('verify');run('report')
+        if mode=='full':
+            run('opportunity',cpu=16);run('value');run('value_verify')
+        status()
 if __name__=='__main__':main(sys.argv[1]if len(sys.argv)>1 else 'status')

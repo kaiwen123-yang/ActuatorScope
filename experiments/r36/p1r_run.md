@@ -23,3 +23,7 @@ open 最小化预测的十拍负载角相对零位 RMS，guard 还要求预测�
 本次实际按阶段 tmux 执行。p1r_data.py、p1r_fit.py 的 base 和 bend、p1r_world.py、p1r_filter.py 后进行 smoke 及 p1r_queue.py。p1r_score.py 随权重签收运行，p1r_evidence.py 仅在 A 已定义后回顾等效惯量。p1r_online.py、p1r_probe.py、p1r_verify.py、p1r_report.py 分别使用其依赖的已签收对象。脚本均在 tools/r36/ 下，以 python -Bu 运行。
 
 首次主队列的统一登记错误引用了未定义的路径常量，导致第一份评分的汇总回执失败，权重生成本身及其逐项记录不依赖此常量。修复后的评分重算首个 GRU 预报，摘要完全一致。旧调度进程内存中仍保留原定义，因而另接 as-p1rrecover，待其退出后使用 p1r_queue.py finalize 逐项核验 17 份退出码、训练输入、先导和权重，不调用训练。实际接续核对 as-p1rscore2、as-p1rlive2、as-p1rprobe、as-p1raudit2、as-p1rreport2。失败日志必须保留，不用旧非零回执直接判定重训。
+
+## P1R4 补充入口
+
+独立运行 full 在 all 结束后追加静置中换载，先执行 p1r_opportunity.py，再执行 p1r_value.py 和 p1r_value_verify.py。实际分阶段 tmux 名为 as-p1ropp、as-p1rvalue、as-p1rsecondary。其 16 拍加 10 拍的任务与四拍加十拍的原 A 机会不同，不能拼接。p1r_first.py 读取前六份主预测形成同一批 38 项，主表结束后逐项核对。
