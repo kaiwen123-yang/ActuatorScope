@@ -1,6 +1,6 @@
 # 在发指令以前，预报电机会怎样带动负载
 
-**AS-R36P1U2 · 2026-12-23 · P1S、T 在训，U 先导完成，按权重接续。** [时钟和峰值反例](experiments/r36/p1u_diagnosis.md) · [相容集合、响应和行动风险](experiments/r36/p1u_train.md) · [新根](experiments/r36/p1u_plan.md) · [P1T](experiments/r36/p1t_train.md) · [P1S](experiments/r36/p1s_run.md)。先核对 as-p1strain、as-p1ttrain、as-p1utrain 与三组 state。三批结果分别判定。设备、外检和 P2 均关闭。
+**AS-R36P1U3 · 2026-12-23 · P1 分阶段验收。** [S 接续](experiments/r36/p1s_run.md) · [T 训练](experiments/r36/p1t_train.md) · [U 风险、预报与复算](experiments/r36/p1u_eval.md) · [可见与帧间反例](experiments/r36/p1u_diagnosis.md)。S 主模型和 GRU 各三种子已训练，压力根预报和消融继续。T 在训。U 依赖 T 末步，不混用验证和独立核验。D57 已有 tmux 自动接续。实物、P2 和正式外检均未授权。
 
 **AS-R36P1I · 2026-12-22 · 多机理 P1 已完成本批离线复核。** [研究结果和图](experiments/r36/p1i_summary.md) · [统一证据图算法](experiments/r36/p1h_method.md) · [时钟边界](experiments/r36/p1h_review.md)。已完成 45 份训练和 12 个主评估根，冻结复核未稳定超过同输入普通网络。只读 50 Hz 合成报文，不推断已获真实台架增量。实物、外检和 P2 继续关闭。
 
