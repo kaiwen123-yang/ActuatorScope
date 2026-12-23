@@ -1,0 +1,1544 @@
+{
+  "abc_1_24_4911": {
+    "audit": {
+      "action_count": [
+        5915,
+        3,
+        1,
+        0,
+        1157,
+        755,
+        361,
+        0
+      ],
+      "admissible": 0.91162109375,
+      "affected_failures": 0,
+      "bad": 0.0,
+      "bad_parents": 0,
+      "burden": [
+        -0.018395402457827004,
+        -0.04633433127958033,
+        -0.007219549030196504,
+        -0.024350947909658912
+      ],
+      "change": 0.2779541015625,
+      "changed_parents": 1446,
+      "excess95": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failure_rate": 0.0,
+      "feasible": 0.71826171875,
+      "gain": 0.6909876365665453,
+      "goal": true,
+      "good": 0.2779541015625,
+      "good_among_changes": 1.0,
+      "harm": 0.0,
+      "lower": 0.648663746181601,
+      "max_excess": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "n": 4096,
+      "oracle": 1.5116231054195324,
+      "original_check_diagnostic": true,
+      "parent_rate": 0.0,
+      "risk_if_changed": 0.0,
+      "upper": 0.003305377001517156,
+      "worst_gain": -0.0
+    },
+    "far": {
+      "action_count": [
+        3067,
+        3,
+        3,
+        0,
+        43,
+        286,
+        694,
+        0
+      ],
+      "admissible": 0.9375,
+      "affected_failures": 0,
+      "bad": 0.0,
+      "bad_parents": 0,
+      "burden": [
+        -0.0025301390269305557,
+        -0.030415432901790156,
+        -0.002265202761918772,
+        -0.016566887064333322
+      ],
+      "change": 0.251220703125,
+      "changed_parents": 698,
+      "excess95": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failure_rate": 0.0,
+      "feasible": 0.81396484375,
+      "gain": 0.5672580983643911,
+      "goal": true,
+      "good": 0.251220703125,
+      "good_among_changes": 1.0,
+      "harm": 0.0,
+      "lower": 0.5174299409596641,
+      "max_excess": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "n": 2048,
+      "oracle": 1.6757589618334428,
+      "original_check_diagnostic": true,
+      "parent_rate": 0.0,
+      "risk_if_changed": 0.0,
+      "upper": 0.006835402324235499,
+      "worst_gain": -0.0
+    },
+    "joint": {
+      "action_count": [
+        3261,
+        2,
+        0,
+        1,
+        325,
+        354,
+        153,
+        0
+      ],
+      "admissible": 0.885986328125,
+      "affected_failures": 1,
+      "bad": 0.000244140625,
+      "bad_parents": 1,
+      "burden": [
+        -0.007884128324803896,
+        -0.03454387898515628,
+        -0.0036346693414088804,
+        -0.018293736267548214
+      ],
+      "change": 0.203857421875,
+      "changed_parents": 743,
+      "excess95": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failure_rate": 0.000244140625,
+      "feasible": 0.601806640625,
+      "gain": 0.5585369739180315,
+      "goal": false,
+      "good": 0.20361328125,
+      "good_among_changes": 0.9988023952095808,
+      "harm": 0.0,
+      "lower": 0.5098302620683854,
+      "max_excess": [
+        0.0,
+        0.0,
+        0.030319571495056152,
+        0.0
+      ],
+      "n": 2048,
+      "oracle": 1.3200136133654339,
+      "original_check_diagnostic": true,
+      "parent_rate": 0.00048828125,
+      "risk_if_changed": 0.0011976047904191617,
+      "upper": 0.009180120358404055,
+      "worst_gain": -0.0
+    },
+    "rest92": {
+      "action_count": [
+        3094,
+        0,
+        0,
+        0,
+        392,
+        468,
+        142,
+        0
+      ],
+      "admissible": 0.95654296875,
+      "affected_failures": 0,
+      "bad": 0.0,
+      "bad_parents": 0,
+      "burden": [
+        -0.02271408072556369,
+        -0.03923607985539754,
+        -0.008132463648507837,
+        -0.0204116134428716
+      ],
+      "change": 0.24462890625,
+      "changed_parents": 524,
+      "excess95": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failure_rate": 0.0,
+      "feasible": 0.69580078125,
+      "gain": 0.5378226118137869,
+      "goal": true,
+      "good": 0.24462890625,
+      "good_among_changes": 1.0,
+      "harm": 0.0,
+      "lower": 0.4842910482540926,
+      "max_excess": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "n": 2048,
+      "oracle": 1.2892939421159193,
+      "original_check_diagnostic": true,
+      "parent_rate": 0.0,
+      "risk_if_changed": 0.0,
+      "upper": 0.009094824224801437,
+      "worst_gain": -0.0
+    },
+    "sticky": {
+      "action_count": [
+        2645,
+        0,
+        0,
+        0,
+        896,
+        555,
+        0,
+        0
+      ],
+      "admissible": 0.955322265625,
+      "affected_failures": 0,
+      "bad": 0.0,
+      "bad_parents": 0,
+      "burden": [
+        -0.05056928721751319,
+        -0.06199398957313068,
+        -0.013865034095942974,
+        -0.031157278294600906
+      ],
+      "change": 0.354248046875,
+      "changed_parents": 748,
+      "excess95": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failure_rate": 0.0,
+      "feasible": 0.767822265625,
+      "gain": 0.7409341637436793,
+      "goal": true,
+      "good": 0.354248046875,
+      "good_among_changes": 1.0,
+      "harm": 0.0,
+      "lower": 0.6823365198728525,
+      "max_excess": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "n": 2048,
+      "oracle": 1.4772665313771052,
+      "original_check_diagnostic": true,
+      "parent_rate": 0.0,
+      "risk_if_changed": 0.0,
+      "upper": 0.006379951163008575,
+      "worst_gain": -0.0
+    }
+  },
+  "abc_1_24_4912": {
+    "audit": {
+      "action_count": [
+        5711,
+        3,
+        0,
+        1,
+        1233,
+        913,
+        331,
+        0
+      ],
+      "admissible": 0.91162109375,
+      "affected_failures": 0,
+      "bad": 0.0,
+      "bad_parents": 0,
+      "burden": [
+        -0.01988298533979105,
+        -0.049422267141366896,
+        -0.008042652465519495,
+        -0.02609575229517587
+      ],
+      "change": 0.3028564453125,
+      "changed_parents": 1567,
+      "excess95": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failure_rate": 0.0,
+      "feasible": 0.71826171875,
+      "gain": 0.7331671583730976,
+      "goal": true,
+      "good": 0.3028564453125,
+      "good_among_changes": 1.0,
+      "harm": 0.0,
+      "lower": 0.6904908520118703,
+      "max_excess": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "n": 4096,
+      "oracle": 1.5116231054195324,
+      "original_check_diagnostic": true,
+      "parent_rate": 0.0,
+      "risk_if_changed": 0.0,
+      "upper": 0.003050533390426174,
+      "worst_gain": -0.0
+    },
+    "far": {
+      "action_count": [
+        2982,
+        0,
+        0,
+        0,
+        57,
+        345,
+        712,
+        0
+      ],
+      "admissible": 0.9375,
+      "affected_failures": 0,
+      "bad": 0.0,
+      "bad_parents": 0,
+      "burden": [
+        -0.0028192464815219864,
+        -0.03380615946864226,
+        -0.002466068421199452,
+        -0.018387036922547242
+      ],
+      "change": 0.27197265625,
+      "changed_parents": 742,
+      "excess95": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failure_rate": 0.0,
+      "feasible": 0.81396484375,
+      "gain": 0.6057622095332869,
+      "goal": true,
+      "good": 0.27197265625,
+      "good_among_changes": 1.0,
+      "harm": 0.0,
+      "lower": 0.5557581498486178,
+      "max_excess": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "n": 2048,
+      "oracle": 1.6757589618334428,
+      "original_check_diagnostic": true,
+      "parent_rate": 0.0,
+      "risk_if_changed": 0.0,
+      "upper": 0.00643137481223375,
+      "worst_gain": -0.0
+    },
+    "joint": {
+      "action_count": [
+        3196,
+        2,
+        0,
+        1,
+        353,
+        413,
+        131,
+        0
+      ],
+      "admissible": 0.885986328125,
+      "affected_failures": 1,
+      "bad": 0.000244140625,
+      "bad_parents": 1,
+      "burden": [
+        -0.009258317968487972,
+        -0.036991098596460104,
+        -0.004396028143673902,
+        -0.019525503165865245
+      ],
+      "change": 0.2197265625,
+      "changed_parents": 788,
+      "excess95": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failure_rate": 0.000244140625,
+      "feasible": 0.601806640625,
+      "gain": 0.5783840399408648,
+      "goal": false,
+      "good": 0.219482421875,
+      "good_among_changes": 0.9988888888888889,
+      "harm": 0.0,
+      "lower": 0.5296597277173378,
+      "max_excess": [
+        0.0,
+        0.0,
+        0.030319571495056152,
+        0.0
+      ],
+      "n": 2048,
+      "oracle": 1.3200136133654339,
+      "original_check_diagnostic": true,
+      "parent_rate": 0.00048828125,
+      "risk_if_changed": 0.0011111111111111111,
+      "upper": 0.008657818973635078,
+      "worst_gain": -0.0
+    },
+    "rest92": {
+      "action_count": [
+        2960,
+        0,
+        0,
+        0,
+        436,
+        525,
+        175,
+        0
+      ],
+      "admissible": 0.95654296875,
+      "affected_failures": 0,
+      "bad": 0.0,
+      "bad_parents": 0,
+      "burden": [
+        -0.024627383216284215,
+        -0.04242372787585851,
+        -0.008747883563046344,
+        -0.02211540135869287
+      ],
+      "change": 0.27734375,
+      "changed_parents": 600,
+      "excess95": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failure_rate": 0.0,
+      "feasible": 0.69580078125,
+      "gain": 0.5941614888205539,
+      "goal": true,
+      "good": 0.27734375,
+      "good_among_changes": 1.0,
+      "harm": 0.0,
+      "lower": 0.5386496531182938,
+      "max_excess": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "n": 2048,
+      "oracle": 1.2892939421159193,
+      "original_check_diagnostic": true,
+      "parent_rate": 0.0,
+      "risk_if_changed": 0.0,
+      "upper": 0.007947403963436652,
+      "worst_gain": -0.0
+    },
+    "sticky": {
+      "action_count": [
+        2461,
+        0,
+        0,
+        0,
+        1034,
+        601,
+        0,
+        0
+      ],
+      "admissible": 0.955322265625,
+      "affected_failures": 0,
+      "bad": 0.0,
+      "bad_parents": 0,
+      "burden": [
+        -0.05737287116062362,
+        -0.06793537804430683,
+        -0.016151602274476318,
+        -0.03407413605035473
+      ],
+      "change": 0.399169921875,
+      "changed_parents": 837,
+      "excess95": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failure_rate": 0.0,
+      "feasible": 0.767822265625,
+      "gain": 0.7927976418431143,
+      "goal": true,
+      "good": 0.399169921875,
+      "good_among_changes": 1.0,
+      "harm": 0.0,
+      "lower": 0.7341364153530262,
+      "max_excess": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "n": 2048,
+      "oracle": 1.4772665313771052,
+      "original_check_diagnostic": true,
+      "parent_rate": 0.0,
+      "risk_if_changed": 0.0,
+      "upper": 0.005703495827967534,
+      "worst_gain": -0.0
+    }
+  },
+  "abc_1_24_4913": {
+    "audit": {
+      "action_count": [
+        5378,
+        3,
+        0,
+        1,
+        1288,
+        1108,
+        414,
+        0
+      ],
+      "admissible": 0.91162109375,
+      "affected_failures": 0,
+      "bad": 0.0,
+      "bad_parents": 0,
+      "burden": [
+        -0.01827872065405245,
+        -0.05251492417074534,
+        -0.008005891484572203,
+        -0.027901452924145424
+      ],
+      "change": 0.343505859375,
+      "changed_parents": 1757,
+      "excess95": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failure_rate": 0.0,
+      "feasible": 0.71826171875,
+      "gain": 0.8185097992833286,
+      "goal": true,
+      "good": 0.343505859375,
+      "good_among_changes": 1.0,
+      "harm": 0.0,
+      "lower": 0.7746308266027356,
+      "max_excess": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "n": 4096,
+      "oracle": 1.5116231054195324,
+      "original_check_diagnostic": true,
+      "parent_rate": 0.0,
+      "risk_if_changed": 0.0,
+      "upper": 0.0027211013998152634,
+      "worst_gain": -0.0
+    },
+    "far": {
+      "action_count": [
+        2851,
+        1,
+        1,
+        0,
+        79,
+        406,
+        758,
+        0
+      ],
+      "admissible": 0.9375,
+      "affected_failures": 0,
+      "bad": 0.0,
+      "bad_parents": 0,
+      "burden": [
+        -0.0034381288496661,
+        -0.03748155531140124,
+        -0.002853032416169299,
+        -0.020365576135240017
+      ],
+      "change": 0.303955078125,
+      "changed_parents": 817,
+      "excess95": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failure_rate": 0.0,
+      "feasible": 0.81396484375,
+      "gain": 0.6448381357387278,
+      "goal": true,
+      "good": 0.303955078125,
+      "good_among_changes": 1.0,
+      "harm": 0.0,
+      "lower": 0.5947319595712177,
+      "max_excess": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "n": 2048,
+      "oracle": 1.6757589618334428,
+      "original_check_diagnostic": true,
+      "parent_rate": 0.0,
+      "risk_if_changed": 0.0,
+      "upper": 0.0058427076209207245,
+      "worst_gain": -0.0
+    },
+    "joint": {
+      "action_count": [
+        3082,
+        1,
+        0,
+        0,
+        378,
+        470,
+        165,
+        0
+      ],
+      "admissible": 0.885986328125,
+      "affected_failures": 1,
+      "bad": 0.000244140625,
+      "bad_parents": 1,
+      "burden": [
+        -0.008515688958141254,
+        -0.03944738369754602,
+        -0.004153970901825232,
+        -0.020815529291520703
+      ],
+      "change": 0.24755859375,
+      "changed_parents": 877,
+      "excess95": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failure_rate": 0.000244140625,
+      "feasible": 0.601806640625,
+      "gain": 0.6330944521021871,
+      "goal": false,
+      "good": 0.247314453125,
+      "good_among_changes": 0.9990138067061144,
+      "harm": 0.0,
+      "lower": 0.5840471474184926,
+      "max_excess": [
+        0.0,
+        0.0,
+        0.030319571495056152,
+        0.0
+      ],
+      "n": 2048,
+      "oracle": 1.3200136133654339,
+      "original_check_diagnostic": true,
+      "parent_rate": 0.00048828125,
+      "risk_if_changed": 0.0009861932938856016,
+      "upper": 0.007782131282776285,
+      "worst_gain": -0.0
+    },
+    "rest92": {
+      "action_count": [
+        2822,
+        0,
+        0,
+        0,
+        408,
+        661,
+        205,
+        0
+      ],
+      "admissible": 0.95654296875,
+      "affected_failures": 0,
+      "bad": 0.0,
+      "bad_parents": 0,
+      "burden": [
+        -0.02175464271567762,
+        -0.04445380940330184,
+        -0.00852384577592602,
+        -0.023483118182586787
+      ],
+      "change": 0.31103515625,
+      "changed_parents": 669,
+      "excess95": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failure_rate": 0.0,
+      "feasible": 0.69580078125,
+      "gain": 0.6674009221730304,
+      "goal": true,
+      "good": 0.31103515625,
+      "good_among_changes": 1.0,
+      "harm": 0.0,
+      "lower": 0.6095364898831527,
+      "max_excess": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "n": 2048,
+      "oracle": 1.2892939421159193,
+      "original_check_diagnostic": true,
+      "parent_rate": 0.0,
+      "risk_if_changed": 0.0,
+      "upper": 0.007130646381682587,
+      "worst_gain": -0.0
+    },
+    "sticky": {
+      "action_count": [
+        2334,
+        0,
+        0,
+        0,
+        1024,
+        738,
+        0,
+        0
+      ],
+      "admissible": 0.955322265625,
+      "affected_failures": 0,
+      "bad": 0.0,
+      "bad_parents": 0,
+      "burden": [
+        -0.05220643481879961,
+        -0.06907040987945322,
+        -0.015204992192593636,
+        -0.03471492936972175
+      ],
+      "change": 0.43017578125,
+      "changed_parents": 907,
+      "excess95": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failure_rate": 0.0,
+      "feasible": 0.767822265625,
+      "gain": 0.8733269359994718,
+      "goal": true,
+      "good": 0.43017578125,
+      "good_among_changes": 1.0,
+      "harm": 0.0,
+      "lower": 0.812143167737806,
+      "max_excess": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "n": 2048,
+      "oracle": 1.4772665313771052,
+      "original_check_diagnostic": true,
+      "parent_rate": 0.0,
+      "risk_if_changed": 0.0,
+      "upper": 0.005264475017916761,
+      "worst_gain": -0.0
+    }
+  },
+  "gru_1_24_4911": {
+    "audit": {
+      "action_count": [
+        5275,
+        2,
+        1,
+        2,
+        1376,
+        1114,
+        422,
+        0
+      ],
+      "admissible": 0.91162109375,
+      "affected_failures": 0,
+      "bad": 0.0,
+      "bad_parents": 0,
+      "burden": [
+        -0.02057913014141377,
+        -0.05413702807886961,
+        -0.00886229268508032,
+        -0.028650406678336165
+      ],
+      "change": 0.3560791015625,
+      "changed_parents": 1831,
+      "excess95": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failure_rate": 0.0,
+      "feasible": 0.71826171875,
+      "gain": 0.8351077444354789,
+      "goal": true,
+      "good": 0.3560791015625,
+      "good_among_changes": 1.0,
+      "harm": 0.0,
+      "lower": 0.7914303071494105,
+      "max_excess": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "n": 4096,
+      "oracle": 1.5116231054195324,
+      "original_check_diagnostic": true,
+      "parent_rate": 0.0,
+      "risk_if_changed": 0.0,
+      "upper": 0.0026112715992497775,
+      "worst_gain": -0.0
+    },
+    "far": {
+      "action_count": [
+        2816,
+        2,
+        0,
+        0,
+        92,
+        420,
+        766,
+        0
+      ],
+      "admissible": 0.9375,
+      "affected_failures": 0,
+      "bad": 0.0,
+      "bad_parents": 0,
+      "burden": [
+        -0.00426832793164067,
+        -0.037490342259052165,
+        -0.0032059789809864014,
+        -0.02009533340865951
+      ],
+      "change": 0.3125,
+      "changed_parents": 840,
+      "excess95": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failure_rate": 0.0,
+      "feasible": 0.81396484375,
+      "gain": 0.6648524525427557,
+      "goal": true,
+      "good": 0.3125,
+      "good_among_changes": 1.0,
+      "harm": 0.0,
+      "lower": 0.614121345801787,
+      "max_excess": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "n": 2048,
+      "oracle": 1.6757589618334428,
+      "original_check_diagnostic": true,
+      "parent_rate": 0.0,
+      "risk_if_changed": 0.0,
+      "upper": 0.0056831841923457175,
+      "worst_gain": -0.0
+    },
+    "joint": {
+      "action_count": [
+        3090,
+        0,
+        0,
+        0,
+        383,
+        458,
+        165,
+        0
+      ],
+      "admissible": 0.885986328125,
+      "affected_failures": 3,
+      "bad": 0.000244140625,
+      "bad_parents": 1,
+      "burden": [
+        -0.009573551022185711,
+        -0.03936564513573243,
+        -0.004450438034837134,
+        -0.02078421009109267
+      ],
+      "change": 0.24560546875,
+      "changed_parents": 866,
+      "excess95": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failure_rate": 0.000732421875,
+      "feasible": 0.601806640625,
+      "gain": 0.6202999272232483,
+      "goal": false,
+      "good": 0.244873046875,
+      "good_among_changes": 0.9970178926441352,
+      "harm": 0.00048828125,
+      "lower": 0.5730479027707669,
+      "max_excess": [
+        0.0,
+        0.0,
+        0.030319571495056152,
+        0.0
+      ],
+      "n": 2048,
+      "oracle": 1.3200136133654339,
+      "original_check_diagnostic": true,
+      "parent_rate": 0.00146484375,
+      "risk_if_changed": 0.0009940357852882703,
+      "upper": 0.007880646993561601,
+      "worst_gain": -0.36400582063447473
+    },
+    "rest92": {
+      "action_count": [
+        2846,
+        0,
+        0,
+        0,
+        434,
+        641,
+        175,
+        0
+      ],
+      "admissible": 0.95654296875,
+      "affected_failures": 0,
+      "bad": 0.0,
+      "bad_parents": 0,
+      "burden": [
+        -0.024361052579479292,
+        -0.045016961238680445,
+        -0.009031627698277589,
+        -0.02360414451703039
+      ],
+      "change": 0.30517578125,
+      "changed_parents": 652,
+      "excess95": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failure_rate": 0.0,
+      "feasible": 0.69580078125,
+      "gain": 0.6464732176045307,
+      "goal": true,
+      "good": 0.30517578125,
+      "good_among_changes": 1.0,
+      "harm": 0.0,
+      "lower": 0.5895470353781725,
+      "max_excess": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "n": 2048,
+      "oracle": 1.2892939421159193,
+      "original_check_diagnostic": true,
+      "parent_rate": 0.0,
+      "risk_if_changed": 0.0,
+      "upper": 0.007315886408490052,
+      "worst_gain": -0.0
+    },
+    "sticky": {
+      "action_count": [
+        2236,
+        0,
+        0,
+        0,
+        1098,
+        762,
+        0,
+        0
+      ],
+      "admissible": 0.955322265625,
+      "affected_failures": 0,
+      "bad": 0.0,
+      "bad_parents": 0,
+      "burden": [
+        -0.05928668660635594,
+        -0.07292364890846353,
+        -0.018353306895733112,
+        -0.03659908783169281
+      ],
+      "change": 0.4541015625,
+      "changed_parents": 958,
+      "excess95": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failure_rate": 0.0,
+      "feasible": 0.767822265625,
+      "gain": 0.8847005053577051,
+      "goal": true,
+      "good": 0.4541015625,
+      "good_among_changes": 1.0,
+      "harm": 0.0,
+      "lower": 0.8254595163877275,
+      "max_excess": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "n": 2048,
+      "oracle": 1.4772665313771052,
+      "original_check_diagnostic": true,
+      "parent_rate": 0.0,
+      "risk_if_changed": 0.0,
+      "upper": 0.004984915639781048,
+      "worst_gain": -0.0
+    }
+  },
+  "gru_1_24_4912": {
+    "audit": {
+      "action_count": [
+        5559,
+        3,
+        0,
+        3,
+        1289,
+        983,
+        355,
+        0
+      ],
+      "admissible": 0.91162109375,
+      "affected_failures": 0,
+      "bad": 0.0,
+      "bad_parents": 0,
+      "burden": [
+        -0.02036570886593836,
+        -0.05144186689553769,
+        -0.008608271761659125,
+        -0.027313826465654077
+      ],
+      "change": 0.3214111328125,
+      "changed_parents": 1662,
+      "excess95": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failure_rate": 0.0,
+      "feasible": 0.71826171875,
+      "gain": 0.7621776386368738,
+      "goal": true,
+      "good": 0.3214111328125,
+      "good_among_changes": 1.0,
+      "harm": 0.0,
+      "lower": 0.7195185575236195,
+      "max_excess": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "n": 4096,
+      "oracle": 1.5116231054195324,
+      "original_check_diagnostic": true,
+      "parent_rate": 0.0,
+      "risk_if_changed": 0.0,
+      "upper": 0.002876415781433165,
+      "worst_gain": -0.0
+    },
+    "far": {
+      "action_count": [
+        2967,
+        2,
+        0,
+        0,
+        57,
+        378,
+        692,
+        0
+      ],
+      "admissible": 0.9375,
+      "affected_failures": 0,
+      "bad": 0.0,
+      "bad_parents": 0,
+      "burden": [
+        -0.002552551406552084,
+        -0.03428018047992477,
+        -0.002638142461364623,
+        -0.01868442410867893
+      ],
+      "change": 0.275634765625,
+      "changed_parents": 748,
+      "excess95": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failure_rate": 0.0,
+      "feasible": 0.81396484375,
+      "gain": 0.5923304279856049,
+      "goal": true,
+      "good": 0.275634765625,
+      "good_among_changes": 1.0,
+      "harm": 0.0,
+      "lower": 0.543354246980568,
+      "max_excess": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "n": 2048,
+      "oracle": 1.6757589618334428,
+      "original_check_diagnostic": true,
+      "parent_rate": 0.0,
+      "risk_if_changed": 0.0,
+      "upper": 0.006379951163008575,
+      "worst_gain": -0.0
+    },
+    "joint": {
+      "action_count": [
+        3195,
+        2,
+        0,
+        0,
+        341,
+        425,
+        133,
+        0
+      ],
+      "admissible": 0.885986328125,
+      "affected_failures": 1,
+      "bad": 0.000244140625,
+      "bad_parents": 1,
+      "burden": [
+        -0.008698264424310764,
+        -0.036810335044669594,
+        -0.0040218859976448584,
+        -0.01951299954729954
+      ],
+      "change": 0.219970703125,
+      "changed_parents": 789,
+      "excess95": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failure_rate": 0.000244140625,
+      "feasible": 0.601806640625,
+      "gain": 0.5770622888091459,
+      "goal": false,
+      "good": 0.2197265625,
+      "good_among_changes": 0.9988901220865705,
+      "harm": 0.0,
+      "lower": 0.528850606133724,
+      "max_excess": [
+        0.0,
+        0.0,
+        0.030319571495056152,
+        0.0
+      ],
+      "n": 2048,
+      "oracle": 1.3200136133654339,
+      "original_check_diagnostic": true,
+      "parent_rate": 0.00048828125,
+      "risk_if_changed": 0.0011098779134295228,
+      "upper": 0.008646886455761104,
+      "worst_gain": -0.0
+    },
+    "rest92": {
+      "action_count": [
+        2872,
+        0,
+        0,
+        0,
+        480,
+        577,
+        167,
+        0
+      ],
+      "admissible": 0.95654296875,
+      "affected_failures": 0,
+      "bad": 0.0,
+      "bad_parents": 0,
+      "burden": [
+        -0.027712722359865438,
+        -0.046281607922981284,
+        -0.010477767933480209,
+        -0.02424306943627149
+      ],
+      "change": 0.298828125,
+      "changed_parents": 643,
+      "excess95": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failure_rate": 0.0,
+      "feasible": 0.69580078125,
+      "gain": 0.6096205897567987,
+      "goal": true,
+      "good": 0.298828125,
+      "good_among_changes": 1.0,
+      "harm": 0.0,
+      "lower": 0.5555340870104828,
+      "max_excess": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "n": 2048,
+      "oracle": 1.2892939421159193,
+      "original_check_diagnostic": true,
+      "parent_rate": 0.0,
+      "risk_if_changed": 0.0,
+      "upper": 0.007417905331170999,
+      "worst_gain": -0.0
+    },
+    "sticky": {
+      "action_count": [
+        2342,
+        0,
+        0,
+        0,
+        1126,
+        628,
+        0,
+        0
+      ],
+      "admissible": 0.955322265625,
+      "affected_failures": 0,
+      "bad": 0.0,
+      "bad_parents": 0,
+      "burden": [
+        -0.06141428233240731,
+        -0.07225238990882084,
+        -0.017860743228084175,
+        -0.036057571303810695
+      ],
+      "change": 0.42822265625,
+      "changed_parents": 899,
+      "excess95": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failure_rate": 0.0,
+      "feasible": 0.767822265625,
+      "gain": 0.8287378774456657,
+      "goal": true,
+      "good": 0.42822265625,
+      "good_among_changes": 1.0,
+      "harm": 0.0,
+      "lower": 0.7707035738879319,
+      "max_excess": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "n": 2048,
+      "oracle": 1.4772665313771052,
+      "original_check_diagnostic": true,
+      "parent_rate": 0.0,
+      "risk_if_changed": 0.0,
+      "upper": 0.00531119777632963,
+      "worst_gain": -0.0
+    }
+  },
+  "gru_1_24_4913": {
+    "audit": {
+      "action_count": [
+        5544,
+        2,
+        1,
+        1,
+        1369,
+        926,
+        349,
+        0
+      ],
+      "admissible": 0.91162109375,
+      "affected_failures": 0,
+      "bad": 0.0,
+      "bad_parents": 0,
+      "burden": [
+        -0.021794113781652413,
+        -0.051697880280781525,
+        -0.008895816858057515,
+        -0.027291183654465517
+      ],
+      "change": 0.3232421875,
+      "changed_parents": 1671,
+      "excess95": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failure_rate": 0.0,
+      "feasible": 0.71826171875,
+      "gain": 0.7533812401621561,
+      "goal": true,
+      "good": 0.3232421875,
+      "good_among_changes": 1.0,
+      "harm": 0.0,
+      "lower": 0.7110765594373996,
+      "max_excess": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "n": 4096,
+      "oracle": 1.5116231054195324,
+      "original_check_diagnostic": true,
+      "parent_rate": 0.0,
+      "risk_if_changed": 0.0,
+      "upper": 0.002860945598991224,
+      "worst_gain": -0.0
+    },
+    "far": {
+      "action_count": [
+        3086,
+        0,
+        0,
+        0,
+        45,
+        341,
+        624,
+        0
+      ],
+      "admissible": 0.9375,
+      "affected_failures": 0,
+      "bad": 0.0,
+      "bad_parents": 0,
+      "burden": [
+        -0.002060871403955389,
+        -0.030358654216602395,
+        -0.002379124351136852,
+        -0.01649676668227099
+      ],
+      "change": 0.24658203125,
+      "changed_parents": 677,
+      "excess95": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failure_rate": 0.0,
+      "feasible": 0.81396484375,
+      "gain": 0.523721595843344,
+      "goal": true,
+      "good": 0.24658203125,
+      "good_among_changes": 1.0,
+      "harm": 0.0,
+      "lower": 0.47755135622571904,
+      "max_excess": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "n": 2048,
+      "oracle": 1.6757589618334428,
+      "original_check_diagnostic": true,
+      "parent_rate": 0.0,
+      "risk_if_changed": 0.0,
+      "upper": 0.007046682268168047,
+      "worst_gain": -0.0
+    },
+    "joint": {
+      "action_count": [
+        3174,
+        1,
+        0,
+        0,
+        365,
+        411,
+        145,
+        0
+      ],
+      "admissible": 0.885986328125,
+      "affected_failures": 3,
+      "bad": 0.000244140625,
+      "bad_parents": 1,
+      "burden": [
+        -0.008964064963947749,
+        -0.03706039205173396,
+        -0.004085517695784802,
+        -0.019556333125871652
+      ],
+      "change": 0.22509765625,
+      "changed_parents": 812,
+      "excess95": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failure_rate": 0.000732421875,
+      "feasible": 0.601806640625,
+      "gain": 0.5711689921961391,
+      "goal": false,
+      "good": 0.224365234375,
+      "good_among_changes": 0.9967462039045553,
+      "harm": 0.00048828125,
+      "lower": 0.5257319681034419,
+      "max_excess": [
+        0.0,
+        0.0,
+        0.030319571495056152,
+        0.0
+      ],
+      "n": 2048,
+      "oracle": 1.3200136133654339,
+      "original_check_diagnostic": true,
+      "parent_rate": 0.00146484375,
+      "risk_if_changed": 0.0010845986984815619,
+      "upper": 0.008402843717238737,
+      "worst_gain": -0.36400582063447473
+    },
+    "rest92": {
+      "action_count": [
+        2918,
+        0,
+        0,
+        0,
+        500,
+        529,
+        149,
+        0
+      ],
+      "admissible": 0.95654296875,
+      "affected_failures": 0,
+      "bad": 0.0,
+      "bad_parents": 0,
+      "burden": [
+        -0.02785992857752717,
+        -0.04490764673280893,
+        -0.00979046369320713,
+        -0.023434855552738918
+      ],
+      "change": 0.28759765625,
+      "changed_parents": 618,
+      "excess95": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failure_rate": 0.0,
+      "feasible": 0.69580078125,
+      "gain": 0.5872534012191497,
+      "goal": true,
+      "good": 0.28759765625,
+      "good_among_changes": 1.0,
+      "harm": 0.0,
+      "lower": 0.5335813227276244,
+      "max_excess": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "n": 2048,
+      "oracle": 1.2892939421159193,
+      "original_check_diagnostic": true,
+      "parent_rate": 0.0,
+      "risk_if_changed": 0.0,
+      "upper": 0.007716821655378441,
+      "worst_gain": -0.0
+    },
+    "sticky": {
+      "action_count": [
+        2295,
+        0,
+        0,
+        0,
+        1174,
+        627,
+        0,
+        0
+      ],
+      "admissible": 0.955322265625,
+      "affected_failures": 0,
+      "bad": 0.0,
+      "bad_parents": 0,
+      "burden": [
+        -0.06297026338143041,
+        -0.07334556879258664,
+        -0.017796862337490893,
+        -0.03655326543622081
+      ],
+      "change": 0.439697265625,
+      "changed_parents": 926,
+      "excess95": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "failure_rate": 0.0,
+      "feasible": 0.767822265625,
+      "gain": 0.8323972276367382,
+      "goal": true,
+      "good": 0.439697265625,
+      "good_among_changes": 1.0,
+      "harm": 0.0,
+      "lower": 0.7744966461204292,
+      "max_excess": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "n": 2048,
+      "oracle": 1.4772665313771052,
+      "original_check_diagnostic": true,
+      "parent_rate": 0.0,
+      "risk_if_changed": 0.0,
+      "upper": 0.0051567356281510685,
+      "worst_gain": -0.0
+    }
+  }
+}
