@@ -1,0 +1,41 @@
+{
+  "reference": "f8f77a8d62d16812c02fce6fbaeb140b86c9c7f2927ab5d6cb5b84b3eca24202",
+  "results": {
+    "benign": {
+      "best_nonzero_or_wait_gain": 0.012462442980661445,
+      "best_nonzero_perfect": 14.998369613110281,
+      "cannot_improve": 502,
+      "chosen_can_improve": 3,
+      "chosen_firings": 9,
+      "chosen_information_value": 0.02240342451209813,
+      "chosen_perfect_gain": 0.013737375581986849,
+      "chosen_physical_penalty": 0.00866604893011128,
+      "constrained_best_or_wait_gain": 0.0,
+      "feasible_for_both": 7,
+      "known_law_blind_wait": 12.400328297828441,
+      "parents": 512,
+      "waiting_full_information": 12.379097198767742,
+      "worth_perfect": 10,
+      "worth_perfect_effort": 0
+    },
+    "hard": {
+      "best_nonzero_or_wait_gain": 0.340478827166807,
+      "best_nonzero_perfect": 12.360213146949983,
+      "cannot_improve": 394,
+      "chosen_can_improve": 40,
+      "chosen_firings": 176,
+      "chosen_information_value": 0.013240340266126277,
+      "chosen_perfect_gain": -0.1578309765363361,
+      "chosen_physical_penalty": 0.17107131680246238,
+      "constrained_best_or_wait_gain": 0.017471658036981783,
+      "feasible_for_both": 37,
+      "known_law_blind_wait": 11.341655434798891,
+      "parents": 512,
+      "waiting_full_information": 11.332843395162534,
+      "worth_perfect": 118,
+      "worth_perfect_effort": 9
+    }
+  },
+  "scope": "post hoc conditional oracle, synthetic only",
+  "source": "7fa4474423e61e1acaebba85b598b5de5ddad26f1d76b631bbe0eacc20175fab"
+}

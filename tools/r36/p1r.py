@@ -7,7 +7,7 @@ D=co.RUN/'p1r'
 HERE=Path(__file__).resolve().parent
 def status():
     print(time.strftime('%F %T'),'Beijing')
-    for k in ('generated','base','bend','world','packed','trained','scored','probed','audit','reported','value','secondary'):
+    for k in ('generated','base','bend','world','packed','trained','scored','probed','audit','reported','value','secondary','weak','decision','cross'):
         print(k,'signed'if (D/'state'/(k+'.json')).is_file()else 'pending',end='   ')
     print()
     models=[json.loads(f.read_text())for f in (D/'models').glob('*.json')]
@@ -40,7 +40,7 @@ def support():
 def main(mode):
     co.verify()
     if mode=='status':return status()
-    assert mode in ('all','verify','report','full','value_verify','support','support_verify','plot')
+    assert mode in ('all','verify','report','full','value_verify','support','support_verify','plot','decision')
     for name in ('state','logs'):(D/name).mkdir(exist_ok=True,parents=True)
     with (D/'state'/'master.lock').open('a')as f:
         fcntl.flock(f,fcntl.LOCK_EX|fcntl.LOCK_NB)
@@ -63,5 +63,6 @@ def main(mode):
         if mode=='full':
             run('opportunity',cpu=16);run('value');run('value_verify');run('plot')
             run('fast');run('simd');support()
+            run('oracle');run('weakdata',cpu=12);run('weak');run('decision');run('cross')
         status()
 if __name__=='__main__':main(sys.argv[1]if len(sys.argv)>1 else 'status')
