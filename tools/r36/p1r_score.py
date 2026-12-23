@@ -129,7 +129,7 @@ def wait_check():
     if all(sp.run(['tmux','has-session','-t',k],capture_output=True).returncode for k in ('as-p1rtrain','as-p1rrecover')) and not (D/'state'/'trained.json').exists():
         raise RuntimeError('No signed training queue')
 def main(follow):
-    co.verify();tr.setup(4811)
+    co.verify();tr.setup(4811);t.backends.cuda.matmul.allow_tf32=False;t.backends.cudnn.allow_tf32=False
     with (D/'state'/'score.lock').open('a')as lock:
         fcntl.flock(lock,fcntl.LOCK_EX|fcntl.LOCK_NB)
         tasks=q.jobs()

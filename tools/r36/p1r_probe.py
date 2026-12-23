@@ -140,7 +140,7 @@ def paired_summary(raw):
             checks[mode+'_'+first]=s.compare(raw[mode+'_'+last+'_full'],raw[mode+'_'+first+'_full'],4)
     return dict(policies=out,comparisons=tests,secondary=checks)
 def run():
-    tr.setup(4811)
+    tr.setup(4811);t.backends.cuda.matmul.allow_tf32=False;t.backends.cudnn.allow_tf32=False
     a=evidence_views()
     preds={};sources={}
     # Prediction stage never opens the physical future label channels.

@@ -27,3 +27,9 @@ open 最小化预测的十拍负载角相对零位 RMS，guard 还要求预测�
 ## P1R4 补充入口
 
 独立运行 full 在 all 结束后追加静置中换载，先执行 p1r_opportunity.py，再执行 p1r_value.py 和 p1r_value_verify.py。实际分阶段 tmux 名为 as-p1ropp、as-p1rvalue、as-p1rsecondary。其 16 拍加 10 拍的任务与四拍加十拍的原 A 机会不同，不能拼接。p1r_first.py 读取前六份主预测形成同一批 38 项，主表结束后逐项核对。
+
+## P1R5 数值与补充入口
+
+以本节更正先前的阶段名。首次 TF32 评分的分段对账失败后，所有正式推理禁用 TF32，重新计算原始网络，保留权重与校验标准。查看 as-p1rscore3、as-p1rlive3、as-p1rfirst2、as-p1raudit3、as-p1rreport3、as-p1rsecondary2、as-p1rplots2。支持度补充以 as-p1rgtrain、as-p1rgtestset2、as-p1rgscore2 和 as-p1rgcheck 的回执为准。人工分阶段执行时，在 support 子目录建立 tmp 供编译，统一入口自动建立。
+
+python -Bu tools/r36/p1r.py support 可对完成前置输入和原主权重的 RUN 执行独立支持度复核。完整 full 按依赖运行主组、附加机会、向量检查和支持度对照。单独复算可用 verify、value_verify、support_verify 或 plot。p1r_online.Online 构造时传入 p1r_simd.libraries() 的返回值作为 libs 参数，可在支持 AVX-512 的单机计算同一设备的八个分支。实际记录按分阶段顺序执行，未为验证完整入口重新训练。

@@ -92,7 +92,7 @@ def timing(values):
 def clock():return time.perf_counter_ns()/1e6
 @t.inference_mode()
 def check():
-    co.verify();tr.setup(4811)
+    co.verify();tr.setup(4811);t.backends.cuda.matmul.allow_tf32=False;t.backends.cudnn.allow_tf32=False
     libs={k:reference.library(k)for k in ('base','bend')}
     report={};drift=[]
     for tag,index in [('normal',1),('up',1),('rest60',1)]:

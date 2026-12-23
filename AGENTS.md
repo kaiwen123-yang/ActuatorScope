@@ -1,6 +1,6 @@
 # ActuatorScope 协作约定
 
-**AS-R36P1R4 · 2026-12-23 · ABC 共同验证进行中。** [静置中换载时的主动信息与代价](experiments/r36/p1r_value.md) · [ABC 接续](experiments/r36/p1r_run.md) · [主组登记](experiments/r36/p1r_plan.md)。先查 D57 受控目录及 tmux，按单份权重和用户授权继续，勿重复启动。两组附加探测共 1,024 个独立父，单独报告，未改主判。保持离线 P1，实物、P2 和正式外检关闭。
+**AS-R36P1R5 · 2026-12-23 · P1R 六份主权重的 38 项先行比较已完成。** [主表与反例](experiments/r36/p1r_first.md) · [严格证据补充](experiments/r36/p1r_support.md) · [ABC 接续](experiments/r36/p1r_run.md)。先查 D57 的 python -B tools/r36/p1r.py status。主队列 17 份、补充队列 6 份分开核验。主 B 对常规与换载物理有增量，长静置和 GRU 对比未过。探测、选择和消融仍在推进。实物、P2、外检未开。
 
 **AS-R36P1I · 2026-12-22 · 多机理 P1 已完成本批离线复核。** [研究结果和图](experiments/r36/p1i_summary.md) · [统一证据图算法](experiments/r36/p1h_method.md) · [时钟边界](experiments/r36/p1h_review.md)。已完成 45 份训练和 12 个主评估根，冻结复核未稳定超过同输入普通网络。只读 50 Hz 合成报文，不推断已获真实台架增量。实物、外检和 P2 继续关闭。
 

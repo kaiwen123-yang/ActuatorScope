@@ -137,7 +137,7 @@ def evaluate(tag):
     co.save(f,**saved)
     return dict(n=512,source=co.sha(exp.file(tag)),records=co.sha(f),stats=stats)
 def main():
-    co.verify();tr.setup(4811)
+    co.verify();tr.setup(4811);t.backends.cuda.matmul.allow_tf32=False;t.backends.cudnn.allow_tf32=False
     result={k:evaluate(k)for k in exp.ROOTS}
     tests=[v for x in result.values()for key,v in x['stats']['joint']['gains'].items()if key.startswith('guard_')]
     assert len(tests)==8
