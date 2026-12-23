@@ -1,6 +1,6 @@
 # ActuatorScope 协作约定
 
-**AS-R36P1T5 · 2026-12-23 · P1 两批并行。** [P1S 接续](experiments/r36/p1s_run.md) · [P1T 判据](experiments/r36/p1t_train.md) · [物理与不可辨组](experiments/r36/p1t_validation.md) · [六种真实未来的等时探测](experiments/r36/p1t_acquisition.md)。A 只试算假想报文，B 与 C 共同评估动作，实收信息沿选定历史更新。先核对已有 tmux 与回执。主组在训，不作胜出判断。不涉及设备、外检或 P2。
+**AS-R36P1U1 · 2026-12-23 · P1 离线，已发现采样和帧间风险不一致。** [两条反例、时钟与复算](experiments/r36/p1u_diagnosis.md) · [追加方案](experiments/r36/p1u_plan.md) · [P1S 接续](experiments/r36/p1s_run.md) · [P1T 训练](experiments/r36/p1t_train.md) · [六种未来](experiments/r36/p1t_acquisition.md)。原组继续，原判据不变。先查 as-p1strain、as-p1ttrain、as-p1uroots2、as-p1upack2 及状态回执。设备、正式外检和 P2 关闭。
 
 **AS-R36P1I · 2026-12-22 · 多机理 P1 已完成本批离线复核。** [研究结果和图](experiments/r36/p1i_summary.md) · [统一证据图算法](experiments/r36/p1h_method.md) · [时钟边界](experiments/r36/p1h_review.md)。已完成 45 份训练和 12 个主评估根，冻结复核未稳定超过同输入普通网络。只读 50 Hz 合成报文，不推断已获真实台架增量。实物、外检和 P2 继续关闭。
 
