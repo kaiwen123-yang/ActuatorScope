@@ -1,6 +1,6 @@
 # ActuatorScope 协作约定
 
-**AS-R36P1P6 · 2026-12-23 · D57 本轮离线 P1 已全部签收。** [结论与图](experiments/r36/p1p_review.md) · [主组 28 份](experiments/r36/p1p_tables.md) · [独立补充 6 份](experiments/r36/p1p_supplement.md) · [复算和失败更正](experiments/r36/p1p_run.md)。联合偏移已优于增强物理，仍落后于同历史 GRU。主判 13/21，补充 15/30，各自分开。长静置和连续换载未解决。下一项先检验训练与运行的状态更新是否一致。无待续旧训练，未开启实物、P2 或外检。
+**AS-R36P1R1 · 2026-12-23 · P1R 离线 ABC 联合研究已启动。** [本轮任务、根和判据](experiments/r36/p1r_plan.md) · [上轮反例](experiments/r36/p1p_review.md)。历史和未来使用同一转移，A 更新可辨证据，C 监督和比较同切点动作。先核对 D57 的 RUN/p1r/state 与 as-p1r 开头的 tmux。上轮 34 份权重已签收。实物单独报告，P2、正式外检和真实闭环未开。
 
 **AS-R36P1I · 2026-12-22 · 多机理 P1 已完成本批离线复核。** [研究结果和图](experiments/r36/p1i_summary.md) · [统一证据图算法](experiments/r36/p1h_method.md) · [时钟边界](experiments/r36/p1h_review.md)。已完成 45 份训练和 12 个主评估根，冻结复核未稳定超过同输入普通网络。只读 50 Hz 合成报文，不推断已获真实台架增量。实物、外检和 P2 继续关闭。
 
