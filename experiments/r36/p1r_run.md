@@ -37,3 +37,11 @@ python -Bu tools/r36/p1r.py support 可对完成前置输入和原主权重的 R
 ## P1R6 信息与代价
 
 [原幅度上限、弱探测](p1r_decision.md)和[交叉控制](p1r_cross.md)均为离线预报后读取的配对分支。主组有四拍信息期，追加两批为 16 拍。复算在 value 之后依次运行 p1r_oracle.py、p1r_weakdata.py、p1r_weak.py、p1r_decision.py、p1r_cross.py。full 包含该顺序，交叉实验复用决策档案而不训练。主 A 的七种探测条件另见[全量记录](p1r_probe.json)。不把模拟查表写成真实控制。
+
+## P1R7 已签收，从这里核对
+
+先在已导出的受控环境下执行 python -B tools/r36/p1r.py status。主队列的训练和评分、主动对照与汇总均完成。旧调度器在汇总时再次遇到旧路径常量，as-p1rrecover 使用 finalize 从 17 份已完成权重重建总回执。直接复算无需再运行旧调度器。主组从预报重算 verify、value_verify、report 和 decision 已分别复核。p1r_consistency.py、p1r_margin.py 在结果之后执行，不改变原预报。后者只用验证根估计统一裕量，不能当作独立的风险校准。full 顺序已覆盖全部本批阶段。
+
+附加六份权重的 8 组预报首次生成后，汇总中方法变量与文件名函数重名，首次修复在版本兼容检查中匹配到检查代码本身，后续发现字典解析式仍引用同名局部变量。修正评分器和旧回执检查后，核实训练函数字节与原版一致、所有训练输入及权重摘要均吻合。只重做评分，原 8 组预报字节未改变。有效回执为 as-p1rgscore5 和 as-p1rgcheck4。旧版权重源签名来自 91ade23，评分器保留针对该签名和原训练段摘要的显式读取。用 python -Bu tools/r36/p1r.py support_verify 复核，详细内容见[额外 36 项](p1r_support_table.md)。历史失败日志保留。
+
+单独执行阶段时使用 tools/r36 下同名 Python 文件。P1R3、P1R4 的临时脚本名只用于追溯。新的空 RUN 用 python -Bu tools/r36/p1r.py full 在 tmux 中运行，若只核对当前结果无需重训。现有 all、full 整程未为测试入口重跑一次。使用系统 g++、nvcc、SciPy、Matplotlib、NumPy、PyTorch CUDA。图表由 p1r_plot.py 从已核验的结果生成。无实物、正式外检、P2 和实际控制任务。

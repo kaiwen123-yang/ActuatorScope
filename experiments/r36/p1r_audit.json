@@ -1,0 +1,36 @@
+{
+  "files": {
+    "main": "2f3f53431d63eba72a6a27585b6cc6a281baa5f7a73503d1a5ad551cee26acb0",
+    "online": "9348e1009a3a047f0e305f90aa761a2bdf50c4eb48cdeddfde1be76479a721d8",
+    "probe": "99d7f8ecc542020fb1f8c58aec428b085b199394d826c29d18811a6de6cf2edb",
+    "runs": "4bf825df3c7126d36b8ce67d246852cea834932fb2830fcaf1d30fe1b0d1d1fe"
+  },
+  "hardware": false,
+  "main_models": 17,
+  "passed": 22,
+  "probe": {
+    "gru": {
+      "rows": 6144,
+      "triggered": 121
+    },
+    "joint": {
+      "rows": 6144,
+      "triggered": 122
+    },
+    "nopair": {
+      "rows": 6144,
+      "triggered": 120
+    },
+    "physical": {
+      "rows": 2048,
+      "triggered": 35
+    }
+  },
+  "protected": true,
+  "root_conditions": 184,
+  "source": "13be93bb4d9b8aa3e7430bb0f9c00a60ffc045bc56f344d132307b5bac8475a4",
+  "synthetic": true,
+  "tests": 38,
+  "trained_parent_epochs": 8912896,
+  "updates": 34816
+}

@@ -14,7 +14,16 @@ def path(k,j):return E/'models'/(name(k,j)+'.pt')
 def source():return [co.sha(__file__),co.sha(REG),co.sha(E/'state'/'train.json'),*a.sign(),*tr.signature()]
 def receipt(k,j):
     f=path(k,j);out=read(f.with_suffix('.json'))
-    assert out['sha']==co.sha(f)and out['source']==source()and len(out['curve'])==16
+    # Backward compatibility with the six completed P1R5 weights. Their scorer had
+    # a local loop variable shadowing name(). Training, inputs and objectives are unchanged.
+    expected=source()
+    if out['source'][0]=='38ae0539f6cf98648c584c2149649cc63288fb9b1cf0c7710ba6f678bc7b24a0':
+        from hashlib import sha256
+        from pathlib import Path
+        trainer=Path(__file__).read_bytes().rsplit(b'def train(k,j):',1)[1].split(b'def interval(',1)[0]
+        assert sha256(trainer).hexdigest()=='fa96071fa2f81c102ff4873366688a6c034a0f0a604c01a35ed7cc17675e7c68'
+        expected[0]=out['source'][0]
+    assert out['sha']==co.sha(f)and out['source']==expected and len(out['curve'])==16
     assert (out['mode'],out['seed'])==(k,j)
     return out
 def load(k,j):
@@ -109,13 +118,13 @@ def score():
         with np.load(E/'raw'/(tag+'.npz'))as ar:y=ar['truth'].astype(float)
         np.testing.assert_allclose(goal*d.SCALE,y,atol=2e-6)
         records={}
-        for name,z in pred.items():
+        for method,z in pred.items():
             rec=[C.metrics(y,yp)for yp in z]
-            records[name]={k:np.mean([g[k]for g in rec],0)for k in rec[0]}
+            records[method]={k:np.mean([g[k]for g in rec],0)for k in rec[0]}
             for yy,r in zip(z,rec):
                 for key,v in contrasts(value(yy)-value(y)).items():np.testing.assert_allclose(v,r[key],atol=1.e-7)
         out=E/'pred'/(tag+'.npz');co.save(out,**pred)
-        summary[tag]=dict(seed=a.SEEDS[tag],sha=co.sha(out),n=512,methods={name:{k:v.mean(0).tolist()for k,v in z.items()}for name,z in records.items()})
+        summary[tag]=dict(seed=a.SEEDS[tag],sha=co.sha(out),n=512,methods={method_id:{k:v.mean(0).tolist()for k,v in z.items()}for method_id,z in records.items()})
         for case,field,idx in s.cases(tag):
             arr={k:v[field][:,idx]for k,v in records.items()}
             if field=='interaction':arr['zero']=records['prior']['zero'][:,idx]
@@ -129,7 +138,7 @@ def score():
     assert count==36
     result=E/'reports'/'result.json'
     co.write(result,dict(source=source(),scope='P1R new diagnostic roots only',tests=count,positive=ok,metrics=summary,table=table,
-                     training={name(k,j):receipt(k,j)for k in MODES for j in tr.SEEDS}))
+                     training={path(k,j).stem:receipt(k,j)for k in MODES for j in tr.SEEDS}))
     co.write(E/'state'/'scored.json',dict(sha=co.sha(result),positive=ok))
 if __name__=='__main__':
     co.verify()

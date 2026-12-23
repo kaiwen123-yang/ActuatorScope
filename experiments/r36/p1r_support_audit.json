@@ -1,0 +1,24 @@
+{
+  "models": 6,
+  "parents": 4096,
+  "passed": 19,
+  "result": "59471ef24d1425531705a795c34ebd58c603790703a26d140db902adf096c820",
+  "source": "15b6791c207976a084e555335dd91a145389f1603ad42b1788354cb113a21448",
+  "summary": "4f95f0849d2c9b862e92b7795c64553cbc74f32526e93e5ca3ac1cbb173eb1f3",
+  "tested": 36,
+  "updates": 12288,
+  "weights": {
+    "original_protected_gru_4811": "559971c36d359fec83ad516b5d6dae95451388a7a3de9ba96d31c4156692a609",
+    "original_protected_gru_4812": "d0c25fb47e849499cf2b13d3860316abe8907f09367b1d7c94b91e307ae53d22",
+    "original_protected_gru_4813": "821ace383f52c2f798e5f786cb89dafa64f1913908ef5b624accef59e818cdd9",
+    "original_protected_joint_4811": "327638361d7c64a666bf059ae9f54fd5f175bb1df4b24d148b3f443d0596d323",
+    "original_protected_joint_4812": "e6a8b4089ef75bd3fb3ed49c512c88084f9508b222cb0722c00efab237271038",
+    "original_protected_joint_4813": "cd9b30052366f0e5ac7f7c2870dd4523b66fb69328b6189d628a4f8280a48181",
+    "protected_gru_4811": "ba5ffecb7f630dae092ccff82d57999c9984aade1a2129b62c885ea4b0d95a60",
+    "protected_gru_4812": "5b456fb9cf99ae04b4ce78b638e02808d51ef60e25f8805061049c9e79e11829",
+    "protected_gru_4813": "f092273fc15622e9c512980edab810ae374060a73bbe2d0a10c1a8790c6f0ac5",
+    "protected_joint_4811": "fc928a39b7883e094137dcff55f0e9b7c708805721be1cb55c831e05ede4e1e7",
+    "protected_joint_4812": "2d7b1cf4935754502cc6f8cb085d5eae031e393be1e2056d3f6c5ab427e63929",
+    "protected_joint_4813": "7de0cb02ecaabbdd188738467caadc11f73a214e685aa9dee91d137616e29d8f"
+  }
+}

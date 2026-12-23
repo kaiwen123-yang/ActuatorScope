@@ -24,13 +24,12 @@ def report():
            'fixedphys 为初始标定物理，map 和 soft 分别为 A 更新后的最大支持分支及分布均值。joint 为动态训练与动态运行。fixed 两端固定，test_only 仅推理时更新，train_only 仅训练时更新，nopair 关闭差中差监督。不同参考条件使用对应的同一份模型。',
            '## 主比较',
            f"38 项单侧差值按族错误率 0.025 校正，正下界 {main['passed']} 项。增益为对手减 joint。正确族相对固定物理退步不超过 5% 的条件"+('通过。'if main['protected']else '没有通过。'),
-           table(['分组','对照与切点','增益','下界','退步父','最大退步'],[[tag,k,v['gain'],v['lower'],v['worse'],v['max_loss']]for tag,r in data.items()for k,v in r['tests'].items()])]
+           table(['分组','对照与切点','增益','下界','退步父','最大退步'],[[tag,k,v['gain'],v['lower'],v['worse'],max(0.,v['max_loss'])]for tag,r in data.items()for k,v in r['tests'].items()])]
     other=['joint','carry','norest','open','joint_small','gru_small']
     lines+=['## 诊断版本',
        'carry 保留重复解释的增量，norest 去掉额外静置释放，open 去掉网络报文校正但 A 仍更新，small 是约 80 万参数。下表 joint 同样仅取 4811，便于归因。']
     rows=[]
     for tag,case,k,i,b in tagrows(data):
-        runs=q.jobs()
         vals={}
         for name in other:
             mode='joint'if name=='joint_small'else 'gru'if name=='gru_small'else name

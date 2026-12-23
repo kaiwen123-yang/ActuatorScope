@@ -1,6 +1,6 @@
 # ActuatorScope
 
-**AS-R36P1R6 · 2026-12-23 · 离线 P1 的 A 和 C 配对分叉已评分。** [探测读取、等待和全段代价](experiments/r36/p1r_decision.md) · [固定探测后比较 B](experiments/r36/p1r_cross.md) · [先行预测](experiments/r36/p1r_first.md) · [接续](experiments/r36/p1r_run.md)。弱探测相对等待与同脉冲屏蔽均有局部改善，与 GRU 的对比未过。先查 D57 的主训练和新支持度训练回执，仍有未签收模型。实物、P2 和正式外检关闭。
+**AS-R36P1R7 · 2026-12-23 · 连续 ABC 本轮已签收，离线合成 P1。** [结果与图](experiments/r36/p1r_review.md) · [主表](experiments/r36/p1r_tables.md) · [新根](experiments/r36/p1r_support_table.md) · [探测与选择](experiments/r36/p1r_decision.md) · [复算与纠错](experiments/r36/p1r_run.md)。17+6 份权重完成，主判 22/38、追加 19/36。训练与推理一致有助换载。超长静置、同输入 GRU 和个体负担风险未解决。旧队列无待续训练。实物、P2、正式外检未开。
 
 **AS-R36P1I · 2026-12-22 · 多机理 P1 已完成本批离线复核。** [研究结果和图](experiments/r36/p1i_summary.md) · [统一证据图算法](experiments/r36/p1h_method.md) · [时钟边界](experiments/r36/p1h_review.md)。已完成 45 份训练和 12 个主评估根，冻结复核未稳定超过同输入普通网络。只读 50 Hz 合成报文，不推断已获真实台架增量。实物、外检和 P2 继续关闭。
 
@@ -12,7 +12,15 @@
 
 [用两个仿真反例看懂问题](experiments/r36/abc3_audit.md) · [研究主线与算法](RESEARCH.md) · [下一轮具体怎么做](docs/09_研究主线与执行计划.md) · [接续规则](AGENTS.md)
 
-## 当前能做什么
+## 当前的连续 ABC
+
+过去的命令和 50 Hz 报文只写入一次。保留八种惯量解释，同一个机电转移先走过 112 拍真实时间顺序的模拟历史，再从三个切点独立预演四案。探测报文的收益与探测动作成本分别核算。换载后的重复修正显著减轻，长静置和约束风险未解决，未稳定超过同条件 GRU。
+
+[完整结果](experiments/r36/p1r_review.md) · [主表](experiments/r36/p1r_tables.md) · [探测与等待](experiments/r36/p1r_decision.md) · [固定探测比较 B](experiments/r36/p1r_cross.md) · [在线接口](tools/r36/p1r_online.py) · [复算](experiments/r36/p1r_run.md)
+
+![P1R 连续预报与换载](experiments/r36/p1r_outcomes.svg)
+
+## 上一批 P1P
 
 [主组逐项成绩](experiments/r36/p1p_tables.md) · [连续换载与静置](experiments/r36/p1p_first.md) · [额外新根复核](experiments/r36/p1p_supplement.md) · [代码与复算](experiments/r36/p1p_run.md)
 

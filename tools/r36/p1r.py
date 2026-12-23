@@ -7,7 +7,7 @@ D=co.RUN/'p1r'
 HERE=Path(__file__).resolve().parent
 def status():
     print(time.strftime('%F %T'),'Beijing')
-    for k in ('generated','base','bend','world','packed','trained','scored','probed','audit','reported','value','secondary','weak','decision','cross'):
+    for k in ('generated','base','bend','world','packed','trained','scored','probed','audit','reported','value','secondary','weak','decision','cross','consistency'):
         print(k,'signed'if (D/'state'/(k+'.json')).is_file()else 'pending',end='   ')
     print()
     models=[json.loads(f.read_text())for f in (D/'models').glob('*.json')]
@@ -18,7 +18,8 @@ def status():
     fixed={'p1rtrain':'p1rrecover','p1rpack':'p1rpack2','p1rscore':'p1rscore3','p1rscore2':'p1rscore3',
         'p1rlive':'p1rlive3','p1rlive2':'p1rlive3','p1raudit':'p1raudit3','p1raudit2':'p1raudit3',
         'p1rreport':'p1rreport3','p1rreport2':'p1rreport3','p1rfirst':'p1rfirst2','p1rsecondary':'p1rsecondary2',
-        'p1rplots':'p1rplots2','p1rgtestset':'p1rgtestset2','p1rgscore':'p1rgscore2'}
+        'p1rplots':'p1rplots2','p1rgtestset':'p1rgtestset2','p1rgscore':'p1rgscore5','p1rgscore2':'p1rgscore5','p1rgscore3':'p1rgscore5',
+        'p1rgscore4':'p1rgscore5','p1rgcheck':'p1rgcheck4','p1rgcheck2':'p1rgcheck4','p1rgcheck3':'p1rgcheck4'}
     print('Support records',len(list((D/'support'/'models').glob('*.json'))),'/6; audited', (D/'support'/'state'/'audit.json').is_file())
     recovered={k:v for k,v in fixed.items()if k in history and (D/'state'/(v+'.rc')).is_file()
                and (D/'state'/(v+'.rc')).read_text().strip()=='0'}
@@ -59,10 +60,10 @@ def main(mode):
             if not (D/'reports'/f'pilot_{k}_{l}.json').exists():run('train','smoke',k,l)
         with ThreadPoolExecutor(4)as pool:list(pool.map(pilot,smoke))
         run('evidence');run('queue');run('score');run('online');run('probe')
-        run('first');run('verify');run('report');run('lag');run('attribution')
+        run('first');run('verify');run('report');run('lag');run('attribution');run('consistency')
         if mode=='full':
             run('opportunity',cpu=16);run('value');run('value_verify');run('plot')
-            run('fast');run('simd');support()
+            run('fast');run('simd');run('margin');support()
             run('oracle');run('weakdata',cpu=12);run('weak');run('decision');run('cross')
         status()
 if __name__=='__main__':main(sys.argv[1]if len(sys.argv)>1 else 'status')

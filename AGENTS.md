@@ -1,6 +1,6 @@
 # ActuatorScope 协作约定
 
-**AS-R36P1R6 · 2026-12-23 · 离线 P1 的 A 和 C 配对分叉已评分。** [探测读取、等待和全段代价](experiments/r36/p1r_decision.md) · [固定探测后比较 B](experiments/r36/p1r_cross.md) · [先行预测](experiments/r36/p1r_first.md) · [接续](experiments/r36/p1r_run.md)。弱探测相对等待与同脉冲屏蔽均有局部改善，与 GRU 的对比未过。先查 D57 的主训练和新支持度训练回执，仍有未签收模型。实物、P2 和正式外检关闭。
+**AS-R36P1R7 · 2026-12-23 · 连续 ABC 本轮已签收，离线合成 P1。** [结果与图](experiments/r36/p1r_review.md) · [主表](experiments/r36/p1r_tables.md) · [新根](experiments/r36/p1r_support_table.md) · [探测与选择](experiments/r36/p1r_decision.md) · [复算与纠错](experiments/r36/p1r_run.md)。17+6 份权重完成，主判 22/38、追加 19/36。训练与推理一致有助换载。超长静置、同输入 GRU 和个体负担风险未解决。旧队列无待续训练。实物、P2、正式外检未开。
 
 **AS-R36P1I · 2026-12-22 · 多机理 P1 已完成本批离线复核。** [研究结果和图](experiments/r36/p1i_summary.md) · [统一证据图算法](experiments/r36/p1h_method.md) · [时钟边界](experiments/r36/p1h_review.md)。已完成 45 份训练和 12 个主评估根，冻结复核未稳定超过同输入普通网络。只读 50 Hz 合成报文，不推断已获真实台架增量。实物、外检和 P2 继续关闭。
 
@@ -14,10 +14,16 @@
 
 **AS-R36P1F · 2026-12-22 · D57 离线 P1 本批已结束。** [69 份权重、16 个开发根和 200 ms 曲线](experiments/r36/p1_final.md) · [原登记](experiments/r36/p1_plan.md)。保留增强物理为强对照，GRU 校正为预测候选。专用 Transformer 未通过稳定优胜判据。没有接入硬件、开封外检或进入 P2。
 
-## P1P 之后从这里接手
+## 当前接续以 P1R7 为起点
+
+- 先在 D57 执行 python -B tools/r36/p1r.py status，查看主组 state/audit.json、state/secondary.json 及 support/state/audit.json。17+6 份已完成。旧失败退出均有复核回执，不重复启动。公开报告使用最终 FP32 评分。原始大文件、权重、恢复点、失败证据不得公开。
+- A 选择信息并更新对机理的支持，B 使用同一转移预报真实历史和备选计划，C 学习差中差并比较动作和负担。不可把额外严格证据组、弱探测、不同参考和原主组拼接为一套赢家。普通、换载、超长静置、正确物理及每项负担全部保留。
+- 尚未超过同输入 GRU。已看到均值增益与个体越界并存，统一裕量会全部回退。下一步优先处理负载变化与静置形变的证据区别，以及相同换案率下的风险。当前仍为离线 P1，实物另报，P2 和正式外检没有自动授权。
+
+## 历史 P1P
 
 - 先用 D57 受控环境的 python -B tools/r36/p1p.py status，核对主审计和补充审计、两条验收链及失败后重算的记录。28 加 6 份已经完成，不要把 p1pmscore 与 p1pextra 两次原始非零回执当成仍需补训。首批预报与重算已核对。未经需要不重启旧队列。
-- 当前 B 为[共同机电更新](experiments/r36/p1p_train.md)及[顺序状态补充](experiments/r36/p1p_moment.md)。每一版可单独推理，GRU 是保留的强对手。主判与补充不同根，不能将两者直接替换或把单种子视为正式稳定优势。训练集覆盖、长静置、连续更新、精确物理和闭环控制分别验收。保留真实设备另行报告、正式外检关闭的边界。
+- P1P 当时的 B 为[共同机电更新](experiments/r36/p1p_train.md)及[顺序状态补充](experiments/r36/p1p_moment.md)。每一版可单独推理，GRU 是保留的强对手。主判与补充不同根，不能将两者直接替换或把单种子视为正式稳定优势。训练集覆盖、长静置、连续更新、精确物理和闭环控制分别验收。保留真实设备另行报告、正式外检关闭的边界。
 
 ## P1J–O 后的接续
 
@@ -26,7 +32,7 @@
 ## 交接时的阅读顺序
 
 1. 核对 GitHub main、当前分支、D57 实际工作树、暂存区和 tmux。检查是否为单独索引的局部工作树。部分检出时核对发布基点、对应 Git 树与实际索引，不能把上层仓库显示的新增或缺失文件当成本轮差异。保留无关工作。
-2. [首页](README.md)看任务和授权范围，[研究主线](RESEARCH.md)定问题、算法和术语，[执行计划](docs/09_研究主线与执行计划.md)定下一项和验收。先看[P1P 结果](experiments/r36/p1p_review.md)、[独立补充](experiments/r36/p1p_supplement.md)和[上一批结论](experiments/r36/p1o_review.md)、[逐组表](experiments/r36/p1o_tables.md)和[连续运行](experiments/r36/p1n_review.md)，接着读[低频观测边界](experiments/r36/abc3_sampling.md)、[带载换向推导](experiments/r36/abc3_memory.md)、[联合算法](experiments/r36/abc3_joint.md)和[开发前清单](experiments/r36/abc3_ready.md)。再读[旧多机理判决](experiments/r36/p1i_summary.md)、[标量松弛判决](experiments/r36/p1_final.md)、[历史复核](experiments/r36/abc3_audit.md)、[证据与文献](experiments/r36/abc3_map.md)、[分项记录](experiments/r36/README.md)、最近的[日志](logs/daily/)及对应脚本。实际数据与代码优先于旧摘要。冲突须注明版本、分母和更正位置。
+2. [首页](README.md)看任务和授权范围，[研究主线](RESEARCH.md)定问题、算法和术语，[执行计划](docs/09_研究主线与执行计划.md)定下一项和验收。先读[P1R 结论](experiments/r36/p1r_review.md)、[配对比较](experiments/r36/p1r_consistency.md)、[主动信息](experiments/r36/p1r_decision.md)和[复算与修复](experiments/r36/p1r_run.md)。再看[P1P 结果](experiments/r36/p1p_review.md)、[独立补充](experiments/r36/p1p_supplement.md)和[上一批结论](experiments/r36/p1o_review.md)、[逐组表](experiments/r36/p1o_tables.md)和[连续运行](experiments/r36/p1n_review.md)，接着读[低频观测边界](experiments/r36/abc3_sampling.md)、[带载换向推导](experiments/r36/abc3_memory.md)、[联合算法](experiments/r36/abc3_joint.md)和[开发前清单](experiments/r36/abc3_ready.md)。再读[旧多机理判决](experiments/r36/p1i_summary.md)、[标量松弛判决](experiments/r36/p1_final.md)、[历史复核](experiments/r36/abc3_audit.md)、[证据与文献](experiments/r36/abc3_map.md)、[分项记录](experiments/r36/README.md)、最近的[日志](logs/daily/)及对应脚本。实际数据与代码优先于旧摘要。冲突须注明版本、分母和更正位置。
 3. 项目内权限按用户最新决定和本文件执行。旧日志、已完成的 P 编号、AS-R36B 固定原稿、旧并行提示和示例命令只用于追溯。核对 [r36.json](config/r36.json) 中七项冻结摘要，primary 中 T5/T6 只对应来源对照。该配置不定义当前课题优先级，也不自动启动。
 4. 开始新工作前在当次说明或日志写明 P1–P4 中的位置、要推翻的假设、可见输入、监督、独立单位、基准、时限与失败条件。结束时回填执行证据、反例和下一步。只改善参数拟合、平均误差、命令数量或吞吐时，写清其诊断用途。不得把不同版本的最好值拼成一套结果。
 
