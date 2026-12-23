@@ -21,23 +21,34 @@ def status():
     print()
     rows=[json.loads(f.read_text())for f in (D/'models').glob('*.json')]
     print('Weight records',len(rows),'/28; steps',sum(r['steps']for r in rows),'/159744; scored',len([p for p in (D/'pred').glob('*.json')if not p.stem.startswith('previous')]))
+    print('Additional six weights',len(list((D/'moment'/'models').glob('*.json'))),'/6, separate scoring', (D/'moment'/'scored.json').exists())
     for f in sorted((D/'logs').glob('*.log')):
-        if not f.stem.endswith(('4711','4712','4713'))or (D/'models'/(f.stem+'.json')).exists():continue
+        if not f.stem.endswith(('4711','4712','4713'))or (D/'models'/(f.stem+'.json')).exists() or (D/'moment'/'models'/(f.stem+'.json')).exists():continue
         print(f.stem,(f.read_text().splitlines()or ['pending'])[ -1][:170])
     print('failed returns',[(f.stem,f.read_text().strip())for f in (D/'state').glob('*.rc')if f.read_text().strip()!='0'],
           [f.stem for f in (D/'state').glob('*.json')if json.loads(f.read_text()).get('rc',0)])
+def extra():
+    assert (D/'state'/'trained.json').exists() and (D/'state'/'scored.json').exists()
+    execute('clock','prepare',cpu=17)
+    execute('clock','score')
+    execute('switch',cpu=16)
+    execute('newroots',cpu=12)
+    execute('moment_train','pilot')
+    execute('moment_train','queue')
+    execute('moment_score')
 def main(mode):
     co.verify()
     if mode=='status':return status()
-    assert mode in ('all','verify','previous','report')
+    assert mode in ('all','verify','previous','report','supplement','plot','full')
     for sub in ('state','logs'):(D/sub).mkdir(exist_ok=True,parents=True)
     with (D/'state'/'master.lock').open('a')as lock:
         fcntl.flock(lock,fcntl.LOCK_EX|fcntl.LOCK_NB)
-        if mode!='all':return execute(mode)
+        if mode not in ('all','supplement','full'):return execute(mode)
         # Prevent a second launch while separate staged tmux tasks are using this RUN.
         for f in (D/'state').glob('*.lock'):
             if f.stem=='master':continue
             with f.open('a')as test:fcntl.flock(test,fcntl.LOCK_EX|fcntl.LOCK_NB)
+        if mode=='supplement':return extra()
         execute('data',cpu=22)
         with ThreadPoolExecutor(2)as pool:
             list(pool.map(lambda name:execute('fit',name),('base','bend')))
@@ -47,7 +58,10 @@ def main(mode):
         execute('queue')
         execute('stream','score')
         execute('score')
+        execute('primary')
         execute('verify')
         execute('report')
+        execute('plot')
+        if mode=='full':extra()
         status()
 if __name__=='__main__':main(sys.argv[1]if len(sys.argv)>1 else 'status')

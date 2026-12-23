@@ -1,6 +1,6 @@
 # 在发指令以前，预报电机会怎样带动负载
 
-**AS-R36P1P3 · 2026-12-23 · D57 离线 P1P 已启动。** [实时状态和自动复算](experiments/r36/p1p_run.md) · [联合算法](experiments/r36/p1p_train.md) · [21 项判据](experiments/r36/p1p_plan.md)。先运行 python -B tools/r36/p1p.py status，核对 RUN/p1p/state 的 trained、scored、stream、audit、reported 和现有 tmux。主训练 24 个完整轮次，旧权重回放与新模型训练分开。尚不能认定优胜。实物、P2、外检关闭。
+**AS-R36P1P4 · 2026-12-23 · D57 离线 P1P 进行中。** [主组 28 份](experiments/r36/p1p_train.md) · [独立补充 6 份](experiments/r36/p1p_moment.md) · [复算入口](experiments/r36/p1p_run.md)。先用 python -B tools/r36/p1p.py status 核对两条队列。主组 21 项和补充 30 项分别验收，不以进度、验证损失或少数权重宣称优胜。按回执衔接，无固定截止。实物、正式外检、P2 仍关闭。
 
 **AS-R36P1I · 2026-12-22 · 多机理 P1 已完成本批离线复核。** [研究结果和图](experiments/r36/p1i_summary.md) · [统一证据图算法](experiments/r36/p1h_method.md) · [时钟边界](experiments/r36/p1h_review.md)。已完成 45 份训练和 12 个主评估根，冻结复核未稳定超过同输入普通网络。只读 50 Hz 合成报文，不推断已获真实台架增量。实物、外检和 P2 继续关闭。
 

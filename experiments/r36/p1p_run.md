@@ -30,3 +30,10 @@ python -Bu tools/r36/p1p.py all
 - RUN/p1p/raw、base、bend、pack 是合成轨迹、两套拟合与匹配输入。models、resume、pred、scores 为受控权重、恢复点、逐对象预报及配对统计。公开仓库仅含方法与受控汇总。
 - state/trained.json 是全体模型目录签收，scored.json 对应完整主评估，stream.json 对应持续运行，audit.json 对应独立算术复核，reported.json 对应最终表格。缺少任一结果时不能将目标量写成完成量。
 - 复算命令所列 python 文件均在 tools/r36/，在仓库根通过 python -Bu 执行。硬件、P2 及外检均未授权。
+
+## AS-R36P1P4 的独立补充
+
+主组另用 p1p_primary.py 读取最先齐备的九个主模型在十组工况中的预报，用同一方案计算 21 项。p1p_plot.py 在主报告以后生成图。补充方案见[区间速度假设](p1p_moment.md)。主组 all 完成后，可单独运行 python -Bu tools/r36/p1p.py supplement。新 RUN 的 full 依次包含两批，旧权重回放仍需 previous。分阶段实际运行中，as-p1pmtrain 最多两路，as-p1pmscore 等待三种子和新根齐备。在 RUN/p1p/moment 中独立保存，不占用主训练的 28 份计数。无设备操作。
+
+- p1p_clock.py prepare 和 score 仅诊断固定机理的时钟条件方差。两组静置在同一父内共用时钟，计算长静置下预压差，不能按四条独立抽样。含中途换载的根不作这个计算。
+- p1p_switch.py 仅从前 28 拍拟合的两族各取一个起始解，假设在报文来源时间线上第 22、24 至 44 拍之一换载，后段有效惯量从 10 个固定值中选择。若全段历史稳健代价加 0.02 低于原十选一才使用新解。给每个兼容的时延分配推进到实际时刻，按权重求平均。所有工况使用同一规则，不暴露真实切换点。该后加的物理对照与主判分开。
