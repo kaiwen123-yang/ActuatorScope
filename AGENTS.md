@@ -1,6 +1,6 @@
 # ActuatorScope 协作约定
 
-**AS-R36P1S2 · 2026-12-23 · D57 已启动 P1S 联合训练。** [方向写入、同一动力学和相对风险](experiments/r36/p1s_train.md) · [数据及 72 项判据](experiments/r36/p1s_plan.md)。先查 as-p1strain、RUN/p1s/state、logs 与模型签名。29 份是登记数量。主模型、同输入 GRU、消融分开验收。无固定完成时刻。实物、正式外检和 P2 未开启。
+**AS-R36P1S3 · 2026-12-23 · P1 离线联合学习中。** A 区分换载、摩擦与传动变化，B 从同一状态预演，C 学习相对收益与四项负担，损失回传 A、B。[对象](experiments/r36/p1s_plan.md) · [结构和预算](experiments/r36/p1s_train.md) · [校准与核验](experiments/r36/p1s_eval.md) · [旧权重新根回放](experiments/r36/p1s_prior_weights.json)。训练未结束，不能判断领先。P2、实物、封存外检保持关闭。
 
 **AS-R36P1I · 2026-12-22 · 多机理 P1 已完成本批离线复核。** [研究结果和图](experiments/r36/p1i_summary.md) · [统一证据图算法](experiments/r36/p1h_method.md) · [时钟边界](experiments/r36/p1h_review.md)。已完成 45 份训练和 12 个主评估根，冻结复核未稳定超过同输入普通网络。只读 50 Hz 合成报文，不推断已获真实台架增量。实物、外检和 P2 继续关闭。
 
