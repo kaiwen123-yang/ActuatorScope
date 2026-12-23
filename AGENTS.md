@@ -1,6 +1,6 @@
 # ActuatorScope 协作约定
 
-**AS-R36P1S4 · 2026-12-23 · D57 P1 联合训练与等时探测并行。** [A、B、C 共用状态](experiments/r36/p1s_train.md) · [对象与主判](experiments/r36/p1s_plan.md) · [风险核验](experiments/r36/p1s_eval.md) · [同父五机理、九种探测、八个动作](experiments/r36/p1s_acquisition.md)。先查 as-p1strain 和 RUN/p1s/state，不按中途权重选赢家。无固定截止，P2、真机、外检继续关闭。
+**AS-R36P1S5 · 2026-12-23 · P1 联合算法已接通，正在训练与验证。** D57 已导出原 RUN 时先运行 `python -B tools/r36/p1s.py status`。[接续与复算](experiments/r36/p1s_run.md) · [模型](experiments/r36/p1s_train.md) · [主判](experiments/r36/p1s_eval.md) · [等时探测](experiments/r36/p1s_acquisition.md)。A 在购买信息前比较 C 的潜在动作分歧，B 用同一套动力学吸收所选反馈并预演，C 学习收益与负担并反传。尚无全组胜出结论。P2、外检、实物关闭。
 
 **AS-R36P1I · 2026-12-22 · 多机理 P1 已完成本批离线复核。** [研究结果和图](experiments/r36/p1i_summary.md) · [统一证据图算法](experiments/r36/p1h_method.md) · [时钟边界](experiments/r36/p1h_review.md)。已完成 45 份训练和 12 个主评估根，冻结复核未稳定超过同输入普通网络。只读 50 Hz 合成报文，不推断已获真实台架增量。实物、外检和 P2 继续关闭。
 
