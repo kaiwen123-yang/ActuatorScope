@@ -1,0 +1,38 @@
+{
+  "histories": 96,
+  "source": {
+    "tools/r37/burden_data37.py": "462879fa724632e4ba8de8b94a403acc7933fd8105090bb8d158d37a0cd86ce6",
+    "tools/r37/burden_features37.py": "c72b54f7813610f5d9c105c366daa743a70704f78379a1da73e182c6fe73cc00",
+    "tools/r37/burden_fit37.py": "0fb5458a2cf2ea9799f84ab659e647af2576a378c7d6088fd90418887a3378f2"
+  },
+  "versions": {
+    "absolute": {
+      "early": 0.0,
+      "gradient": 0.2921299636363983,
+      "ordering": true,
+      "params": 185542,
+      "physical": true
+    },
+    "action": {
+      "early": 0.0,
+      "gradient": 0.28691035509109497,
+      "ordering": true,
+      "params": 185542,
+      "physical": true
+    },
+    "packet": {
+      "early": 0.0,
+      "gradient": 0.3300740122795105,
+      "ordering": true,
+      "params": 185542,
+      "physical": true
+    },
+    "paired": {
+      "early": 0.0,
+      "gradient": 0.2853713035583496,
+      "ordering": true,
+      "params": 185542,
+      "physical": true
+    }
+  }
+}

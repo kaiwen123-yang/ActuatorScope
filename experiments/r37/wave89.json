@@ -1,0 +1,480 @@
+{
+  "frame_inputs_0_6101": {
+    "after": [
+      "interval_prefix",
+      "update_0_6101_full"
+    ],
+    "args": [
+      "burden_features37.py",
+      "6101",
+      "validation",
+      "learn00",
+      "learn01",
+      "learn02",
+      "learn03"
+    ],
+    "cpu": 1,
+    "disk": 190,
+    "gpu": 5500,
+    "out": [
+      "burden/input/6101_validation.json",
+      "burden/input/6101_learn00.json",
+      "burden/input/6101_learn01.json",
+      "burden/input/6101_learn02.json",
+      "burden/input/6101_learn03.json"
+    ],
+    "ram": 4100
+  },
+  "frame_inputs_0_6102": {
+    "after": [
+      "interval_prefix",
+      "update_0_6102_full"
+    ],
+    "args": [
+      "burden_features37.py",
+      "6102",
+      "demo",
+      "validation",
+      "learn00",
+      "learn01",
+      "learn02",
+      "learn03"
+    ],
+    "cpu": 1,
+    "disk": 190,
+    "gpu": 5500,
+    "out": [
+      "burden/input/6102_demo.json",
+      "burden/input/6102_validation.json",
+      "burden/input/6102_learn00.json",
+      "burden/input/6102_learn01.json",
+      "burden/input/6102_learn02.json",
+      "burden/input/6102_learn03.json"
+    ],
+    "ram": 4100
+  },
+  "frame_inputs_0_6103": {
+    "after": [
+      "interval_prefix",
+      "update_0_6103_full"
+    ],
+    "args": [
+      "burden_features37.py",
+      "6103",
+      "demo",
+      "validation",
+      "learn00",
+      "learn01",
+      "learn02",
+      "learn03"
+    ],
+    "cpu": 1,
+    "disk": 190,
+    "gpu": 5500,
+    "out": [
+      "burden/input/6103_demo.json",
+      "burden/input/6103_validation.json",
+      "burden/input/6103_learn00.json",
+      "burden/input/6103_learn01.json",
+      "burden/input/6103_learn02.json",
+      "burden/input/6103_learn03.json"
+    ],
+    "ram": 4100
+  },
+  "frame_inputs_1_6101": {
+    "after": [
+      "interval_prefix",
+      "update_0_6101_full"
+    ],
+    "args": [
+      "burden_features37.py",
+      "6101",
+      "learn04",
+      "learn05",
+      "learn06",
+      "learn07",
+      "learn08"
+    ],
+    "cpu": 1,
+    "disk": 190,
+    "gpu": 5500,
+    "out": [
+      "burden/input/6101_learn04.json",
+      "burden/input/6101_learn05.json",
+      "burden/input/6101_learn06.json",
+      "burden/input/6101_learn07.json",
+      "burden/input/6101_learn08.json"
+    ],
+    "ram": 4100
+  },
+  "frame_inputs_1_6102": {
+    "after": [
+      "interval_prefix",
+      "update_0_6102_full"
+    ],
+    "args": [
+      "burden_features37.py",
+      "6102",
+      "learn04",
+      "learn05",
+      "learn06",
+      "learn07",
+      "learn08"
+    ],
+    "cpu": 1,
+    "disk": 190,
+    "gpu": 5500,
+    "out": [
+      "burden/input/6102_learn04.json",
+      "burden/input/6102_learn05.json",
+      "burden/input/6102_learn06.json",
+      "burden/input/6102_learn07.json",
+      "burden/input/6102_learn08.json"
+    ],
+    "ram": 4100
+  },
+  "frame_inputs_1_6103": {
+    "after": [
+      "interval_prefix",
+      "update_0_6103_full"
+    ],
+    "args": [
+      "burden_features37.py",
+      "6103",
+      "learn04",
+      "learn05",
+      "learn06",
+      "learn07",
+      "learn08"
+    ],
+    "cpu": 1,
+    "disk": 190,
+    "gpu": 5500,
+    "out": [
+      "burden/input/6103_learn04.json",
+      "burden/input/6103_learn05.json",
+      "burden/input/6103_learn06.json",
+      "burden/input/6103_learn07.json",
+      "burden/input/6103_learn08.json"
+    ],
+    "ram": 4100
+  },
+  "frame_inputs_2_6101": {
+    "after": [
+      "interval_prefix",
+      "update_0_6101_full"
+    ],
+    "args": [
+      "burden_features37.py",
+      "6101",
+      "learn09",
+      "learn10",
+      "learn11",
+      "learn12",
+      "learn13"
+    ],
+    "cpu": 1,
+    "disk": 190,
+    "gpu": 5500,
+    "out": [
+      "burden/input/6101_learn09.json",
+      "burden/input/6101_learn10.json",
+      "burden/input/6101_learn11.json",
+      "burden/input/6101_learn12.json",
+      "burden/input/6101_learn13.json"
+    ],
+    "ram": 4100
+  },
+  "frame_inputs_2_6102": {
+    "after": [
+      "interval_prefix",
+      "update_0_6102_full"
+    ],
+    "args": [
+      "burden_features37.py",
+      "6102",
+      "learn09",
+      "learn10",
+      "learn11",
+      "learn12",
+      "learn13"
+    ],
+    "cpu": 1,
+    "disk": 190,
+    "gpu": 5500,
+    "out": [
+      "burden/input/6102_learn09.json",
+      "burden/input/6102_learn10.json",
+      "burden/input/6102_learn11.json",
+      "burden/input/6102_learn12.json",
+      "burden/input/6102_learn13.json"
+    ],
+    "ram": 4100
+  },
+  "frame_inputs_2_6103": {
+    "after": [
+      "interval_prefix",
+      "update_0_6103_full"
+    ],
+    "args": [
+      "burden_features37.py",
+      "6103",
+      "learn09",
+      "learn10",
+      "learn11",
+      "learn12",
+      "learn13"
+    ],
+    "cpu": 1,
+    "disk": 190,
+    "gpu": 5500,
+    "out": [
+      "burden/input/6103_learn09.json",
+      "burden/input/6103_learn10.json",
+      "burden/input/6103_learn11.json",
+      "burden/input/6103_learn12.json",
+      "burden/input/6103_learn13.json"
+    ],
+    "ram": 4100
+  },
+  "frame_inputs_3_6101": {
+    "after": [
+      "interval_prefix",
+      "update_0_6101_full"
+    ],
+    "args": [
+      "burden_features37.py",
+      "6101",
+      "learn14",
+      "learn15",
+      "learn16",
+      "learn17",
+      "learn18"
+    ],
+    "cpu": 1,
+    "disk": 190,
+    "gpu": 5500,
+    "out": [
+      "burden/input/6101_learn14.json",
+      "burden/input/6101_learn15.json",
+      "burden/input/6101_learn16.json",
+      "burden/input/6101_learn17.json",
+      "burden/input/6101_learn18.json"
+    ],
+    "ram": 4100
+  },
+  "frame_inputs_3_6102": {
+    "after": [
+      "interval_prefix",
+      "update_0_6102_full"
+    ],
+    "args": [
+      "burden_features37.py",
+      "6102",
+      "learn14",
+      "learn15",
+      "learn16",
+      "learn17",
+      "learn18"
+    ],
+    "cpu": 1,
+    "disk": 190,
+    "gpu": 5500,
+    "out": [
+      "burden/input/6102_learn14.json",
+      "burden/input/6102_learn15.json",
+      "burden/input/6102_learn16.json",
+      "burden/input/6102_learn17.json",
+      "burden/input/6102_learn18.json"
+    ],
+    "ram": 4100
+  },
+  "frame_inputs_3_6103": {
+    "after": [
+      "interval_prefix",
+      "update_0_6103_full"
+    ],
+    "args": [
+      "burden_features37.py",
+      "6103",
+      "learn14",
+      "learn15",
+      "learn16",
+      "learn17",
+      "learn18"
+    ],
+    "cpu": 1,
+    "disk": 190,
+    "gpu": 5500,
+    "out": [
+      "burden/input/6103_learn14.json",
+      "burden/input/6103_learn15.json",
+      "burden/input/6103_learn16.json",
+      "burden/input/6103_learn17.json",
+      "burden/input/6103_learn18.json"
+    ],
+    "ram": 4100
+  },
+  "frame_inputs_4_6101": {
+    "after": [
+      "interval_prefix",
+      "update_0_6101_full"
+    ],
+    "args": [
+      "burden_features37.py",
+      "6101",
+      "learn19",
+      "learn20",
+      "learn21",
+      "learn22",
+      "learn23"
+    ],
+    "cpu": 1,
+    "disk": 190,
+    "gpu": 5500,
+    "out": [
+      "burden/input/6101_learn19.json",
+      "burden/input/6101_learn20.json",
+      "burden/input/6101_learn21.json",
+      "burden/input/6101_learn22.json",
+      "burden/input/6101_learn23.json"
+    ],
+    "ram": 4100
+  },
+  "frame_inputs_4_6102": {
+    "after": [
+      "interval_prefix",
+      "update_0_6102_full"
+    ],
+    "args": [
+      "burden_features37.py",
+      "6102",
+      "learn19",
+      "learn20",
+      "learn21",
+      "learn22",
+      "learn23"
+    ],
+    "cpu": 1,
+    "disk": 190,
+    "gpu": 5500,
+    "out": [
+      "burden/input/6102_learn19.json",
+      "burden/input/6102_learn20.json",
+      "burden/input/6102_learn21.json",
+      "burden/input/6102_learn22.json",
+      "burden/input/6102_learn23.json"
+    ],
+    "ram": 4100
+  },
+  "frame_inputs_4_6103": {
+    "after": [
+      "interval_prefix",
+      "update_0_6103_full"
+    ],
+    "args": [
+      "burden_features37.py",
+      "6103",
+      "learn19",
+      "learn20",
+      "learn21",
+      "learn22",
+      "learn23"
+    ],
+    "cpu": 1,
+    "disk": 190,
+    "gpu": 5500,
+    "out": [
+      "burden/input/6103_learn19.json",
+      "burden/input/6103_learn20.json",
+      "burden/input/6103_learn21.json",
+      "burden/input/6103_learn22.json",
+      "burden/input/6103_learn23.json"
+    ],
+    "ram": 4100
+  },
+  "frame_inputs_5_6101": {
+    "after": [
+      "interval_prefix",
+      "update_0_6101_full",
+      "cost_bank_loaded",
+      "cost_bank_release",
+      "cost_bank_rotating",
+      "cost_bank_shift"
+    ],
+    "args": [
+      "burden_features37.py",
+      "6101",
+      "release",
+      "loaded",
+      "rotating",
+      "shift"
+    ],
+    "cpu": 1,
+    "disk": 270,
+    "gpu": 6800,
+    "out": [
+      "burden/input/6101_release.json",
+      "burden/input/6101_loaded.json",
+      "burden/input/6101_rotating.json",
+      "burden/input/6101_shift.json"
+    ],
+    "ram": 4400
+  },
+  "frame_inputs_5_6102": {
+    "after": [
+      "interval_prefix",
+      "update_0_6102_full",
+      "cost_bank_loaded",
+      "cost_bank_release",
+      "cost_bank_rotating",
+      "cost_bank_shift"
+    ],
+    "args": [
+      "burden_features37.py",
+      "6102",
+      "release",
+      "loaded",
+      "rotating",
+      "shift"
+    ],
+    "cpu": 1,
+    "disk": 270,
+    "gpu": 6800,
+    "out": [
+      "burden/input/6102_release.json",
+      "burden/input/6102_loaded.json",
+      "burden/input/6102_rotating.json",
+      "burden/input/6102_shift.json"
+    ],
+    "ram": 4400
+  },
+  "frame_inputs_5_6103": {
+    "after": [
+      "interval_prefix",
+      "update_0_6103_full",
+      "cost_bank_loaded",
+      "cost_bank_release",
+      "cost_bank_rotating",
+      "cost_bank_shift"
+    ],
+    "args": [
+      "burden_features37.py",
+      "6103",
+      "release",
+      "loaded",
+      "rotating",
+      "shift"
+    ],
+    "cpu": 1,
+    "disk": 270,
+    "gpu": 6800,
+    "out": [
+      "burden/input/6103_release.json",
+      "burden/input/6103_loaded.json",
+      "burden/input/6103_rotating.json",
+      "burden/input/6103_shift.json"
+    ],
+    "ram": 4400
+  }
+}

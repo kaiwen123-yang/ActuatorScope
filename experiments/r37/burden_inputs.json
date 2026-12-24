@@ -1,0 +1,102 @@
+{
+  "groups": {
+    "loaded": [
+      3701721,
+      256,
+      "challenge"
+    ],
+    "release": [
+      3701720,
+      256,
+      "id"
+    ],
+    "rotating": [
+      3701722,
+      256,
+      "restart"
+    ],
+    "shift": [
+      3701723,
+      256,
+      "future"
+    ]
+  },
+  "laws": [
+    [
+      "R1",
+      0.25,
+      0.006,
+      0.45,
+      0.003,
+      0.054
+    ],
+    [
+      "R2",
+      0.16,
+      0.012,
+      1.05,
+      0.006,
+      0.041
+    ]
+  ],
+  "prior": 91616,
+  "public": {
+    "loaded": {
+      "hidden": "2eec91d904164e3fc137e41c84df4795cc92e4f3e7c213c02cf958b6d4b582a0",
+      "source": {
+        "tools/r37/burden_data37.py": "462879fa724632e4ba8de8b94a403acc7933fd8105090bb8d158d37a0cd86ce6",
+        "tools/r37/draw37.py": "4279fb427fa0b5d6d4af3507cc71fb23115e74e5f567dbd94a504235e44541c7",
+        "tools/r37/plant37.py": "89749114ab38ddb1dc1d66de5dd8d702a37809c28321cd842e8507df62d469af"
+      },
+      "spec": [
+        3701721,
+        256,
+        "challenge"
+      ],
+      "visible": "1ff736a9ba375903c3740ef964348f4cc3342e85ffba3d5542eb347f15200b29"
+    },
+    "release": {
+      "hidden": "5cfba3f507198e79c84d6c4fadf1d32eb77c88c6d27267269e101b6a18743015",
+      "source": {
+        "tools/r37/burden_data37.py": "462879fa724632e4ba8de8b94a403acc7933fd8105090bb8d158d37a0cd86ce6",
+        "tools/r37/draw37.py": "4279fb427fa0b5d6d4af3507cc71fb23115e74e5f567dbd94a504235e44541c7",
+        "tools/r37/plant37.py": "89749114ab38ddb1dc1d66de5dd8d702a37809c28321cd842e8507df62d469af"
+      },
+      "spec": [
+        3701720,
+        256,
+        "id"
+      ],
+      "visible": "0ed831b5647ef82924fac84cdff0e7b4bbf6283476bd71913f15bfc8191f66d2"
+    },
+    "rotating": {
+      "hidden": "2901225bc431a2de8708f88e3f6c57326ed6e63743403e37b65901ee14151418",
+      "source": {
+        "tools/r37/burden_data37.py": "462879fa724632e4ba8de8b94a403acc7933fd8105090bb8d158d37a0cd86ce6",
+        "tools/r37/draw37.py": "4279fb427fa0b5d6d4af3507cc71fb23115e74e5f567dbd94a504235e44541c7",
+        "tools/r37/plant37.py": "89749114ab38ddb1dc1d66de5dd8d702a37809c28321cd842e8507df62d469af"
+      },
+      "spec": [
+        3701722,
+        256,
+        "restart"
+      ],
+      "visible": "2b8fda8f8d4ec7fe92782f751cb6b3fee326899e3e855be0bec2facf6ff6884d"
+    },
+    "shift": {
+      "hidden": "8124cd0de85a707415c9f894293c4d640c95d5d1ce7c4097d41e745461d8d7c1",
+      "source": {
+        "tools/r37/burden_data37.py": "462879fa724632e4ba8de8b94a403acc7933fd8105090bb8d158d37a0cd86ce6",
+        "tools/r37/draw37.py": "4279fb427fa0b5d6d4af3507cc71fb23115e74e5f567dbd94a504235e44541c7",
+        "tools/r37/plant37.py": "89749114ab38ddb1dc1d66de5dd8d702a37809c28321cd842e8507df62d469af"
+      },
+      "spec": [
+        3701723,
+        256,
+        "future"
+      ],
+      "visible": "6d2d753bd02bb5ae7cfd367b44a4950b17f5499314da6775abffcaa79df532e2"
+    }
+  },
+  "total": 92640
+}

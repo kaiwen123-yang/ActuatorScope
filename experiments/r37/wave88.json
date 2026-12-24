@@ -1,0 +1,19 @@
+{
+  "interval_prefix": {
+    "after": [
+      "update_0_6101_full"
+    ],
+    "args": [
+      "burden_features37.py",
+      "6101",
+      "demo"
+    ],
+    "cpu": 1,
+    "disk": 60,
+    "gpu": 4600,
+    "out": [
+      "burden/input/6101_demo.json"
+    ],
+    "ram": 3600
+  }
+}

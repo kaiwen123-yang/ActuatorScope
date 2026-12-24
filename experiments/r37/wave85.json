@@ -1,0 +1,84 @@
+{
+  "cost_distinct": {
+    "after": [
+      "cost_input_release",
+      "cost_input_loaded",
+      "cost_input_rotating",
+      "cost_input_shift"
+    ],
+    "args": [
+      "burden_data37.py",
+      "distinct"
+    ],
+    "cpu": 1,
+    "disk": 60,
+    "out": [
+      "burden/distinct.json"
+    ],
+    "ram": 2500
+  },
+  "cost_input_loaded": {
+    "after": [
+      "query_table"
+    ],
+    "args": [
+      "burden_data37.py",
+      "generate",
+      "loaded"
+    ],
+    "cpu": 2,
+    "disk": 70,
+    "out": [
+      "burden/observed/loaded.json"
+    ],
+    "ram": 1800
+  },
+  "cost_input_release": {
+    "after": [
+      "query_table"
+    ],
+    "args": [
+      "burden_data37.py",
+      "generate",
+      "release"
+    ],
+    "cpu": 2,
+    "disk": 70,
+    "out": [
+      "burden/observed/release.json"
+    ],
+    "ram": 1800
+  },
+  "cost_input_rotating": {
+    "after": [
+      "query_table"
+    ],
+    "args": [
+      "burden_data37.py",
+      "generate",
+      "rotating"
+    ],
+    "cpu": 2,
+    "disk": 70,
+    "out": [
+      "burden/observed/rotating.json"
+    ],
+    "ram": 1800
+  },
+  "cost_input_shift": {
+    "after": [
+      "query_table"
+    ],
+    "args": [
+      "burden_data37.py",
+      "generate",
+      "shift"
+    ],
+    "cpu": 2,
+    "disk": 70,
+    "out": [
+      "burden/observed/shift.json"
+    ],
+    "ram": 1800
+  }
+}

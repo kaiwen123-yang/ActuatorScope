@@ -1,0 +1,70 @@
+{
+  "cost_bank_loaded": {
+    "after": [
+      "cost_distinct"
+    ],
+    "args": [
+      "burden_data37.py",
+      "bank",
+      "loaded"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 5400,
+    "out": [
+      "burden/bank/loaded.json"
+    ],
+    "ram": 3400
+  },
+  "cost_bank_release": {
+    "after": [
+      "cost_distinct"
+    ],
+    "args": [
+      "burden_data37.py",
+      "bank",
+      "release"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 5400,
+    "out": [
+      "burden/bank/release.json"
+    ],
+    "ram": 3400
+  },
+  "cost_bank_rotating": {
+    "after": [
+      "cost_distinct"
+    ],
+    "args": [
+      "burden_data37.py",
+      "bank",
+      "rotating"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 5400,
+    "out": [
+      "burden/bank/rotating.json"
+    ],
+    "ram": 3400
+  },
+  "cost_bank_shift": {
+    "after": [
+      "cost_distinct"
+    ],
+    "args": [
+      "burden_data37.py",
+      "bank",
+      "shift"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 5400,
+    "out": [
+      "burden/bank/shift.json"
+    ],
+    "ram": 3400
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "frame_labels_0": {
+    "after": [
+      "query_table"
+    ],
+    "args": [
+      "burden_data37.py",
+      "truth",
+      "demo",
+      "validation",
+      "learn00",
+      "learn01",
+      "learn02",
+      "learn03"
+    ],
+    "cpu": 2,
+    "disk": 160,
+    "out": [
+      "burden/teacher/demo.json",
+      "burden/teacher/validation.json",
+      "burden/teacher/learn00.json",
+      "burden/teacher/learn01.json",
+      "burden/teacher/learn02.json",
+      "burden/teacher/learn03.json"
+    ],
+    "ram": 2300
+  },
+  "frame_labels_1": {
+    "after": [
+      "query_table"
+    ],
+    "args": [
+      "burden_data37.py",
+      "truth",
+      "learn04",
+      "learn05",
+      "learn06",
+      "learn07",
+      "learn08",
+      "learn09"
+    ],
+    "cpu": 2,
+    "disk": 160,
+    "out": [
+      "burden/teacher/learn04.json",
+      "burden/teacher/learn05.json",
+      "burden/teacher/learn06.json",
+      "burden/teacher/learn07.json",
+      "burden/teacher/learn08.json",
+      "burden/teacher/learn09.json"
+    ],
+    "ram": 2300
+  },
+  "frame_labels_2": {
+    "after": [
+      "query_table"
+    ],
+    "args": [
+      "burden_data37.py",
+      "truth",
+      "learn10",
+      "learn11",
+      "learn12",
+      "learn13",
+      "learn14",
+      "learn15"
+    ],
+    "cpu": 2,
+    "disk": 160,
+    "out": [
+      "burden/teacher/learn10.json",
+      "burden/teacher/learn11.json",
+      "burden/teacher/learn12.json",
+      "burden/teacher/learn13.json",
+      "burden/teacher/learn14.json",
+      "burden/teacher/learn15.json"
+    ],
+    "ram": 2300
+  },
+  "frame_labels_3": {
+    "after": [
+      "query_table"
+    ],
+    "args": [
+      "burden_data37.py",
+      "truth",
+      "learn16",
+      "learn17",
+      "learn18",
+      "learn19",
+      "learn20",
+      "learn21"
+    ],
+    "cpu": 2,
+    "disk": 160,
+    "out": [
+      "burden/teacher/learn16.json",
+      "burden/teacher/learn17.json",
+      "burden/teacher/learn18.json",
+      "burden/teacher/learn19.json",
+      "burden/teacher/learn20.json",
+      "burden/teacher/learn21.json"
+    ],
+    "ram": 2300
+  },
+  "frame_labels_4": {
+    "after": [
+      "query_table"
+    ],
+    "args": [
+      "burden_data37.py",
+      "truth",
+      "learn22",
+      "learn23"
+    ],
+    "cpu": 2,
+    "disk": 160,
+    "out": [
+      "burden/teacher/learn22.json",
+      "burden/teacher/learn23.json"
+    ],
+    "ram": 2300
+  }
+}

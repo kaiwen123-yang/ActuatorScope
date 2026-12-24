@@ -1,0 +1,19 @@
+{
+  "channel_gradient": {
+    "after": [
+      "frame_labels_0",
+      "interval_prefix"
+    ],
+    "args": [
+      "burden_fit37.py",
+      "pilot"
+    ],
+    "cpu": 1,
+    "disk": 50,
+    "gpu": 4700,
+    "out": [
+      "burden/pilot.json"
+    ],
+    "ram": 2900
+  }
+}
