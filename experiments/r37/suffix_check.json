@@ -1,0 +1,12 @@
+{
+  "baseline_identical": true,
+  "branches": 41,
+  "histories": 32,
+  "issued_identical": true,
+  "max_error": 2.7755575615628914e-17,
+  "source": {
+    "tools/r37/plant37.py": "89749114ab38ddb1dc1d66de5dd8d702a37809c28321cd842e8507df62d469af",
+    "tools/r37/suffix_replay37.py": "315a9bb79b95a7c230ef9acbc3f0975cce018b74b8d6204064a48a4998e82cb1"
+  },
+  "ticks": 20
+}

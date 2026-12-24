@@ -1,0 +1,1405 @@
+{
+  "audit_episode_0_0_0_cloud_0_restart": {
+    "after": [
+      "episode_0_0_0_cloud_0_restart",
+      "branches_check"
+    ],
+    "args": [
+      "suffix_replay37.py",
+      "cloud",
+      "0",
+      "restart",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 2,
+    "disk": 75,
+    "out": [
+      "joint/replay/cloud_0_restart.json"
+    ],
+    "ram": 4300
+  },
+  "audit_episode_0_0_1_port_6101_restart": {
+    "after": [
+      "episode_0_0_1_port_6101_restart",
+      "branches_check"
+    ],
+    "args": [
+      "suffix_replay37.py",
+      "port",
+      "6101",
+      "restart",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 2,
+    "disk": 75,
+    "out": [
+      "joint/replay/port_6101_restart.json"
+    ],
+    "ram": 4300
+  },
+  "audit_episode_0_0_2_full_6101_restart": {
+    "after": [
+      "episode_0_0_2_full_6101_restart",
+      "branches_check"
+    ],
+    "args": [
+      "suffix_replay37.py",
+      "full",
+      "6101",
+      "restart",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 2,
+    "disk": 75,
+    "out": [
+      "joint/replay/full_6101_restart.json"
+    ],
+    "ram": 4300
+  },
+  "audit_episode_0_0_3_equal_5011_restart": {
+    "after": [
+      "episode_0_0_3_equal_5011_restart",
+      "branches_check"
+    ],
+    "args": [
+      "suffix_replay37.py",
+      "equal",
+      "5011",
+      "restart",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 2,
+    "disk": 75,
+    "out": [
+      "joint/replay/equal_5011_restart.json"
+    ],
+    "ram": 4300
+  },
+  "audit_episode_0_0_4_gru37_6101_restart": {
+    "after": [
+      "episode_0_0_4_gru37_6101_restart",
+      "branches_check"
+    ],
+    "args": [
+      "suffix_replay37.py",
+      "gru37",
+      "6101",
+      "restart",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 2,
+    "disk": 75,
+    "out": [
+      "joint/replay/gru37_6101_restart.json"
+    ],
+    "ram": 4300
+  },
+  "audit_episode_0_0_5_mass_6101_retain_dense": {
+    "after": [
+      "episode_0_0_5_mass_6101_retain_dense",
+      "branches_check"
+    ],
+    "args": [
+      "suffix_replay37.py",
+      "mass",
+      "6101",
+      "retain_dense",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 2,
+    "disk": 75,
+    "out": [
+      "joint/replay/mass_6101_retain_dense.json"
+    ],
+    "ram": 4300
+  },
+  "audit_episode_0_0_6_state_6101_retain_dense": {
+    "after": [
+      "episode_0_0_6_state_6101_retain_dense",
+      "branches_check"
+    ],
+    "args": [
+      "suffix_replay37.py",
+      "state",
+      "6101",
+      "retain_dense",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 2,
+    "disk": 75,
+    "out": [
+      "joint/replay/state_6101_retain_dense.json"
+    ],
+    "ram": 4300
+  },
+  "audit_episode_0_0_7_unpaired_6101_retain_dense": {
+    "after": [
+      "episode_0_0_7_unpaired_6101_retain_dense",
+      "branches_check"
+    ],
+    "args": [
+      "suffix_replay37.py",
+      "unpaired",
+      "6101",
+      "retain_dense",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 2,
+    "disk": 75,
+    "out": [
+      "joint/replay/unpaired_6101_retain_dense.json"
+    ],
+    "ram": 4300
+  },
+  "audit_episode_0_1_0_cloud_0_retain": {
+    "after": [
+      "episode_0_1_0_cloud_0_retain",
+      "branches_check"
+    ],
+    "args": [
+      "suffix_replay37.py",
+      "cloud",
+      "0",
+      "retain",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 2,
+    "disk": 75,
+    "out": [
+      "joint/replay/cloud_0_retain.json"
+    ],
+    "ram": 4300
+  },
+  "audit_episode_0_1_1_port_6101_retain": {
+    "after": [
+      "episode_0_1_1_port_6101_retain",
+      "branches_check"
+    ],
+    "args": [
+      "suffix_replay37.py",
+      "port",
+      "6101",
+      "retain",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 2,
+    "disk": 75,
+    "out": [
+      "joint/replay/port_6101_retain.json"
+    ],
+    "ram": 4300
+  },
+  "audit_episode_0_1_2_full_6101_retain": {
+    "after": [
+      "episode_0_1_2_full_6101_retain",
+      "branches_check"
+    ],
+    "args": [
+      "suffix_replay37.py",
+      "full",
+      "6101",
+      "retain",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 2,
+    "disk": 75,
+    "out": [
+      "joint/replay/full_6101_retain.json"
+    ],
+    "ram": 4300
+  },
+  "audit_episode_0_1_3_equal_5011_retain": {
+    "after": [
+      "episode_0_1_3_equal_5011_retain",
+      "branches_check"
+    ],
+    "args": [
+      "suffix_replay37.py",
+      "equal",
+      "5011",
+      "retain",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 2,
+    "disk": 75,
+    "out": [
+      "joint/replay/equal_5011_retain.json"
+    ],
+    "ram": 4300
+  },
+  "audit_episode_0_1_4_gru37_6101_retain": {
+    "after": [
+      "episode_0_1_4_gru37_6101_retain",
+      "branches_check"
+    ],
+    "args": [
+      "suffix_replay37.py",
+      "gru37",
+      "6101",
+      "retain",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 2,
+    "disk": 75,
+    "out": [
+      "joint/replay/gru37_6101_retain.json"
+    ],
+    "ram": 4300
+  },
+  "audit_episode_0_2_0_cloud_0_restart_dense": {
+    "after": [
+      "episode_0_2_0_cloud_0_restart_dense",
+      "branches_check"
+    ],
+    "args": [
+      "suffix_replay37.py",
+      "cloud",
+      "0",
+      "restart_dense",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 2,
+    "disk": 75,
+    "out": [
+      "joint/replay/cloud_0_restart_dense.json"
+    ],
+    "ram": 4300
+  },
+  "audit_episode_0_2_1_port_6101_restart_dense": {
+    "after": [
+      "episode_0_2_1_port_6101_restart_dense",
+      "branches_check"
+    ],
+    "args": [
+      "suffix_replay37.py",
+      "port",
+      "6101",
+      "restart_dense",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 2,
+    "disk": 75,
+    "out": [
+      "joint/replay/port_6101_restart_dense.json"
+    ],
+    "ram": 4300
+  },
+  "audit_episode_0_2_2_full_6101_restart_dense": {
+    "after": [
+      "episode_0_2_2_full_6101_restart_dense",
+      "branches_check"
+    ],
+    "args": [
+      "suffix_replay37.py",
+      "full",
+      "6101",
+      "restart_dense",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 2,
+    "disk": 75,
+    "out": [
+      "joint/replay/full_6101_restart_dense.json"
+    ],
+    "ram": 4300
+  },
+  "audit_episode_0_2_3_equal_5011_restart_dense": {
+    "after": [
+      "episode_0_2_3_equal_5011_restart_dense",
+      "branches_check"
+    ],
+    "args": [
+      "suffix_replay37.py",
+      "equal",
+      "5011",
+      "restart_dense",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 2,
+    "disk": 75,
+    "out": [
+      "joint/replay/equal_5011_restart_dense.json"
+    ],
+    "ram": 4300
+  },
+  "audit_episode_0_2_4_gru37_6101_restart_dense": {
+    "after": [
+      "episode_0_2_4_gru37_6101_restart_dense",
+      "branches_check"
+    ],
+    "args": [
+      "suffix_replay37.py",
+      "gru37",
+      "6101",
+      "restart_dense",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 2,
+    "disk": 75,
+    "out": [
+      "joint/replay/gru37_6101_restart_dense.json"
+    ],
+    "ram": 4300
+  },
+  "audit_episode_0_3_0_cloud_0_retain_dense": {
+    "after": [
+      "episode_0_3_0_cloud_0_retain_dense",
+      "branches_check"
+    ],
+    "args": [
+      "suffix_replay37.py",
+      "cloud",
+      "0",
+      "retain_dense",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 2,
+    "disk": 75,
+    "out": [
+      "joint/replay/cloud_0_retain_dense.json"
+    ],
+    "ram": 4300
+  },
+  "audit_episode_0_3_1_port_6101_retain_dense": {
+    "after": [
+      "episode_0_3_1_port_6101_retain_dense",
+      "branches_check"
+    ],
+    "args": [
+      "suffix_replay37.py",
+      "port",
+      "6101",
+      "retain_dense",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 2,
+    "disk": 75,
+    "out": [
+      "joint/replay/port_6101_retain_dense.json"
+    ],
+    "ram": 4300
+  },
+  "audit_episode_0_3_2_full_6101_retain_dense": {
+    "after": [
+      "episode_0_3_2_full_6101_retain_dense",
+      "branches_check"
+    ],
+    "args": [
+      "suffix_replay37.py",
+      "full",
+      "6101",
+      "retain_dense",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 2,
+    "disk": 75,
+    "out": [
+      "joint/replay/full_6101_retain_dense.json"
+    ],
+    "ram": 4300
+  },
+  "audit_episode_0_3_3_equal_5011_retain_dense": {
+    "after": [
+      "episode_0_3_3_equal_5011_retain_dense",
+      "branches_check"
+    ],
+    "args": [
+      "suffix_replay37.py",
+      "equal",
+      "5011",
+      "retain_dense",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 2,
+    "disk": 75,
+    "out": [
+      "joint/replay/equal_5011_retain_dense.json"
+    ],
+    "ram": 4300
+  },
+  "audit_episode_0_3_4_gru37_6101_retain_dense": {
+    "after": [
+      "episode_0_3_4_gru37_6101_retain_dense",
+      "branches_check"
+    ],
+    "args": [
+      "suffix_replay37.py",
+      "gru37",
+      "6101",
+      "retain_dense",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 2,
+    "disk": 75,
+    "out": [
+      "joint/replay/gru37_6101_retain_dense.json"
+    ],
+    "ram": 4300
+  },
+  "audit_episode_1_0_1_port_6102_restart": {
+    "after": [
+      "episode_1_0_1_port_6102_restart",
+      "branches_check"
+    ],
+    "args": [
+      "suffix_replay37.py",
+      "port",
+      "6102",
+      "restart",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 2,
+    "disk": 75,
+    "out": [
+      "joint/replay/port_6102_restart.json"
+    ],
+    "ram": 4300
+  },
+  "audit_episode_1_0_2_full_6102_restart": {
+    "after": [
+      "episode_1_0_2_full_6102_restart",
+      "branches_check"
+    ],
+    "args": [
+      "suffix_replay37.py",
+      "full",
+      "6102",
+      "restart",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 2,
+    "disk": 75,
+    "out": [
+      "joint/replay/full_6102_restart.json"
+    ],
+    "ram": 4300
+  },
+  "audit_episode_1_0_3_equal_5012_restart": {
+    "after": [
+      "episode_1_0_3_equal_5012_restart",
+      "branches_check"
+    ],
+    "args": [
+      "suffix_replay37.py",
+      "equal",
+      "5012",
+      "restart",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 2,
+    "disk": 75,
+    "out": [
+      "joint/replay/equal_5012_restart.json"
+    ],
+    "ram": 4300
+  },
+  "audit_episode_1_0_4_gru37_6102_restart": {
+    "after": [
+      "episode_1_0_4_gru37_6102_restart",
+      "branches_check"
+    ],
+    "args": [
+      "suffix_replay37.py",
+      "gru37",
+      "6102",
+      "restart",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 2,
+    "disk": 75,
+    "out": [
+      "joint/replay/gru37_6102_restart.json"
+    ],
+    "ram": 4300
+  },
+  "audit_episode_1_0_5_mass_6102_retain_dense": {
+    "after": [
+      "episode_1_0_5_mass_6102_retain_dense",
+      "branches_check"
+    ],
+    "args": [
+      "suffix_replay37.py",
+      "mass",
+      "6102",
+      "retain_dense",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 2,
+    "disk": 75,
+    "out": [
+      "joint/replay/mass_6102_retain_dense.json"
+    ],
+    "ram": 4300
+  },
+  "audit_episode_1_0_6_state_6102_retain_dense": {
+    "after": [
+      "episode_1_0_6_state_6102_retain_dense",
+      "branches_check"
+    ],
+    "args": [
+      "suffix_replay37.py",
+      "state",
+      "6102",
+      "retain_dense",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 2,
+    "disk": 75,
+    "out": [
+      "joint/replay/state_6102_retain_dense.json"
+    ],
+    "ram": 4300
+  },
+  "audit_episode_1_0_7_unpaired_6102_retain_dense": {
+    "after": [
+      "episode_1_0_7_unpaired_6102_retain_dense",
+      "branches_check"
+    ],
+    "args": [
+      "suffix_replay37.py",
+      "unpaired",
+      "6102",
+      "retain_dense",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 2,
+    "disk": 75,
+    "out": [
+      "joint/replay/unpaired_6102_retain_dense.json"
+    ],
+    "ram": 4300
+  },
+  "audit_episode_1_1_1_port_6102_retain": {
+    "after": [
+      "episode_1_1_1_port_6102_retain",
+      "branches_check"
+    ],
+    "args": [
+      "suffix_replay37.py",
+      "port",
+      "6102",
+      "retain",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 2,
+    "disk": 75,
+    "out": [
+      "joint/replay/port_6102_retain.json"
+    ],
+    "ram": 4300
+  },
+  "audit_episode_1_1_2_full_6102_retain": {
+    "after": [
+      "episode_1_1_2_full_6102_retain",
+      "branches_check"
+    ],
+    "args": [
+      "suffix_replay37.py",
+      "full",
+      "6102",
+      "retain",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 2,
+    "disk": 75,
+    "out": [
+      "joint/replay/full_6102_retain.json"
+    ],
+    "ram": 4300
+  },
+  "audit_episode_1_1_3_equal_5012_retain": {
+    "after": [
+      "episode_1_1_3_equal_5012_retain",
+      "branches_check"
+    ],
+    "args": [
+      "suffix_replay37.py",
+      "equal",
+      "5012",
+      "retain",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 2,
+    "disk": 75,
+    "out": [
+      "joint/replay/equal_5012_retain.json"
+    ],
+    "ram": 4300
+  },
+  "audit_episode_1_1_4_gru37_6102_retain": {
+    "after": [
+      "episode_1_1_4_gru37_6102_retain",
+      "branches_check"
+    ],
+    "args": [
+      "suffix_replay37.py",
+      "gru37",
+      "6102",
+      "retain",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 2,
+    "disk": 75,
+    "out": [
+      "joint/replay/gru37_6102_retain.json"
+    ],
+    "ram": 4300
+  },
+  "audit_episode_1_2_1_port_6102_restart_dense": {
+    "after": [
+      "episode_1_2_1_port_6102_restart_dense",
+      "branches_check"
+    ],
+    "args": [
+      "suffix_replay37.py",
+      "port",
+      "6102",
+      "restart_dense",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 2,
+    "disk": 75,
+    "out": [
+      "joint/replay/port_6102_restart_dense.json"
+    ],
+    "ram": 4300
+  },
+  "audit_episode_1_2_2_full_6102_restart_dense": {
+    "after": [
+      "episode_1_2_2_full_6102_restart_dense",
+      "branches_check"
+    ],
+    "args": [
+      "suffix_replay37.py",
+      "full",
+      "6102",
+      "restart_dense",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 2,
+    "disk": 75,
+    "out": [
+      "joint/replay/full_6102_restart_dense.json"
+    ],
+    "ram": 4300
+  },
+  "audit_episode_1_2_3_equal_5012_restart_dense": {
+    "after": [
+      "episode_1_2_3_equal_5012_restart_dense",
+      "branches_check"
+    ],
+    "args": [
+      "suffix_replay37.py",
+      "equal",
+      "5012",
+      "restart_dense",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 2,
+    "disk": 75,
+    "out": [
+      "joint/replay/equal_5012_restart_dense.json"
+    ],
+    "ram": 4300
+  },
+  "audit_episode_1_2_4_gru37_6102_restart_dense": {
+    "after": [
+      "episode_1_2_4_gru37_6102_restart_dense",
+      "branches_check"
+    ],
+    "args": [
+      "suffix_replay37.py",
+      "gru37",
+      "6102",
+      "restart_dense",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 2,
+    "disk": 75,
+    "out": [
+      "joint/replay/gru37_6102_restart_dense.json"
+    ],
+    "ram": 4300
+  },
+  "audit_episode_1_3_1_port_6102_retain_dense": {
+    "after": [
+      "episode_1_3_1_port_6102_retain_dense",
+      "branches_check"
+    ],
+    "args": [
+      "suffix_replay37.py",
+      "port",
+      "6102",
+      "retain_dense",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 2,
+    "disk": 75,
+    "out": [
+      "joint/replay/port_6102_retain_dense.json"
+    ],
+    "ram": 4300
+  },
+  "audit_episode_1_3_2_full_6102_retain_dense": {
+    "after": [
+      "episode_1_3_2_full_6102_retain_dense",
+      "branches_check"
+    ],
+    "args": [
+      "suffix_replay37.py",
+      "full",
+      "6102",
+      "retain_dense",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 2,
+    "disk": 75,
+    "out": [
+      "joint/replay/full_6102_retain_dense.json"
+    ],
+    "ram": 4300
+  },
+  "audit_episode_1_3_3_equal_5012_retain_dense": {
+    "after": [
+      "episode_1_3_3_equal_5012_retain_dense",
+      "branches_check"
+    ],
+    "args": [
+      "suffix_replay37.py",
+      "equal",
+      "5012",
+      "retain_dense",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 2,
+    "disk": 75,
+    "out": [
+      "joint/replay/equal_5012_retain_dense.json"
+    ],
+    "ram": 4300
+  },
+  "audit_episode_1_3_4_gru37_6102_retain_dense": {
+    "after": [
+      "episode_1_3_4_gru37_6102_retain_dense",
+      "branches_check"
+    ],
+    "args": [
+      "suffix_replay37.py",
+      "gru37",
+      "6102",
+      "retain_dense",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 2,
+    "disk": 75,
+    "out": [
+      "joint/replay/gru37_6102_retain_dense.json"
+    ],
+    "ram": 4300
+  },
+  "audit_episode_2_0_1_port_6103_restart": {
+    "after": [
+      "episode_2_0_1_port_6103_restart",
+      "branches_check"
+    ],
+    "args": [
+      "suffix_replay37.py",
+      "port",
+      "6103",
+      "restart",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 2,
+    "disk": 75,
+    "out": [
+      "joint/replay/port_6103_restart.json"
+    ],
+    "ram": 4300
+  },
+  "audit_episode_2_0_2_full_6103_restart": {
+    "after": [
+      "episode_2_0_2_full_6103_restart",
+      "branches_check"
+    ],
+    "args": [
+      "suffix_replay37.py",
+      "full",
+      "6103",
+      "restart",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 2,
+    "disk": 75,
+    "out": [
+      "joint/replay/full_6103_restart.json"
+    ],
+    "ram": 4300
+  },
+  "audit_episode_2_0_3_equal_5013_restart": {
+    "after": [
+      "episode_2_0_3_equal_5013_restart",
+      "branches_check"
+    ],
+    "args": [
+      "suffix_replay37.py",
+      "equal",
+      "5013",
+      "restart",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 2,
+    "disk": 75,
+    "out": [
+      "joint/replay/equal_5013_restart.json"
+    ],
+    "ram": 4300
+  },
+  "audit_episode_2_0_4_gru37_6103_restart": {
+    "after": [
+      "episode_2_0_4_gru37_6103_restart",
+      "branches_check"
+    ],
+    "args": [
+      "suffix_replay37.py",
+      "gru37",
+      "6103",
+      "restart",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 2,
+    "disk": 75,
+    "out": [
+      "joint/replay/gru37_6103_restart.json"
+    ],
+    "ram": 4300
+  },
+  "audit_episode_2_0_5_mass_6103_retain_dense": {
+    "after": [
+      "episode_2_0_5_mass_6103_retain_dense",
+      "branches_check"
+    ],
+    "args": [
+      "suffix_replay37.py",
+      "mass",
+      "6103",
+      "retain_dense",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 2,
+    "disk": 75,
+    "out": [
+      "joint/replay/mass_6103_retain_dense.json"
+    ],
+    "ram": 4300
+  },
+  "audit_episode_2_0_6_state_6103_retain_dense": {
+    "after": [
+      "episode_2_0_6_state_6103_retain_dense",
+      "branches_check"
+    ],
+    "args": [
+      "suffix_replay37.py",
+      "state",
+      "6103",
+      "retain_dense",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 2,
+    "disk": 75,
+    "out": [
+      "joint/replay/state_6103_retain_dense.json"
+    ],
+    "ram": 4300
+  },
+  "audit_episode_2_0_7_unpaired_6103_retain_dense": {
+    "after": [
+      "episode_2_0_7_unpaired_6103_retain_dense",
+      "branches_check"
+    ],
+    "args": [
+      "suffix_replay37.py",
+      "unpaired",
+      "6103",
+      "retain_dense",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 2,
+    "disk": 75,
+    "out": [
+      "joint/replay/unpaired_6103_retain_dense.json"
+    ],
+    "ram": 4300
+  },
+  "audit_episode_2_1_1_port_6103_retain": {
+    "after": [
+      "episode_2_1_1_port_6103_retain",
+      "branches_check"
+    ],
+    "args": [
+      "suffix_replay37.py",
+      "port",
+      "6103",
+      "retain",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 2,
+    "disk": 75,
+    "out": [
+      "joint/replay/port_6103_retain.json"
+    ],
+    "ram": 4300
+  },
+  "audit_episode_2_1_2_full_6103_retain": {
+    "after": [
+      "episode_2_1_2_full_6103_retain",
+      "branches_check"
+    ],
+    "args": [
+      "suffix_replay37.py",
+      "full",
+      "6103",
+      "retain",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 2,
+    "disk": 75,
+    "out": [
+      "joint/replay/full_6103_retain.json"
+    ],
+    "ram": 4300
+  },
+  "audit_episode_2_1_3_equal_5013_retain": {
+    "after": [
+      "episode_2_1_3_equal_5013_retain",
+      "branches_check"
+    ],
+    "args": [
+      "suffix_replay37.py",
+      "equal",
+      "5013",
+      "retain",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 2,
+    "disk": 75,
+    "out": [
+      "joint/replay/equal_5013_retain.json"
+    ],
+    "ram": 4300
+  },
+  "audit_episode_2_1_4_gru37_6103_retain": {
+    "after": [
+      "episode_2_1_4_gru37_6103_retain",
+      "branches_check"
+    ],
+    "args": [
+      "suffix_replay37.py",
+      "gru37",
+      "6103",
+      "retain",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 2,
+    "disk": 75,
+    "out": [
+      "joint/replay/gru37_6103_retain.json"
+    ],
+    "ram": 4300
+  },
+  "audit_episode_2_2_1_port_6103_restart_dense": {
+    "after": [
+      "episode_2_2_1_port_6103_restart_dense",
+      "branches_check"
+    ],
+    "args": [
+      "suffix_replay37.py",
+      "port",
+      "6103",
+      "restart_dense",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 2,
+    "disk": 75,
+    "out": [
+      "joint/replay/port_6103_restart_dense.json"
+    ],
+    "ram": 4300
+  },
+  "audit_episode_2_2_2_full_6103_restart_dense": {
+    "after": [
+      "episode_2_2_2_full_6103_restart_dense",
+      "branches_check"
+    ],
+    "args": [
+      "suffix_replay37.py",
+      "full",
+      "6103",
+      "restart_dense",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 2,
+    "disk": 75,
+    "out": [
+      "joint/replay/full_6103_restart_dense.json"
+    ],
+    "ram": 4300
+  },
+  "audit_episode_2_2_3_equal_5013_restart_dense": {
+    "after": [
+      "episode_2_2_3_equal_5013_restart_dense",
+      "branches_check"
+    ],
+    "args": [
+      "suffix_replay37.py",
+      "equal",
+      "5013",
+      "restart_dense",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 2,
+    "disk": 75,
+    "out": [
+      "joint/replay/equal_5013_restart_dense.json"
+    ],
+    "ram": 4300
+  },
+  "audit_episode_2_2_4_gru37_6103_restart_dense": {
+    "after": [
+      "episode_2_2_4_gru37_6103_restart_dense",
+      "branches_check"
+    ],
+    "args": [
+      "suffix_replay37.py",
+      "gru37",
+      "6103",
+      "restart_dense",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 2,
+    "disk": 75,
+    "out": [
+      "joint/replay/gru37_6103_restart_dense.json"
+    ],
+    "ram": 4300
+  },
+  "audit_episode_2_3_1_port_6103_retain_dense": {
+    "after": [
+      "episode_2_3_1_port_6103_retain_dense",
+      "branches_check"
+    ],
+    "args": [
+      "suffix_replay37.py",
+      "port",
+      "6103",
+      "retain_dense",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 2,
+    "disk": 75,
+    "out": [
+      "joint/replay/port_6103_retain_dense.json"
+    ],
+    "ram": 4300
+  },
+  "audit_episode_2_3_2_full_6103_retain_dense": {
+    "after": [
+      "episode_2_3_2_full_6103_retain_dense",
+      "branches_check"
+    ],
+    "args": [
+      "suffix_replay37.py",
+      "full",
+      "6103",
+      "retain_dense",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 2,
+    "disk": 75,
+    "out": [
+      "joint/replay/full_6103_retain_dense.json"
+    ],
+    "ram": 4300
+  },
+  "audit_episode_2_3_3_equal_5013_retain_dense": {
+    "after": [
+      "episode_2_3_3_equal_5013_retain_dense",
+      "branches_check"
+    ],
+    "args": [
+      "suffix_replay37.py",
+      "equal",
+      "5013",
+      "retain_dense",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 2,
+    "disk": 75,
+    "out": [
+      "joint/replay/equal_5013_retain_dense.json"
+    ],
+    "ram": 4300
+  },
+  "audit_episode_2_3_4_gru37_6103_retain_dense": {
+    "after": [
+      "episode_2_3_4_gru37_6103_retain_dense",
+      "branches_check"
+    ],
+    "args": [
+      "suffix_replay37.py",
+      "gru37",
+      "6103",
+      "retain_dense",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 2,
+    "disk": 75,
+    "out": [
+      "joint/replay/gru37_6103_retain_dense.json"
+    ],
+    "ram": 4300
+  }
+}

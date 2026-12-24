@@ -1,0 +1,17 @@
+{
+  "branches_check": {
+    "after": [
+      "suffix_check"
+    ],
+    "args": [
+      "suffix_replay37.py",
+      "check"
+    ],
+    "cpu": 1,
+    "gpu": 3100,
+    "out": [
+      "joint/replay/pilot.json"
+    ],
+    "ram": 3600
+  }
+}
