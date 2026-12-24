@@ -1,0 +1,3842 @@
+{
+  "latency_0_6101_composed_joint_change": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_revision_composed"
+    ],
+    "args": [
+      "latency37.py",
+      "composed",
+      "6101",
+      "joint_change",
+      "0"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/composed_6101_joint_change_0.json"
+    ],
+    "ram": 2450
+  },
+  "latency_0_6101_composed_unannounced": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_revision_composed"
+    ],
+    "args": [
+      "latency37.py",
+      "composed",
+      "6101",
+      "unannounced",
+      "0"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/composed_6101_unannounced_0.json"
+    ],
+    "ram": 2450
+  },
+  "latency_0_6101_composed_wave": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_revision_composed"
+    ],
+    "args": [
+      "latency37.py",
+      "composed",
+      "6101",
+      "wave",
+      "0"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/composed_6101_wave_0.json"
+    ],
+    "ram": 2450
+  },
+  "latency_0_6101_composed_weighted": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_revision_composed"
+    ],
+    "args": [
+      "latency37.py",
+      "composed",
+      "6101",
+      "weighted",
+      "0"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/composed_6101_weighted_0.json"
+    ],
+    "ram": 2450
+  },
+  "latency_0_6101_full_joint_change": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_revision_full"
+    ],
+    "args": [
+      "latency37.py",
+      "full",
+      "6101",
+      "joint_change",
+      "0"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/full_6101_joint_change_0.json"
+    ],
+    "ram": 2450
+  },
+  "latency_0_6101_full_unannounced": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_revision_full"
+    ],
+    "args": [
+      "latency37.py",
+      "full",
+      "6101",
+      "unannounced",
+      "0"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/full_6101_unannounced_0.json"
+    ],
+    "ram": 2450
+  },
+  "latency_0_6101_full_wave": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_revision_full"
+    ],
+    "args": [
+      "latency37.py",
+      "full",
+      "6101",
+      "wave",
+      "0"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/full_6101_wave_0.json"
+    ],
+    "ram": 2450
+  },
+  "latency_0_6101_full_weighted": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_revision_full"
+    ],
+    "args": [
+      "latency37.py",
+      "full",
+      "6101",
+      "weighted",
+      "0"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/full_6101_weighted_0.json"
+    ],
+    "ram": 2450
+  },
+  "latency_0_6102_composed_joint_change": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_live_test_composed_6102"
+    ],
+    "args": [
+      "latency37.py",
+      "composed",
+      "6102",
+      "joint_change",
+      "0"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/composed_6102_joint_change_0.json"
+    ],
+    "ram": 2450
+  },
+  "latency_0_6102_composed_unannounced": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_live_test_composed_6102"
+    ],
+    "args": [
+      "latency37.py",
+      "composed",
+      "6102",
+      "unannounced",
+      "0"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/composed_6102_unannounced_0.json"
+    ],
+    "ram": 2450
+  },
+  "latency_0_6102_composed_wave": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_live_test_composed_6102"
+    ],
+    "args": [
+      "latency37.py",
+      "composed",
+      "6102",
+      "wave",
+      "0"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/composed_6102_wave_0.json"
+    ],
+    "ram": 2450
+  },
+  "latency_0_6102_composed_weighted": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_live_test_composed_6102"
+    ],
+    "args": [
+      "latency37.py",
+      "composed",
+      "6102",
+      "weighted",
+      "0"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/composed_6102_weighted_0.json"
+    ],
+    "ram": 2450
+  },
+  "latency_0_6102_full_joint_change": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_full_quadrature_6102"
+    ],
+    "args": [
+      "latency37.py",
+      "full",
+      "6102",
+      "joint_change",
+      "0"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/full_6102_joint_change_0.json"
+    ],
+    "ram": 2450
+  },
+  "latency_0_6102_full_unannounced": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_full_quadrature_6102"
+    ],
+    "args": [
+      "latency37.py",
+      "full",
+      "6102",
+      "unannounced",
+      "0"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/full_6102_unannounced_0.json"
+    ],
+    "ram": 2450
+  },
+  "latency_0_6102_full_wave": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_full_quadrature_6102"
+    ],
+    "args": [
+      "latency37.py",
+      "full",
+      "6102",
+      "wave",
+      "0"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/full_6102_wave_0.json"
+    ],
+    "ram": 2450
+  },
+  "latency_0_6102_full_weighted": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_full_quadrature_6102"
+    ],
+    "args": [
+      "latency37.py",
+      "full",
+      "6102",
+      "weighted",
+      "0"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/full_6102_weighted_0.json"
+    ],
+    "ram": 2450
+  },
+  "latency_0_6103_composed_joint_change": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_live_test_composed_6103"
+    ],
+    "args": [
+      "latency37.py",
+      "composed",
+      "6103",
+      "joint_change",
+      "0"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/composed_6103_joint_change_0.json"
+    ],
+    "ram": 2450
+  },
+  "latency_0_6103_composed_unannounced": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_live_test_composed_6103"
+    ],
+    "args": [
+      "latency37.py",
+      "composed",
+      "6103",
+      "unannounced",
+      "0"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/composed_6103_unannounced_0.json"
+    ],
+    "ram": 2450
+  },
+  "latency_0_6103_composed_wave": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_live_test_composed_6103"
+    ],
+    "args": [
+      "latency37.py",
+      "composed",
+      "6103",
+      "wave",
+      "0"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/composed_6103_wave_0.json"
+    ],
+    "ram": 2450
+  },
+  "latency_0_6103_composed_weighted": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_live_test_composed_6103"
+    ],
+    "args": [
+      "latency37.py",
+      "composed",
+      "6103",
+      "weighted",
+      "0"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/composed_6103_weighted_0.json"
+    ],
+    "ram": 2450
+  },
+  "latency_0_6103_full_joint_change": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_full_quadrature_6103"
+    ],
+    "args": [
+      "latency37.py",
+      "full",
+      "6103",
+      "joint_change",
+      "0"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/full_6103_joint_change_0.json"
+    ],
+    "ram": 2450
+  },
+  "latency_0_6103_full_unannounced": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_full_quadrature_6103"
+    ],
+    "args": [
+      "latency37.py",
+      "full",
+      "6103",
+      "unannounced",
+      "0"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/full_6103_unannounced_0.json"
+    ],
+    "ram": 2450
+  },
+  "latency_0_6103_full_wave": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_full_quadrature_6103"
+    ],
+    "args": [
+      "latency37.py",
+      "full",
+      "6103",
+      "wave",
+      "0"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/full_6103_wave_0.json"
+    ],
+    "ram": 2450
+  },
+  "latency_0_6103_full_weighted": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_full_quadrature_6103"
+    ],
+    "args": [
+      "latency37.py",
+      "full",
+      "6103",
+      "weighted",
+      "0"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/full_6103_weighted_0.json"
+    ],
+    "ram": 2450
+  },
+  "latency_1_6101_composed_joint_change": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_revision_composed"
+    ],
+    "args": [
+      "latency37.py",
+      "composed",
+      "6101",
+      "joint_change",
+      "32"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/composed_6101_joint_change_32.json"
+    ],
+    "ram": 2450
+  },
+  "latency_1_6101_composed_unannounced": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_revision_composed"
+    ],
+    "args": [
+      "latency37.py",
+      "composed",
+      "6101",
+      "unannounced",
+      "32"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/composed_6101_unannounced_32.json"
+    ],
+    "ram": 2450
+  },
+  "latency_1_6101_composed_wave": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_revision_composed"
+    ],
+    "args": [
+      "latency37.py",
+      "composed",
+      "6101",
+      "wave",
+      "32"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/composed_6101_wave_32.json"
+    ],
+    "ram": 2450
+  },
+  "latency_1_6101_composed_weighted": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_revision_composed"
+    ],
+    "args": [
+      "latency37.py",
+      "composed",
+      "6101",
+      "weighted",
+      "32"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/composed_6101_weighted_32.json"
+    ],
+    "ram": 2450
+  },
+  "latency_1_6101_full_joint_change": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_revision_full"
+    ],
+    "args": [
+      "latency37.py",
+      "full",
+      "6101",
+      "joint_change",
+      "32"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/full_6101_joint_change_32.json"
+    ],
+    "ram": 2450
+  },
+  "latency_1_6101_full_unannounced": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_revision_full"
+    ],
+    "args": [
+      "latency37.py",
+      "full",
+      "6101",
+      "unannounced",
+      "32"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/full_6101_unannounced_32.json"
+    ],
+    "ram": 2450
+  },
+  "latency_1_6101_full_wave": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_revision_full"
+    ],
+    "args": [
+      "latency37.py",
+      "full",
+      "6101",
+      "wave",
+      "32"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/full_6101_wave_32.json"
+    ],
+    "ram": 2450
+  },
+  "latency_1_6101_full_weighted": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_revision_full"
+    ],
+    "args": [
+      "latency37.py",
+      "full",
+      "6101",
+      "weighted",
+      "32"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/full_6101_weighted_32.json"
+    ],
+    "ram": 2450
+  },
+  "latency_1_6102_composed_joint_change": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_live_test_composed_6102"
+    ],
+    "args": [
+      "latency37.py",
+      "composed",
+      "6102",
+      "joint_change",
+      "32"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/composed_6102_joint_change_32.json"
+    ],
+    "ram": 2450
+  },
+  "latency_1_6102_composed_unannounced": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_live_test_composed_6102"
+    ],
+    "args": [
+      "latency37.py",
+      "composed",
+      "6102",
+      "unannounced",
+      "32"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/composed_6102_unannounced_32.json"
+    ],
+    "ram": 2450
+  },
+  "latency_1_6102_composed_wave": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_live_test_composed_6102"
+    ],
+    "args": [
+      "latency37.py",
+      "composed",
+      "6102",
+      "wave",
+      "32"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/composed_6102_wave_32.json"
+    ],
+    "ram": 2450
+  },
+  "latency_1_6102_composed_weighted": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_live_test_composed_6102"
+    ],
+    "args": [
+      "latency37.py",
+      "composed",
+      "6102",
+      "weighted",
+      "32"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/composed_6102_weighted_32.json"
+    ],
+    "ram": 2450
+  },
+  "latency_1_6102_full_joint_change": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_full_quadrature_6102"
+    ],
+    "args": [
+      "latency37.py",
+      "full",
+      "6102",
+      "joint_change",
+      "32"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/full_6102_joint_change_32.json"
+    ],
+    "ram": 2450
+  },
+  "latency_1_6102_full_unannounced": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_full_quadrature_6102"
+    ],
+    "args": [
+      "latency37.py",
+      "full",
+      "6102",
+      "unannounced",
+      "32"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/full_6102_unannounced_32.json"
+    ],
+    "ram": 2450
+  },
+  "latency_1_6102_full_wave": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_full_quadrature_6102"
+    ],
+    "args": [
+      "latency37.py",
+      "full",
+      "6102",
+      "wave",
+      "32"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/full_6102_wave_32.json"
+    ],
+    "ram": 2450
+  },
+  "latency_1_6102_full_weighted": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_full_quadrature_6102"
+    ],
+    "args": [
+      "latency37.py",
+      "full",
+      "6102",
+      "weighted",
+      "32"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/full_6102_weighted_32.json"
+    ],
+    "ram": 2450
+  },
+  "latency_1_6103_composed_joint_change": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_live_test_composed_6103"
+    ],
+    "args": [
+      "latency37.py",
+      "composed",
+      "6103",
+      "joint_change",
+      "32"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/composed_6103_joint_change_32.json"
+    ],
+    "ram": 2450
+  },
+  "latency_1_6103_composed_unannounced": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_live_test_composed_6103"
+    ],
+    "args": [
+      "latency37.py",
+      "composed",
+      "6103",
+      "unannounced",
+      "32"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/composed_6103_unannounced_32.json"
+    ],
+    "ram": 2450
+  },
+  "latency_1_6103_composed_wave": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_live_test_composed_6103"
+    ],
+    "args": [
+      "latency37.py",
+      "composed",
+      "6103",
+      "wave",
+      "32"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/composed_6103_wave_32.json"
+    ],
+    "ram": 2450
+  },
+  "latency_1_6103_composed_weighted": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_live_test_composed_6103"
+    ],
+    "args": [
+      "latency37.py",
+      "composed",
+      "6103",
+      "weighted",
+      "32"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/composed_6103_weighted_32.json"
+    ],
+    "ram": 2450
+  },
+  "latency_1_6103_full_joint_change": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_full_quadrature_6103"
+    ],
+    "args": [
+      "latency37.py",
+      "full",
+      "6103",
+      "joint_change",
+      "32"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/full_6103_joint_change_32.json"
+    ],
+    "ram": 2450
+  },
+  "latency_1_6103_full_unannounced": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_full_quadrature_6103"
+    ],
+    "args": [
+      "latency37.py",
+      "full",
+      "6103",
+      "unannounced",
+      "32"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/full_6103_unannounced_32.json"
+    ],
+    "ram": 2450
+  },
+  "latency_1_6103_full_wave": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_full_quadrature_6103"
+    ],
+    "args": [
+      "latency37.py",
+      "full",
+      "6103",
+      "wave",
+      "32"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/full_6103_wave_32.json"
+    ],
+    "ram": 2450
+  },
+  "latency_1_6103_full_weighted": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_full_quadrature_6103"
+    ],
+    "args": [
+      "latency37.py",
+      "full",
+      "6103",
+      "weighted",
+      "32"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/full_6103_weighted_32.json"
+    ],
+    "ram": 2450
+  },
+  "latency_2_6101_composed_joint_change": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_revision_composed"
+    ],
+    "args": [
+      "latency37.py",
+      "composed",
+      "6101",
+      "joint_change",
+      "64"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/composed_6101_joint_change_64.json"
+    ],
+    "ram": 2450
+  },
+  "latency_2_6101_composed_unannounced": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_revision_composed"
+    ],
+    "args": [
+      "latency37.py",
+      "composed",
+      "6101",
+      "unannounced",
+      "64"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/composed_6101_unannounced_64.json"
+    ],
+    "ram": 2450
+  },
+  "latency_2_6101_composed_wave": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_revision_composed"
+    ],
+    "args": [
+      "latency37.py",
+      "composed",
+      "6101",
+      "wave",
+      "64"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/composed_6101_wave_64.json"
+    ],
+    "ram": 2450
+  },
+  "latency_2_6101_composed_weighted": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_revision_composed"
+    ],
+    "args": [
+      "latency37.py",
+      "composed",
+      "6101",
+      "weighted",
+      "64"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/composed_6101_weighted_64.json"
+    ],
+    "ram": 2450
+  },
+  "latency_2_6101_full_joint_change": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_revision_full"
+    ],
+    "args": [
+      "latency37.py",
+      "full",
+      "6101",
+      "joint_change",
+      "64"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/full_6101_joint_change_64.json"
+    ],
+    "ram": 2450
+  },
+  "latency_2_6101_full_unannounced": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_revision_full"
+    ],
+    "args": [
+      "latency37.py",
+      "full",
+      "6101",
+      "unannounced",
+      "64"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/full_6101_unannounced_64.json"
+    ],
+    "ram": 2450
+  },
+  "latency_2_6101_full_wave": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_revision_full"
+    ],
+    "args": [
+      "latency37.py",
+      "full",
+      "6101",
+      "wave",
+      "64"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/full_6101_wave_64.json"
+    ],
+    "ram": 2450
+  },
+  "latency_2_6101_full_weighted": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_revision_full"
+    ],
+    "args": [
+      "latency37.py",
+      "full",
+      "6101",
+      "weighted",
+      "64"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/full_6101_weighted_64.json"
+    ],
+    "ram": 2450
+  },
+  "latency_2_6102_composed_joint_change": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_live_test_composed_6102"
+    ],
+    "args": [
+      "latency37.py",
+      "composed",
+      "6102",
+      "joint_change",
+      "64"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/composed_6102_joint_change_64.json"
+    ],
+    "ram": 2450
+  },
+  "latency_2_6102_composed_unannounced": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_live_test_composed_6102"
+    ],
+    "args": [
+      "latency37.py",
+      "composed",
+      "6102",
+      "unannounced",
+      "64"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/composed_6102_unannounced_64.json"
+    ],
+    "ram": 2450
+  },
+  "latency_2_6102_composed_wave": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_live_test_composed_6102"
+    ],
+    "args": [
+      "latency37.py",
+      "composed",
+      "6102",
+      "wave",
+      "64"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/composed_6102_wave_64.json"
+    ],
+    "ram": 2450
+  },
+  "latency_2_6102_composed_weighted": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_live_test_composed_6102"
+    ],
+    "args": [
+      "latency37.py",
+      "composed",
+      "6102",
+      "weighted",
+      "64"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/composed_6102_weighted_64.json"
+    ],
+    "ram": 2450
+  },
+  "latency_2_6102_full_joint_change": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_full_quadrature_6102"
+    ],
+    "args": [
+      "latency37.py",
+      "full",
+      "6102",
+      "joint_change",
+      "64"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/full_6102_joint_change_64.json"
+    ],
+    "ram": 2450
+  },
+  "latency_2_6102_full_unannounced": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_full_quadrature_6102"
+    ],
+    "args": [
+      "latency37.py",
+      "full",
+      "6102",
+      "unannounced",
+      "64"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/full_6102_unannounced_64.json"
+    ],
+    "ram": 2450
+  },
+  "latency_2_6102_full_wave": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_full_quadrature_6102"
+    ],
+    "args": [
+      "latency37.py",
+      "full",
+      "6102",
+      "wave",
+      "64"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/full_6102_wave_64.json"
+    ],
+    "ram": 2450
+  },
+  "latency_2_6102_full_weighted": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_full_quadrature_6102"
+    ],
+    "args": [
+      "latency37.py",
+      "full",
+      "6102",
+      "weighted",
+      "64"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/full_6102_weighted_64.json"
+    ],
+    "ram": 2450
+  },
+  "latency_2_6103_composed_joint_change": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_live_test_composed_6103"
+    ],
+    "args": [
+      "latency37.py",
+      "composed",
+      "6103",
+      "joint_change",
+      "64"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/composed_6103_joint_change_64.json"
+    ],
+    "ram": 2450
+  },
+  "latency_2_6103_composed_unannounced": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_live_test_composed_6103"
+    ],
+    "args": [
+      "latency37.py",
+      "composed",
+      "6103",
+      "unannounced",
+      "64"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/composed_6103_unannounced_64.json"
+    ],
+    "ram": 2450
+  },
+  "latency_2_6103_composed_wave": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_live_test_composed_6103"
+    ],
+    "args": [
+      "latency37.py",
+      "composed",
+      "6103",
+      "wave",
+      "64"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/composed_6103_wave_64.json"
+    ],
+    "ram": 2450
+  },
+  "latency_2_6103_composed_weighted": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_live_test_composed_6103"
+    ],
+    "args": [
+      "latency37.py",
+      "composed",
+      "6103",
+      "weighted",
+      "64"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/composed_6103_weighted_64.json"
+    ],
+    "ram": 2450
+  },
+  "latency_2_6103_full_joint_change": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_full_quadrature_6103"
+    ],
+    "args": [
+      "latency37.py",
+      "full",
+      "6103",
+      "joint_change",
+      "64"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/full_6103_joint_change_64.json"
+    ],
+    "ram": 2450
+  },
+  "latency_2_6103_full_unannounced": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_full_quadrature_6103"
+    ],
+    "args": [
+      "latency37.py",
+      "full",
+      "6103",
+      "unannounced",
+      "64"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/full_6103_unannounced_64.json"
+    ],
+    "ram": 2450
+  },
+  "latency_2_6103_full_wave": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_full_quadrature_6103"
+    ],
+    "args": [
+      "latency37.py",
+      "full",
+      "6103",
+      "wave",
+      "64"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/full_6103_wave_64.json"
+    ],
+    "ram": 2450
+  },
+  "latency_2_6103_full_weighted": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_full_quadrature_6103"
+    ],
+    "args": [
+      "latency37.py",
+      "full",
+      "6103",
+      "weighted",
+      "64"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/full_6103_weighted_64.json"
+    ],
+    "ram": 2450
+  },
+  "latency_3_6101_composed_joint_change": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_revision_composed"
+    ],
+    "args": [
+      "latency37.py",
+      "composed",
+      "6101",
+      "joint_change",
+      "96"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/composed_6101_joint_change_96.json"
+    ],
+    "ram": 2450
+  },
+  "latency_3_6101_composed_unannounced": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_revision_composed"
+    ],
+    "args": [
+      "latency37.py",
+      "composed",
+      "6101",
+      "unannounced",
+      "96"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/composed_6101_unannounced_96.json"
+    ],
+    "ram": 2450
+  },
+  "latency_3_6101_composed_wave": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_revision_composed"
+    ],
+    "args": [
+      "latency37.py",
+      "composed",
+      "6101",
+      "wave",
+      "96"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/composed_6101_wave_96.json"
+    ],
+    "ram": 2450
+  },
+  "latency_3_6101_composed_weighted": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_revision_composed"
+    ],
+    "args": [
+      "latency37.py",
+      "composed",
+      "6101",
+      "weighted",
+      "96"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/composed_6101_weighted_96.json"
+    ],
+    "ram": 2450
+  },
+  "latency_3_6101_full_joint_change": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_revision_full"
+    ],
+    "args": [
+      "latency37.py",
+      "full",
+      "6101",
+      "joint_change",
+      "96"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/full_6101_joint_change_96.json"
+    ],
+    "ram": 2450
+  },
+  "latency_3_6101_full_unannounced": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_revision_full"
+    ],
+    "args": [
+      "latency37.py",
+      "full",
+      "6101",
+      "unannounced",
+      "96"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/full_6101_unannounced_96.json"
+    ],
+    "ram": 2450
+  },
+  "latency_3_6101_full_wave": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_revision_full"
+    ],
+    "args": [
+      "latency37.py",
+      "full",
+      "6101",
+      "wave",
+      "96"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/full_6101_wave_96.json"
+    ],
+    "ram": 2450
+  },
+  "latency_3_6101_full_weighted": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_revision_full"
+    ],
+    "args": [
+      "latency37.py",
+      "full",
+      "6101",
+      "weighted",
+      "96"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/full_6101_weighted_96.json"
+    ],
+    "ram": 2450
+  },
+  "latency_3_6102_composed_joint_change": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_live_test_composed_6102"
+    ],
+    "args": [
+      "latency37.py",
+      "composed",
+      "6102",
+      "joint_change",
+      "96"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/composed_6102_joint_change_96.json"
+    ],
+    "ram": 2450
+  },
+  "latency_3_6102_composed_unannounced": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_live_test_composed_6102"
+    ],
+    "args": [
+      "latency37.py",
+      "composed",
+      "6102",
+      "unannounced",
+      "96"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/composed_6102_unannounced_96.json"
+    ],
+    "ram": 2450
+  },
+  "latency_3_6102_composed_wave": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_live_test_composed_6102"
+    ],
+    "args": [
+      "latency37.py",
+      "composed",
+      "6102",
+      "wave",
+      "96"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/composed_6102_wave_96.json"
+    ],
+    "ram": 2450
+  },
+  "latency_3_6102_composed_weighted": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_live_test_composed_6102"
+    ],
+    "args": [
+      "latency37.py",
+      "composed",
+      "6102",
+      "weighted",
+      "96"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/composed_6102_weighted_96.json"
+    ],
+    "ram": 2450
+  },
+  "latency_3_6102_full_joint_change": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_full_quadrature_6102"
+    ],
+    "args": [
+      "latency37.py",
+      "full",
+      "6102",
+      "joint_change",
+      "96"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/full_6102_joint_change_96.json"
+    ],
+    "ram": 2450
+  },
+  "latency_3_6102_full_unannounced": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_full_quadrature_6102"
+    ],
+    "args": [
+      "latency37.py",
+      "full",
+      "6102",
+      "unannounced",
+      "96"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/full_6102_unannounced_96.json"
+    ],
+    "ram": 2450
+  },
+  "latency_3_6102_full_wave": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_full_quadrature_6102"
+    ],
+    "args": [
+      "latency37.py",
+      "full",
+      "6102",
+      "wave",
+      "96"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/full_6102_wave_96.json"
+    ],
+    "ram": 2450
+  },
+  "latency_3_6102_full_weighted": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_full_quadrature_6102"
+    ],
+    "args": [
+      "latency37.py",
+      "full",
+      "6102",
+      "weighted",
+      "96"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/full_6102_weighted_96.json"
+    ],
+    "ram": 2450
+  },
+  "latency_3_6103_composed_joint_change": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_live_test_composed_6103"
+    ],
+    "args": [
+      "latency37.py",
+      "composed",
+      "6103",
+      "joint_change",
+      "96"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/composed_6103_joint_change_96.json"
+    ],
+    "ram": 2450
+  },
+  "latency_3_6103_composed_unannounced": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_live_test_composed_6103"
+    ],
+    "args": [
+      "latency37.py",
+      "composed",
+      "6103",
+      "unannounced",
+      "96"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/composed_6103_unannounced_96.json"
+    ],
+    "ram": 2450
+  },
+  "latency_3_6103_composed_wave": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_live_test_composed_6103"
+    ],
+    "args": [
+      "latency37.py",
+      "composed",
+      "6103",
+      "wave",
+      "96"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/composed_6103_wave_96.json"
+    ],
+    "ram": 2450
+  },
+  "latency_3_6103_composed_weighted": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_live_test_composed_6103"
+    ],
+    "args": [
+      "latency37.py",
+      "composed",
+      "6103",
+      "weighted",
+      "96"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/composed_6103_weighted_96.json"
+    ],
+    "ram": 2450
+  },
+  "latency_3_6103_full_joint_change": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_full_quadrature_6103"
+    ],
+    "args": [
+      "latency37.py",
+      "full",
+      "6103",
+      "joint_change",
+      "96"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/full_6103_joint_change_96.json"
+    ],
+    "ram": 2450
+  },
+  "latency_3_6103_full_unannounced": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_full_quadrature_6103"
+    ],
+    "args": [
+      "latency37.py",
+      "full",
+      "6103",
+      "unannounced",
+      "96"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/full_6103_unannounced_96.json"
+    ],
+    "ram": 2450
+  },
+  "latency_3_6103_full_wave": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_full_quadrature_6103"
+    ],
+    "args": [
+      "latency37.py",
+      "full",
+      "6103",
+      "wave",
+      "96"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/full_6103_wave_96.json"
+    ],
+    "ram": 2450
+  },
+  "latency_3_6103_full_weighted": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_full_quadrature_6103"
+    ],
+    "args": [
+      "latency37.py",
+      "full",
+      "6103",
+      "weighted",
+      "96"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/full_6103_weighted_96.json"
+    ],
+    "ram": 2450
+  },
+  "latency_4_6101_composed_joint_change": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_revision_composed"
+    ],
+    "args": [
+      "latency37.py",
+      "composed",
+      "6101",
+      "joint_change",
+      "128"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/composed_6101_joint_change_128.json"
+    ],
+    "ram": 2450
+  },
+  "latency_4_6101_composed_unannounced": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_revision_composed"
+    ],
+    "args": [
+      "latency37.py",
+      "composed",
+      "6101",
+      "unannounced",
+      "128"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/composed_6101_unannounced_128.json"
+    ],
+    "ram": 2450
+  },
+  "latency_4_6101_composed_wave": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_revision_composed"
+    ],
+    "args": [
+      "latency37.py",
+      "composed",
+      "6101",
+      "wave",
+      "128"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/composed_6101_wave_128.json"
+    ],
+    "ram": 2450
+  },
+  "latency_4_6101_composed_weighted": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_revision_composed"
+    ],
+    "args": [
+      "latency37.py",
+      "composed",
+      "6101",
+      "weighted",
+      "128"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/composed_6101_weighted_128.json"
+    ],
+    "ram": 2450
+  },
+  "latency_4_6101_full_joint_change": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_revision_full"
+    ],
+    "args": [
+      "latency37.py",
+      "full",
+      "6101",
+      "joint_change",
+      "128"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/full_6101_joint_change_128.json"
+    ],
+    "ram": 2450
+  },
+  "latency_4_6101_full_unannounced": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_revision_full"
+    ],
+    "args": [
+      "latency37.py",
+      "full",
+      "6101",
+      "unannounced",
+      "128"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/full_6101_unannounced_128.json"
+    ],
+    "ram": 2450
+  },
+  "latency_4_6101_full_wave": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_revision_full"
+    ],
+    "args": [
+      "latency37.py",
+      "full",
+      "6101",
+      "wave",
+      "128"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/full_6101_wave_128.json"
+    ],
+    "ram": 2450
+  },
+  "latency_4_6101_full_weighted": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_revision_full"
+    ],
+    "args": [
+      "latency37.py",
+      "full",
+      "6101",
+      "weighted",
+      "128"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/full_6101_weighted_128.json"
+    ],
+    "ram": 2450
+  },
+  "latency_4_6102_composed_joint_change": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_live_test_composed_6102"
+    ],
+    "args": [
+      "latency37.py",
+      "composed",
+      "6102",
+      "joint_change",
+      "128"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/composed_6102_joint_change_128.json"
+    ],
+    "ram": 2450
+  },
+  "latency_4_6102_composed_unannounced": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_live_test_composed_6102"
+    ],
+    "args": [
+      "latency37.py",
+      "composed",
+      "6102",
+      "unannounced",
+      "128"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/composed_6102_unannounced_128.json"
+    ],
+    "ram": 2450
+  },
+  "latency_4_6102_composed_wave": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_live_test_composed_6102"
+    ],
+    "args": [
+      "latency37.py",
+      "composed",
+      "6102",
+      "wave",
+      "128"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/composed_6102_wave_128.json"
+    ],
+    "ram": 2450
+  },
+  "latency_4_6102_composed_weighted": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_live_test_composed_6102"
+    ],
+    "args": [
+      "latency37.py",
+      "composed",
+      "6102",
+      "weighted",
+      "128"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/composed_6102_weighted_128.json"
+    ],
+    "ram": 2450
+  },
+  "latency_4_6102_full_joint_change": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_full_quadrature_6102"
+    ],
+    "args": [
+      "latency37.py",
+      "full",
+      "6102",
+      "joint_change",
+      "128"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/full_6102_joint_change_128.json"
+    ],
+    "ram": 2450
+  },
+  "latency_4_6102_full_unannounced": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_full_quadrature_6102"
+    ],
+    "args": [
+      "latency37.py",
+      "full",
+      "6102",
+      "unannounced",
+      "128"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/full_6102_unannounced_128.json"
+    ],
+    "ram": 2450
+  },
+  "latency_4_6102_full_wave": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_full_quadrature_6102"
+    ],
+    "args": [
+      "latency37.py",
+      "full",
+      "6102",
+      "wave",
+      "128"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/full_6102_wave_128.json"
+    ],
+    "ram": 2450
+  },
+  "latency_4_6102_full_weighted": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_full_quadrature_6102"
+    ],
+    "args": [
+      "latency37.py",
+      "full",
+      "6102",
+      "weighted",
+      "128"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/full_6102_weighted_128.json"
+    ],
+    "ram": 2450
+  },
+  "latency_4_6103_composed_joint_change": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_live_test_composed_6103"
+    ],
+    "args": [
+      "latency37.py",
+      "composed",
+      "6103",
+      "joint_change",
+      "128"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/composed_6103_joint_change_128.json"
+    ],
+    "ram": 2450
+  },
+  "latency_4_6103_composed_unannounced": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_live_test_composed_6103"
+    ],
+    "args": [
+      "latency37.py",
+      "composed",
+      "6103",
+      "unannounced",
+      "128"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/composed_6103_unannounced_128.json"
+    ],
+    "ram": 2450
+  },
+  "latency_4_6103_composed_wave": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_live_test_composed_6103"
+    ],
+    "args": [
+      "latency37.py",
+      "composed",
+      "6103",
+      "wave",
+      "128"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/composed_6103_wave_128.json"
+    ],
+    "ram": 2450
+  },
+  "latency_4_6103_composed_weighted": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_live_test_composed_6103"
+    ],
+    "args": [
+      "latency37.py",
+      "composed",
+      "6103",
+      "weighted",
+      "128"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/composed_6103_weighted_128.json"
+    ],
+    "ram": 2450
+  },
+  "latency_4_6103_full_joint_change": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_full_quadrature_6103"
+    ],
+    "args": [
+      "latency37.py",
+      "full",
+      "6103",
+      "joint_change",
+      "128"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/full_6103_joint_change_128.json"
+    ],
+    "ram": 2450
+  },
+  "latency_4_6103_full_unannounced": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_full_quadrature_6103"
+    ],
+    "args": [
+      "latency37.py",
+      "full",
+      "6103",
+      "unannounced",
+      "128"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/full_6103_unannounced_128.json"
+    ],
+    "ram": 2450
+  },
+  "latency_4_6103_full_wave": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_full_quadrature_6103"
+    ],
+    "args": [
+      "latency37.py",
+      "full",
+      "6103",
+      "wave",
+      "128"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/full_6103_wave_128.json"
+    ],
+    "ram": 2450
+  },
+  "latency_4_6103_full_weighted": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_full_quadrature_6103"
+    ],
+    "args": [
+      "latency37.py",
+      "full",
+      "6103",
+      "weighted",
+      "128"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/full_6103_weighted_128.json"
+    ],
+    "ram": 2450
+  },
+  "latency_5_6101_composed_joint_change": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_revision_composed"
+    ],
+    "args": [
+      "latency37.py",
+      "composed",
+      "6101",
+      "joint_change",
+      "160"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/composed_6101_joint_change_160.json"
+    ],
+    "ram": 2450
+  },
+  "latency_5_6101_composed_unannounced": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_revision_composed"
+    ],
+    "args": [
+      "latency37.py",
+      "composed",
+      "6101",
+      "unannounced",
+      "160"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/composed_6101_unannounced_160.json"
+    ],
+    "ram": 2450
+  },
+  "latency_5_6101_composed_wave": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_revision_composed"
+    ],
+    "args": [
+      "latency37.py",
+      "composed",
+      "6101",
+      "wave",
+      "160"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/composed_6101_wave_160.json"
+    ],
+    "ram": 2450
+  },
+  "latency_5_6101_composed_weighted": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_revision_composed"
+    ],
+    "args": [
+      "latency37.py",
+      "composed",
+      "6101",
+      "weighted",
+      "160"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/composed_6101_weighted_160.json"
+    ],
+    "ram": 2450
+  },
+  "latency_5_6101_full_joint_change": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_revision_full"
+    ],
+    "args": [
+      "latency37.py",
+      "full",
+      "6101",
+      "joint_change",
+      "160"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/full_6101_joint_change_160.json"
+    ],
+    "ram": 2450
+  },
+  "latency_5_6101_full_unannounced": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_revision_full"
+    ],
+    "args": [
+      "latency37.py",
+      "full",
+      "6101",
+      "unannounced",
+      "160"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/full_6101_unannounced_160.json"
+    ],
+    "ram": 2450
+  },
+  "latency_5_6101_full_wave": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_revision_full"
+    ],
+    "args": [
+      "latency37.py",
+      "full",
+      "6101",
+      "wave",
+      "160"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/full_6101_wave_160.json"
+    ],
+    "ram": 2450
+  },
+  "latency_5_6101_full_weighted": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_revision_full"
+    ],
+    "args": [
+      "latency37.py",
+      "full",
+      "6101",
+      "weighted",
+      "160"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/full_6101_weighted_160.json"
+    ],
+    "ram": 2450
+  },
+  "latency_5_6102_composed_joint_change": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_live_test_composed_6102"
+    ],
+    "args": [
+      "latency37.py",
+      "composed",
+      "6102",
+      "joint_change",
+      "160"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/composed_6102_joint_change_160.json"
+    ],
+    "ram": 2450
+  },
+  "latency_5_6102_composed_unannounced": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_live_test_composed_6102"
+    ],
+    "args": [
+      "latency37.py",
+      "composed",
+      "6102",
+      "unannounced",
+      "160"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/composed_6102_unannounced_160.json"
+    ],
+    "ram": 2450
+  },
+  "latency_5_6102_composed_wave": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_live_test_composed_6102"
+    ],
+    "args": [
+      "latency37.py",
+      "composed",
+      "6102",
+      "wave",
+      "160"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/composed_6102_wave_160.json"
+    ],
+    "ram": 2450
+  },
+  "latency_5_6102_composed_weighted": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_live_test_composed_6102"
+    ],
+    "args": [
+      "latency37.py",
+      "composed",
+      "6102",
+      "weighted",
+      "160"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/composed_6102_weighted_160.json"
+    ],
+    "ram": 2450
+  },
+  "latency_5_6102_full_joint_change": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_full_quadrature_6102"
+    ],
+    "args": [
+      "latency37.py",
+      "full",
+      "6102",
+      "joint_change",
+      "160"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/full_6102_joint_change_160.json"
+    ],
+    "ram": 2450
+  },
+  "latency_5_6102_full_unannounced": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_full_quadrature_6102"
+    ],
+    "args": [
+      "latency37.py",
+      "full",
+      "6102",
+      "unannounced",
+      "160"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/full_6102_unannounced_160.json"
+    ],
+    "ram": 2450
+  },
+  "latency_5_6102_full_wave": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_full_quadrature_6102"
+    ],
+    "args": [
+      "latency37.py",
+      "full",
+      "6102",
+      "wave",
+      "160"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/full_6102_wave_160.json"
+    ],
+    "ram": 2450
+  },
+  "latency_5_6102_full_weighted": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_full_quadrature_6102"
+    ],
+    "args": [
+      "latency37.py",
+      "full",
+      "6102",
+      "weighted",
+      "160"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/full_6102_weighted_160.json"
+    ],
+    "ram": 2450
+  },
+  "latency_5_6103_composed_joint_change": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_live_test_composed_6103"
+    ],
+    "args": [
+      "latency37.py",
+      "composed",
+      "6103",
+      "joint_change",
+      "160"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/composed_6103_joint_change_160.json"
+    ],
+    "ram": 2450
+  },
+  "latency_5_6103_composed_unannounced": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_live_test_composed_6103"
+    ],
+    "args": [
+      "latency37.py",
+      "composed",
+      "6103",
+      "unannounced",
+      "160"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/composed_6103_unannounced_160.json"
+    ],
+    "ram": 2450
+  },
+  "latency_5_6103_composed_wave": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_live_test_composed_6103"
+    ],
+    "args": [
+      "latency37.py",
+      "composed",
+      "6103",
+      "wave",
+      "160"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/composed_6103_wave_160.json"
+    ],
+    "ram": 2450
+  },
+  "latency_5_6103_composed_weighted": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_live_test_composed_6103"
+    ],
+    "args": [
+      "latency37.py",
+      "composed",
+      "6103",
+      "weighted",
+      "160"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/composed_6103_weighted_160.json"
+    ],
+    "ram": 2450
+  },
+  "latency_5_6103_full_joint_change": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_full_quadrature_6103"
+    ],
+    "args": [
+      "latency37.py",
+      "full",
+      "6103",
+      "joint_change",
+      "160"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/full_6103_joint_change_160.json"
+    ],
+    "ram": 2450
+  },
+  "latency_5_6103_full_unannounced": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_full_quadrature_6103"
+    ],
+    "args": [
+      "latency37.py",
+      "full",
+      "6103",
+      "unannounced",
+      "160"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/full_6103_unannounced_160.json"
+    ],
+    "ram": 2450
+  },
+  "latency_5_6103_full_wave": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_full_quadrature_6103"
+    ],
+    "args": [
+      "latency37.py",
+      "full",
+      "6103",
+      "wave",
+      "160"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/full_6103_wave_160.json"
+    ],
+    "ram": 2450
+  },
+  "latency_5_6103_full_weighted": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_full_quadrature_6103"
+    ],
+    "args": [
+      "latency37.py",
+      "full",
+      "6103",
+      "weighted",
+      "160"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/full_6103_weighted_160.json"
+    ],
+    "ram": 2450
+  },
+  "latency_6_6101_composed_joint_change": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_revision_composed"
+    ],
+    "args": [
+      "latency37.py",
+      "composed",
+      "6101",
+      "joint_change",
+      "192"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/composed_6101_joint_change_192.json"
+    ],
+    "ram": 2450
+  },
+  "latency_6_6101_composed_unannounced": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_revision_composed"
+    ],
+    "args": [
+      "latency37.py",
+      "composed",
+      "6101",
+      "unannounced",
+      "192"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/composed_6101_unannounced_192.json"
+    ],
+    "ram": 2450
+  },
+  "latency_6_6101_composed_wave": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_revision_composed"
+    ],
+    "args": [
+      "latency37.py",
+      "composed",
+      "6101",
+      "wave",
+      "192"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/composed_6101_wave_192.json"
+    ],
+    "ram": 2450
+  },
+  "latency_6_6101_composed_weighted": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_revision_composed"
+    ],
+    "args": [
+      "latency37.py",
+      "composed",
+      "6101",
+      "weighted",
+      "192"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/composed_6101_weighted_192.json"
+    ],
+    "ram": 2450
+  },
+  "latency_6_6101_full_joint_change": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_revision_full"
+    ],
+    "args": [
+      "latency37.py",
+      "full",
+      "6101",
+      "joint_change",
+      "192"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/full_6101_joint_change_192.json"
+    ],
+    "ram": 2450
+  },
+  "latency_6_6101_full_unannounced": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_revision_full"
+    ],
+    "args": [
+      "latency37.py",
+      "full",
+      "6101",
+      "unannounced",
+      "192"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/full_6101_unannounced_192.json"
+    ],
+    "ram": 2450
+  },
+  "latency_6_6101_full_wave": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_revision_full"
+    ],
+    "args": [
+      "latency37.py",
+      "full",
+      "6101",
+      "wave",
+      "192"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/full_6101_wave_192.json"
+    ],
+    "ram": 2450
+  },
+  "latency_6_6101_full_weighted": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_revision_full"
+    ],
+    "args": [
+      "latency37.py",
+      "full",
+      "6101",
+      "weighted",
+      "192"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/full_6101_weighted_192.json"
+    ],
+    "ram": 2450
+  },
+  "latency_6_6102_composed_joint_change": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_live_test_composed_6102"
+    ],
+    "args": [
+      "latency37.py",
+      "composed",
+      "6102",
+      "joint_change",
+      "192"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/composed_6102_joint_change_192.json"
+    ],
+    "ram": 2450
+  },
+  "latency_6_6102_composed_unannounced": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_live_test_composed_6102"
+    ],
+    "args": [
+      "latency37.py",
+      "composed",
+      "6102",
+      "unannounced",
+      "192"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/composed_6102_unannounced_192.json"
+    ],
+    "ram": 2450
+  },
+  "latency_6_6102_composed_wave": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_live_test_composed_6102"
+    ],
+    "args": [
+      "latency37.py",
+      "composed",
+      "6102",
+      "wave",
+      "192"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/composed_6102_wave_192.json"
+    ],
+    "ram": 2450
+  },
+  "latency_6_6102_composed_weighted": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_live_test_composed_6102"
+    ],
+    "args": [
+      "latency37.py",
+      "composed",
+      "6102",
+      "weighted",
+      "192"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/composed_6102_weighted_192.json"
+    ],
+    "ram": 2450
+  },
+  "latency_6_6102_full_joint_change": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_full_quadrature_6102"
+    ],
+    "args": [
+      "latency37.py",
+      "full",
+      "6102",
+      "joint_change",
+      "192"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/full_6102_joint_change_192.json"
+    ],
+    "ram": 2450
+  },
+  "latency_6_6102_full_unannounced": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_full_quadrature_6102"
+    ],
+    "args": [
+      "latency37.py",
+      "full",
+      "6102",
+      "unannounced",
+      "192"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/full_6102_unannounced_192.json"
+    ],
+    "ram": 2450
+  },
+  "latency_6_6102_full_wave": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_full_quadrature_6102"
+    ],
+    "args": [
+      "latency37.py",
+      "full",
+      "6102",
+      "wave",
+      "192"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/full_6102_wave_192.json"
+    ],
+    "ram": 2450
+  },
+  "latency_6_6102_full_weighted": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_full_quadrature_6102"
+    ],
+    "args": [
+      "latency37.py",
+      "full",
+      "6102",
+      "weighted",
+      "192"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/full_6102_weighted_192.json"
+    ],
+    "ram": 2450
+  },
+  "latency_6_6103_composed_joint_change": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_live_test_composed_6103"
+    ],
+    "args": [
+      "latency37.py",
+      "composed",
+      "6103",
+      "joint_change",
+      "192"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/composed_6103_joint_change_192.json"
+    ],
+    "ram": 2450
+  },
+  "latency_6_6103_composed_unannounced": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_live_test_composed_6103"
+    ],
+    "args": [
+      "latency37.py",
+      "composed",
+      "6103",
+      "unannounced",
+      "192"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/composed_6103_unannounced_192.json"
+    ],
+    "ram": 2450
+  },
+  "latency_6_6103_composed_wave": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_live_test_composed_6103"
+    ],
+    "args": [
+      "latency37.py",
+      "composed",
+      "6103",
+      "wave",
+      "192"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/composed_6103_wave_192.json"
+    ],
+    "ram": 2450
+  },
+  "latency_6_6103_composed_weighted": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_live_test_composed_6103"
+    ],
+    "args": [
+      "latency37.py",
+      "composed",
+      "6103",
+      "weighted",
+      "192"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/composed_6103_weighted_192.json"
+    ],
+    "ram": 2450
+  },
+  "latency_6_6103_full_joint_change": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_full_quadrature_6103"
+    ],
+    "args": [
+      "latency37.py",
+      "full",
+      "6103",
+      "joint_change",
+      "192"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/full_6103_joint_change_192.json"
+    ],
+    "ram": 2450
+  },
+  "latency_6_6103_full_unannounced": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_full_quadrature_6103"
+    ],
+    "args": [
+      "latency37.py",
+      "full",
+      "6103",
+      "unannounced",
+      "192"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/full_6103_unannounced_192.json"
+    ],
+    "ram": 2450
+  },
+  "latency_6_6103_full_wave": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_full_quadrature_6103"
+    ],
+    "args": [
+      "latency37.py",
+      "full",
+      "6103",
+      "wave",
+      "192"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/full_6103_wave_192.json"
+    ],
+    "ram": 2450
+  },
+  "latency_6_6103_full_weighted": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_full_quadrature_6103"
+    ],
+    "args": [
+      "latency37.py",
+      "full",
+      "6103",
+      "weighted",
+      "192"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/full_6103_weighted_192.json"
+    ],
+    "ram": 2450
+  },
+  "latency_7_6101_composed_joint_change": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_revision_composed"
+    ],
+    "args": [
+      "latency37.py",
+      "composed",
+      "6101",
+      "joint_change",
+      "224"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/composed_6101_joint_change_224.json"
+    ],
+    "ram": 2450
+  },
+  "latency_7_6101_composed_unannounced": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_revision_composed"
+    ],
+    "args": [
+      "latency37.py",
+      "composed",
+      "6101",
+      "unannounced",
+      "224"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/composed_6101_unannounced_224.json"
+    ],
+    "ram": 2450
+  },
+  "latency_7_6101_composed_wave": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_revision_composed"
+    ],
+    "args": [
+      "latency37.py",
+      "composed",
+      "6101",
+      "wave",
+      "224"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/composed_6101_wave_224.json"
+    ],
+    "ram": 2450
+  },
+  "latency_7_6101_composed_weighted": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_revision_composed"
+    ],
+    "args": [
+      "latency37.py",
+      "composed",
+      "6101",
+      "weighted",
+      "224"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/composed_6101_weighted_224.json"
+    ],
+    "ram": 2450
+  },
+  "latency_7_6101_full_joint_change": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_revision_full"
+    ],
+    "args": [
+      "latency37.py",
+      "full",
+      "6101",
+      "joint_change",
+      "224"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/full_6101_joint_change_224.json"
+    ],
+    "ram": 2450
+  },
+  "latency_7_6101_full_unannounced": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_revision_full"
+    ],
+    "args": [
+      "latency37.py",
+      "full",
+      "6101",
+      "unannounced",
+      "224"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/full_6101_unannounced_224.json"
+    ],
+    "ram": 2450
+  },
+  "latency_7_6101_full_wave": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_revision_full"
+    ],
+    "args": [
+      "latency37.py",
+      "full",
+      "6101",
+      "wave",
+      "224"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/full_6101_wave_224.json"
+    ],
+    "ram": 2450
+  },
+  "latency_7_6101_full_weighted": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_revision_full"
+    ],
+    "args": [
+      "latency37.py",
+      "full",
+      "6101",
+      "weighted",
+      "224"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/full_6101_weighted_224.json"
+    ],
+    "ram": 2450
+  },
+  "latency_7_6102_composed_joint_change": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_live_test_composed_6102"
+    ],
+    "args": [
+      "latency37.py",
+      "composed",
+      "6102",
+      "joint_change",
+      "224"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/composed_6102_joint_change_224.json"
+    ],
+    "ram": 2450
+  },
+  "latency_7_6102_composed_unannounced": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_live_test_composed_6102"
+    ],
+    "args": [
+      "latency37.py",
+      "composed",
+      "6102",
+      "unannounced",
+      "224"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/composed_6102_unannounced_224.json"
+    ],
+    "ram": 2450
+  },
+  "latency_7_6102_composed_wave": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_live_test_composed_6102"
+    ],
+    "args": [
+      "latency37.py",
+      "composed",
+      "6102",
+      "wave",
+      "224"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/composed_6102_wave_224.json"
+    ],
+    "ram": 2450
+  },
+  "latency_7_6102_composed_weighted": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_live_test_composed_6102"
+    ],
+    "args": [
+      "latency37.py",
+      "composed",
+      "6102",
+      "weighted",
+      "224"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/composed_6102_weighted_224.json"
+    ],
+    "ram": 2450
+  },
+  "latency_7_6102_full_joint_change": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_full_quadrature_6102"
+    ],
+    "args": [
+      "latency37.py",
+      "full",
+      "6102",
+      "joint_change",
+      "224"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/full_6102_joint_change_224.json"
+    ],
+    "ram": 2450
+  },
+  "latency_7_6102_full_unannounced": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_full_quadrature_6102"
+    ],
+    "args": [
+      "latency37.py",
+      "full",
+      "6102",
+      "unannounced",
+      "224"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/full_6102_unannounced_224.json"
+    ],
+    "ram": 2450
+  },
+  "latency_7_6102_full_wave": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_full_quadrature_6102"
+    ],
+    "args": [
+      "latency37.py",
+      "full",
+      "6102",
+      "wave",
+      "224"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/full_6102_wave_224.json"
+    ],
+    "ram": 2450
+  },
+  "latency_7_6102_full_weighted": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_full_quadrature_6102"
+    ],
+    "args": [
+      "latency37.py",
+      "full",
+      "6102",
+      "weighted",
+      "224"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/full_6102_weighted_224.json"
+    ],
+    "ram": 2450
+  },
+  "latency_7_6103_composed_joint_change": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_live_test_composed_6103"
+    ],
+    "args": [
+      "latency37.py",
+      "composed",
+      "6103",
+      "joint_change",
+      "224"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/composed_6103_joint_change_224.json"
+    ],
+    "ram": 2450
+  },
+  "latency_7_6103_composed_unannounced": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_live_test_composed_6103"
+    ],
+    "args": [
+      "latency37.py",
+      "composed",
+      "6103",
+      "unannounced",
+      "224"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/composed_6103_unannounced_224.json"
+    ],
+    "ram": 2450
+  },
+  "latency_7_6103_composed_wave": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_live_test_composed_6103"
+    ],
+    "args": [
+      "latency37.py",
+      "composed",
+      "6103",
+      "wave",
+      "224"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/composed_6103_wave_224.json"
+    ],
+    "ram": 2450
+  },
+  "latency_7_6103_composed_weighted": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_live_test_composed_6103"
+    ],
+    "args": [
+      "latency37.py",
+      "composed",
+      "6103",
+      "weighted",
+      "224"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/composed_6103_weighted_224.json"
+    ],
+    "ram": 2450
+  },
+  "latency_7_6103_full_joint_change": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_full_quadrature_6103"
+    ],
+    "args": [
+      "latency37.py",
+      "full",
+      "6103",
+      "joint_change",
+      "224"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/full_6103_joint_change_224.json"
+    ],
+    "ram": 2450
+  },
+  "latency_7_6103_full_unannounced": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_full_quadrature_6103"
+    ],
+    "args": [
+      "latency37.py",
+      "full",
+      "6103",
+      "unannounced",
+      "224"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/full_6103_unannounced_224.json"
+    ],
+    "ram": 2450
+  },
+  "latency_7_6103_full_wave": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_full_quadrature_6103"
+    ],
+    "args": [
+      "latency37.py",
+      "full",
+      "6103",
+      "wave",
+      "224"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/full_6103_wave_224.json"
+    ],
+    "ram": 2450
+  },
+  "latency_7_6103_full_weighted": {
+    "after": [
+      "planning_delay_check",
+      "holdout_control_base",
+      "cpu_full_quadrature_6103"
+    ],
+    "args": [
+      "latency37.py",
+      "full",
+      "6103",
+      "weighted",
+      "224"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "latency/full_6103_weighted_224.json"
+    ],
+    "ram": 2450
+  }
+}

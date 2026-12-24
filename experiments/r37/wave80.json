@@ -1,0 +1,17 @@
+{
+  "planning_delay_check": {
+    "after": [
+      "cpu_revision_composed"
+    ],
+    "args": [
+      "latency37.py",
+      "pilot"
+    ],
+    "cpu": 1,
+    "disk": 50,
+    "out": [
+      "latency/pilot.json"
+    ],
+    "ram": 2800
+  }
+}

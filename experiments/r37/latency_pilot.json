@@ -1,0 +1,22 @@
+{
+  "arms": 4,
+  "clocks": [
+    4,
+    8
+  ],
+  "frames": 20,
+  "latency": {
+    "g4_fresh_latency": 48.9348,
+    "g4_project_latency": 67.8156,
+    "g4_stale_latency": 49.9299,
+    "g8_fresh_latency": 48.5473,
+    "g8_project_latency": 84.4102,
+    "g8_stale_latency": 49.5655
+  },
+  "locked_before_noise": true,
+  "same_prefix": true,
+  "source": {
+    "tools/r37/latency37.py": "d67f95a11cb3ed105739a9a447e314fd77cc66bf25267605634567ce0cae4178",
+    "tools/r37/online37.py": "c757dcebcdcf85cbfaa226ae4fdc79dda8e95f40e138855f6f53e76ee4bf36be"
+  }
+}
