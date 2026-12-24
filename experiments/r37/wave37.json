@@ -1,0 +1,78 @@
+{
+  "interval_check_0_sample": {
+    "after": [
+      "dense_plan_test",
+      "feedback_evaluate"
+    ],
+    "args": [
+      "interval_loop37.py",
+      "cloud",
+      "0",
+      "sample",
+      "control_valid"
+    ],
+    "cpu": 1,
+    "gpu": 3800,
+    "out": [
+      "interval/roll/cloud_0_sample_control_valid.json"
+    ],
+    "ram": 3700
+  },
+  "interval_check_1_mid": {
+    "after": [
+      "dense_plan_test",
+      "feedback_evaluate"
+    ],
+    "args": [
+      "interval_loop37.py",
+      "cloud",
+      "0",
+      "mid",
+      "control_valid"
+    ],
+    "cpu": 1,
+    "gpu": 3800,
+    "out": [
+      "interval/roll/cloud_0_mid_control_valid.json"
+    ],
+    "ram": 3700
+  },
+  "interval_check_2_phase": {
+    "after": [
+      "dense_plan_test",
+      "feedback_evaluate"
+    ],
+    "args": [
+      "interval_loop37.py",
+      "cloud",
+      "0",
+      "phase",
+      "control_valid"
+    ],
+    "cpu": 1,
+    "gpu": 3800,
+    "out": [
+      "interval/roll/cloud_0_phase_control_valid.json"
+    ],
+    "ram": 3700
+  },
+  "interval_check_3_both": {
+    "after": [
+      "dense_plan_test",
+      "feedback_evaluate"
+    ],
+    "args": [
+      "interval_loop37.py",
+      "cloud",
+      "0",
+      "both",
+      "control_valid"
+    ],
+    "cpu": 1,
+    "gpu": 3800,
+    "out": [
+      "interval/roll/cloud_0_both_control_valid.json"
+    ],
+    "ram": 3700
+  }
+}

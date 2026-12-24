@@ -1,0 +1,68 @@
+{
+  "dense_report_all": {
+    "after": [
+      "interval_0_0_cloud_0",
+      "interval_0_1_cloud_0",
+      "interval_0_2_cloud_0",
+      "interval_1_0_equal_5011",
+      "interval_1_1_equal_5011",
+      "interval_1_2_equal_5011",
+      "interval_1_0_equal_5012",
+      "interval_1_1_equal_5012",
+      "interval_1_2_equal_5012",
+      "interval_1_0_equal_5013",
+      "interval_1_1_equal_5013",
+      "interval_1_2_equal_5013",
+      "interval_2_0_port_6101",
+      "interval_2_1_port_6101",
+      "interval_2_2_port_6101",
+      "interval_2_0_port_6102",
+      "interval_2_1_port_6102",
+      "interval_2_2_port_6102",
+      "interval_2_0_port_6103",
+      "interval_2_1_port_6103",
+      "interval_2_2_port_6103",
+      "interval_3_0_gru37_6101",
+      "interval_3_1_gru37_6101",
+      "interval_3_2_gru37_6101",
+      "interval_3_0_gru37_6102",
+      "interval_3_1_gru37_6102",
+      "interval_3_2_gru37_6102",
+      "interval_3_0_gru37_6103",
+      "interval_3_1_gru37_6103",
+      "interval_3_2_gru37_6103"
+    ],
+    "args": [
+      "interval_eval37.py",
+      "all"
+    ],
+    "cpu": 1,
+    "out": [
+      "interval/report_all/summary.json"
+    ]
+  },
+  "dense_report_old": {
+    "after": [
+      "interval_0_0_cloud_0",
+      "interval_0_1_cloud_0",
+      "interval_0_2_cloud_0",
+      "interval_1_0_equal_5011",
+      "interval_1_1_equal_5011",
+      "interval_1_2_equal_5011",
+      "interval_1_0_equal_5012",
+      "interval_1_1_equal_5012",
+      "interval_1_2_equal_5012",
+      "interval_1_0_equal_5013",
+      "interval_1_1_equal_5013",
+      "interval_1_2_equal_5013"
+    ],
+    "args": [
+      "interval_eval37.py",
+      "old"
+    ],
+    "cpu": 1,
+    "out": [
+      "interval/report_old/summary.json"
+    ]
+  }
+}

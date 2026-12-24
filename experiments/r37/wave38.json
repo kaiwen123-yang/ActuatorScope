@@ -1,0 +1,722 @@
+{
+  "interval_0_0_cloud_0": {
+    "after": [
+      "score_mpc_0_0_0_cloud",
+      "interval_check_3_both"
+    ],
+    "args": [
+      "interval_loop37.py",
+      "cloud",
+      "0",
+      "mid",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 2,
+    "disk": 250,
+    "gpu": 7200,
+    "out": [
+      "interval/roll/cloud_0_mid_brake.json"
+    ],
+    "ram": 4800
+  },
+  "interval_0_1_cloud_0": {
+    "after": [
+      "score_mpc_0_0_0_cloud",
+      "interval_check_3_both"
+    ],
+    "args": [
+      "interval_loop37.py",
+      "cloud",
+      "0",
+      "phase",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 2,
+    "disk": 250,
+    "gpu": 7200,
+    "out": [
+      "interval/roll/cloud_0_phase_brake.json"
+    ],
+    "ram": 4800
+  },
+  "interval_0_2_cloud_0": {
+    "after": [
+      "score_mpc_0_0_0_cloud",
+      "interval_check_3_both"
+    ],
+    "args": [
+      "interval_loop37.py",
+      "cloud",
+      "0",
+      "both",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 2,
+    "disk": 250,
+    "gpu": 7200,
+    "out": [
+      "interval/roll/cloud_0_both_brake.json"
+    ],
+    "ram": 4800
+  },
+  "interval_1_0_equal_5011": {
+    "after": [
+      "score_mpc_0_1_2_equal",
+      "interval_check_3_both"
+    ],
+    "args": [
+      "interval_loop37.py",
+      "equal",
+      "5011",
+      "mid",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 2,
+    "disk": 250,
+    "gpu": 7200,
+    "out": [
+      "interval/roll/equal_5011_mid_brake.json"
+    ],
+    "ram": 4800
+  },
+  "interval_1_0_equal_5012": {
+    "after": [
+      "score_mpc_0_2_2_equal",
+      "interval_check_3_both"
+    ],
+    "args": [
+      "interval_loop37.py",
+      "equal",
+      "5012",
+      "mid",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 2,
+    "disk": 250,
+    "gpu": 7200,
+    "out": [
+      "interval/roll/equal_5012_mid_brake.json"
+    ],
+    "ram": 4800
+  },
+  "interval_1_0_equal_5013": {
+    "after": [
+      "score_mpc_0_3_2_equal",
+      "interval_check_3_both"
+    ],
+    "args": [
+      "interval_loop37.py",
+      "equal",
+      "5013",
+      "mid",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 2,
+    "disk": 250,
+    "gpu": 7200,
+    "out": [
+      "interval/roll/equal_5013_mid_brake.json"
+    ],
+    "ram": 4800
+  },
+  "interval_1_1_equal_5011": {
+    "after": [
+      "score_mpc_0_1_2_equal",
+      "interval_check_3_both"
+    ],
+    "args": [
+      "interval_loop37.py",
+      "equal",
+      "5011",
+      "phase",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 2,
+    "disk": 250,
+    "gpu": 7200,
+    "out": [
+      "interval/roll/equal_5011_phase_brake.json"
+    ],
+    "ram": 4800
+  },
+  "interval_1_1_equal_5012": {
+    "after": [
+      "score_mpc_0_2_2_equal",
+      "interval_check_3_both"
+    ],
+    "args": [
+      "interval_loop37.py",
+      "equal",
+      "5012",
+      "phase",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 2,
+    "disk": 250,
+    "gpu": 7200,
+    "out": [
+      "interval/roll/equal_5012_phase_brake.json"
+    ],
+    "ram": 4800
+  },
+  "interval_1_1_equal_5013": {
+    "after": [
+      "score_mpc_0_3_2_equal",
+      "interval_check_3_both"
+    ],
+    "args": [
+      "interval_loop37.py",
+      "equal",
+      "5013",
+      "phase",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 2,
+    "disk": 250,
+    "gpu": 7200,
+    "out": [
+      "interval/roll/equal_5013_phase_brake.json"
+    ],
+    "ram": 4800
+  },
+  "interval_1_2_equal_5011": {
+    "after": [
+      "score_mpc_0_1_2_equal",
+      "interval_check_3_both"
+    ],
+    "args": [
+      "interval_loop37.py",
+      "equal",
+      "5011",
+      "both",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 2,
+    "disk": 250,
+    "gpu": 7200,
+    "out": [
+      "interval/roll/equal_5011_both_brake.json"
+    ],
+    "ram": 4800
+  },
+  "interval_1_2_equal_5012": {
+    "after": [
+      "score_mpc_0_2_2_equal",
+      "interval_check_3_both"
+    ],
+    "args": [
+      "interval_loop37.py",
+      "equal",
+      "5012",
+      "both",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 2,
+    "disk": 250,
+    "gpu": 7200,
+    "out": [
+      "interval/roll/equal_5012_both_brake.json"
+    ],
+    "ram": 4800
+  },
+  "interval_1_2_equal_5013": {
+    "after": [
+      "score_mpc_0_3_2_equal",
+      "interval_check_3_both"
+    ],
+    "args": [
+      "interval_loop37.py",
+      "equal",
+      "5013",
+      "both",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 2,
+    "disk": 250,
+    "gpu": 7200,
+    "out": [
+      "interval/roll/equal_5013_both_brake.json"
+    ],
+    "ram": 4800
+  },
+  "interval_2_0_port_6101": {
+    "after": [
+      "score_mpc_0_1_4_port",
+      "interval_check_3_both"
+    ],
+    "args": [
+      "interval_loop37.py",
+      "port",
+      "6101",
+      "mid",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 2,
+    "disk": 250,
+    "gpu": 7200,
+    "out": [
+      "interval/roll/port_6101_mid_brake.json"
+    ],
+    "ram": 4800
+  },
+  "interval_2_0_port_6102": {
+    "after": [
+      "score_mpc_0_2_4_port",
+      "interval_check_3_both"
+    ],
+    "args": [
+      "interval_loop37.py",
+      "port",
+      "6102",
+      "mid",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 2,
+    "disk": 250,
+    "gpu": 7200,
+    "out": [
+      "interval/roll/port_6102_mid_brake.json"
+    ],
+    "ram": 4800
+  },
+  "interval_2_0_port_6103": {
+    "after": [
+      "score_mpc_0_3_4_port",
+      "interval_check_3_both"
+    ],
+    "args": [
+      "interval_loop37.py",
+      "port",
+      "6103",
+      "mid",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 2,
+    "disk": 250,
+    "gpu": 7200,
+    "out": [
+      "interval/roll/port_6103_mid_brake.json"
+    ],
+    "ram": 4800
+  },
+  "interval_2_1_port_6101": {
+    "after": [
+      "score_mpc_0_1_4_port",
+      "interval_check_3_both"
+    ],
+    "args": [
+      "interval_loop37.py",
+      "port",
+      "6101",
+      "phase",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 2,
+    "disk": 250,
+    "gpu": 7200,
+    "out": [
+      "interval/roll/port_6101_phase_brake.json"
+    ],
+    "ram": 4800
+  },
+  "interval_2_1_port_6102": {
+    "after": [
+      "score_mpc_0_2_4_port",
+      "interval_check_3_both"
+    ],
+    "args": [
+      "interval_loop37.py",
+      "port",
+      "6102",
+      "phase",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 2,
+    "disk": 250,
+    "gpu": 7200,
+    "out": [
+      "interval/roll/port_6102_phase_brake.json"
+    ],
+    "ram": 4800
+  },
+  "interval_2_1_port_6103": {
+    "after": [
+      "score_mpc_0_3_4_port",
+      "interval_check_3_both"
+    ],
+    "args": [
+      "interval_loop37.py",
+      "port",
+      "6103",
+      "phase",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 2,
+    "disk": 250,
+    "gpu": 7200,
+    "out": [
+      "interval/roll/port_6103_phase_brake.json"
+    ],
+    "ram": 4800
+  },
+  "interval_2_2_port_6101": {
+    "after": [
+      "score_mpc_0_1_4_port",
+      "interval_check_3_both"
+    ],
+    "args": [
+      "interval_loop37.py",
+      "port",
+      "6101",
+      "both",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 2,
+    "disk": 250,
+    "gpu": 7200,
+    "out": [
+      "interval/roll/port_6101_both_brake.json"
+    ],
+    "ram": 4800
+  },
+  "interval_2_2_port_6102": {
+    "after": [
+      "score_mpc_0_2_4_port",
+      "interval_check_3_both"
+    ],
+    "args": [
+      "interval_loop37.py",
+      "port",
+      "6102",
+      "both",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 2,
+    "disk": 250,
+    "gpu": 7200,
+    "out": [
+      "interval/roll/port_6102_both_brake.json"
+    ],
+    "ram": 4800
+  },
+  "interval_2_2_port_6103": {
+    "after": [
+      "score_mpc_0_3_4_port",
+      "interval_check_3_both"
+    ],
+    "args": [
+      "interval_loop37.py",
+      "port",
+      "6103",
+      "both",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 2,
+    "disk": 250,
+    "gpu": 7200,
+    "out": [
+      "interval/roll/port_6103_both_brake.json"
+    ],
+    "ram": 4800
+  },
+  "interval_3_0_gru37_6101": {
+    "after": [
+      "score_mpc_0_1_3_gru37",
+      "interval_check_3_both"
+    ],
+    "args": [
+      "interval_loop37.py",
+      "gru37",
+      "6101",
+      "mid",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 2,
+    "disk": 250,
+    "gpu": 7200,
+    "out": [
+      "interval/roll/gru37_6101_mid_brake.json"
+    ],
+    "ram": 4800
+  },
+  "interval_3_0_gru37_6102": {
+    "after": [
+      "score_mpc_0_2_3_gru37",
+      "interval_check_3_both"
+    ],
+    "args": [
+      "interval_loop37.py",
+      "gru37",
+      "6102",
+      "mid",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 2,
+    "disk": 250,
+    "gpu": 7200,
+    "out": [
+      "interval/roll/gru37_6102_mid_brake.json"
+    ],
+    "ram": 4800
+  },
+  "interval_3_0_gru37_6103": {
+    "after": [
+      "score_mpc_0_3_3_gru37",
+      "interval_check_3_both"
+    ],
+    "args": [
+      "interval_loop37.py",
+      "gru37",
+      "6103",
+      "mid",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 2,
+    "disk": 250,
+    "gpu": 7200,
+    "out": [
+      "interval/roll/gru37_6103_mid_brake.json"
+    ],
+    "ram": 4800
+  },
+  "interval_3_1_gru37_6101": {
+    "after": [
+      "score_mpc_0_1_3_gru37",
+      "interval_check_3_both"
+    ],
+    "args": [
+      "interval_loop37.py",
+      "gru37",
+      "6101",
+      "phase",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 2,
+    "disk": 250,
+    "gpu": 7200,
+    "out": [
+      "interval/roll/gru37_6101_phase_brake.json"
+    ],
+    "ram": 4800
+  },
+  "interval_3_1_gru37_6102": {
+    "after": [
+      "score_mpc_0_2_3_gru37",
+      "interval_check_3_both"
+    ],
+    "args": [
+      "interval_loop37.py",
+      "gru37",
+      "6102",
+      "phase",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 2,
+    "disk": 250,
+    "gpu": 7200,
+    "out": [
+      "interval/roll/gru37_6102_phase_brake.json"
+    ],
+    "ram": 4800
+  },
+  "interval_3_1_gru37_6103": {
+    "after": [
+      "score_mpc_0_3_3_gru37",
+      "interval_check_3_both"
+    ],
+    "args": [
+      "interval_loop37.py",
+      "gru37",
+      "6103",
+      "phase",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 2,
+    "disk": 250,
+    "gpu": 7200,
+    "out": [
+      "interval/roll/gru37_6103_phase_brake.json"
+    ],
+    "ram": 4800
+  },
+  "interval_3_2_gru37_6101": {
+    "after": [
+      "score_mpc_0_1_3_gru37",
+      "interval_check_3_both"
+    ],
+    "args": [
+      "interval_loop37.py",
+      "gru37",
+      "6101",
+      "both",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 2,
+    "disk": 250,
+    "gpu": 7200,
+    "out": [
+      "interval/roll/gru37_6101_both_brake.json"
+    ],
+    "ram": 4800
+  },
+  "interval_3_2_gru37_6102": {
+    "after": [
+      "score_mpc_0_2_3_gru37",
+      "interval_check_3_both"
+    ],
+    "args": [
+      "interval_loop37.py",
+      "gru37",
+      "6102",
+      "both",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 2,
+    "disk": 250,
+    "gpu": 7200,
+    "out": [
+      "interval/roll/gru37_6102_both_brake.json"
+    ],
+    "ram": 4800
+  },
+  "interval_3_2_gru37_6103": {
+    "after": [
+      "score_mpc_0_3_3_gru37",
+      "interval_check_3_both"
+    ],
+    "args": [
+      "interval_loop37.py",
+      "gru37",
+      "6103",
+      "both",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 2,
+    "disk": 250,
+    "gpu": 7200,
+    "out": [
+      "interval/roll/gru37_6103_both_brake.json"
+    ],
+    "ram": 4800
+  }
+}
