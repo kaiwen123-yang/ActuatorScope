@@ -1,6 +1,14 @@
 # ActuatorScope
 
-**AS-R36P1S12 · 2026-12-23 · 本轮结束后暂停审查。** [范围和审查入口](experiments/r36/p1_review.md) · [联合算法](experiments/r36/p1_joint.md) · [S 主结果](experiments/r36/p1s_first.md) · [静置和探测](experiments/r36/p1s_retention.md) · [时钟反例](experiments/r36/p1u_diagnosis.md)。静置干预与提前锁定已复核。D57 原有消融、T 和 U 仍按清单接续。 只收尾现有 S、T、U。完成后等待用户新指示，禁止自动续训、开启新批次或接入实物。
+**AS-R36P1Z · 2026-12-24 · 本轮全部完成，研究暂停，等待用户审查。** [总审查](experiments/r36/p1_final_review/README.md) · [A 信息](experiments/r36/p1_final_review/A.md) · [B 预测与消融](experiments/r36/p1_final_review/B.md) · [C 收益和风险](experiments/r36/p1_final_review/C.md) · [核验与数据](experiments/r36/p1_final_review/evidence.md)。63/63 份权重、75/75 份预报、33/33 份两阶段决策已签收。禁止自动续训、开启新批次、外检或实物。
+
+## P1 已得到的证据
+
+同一份状态贯通了可见证据、十拍自主预报与风险学习。T 的预测在 15/17 个条件超过同信息 GRU，但同换案率的决策优势未成立。放开分方向硬上限，15/17 个条件的均值反而更低。U 对采样与帧间差异的建模改善了相位预报，仍有静置四变和发令后未知事件越界。全部证据限于合成单轴 P1。
+
+![本轮的运动与选案对照](experiments/r36/p1_final_review/overview.svg)
+
+## 研究出发点
 
 **机械臂要把一件东西停在目标位置。现在就刹，还是再走一点再刹？** 同一条指令，空载时可能刚好，换了重物就会冲过头。我们想让控制器在指令发出前，先预演几种做法，选出能停得更准、又不额外增加电流和传动轴矩负担的做法。
 

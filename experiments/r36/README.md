@@ -1,6 +1,6 @@
 # ActuatorScope 实验记录与复算入口
 
-**AS-R36P1S12 · 2026-12-23 · 本轮结束后暂停审查。** [范围和审查入口](p1_review.md) · [联合算法](p1_joint.md) · [S 主结果](p1s_first.md) · [静置和探测](p1s_retention.md) · [时钟反例](p1u_diagnosis.md)。静置干预与提前锁定已复核。D57 原有消融、T 和 U 仍按清单接续。 只收尾现有 S、T、U。完成后等待用户新指示，禁止自动续训、开启新批次或接入实物。
+**AS-R36P1Z · 2026-12-24 · 本轮全部完成，研究暂停，等待用户审查。** [总审查](p1_final_review/README.md) · [A 信息](p1_final_review/A.md) · [B 预测与消融](p1_final_review/B.md) · [C 收益和风险](p1_final_review/C.md) · [核验与数据](p1_final_review/evidence.md)。63/63 份权重、75/75 份预报、33/33 份两阶段决策已签收。禁止自动续训、开启新批次、外检或实物。
 
 ## P1 从给定命令向前预报
 

@@ -1,16 +1,16 @@
 # ActuatorScope 协作约定
 
-**AS-R36P1S12 · 2026-12-23 · 本轮结束后暂停审查。** [范围和审查入口](experiments/r36/p1_review.md) · [联合算法](experiments/r36/p1_joint.md) · [S 主结果](experiments/r36/p1s_first.md) · [静置和探测](experiments/r36/p1s_retention.md) · [时钟反例](experiments/r36/p1u_diagnosis.md)。静置干预与提前锁定已复核。D57 原有消融、T 和 U 仍按清单接续。 只收尾现有 S、T、U。完成后等待用户新指示，禁止自动续训、开启新批次或接入实物。
+**AS-R36P1Z · 2026-12-24 · 本轮全部完成，研究暂停，等待用户审查。** [总审查](experiments/r36/p1_final_review/README.md) · [A 信息](experiments/r36/p1_final_review/A.md) · [B 预测与消融](experiments/r36/p1_final_review/B.md) · [C 收益和风险](experiments/r36/p1_final_review/C.md) · [核验与数据](experiments/r36/p1_final_review/evidence.md)。63/63 份权重、75/75 份预报、33/33 份两阶段决策已签收。禁止自动续训、开启新批次、外检或实物。
 
 ## 先用一句话确认目标
 
 在新指令发出去前，只凭已发命令和已经收到的反馈，预报这台机器会怎样带动负载。换成从未参与辨识的控制器后，仍要能预报闭环表现，并在相同资源下改善实际跟踪，同时检验电流和传动轴矩负担。
 
-## 收尾与暂停审查
+## 已暂停，等用户审查
 
-用户于 2026-12-23 要求完成当前轮次后暂停。先核对[清单与审查入口](experiments/r36/p1_review.md)。清单以外不启动下一轮训练、调参、数据组或实物任务。收尾完成后保持暂停，只有用户新指示才恢复。
+已按用户要求完成并暂停 S、T、U。原作业全部退出，旧日志、预先登记、复算命令和状态查询都不构成启动授权。只按用户后续明确指示恢复。审查时优先看[最终结论](experiments/r36/p1_final_review/README.md)与[冻结清单](experiments/r36/p1_review.md)。
 
-## 接续 S、T、U 时先做什么
+## 只读核查 S、T、U
 
 - 在 D57 核对发布基点、索引和既有会话。使用已设置 RUN 的受控环境，先执行 `python -B tools/r36/p1_status.py`。不要从清空目录、日期目录或旧副本另起一份。已有作业读回交接，不重复启动。仅通过 SSH 远程执行，保持 CODEX_HOOK=0。
 - 先读[同一算法的时序、分组和复核](experiments/r36/p1_joint.md)。S 采用原四案测预测，八案测风险，先看[主判及反例](experiments/r36/p1s_first.md)。T 增加多种可继续演变的机理解释并保留[不可辨父](experiments/r36/p1t_validation.md)。U 以同一相位比较行动，核对[采样与帧间分歧](experiments/r36/p1u_diagnosis.md)。进度以最新首页、当日日志、D57 真实回执和对应结果表为准。
