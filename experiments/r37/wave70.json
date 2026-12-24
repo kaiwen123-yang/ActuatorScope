@@ -1,0 +1,3236 @@
+{
+  "control_phase_0_0_00_cloud_0_shape": {
+    "after": [
+      "holdout_control_base",
+      "newlock_0_00_cloud_0"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "cloud",
+      "0",
+      "shape"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/cloud_0_shape_wave.json",
+      "moments/fresh/control/cloud_0_shape_weighted.json",
+      "moments/fresh/control/cloud_0_shape_joint_change.json",
+      "moments/fresh/control/cloud_0_shape_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_0_0_01_equal_5011_shape": {
+    "after": [
+      "holdout_control_base",
+      "newlock_0_01_equal_5011"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "equal",
+      "5011",
+      "shape"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/equal_5011_shape_wave.json",
+      "moments/fresh/control/equal_5011_shape_weighted.json",
+      "moments/fresh/control/equal_5011_shape_joint_change.json",
+      "moments/fresh/control/equal_5011_shape_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_0_0_02_gru37_6101_shape": {
+    "after": [
+      "holdout_control_base",
+      "newlock_0_02_gru37_6101"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "gru37",
+      "6101",
+      "shape"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/gru37_6101_shape_wave.json",
+      "moments/fresh/control/gru37_6101_shape_weighted.json",
+      "moments/fresh/control/gru37_6101_shape_joint_change.json",
+      "moments/fresh/control/gru37_6101_shape_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_0_0_03_port_6101_shape": {
+    "after": [
+      "holdout_control_base",
+      "newlock_0_04_port_6101"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "port",
+      "6101",
+      "shape"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/port_6101_shape_wave.json",
+      "moments/fresh/control/port_6101_shape_weighted.json",
+      "moments/fresh/control/port_6101_shape_joint_change.json",
+      "moments/fresh/control/port_6101_shape_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_0_0_04_gruclosed_6101_shape": {
+    "after": [
+      "holdout_control_base",
+      "newlock_0_06_gruclosed_6101"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "gruclosed",
+      "6101",
+      "shape"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/gruclosed_6101_shape_wave.json",
+      "moments/fresh/control/gruclosed_6101_shape_weighted.json",
+      "moments/fresh/control/gruclosed_6101_shape_joint_change.json",
+      "moments/fresh/control/gruclosed_6101_shape_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_0_0_05_portclosed_6101_shape": {
+    "after": [
+      "holdout_control_base",
+      "newlock_0_05_portclosed_6101"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "portclosed",
+      "6101",
+      "shape"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/portclosed_6101_shape_wave.json",
+      "moments/fresh/control/portclosed_6101_shape_weighted.json",
+      "moments/fresh/control/portclosed_6101_shape_joint_change.json",
+      "moments/fresh/control/portclosed_6101_shape_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_0_0_06_full_6101_shape": {
+    "after": [
+      "holdout_control_base",
+      "newlock_0_07_full_6101"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "full",
+      "6101",
+      "shape"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/full_6101_shape_wave.json",
+      "moments/fresh/control/full_6101_shape_weighted.json",
+      "moments/fresh/control/full_6101_shape_joint_change.json",
+      "moments/fresh/control/full_6101_shape_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_0_0_07_moment_6101_shape": {
+    "after": [
+      "holdout_control_base",
+      "newlock_0_08_moment_6101"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "moment",
+      "6101",
+      "shape"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/moment_6101_shape_wave.json",
+      "moments/fresh/control/moment_6101_shape_weighted.json",
+      "moments/fresh/control/moment_6101_shape_joint_change.json",
+      "moments/fresh/control/moment_6101_shape_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_0_0_08_direct_6101_shape": {
+    "after": [
+      "holdout_control_base",
+      "newlock_0_10_direct_6101"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "direct",
+      "6101",
+      "shape"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/direct_6101_shape_wave.json",
+      "moments/fresh/control/direct_6101_shape_weighted.json",
+      "moments/fresh/control/direct_6101_shape_joint_change.json",
+      "moments/fresh/control/direct_6101_shape_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_0_0_09_composed_6101_shape": {
+    "after": [
+      "holdout_control_base",
+      "newlock_0_13_composed_6101"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "composed",
+      "6101",
+      "shape"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/composed_6101_shape_wave.json",
+      "moments/fresh/control/composed_6101_shape_weighted.json",
+      "moments/fresh/control/composed_6101_shape_joint_change.json",
+      "moments/fresh/control/composed_6101_shape_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_0_0_10_constant_6101_retain_dense": {
+    "after": [
+      "holdout_control_base",
+      "newlock_0_09_constant_6101"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "constant",
+      "6101",
+      "retain_dense"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/constant_6101_retain_dense_wave.json",
+      "moments/fresh/control/constant_6101_retain_dense_weighted.json",
+      "moments/fresh/control/constant_6101_retain_dense_joint_change.json",
+      "moments/fresh/control/constant_6101_retain_dense_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_0_0_11_nolabel_6101_retain_dense": {
+    "after": [
+      "holdout_control_base",
+      "newlock_0_11_nolabel_6101"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "nolabel",
+      "6101",
+      "retain_dense"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/nolabel_6101_retain_dense_wave.json",
+      "moments/fresh/control/nolabel_6101_retain_dense_weighted.json",
+      "moments/fresh/control/nolabel_6101_retain_dense_joint_change.json",
+      "moments/fresh/control/nolabel_6101_retain_dense_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_0_0_12_uncoupled_6101_retain_dense": {
+    "after": [
+      "holdout_control_base",
+      "newlock_0_12_uncoupled_6101"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "uncoupled",
+      "6101",
+      "retain_dense"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/uncoupled_6101_retain_dense_wave.json",
+      "moments/fresh/control/uncoupled_6101_retain_dense_weighted.json",
+      "moments/fresh/control/uncoupled_6101_retain_dense_joint_change.json",
+      "moments/fresh/control/uncoupled_6101_retain_dense_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_0_1_01_equal_5012_shape": {
+    "after": [
+      "holdout_control_base",
+      "newlock_1_01_equal_5012"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "equal",
+      "5012",
+      "shape"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/equal_5012_shape_wave.json",
+      "moments/fresh/control/equal_5012_shape_weighted.json",
+      "moments/fresh/control/equal_5012_shape_joint_change.json",
+      "moments/fresh/control/equal_5012_shape_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_0_1_02_gru37_6102_shape": {
+    "after": [
+      "holdout_control_base",
+      "newlock_1_02_gru37_6102"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "gru37",
+      "6102",
+      "shape"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/gru37_6102_shape_wave.json",
+      "moments/fresh/control/gru37_6102_shape_weighted.json",
+      "moments/fresh/control/gru37_6102_shape_joint_change.json",
+      "moments/fresh/control/gru37_6102_shape_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_0_1_03_port_6102_shape": {
+    "after": [
+      "holdout_control_base",
+      "newlock_1_04_port_6102"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "port",
+      "6102",
+      "shape"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/port_6102_shape_wave.json",
+      "moments/fresh/control/port_6102_shape_weighted.json",
+      "moments/fresh/control/port_6102_shape_joint_change.json",
+      "moments/fresh/control/port_6102_shape_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_0_1_04_gruclosed_6102_shape": {
+    "after": [
+      "holdout_control_base",
+      "newlock_1_06_gruclosed_6102"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "gruclosed",
+      "6102",
+      "shape"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/gruclosed_6102_shape_wave.json",
+      "moments/fresh/control/gruclosed_6102_shape_weighted.json",
+      "moments/fresh/control/gruclosed_6102_shape_joint_change.json",
+      "moments/fresh/control/gruclosed_6102_shape_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_0_1_05_portclosed_6102_shape": {
+    "after": [
+      "holdout_control_base",
+      "newlock_1_05_portclosed_6102"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "portclosed",
+      "6102",
+      "shape"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/portclosed_6102_shape_wave.json",
+      "moments/fresh/control/portclosed_6102_shape_weighted.json",
+      "moments/fresh/control/portclosed_6102_shape_joint_change.json",
+      "moments/fresh/control/portclosed_6102_shape_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_0_1_06_full_6102_shape": {
+    "after": [
+      "holdout_control_base",
+      "newlock_1_07_full_6102"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "full",
+      "6102",
+      "shape"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/full_6102_shape_wave.json",
+      "moments/fresh/control/full_6102_shape_weighted.json",
+      "moments/fresh/control/full_6102_shape_joint_change.json",
+      "moments/fresh/control/full_6102_shape_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_0_1_07_moment_6102_shape": {
+    "after": [
+      "holdout_control_base",
+      "newlock_1_08_moment_6102"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "moment",
+      "6102",
+      "shape"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/moment_6102_shape_wave.json",
+      "moments/fresh/control/moment_6102_shape_weighted.json",
+      "moments/fresh/control/moment_6102_shape_joint_change.json",
+      "moments/fresh/control/moment_6102_shape_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_0_1_08_direct_6102_shape": {
+    "after": [
+      "holdout_control_base",
+      "newlock_1_10_direct_6102"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "direct",
+      "6102",
+      "shape"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/direct_6102_shape_wave.json",
+      "moments/fresh/control/direct_6102_shape_weighted.json",
+      "moments/fresh/control/direct_6102_shape_joint_change.json",
+      "moments/fresh/control/direct_6102_shape_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_0_1_09_composed_6102_shape": {
+    "after": [
+      "holdout_control_base",
+      "newlock_1_13_composed_6102"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "composed",
+      "6102",
+      "shape"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/composed_6102_shape_wave.json",
+      "moments/fresh/control/composed_6102_shape_weighted.json",
+      "moments/fresh/control/composed_6102_shape_joint_change.json",
+      "moments/fresh/control/composed_6102_shape_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_0_1_10_constant_6102_retain_dense": {
+    "after": [
+      "holdout_control_base",
+      "newlock_1_09_constant_6102"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "constant",
+      "6102",
+      "retain_dense"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/constant_6102_retain_dense_wave.json",
+      "moments/fresh/control/constant_6102_retain_dense_weighted.json",
+      "moments/fresh/control/constant_6102_retain_dense_joint_change.json",
+      "moments/fresh/control/constant_6102_retain_dense_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_0_1_11_nolabel_6102_retain_dense": {
+    "after": [
+      "holdout_control_base",
+      "newlock_1_11_nolabel_6102"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "nolabel",
+      "6102",
+      "retain_dense"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/nolabel_6102_retain_dense_wave.json",
+      "moments/fresh/control/nolabel_6102_retain_dense_weighted.json",
+      "moments/fresh/control/nolabel_6102_retain_dense_joint_change.json",
+      "moments/fresh/control/nolabel_6102_retain_dense_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_0_1_12_uncoupled_6102_retain_dense": {
+    "after": [
+      "holdout_control_base",
+      "newlock_1_12_uncoupled_6102"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "uncoupled",
+      "6102",
+      "retain_dense"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/uncoupled_6102_retain_dense_wave.json",
+      "moments/fresh/control/uncoupled_6102_retain_dense_weighted.json",
+      "moments/fresh/control/uncoupled_6102_retain_dense_joint_change.json",
+      "moments/fresh/control/uncoupled_6102_retain_dense_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_0_2_01_equal_5013_shape": {
+    "after": [
+      "holdout_control_base",
+      "newlock_2_01_equal_5013"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "equal",
+      "5013",
+      "shape"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/equal_5013_shape_wave.json",
+      "moments/fresh/control/equal_5013_shape_weighted.json",
+      "moments/fresh/control/equal_5013_shape_joint_change.json",
+      "moments/fresh/control/equal_5013_shape_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_0_2_02_gru37_6103_shape": {
+    "after": [
+      "holdout_control_base",
+      "newlock_2_02_gru37_6103"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "gru37",
+      "6103",
+      "shape"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/gru37_6103_shape_wave.json",
+      "moments/fresh/control/gru37_6103_shape_weighted.json",
+      "moments/fresh/control/gru37_6103_shape_joint_change.json",
+      "moments/fresh/control/gru37_6103_shape_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_0_2_03_port_6103_shape": {
+    "after": [
+      "holdout_control_base",
+      "newlock_2_04_port_6103"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "port",
+      "6103",
+      "shape"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/port_6103_shape_wave.json",
+      "moments/fresh/control/port_6103_shape_weighted.json",
+      "moments/fresh/control/port_6103_shape_joint_change.json",
+      "moments/fresh/control/port_6103_shape_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_0_2_04_gruclosed_6103_shape": {
+    "after": [
+      "holdout_control_base",
+      "newlock_2_06_gruclosed_6103"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "gruclosed",
+      "6103",
+      "shape"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/gruclosed_6103_shape_wave.json",
+      "moments/fresh/control/gruclosed_6103_shape_weighted.json",
+      "moments/fresh/control/gruclosed_6103_shape_joint_change.json",
+      "moments/fresh/control/gruclosed_6103_shape_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_0_2_05_portclosed_6103_shape": {
+    "after": [
+      "holdout_control_base",
+      "newlock_2_05_portclosed_6103"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "portclosed",
+      "6103",
+      "shape"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/portclosed_6103_shape_wave.json",
+      "moments/fresh/control/portclosed_6103_shape_weighted.json",
+      "moments/fresh/control/portclosed_6103_shape_joint_change.json",
+      "moments/fresh/control/portclosed_6103_shape_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_0_2_06_full_6103_shape": {
+    "after": [
+      "holdout_control_base",
+      "newlock_2_07_full_6103"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "full",
+      "6103",
+      "shape"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/full_6103_shape_wave.json",
+      "moments/fresh/control/full_6103_shape_weighted.json",
+      "moments/fresh/control/full_6103_shape_joint_change.json",
+      "moments/fresh/control/full_6103_shape_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_0_2_07_moment_6103_shape": {
+    "after": [
+      "holdout_control_base",
+      "newlock_2_08_moment_6103"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "moment",
+      "6103",
+      "shape"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/moment_6103_shape_wave.json",
+      "moments/fresh/control/moment_6103_shape_weighted.json",
+      "moments/fresh/control/moment_6103_shape_joint_change.json",
+      "moments/fresh/control/moment_6103_shape_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_0_2_08_direct_6103_shape": {
+    "after": [
+      "holdout_control_base",
+      "newlock_2_10_direct_6103"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "direct",
+      "6103",
+      "shape"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/direct_6103_shape_wave.json",
+      "moments/fresh/control/direct_6103_shape_weighted.json",
+      "moments/fresh/control/direct_6103_shape_joint_change.json",
+      "moments/fresh/control/direct_6103_shape_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_0_2_09_composed_6103_shape": {
+    "after": [
+      "holdout_control_base",
+      "newlock_2_13_composed_6103"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "composed",
+      "6103",
+      "shape"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/composed_6103_shape_wave.json",
+      "moments/fresh/control/composed_6103_shape_weighted.json",
+      "moments/fresh/control/composed_6103_shape_joint_change.json",
+      "moments/fresh/control/composed_6103_shape_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_0_2_10_constant_6103_retain_dense": {
+    "after": [
+      "holdout_control_base",
+      "newlock_2_09_constant_6103"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "constant",
+      "6103",
+      "retain_dense"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/constant_6103_retain_dense_wave.json",
+      "moments/fresh/control/constant_6103_retain_dense_weighted.json",
+      "moments/fresh/control/constant_6103_retain_dense_joint_change.json",
+      "moments/fresh/control/constant_6103_retain_dense_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_0_2_11_nolabel_6103_retain_dense": {
+    "after": [
+      "holdout_control_base",
+      "newlock_2_11_nolabel_6103"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "nolabel",
+      "6103",
+      "retain_dense"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/nolabel_6103_retain_dense_wave.json",
+      "moments/fresh/control/nolabel_6103_retain_dense_weighted.json",
+      "moments/fresh/control/nolabel_6103_retain_dense_joint_change.json",
+      "moments/fresh/control/nolabel_6103_retain_dense_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_0_2_12_uncoupled_6103_retain_dense": {
+    "after": [
+      "holdout_control_base",
+      "newlock_2_12_uncoupled_6103"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "uncoupled",
+      "6103",
+      "retain_dense"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/uncoupled_6103_retain_dense_wave.json",
+      "moments/fresh/control/uncoupled_6103_retain_dense_weighted.json",
+      "moments/fresh/control/uncoupled_6103_retain_dense_joint_change.json",
+      "moments/fresh/control/uncoupled_6103_retain_dense_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_1_0_00_cloud_0_retain_dense": {
+    "after": [
+      "holdout_control_base",
+      "newlock_0_00_cloud_0"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "cloud",
+      "0",
+      "retain_dense"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/cloud_0_retain_dense_wave.json",
+      "moments/fresh/control/cloud_0_retain_dense_weighted.json",
+      "moments/fresh/control/cloud_0_retain_dense_joint_change.json",
+      "moments/fresh/control/cloud_0_retain_dense_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_1_0_01_equal_5011_retain_dense": {
+    "after": [
+      "holdout_control_base",
+      "newlock_0_01_equal_5011"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "equal",
+      "5011",
+      "retain_dense"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/equal_5011_retain_dense_wave.json",
+      "moments/fresh/control/equal_5011_retain_dense_weighted.json",
+      "moments/fresh/control/equal_5011_retain_dense_joint_change.json",
+      "moments/fresh/control/equal_5011_retain_dense_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_1_0_02_gru37_6101_retain_dense": {
+    "after": [
+      "holdout_control_base",
+      "newlock_0_02_gru37_6101"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "gru37",
+      "6101",
+      "retain_dense"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/gru37_6101_retain_dense_wave.json",
+      "moments/fresh/control/gru37_6101_retain_dense_weighted.json",
+      "moments/fresh/control/gru37_6101_retain_dense_joint_change.json",
+      "moments/fresh/control/gru37_6101_retain_dense_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_1_0_03_port_6101_retain_dense": {
+    "after": [
+      "holdout_control_base",
+      "newlock_0_04_port_6101"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "port",
+      "6101",
+      "retain_dense"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/port_6101_retain_dense_wave.json",
+      "moments/fresh/control/port_6101_retain_dense_weighted.json",
+      "moments/fresh/control/port_6101_retain_dense_joint_change.json",
+      "moments/fresh/control/port_6101_retain_dense_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_1_0_04_gruclosed_6101_retain_dense": {
+    "after": [
+      "holdout_control_base",
+      "newlock_0_06_gruclosed_6101"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "gruclosed",
+      "6101",
+      "retain_dense"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/gruclosed_6101_retain_dense_wave.json",
+      "moments/fresh/control/gruclosed_6101_retain_dense_weighted.json",
+      "moments/fresh/control/gruclosed_6101_retain_dense_joint_change.json",
+      "moments/fresh/control/gruclosed_6101_retain_dense_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_1_0_05_portclosed_6101_retain_dense": {
+    "after": [
+      "holdout_control_base",
+      "newlock_0_05_portclosed_6101"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "portclosed",
+      "6101",
+      "retain_dense"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/portclosed_6101_retain_dense_wave.json",
+      "moments/fresh/control/portclosed_6101_retain_dense_weighted.json",
+      "moments/fresh/control/portclosed_6101_retain_dense_joint_change.json",
+      "moments/fresh/control/portclosed_6101_retain_dense_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_1_0_06_full_6101_retain_dense": {
+    "after": [
+      "holdout_control_base",
+      "newlock_0_07_full_6101"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "full",
+      "6101",
+      "retain_dense"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/full_6101_retain_dense_wave.json",
+      "moments/fresh/control/full_6101_retain_dense_weighted.json",
+      "moments/fresh/control/full_6101_retain_dense_joint_change.json",
+      "moments/fresh/control/full_6101_retain_dense_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_1_0_07_moment_6101_retain_dense": {
+    "after": [
+      "holdout_control_base",
+      "newlock_0_08_moment_6101"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "moment",
+      "6101",
+      "retain_dense"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/moment_6101_retain_dense_wave.json",
+      "moments/fresh/control/moment_6101_retain_dense_weighted.json",
+      "moments/fresh/control/moment_6101_retain_dense_joint_change.json",
+      "moments/fresh/control/moment_6101_retain_dense_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_1_0_08_direct_6101_retain_dense": {
+    "after": [
+      "holdout_control_base",
+      "newlock_0_10_direct_6101"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "direct",
+      "6101",
+      "retain_dense"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/direct_6101_retain_dense_wave.json",
+      "moments/fresh/control/direct_6101_retain_dense_weighted.json",
+      "moments/fresh/control/direct_6101_retain_dense_joint_change.json",
+      "moments/fresh/control/direct_6101_retain_dense_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_1_0_09_composed_6101_retain_dense": {
+    "after": [
+      "holdout_control_base",
+      "newlock_0_13_composed_6101"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "composed",
+      "6101",
+      "retain_dense"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/composed_6101_retain_dense_wave.json",
+      "moments/fresh/control/composed_6101_retain_dense_weighted.json",
+      "moments/fresh/control/composed_6101_retain_dense_joint_change.json",
+      "moments/fresh/control/composed_6101_retain_dense_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_1_1_01_equal_5012_retain_dense": {
+    "after": [
+      "holdout_control_base",
+      "newlock_1_01_equal_5012"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "equal",
+      "5012",
+      "retain_dense"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/equal_5012_retain_dense_wave.json",
+      "moments/fresh/control/equal_5012_retain_dense_weighted.json",
+      "moments/fresh/control/equal_5012_retain_dense_joint_change.json",
+      "moments/fresh/control/equal_5012_retain_dense_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_1_1_02_gru37_6102_retain_dense": {
+    "after": [
+      "holdout_control_base",
+      "newlock_1_02_gru37_6102"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "gru37",
+      "6102",
+      "retain_dense"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/gru37_6102_retain_dense_wave.json",
+      "moments/fresh/control/gru37_6102_retain_dense_weighted.json",
+      "moments/fresh/control/gru37_6102_retain_dense_joint_change.json",
+      "moments/fresh/control/gru37_6102_retain_dense_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_1_1_03_port_6102_retain_dense": {
+    "after": [
+      "holdout_control_base",
+      "newlock_1_04_port_6102"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "port",
+      "6102",
+      "retain_dense"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/port_6102_retain_dense_wave.json",
+      "moments/fresh/control/port_6102_retain_dense_weighted.json",
+      "moments/fresh/control/port_6102_retain_dense_joint_change.json",
+      "moments/fresh/control/port_6102_retain_dense_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_1_1_04_gruclosed_6102_retain_dense": {
+    "after": [
+      "holdout_control_base",
+      "newlock_1_06_gruclosed_6102"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "gruclosed",
+      "6102",
+      "retain_dense"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/gruclosed_6102_retain_dense_wave.json",
+      "moments/fresh/control/gruclosed_6102_retain_dense_weighted.json",
+      "moments/fresh/control/gruclosed_6102_retain_dense_joint_change.json",
+      "moments/fresh/control/gruclosed_6102_retain_dense_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_1_1_05_portclosed_6102_retain_dense": {
+    "after": [
+      "holdout_control_base",
+      "newlock_1_05_portclosed_6102"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "portclosed",
+      "6102",
+      "retain_dense"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/portclosed_6102_retain_dense_wave.json",
+      "moments/fresh/control/portclosed_6102_retain_dense_weighted.json",
+      "moments/fresh/control/portclosed_6102_retain_dense_joint_change.json",
+      "moments/fresh/control/portclosed_6102_retain_dense_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_1_1_06_full_6102_retain_dense": {
+    "after": [
+      "holdout_control_base",
+      "newlock_1_07_full_6102"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "full",
+      "6102",
+      "retain_dense"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/full_6102_retain_dense_wave.json",
+      "moments/fresh/control/full_6102_retain_dense_weighted.json",
+      "moments/fresh/control/full_6102_retain_dense_joint_change.json",
+      "moments/fresh/control/full_6102_retain_dense_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_1_1_07_moment_6102_retain_dense": {
+    "after": [
+      "holdout_control_base",
+      "newlock_1_08_moment_6102"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "moment",
+      "6102",
+      "retain_dense"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/moment_6102_retain_dense_wave.json",
+      "moments/fresh/control/moment_6102_retain_dense_weighted.json",
+      "moments/fresh/control/moment_6102_retain_dense_joint_change.json",
+      "moments/fresh/control/moment_6102_retain_dense_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_1_1_08_direct_6102_retain_dense": {
+    "after": [
+      "holdout_control_base",
+      "newlock_1_10_direct_6102"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "direct",
+      "6102",
+      "retain_dense"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/direct_6102_retain_dense_wave.json",
+      "moments/fresh/control/direct_6102_retain_dense_weighted.json",
+      "moments/fresh/control/direct_6102_retain_dense_joint_change.json",
+      "moments/fresh/control/direct_6102_retain_dense_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_1_1_09_composed_6102_retain_dense": {
+    "after": [
+      "holdout_control_base",
+      "newlock_1_13_composed_6102"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "composed",
+      "6102",
+      "retain_dense"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/composed_6102_retain_dense_wave.json",
+      "moments/fresh/control/composed_6102_retain_dense_weighted.json",
+      "moments/fresh/control/composed_6102_retain_dense_joint_change.json",
+      "moments/fresh/control/composed_6102_retain_dense_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_1_2_01_equal_5013_retain_dense": {
+    "after": [
+      "holdout_control_base",
+      "newlock_2_01_equal_5013"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "equal",
+      "5013",
+      "retain_dense"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/equal_5013_retain_dense_wave.json",
+      "moments/fresh/control/equal_5013_retain_dense_weighted.json",
+      "moments/fresh/control/equal_5013_retain_dense_joint_change.json",
+      "moments/fresh/control/equal_5013_retain_dense_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_1_2_02_gru37_6103_retain_dense": {
+    "after": [
+      "holdout_control_base",
+      "newlock_2_02_gru37_6103"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "gru37",
+      "6103",
+      "retain_dense"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/gru37_6103_retain_dense_wave.json",
+      "moments/fresh/control/gru37_6103_retain_dense_weighted.json",
+      "moments/fresh/control/gru37_6103_retain_dense_joint_change.json",
+      "moments/fresh/control/gru37_6103_retain_dense_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_1_2_03_port_6103_retain_dense": {
+    "after": [
+      "holdout_control_base",
+      "newlock_2_04_port_6103"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "port",
+      "6103",
+      "retain_dense"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/port_6103_retain_dense_wave.json",
+      "moments/fresh/control/port_6103_retain_dense_weighted.json",
+      "moments/fresh/control/port_6103_retain_dense_joint_change.json",
+      "moments/fresh/control/port_6103_retain_dense_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_1_2_04_gruclosed_6103_retain_dense": {
+    "after": [
+      "holdout_control_base",
+      "newlock_2_06_gruclosed_6103"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "gruclosed",
+      "6103",
+      "retain_dense"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/gruclosed_6103_retain_dense_wave.json",
+      "moments/fresh/control/gruclosed_6103_retain_dense_weighted.json",
+      "moments/fresh/control/gruclosed_6103_retain_dense_joint_change.json",
+      "moments/fresh/control/gruclosed_6103_retain_dense_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_1_2_05_portclosed_6103_retain_dense": {
+    "after": [
+      "holdout_control_base",
+      "newlock_2_05_portclosed_6103"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "portclosed",
+      "6103",
+      "retain_dense"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/portclosed_6103_retain_dense_wave.json",
+      "moments/fresh/control/portclosed_6103_retain_dense_weighted.json",
+      "moments/fresh/control/portclosed_6103_retain_dense_joint_change.json",
+      "moments/fresh/control/portclosed_6103_retain_dense_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_1_2_06_full_6103_retain_dense": {
+    "after": [
+      "holdout_control_base",
+      "newlock_2_07_full_6103"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "full",
+      "6103",
+      "retain_dense"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/full_6103_retain_dense_wave.json",
+      "moments/fresh/control/full_6103_retain_dense_weighted.json",
+      "moments/fresh/control/full_6103_retain_dense_joint_change.json",
+      "moments/fresh/control/full_6103_retain_dense_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_1_2_07_moment_6103_retain_dense": {
+    "after": [
+      "holdout_control_base",
+      "newlock_2_08_moment_6103"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "moment",
+      "6103",
+      "retain_dense"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/moment_6103_retain_dense_wave.json",
+      "moments/fresh/control/moment_6103_retain_dense_weighted.json",
+      "moments/fresh/control/moment_6103_retain_dense_joint_change.json",
+      "moments/fresh/control/moment_6103_retain_dense_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_1_2_08_direct_6103_retain_dense": {
+    "after": [
+      "holdout_control_base",
+      "newlock_2_10_direct_6103"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "direct",
+      "6103",
+      "retain_dense"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/direct_6103_retain_dense_wave.json",
+      "moments/fresh/control/direct_6103_retain_dense_weighted.json",
+      "moments/fresh/control/direct_6103_retain_dense_joint_change.json",
+      "moments/fresh/control/direct_6103_retain_dense_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_1_2_09_composed_6103_retain_dense": {
+    "after": [
+      "holdout_control_base",
+      "newlock_2_13_composed_6103"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "composed",
+      "6103",
+      "retain_dense"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/composed_6103_retain_dense_wave.json",
+      "moments/fresh/control/composed_6103_retain_dense_weighted.json",
+      "moments/fresh/control/composed_6103_retain_dense_joint_change.json",
+      "moments/fresh/control/composed_6103_retain_dense_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_2_0_00_cloud_0_restart_dense": {
+    "after": [
+      "holdout_control_base",
+      "newlock_0_00_cloud_0"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "cloud",
+      "0",
+      "restart_dense"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/cloud_0_restart_dense_wave.json",
+      "moments/fresh/control/cloud_0_restart_dense_weighted.json",
+      "moments/fresh/control/cloud_0_restart_dense_joint_change.json",
+      "moments/fresh/control/cloud_0_restart_dense_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_2_0_01_equal_5011_restart_dense": {
+    "after": [
+      "holdout_control_base",
+      "newlock_0_01_equal_5011"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "equal",
+      "5011",
+      "restart_dense"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/equal_5011_restart_dense_wave.json",
+      "moments/fresh/control/equal_5011_restart_dense_weighted.json",
+      "moments/fresh/control/equal_5011_restart_dense_joint_change.json",
+      "moments/fresh/control/equal_5011_restart_dense_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_2_0_02_gru37_6101_restart_dense": {
+    "after": [
+      "holdout_control_base",
+      "newlock_0_02_gru37_6101"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "gru37",
+      "6101",
+      "restart_dense"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/gru37_6101_restart_dense_wave.json",
+      "moments/fresh/control/gru37_6101_restart_dense_weighted.json",
+      "moments/fresh/control/gru37_6101_restart_dense_joint_change.json",
+      "moments/fresh/control/gru37_6101_restart_dense_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_2_0_03_port_6101_restart_dense": {
+    "after": [
+      "holdout_control_base",
+      "newlock_0_04_port_6101"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "port",
+      "6101",
+      "restart_dense"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/port_6101_restart_dense_wave.json",
+      "moments/fresh/control/port_6101_restart_dense_weighted.json",
+      "moments/fresh/control/port_6101_restart_dense_joint_change.json",
+      "moments/fresh/control/port_6101_restart_dense_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_2_0_04_gruclosed_6101_restart_dense": {
+    "after": [
+      "holdout_control_base",
+      "newlock_0_06_gruclosed_6101"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "gruclosed",
+      "6101",
+      "restart_dense"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/gruclosed_6101_restart_dense_wave.json",
+      "moments/fresh/control/gruclosed_6101_restart_dense_weighted.json",
+      "moments/fresh/control/gruclosed_6101_restart_dense_joint_change.json",
+      "moments/fresh/control/gruclosed_6101_restart_dense_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_2_0_05_portclosed_6101_restart_dense": {
+    "after": [
+      "holdout_control_base",
+      "newlock_0_05_portclosed_6101"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "portclosed",
+      "6101",
+      "restart_dense"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/portclosed_6101_restart_dense_wave.json",
+      "moments/fresh/control/portclosed_6101_restart_dense_weighted.json",
+      "moments/fresh/control/portclosed_6101_restart_dense_joint_change.json",
+      "moments/fresh/control/portclosed_6101_restart_dense_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_2_0_06_full_6101_restart_dense": {
+    "after": [
+      "holdout_control_base",
+      "newlock_0_07_full_6101"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "full",
+      "6101",
+      "restart_dense"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/full_6101_restart_dense_wave.json",
+      "moments/fresh/control/full_6101_restart_dense_weighted.json",
+      "moments/fresh/control/full_6101_restart_dense_joint_change.json",
+      "moments/fresh/control/full_6101_restart_dense_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_2_0_07_moment_6101_restart_dense": {
+    "after": [
+      "holdout_control_base",
+      "newlock_0_08_moment_6101"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "moment",
+      "6101",
+      "restart_dense"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/moment_6101_restart_dense_wave.json",
+      "moments/fresh/control/moment_6101_restart_dense_weighted.json",
+      "moments/fresh/control/moment_6101_restart_dense_joint_change.json",
+      "moments/fresh/control/moment_6101_restart_dense_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_2_0_08_direct_6101_restart_dense": {
+    "after": [
+      "holdout_control_base",
+      "newlock_0_10_direct_6101"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "direct",
+      "6101",
+      "restart_dense"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/direct_6101_restart_dense_wave.json",
+      "moments/fresh/control/direct_6101_restart_dense_weighted.json",
+      "moments/fresh/control/direct_6101_restart_dense_joint_change.json",
+      "moments/fresh/control/direct_6101_restart_dense_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_2_0_09_composed_6101_restart_dense": {
+    "after": [
+      "holdout_control_base",
+      "newlock_0_13_composed_6101"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "composed",
+      "6101",
+      "restart_dense"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/composed_6101_restart_dense_wave.json",
+      "moments/fresh/control/composed_6101_restart_dense_weighted.json",
+      "moments/fresh/control/composed_6101_restart_dense_joint_change.json",
+      "moments/fresh/control/composed_6101_restart_dense_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_2_1_01_equal_5012_restart_dense": {
+    "after": [
+      "holdout_control_base",
+      "newlock_1_01_equal_5012"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "equal",
+      "5012",
+      "restart_dense"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/equal_5012_restart_dense_wave.json",
+      "moments/fresh/control/equal_5012_restart_dense_weighted.json",
+      "moments/fresh/control/equal_5012_restart_dense_joint_change.json",
+      "moments/fresh/control/equal_5012_restart_dense_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_2_1_02_gru37_6102_restart_dense": {
+    "after": [
+      "holdout_control_base",
+      "newlock_1_02_gru37_6102"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "gru37",
+      "6102",
+      "restart_dense"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/gru37_6102_restart_dense_wave.json",
+      "moments/fresh/control/gru37_6102_restart_dense_weighted.json",
+      "moments/fresh/control/gru37_6102_restart_dense_joint_change.json",
+      "moments/fresh/control/gru37_6102_restart_dense_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_2_1_03_port_6102_restart_dense": {
+    "after": [
+      "holdout_control_base",
+      "newlock_1_04_port_6102"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "port",
+      "6102",
+      "restart_dense"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/port_6102_restart_dense_wave.json",
+      "moments/fresh/control/port_6102_restart_dense_weighted.json",
+      "moments/fresh/control/port_6102_restart_dense_joint_change.json",
+      "moments/fresh/control/port_6102_restart_dense_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_2_1_04_gruclosed_6102_restart_dense": {
+    "after": [
+      "holdout_control_base",
+      "newlock_1_06_gruclosed_6102"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "gruclosed",
+      "6102",
+      "restart_dense"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/gruclosed_6102_restart_dense_wave.json",
+      "moments/fresh/control/gruclosed_6102_restart_dense_weighted.json",
+      "moments/fresh/control/gruclosed_6102_restart_dense_joint_change.json",
+      "moments/fresh/control/gruclosed_6102_restart_dense_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_2_1_05_portclosed_6102_restart_dense": {
+    "after": [
+      "holdout_control_base",
+      "newlock_1_05_portclosed_6102"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "portclosed",
+      "6102",
+      "restart_dense"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/portclosed_6102_restart_dense_wave.json",
+      "moments/fresh/control/portclosed_6102_restart_dense_weighted.json",
+      "moments/fresh/control/portclosed_6102_restart_dense_joint_change.json",
+      "moments/fresh/control/portclosed_6102_restart_dense_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_2_1_06_full_6102_restart_dense": {
+    "after": [
+      "holdout_control_base",
+      "newlock_1_07_full_6102"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "full",
+      "6102",
+      "restart_dense"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/full_6102_restart_dense_wave.json",
+      "moments/fresh/control/full_6102_restart_dense_weighted.json",
+      "moments/fresh/control/full_6102_restart_dense_joint_change.json",
+      "moments/fresh/control/full_6102_restart_dense_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_2_1_07_moment_6102_restart_dense": {
+    "after": [
+      "holdout_control_base",
+      "newlock_1_08_moment_6102"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "moment",
+      "6102",
+      "restart_dense"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/moment_6102_restart_dense_wave.json",
+      "moments/fresh/control/moment_6102_restart_dense_weighted.json",
+      "moments/fresh/control/moment_6102_restart_dense_joint_change.json",
+      "moments/fresh/control/moment_6102_restart_dense_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_2_1_08_direct_6102_restart_dense": {
+    "after": [
+      "holdout_control_base",
+      "newlock_1_10_direct_6102"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "direct",
+      "6102",
+      "restart_dense"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/direct_6102_restart_dense_wave.json",
+      "moments/fresh/control/direct_6102_restart_dense_weighted.json",
+      "moments/fresh/control/direct_6102_restart_dense_joint_change.json",
+      "moments/fresh/control/direct_6102_restart_dense_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_2_1_09_composed_6102_restart_dense": {
+    "after": [
+      "holdout_control_base",
+      "newlock_1_13_composed_6102"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "composed",
+      "6102",
+      "restart_dense"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/composed_6102_restart_dense_wave.json",
+      "moments/fresh/control/composed_6102_restart_dense_weighted.json",
+      "moments/fresh/control/composed_6102_restart_dense_joint_change.json",
+      "moments/fresh/control/composed_6102_restart_dense_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_2_2_01_equal_5013_restart_dense": {
+    "after": [
+      "holdout_control_base",
+      "newlock_2_01_equal_5013"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "equal",
+      "5013",
+      "restart_dense"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/equal_5013_restart_dense_wave.json",
+      "moments/fresh/control/equal_5013_restart_dense_weighted.json",
+      "moments/fresh/control/equal_5013_restart_dense_joint_change.json",
+      "moments/fresh/control/equal_5013_restart_dense_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_2_2_02_gru37_6103_restart_dense": {
+    "after": [
+      "holdout_control_base",
+      "newlock_2_02_gru37_6103"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "gru37",
+      "6103",
+      "restart_dense"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/gru37_6103_restart_dense_wave.json",
+      "moments/fresh/control/gru37_6103_restart_dense_weighted.json",
+      "moments/fresh/control/gru37_6103_restart_dense_joint_change.json",
+      "moments/fresh/control/gru37_6103_restart_dense_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_2_2_03_port_6103_restart_dense": {
+    "after": [
+      "holdout_control_base",
+      "newlock_2_04_port_6103"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "port",
+      "6103",
+      "restart_dense"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/port_6103_restart_dense_wave.json",
+      "moments/fresh/control/port_6103_restart_dense_weighted.json",
+      "moments/fresh/control/port_6103_restart_dense_joint_change.json",
+      "moments/fresh/control/port_6103_restart_dense_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_2_2_04_gruclosed_6103_restart_dense": {
+    "after": [
+      "holdout_control_base",
+      "newlock_2_06_gruclosed_6103"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "gruclosed",
+      "6103",
+      "restart_dense"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/gruclosed_6103_restart_dense_wave.json",
+      "moments/fresh/control/gruclosed_6103_restart_dense_weighted.json",
+      "moments/fresh/control/gruclosed_6103_restart_dense_joint_change.json",
+      "moments/fresh/control/gruclosed_6103_restart_dense_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_2_2_05_portclosed_6103_restart_dense": {
+    "after": [
+      "holdout_control_base",
+      "newlock_2_05_portclosed_6103"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "portclosed",
+      "6103",
+      "restart_dense"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/portclosed_6103_restart_dense_wave.json",
+      "moments/fresh/control/portclosed_6103_restart_dense_weighted.json",
+      "moments/fresh/control/portclosed_6103_restart_dense_joint_change.json",
+      "moments/fresh/control/portclosed_6103_restart_dense_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_2_2_06_full_6103_restart_dense": {
+    "after": [
+      "holdout_control_base",
+      "newlock_2_07_full_6103"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "full",
+      "6103",
+      "restart_dense"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/full_6103_restart_dense_wave.json",
+      "moments/fresh/control/full_6103_restart_dense_weighted.json",
+      "moments/fresh/control/full_6103_restart_dense_joint_change.json",
+      "moments/fresh/control/full_6103_restart_dense_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_2_2_07_moment_6103_restart_dense": {
+    "after": [
+      "holdout_control_base",
+      "newlock_2_08_moment_6103"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "moment",
+      "6103",
+      "restart_dense"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/moment_6103_restart_dense_wave.json",
+      "moments/fresh/control/moment_6103_restart_dense_weighted.json",
+      "moments/fresh/control/moment_6103_restart_dense_joint_change.json",
+      "moments/fresh/control/moment_6103_restart_dense_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_2_2_08_direct_6103_restart_dense": {
+    "after": [
+      "holdout_control_base",
+      "newlock_2_10_direct_6103"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "direct",
+      "6103",
+      "restart_dense"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/direct_6103_restart_dense_wave.json",
+      "moments/fresh/control/direct_6103_restart_dense_weighted.json",
+      "moments/fresh/control/direct_6103_restart_dense_joint_change.json",
+      "moments/fresh/control/direct_6103_restart_dense_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_2_2_09_composed_6103_restart_dense": {
+    "after": [
+      "holdout_control_base",
+      "newlock_2_13_composed_6103"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "composed",
+      "6103",
+      "restart_dense"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/composed_6103_restart_dense_wave.json",
+      "moments/fresh/control/composed_6103_restart_dense_weighted.json",
+      "moments/fresh/control/composed_6103_restart_dense_joint_change.json",
+      "moments/fresh/control/composed_6103_restart_dense_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_3_0_00_cloud_0_pulse": {
+    "after": [
+      "holdout_control_base",
+      "newlock_0_00_cloud_0"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "cloud",
+      "0",
+      "pulse"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/cloud_0_pulse_wave.json",
+      "moments/fresh/control/cloud_0_pulse_weighted.json",
+      "moments/fresh/control/cloud_0_pulse_joint_change.json",
+      "moments/fresh/control/cloud_0_pulse_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_3_0_01_equal_5011_pulse": {
+    "after": [
+      "holdout_control_base",
+      "newlock_0_01_equal_5011"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "equal",
+      "5011",
+      "pulse"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/equal_5011_pulse_wave.json",
+      "moments/fresh/control/equal_5011_pulse_weighted.json",
+      "moments/fresh/control/equal_5011_pulse_joint_change.json",
+      "moments/fresh/control/equal_5011_pulse_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_3_0_02_gru37_6101_pulse": {
+    "after": [
+      "holdout_control_base",
+      "newlock_0_02_gru37_6101"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "gru37",
+      "6101",
+      "pulse"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/gru37_6101_pulse_wave.json",
+      "moments/fresh/control/gru37_6101_pulse_weighted.json",
+      "moments/fresh/control/gru37_6101_pulse_joint_change.json",
+      "moments/fresh/control/gru37_6101_pulse_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_3_0_03_port_6101_pulse": {
+    "after": [
+      "holdout_control_base",
+      "newlock_0_04_port_6101"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "port",
+      "6101",
+      "pulse"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/port_6101_pulse_wave.json",
+      "moments/fresh/control/port_6101_pulse_weighted.json",
+      "moments/fresh/control/port_6101_pulse_joint_change.json",
+      "moments/fresh/control/port_6101_pulse_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_3_0_04_gruclosed_6101_pulse": {
+    "after": [
+      "holdout_control_base",
+      "newlock_0_06_gruclosed_6101"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "gruclosed",
+      "6101",
+      "pulse"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/gruclosed_6101_pulse_wave.json",
+      "moments/fresh/control/gruclosed_6101_pulse_weighted.json",
+      "moments/fresh/control/gruclosed_6101_pulse_joint_change.json",
+      "moments/fresh/control/gruclosed_6101_pulse_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_3_0_05_portclosed_6101_pulse": {
+    "after": [
+      "holdout_control_base",
+      "newlock_0_05_portclosed_6101"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "portclosed",
+      "6101",
+      "pulse"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/portclosed_6101_pulse_wave.json",
+      "moments/fresh/control/portclosed_6101_pulse_weighted.json",
+      "moments/fresh/control/portclosed_6101_pulse_joint_change.json",
+      "moments/fresh/control/portclosed_6101_pulse_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_3_0_06_full_6101_pulse": {
+    "after": [
+      "holdout_control_base",
+      "newlock_0_07_full_6101"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "full",
+      "6101",
+      "pulse"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/full_6101_pulse_wave.json",
+      "moments/fresh/control/full_6101_pulse_weighted.json",
+      "moments/fresh/control/full_6101_pulse_joint_change.json",
+      "moments/fresh/control/full_6101_pulse_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_3_0_07_moment_6101_pulse": {
+    "after": [
+      "holdout_control_base",
+      "newlock_0_08_moment_6101"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "moment",
+      "6101",
+      "pulse"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/moment_6101_pulse_wave.json",
+      "moments/fresh/control/moment_6101_pulse_weighted.json",
+      "moments/fresh/control/moment_6101_pulse_joint_change.json",
+      "moments/fresh/control/moment_6101_pulse_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_3_0_08_direct_6101_pulse": {
+    "after": [
+      "holdout_control_base",
+      "newlock_0_10_direct_6101"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "direct",
+      "6101",
+      "pulse"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/direct_6101_pulse_wave.json",
+      "moments/fresh/control/direct_6101_pulse_weighted.json",
+      "moments/fresh/control/direct_6101_pulse_joint_change.json",
+      "moments/fresh/control/direct_6101_pulse_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_3_0_09_composed_6101_pulse": {
+    "after": [
+      "holdout_control_base",
+      "newlock_0_13_composed_6101"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "composed",
+      "6101",
+      "pulse"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/composed_6101_pulse_wave.json",
+      "moments/fresh/control/composed_6101_pulse_weighted.json",
+      "moments/fresh/control/composed_6101_pulse_joint_change.json",
+      "moments/fresh/control/composed_6101_pulse_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_3_1_01_equal_5012_pulse": {
+    "after": [
+      "holdout_control_base",
+      "newlock_1_01_equal_5012"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "equal",
+      "5012",
+      "pulse"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/equal_5012_pulse_wave.json",
+      "moments/fresh/control/equal_5012_pulse_weighted.json",
+      "moments/fresh/control/equal_5012_pulse_joint_change.json",
+      "moments/fresh/control/equal_5012_pulse_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_3_1_02_gru37_6102_pulse": {
+    "after": [
+      "holdout_control_base",
+      "newlock_1_02_gru37_6102"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "gru37",
+      "6102",
+      "pulse"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/gru37_6102_pulse_wave.json",
+      "moments/fresh/control/gru37_6102_pulse_weighted.json",
+      "moments/fresh/control/gru37_6102_pulse_joint_change.json",
+      "moments/fresh/control/gru37_6102_pulse_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_3_1_03_port_6102_pulse": {
+    "after": [
+      "holdout_control_base",
+      "newlock_1_04_port_6102"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "port",
+      "6102",
+      "pulse"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/port_6102_pulse_wave.json",
+      "moments/fresh/control/port_6102_pulse_weighted.json",
+      "moments/fresh/control/port_6102_pulse_joint_change.json",
+      "moments/fresh/control/port_6102_pulse_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_3_1_04_gruclosed_6102_pulse": {
+    "after": [
+      "holdout_control_base",
+      "newlock_1_06_gruclosed_6102"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "gruclosed",
+      "6102",
+      "pulse"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/gruclosed_6102_pulse_wave.json",
+      "moments/fresh/control/gruclosed_6102_pulse_weighted.json",
+      "moments/fresh/control/gruclosed_6102_pulse_joint_change.json",
+      "moments/fresh/control/gruclosed_6102_pulse_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_3_1_05_portclosed_6102_pulse": {
+    "after": [
+      "holdout_control_base",
+      "newlock_1_05_portclosed_6102"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "portclosed",
+      "6102",
+      "pulse"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/portclosed_6102_pulse_wave.json",
+      "moments/fresh/control/portclosed_6102_pulse_weighted.json",
+      "moments/fresh/control/portclosed_6102_pulse_joint_change.json",
+      "moments/fresh/control/portclosed_6102_pulse_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_3_1_06_full_6102_pulse": {
+    "after": [
+      "holdout_control_base",
+      "newlock_1_07_full_6102"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "full",
+      "6102",
+      "pulse"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/full_6102_pulse_wave.json",
+      "moments/fresh/control/full_6102_pulse_weighted.json",
+      "moments/fresh/control/full_6102_pulse_joint_change.json",
+      "moments/fresh/control/full_6102_pulse_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_3_1_07_moment_6102_pulse": {
+    "after": [
+      "holdout_control_base",
+      "newlock_1_08_moment_6102"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "moment",
+      "6102",
+      "pulse"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/moment_6102_pulse_wave.json",
+      "moments/fresh/control/moment_6102_pulse_weighted.json",
+      "moments/fresh/control/moment_6102_pulse_joint_change.json",
+      "moments/fresh/control/moment_6102_pulse_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_3_1_08_direct_6102_pulse": {
+    "after": [
+      "holdout_control_base",
+      "newlock_1_10_direct_6102"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "direct",
+      "6102",
+      "pulse"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/direct_6102_pulse_wave.json",
+      "moments/fresh/control/direct_6102_pulse_weighted.json",
+      "moments/fresh/control/direct_6102_pulse_joint_change.json",
+      "moments/fresh/control/direct_6102_pulse_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_3_1_09_composed_6102_pulse": {
+    "after": [
+      "holdout_control_base",
+      "newlock_1_13_composed_6102"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "composed",
+      "6102",
+      "pulse"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/composed_6102_pulse_wave.json",
+      "moments/fresh/control/composed_6102_pulse_weighted.json",
+      "moments/fresh/control/composed_6102_pulse_joint_change.json",
+      "moments/fresh/control/composed_6102_pulse_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_3_2_01_equal_5013_pulse": {
+    "after": [
+      "holdout_control_base",
+      "newlock_2_01_equal_5013"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "equal",
+      "5013",
+      "pulse"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/equal_5013_pulse_wave.json",
+      "moments/fresh/control/equal_5013_pulse_weighted.json",
+      "moments/fresh/control/equal_5013_pulse_joint_change.json",
+      "moments/fresh/control/equal_5013_pulse_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_3_2_02_gru37_6103_pulse": {
+    "after": [
+      "holdout_control_base",
+      "newlock_2_02_gru37_6103"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "gru37",
+      "6103",
+      "pulse"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/gru37_6103_pulse_wave.json",
+      "moments/fresh/control/gru37_6103_pulse_weighted.json",
+      "moments/fresh/control/gru37_6103_pulse_joint_change.json",
+      "moments/fresh/control/gru37_6103_pulse_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_3_2_03_port_6103_pulse": {
+    "after": [
+      "holdout_control_base",
+      "newlock_2_04_port_6103"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "port",
+      "6103",
+      "pulse"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/port_6103_pulse_wave.json",
+      "moments/fresh/control/port_6103_pulse_weighted.json",
+      "moments/fresh/control/port_6103_pulse_joint_change.json",
+      "moments/fresh/control/port_6103_pulse_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_3_2_04_gruclosed_6103_pulse": {
+    "after": [
+      "holdout_control_base",
+      "newlock_2_06_gruclosed_6103"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "gruclosed",
+      "6103",
+      "pulse"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/gruclosed_6103_pulse_wave.json",
+      "moments/fresh/control/gruclosed_6103_pulse_weighted.json",
+      "moments/fresh/control/gruclosed_6103_pulse_joint_change.json",
+      "moments/fresh/control/gruclosed_6103_pulse_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_3_2_05_portclosed_6103_pulse": {
+    "after": [
+      "holdout_control_base",
+      "newlock_2_05_portclosed_6103"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "portclosed",
+      "6103",
+      "pulse"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/portclosed_6103_pulse_wave.json",
+      "moments/fresh/control/portclosed_6103_pulse_weighted.json",
+      "moments/fresh/control/portclosed_6103_pulse_joint_change.json",
+      "moments/fresh/control/portclosed_6103_pulse_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_3_2_06_full_6103_pulse": {
+    "after": [
+      "holdout_control_base",
+      "newlock_2_07_full_6103"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "full",
+      "6103",
+      "pulse"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/full_6103_pulse_wave.json",
+      "moments/fresh/control/full_6103_pulse_weighted.json",
+      "moments/fresh/control/full_6103_pulse_joint_change.json",
+      "moments/fresh/control/full_6103_pulse_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_3_2_07_moment_6103_pulse": {
+    "after": [
+      "holdout_control_base",
+      "newlock_2_08_moment_6103"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "moment",
+      "6103",
+      "pulse"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/moment_6103_pulse_wave.json",
+      "moments/fresh/control/moment_6103_pulse_weighted.json",
+      "moments/fresh/control/moment_6103_pulse_joint_change.json",
+      "moments/fresh/control/moment_6103_pulse_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_3_2_08_direct_6103_pulse": {
+    "after": [
+      "holdout_control_base",
+      "newlock_2_10_direct_6103"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "direct",
+      "6103",
+      "pulse"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/direct_6103_pulse_wave.json",
+      "moments/fresh/control/direct_6103_pulse_weighted.json",
+      "moments/fresh/control/direct_6103_pulse_joint_change.json",
+      "moments/fresh/control/direct_6103_pulse_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_3_2_09_composed_6103_pulse": {
+    "after": [
+      "holdout_control_base",
+      "newlock_2_13_composed_6103"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "composed",
+      "6103",
+      "pulse"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/composed_6103_pulse_wave.json",
+      "moments/fresh/control/composed_6103_pulse_weighted.json",
+      "moments/fresh/control/composed_6103_pulse_joint_change.json",
+      "moments/fresh/control/composed_6103_pulse_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_4_0_00_cloud_0_both": {
+    "after": [
+      "holdout_control_base",
+      "newlock_0_00_cloud_0"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "cloud",
+      "0",
+      "both"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/cloud_0_both_wave.json",
+      "moments/fresh/control/cloud_0_both_weighted.json",
+      "moments/fresh/control/cloud_0_both_joint_change.json",
+      "moments/fresh/control/cloud_0_both_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_4_0_01_equal_5011_both": {
+    "after": [
+      "holdout_control_base",
+      "newlock_0_01_equal_5011"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "equal",
+      "5011",
+      "both"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/equal_5011_both_wave.json",
+      "moments/fresh/control/equal_5011_both_weighted.json",
+      "moments/fresh/control/equal_5011_both_joint_change.json",
+      "moments/fresh/control/equal_5011_both_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_4_0_02_gru37_6101_both": {
+    "after": [
+      "holdout_control_base",
+      "newlock_0_02_gru37_6101"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "gru37",
+      "6101",
+      "both"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/gru37_6101_both_wave.json",
+      "moments/fresh/control/gru37_6101_both_weighted.json",
+      "moments/fresh/control/gru37_6101_both_joint_change.json",
+      "moments/fresh/control/gru37_6101_both_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_4_0_03_port_6101_both": {
+    "after": [
+      "holdout_control_base",
+      "newlock_0_04_port_6101"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "port",
+      "6101",
+      "both"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/port_6101_both_wave.json",
+      "moments/fresh/control/port_6101_both_weighted.json",
+      "moments/fresh/control/port_6101_both_joint_change.json",
+      "moments/fresh/control/port_6101_both_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_4_0_07_moment_6101_both": {
+    "after": [
+      "holdout_control_base",
+      "newlock_0_08_moment_6101"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "moment",
+      "6101",
+      "both"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/moment_6101_both_wave.json",
+      "moments/fresh/control/moment_6101_both_weighted.json",
+      "moments/fresh/control/moment_6101_both_joint_change.json",
+      "moments/fresh/control/moment_6101_both_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_4_1_01_equal_5012_both": {
+    "after": [
+      "holdout_control_base",
+      "newlock_1_01_equal_5012"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "equal",
+      "5012",
+      "both"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/equal_5012_both_wave.json",
+      "moments/fresh/control/equal_5012_both_weighted.json",
+      "moments/fresh/control/equal_5012_both_joint_change.json",
+      "moments/fresh/control/equal_5012_both_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_4_1_02_gru37_6102_both": {
+    "after": [
+      "holdout_control_base",
+      "newlock_1_02_gru37_6102"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "gru37",
+      "6102",
+      "both"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/gru37_6102_both_wave.json",
+      "moments/fresh/control/gru37_6102_both_weighted.json",
+      "moments/fresh/control/gru37_6102_both_joint_change.json",
+      "moments/fresh/control/gru37_6102_both_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_4_1_03_port_6102_both": {
+    "after": [
+      "holdout_control_base",
+      "newlock_1_04_port_6102"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "port",
+      "6102",
+      "both"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/port_6102_both_wave.json",
+      "moments/fresh/control/port_6102_both_weighted.json",
+      "moments/fresh/control/port_6102_both_joint_change.json",
+      "moments/fresh/control/port_6102_both_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_4_1_07_moment_6102_both": {
+    "after": [
+      "holdout_control_base",
+      "newlock_1_08_moment_6102"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "moment",
+      "6102",
+      "both"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/moment_6102_both_wave.json",
+      "moments/fresh/control/moment_6102_both_weighted.json",
+      "moments/fresh/control/moment_6102_both_joint_change.json",
+      "moments/fresh/control/moment_6102_both_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_4_2_01_equal_5013_both": {
+    "after": [
+      "holdout_control_base",
+      "newlock_2_01_equal_5013"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "equal",
+      "5013",
+      "both"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/equal_5013_both_wave.json",
+      "moments/fresh/control/equal_5013_both_weighted.json",
+      "moments/fresh/control/equal_5013_both_joint_change.json",
+      "moments/fresh/control/equal_5013_both_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_4_2_02_gru37_6103_both": {
+    "after": [
+      "holdout_control_base",
+      "newlock_2_02_gru37_6103"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "gru37",
+      "6103",
+      "both"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/gru37_6103_both_wave.json",
+      "moments/fresh/control/gru37_6103_both_weighted.json",
+      "moments/fresh/control/gru37_6103_both_joint_change.json",
+      "moments/fresh/control/gru37_6103_both_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_4_2_03_port_6103_both": {
+    "after": [
+      "holdout_control_base",
+      "newlock_2_04_port_6103"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "port",
+      "6103",
+      "both"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/port_6103_both_wave.json",
+      "moments/fresh/control/port_6103_both_weighted.json",
+      "moments/fresh/control/port_6103_both_joint_change.json",
+      "moments/fresh/control/port_6103_both_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_4_2_07_moment_6103_both": {
+    "after": [
+      "holdout_control_base",
+      "newlock_2_08_moment_6103"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "moment",
+      "6103",
+      "both"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/moment_6103_both_wave.json",
+      "moments/fresh/control/moment_6103_both_weighted.json",
+      "moments/fresh/control/moment_6103_both_joint_change.json",
+      "moments/fresh/control/moment_6103_both_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_5_0_00_cloud_0_mid": {
+    "after": [
+      "holdout_control_base",
+      "newlock_0_00_cloud_0"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "cloud",
+      "0",
+      "mid"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/cloud_0_mid_wave.json",
+      "moments/fresh/control/cloud_0_mid_weighted.json",
+      "moments/fresh/control/cloud_0_mid_joint_change.json",
+      "moments/fresh/control/cloud_0_mid_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_5_0_01_equal_5011_mid": {
+    "after": [
+      "holdout_control_base",
+      "newlock_0_01_equal_5011"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "equal",
+      "5011",
+      "mid"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/equal_5011_mid_wave.json",
+      "moments/fresh/control/equal_5011_mid_weighted.json",
+      "moments/fresh/control/equal_5011_mid_joint_change.json",
+      "moments/fresh/control/equal_5011_mid_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_5_0_02_gru37_6101_mid": {
+    "after": [
+      "holdout_control_base",
+      "newlock_0_02_gru37_6101"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "gru37",
+      "6101",
+      "mid"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/gru37_6101_mid_wave.json",
+      "moments/fresh/control/gru37_6101_mid_weighted.json",
+      "moments/fresh/control/gru37_6101_mid_joint_change.json",
+      "moments/fresh/control/gru37_6101_mid_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_5_0_03_port_6101_mid": {
+    "after": [
+      "holdout_control_base",
+      "newlock_0_04_port_6101"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "port",
+      "6101",
+      "mid"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/port_6101_mid_wave.json",
+      "moments/fresh/control/port_6101_mid_weighted.json",
+      "moments/fresh/control/port_6101_mid_joint_change.json",
+      "moments/fresh/control/port_6101_mid_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_5_0_07_moment_6101_mid": {
+    "after": [
+      "holdout_control_base",
+      "newlock_0_08_moment_6101"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "moment",
+      "6101",
+      "mid"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/moment_6101_mid_wave.json",
+      "moments/fresh/control/moment_6101_mid_weighted.json",
+      "moments/fresh/control/moment_6101_mid_joint_change.json",
+      "moments/fresh/control/moment_6101_mid_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_5_1_01_equal_5012_mid": {
+    "after": [
+      "holdout_control_base",
+      "newlock_1_01_equal_5012"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "equal",
+      "5012",
+      "mid"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/equal_5012_mid_wave.json",
+      "moments/fresh/control/equal_5012_mid_weighted.json",
+      "moments/fresh/control/equal_5012_mid_joint_change.json",
+      "moments/fresh/control/equal_5012_mid_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_5_1_02_gru37_6102_mid": {
+    "after": [
+      "holdout_control_base",
+      "newlock_1_02_gru37_6102"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "gru37",
+      "6102",
+      "mid"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/gru37_6102_mid_wave.json",
+      "moments/fresh/control/gru37_6102_mid_weighted.json",
+      "moments/fresh/control/gru37_6102_mid_joint_change.json",
+      "moments/fresh/control/gru37_6102_mid_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_5_1_03_port_6102_mid": {
+    "after": [
+      "holdout_control_base",
+      "newlock_1_04_port_6102"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "port",
+      "6102",
+      "mid"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/port_6102_mid_wave.json",
+      "moments/fresh/control/port_6102_mid_weighted.json",
+      "moments/fresh/control/port_6102_mid_joint_change.json",
+      "moments/fresh/control/port_6102_mid_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_5_1_07_moment_6102_mid": {
+    "after": [
+      "holdout_control_base",
+      "newlock_1_08_moment_6102"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "moment",
+      "6102",
+      "mid"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/moment_6102_mid_wave.json",
+      "moments/fresh/control/moment_6102_mid_weighted.json",
+      "moments/fresh/control/moment_6102_mid_joint_change.json",
+      "moments/fresh/control/moment_6102_mid_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_5_2_01_equal_5013_mid": {
+    "after": [
+      "holdout_control_base",
+      "newlock_2_01_equal_5013"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "equal",
+      "5013",
+      "mid"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/equal_5013_mid_wave.json",
+      "moments/fresh/control/equal_5013_mid_weighted.json",
+      "moments/fresh/control/equal_5013_mid_joint_change.json",
+      "moments/fresh/control/equal_5013_mid_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_5_2_02_gru37_6103_mid": {
+    "after": [
+      "holdout_control_base",
+      "newlock_2_02_gru37_6103"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "gru37",
+      "6103",
+      "mid"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/gru37_6103_mid_wave.json",
+      "moments/fresh/control/gru37_6103_mid_weighted.json",
+      "moments/fresh/control/gru37_6103_mid_joint_change.json",
+      "moments/fresh/control/gru37_6103_mid_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_5_2_03_port_6103_mid": {
+    "after": [
+      "holdout_control_base",
+      "newlock_2_04_port_6103"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "port",
+      "6103",
+      "mid"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/port_6103_mid_wave.json",
+      "moments/fresh/control/port_6103_mid_weighted.json",
+      "moments/fresh/control/port_6103_mid_joint_change.json",
+      "moments/fresh/control/port_6103_mid_unannounced.json"
+    ],
+    "ram": 6900
+  },
+  "control_phase_5_2_07_moment_6103_mid": {
+    "after": [
+      "holdout_control_base",
+      "newlock_2_08_moment_6103"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "moment",
+      "6103",
+      "mid"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 9600,
+    "out": [
+      "moments/fresh/control/moment_6103_mid_wave.json",
+      "moments/fresh/control/moment_6103_mid_weighted.json",
+      "moments/fresh/control/moment_6103_mid_joint_change.json",
+      "moments/fresh/control/moment_6103_mid_unannounced.json"
+    ],
+    "ram": 6900
+  }
+}

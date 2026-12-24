@@ -1,0 +1,24 @@
+{
+  "holdout_control_base": {
+    "after": [
+      "phase_composition",
+      "reference_joint_change",
+      "reference_unannounced",
+      "reference_wave",
+      "reference_weighted"
+    ],
+    "args": [
+      "fresh_control37.py",
+      "dev"
+    ],
+    "cpu": 2,
+    "disk": 120,
+    "out": [
+      "moments/fresh/control/dev_wave.json",
+      "moments/fresh/control/dev_weighted.json",
+      "moments/fresh/control/dev_joint_change.json",
+      "moments/fresh/control/dev_unannounced.json"
+    ],
+    "ram": 3100
+  }
+}
