@@ -1,0 +1,172 @@
+{
+  "novel_physics_exchange": {
+    "after": [
+      "novel_distinct"
+    ],
+    "args": [
+      "fresh37.py",
+      "bank",
+      "exchange"
+    ],
+    "cpu": 1,
+    "disk": 270,
+    "gpu": 6200,
+    "out": [
+      "moments/fresh/exchange_bank.json"
+    ],
+    "ram": 4700
+  },
+  "novel_physics_joint_change": {
+    "after": [
+      "novel_distinct"
+    ],
+    "args": [
+      "fresh37.py",
+      "bank",
+      "joint_change"
+    ],
+    "cpu": 1,
+    "disk": 270,
+    "gpu": 6200,
+    "out": [
+      "moments/fresh/joint_change_bank.json"
+    ],
+    "ram": 4700
+  },
+  "novel_physics_load": {
+    "after": [
+      "novel_distinct"
+    ],
+    "args": [
+      "fresh37.py",
+      "bank",
+      "load"
+    ],
+    "cpu": 1,
+    "disk": 270,
+    "gpu": 6200,
+    "out": [
+      "moments/fresh/load_bank.json"
+    ],
+    "ram": 4700
+  },
+  "novel_physics_long": {
+    "after": [
+      "novel_distinct"
+    ],
+    "args": [
+      "fresh37.py",
+      "bank",
+      "long"
+    ],
+    "cpu": 1,
+    "disk": 270,
+    "gpu": 6200,
+    "out": [
+      "moments/fresh/long_bank.json"
+    ],
+    "ram": 4700
+  },
+  "novel_physics_mixed": {
+    "after": [
+      "novel_distinct"
+    ],
+    "args": [
+      "fresh37.py",
+      "bank",
+      "mixed"
+    ],
+    "cpu": 1,
+    "disk": 270,
+    "gpu": 6200,
+    "out": [
+      "moments/fresh/mixed_bank.json"
+    ],
+    "ram": 4700
+  },
+  "novel_physics_move": {
+    "after": [
+      "novel_distinct"
+    ],
+    "args": [
+      "fresh37.py",
+      "bank",
+      "move"
+    ],
+    "cpu": 1,
+    "disk": 270,
+    "gpu": 6200,
+    "out": [
+      "moments/fresh/move_bank.json"
+    ],
+    "ram": 4700
+  },
+  "novel_physics_rest": {
+    "after": [
+      "novel_distinct"
+    ],
+    "args": [
+      "fresh37.py",
+      "bank",
+      "rest"
+    ],
+    "cpu": 1,
+    "disk": 270,
+    "gpu": 6200,
+    "out": [
+      "moments/fresh/rest_bank.json"
+    ],
+    "ram": 4700
+  },
+  "novel_physics_unannounced": {
+    "after": [
+      "novel_distinct"
+    ],
+    "args": [
+      "fresh37.py",
+      "bank",
+      "unannounced"
+    ],
+    "cpu": 1,
+    "disk": 270,
+    "gpu": 6200,
+    "out": [
+      "moments/fresh/unannounced_bank.json"
+    ],
+    "ram": 4700
+  },
+  "novel_physics_wave": {
+    "after": [
+      "novel_distinct"
+    ],
+    "args": [
+      "fresh37.py",
+      "bank",
+      "wave"
+    ],
+    "cpu": 1,
+    "disk": 270,
+    "gpu": 6200,
+    "out": [
+      "moments/fresh/wave_bank.json"
+    ],
+    "ram": 4700
+  },
+  "novel_physics_weighted": {
+    "after": [
+      "novel_distinct"
+    ],
+    "args": [
+      "fresh37.py",
+      "bank",
+      "weighted"
+    ],
+    "cpu": 1,
+    "disk": 270,
+    "gpu": 6200,
+    "out": [
+      "moments/fresh/weighted_bank.json"
+    ],
+    "ram": 4700
+  }
+}

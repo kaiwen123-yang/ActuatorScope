@@ -1,0 +1,242 @@
+{
+  "inputs": {
+    "exchange": {
+      "hidden": "eca2373712d5cd24bbe6a22aa7223ea5f0674d4075c56cc0d41853322698c97a",
+      "source": {
+        "tools/r37/draw37.py": "4279fb427fa0b5d6d4af3507cc71fb23115e74e5f567dbd94a504235e44541c7",
+        "tools/r37/fresh37.py": "b65951257180bfa2fe800bd2e8d849806c17b158823d28deddaad43abd7fc1d3",
+        "tools/r37/plant37.py": "89749114ab38ddb1dc1d66de5dd8d702a37809c28321cd842e8507df62d469af"
+      },
+      "spec": [
+        3701375,
+        1024,
+        160,
+        "truechange"
+      ],
+      "visible": "c513fab66c22ab79b7f11d519965131cb0e3e488ccb8076c648e5180965b16d8"
+    },
+    "joint_change": {
+      "hidden": "5a5e2a007eaaabae2ae3a9eebbda7887cf551421d0dfde27476a4bfb648596ed",
+      "source": {
+        "tools/r37/draw37.py": "4279fb427fa0b5d6d4af3507cc71fb23115e74e5f567dbd94a504235e44541c7",
+        "tools/r37/fresh37.py": "b65951257180bfa2fe800bd2e8d849806c17b158823d28deddaad43abd7fc1d3",
+        "tools/r37/plant37.py": "89749114ab38ddb1dc1d66de5dd8d702a37809c28321cd842e8507df62d469af"
+      },
+      "spec": [
+        3701522,
+        512,
+        160,
+        "restart"
+      ],
+      "visible": "422b870d1e2f6564f612ab03c722d8081c271f032383ca90fba0ec2ee0f4739b"
+    },
+    "load": {
+      "hidden": "e1953b1ae8ee49dc97b8c43f86ecb50c11c81d15e5b2f94aa42a726b4bc959a6",
+      "source": {
+        "tools/r37/draw37.py": "4279fb427fa0b5d6d4af3507cc71fb23115e74e5f567dbd94a504235e44541c7",
+        "tools/r37/fresh37.py": "b65951257180bfa2fe800bd2e8d849806c17b158823d28deddaad43abd7fc1d3",
+        "tools/r37/plant37.py": "89749114ab38ddb1dc1d66de5dd8d702a37809c28321cd842e8507df62d469af"
+      },
+      "spec": [
+        3701371,
+        1024,
+        160,
+        "heavy"
+      ],
+      "visible": "f7fcfb9530f3f90c6d8787ced92646a061fe8ae6b2e560aefb51fd179c49b962"
+    },
+    "long": {
+      "hidden": "abe68cca68bb41880027e39459fc581a76871ac5f62de42833154ce88d4aa7d6",
+      "source": {
+        "tools/r37/draw37.py": "4279fb427fa0b5d6d4af3507cc71fb23115e74e5f567dbd94a504235e44541c7",
+        "tools/r37/fresh37.py": "b65951257180bfa2fe800bd2e8d849806c17b158823d28deddaad43abd7fc1d3",
+        "tools/r37/plant37.py": "89749114ab38ddb1dc1d66de5dd8d702a37809c28321cd842e8507df62d469af"
+      },
+      "spec": [
+        3701374,
+        1024,
+        224,
+        "long"
+      ],
+      "visible": "97af298df7a9c7f13c1bb8a7f3a09138e1ee26ddba006268535a7666853f1f5d"
+    },
+    "mixed": {
+      "hidden": "e78e710e11cb4200672ebd21c369d5834e7fc97b8ef30a469a016d71c65ff168",
+      "source": {
+        "tools/r37/draw37.py": "4279fb427fa0b5d6d4af3507cc71fb23115e74e5f567dbd94a504235e44541c7",
+        "tools/r37/fresh37.py": "b65951257180bfa2fe800bd2e8d849806c17b158823d28deddaad43abd7fc1d3",
+        "tools/r37/plant37.py": "89749114ab38ddb1dc1d66de5dd8d702a37809c28321cd842e8507df62d469af"
+      },
+      "spec": [
+        3701370,
+        1024,
+        160,
+        "id"
+      ],
+      "visible": "734735f8b92707ad8e8b4d4a6725795bc493cc4c855d0d15d2fc7b061fb1cb1f"
+    },
+    "move": {
+      "hidden": "3d01b34145b2ddcfe3611889e780438a6192855bb22437848eaf7d1f9729a041",
+      "source": {
+        "tools/r37/draw37.py": "4279fb427fa0b5d6d4af3507cc71fb23115e74e5f567dbd94a504235e44541c7",
+        "tools/r37/fresh37.py": "b65951257180bfa2fe800bd2e8d849806c17b158823d28deddaad43abd7fc1d3",
+        "tools/r37/plant37.py": "89749114ab38ddb1dc1d66de5dd8d702a37809c28321cd842e8507df62d469af"
+      },
+      "spec": [
+        3701373,
+        1024,
+        160,
+        "post"
+      ],
+      "visible": "9478d140edb710014389475c162e846ab1fb3778d1b6cd5738e011b4d7f6e567"
+    },
+    "rest": {
+      "hidden": "a6cb27472d8638ac860ba4cf71005aa761927a7cde5e9522e9dbce452acc4b95",
+      "source": {
+        "tools/r37/draw37.py": "4279fb427fa0b5d6d4af3507cc71fb23115e74e5f567dbd94a504235e44541c7",
+        "tools/r37/fresh37.py": "b65951257180bfa2fe800bd2e8d849806c17b158823d28deddaad43abd7fc1d3",
+        "tools/r37/plant37.py": "89749114ab38ddb1dc1d66de5dd8d702a37809c28321cd842e8507df62d469af"
+      },
+      "spec": [
+        3701372,
+        1024,
+        160,
+        "idle"
+      ],
+      "visible": "50e7c392d0dac61ac0492e6cc14fa82afcac8b2fb50ea87459e86aebeaa47dfc"
+    },
+    "unannounced": {
+      "hidden": "53026942e1a40dbcfd35101171c34ae414b70a27e56d2ea6574a3821a77c66c5",
+      "source": {
+        "tools/r37/draw37.py": "4279fb427fa0b5d6d4af3507cc71fb23115e74e5f567dbd94a504235e44541c7",
+        "tools/r37/fresh37.py": "b65951257180bfa2fe800bd2e8d849806c17b158823d28deddaad43abd7fc1d3",
+        "tools/r37/plant37.py": "89749114ab38ddb1dc1d66de5dd8d702a37809c28321cd842e8507df62d469af"
+      },
+      "spec": [
+        3701523,
+        512,
+        160,
+        "future"
+      ],
+      "visible": "2434d5275f15c180a68c87621ae9445cf18fc03f9941d7d99bec9a1e207911b0"
+    },
+    "wave": {
+      "hidden": "f0a1f65300a7d089b6a7bdc3f23f745f55dafb679ddb796f0ce0ccce1c0430aa",
+      "source": {
+        "tools/r37/draw37.py": "4279fb427fa0b5d6d4af3507cc71fb23115e74e5f567dbd94a504235e44541c7",
+        "tools/r37/fresh37.py": "b65951257180bfa2fe800bd2e8d849806c17b158823d28deddaad43abd7fc1d3",
+        "tools/r37/plant37.py": "89749114ab38ddb1dc1d66de5dd8d702a37809c28321cd842e8507df62d469af"
+      },
+      "spec": [
+        3701520,
+        512,
+        160,
+        "feedback"
+      ],
+      "visible": "1060368a62a8170e9b40b17cf162b62c25e1d57d13d523b5d78cf184deb9c3e9"
+    },
+    "weighted": {
+      "hidden": "ebde5b14998e8639ae2241af9364d06b1910f88d07c165f85a078ae416ed209c",
+      "source": {
+        "tools/r37/draw37.py": "4279fb427fa0b5d6d4af3507cc71fb23115e74e5f567dbd94a504235e44541c7",
+        "tools/r37/fresh37.py": "b65951257180bfa2fe800bd2e8d849806c17b158823d28deddaad43abd7fc1d3",
+        "tools/r37/plant37.py": "89749114ab38ddb1dc1d66de5dd8d702a37809c28321cd842e8507df62d469af"
+      },
+      "spec": [
+        3701521,
+        512,
+        160,
+        "challenge"
+      ],
+      "visible": "b82ebb1a4079a279b18571fffe32e2d101fbed672bf78cfda4d4ce99ce1caed6"
+    }
+  },
+  "laws": {
+    "L1": [
+      0.11,
+      0.008,
+      0.45,
+      0.003,
+      0.044
+    ],
+    "L2": [
+      0.34,
+      0.014,
+      0.1,
+      0.006,
+      0.064
+    ],
+    "L3": [
+      0.23,
+      0.002,
+      1.15,
+      0.0,
+      0.036
+    ]
+  },
+  "new": 8192,
+  "prior": 83424,
+  "spec": {
+    "exchange": [
+      3701375,
+      1024,
+      160,
+      "truechange"
+    ],
+    "joint_change": [
+      3701522,
+      512,
+      160,
+      "restart"
+    ],
+    "load": [
+      3701371,
+      1024,
+      160,
+      "heavy"
+    ],
+    "long": [
+      3701374,
+      1024,
+      224,
+      "long"
+    ],
+    "mixed": [
+      3701370,
+      1024,
+      160,
+      "id"
+    ],
+    "move": [
+      3701373,
+      1024,
+      160,
+      "post"
+    ],
+    "rest": [
+      3701372,
+      1024,
+      160,
+      "idle"
+    ],
+    "unannounced": [
+      3701523,
+      512,
+      160,
+      "future"
+    ],
+    "wave": [
+      3701520,
+      512,
+      160,
+      "feedback"
+    ],
+    "weighted": [
+      3701521,
+      512,
+      160,
+      "challenge"
+    ]
+  },
+  "total": 91616
+}

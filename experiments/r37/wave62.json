@@ -1,0 +1,185 @@
+{
+  "novel_distinct": {
+    "after": [
+      "novel_mixed",
+      "novel_load",
+      "novel_rest",
+      "novel_move",
+      "novel_long",
+      "novel_exchange",
+      "novel_wave",
+      "novel_weighted",
+      "novel_joint_change",
+      "novel_unannounced"
+    ],
+    "args": [
+      "fresh37.py",
+      "distinct"
+    ],
+    "cpu": 1,
+    "out": [
+      "moments/fresh/distinct.json"
+    ],
+    "ram": 2600
+  },
+  "novel_exchange": {
+    "after": [
+      "moment_report"
+    ],
+    "args": [
+      "fresh37.py",
+      "raw",
+      "exchange"
+    ],
+    "cpu": 2,
+    "disk": 160,
+    "out": [
+      "moments/fresh/exchange_public.json"
+    ],
+    "ram": 2800
+  },
+  "novel_joint_change": {
+    "after": [
+      "moment_report"
+    ],
+    "args": [
+      "fresh37.py",
+      "raw",
+      "joint_change"
+    ],
+    "cpu": 2,
+    "disk": 160,
+    "out": [
+      "moments/fresh/joint_change_public.json"
+    ],
+    "ram": 2800
+  },
+  "novel_load": {
+    "after": [
+      "moment_report"
+    ],
+    "args": [
+      "fresh37.py",
+      "raw",
+      "load"
+    ],
+    "cpu": 2,
+    "disk": 160,
+    "out": [
+      "moments/fresh/load_public.json"
+    ],
+    "ram": 2800
+  },
+  "novel_long": {
+    "after": [
+      "moment_report"
+    ],
+    "args": [
+      "fresh37.py",
+      "raw",
+      "long"
+    ],
+    "cpu": 2,
+    "disk": 160,
+    "out": [
+      "moments/fresh/long_public.json"
+    ],
+    "ram": 2800
+  },
+  "novel_mixed": {
+    "after": [
+      "moment_report"
+    ],
+    "args": [
+      "fresh37.py",
+      "raw",
+      "mixed"
+    ],
+    "cpu": 2,
+    "disk": 160,
+    "out": [
+      "moments/fresh/mixed_public.json"
+    ],
+    "ram": 2800
+  },
+  "novel_move": {
+    "after": [
+      "moment_report"
+    ],
+    "args": [
+      "fresh37.py",
+      "raw",
+      "move"
+    ],
+    "cpu": 2,
+    "disk": 160,
+    "out": [
+      "moments/fresh/move_public.json"
+    ],
+    "ram": 2800
+  },
+  "novel_rest": {
+    "after": [
+      "moment_report"
+    ],
+    "args": [
+      "fresh37.py",
+      "raw",
+      "rest"
+    ],
+    "cpu": 2,
+    "disk": 160,
+    "out": [
+      "moments/fresh/rest_public.json"
+    ],
+    "ram": 2800
+  },
+  "novel_unannounced": {
+    "after": [
+      "moment_report"
+    ],
+    "args": [
+      "fresh37.py",
+      "raw",
+      "unannounced"
+    ],
+    "cpu": 2,
+    "disk": 160,
+    "out": [
+      "moments/fresh/unannounced_public.json"
+    ],
+    "ram": 2800
+  },
+  "novel_wave": {
+    "after": [
+      "moment_report"
+    ],
+    "args": [
+      "fresh37.py",
+      "raw",
+      "wave"
+    ],
+    "cpu": 2,
+    "disk": 160,
+    "out": [
+      "moments/fresh/wave_public.json"
+    ],
+    "ram": 2800
+  },
+  "novel_weighted": {
+    "after": [
+      "moment_report"
+    ],
+    "args": [
+      "fresh37.py",
+      "raw",
+      "weighted"
+    ],
+    "cpu": 2,
+    "disk": 160,
+    "out": [
+      "moments/fresh/weighted_public.json"
+    ],
+    "ram": 2800
+  }
+}
