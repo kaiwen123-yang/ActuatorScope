@@ -1,0 +1,19 @@
+{
+  "suffix_check": {
+    "after": [
+      "update_0_6101_full"
+    ],
+    "args": [
+      "joint_loop37.py",
+      "check"
+    ],
+    "cpu": 1,
+    "disk": 140,
+    "gpu": 6100,
+    "out": [
+      "joint/pilot.json",
+      "joint/pilot.npz"
+    ],
+    "ram": 5400
+  }
+}

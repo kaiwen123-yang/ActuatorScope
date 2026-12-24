@@ -1,0 +1,30 @@
+{
+  "cloud": {
+    "histories": 32,
+    "seconds": 1.7616900857537985,
+    "steps": 3
+  },
+  "equal": {
+    "histories": 32,
+    "seconds": 2.0836820043623447,
+    "steps": 3
+  },
+  "full": {
+    "histories": 32,
+    "seconds": 36.29371890053153,
+    "sha": "bb84004f0abc8b2e9a519a7879a26fdec093b015f537c2d058aea3d0e75d0797",
+    "steps": 20
+  },
+  "gru37": {
+    "histories": 32,
+    "seconds": 1.8223248142749071,
+    "steps": 3
+  },
+  "port": {
+    "histories": 32,
+    "seconds": 2.2014120873063803,
+    "steps": 3
+  },
+  "reference_first": 0.0,
+  "reference_max_mrad": 2.852175384759903e-05
+}

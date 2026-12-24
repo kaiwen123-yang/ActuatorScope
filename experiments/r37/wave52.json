@@ -1,0 +1,1842 @@
+{
+  "episode_0_0_0_cloud_0_restart": {
+    "after": [
+      "suffix_check",
+      "feedback_base"
+    ],
+    "args": [
+      "joint_loop37.py",
+      "cloud",
+      "0",
+      "restart",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 9100,
+    "out": [
+      "joint/scores/cloud_0_restart_brake.json",
+      "joint/scores/cloud_0_restart_payload.json",
+      "joint/scores/cloud_0_restart_reversal.json",
+      "joint/scores/cloud_0_restart_shock.json",
+      "joint/scores/cloud_0_restart_track.json"
+    ],
+    "ram": 7200
+  },
+  "episode_0_0_1_port_6101_restart": {
+    "after": [
+      "suffix_check",
+      "feedback_base",
+      "b0_0_0_port"
+    ],
+    "args": [
+      "joint_loop37.py",
+      "port",
+      "6101",
+      "restart",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 9100,
+    "out": [
+      "joint/scores/port_6101_restart_brake.json",
+      "joint/scores/port_6101_restart_payload.json",
+      "joint/scores/port_6101_restart_reversal.json",
+      "joint/scores/port_6101_restart_shock.json",
+      "joint/scores/port_6101_restart_track.json"
+    ],
+    "ram": 7200
+  },
+  "episode_0_0_2_full_6101_restart": {
+    "after": [
+      "suffix_check",
+      "feedback_base",
+      "update_0_6101_full"
+    ],
+    "args": [
+      "joint_loop37.py",
+      "full",
+      "6101",
+      "restart",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 9100,
+    "out": [
+      "joint/scores/full_6101_restart_brake.json",
+      "joint/scores/full_6101_restart_payload.json",
+      "joint/scores/full_6101_restart_reversal.json",
+      "joint/scores/full_6101_restart_shock.json",
+      "joint/scores/full_6101_restart_track.json"
+    ],
+    "ram": 7200
+  },
+  "episode_0_0_3_equal_5011_restart": {
+    "after": [
+      "suffix_check",
+      "feedback_base"
+    ],
+    "args": [
+      "joint_loop37.py",
+      "equal",
+      "5011",
+      "restart",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 9100,
+    "out": [
+      "joint/scores/equal_5011_restart_brake.json",
+      "joint/scores/equal_5011_restart_payload.json",
+      "joint/scores/equal_5011_restart_reversal.json",
+      "joint/scores/equal_5011_restart_shock.json",
+      "joint/scores/equal_5011_restart_track.json"
+    ],
+    "ram": 7200
+  },
+  "episode_0_0_4_gru37_6101_restart": {
+    "after": [
+      "suffix_check",
+      "feedback_base",
+      "b0_0_1_gru37"
+    ],
+    "args": [
+      "joint_loop37.py",
+      "gru37",
+      "6101",
+      "restart",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 9100,
+    "out": [
+      "joint/scores/gru37_6101_restart_brake.json",
+      "joint/scores/gru37_6101_restart_payload.json",
+      "joint/scores/gru37_6101_restart_reversal.json",
+      "joint/scores/gru37_6101_restart_shock.json",
+      "joint/scores/gru37_6101_restart_track.json"
+    ],
+    "ram": 7200
+  },
+  "episode_0_0_5_mass_6101_retain_dense": {
+    "after": [
+      "suffix_check",
+      "feedback_base",
+      "update_1_6101_mass"
+    ],
+    "args": [
+      "joint_loop37.py",
+      "mass",
+      "6101",
+      "retain_dense",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 9100,
+    "out": [
+      "joint/scores/mass_6101_retain_dense_brake.json",
+      "joint/scores/mass_6101_retain_dense_payload.json",
+      "joint/scores/mass_6101_retain_dense_reversal.json",
+      "joint/scores/mass_6101_retain_dense_shock.json",
+      "joint/scores/mass_6101_retain_dense_track.json"
+    ],
+    "ram": 7200
+  },
+  "episode_0_0_6_state_6101_retain_dense": {
+    "after": [
+      "suffix_check",
+      "feedback_base",
+      "update_2_6101_state"
+    ],
+    "args": [
+      "joint_loop37.py",
+      "state",
+      "6101",
+      "retain_dense",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 9100,
+    "out": [
+      "joint/scores/state_6101_retain_dense_brake.json",
+      "joint/scores/state_6101_retain_dense_payload.json",
+      "joint/scores/state_6101_retain_dense_reversal.json",
+      "joint/scores/state_6101_retain_dense_shock.json",
+      "joint/scores/state_6101_retain_dense_track.json"
+    ],
+    "ram": 7200
+  },
+  "episode_0_0_7_unpaired_6101_retain_dense": {
+    "after": [
+      "suffix_check",
+      "feedback_base",
+      "update_3_6101_unpaired"
+    ],
+    "args": [
+      "joint_loop37.py",
+      "unpaired",
+      "6101",
+      "retain_dense",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 9100,
+    "out": [
+      "joint/scores/unpaired_6101_retain_dense_brake.json",
+      "joint/scores/unpaired_6101_retain_dense_payload.json",
+      "joint/scores/unpaired_6101_retain_dense_reversal.json",
+      "joint/scores/unpaired_6101_retain_dense_shock.json",
+      "joint/scores/unpaired_6101_retain_dense_track.json"
+    ],
+    "ram": 7200
+  },
+  "episode_0_1_0_cloud_0_retain": {
+    "after": [
+      "suffix_check",
+      "feedback_base"
+    ],
+    "args": [
+      "joint_loop37.py",
+      "cloud",
+      "0",
+      "retain",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 9100,
+    "out": [
+      "joint/scores/cloud_0_retain_brake.json",
+      "joint/scores/cloud_0_retain_payload.json",
+      "joint/scores/cloud_0_retain_reversal.json",
+      "joint/scores/cloud_0_retain_shock.json",
+      "joint/scores/cloud_0_retain_track.json"
+    ],
+    "ram": 7200
+  },
+  "episode_0_1_1_port_6101_retain": {
+    "after": [
+      "suffix_check",
+      "feedback_base",
+      "b0_0_0_port"
+    ],
+    "args": [
+      "joint_loop37.py",
+      "port",
+      "6101",
+      "retain",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 9100,
+    "out": [
+      "joint/scores/port_6101_retain_brake.json",
+      "joint/scores/port_6101_retain_payload.json",
+      "joint/scores/port_6101_retain_reversal.json",
+      "joint/scores/port_6101_retain_shock.json",
+      "joint/scores/port_6101_retain_track.json"
+    ],
+    "ram": 7200
+  },
+  "episode_0_1_2_full_6101_retain": {
+    "after": [
+      "suffix_check",
+      "feedback_base",
+      "update_0_6101_full"
+    ],
+    "args": [
+      "joint_loop37.py",
+      "full",
+      "6101",
+      "retain",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 9100,
+    "out": [
+      "joint/scores/full_6101_retain_brake.json",
+      "joint/scores/full_6101_retain_payload.json",
+      "joint/scores/full_6101_retain_reversal.json",
+      "joint/scores/full_6101_retain_shock.json",
+      "joint/scores/full_6101_retain_track.json"
+    ],
+    "ram": 7200
+  },
+  "episode_0_1_3_equal_5011_retain": {
+    "after": [
+      "suffix_check",
+      "feedback_base"
+    ],
+    "args": [
+      "joint_loop37.py",
+      "equal",
+      "5011",
+      "retain",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 9100,
+    "out": [
+      "joint/scores/equal_5011_retain_brake.json",
+      "joint/scores/equal_5011_retain_payload.json",
+      "joint/scores/equal_5011_retain_reversal.json",
+      "joint/scores/equal_5011_retain_shock.json",
+      "joint/scores/equal_5011_retain_track.json"
+    ],
+    "ram": 7200
+  },
+  "episode_0_1_4_gru37_6101_retain": {
+    "after": [
+      "suffix_check",
+      "feedback_base",
+      "b0_0_1_gru37"
+    ],
+    "args": [
+      "joint_loop37.py",
+      "gru37",
+      "6101",
+      "retain",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 9100,
+    "out": [
+      "joint/scores/gru37_6101_retain_brake.json",
+      "joint/scores/gru37_6101_retain_payload.json",
+      "joint/scores/gru37_6101_retain_reversal.json",
+      "joint/scores/gru37_6101_retain_shock.json",
+      "joint/scores/gru37_6101_retain_track.json"
+    ],
+    "ram": 7200
+  },
+  "episode_0_2_0_cloud_0_restart_dense": {
+    "after": [
+      "suffix_check",
+      "feedback_base"
+    ],
+    "args": [
+      "joint_loop37.py",
+      "cloud",
+      "0",
+      "restart_dense",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 9100,
+    "out": [
+      "joint/scores/cloud_0_restart_dense_brake.json",
+      "joint/scores/cloud_0_restart_dense_payload.json",
+      "joint/scores/cloud_0_restart_dense_reversal.json",
+      "joint/scores/cloud_0_restart_dense_shock.json",
+      "joint/scores/cloud_0_restart_dense_track.json"
+    ],
+    "ram": 7200
+  },
+  "episode_0_2_1_port_6101_restart_dense": {
+    "after": [
+      "suffix_check",
+      "feedback_base",
+      "b0_0_0_port"
+    ],
+    "args": [
+      "joint_loop37.py",
+      "port",
+      "6101",
+      "restart_dense",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 9100,
+    "out": [
+      "joint/scores/port_6101_restart_dense_brake.json",
+      "joint/scores/port_6101_restart_dense_payload.json",
+      "joint/scores/port_6101_restart_dense_reversal.json",
+      "joint/scores/port_6101_restart_dense_shock.json",
+      "joint/scores/port_6101_restart_dense_track.json"
+    ],
+    "ram": 7200
+  },
+  "episode_0_2_2_full_6101_restart_dense": {
+    "after": [
+      "suffix_check",
+      "feedback_base",
+      "update_0_6101_full"
+    ],
+    "args": [
+      "joint_loop37.py",
+      "full",
+      "6101",
+      "restart_dense",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 9100,
+    "out": [
+      "joint/scores/full_6101_restart_dense_brake.json",
+      "joint/scores/full_6101_restart_dense_payload.json",
+      "joint/scores/full_6101_restart_dense_reversal.json",
+      "joint/scores/full_6101_restart_dense_shock.json",
+      "joint/scores/full_6101_restart_dense_track.json"
+    ],
+    "ram": 7200
+  },
+  "episode_0_2_3_equal_5011_restart_dense": {
+    "after": [
+      "suffix_check",
+      "feedback_base"
+    ],
+    "args": [
+      "joint_loop37.py",
+      "equal",
+      "5011",
+      "restart_dense",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 9100,
+    "out": [
+      "joint/scores/equal_5011_restart_dense_brake.json",
+      "joint/scores/equal_5011_restart_dense_payload.json",
+      "joint/scores/equal_5011_restart_dense_reversal.json",
+      "joint/scores/equal_5011_restart_dense_shock.json",
+      "joint/scores/equal_5011_restart_dense_track.json"
+    ],
+    "ram": 7200
+  },
+  "episode_0_2_4_gru37_6101_restart_dense": {
+    "after": [
+      "suffix_check",
+      "feedback_base",
+      "b0_0_1_gru37"
+    ],
+    "args": [
+      "joint_loop37.py",
+      "gru37",
+      "6101",
+      "restart_dense",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 9100,
+    "out": [
+      "joint/scores/gru37_6101_restart_dense_brake.json",
+      "joint/scores/gru37_6101_restart_dense_payload.json",
+      "joint/scores/gru37_6101_restart_dense_reversal.json",
+      "joint/scores/gru37_6101_restart_dense_shock.json",
+      "joint/scores/gru37_6101_restart_dense_track.json"
+    ],
+    "ram": 7200
+  },
+  "episode_0_3_0_cloud_0_retain_dense": {
+    "after": [
+      "suffix_check",
+      "feedback_base"
+    ],
+    "args": [
+      "joint_loop37.py",
+      "cloud",
+      "0",
+      "retain_dense",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 9100,
+    "out": [
+      "joint/scores/cloud_0_retain_dense_brake.json",
+      "joint/scores/cloud_0_retain_dense_payload.json",
+      "joint/scores/cloud_0_retain_dense_reversal.json",
+      "joint/scores/cloud_0_retain_dense_shock.json",
+      "joint/scores/cloud_0_retain_dense_track.json"
+    ],
+    "ram": 7200
+  },
+  "episode_0_3_1_port_6101_retain_dense": {
+    "after": [
+      "suffix_check",
+      "feedback_base",
+      "b0_0_0_port"
+    ],
+    "args": [
+      "joint_loop37.py",
+      "port",
+      "6101",
+      "retain_dense",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 9100,
+    "out": [
+      "joint/scores/port_6101_retain_dense_brake.json",
+      "joint/scores/port_6101_retain_dense_payload.json",
+      "joint/scores/port_6101_retain_dense_reversal.json",
+      "joint/scores/port_6101_retain_dense_shock.json",
+      "joint/scores/port_6101_retain_dense_track.json"
+    ],
+    "ram": 7200
+  },
+  "episode_0_3_2_full_6101_retain_dense": {
+    "after": [
+      "suffix_check",
+      "feedback_base",
+      "update_0_6101_full"
+    ],
+    "args": [
+      "joint_loop37.py",
+      "full",
+      "6101",
+      "retain_dense",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 9100,
+    "out": [
+      "joint/scores/full_6101_retain_dense_brake.json",
+      "joint/scores/full_6101_retain_dense_payload.json",
+      "joint/scores/full_6101_retain_dense_reversal.json",
+      "joint/scores/full_6101_retain_dense_shock.json",
+      "joint/scores/full_6101_retain_dense_track.json"
+    ],
+    "ram": 7200
+  },
+  "episode_0_3_3_equal_5011_retain_dense": {
+    "after": [
+      "suffix_check",
+      "feedback_base"
+    ],
+    "args": [
+      "joint_loop37.py",
+      "equal",
+      "5011",
+      "retain_dense",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 9100,
+    "out": [
+      "joint/scores/equal_5011_retain_dense_brake.json",
+      "joint/scores/equal_5011_retain_dense_payload.json",
+      "joint/scores/equal_5011_retain_dense_reversal.json",
+      "joint/scores/equal_5011_retain_dense_shock.json",
+      "joint/scores/equal_5011_retain_dense_track.json"
+    ],
+    "ram": 7200
+  },
+  "episode_0_3_4_gru37_6101_retain_dense": {
+    "after": [
+      "suffix_check",
+      "feedback_base",
+      "b0_0_1_gru37"
+    ],
+    "args": [
+      "joint_loop37.py",
+      "gru37",
+      "6101",
+      "retain_dense",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 9100,
+    "out": [
+      "joint/scores/gru37_6101_retain_dense_brake.json",
+      "joint/scores/gru37_6101_retain_dense_payload.json",
+      "joint/scores/gru37_6101_retain_dense_reversal.json",
+      "joint/scores/gru37_6101_retain_dense_shock.json",
+      "joint/scores/gru37_6101_retain_dense_track.json"
+    ],
+    "ram": 7200
+  },
+  "episode_0_4_2_full_6101_shape": {
+    "after": [
+      "suffix_check",
+      "feedback_base",
+      "update_0_6101_full"
+    ],
+    "args": [
+      "joint_loop37.py",
+      "full",
+      "6101",
+      "shape",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 9100,
+    "out": [
+      "joint/scores/full_6101_shape_brake.json",
+      "joint/scores/full_6101_shape_payload.json",
+      "joint/scores/full_6101_shape_reversal.json",
+      "joint/scores/full_6101_shape_shock.json",
+      "joint/scores/full_6101_shape_track.json"
+    ],
+    "ram": 7200
+  },
+  "episode_1_0_1_port_6102_restart": {
+    "after": [
+      "suffix_check",
+      "feedback_base",
+      "b0_1_0_port"
+    ],
+    "args": [
+      "joint_loop37.py",
+      "port",
+      "6102",
+      "restart",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 9100,
+    "out": [
+      "joint/scores/port_6102_restart_brake.json",
+      "joint/scores/port_6102_restart_payload.json",
+      "joint/scores/port_6102_restart_reversal.json",
+      "joint/scores/port_6102_restart_shock.json",
+      "joint/scores/port_6102_restart_track.json"
+    ],
+    "ram": 7200
+  },
+  "episode_1_0_2_full_6102_restart": {
+    "after": [
+      "suffix_check",
+      "feedback_base",
+      "update_0_6102_full"
+    ],
+    "args": [
+      "joint_loop37.py",
+      "full",
+      "6102",
+      "restart",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 9100,
+    "out": [
+      "joint/scores/full_6102_restart_brake.json",
+      "joint/scores/full_6102_restart_payload.json",
+      "joint/scores/full_6102_restart_reversal.json",
+      "joint/scores/full_6102_restart_shock.json",
+      "joint/scores/full_6102_restart_track.json"
+    ],
+    "ram": 7200
+  },
+  "episode_1_0_3_equal_5012_restart": {
+    "after": [
+      "suffix_check",
+      "feedback_base"
+    ],
+    "args": [
+      "joint_loop37.py",
+      "equal",
+      "5012",
+      "restart",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 9100,
+    "out": [
+      "joint/scores/equal_5012_restart_brake.json",
+      "joint/scores/equal_5012_restart_payload.json",
+      "joint/scores/equal_5012_restart_reversal.json",
+      "joint/scores/equal_5012_restart_shock.json",
+      "joint/scores/equal_5012_restart_track.json"
+    ],
+    "ram": 7200
+  },
+  "episode_1_0_4_gru37_6102_restart": {
+    "after": [
+      "suffix_check",
+      "feedback_base",
+      "b0_1_1_gru37"
+    ],
+    "args": [
+      "joint_loop37.py",
+      "gru37",
+      "6102",
+      "restart",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 9100,
+    "out": [
+      "joint/scores/gru37_6102_restart_brake.json",
+      "joint/scores/gru37_6102_restart_payload.json",
+      "joint/scores/gru37_6102_restart_reversal.json",
+      "joint/scores/gru37_6102_restart_shock.json",
+      "joint/scores/gru37_6102_restart_track.json"
+    ],
+    "ram": 7200
+  },
+  "episode_1_0_5_mass_6102_retain_dense": {
+    "after": [
+      "suffix_check",
+      "feedback_base",
+      "update_1_6102_mass"
+    ],
+    "args": [
+      "joint_loop37.py",
+      "mass",
+      "6102",
+      "retain_dense",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 9100,
+    "out": [
+      "joint/scores/mass_6102_retain_dense_brake.json",
+      "joint/scores/mass_6102_retain_dense_payload.json",
+      "joint/scores/mass_6102_retain_dense_reversal.json",
+      "joint/scores/mass_6102_retain_dense_shock.json",
+      "joint/scores/mass_6102_retain_dense_track.json"
+    ],
+    "ram": 7200
+  },
+  "episode_1_0_6_state_6102_retain_dense": {
+    "after": [
+      "suffix_check",
+      "feedback_base",
+      "update_2_6102_state"
+    ],
+    "args": [
+      "joint_loop37.py",
+      "state",
+      "6102",
+      "retain_dense",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 9100,
+    "out": [
+      "joint/scores/state_6102_retain_dense_brake.json",
+      "joint/scores/state_6102_retain_dense_payload.json",
+      "joint/scores/state_6102_retain_dense_reversal.json",
+      "joint/scores/state_6102_retain_dense_shock.json",
+      "joint/scores/state_6102_retain_dense_track.json"
+    ],
+    "ram": 7200
+  },
+  "episode_1_0_7_unpaired_6102_retain_dense": {
+    "after": [
+      "suffix_check",
+      "feedback_base",
+      "update_3_6102_unpaired"
+    ],
+    "args": [
+      "joint_loop37.py",
+      "unpaired",
+      "6102",
+      "retain_dense",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 9100,
+    "out": [
+      "joint/scores/unpaired_6102_retain_dense_brake.json",
+      "joint/scores/unpaired_6102_retain_dense_payload.json",
+      "joint/scores/unpaired_6102_retain_dense_reversal.json",
+      "joint/scores/unpaired_6102_retain_dense_shock.json",
+      "joint/scores/unpaired_6102_retain_dense_track.json"
+    ],
+    "ram": 7200
+  },
+  "episode_1_1_1_port_6102_retain": {
+    "after": [
+      "suffix_check",
+      "feedback_base",
+      "b0_1_0_port"
+    ],
+    "args": [
+      "joint_loop37.py",
+      "port",
+      "6102",
+      "retain",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 9100,
+    "out": [
+      "joint/scores/port_6102_retain_brake.json",
+      "joint/scores/port_6102_retain_payload.json",
+      "joint/scores/port_6102_retain_reversal.json",
+      "joint/scores/port_6102_retain_shock.json",
+      "joint/scores/port_6102_retain_track.json"
+    ],
+    "ram": 7200
+  },
+  "episode_1_1_2_full_6102_retain": {
+    "after": [
+      "suffix_check",
+      "feedback_base",
+      "update_0_6102_full"
+    ],
+    "args": [
+      "joint_loop37.py",
+      "full",
+      "6102",
+      "retain",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 9100,
+    "out": [
+      "joint/scores/full_6102_retain_brake.json",
+      "joint/scores/full_6102_retain_payload.json",
+      "joint/scores/full_6102_retain_reversal.json",
+      "joint/scores/full_6102_retain_shock.json",
+      "joint/scores/full_6102_retain_track.json"
+    ],
+    "ram": 7200
+  },
+  "episode_1_1_3_equal_5012_retain": {
+    "after": [
+      "suffix_check",
+      "feedback_base"
+    ],
+    "args": [
+      "joint_loop37.py",
+      "equal",
+      "5012",
+      "retain",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 9100,
+    "out": [
+      "joint/scores/equal_5012_retain_brake.json",
+      "joint/scores/equal_5012_retain_payload.json",
+      "joint/scores/equal_5012_retain_reversal.json",
+      "joint/scores/equal_5012_retain_shock.json",
+      "joint/scores/equal_5012_retain_track.json"
+    ],
+    "ram": 7200
+  },
+  "episode_1_1_4_gru37_6102_retain": {
+    "after": [
+      "suffix_check",
+      "feedback_base",
+      "b0_1_1_gru37"
+    ],
+    "args": [
+      "joint_loop37.py",
+      "gru37",
+      "6102",
+      "retain",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 9100,
+    "out": [
+      "joint/scores/gru37_6102_retain_brake.json",
+      "joint/scores/gru37_6102_retain_payload.json",
+      "joint/scores/gru37_6102_retain_reversal.json",
+      "joint/scores/gru37_6102_retain_shock.json",
+      "joint/scores/gru37_6102_retain_track.json"
+    ],
+    "ram": 7200
+  },
+  "episode_1_2_1_port_6102_restart_dense": {
+    "after": [
+      "suffix_check",
+      "feedback_base",
+      "b0_1_0_port"
+    ],
+    "args": [
+      "joint_loop37.py",
+      "port",
+      "6102",
+      "restart_dense",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 9100,
+    "out": [
+      "joint/scores/port_6102_restart_dense_brake.json",
+      "joint/scores/port_6102_restart_dense_payload.json",
+      "joint/scores/port_6102_restart_dense_reversal.json",
+      "joint/scores/port_6102_restart_dense_shock.json",
+      "joint/scores/port_6102_restart_dense_track.json"
+    ],
+    "ram": 7200
+  },
+  "episode_1_2_2_full_6102_restart_dense": {
+    "after": [
+      "suffix_check",
+      "feedback_base",
+      "update_0_6102_full"
+    ],
+    "args": [
+      "joint_loop37.py",
+      "full",
+      "6102",
+      "restart_dense",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 9100,
+    "out": [
+      "joint/scores/full_6102_restart_dense_brake.json",
+      "joint/scores/full_6102_restart_dense_payload.json",
+      "joint/scores/full_6102_restart_dense_reversal.json",
+      "joint/scores/full_6102_restart_dense_shock.json",
+      "joint/scores/full_6102_restart_dense_track.json"
+    ],
+    "ram": 7200
+  },
+  "episode_1_2_3_equal_5012_restart_dense": {
+    "after": [
+      "suffix_check",
+      "feedback_base"
+    ],
+    "args": [
+      "joint_loop37.py",
+      "equal",
+      "5012",
+      "restart_dense",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 9100,
+    "out": [
+      "joint/scores/equal_5012_restart_dense_brake.json",
+      "joint/scores/equal_5012_restart_dense_payload.json",
+      "joint/scores/equal_5012_restart_dense_reversal.json",
+      "joint/scores/equal_5012_restart_dense_shock.json",
+      "joint/scores/equal_5012_restart_dense_track.json"
+    ],
+    "ram": 7200
+  },
+  "episode_1_2_4_gru37_6102_restart_dense": {
+    "after": [
+      "suffix_check",
+      "feedback_base",
+      "b0_1_1_gru37"
+    ],
+    "args": [
+      "joint_loop37.py",
+      "gru37",
+      "6102",
+      "restart_dense",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 9100,
+    "out": [
+      "joint/scores/gru37_6102_restart_dense_brake.json",
+      "joint/scores/gru37_6102_restart_dense_payload.json",
+      "joint/scores/gru37_6102_restart_dense_reversal.json",
+      "joint/scores/gru37_6102_restart_dense_shock.json",
+      "joint/scores/gru37_6102_restart_dense_track.json"
+    ],
+    "ram": 7200
+  },
+  "episode_1_3_1_port_6102_retain_dense": {
+    "after": [
+      "suffix_check",
+      "feedback_base",
+      "b0_1_0_port"
+    ],
+    "args": [
+      "joint_loop37.py",
+      "port",
+      "6102",
+      "retain_dense",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 9100,
+    "out": [
+      "joint/scores/port_6102_retain_dense_brake.json",
+      "joint/scores/port_6102_retain_dense_payload.json",
+      "joint/scores/port_6102_retain_dense_reversal.json",
+      "joint/scores/port_6102_retain_dense_shock.json",
+      "joint/scores/port_6102_retain_dense_track.json"
+    ],
+    "ram": 7200
+  },
+  "episode_1_3_2_full_6102_retain_dense": {
+    "after": [
+      "suffix_check",
+      "feedback_base",
+      "update_0_6102_full"
+    ],
+    "args": [
+      "joint_loop37.py",
+      "full",
+      "6102",
+      "retain_dense",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 9100,
+    "out": [
+      "joint/scores/full_6102_retain_dense_brake.json",
+      "joint/scores/full_6102_retain_dense_payload.json",
+      "joint/scores/full_6102_retain_dense_reversal.json",
+      "joint/scores/full_6102_retain_dense_shock.json",
+      "joint/scores/full_6102_retain_dense_track.json"
+    ],
+    "ram": 7200
+  },
+  "episode_1_3_3_equal_5012_retain_dense": {
+    "after": [
+      "suffix_check",
+      "feedback_base"
+    ],
+    "args": [
+      "joint_loop37.py",
+      "equal",
+      "5012",
+      "retain_dense",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 9100,
+    "out": [
+      "joint/scores/equal_5012_retain_dense_brake.json",
+      "joint/scores/equal_5012_retain_dense_payload.json",
+      "joint/scores/equal_5012_retain_dense_reversal.json",
+      "joint/scores/equal_5012_retain_dense_shock.json",
+      "joint/scores/equal_5012_retain_dense_track.json"
+    ],
+    "ram": 7200
+  },
+  "episode_1_3_4_gru37_6102_retain_dense": {
+    "after": [
+      "suffix_check",
+      "feedback_base",
+      "b0_1_1_gru37"
+    ],
+    "args": [
+      "joint_loop37.py",
+      "gru37",
+      "6102",
+      "retain_dense",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 9100,
+    "out": [
+      "joint/scores/gru37_6102_retain_dense_brake.json",
+      "joint/scores/gru37_6102_retain_dense_payload.json",
+      "joint/scores/gru37_6102_retain_dense_reversal.json",
+      "joint/scores/gru37_6102_retain_dense_shock.json",
+      "joint/scores/gru37_6102_retain_dense_track.json"
+    ],
+    "ram": 7200
+  },
+  "episode_1_4_2_full_6102_shape": {
+    "after": [
+      "suffix_check",
+      "feedback_base",
+      "update_0_6102_full"
+    ],
+    "args": [
+      "joint_loop37.py",
+      "full",
+      "6102",
+      "shape",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 9100,
+    "out": [
+      "joint/scores/full_6102_shape_brake.json",
+      "joint/scores/full_6102_shape_payload.json",
+      "joint/scores/full_6102_shape_reversal.json",
+      "joint/scores/full_6102_shape_shock.json",
+      "joint/scores/full_6102_shape_track.json"
+    ],
+    "ram": 7200
+  },
+  "episode_2_0_1_port_6103_restart": {
+    "after": [
+      "suffix_check",
+      "feedback_base",
+      "b0_2_0_port"
+    ],
+    "args": [
+      "joint_loop37.py",
+      "port",
+      "6103",
+      "restart",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 9100,
+    "out": [
+      "joint/scores/port_6103_restart_brake.json",
+      "joint/scores/port_6103_restart_payload.json",
+      "joint/scores/port_6103_restart_reversal.json",
+      "joint/scores/port_6103_restart_shock.json",
+      "joint/scores/port_6103_restart_track.json"
+    ],
+    "ram": 7200
+  },
+  "episode_2_0_2_full_6103_restart": {
+    "after": [
+      "suffix_check",
+      "feedback_base",
+      "update_0_6103_full"
+    ],
+    "args": [
+      "joint_loop37.py",
+      "full",
+      "6103",
+      "restart",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 9100,
+    "out": [
+      "joint/scores/full_6103_restart_brake.json",
+      "joint/scores/full_6103_restart_payload.json",
+      "joint/scores/full_6103_restart_reversal.json",
+      "joint/scores/full_6103_restart_shock.json",
+      "joint/scores/full_6103_restart_track.json"
+    ],
+    "ram": 7200
+  },
+  "episode_2_0_3_equal_5013_restart": {
+    "after": [
+      "suffix_check",
+      "feedback_base"
+    ],
+    "args": [
+      "joint_loop37.py",
+      "equal",
+      "5013",
+      "restart",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 9100,
+    "out": [
+      "joint/scores/equal_5013_restart_brake.json",
+      "joint/scores/equal_5013_restart_payload.json",
+      "joint/scores/equal_5013_restart_reversal.json",
+      "joint/scores/equal_5013_restart_shock.json",
+      "joint/scores/equal_5013_restart_track.json"
+    ],
+    "ram": 7200
+  },
+  "episode_2_0_4_gru37_6103_restart": {
+    "after": [
+      "suffix_check",
+      "feedback_base",
+      "b0_2_1_gru37"
+    ],
+    "args": [
+      "joint_loop37.py",
+      "gru37",
+      "6103",
+      "restart",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 9100,
+    "out": [
+      "joint/scores/gru37_6103_restart_brake.json",
+      "joint/scores/gru37_6103_restart_payload.json",
+      "joint/scores/gru37_6103_restart_reversal.json",
+      "joint/scores/gru37_6103_restart_shock.json",
+      "joint/scores/gru37_6103_restart_track.json"
+    ],
+    "ram": 7200
+  },
+  "episode_2_0_5_mass_6103_retain_dense": {
+    "after": [
+      "suffix_check",
+      "feedback_base",
+      "update_1_6103_mass"
+    ],
+    "args": [
+      "joint_loop37.py",
+      "mass",
+      "6103",
+      "retain_dense",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 9100,
+    "out": [
+      "joint/scores/mass_6103_retain_dense_brake.json",
+      "joint/scores/mass_6103_retain_dense_payload.json",
+      "joint/scores/mass_6103_retain_dense_reversal.json",
+      "joint/scores/mass_6103_retain_dense_shock.json",
+      "joint/scores/mass_6103_retain_dense_track.json"
+    ],
+    "ram": 7200
+  },
+  "episode_2_0_6_state_6103_retain_dense": {
+    "after": [
+      "suffix_check",
+      "feedback_base",
+      "update_2_6103_state"
+    ],
+    "args": [
+      "joint_loop37.py",
+      "state",
+      "6103",
+      "retain_dense",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 9100,
+    "out": [
+      "joint/scores/state_6103_retain_dense_brake.json",
+      "joint/scores/state_6103_retain_dense_payload.json",
+      "joint/scores/state_6103_retain_dense_reversal.json",
+      "joint/scores/state_6103_retain_dense_shock.json",
+      "joint/scores/state_6103_retain_dense_track.json"
+    ],
+    "ram": 7200
+  },
+  "episode_2_0_7_unpaired_6103_retain_dense": {
+    "after": [
+      "suffix_check",
+      "feedback_base",
+      "update_3_6103_unpaired"
+    ],
+    "args": [
+      "joint_loop37.py",
+      "unpaired",
+      "6103",
+      "retain_dense",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 9100,
+    "out": [
+      "joint/scores/unpaired_6103_retain_dense_brake.json",
+      "joint/scores/unpaired_6103_retain_dense_payload.json",
+      "joint/scores/unpaired_6103_retain_dense_reversal.json",
+      "joint/scores/unpaired_6103_retain_dense_shock.json",
+      "joint/scores/unpaired_6103_retain_dense_track.json"
+    ],
+    "ram": 7200
+  },
+  "episode_2_1_1_port_6103_retain": {
+    "after": [
+      "suffix_check",
+      "feedback_base",
+      "b0_2_0_port"
+    ],
+    "args": [
+      "joint_loop37.py",
+      "port",
+      "6103",
+      "retain",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 9100,
+    "out": [
+      "joint/scores/port_6103_retain_brake.json",
+      "joint/scores/port_6103_retain_payload.json",
+      "joint/scores/port_6103_retain_reversal.json",
+      "joint/scores/port_6103_retain_shock.json",
+      "joint/scores/port_6103_retain_track.json"
+    ],
+    "ram": 7200
+  },
+  "episode_2_1_2_full_6103_retain": {
+    "after": [
+      "suffix_check",
+      "feedback_base",
+      "update_0_6103_full"
+    ],
+    "args": [
+      "joint_loop37.py",
+      "full",
+      "6103",
+      "retain",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 9100,
+    "out": [
+      "joint/scores/full_6103_retain_brake.json",
+      "joint/scores/full_6103_retain_payload.json",
+      "joint/scores/full_6103_retain_reversal.json",
+      "joint/scores/full_6103_retain_shock.json",
+      "joint/scores/full_6103_retain_track.json"
+    ],
+    "ram": 7200
+  },
+  "episode_2_1_3_equal_5013_retain": {
+    "after": [
+      "suffix_check",
+      "feedback_base"
+    ],
+    "args": [
+      "joint_loop37.py",
+      "equal",
+      "5013",
+      "retain",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 9100,
+    "out": [
+      "joint/scores/equal_5013_retain_brake.json",
+      "joint/scores/equal_5013_retain_payload.json",
+      "joint/scores/equal_5013_retain_reversal.json",
+      "joint/scores/equal_5013_retain_shock.json",
+      "joint/scores/equal_5013_retain_track.json"
+    ],
+    "ram": 7200
+  },
+  "episode_2_1_4_gru37_6103_retain": {
+    "after": [
+      "suffix_check",
+      "feedback_base",
+      "b0_2_1_gru37"
+    ],
+    "args": [
+      "joint_loop37.py",
+      "gru37",
+      "6103",
+      "retain",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 9100,
+    "out": [
+      "joint/scores/gru37_6103_retain_brake.json",
+      "joint/scores/gru37_6103_retain_payload.json",
+      "joint/scores/gru37_6103_retain_reversal.json",
+      "joint/scores/gru37_6103_retain_shock.json",
+      "joint/scores/gru37_6103_retain_track.json"
+    ],
+    "ram": 7200
+  },
+  "episode_2_2_1_port_6103_restart_dense": {
+    "after": [
+      "suffix_check",
+      "feedback_base",
+      "b0_2_0_port"
+    ],
+    "args": [
+      "joint_loop37.py",
+      "port",
+      "6103",
+      "restart_dense",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 9100,
+    "out": [
+      "joint/scores/port_6103_restart_dense_brake.json",
+      "joint/scores/port_6103_restart_dense_payload.json",
+      "joint/scores/port_6103_restart_dense_reversal.json",
+      "joint/scores/port_6103_restart_dense_shock.json",
+      "joint/scores/port_6103_restart_dense_track.json"
+    ],
+    "ram": 7200
+  },
+  "episode_2_2_2_full_6103_restart_dense": {
+    "after": [
+      "suffix_check",
+      "feedback_base",
+      "update_0_6103_full"
+    ],
+    "args": [
+      "joint_loop37.py",
+      "full",
+      "6103",
+      "restart_dense",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 9100,
+    "out": [
+      "joint/scores/full_6103_restart_dense_brake.json",
+      "joint/scores/full_6103_restart_dense_payload.json",
+      "joint/scores/full_6103_restart_dense_reversal.json",
+      "joint/scores/full_6103_restart_dense_shock.json",
+      "joint/scores/full_6103_restart_dense_track.json"
+    ],
+    "ram": 7200
+  },
+  "episode_2_2_3_equal_5013_restart_dense": {
+    "after": [
+      "suffix_check",
+      "feedback_base"
+    ],
+    "args": [
+      "joint_loop37.py",
+      "equal",
+      "5013",
+      "restart_dense",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 9100,
+    "out": [
+      "joint/scores/equal_5013_restart_dense_brake.json",
+      "joint/scores/equal_5013_restart_dense_payload.json",
+      "joint/scores/equal_5013_restart_dense_reversal.json",
+      "joint/scores/equal_5013_restart_dense_shock.json",
+      "joint/scores/equal_5013_restart_dense_track.json"
+    ],
+    "ram": 7200
+  },
+  "episode_2_2_4_gru37_6103_restart_dense": {
+    "after": [
+      "suffix_check",
+      "feedback_base",
+      "b0_2_1_gru37"
+    ],
+    "args": [
+      "joint_loop37.py",
+      "gru37",
+      "6103",
+      "restart_dense",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 9100,
+    "out": [
+      "joint/scores/gru37_6103_restart_dense_brake.json",
+      "joint/scores/gru37_6103_restart_dense_payload.json",
+      "joint/scores/gru37_6103_restart_dense_reversal.json",
+      "joint/scores/gru37_6103_restart_dense_shock.json",
+      "joint/scores/gru37_6103_restart_dense_track.json"
+    ],
+    "ram": 7200
+  },
+  "episode_2_3_1_port_6103_retain_dense": {
+    "after": [
+      "suffix_check",
+      "feedback_base",
+      "b0_2_0_port"
+    ],
+    "args": [
+      "joint_loop37.py",
+      "port",
+      "6103",
+      "retain_dense",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 9100,
+    "out": [
+      "joint/scores/port_6103_retain_dense_brake.json",
+      "joint/scores/port_6103_retain_dense_payload.json",
+      "joint/scores/port_6103_retain_dense_reversal.json",
+      "joint/scores/port_6103_retain_dense_shock.json",
+      "joint/scores/port_6103_retain_dense_track.json"
+    ],
+    "ram": 7200
+  },
+  "episode_2_3_2_full_6103_retain_dense": {
+    "after": [
+      "suffix_check",
+      "feedback_base",
+      "update_0_6103_full"
+    ],
+    "args": [
+      "joint_loop37.py",
+      "full",
+      "6103",
+      "retain_dense",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 9100,
+    "out": [
+      "joint/scores/full_6103_retain_dense_brake.json",
+      "joint/scores/full_6103_retain_dense_payload.json",
+      "joint/scores/full_6103_retain_dense_reversal.json",
+      "joint/scores/full_6103_retain_dense_shock.json",
+      "joint/scores/full_6103_retain_dense_track.json"
+    ],
+    "ram": 7200
+  },
+  "episode_2_3_3_equal_5013_retain_dense": {
+    "after": [
+      "suffix_check",
+      "feedback_base"
+    ],
+    "args": [
+      "joint_loop37.py",
+      "equal",
+      "5013",
+      "retain_dense",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 9100,
+    "out": [
+      "joint/scores/equal_5013_retain_dense_brake.json",
+      "joint/scores/equal_5013_retain_dense_payload.json",
+      "joint/scores/equal_5013_retain_dense_reversal.json",
+      "joint/scores/equal_5013_retain_dense_shock.json",
+      "joint/scores/equal_5013_retain_dense_track.json"
+    ],
+    "ram": 7200
+  },
+  "episode_2_3_4_gru37_6103_retain_dense": {
+    "after": [
+      "suffix_check",
+      "feedback_base",
+      "b0_2_1_gru37"
+    ],
+    "args": [
+      "joint_loop37.py",
+      "gru37",
+      "6103",
+      "retain_dense",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 9100,
+    "out": [
+      "joint/scores/gru37_6103_retain_dense_brake.json",
+      "joint/scores/gru37_6103_retain_dense_payload.json",
+      "joint/scores/gru37_6103_retain_dense_reversal.json",
+      "joint/scores/gru37_6103_retain_dense_shock.json",
+      "joint/scores/gru37_6103_retain_dense_track.json"
+    ],
+    "ram": 7200
+  },
+  "episode_2_4_2_full_6103_shape": {
+    "after": [
+      "suffix_check",
+      "feedback_base",
+      "update_0_6103_full"
+    ],
+    "args": [
+      "joint_loop37.py",
+      "full",
+      "6103",
+      "shape",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 9100,
+    "out": [
+      "joint/scores/full_6103_shape_brake.json",
+      "joint/scores/full_6103_shape_payload.json",
+      "joint/scores/full_6103_shape_reversal.json",
+      "joint/scores/full_6103_shape_shock.json",
+      "joint/scores/full_6103_shape_track.json"
+    ],
+    "ram": 7200
+  }
+}
