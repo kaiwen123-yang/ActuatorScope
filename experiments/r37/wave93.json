@@ -1,0 +1,74 @@
+{
+  "effort_object_loaded": {
+    "after": [
+      "effort_forecast_6101",
+      "effort_forecast_6102",
+      "effort_forecast_6103"
+    ],
+    "args": [
+      "burden_data37.py",
+      "truth",
+      "loaded"
+    ],
+    "cpu": 2,
+    "disk": 120,
+    "out": [
+      "burden/teacher/loaded.json"
+    ],
+    "ram": 2800
+  },
+  "effort_object_release": {
+    "after": [
+      "effort_forecast_6101",
+      "effort_forecast_6102",
+      "effort_forecast_6103"
+    ],
+    "args": [
+      "burden_data37.py",
+      "truth",
+      "release"
+    ],
+    "cpu": 2,
+    "disk": 120,
+    "out": [
+      "burden/teacher/release.json"
+    ],
+    "ram": 2800
+  },
+  "effort_object_rotating": {
+    "after": [
+      "effort_forecast_6101",
+      "effort_forecast_6102",
+      "effort_forecast_6103"
+    ],
+    "args": [
+      "burden_data37.py",
+      "truth",
+      "rotating"
+    ],
+    "cpu": 2,
+    "disk": 120,
+    "out": [
+      "burden/teacher/rotating.json"
+    ],
+    "ram": 2800
+  },
+  "effort_object_shift": {
+    "after": [
+      "effort_forecast_6101",
+      "effort_forecast_6102",
+      "effort_forecast_6103"
+    ],
+    "args": [
+      "burden_data37.py",
+      "truth",
+      "shift"
+    ],
+    "cpu": 2,
+    "disk": 120,
+    "out": [
+      "burden/teacher/shift.json"
+    ],
+    "ram": 2800
+  }
+}

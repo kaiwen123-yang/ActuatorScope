@@ -1,0 +1,75 @@
+{
+  "effort_score_6101": {
+    "after": [
+      "effort_object_release",
+      "effort_object_loaded",
+      "effort_object_rotating",
+      "effort_object_shift"
+    ],
+    "args": [
+      "burden_eval37.py",
+      "score",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 80,
+    "out": [
+      "burden/score/6101.json"
+    ],
+    "ram": 2600
+  },
+  "effort_score_6102": {
+    "after": [
+      "effort_object_release",
+      "effort_object_loaded",
+      "effort_object_rotating",
+      "effort_object_shift"
+    ],
+    "args": [
+      "burden_eval37.py",
+      "score",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 80,
+    "out": [
+      "burden/score/6102.json"
+    ],
+    "ram": 2600
+  },
+  "effort_score_6103": {
+    "after": [
+      "effort_object_release",
+      "effort_object_loaded",
+      "effort_object_rotating",
+      "effort_object_shift"
+    ],
+    "args": [
+      "burden_eval37.py",
+      "score",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 80,
+    "out": [
+      "burden/score/6103.json"
+    ],
+    "ram": 2600
+  },
+  "effort_table": {
+    "after": [
+      "effort_score_6101",
+      "effort_score_6102",
+      "effort_score_6103"
+    ],
+    "args": [
+      "burden_eval37.py",
+      "report"
+    ],
+    "cpu": 1,
+    "out": [
+      "burden/report/summary.json"
+    ],
+    "ram": 2200
+  }
+}

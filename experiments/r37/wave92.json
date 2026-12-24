@@ -1,0 +1,65 @@
+{
+  "effort_forecast_6101": {
+    "after": [
+      "force_0_6101_paired",
+      "force_1_6101_action",
+      "force_2_6101_absolute",
+      "force_3_6101_packet",
+      "frame_inputs_5_6101"
+    ],
+    "args": [
+      "burden_eval37.py",
+      "forecast",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 115,
+    "gpu": 5200,
+    "out": [
+      "burden/pred/6101.json"
+    ],
+    "ram": 3700
+  },
+  "effort_forecast_6102": {
+    "after": [
+      "force_0_6102_paired",
+      "force_1_6102_action",
+      "force_2_6102_absolute",
+      "force_3_6102_packet",
+      "frame_inputs_5_6102"
+    ],
+    "args": [
+      "burden_eval37.py",
+      "forecast",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 115,
+    "gpu": 5200,
+    "out": [
+      "burden/pred/6102.json"
+    ],
+    "ram": 3700
+  },
+  "effort_forecast_6103": {
+    "after": [
+      "force_0_6103_paired",
+      "force_1_6103_action",
+      "force_2_6103_absolute",
+      "force_3_6103_packet",
+      "frame_inputs_5_6103"
+    ],
+    "args": [
+      "burden_eval37.py",
+      "forecast",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 115,
+    "gpu": 5200,
+    "out": [
+      "burden/pred/6103.json"
+    ],
+    "ram": 3700
+  }
+}
