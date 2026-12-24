@@ -1,5 +1,9 @@
 # ActuatorScope 实验记录与复算入口
 
+**AS-R37A0 · 2026-12-24 · 已恢复 D57 离线开发。** [R37 进度与六项任务](../../experiments/r37/README.md) · [联合协议](../../experiments/r37/protocol.md) · [交接](../../docs/17_并行执行提示词.md)。P1 预载与持续状态、P2 未见反馈律并行。实物和正式封存关闭。
+
+## R36 及更早记录，状态按原日期理解
+
 **AS-R36P1Z · 2026-12-24 · 本轮全部完成，研究暂停，等待用户审查。** [总审查](p1_final_review/README.md) · [A 信息](p1_final_review/A.md) · [B 预测与消融](p1_final_review/B.md) · [C 收益和风险](p1_final_review/C.md) · [核验与数据](p1_final_review/evidence.md)。63/63 份权重、75/75 份预报、33/33 份两阶段决策已签收。禁止自动续训、开启新批次、外检或实物。
 
 ## P1 从给定命令向前预报
