@@ -1,0 +1,64 @@
+{
+  "source": "05d4bc836e1bf646b11af5c31d4e2b6adb030feeb301e6db58c5fd1f8a2f93de",
+  "tables": {
+    "joint_changes.csv": {
+      "original": "5baca5fd6f53c7303475b877dbfd9ab1d846976de09095582a5f6d3d2d23641f",
+      "parts": {
+        "suffix_joint_changes.csv": {
+          "rows": 1610,
+          "sha": "237f00912005ce1e6a28d0deaf7cae403257ac7859ab31b0f95122cb0c7776f8"
+        }
+      }
+    },
+    "joint_control.csv": {
+      "original": "3804c95c85326a61b52aac8bf71a279d35f42f907605781a6ccbab959c7f43c6",
+      "parts": {
+        "suffix_joint_control.csv": {
+          "rows": 120,
+          "sha": "2446009d5f17415630625038614359fb1a059317ac79a3ba33512d879eee2ca9"
+        }
+      }
+    },
+    "joint_primary.csv": {
+      "original": "c40b930a8310b9eb205b929bd28988eb23e7391321110d82c83e8588aeeae347",
+      "parts": {
+        "suffix_joint_primary.csv": {
+          "rows": 525,
+          "sha": "58cafb18f545f5711033e2c95ca9317a82081dca7a2aa5be9ddfd69ebc1c6084"
+        }
+      }
+    },
+    "joint_seeds.csv": {
+      "original": "24257c6d4c175b13a7131d63c6c5b2a92b7a85e9f532a46ebe12e49c5c2ba4c7",
+      "parts": {
+        "suffix_joint_seeds.csv": {
+          "rows": 320,
+          "sha": "d3ed2ccbee91aede91a785dbbe49f066992c2833103b2c1e582f9f8c09a834fe"
+        }
+      }
+    },
+    "joint_steps.csv": {
+      "original": "890b6e5fbe921da8be559ef7d4737454c296ae2582e2ff615985ce5c18d3a2c9",
+      "parts": {
+        "suffix_joint_steps_1.csv": {
+          "rows": 1150,
+          "sha": "9407fa3863abcac65c5494f0f74d692361f914299d7229093f51985bbf59d0f2"
+        },
+        "suffix_joint_steps_2.csv": {
+          "rows": 1150,
+          "sha": "e5bac3baa5c6163171380073d3eff2e5faf8d386e3e28318aa3e207cf41e98af"
+        }
+      }
+    },
+    "joint_tails.csv": {
+      "original": "4d4532df4797b98303939c6ae4eb6841f3385800bfc4fd500d9a4b967856163c",
+      "parts": {
+        "suffix_joint_tails.csv": {
+          "rows": 1200,
+          "sha": "dd53574bcf576777043cbdbe28239c006bc92e596c4ea46547680ce876787bd1"
+        }
+      }
+    }
+  },
+  "task": "suffix_table_all"
+}
