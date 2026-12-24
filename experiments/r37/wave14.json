@@ -1,0 +1,58 @@
+{
+  "control_disjoint": {
+    "after": [
+      "control_input0",
+      "control_input1"
+    ],
+    "args": [
+      "task37.py",
+      "verify"
+    ],
+    "cpu": 1,
+    "out": [
+      "tasks/distinct.json"
+    ]
+  },
+  "control_input0": {
+    "after": [
+      "timing_calibrate"
+    ],
+    "args": [
+      "task37.py",
+      "pilot",
+      "control_valid",
+      "control_cal"
+    ],
+    "cpu": 2,
+    "gpu": 3000,
+    "out": [
+      "tasks/pilot.json",
+      "tasks/control_valid.json",
+      "tasks/control_cal.json"
+    ],
+    "ram": 3500
+  },
+  "control_input1": {
+    "after": [
+      "timing_calibrate"
+    ],
+    "args": [
+      "task37.py",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 2,
+    "gpu": 3000,
+    "out": [
+      "tasks/brake.json",
+      "tasks/payload.json",
+      "tasks/reversal.json",
+      "tasks/shock.json",
+      "tasks/track.json"
+    ],
+    "ram": 3500
+  }
+}

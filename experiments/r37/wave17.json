@@ -1,0 +1,1263 @@
+{
+  "mpc_0_0_0_cloud": {
+    "after": [
+      "feedback_evaluate"
+    ],
+    "args": [
+      "control37.py",
+      "cloud",
+      "0",
+      "pulse,shape",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 2,
+    "gpu": 5900,
+    "out": [
+      "control/cloud_0_pulse/brake.json",
+      "control/cloud_0_shape/brake.json",
+      "control/cloud_0_pulse/payload.json",
+      "control/cloud_0_shape/payload.json",
+      "control/cloud_0_pulse/reversal.json",
+      "control/cloud_0_shape/reversal.json",
+      "control/cloud_0_pulse/shock.json",
+      "control/cloud_0_shape/shock.json",
+      "control/cloud_0_pulse/track.json",
+      "control/cloud_0_shape/track.json"
+    ],
+    "ram": 5500
+  },
+  "mpc_0_0_1_anchor": {
+    "after": [
+      "feedback_evaluate"
+    ],
+    "args": [
+      "control37.py",
+      "anchor",
+      "0",
+      "pulse,shape",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 2,
+    "gpu": 5900,
+    "out": [
+      "control/anchor_0_pulse/brake.json",
+      "control/anchor_0_shape/brake.json",
+      "control/anchor_0_pulse/payload.json",
+      "control/anchor_0_shape/payload.json",
+      "control/anchor_0_pulse/reversal.json",
+      "control/anchor_0_shape/reversal.json",
+      "control/anchor_0_pulse/shock.json",
+      "control/anchor_0_shape/shock.json",
+      "control/anchor_0_pulse/track.json",
+      "control/anchor_0_shape/track.json"
+    ],
+    "ram": 5500
+  },
+  "mpc_0_1_2_equal": {
+    "after": [
+      "feedback_evaluate"
+    ],
+    "args": [
+      "control37.py",
+      "equal",
+      "5011",
+      "pulse,shape",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 2,
+    "gpu": 5900,
+    "out": [
+      "control/equal_5011_pulse/brake.json",
+      "control/equal_5011_shape/brake.json",
+      "control/equal_5011_pulse/payload.json",
+      "control/equal_5011_shape/payload.json",
+      "control/equal_5011_pulse/reversal.json",
+      "control/equal_5011_shape/reversal.json",
+      "control/equal_5011_pulse/shock.json",
+      "control/equal_5011_shape/shock.json",
+      "control/equal_5011_pulse/track.json",
+      "control/equal_5011_shape/track.json"
+    ],
+    "ram": 5500
+  },
+  "mpc_0_1_3_gru37": {
+    "after": [
+      "feedback_evaluate",
+      "predict_gru37_6101"
+    ],
+    "args": [
+      "control37.py",
+      "gru37",
+      "6101",
+      "pulse,shape",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 2,
+    "gpu": 5900,
+    "out": [
+      "control/gru37_6101_pulse/brake.json",
+      "control/gru37_6101_shape/brake.json",
+      "control/gru37_6101_pulse/payload.json",
+      "control/gru37_6101_shape/payload.json",
+      "control/gru37_6101_pulse/reversal.json",
+      "control/gru37_6101_shape/reversal.json",
+      "control/gru37_6101_pulse/shock.json",
+      "control/gru37_6101_shape/shock.json",
+      "control/gru37_6101_pulse/track.json",
+      "control/gru37_6101_shape/track.json"
+    ],
+    "ram": 5500
+  },
+  "mpc_0_1_4_port": {
+    "after": [
+      "feedback_evaluate",
+      "predict_port_6101"
+    ],
+    "args": [
+      "control37.py",
+      "port",
+      "6101",
+      "pulse,shape",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 2,
+    "gpu": 5900,
+    "out": [
+      "control/port_6101_pulse/brake.json",
+      "control/port_6101_shape/brake.json",
+      "control/port_6101_pulse/payload.json",
+      "control/port_6101_shape/payload.json",
+      "control/port_6101_pulse/reversal.json",
+      "control/port_6101_shape/reversal.json",
+      "control/port_6101_pulse/shock.json",
+      "control/port_6101_shape/shock.json",
+      "control/port_6101_pulse/track.json",
+      "control/port_6101_shape/track.json"
+    ],
+    "ram": 5500
+  },
+  "mpc_0_2_2_equal": {
+    "after": [
+      "feedback_evaluate"
+    ],
+    "args": [
+      "control37.py",
+      "equal",
+      "5012",
+      "pulse,shape",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 2,
+    "gpu": 5900,
+    "out": [
+      "control/equal_5012_pulse/brake.json",
+      "control/equal_5012_shape/brake.json",
+      "control/equal_5012_pulse/payload.json",
+      "control/equal_5012_shape/payload.json",
+      "control/equal_5012_pulse/reversal.json",
+      "control/equal_5012_shape/reversal.json",
+      "control/equal_5012_pulse/shock.json",
+      "control/equal_5012_shape/shock.json",
+      "control/equal_5012_pulse/track.json",
+      "control/equal_5012_shape/track.json"
+    ],
+    "ram": 5500
+  },
+  "mpc_0_2_3_gru37": {
+    "after": [
+      "feedback_evaluate",
+      "predict_gru37_6102"
+    ],
+    "args": [
+      "control37.py",
+      "gru37",
+      "6102",
+      "pulse,shape",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 2,
+    "gpu": 5900,
+    "out": [
+      "control/gru37_6102_pulse/brake.json",
+      "control/gru37_6102_shape/brake.json",
+      "control/gru37_6102_pulse/payload.json",
+      "control/gru37_6102_shape/payload.json",
+      "control/gru37_6102_pulse/reversal.json",
+      "control/gru37_6102_shape/reversal.json",
+      "control/gru37_6102_pulse/shock.json",
+      "control/gru37_6102_shape/shock.json",
+      "control/gru37_6102_pulse/track.json",
+      "control/gru37_6102_shape/track.json"
+    ],
+    "ram": 5500
+  },
+  "mpc_0_2_4_port": {
+    "after": [
+      "feedback_evaluate",
+      "predict_port_6102"
+    ],
+    "args": [
+      "control37.py",
+      "port",
+      "6102",
+      "pulse,shape",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 2,
+    "gpu": 5900,
+    "out": [
+      "control/port_6102_pulse/brake.json",
+      "control/port_6102_shape/brake.json",
+      "control/port_6102_pulse/payload.json",
+      "control/port_6102_shape/payload.json",
+      "control/port_6102_pulse/reversal.json",
+      "control/port_6102_shape/reversal.json",
+      "control/port_6102_pulse/shock.json",
+      "control/port_6102_shape/shock.json",
+      "control/port_6102_pulse/track.json",
+      "control/port_6102_shape/track.json"
+    ],
+    "ram": 5500
+  },
+  "mpc_0_3_2_equal": {
+    "after": [
+      "feedback_evaluate"
+    ],
+    "args": [
+      "control37.py",
+      "equal",
+      "5013",
+      "pulse,shape",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 2,
+    "gpu": 5900,
+    "out": [
+      "control/equal_5013_pulse/brake.json",
+      "control/equal_5013_shape/brake.json",
+      "control/equal_5013_pulse/payload.json",
+      "control/equal_5013_shape/payload.json",
+      "control/equal_5013_pulse/reversal.json",
+      "control/equal_5013_shape/reversal.json",
+      "control/equal_5013_pulse/shock.json",
+      "control/equal_5013_shape/shock.json",
+      "control/equal_5013_pulse/track.json",
+      "control/equal_5013_shape/track.json"
+    ],
+    "ram": 5500
+  },
+  "mpc_0_3_3_gru37": {
+    "after": [
+      "feedback_evaluate",
+      "predict_gru37_6103"
+    ],
+    "args": [
+      "control37.py",
+      "gru37",
+      "6103",
+      "pulse,shape",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 2,
+    "gpu": 5900,
+    "out": [
+      "control/gru37_6103_pulse/brake.json",
+      "control/gru37_6103_shape/brake.json",
+      "control/gru37_6103_pulse/payload.json",
+      "control/gru37_6103_shape/payload.json",
+      "control/gru37_6103_pulse/reversal.json",
+      "control/gru37_6103_shape/reversal.json",
+      "control/gru37_6103_pulse/shock.json",
+      "control/gru37_6103_shape/shock.json",
+      "control/gru37_6103_pulse/track.json",
+      "control/gru37_6103_shape/track.json"
+    ],
+    "ram": 5500
+  },
+  "mpc_0_3_4_port": {
+    "after": [
+      "feedback_evaluate",
+      "predict_port_6103"
+    ],
+    "args": [
+      "control37.py",
+      "port",
+      "6103",
+      "pulse,shape",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 2,
+    "gpu": 5900,
+    "out": [
+      "control/port_6103_pulse/brake.json",
+      "control/port_6103_shape/brake.json",
+      "control/port_6103_pulse/payload.json",
+      "control/port_6103_shape/payload.json",
+      "control/port_6103_pulse/reversal.json",
+      "control/port_6103_shape/reversal.json",
+      "control/port_6103_pulse/shock.json",
+      "control/port_6103_shape/shock.json",
+      "control/port_6103_pulse/track.json",
+      "control/port_6103_shape/track.json"
+    ],
+    "ram": 5500
+  },
+  "mpc_1_0_0_cloud": {
+    "after": [
+      "feedback_evaluate"
+    ],
+    "args": [
+      "control37.py",
+      "cloud",
+      "0",
+      "grid,tracking",
+      "payload",
+      "reversal",
+      "shock"
+    ],
+    "cpu": 2,
+    "gpu": 5900,
+    "out": [
+      "control/cloud_0_grid/payload.json",
+      "control/cloud_0_tracking/payload.json",
+      "control/cloud_0_grid/reversal.json",
+      "control/cloud_0_tracking/reversal.json",
+      "control/cloud_0_grid/shock.json",
+      "control/cloud_0_tracking/shock.json"
+    ],
+    "ram": 5500
+  },
+  "mpc_1_0_1_anchor": {
+    "after": [
+      "feedback_evaluate"
+    ],
+    "args": [
+      "control37.py",
+      "anchor",
+      "0",
+      "grid,tracking",
+      "payload",
+      "reversal",
+      "shock"
+    ],
+    "cpu": 2,
+    "gpu": 5900,
+    "out": [
+      "control/anchor_0_grid/payload.json",
+      "control/anchor_0_tracking/payload.json",
+      "control/anchor_0_grid/reversal.json",
+      "control/anchor_0_tracking/reversal.json",
+      "control/anchor_0_grid/shock.json",
+      "control/anchor_0_tracking/shock.json"
+    ],
+    "ram": 5500
+  },
+  "mpc_1_1_2_equal": {
+    "after": [
+      "feedback_evaluate"
+    ],
+    "args": [
+      "control37.py",
+      "equal",
+      "5011",
+      "grid,tracking",
+      "payload",
+      "reversal",
+      "shock"
+    ],
+    "cpu": 2,
+    "gpu": 5900,
+    "out": [
+      "control/equal_5011_grid/payload.json",
+      "control/equal_5011_tracking/payload.json",
+      "control/equal_5011_grid/reversal.json",
+      "control/equal_5011_tracking/reversal.json",
+      "control/equal_5011_grid/shock.json",
+      "control/equal_5011_tracking/shock.json"
+    ],
+    "ram": 5500
+  },
+  "mpc_1_1_3_gru37": {
+    "after": [
+      "feedback_evaluate",
+      "predict_gru37_6101"
+    ],
+    "args": [
+      "control37.py",
+      "gru37",
+      "6101",
+      "grid,tracking",
+      "payload",
+      "reversal",
+      "shock"
+    ],
+    "cpu": 2,
+    "gpu": 5900,
+    "out": [
+      "control/gru37_6101_grid/payload.json",
+      "control/gru37_6101_tracking/payload.json",
+      "control/gru37_6101_grid/reversal.json",
+      "control/gru37_6101_tracking/reversal.json",
+      "control/gru37_6101_grid/shock.json",
+      "control/gru37_6101_tracking/shock.json"
+    ],
+    "ram": 5500
+  },
+  "mpc_1_1_4_port": {
+    "after": [
+      "feedback_evaluate",
+      "predict_port_6101"
+    ],
+    "args": [
+      "control37.py",
+      "port",
+      "6101",
+      "grid,tracking",
+      "payload",
+      "reversal",
+      "shock"
+    ],
+    "cpu": 2,
+    "gpu": 5900,
+    "out": [
+      "control/port_6101_grid/payload.json",
+      "control/port_6101_tracking/payload.json",
+      "control/port_6101_grid/reversal.json",
+      "control/port_6101_tracking/reversal.json",
+      "control/port_6101_grid/shock.json",
+      "control/port_6101_tracking/shock.json"
+    ],
+    "ram": 5500
+  },
+  "mpc_1_2_2_equal": {
+    "after": [
+      "feedback_evaluate"
+    ],
+    "args": [
+      "control37.py",
+      "equal",
+      "5012",
+      "grid,tracking",
+      "payload",
+      "reversal",
+      "shock"
+    ],
+    "cpu": 2,
+    "gpu": 5900,
+    "out": [
+      "control/equal_5012_grid/payload.json",
+      "control/equal_5012_tracking/payload.json",
+      "control/equal_5012_grid/reversal.json",
+      "control/equal_5012_tracking/reversal.json",
+      "control/equal_5012_grid/shock.json",
+      "control/equal_5012_tracking/shock.json"
+    ],
+    "ram": 5500
+  },
+  "mpc_1_2_3_gru37": {
+    "after": [
+      "feedback_evaluate",
+      "predict_gru37_6102"
+    ],
+    "args": [
+      "control37.py",
+      "gru37",
+      "6102",
+      "grid,tracking",
+      "payload",
+      "reversal",
+      "shock"
+    ],
+    "cpu": 2,
+    "gpu": 5900,
+    "out": [
+      "control/gru37_6102_grid/payload.json",
+      "control/gru37_6102_tracking/payload.json",
+      "control/gru37_6102_grid/reversal.json",
+      "control/gru37_6102_tracking/reversal.json",
+      "control/gru37_6102_grid/shock.json",
+      "control/gru37_6102_tracking/shock.json"
+    ],
+    "ram": 5500
+  },
+  "mpc_1_2_4_port": {
+    "after": [
+      "feedback_evaluate",
+      "predict_port_6102"
+    ],
+    "args": [
+      "control37.py",
+      "port",
+      "6102",
+      "grid,tracking",
+      "payload",
+      "reversal",
+      "shock"
+    ],
+    "cpu": 2,
+    "gpu": 5900,
+    "out": [
+      "control/port_6102_grid/payload.json",
+      "control/port_6102_tracking/payload.json",
+      "control/port_6102_grid/reversal.json",
+      "control/port_6102_tracking/reversal.json",
+      "control/port_6102_grid/shock.json",
+      "control/port_6102_tracking/shock.json"
+    ],
+    "ram": 5500
+  },
+  "mpc_1_3_2_equal": {
+    "after": [
+      "feedback_evaluate"
+    ],
+    "args": [
+      "control37.py",
+      "equal",
+      "5013",
+      "grid,tracking",
+      "payload",
+      "reversal",
+      "shock"
+    ],
+    "cpu": 2,
+    "gpu": 5900,
+    "out": [
+      "control/equal_5013_grid/payload.json",
+      "control/equal_5013_tracking/payload.json",
+      "control/equal_5013_grid/reversal.json",
+      "control/equal_5013_tracking/reversal.json",
+      "control/equal_5013_grid/shock.json",
+      "control/equal_5013_tracking/shock.json"
+    ],
+    "ram": 5500
+  },
+  "mpc_1_3_3_gru37": {
+    "after": [
+      "feedback_evaluate",
+      "predict_gru37_6103"
+    ],
+    "args": [
+      "control37.py",
+      "gru37",
+      "6103",
+      "grid,tracking",
+      "payload",
+      "reversal",
+      "shock"
+    ],
+    "cpu": 2,
+    "gpu": 5900,
+    "out": [
+      "control/gru37_6103_grid/payload.json",
+      "control/gru37_6103_tracking/payload.json",
+      "control/gru37_6103_grid/reversal.json",
+      "control/gru37_6103_tracking/reversal.json",
+      "control/gru37_6103_grid/shock.json",
+      "control/gru37_6103_tracking/shock.json"
+    ],
+    "ram": 5500
+  },
+  "mpc_1_3_4_port": {
+    "after": [
+      "feedback_evaluate",
+      "predict_port_6103"
+    ],
+    "args": [
+      "control37.py",
+      "port",
+      "6103",
+      "grid,tracking",
+      "payload",
+      "reversal",
+      "shock"
+    ],
+    "cpu": 2,
+    "gpu": 5900,
+    "out": [
+      "control/port_6103_grid/payload.json",
+      "control/port_6103_tracking/payload.json",
+      "control/port_6103_grid/reversal.json",
+      "control/port_6103_tracking/reversal.json",
+      "control/port_6103_grid/shock.json",
+      "control/port_6103_tracking/shock.json"
+    ],
+    "ram": 5500
+  },
+  "mpc_2_0_0_cloud": {
+    "after": [
+      "feedback_evaluate"
+    ],
+    "args": [
+      "control37.py",
+      "cloud",
+      "0",
+      "worst",
+      "payload",
+      "reversal",
+      "shock"
+    ],
+    "cpu": 2,
+    "gpu": 5900,
+    "out": [
+      "control/cloud_0_worst/payload.json",
+      "control/cloud_0_worst/reversal.json",
+      "control/cloud_0_worst/shock.json"
+    ],
+    "ram": 5500
+  },
+  "mpc_2_1_4_port": {
+    "after": [
+      "feedback_evaluate",
+      "predict_port_6101"
+    ],
+    "args": [
+      "control37.py",
+      "port",
+      "6101",
+      "worst",
+      "payload",
+      "reversal",
+      "shock"
+    ],
+    "cpu": 2,
+    "gpu": 5900,
+    "out": [
+      "control/port_6101_worst/payload.json",
+      "control/port_6101_worst/reversal.json",
+      "control/port_6101_worst/shock.json"
+    ],
+    "ram": 5500
+  },
+  "mpc_2_2_4_port": {
+    "after": [
+      "feedback_evaluate",
+      "predict_port_6102"
+    ],
+    "args": [
+      "control37.py",
+      "port",
+      "6102",
+      "worst",
+      "payload",
+      "reversal",
+      "shock"
+    ],
+    "cpu": 2,
+    "gpu": 5900,
+    "out": [
+      "control/port_6102_worst/payload.json",
+      "control/port_6102_worst/reversal.json",
+      "control/port_6102_worst/shock.json"
+    ],
+    "ram": 5500
+  },
+  "mpc_2_3_4_port": {
+    "after": [
+      "feedback_evaluate",
+      "predict_port_6103"
+    ],
+    "args": [
+      "control37.py",
+      "port",
+      "6103",
+      "worst",
+      "payload",
+      "reversal",
+      "shock"
+    ],
+    "cpu": 2,
+    "gpu": 5900,
+    "out": [
+      "control/port_6103_worst/payload.json",
+      "control/port_6103_worst/reversal.json",
+      "control/port_6103_worst/shock.json"
+    ],
+    "ram": 5500
+  },
+  "score_mpc_0_0_0_cloud": {
+    "after": [
+      "mpc_0_0_0_cloud",
+      "feedback_base"
+    ],
+    "args": [
+      "cost37.py",
+      "cloud",
+      "0",
+      "pulse,shape",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 1,
+    "out": [
+      "control/scores/cloud_0_pulse_shape_brake.json"
+    ],
+    "ram": 2600
+  },
+  "score_mpc_0_0_1_anchor": {
+    "after": [
+      "mpc_0_0_1_anchor",
+      "feedback_base"
+    ],
+    "args": [
+      "cost37.py",
+      "anchor",
+      "0",
+      "pulse,shape",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 1,
+    "out": [
+      "control/scores/anchor_0_pulse_shape_brake.json"
+    ],
+    "ram": 2600
+  },
+  "score_mpc_0_1_2_equal": {
+    "after": [
+      "mpc_0_1_2_equal",
+      "feedback_base"
+    ],
+    "args": [
+      "cost37.py",
+      "equal",
+      "5011",
+      "pulse,shape",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 1,
+    "out": [
+      "control/scores/equal_5011_pulse_shape_brake.json"
+    ],
+    "ram": 2600
+  },
+  "score_mpc_0_1_3_gru37": {
+    "after": [
+      "mpc_0_1_3_gru37",
+      "feedback_base"
+    ],
+    "args": [
+      "cost37.py",
+      "gru37",
+      "6101",
+      "pulse,shape",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 1,
+    "out": [
+      "control/scores/gru37_6101_pulse_shape_brake.json"
+    ],
+    "ram": 2600
+  },
+  "score_mpc_0_1_4_port": {
+    "after": [
+      "mpc_0_1_4_port",
+      "feedback_base"
+    ],
+    "args": [
+      "cost37.py",
+      "port",
+      "6101",
+      "pulse,shape",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 1,
+    "out": [
+      "control/scores/port_6101_pulse_shape_brake.json"
+    ],
+    "ram": 2600
+  },
+  "score_mpc_0_2_2_equal": {
+    "after": [
+      "mpc_0_2_2_equal",
+      "feedback_base"
+    ],
+    "args": [
+      "cost37.py",
+      "equal",
+      "5012",
+      "pulse,shape",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 1,
+    "out": [
+      "control/scores/equal_5012_pulse_shape_brake.json"
+    ],
+    "ram": 2600
+  },
+  "score_mpc_0_2_3_gru37": {
+    "after": [
+      "mpc_0_2_3_gru37",
+      "feedback_base"
+    ],
+    "args": [
+      "cost37.py",
+      "gru37",
+      "6102",
+      "pulse,shape",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 1,
+    "out": [
+      "control/scores/gru37_6102_pulse_shape_brake.json"
+    ],
+    "ram": 2600
+  },
+  "score_mpc_0_2_4_port": {
+    "after": [
+      "mpc_0_2_4_port",
+      "feedback_base"
+    ],
+    "args": [
+      "cost37.py",
+      "port",
+      "6102",
+      "pulse,shape",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 1,
+    "out": [
+      "control/scores/port_6102_pulse_shape_brake.json"
+    ],
+    "ram": 2600
+  },
+  "score_mpc_0_3_2_equal": {
+    "after": [
+      "mpc_0_3_2_equal",
+      "feedback_base"
+    ],
+    "args": [
+      "cost37.py",
+      "equal",
+      "5013",
+      "pulse,shape",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 1,
+    "out": [
+      "control/scores/equal_5013_pulse_shape_brake.json"
+    ],
+    "ram": 2600
+  },
+  "score_mpc_0_3_3_gru37": {
+    "after": [
+      "mpc_0_3_3_gru37",
+      "feedback_base"
+    ],
+    "args": [
+      "cost37.py",
+      "gru37",
+      "6103",
+      "pulse,shape",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 1,
+    "out": [
+      "control/scores/gru37_6103_pulse_shape_brake.json"
+    ],
+    "ram": 2600
+  },
+  "score_mpc_0_3_4_port": {
+    "after": [
+      "mpc_0_3_4_port",
+      "feedback_base"
+    ],
+    "args": [
+      "cost37.py",
+      "port",
+      "6103",
+      "pulse,shape",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 1,
+    "out": [
+      "control/scores/port_6103_pulse_shape_brake.json"
+    ],
+    "ram": 2600
+  },
+  "score_mpc_1_0_0_cloud": {
+    "after": [
+      "mpc_1_0_0_cloud",
+      "feedback_base"
+    ],
+    "args": [
+      "cost37.py",
+      "cloud",
+      "0",
+      "grid,tracking",
+      "payload",
+      "reversal",
+      "shock"
+    ],
+    "cpu": 1,
+    "out": [
+      "control/scores/cloud_0_grid_tracking_payload.json"
+    ],
+    "ram": 2600
+  },
+  "score_mpc_1_0_1_anchor": {
+    "after": [
+      "mpc_1_0_1_anchor",
+      "feedback_base"
+    ],
+    "args": [
+      "cost37.py",
+      "anchor",
+      "0",
+      "grid,tracking",
+      "payload",
+      "reversal",
+      "shock"
+    ],
+    "cpu": 1,
+    "out": [
+      "control/scores/anchor_0_grid_tracking_payload.json"
+    ],
+    "ram": 2600
+  },
+  "score_mpc_1_1_2_equal": {
+    "after": [
+      "mpc_1_1_2_equal",
+      "feedback_base"
+    ],
+    "args": [
+      "cost37.py",
+      "equal",
+      "5011",
+      "grid,tracking",
+      "payload",
+      "reversal",
+      "shock"
+    ],
+    "cpu": 1,
+    "out": [
+      "control/scores/equal_5011_grid_tracking_payload.json"
+    ],
+    "ram": 2600
+  },
+  "score_mpc_1_1_3_gru37": {
+    "after": [
+      "mpc_1_1_3_gru37",
+      "feedback_base"
+    ],
+    "args": [
+      "cost37.py",
+      "gru37",
+      "6101",
+      "grid,tracking",
+      "payload",
+      "reversal",
+      "shock"
+    ],
+    "cpu": 1,
+    "out": [
+      "control/scores/gru37_6101_grid_tracking_payload.json"
+    ],
+    "ram": 2600
+  },
+  "score_mpc_1_1_4_port": {
+    "after": [
+      "mpc_1_1_4_port",
+      "feedback_base"
+    ],
+    "args": [
+      "cost37.py",
+      "port",
+      "6101",
+      "grid,tracking",
+      "payload",
+      "reversal",
+      "shock"
+    ],
+    "cpu": 1,
+    "out": [
+      "control/scores/port_6101_grid_tracking_payload.json"
+    ],
+    "ram": 2600
+  },
+  "score_mpc_1_2_2_equal": {
+    "after": [
+      "mpc_1_2_2_equal",
+      "feedback_base"
+    ],
+    "args": [
+      "cost37.py",
+      "equal",
+      "5012",
+      "grid,tracking",
+      "payload",
+      "reversal",
+      "shock"
+    ],
+    "cpu": 1,
+    "out": [
+      "control/scores/equal_5012_grid_tracking_payload.json"
+    ],
+    "ram": 2600
+  },
+  "score_mpc_1_2_3_gru37": {
+    "after": [
+      "mpc_1_2_3_gru37",
+      "feedback_base"
+    ],
+    "args": [
+      "cost37.py",
+      "gru37",
+      "6102",
+      "grid,tracking",
+      "payload",
+      "reversal",
+      "shock"
+    ],
+    "cpu": 1,
+    "out": [
+      "control/scores/gru37_6102_grid_tracking_payload.json"
+    ],
+    "ram": 2600
+  },
+  "score_mpc_1_2_4_port": {
+    "after": [
+      "mpc_1_2_4_port",
+      "feedback_base"
+    ],
+    "args": [
+      "cost37.py",
+      "port",
+      "6102",
+      "grid,tracking",
+      "payload",
+      "reversal",
+      "shock"
+    ],
+    "cpu": 1,
+    "out": [
+      "control/scores/port_6102_grid_tracking_payload.json"
+    ],
+    "ram": 2600
+  },
+  "score_mpc_1_3_2_equal": {
+    "after": [
+      "mpc_1_3_2_equal",
+      "feedback_base"
+    ],
+    "args": [
+      "cost37.py",
+      "equal",
+      "5013",
+      "grid,tracking",
+      "payload",
+      "reversal",
+      "shock"
+    ],
+    "cpu": 1,
+    "out": [
+      "control/scores/equal_5013_grid_tracking_payload.json"
+    ],
+    "ram": 2600
+  },
+  "score_mpc_1_3_3_gru37": {
+    "after": [
+      "mpc_1_3_3_gru37",
+      "feedback_base"
+    ],
+    "args": [
+      "cost37.py",
+      "gru37",
+      "6103",
+      "grid,tracking",
+      "payload",
+      "reversal",
+      "shock"
+    ],
+    "cpu": 1,
+    "out": [
+      "control/scores/gru37_6103_grid_tracking_payload.json"
+    ],
+    "ram": 2600
+  },
+  "score_mpc_1_3_4_port": {
+    "after": [
+      "mpc_1_3_4_port",
+      "feedback_base"
+    ],
+    "args": [
+      "cost37.py",
+      "port",
+      "6103",
+      "grid,tracking",
+      "payload",
+      "reversal",
+      "shock"
+    ],
+    "cpu": 1,
+    "out": [
+      "control/scores/port_6103_grid_tracking_payload.json"
+    ],
+    "ram": 2600
+  },
+  "score_mpc_2_0_0_cloud": {
+    "after": [
+      "mpc_2_0_0_cloud",
+      "feedback_base"
+    ],
+    "args": [
+      "cost37.py",
+      "cloud",
+      "0",
+      "worst",
+      "payload",
+      "reversal",
+      "shock"
+    ],
+    "cpu": 1,
+    "out": [
+      "control/scores/cloud_0_worst_payload.json"
+    ],
+    "ram": 2600
+  },
+  "score_mpc_2_1_4_port": {
+    "after": [
+      "mpc_2_1_4_port",
+      "feedback_base"
+    ],
+    "args": [
+      "cost37.py",
+      "port",
+      "6101",
+      "worst",
+      "payload",
+      "reversal",
+      "shock"
+    ],
+    "cpu": 1,
+    "out": [
+      "control/scores/port_6101_worst_payload.json"
+    ],
+    "ram": 2600
+  },
+  "score_mpc_2_2_4_port": {
+    "after": [
+      "mpc_2_2_4_port",
+      "feedback_base"
+    ],
+    "args": [
+      "cost37.py",
+      "port",
+      "6102",
+      "worst",
+      "payload",
+      "reversal",
+      "shock"
+    ],
+    "cpu": 1,
+    "out": [
+      "control/scores/port_6102_worst_payload.json"
+    ],
+    "ram": 2600
+  },
+  "score_mpc_2_3_4_port": {
+    "after": [
+      "mpc_2_3_4_port",
+      "feedback_base"
+    ],
+    "args": [
+      "cost37.py",
+      "port",
+      "6103",
+      "worst",
+      "payload",
+      "reversal",
+      "shock"
+    ],
+    "cpu": 1,
+    "out": [
+      "control/scores/port_6103_worst_payload.json"
+    ],
+    "ram": 2600
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "feedback_base": {
+    "after": [
+      "controller_test"
+    ],
+    "args": [
+      "control37.py",
+      "anchor",
+      "0",
+      "dev",
+      "control_valid",
+      "control_cal",
+      "brake",
+      "payload",
+      "reversal",
+      "shock",
+      "track"
+    ],
+    "cpu": 2,
+    "gpu": 5900,
+    "out": [
+      "control/anchor_0_dev/control_valid.json",
+      "control/anchor_0_dev/control_cal.json",
+      "control/anchor_0_dev/brake.json",
+      "control/anchor_0_dev/payload.json",
+      "control/anchor_0_dev/reversal.json",
+      "control/anchor_0_dev/shock.json",
+      "control/anchor_0_dev/track.json"
+    ],
+    "ram": 5500
+  },
+  "feedback_evaluate": {
+    "after": [
+      "feedback_base",
+      "feedback_pilot"
+    ],
+    "args": [
+      "cost37.py",
+      "cloud",
+      "0",
+      "pulse,shape,grid,tracking,worst",
+      "control_valid"
+    ],
+    "cpu": 1,
+    "out": [
+      "control/scores/cloud_0_pulse_shape_grid_tracking_worst_control_valid.json"
+    ],
+    "ram": 2600
+  },
+  "feedback_pilot": {
+    "after": [
+      "controller_test"
+    ],
+    "args": [
+      "control37.py",
+      "cloud",
+      "0",
+      "pulse,shape,grid,tracking,worst",
+      "control_valid"
+    ],
+    "cpu": 2,
+    "gpu": 5900,
+    "out": [
+      "control/cloud_0_pulse/control_valid.json",
+      "control/cloud_0_shape/control_valid.json",
+      "control/cloud_0_grid/control_valid.json",
+      "control/cloud_0_tracking/control_valid.json",
+      "control/cloud_0_worst/control_valid.json"
+    ],
+    "ram": 5500
+  }
+}

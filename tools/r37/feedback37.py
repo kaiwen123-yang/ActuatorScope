@@ -50,7 +50,7 @@ def history(model,b):
     for k in range(m,b['rx'].size(1)):
         state,y,_,_=model.autonomous(state,b['coast'][:,k:k+1])
         packet=b['rx'][:,k]
-        if hasattr(model,'observe'):
+        if model.mode!="gru":
             state=model.observe(state,packet,y[:,0])
         else:
             event=state[2].clone()

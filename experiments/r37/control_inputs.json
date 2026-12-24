@@ -1,0 +1,159 @@
+{
+  "check": {
+    "anchor": {
+      "first": 0,
+      "future": 0,
+      "seconds": 2.374613281339407,
+      "zero_history_gaps": true
+    },
+    "cloud": {
+      "first": 139,
+      "future": 62,
+      "seconds": 11.012901039794087,
+      "zero_history_gaps": true
+    },
+    "equal": {
+      "first": 98,
+      "future": 0,
+      "seconds": 8.509836105629802,
+      "zero_history_gaps": true
+    },
+    "gru": {
+      "first": 118,
+      "future": 92,
+      "seconds": 11.072247069329023,
+      "zero_history_gaps": true
+    },
+    "port_untrained": {
+      "histories": 16,
+      "seconds": 13.488809548318386
+    }
+  },
+  "digests": {
+    "brake": {
+      "parents": 256,
+      "seed": 3701650,
+      "source": {
+        "tools/r37/draw37.py": "4279fb427fa0b5d6d4af3507cc71fb23115e74e5f567dbd94a504235e44541c7",
+        "tools/r37/task37.py": "5caac8642e936f031d9207d8ec93aabedbd5df349f6805eccd96723b682d5355"
+      },
+      "truth": "3ff84d4cfeb7166aac75fb3cb5a2fc1262365e58abdf203fbe23a2af0b0b735f",
+      "visible": "51247c337e70ff29ac68db5d5f1077ff62c1e49bce59b8d2e10168a43cf08784"
+    },
+    "control_cal": {
+      "parents": 512,
+      "seed": 3701182,
+      "source": {
+        "tools/r37/draw37.py": "4279fb427fa0b5d6d4af3507cc71fb23115e74e5f567dbd94a504235e44541c7",
+        "tools/r37/task37.py": "5caac8642e936f031d9207d8ec93aabedbd5df349f6805eccd96723b682d5355"
+      },
+      "truth": "4cd4a9666f33f4fb3f9eae91fa9425c63331720d3784be1936b84a29175d19dc",
+      "visible": "e62adf02962ca332f28838aa821a2d780f05cef816a2810d8fdb8b0315a65289"
+    },
+    "control_valid": {
+      "parents": 256,
+      "seed": 3701082,
+      "source": {
+        "tools/r37/draw37.py": "4279fb427fa0b5d6d4af3507cc71fb23115e74e5f567dbd94a504235e44541c7",
+        "tools/r37/task37.py": "5caac8642e936f031d9207d8ec93aabedbd5df349f6805eccd96723b682d5355"
+      },
+      "truth": "aa175e0835b15defbe1ddc586b58cce4bde83b06e327be3bbf5be289f1b7c96b",
+      "visible": "e7e5d361fc0cb08fa1ae85e986ea4e59feb1d9a1cf29c187fa9e6d30a804a167"
+    },
+    "payload": {
+      "parents": 256,
+      "seed": 3701651,
+      "source": {
+        "tools/r37/draw37.py": "4279fb427fa0b5d6d4af3507cc71fb23115e74e5f567dbd94a504235e44541c7",
+        "tools/r37/task37.py": "5caac8642e936f031d9207d8ec93aabedbd5df349f6805eccd96723b682d5355"
+      },
+      "truth": "d87d49b1ef809502d564246c0f51c66ff4d59fc23615a9777dd58b806a642749",
+      "visible": "1d26791d13be213d47be164fb010ff36273fb453bef163f6d8bea76df08d8b4b"
+    },
+    "pilot": {
+      "parents": 48,
+      "seed": 3700012,
+      "source": {
+        "tools/r37/draw37.py": "4279fb427fa0b5d6d4af3507cc71fb23115e74e5f567dbd94a504235e44541c7",
+        "tools/r37/task37.py": "5caac8642e936f031d9207d8ec93aabedbd5df349f6805eccd96723b682d5355"
+      },
+      "truth": "887278147cc958ab2a5a003ee4de5fbaa584399da00f4ddadc23ca63616b470d",
+      "visible": "38a4fcc0f83633c94d6edef2a1597864447871427699b464e5ee7b173f2fa3d2"
+    },
+    "reversal": {
+      "parents": 256,
+      "seed": 3701652,
+      "source": {
+        "tools/r37/draw37.py": "4279fb427fa0b5d6d4af3507cc71fb23115e74e5f567dbd94a504235e44541c7",
+        "tools/r37/task37.py": "5caac8642e936f031d9207d8ec93aabedbd5df349f6805eccd96723b682d5355"
+      },
+      "truth": "a66bf1bf715b035b14087c42374674c0fc3177f0921e9926a60f5e2801b6c12a",
+      "visible": "dbcd03673a5d32c99c63f372fba761f8693d0654a0018f59cad9ba3da015ff28"
+    },
+    "shock": {
+      "parents": 256,
+      "seed": 3701653,
+      "source": {
+        "tools/r37/draw37.py": "4279fb427fa0b5d6d4af3507cc71fb23115e74e5f567dbd94a504235e44541c7",
+        "tools/r37/task37.py": "5caac8642e936f031d9207d8ec93aabedbd5df349f6805eccd96723b682d5355"
+      },
+      "truth": "bcefcc280ffb073ed960f907ae3e9ffdd44ca681af0b99105b8149ab17ae02d7",
+      "visible": "924fba2e6820a24257fe2aa00d3293dc4a43c41c64bd68d36003537c5bbc35f8"
+    },
+    "track": {
+      "parents": 256,
+      "seed": 3701654,
+      "source": {
+        "tools/r37/draw37.py": "4279fb427fa0b5d6d4af3507cc71fb23115e74e5f567dbd94a504235e44541c7",
+        "tools/r37/task37.py": "5caac8642e936f031d9207d8ec93aabedbd5df349f6805eccd96723b682d5355"
+      },
+      "truth": "7a65479d392f287fa9d9e43d9ed3947dc634845058c787625a4405f122733b25",
+      "visible": "de0b427ee3efd8055142cdfea9f8e181c53e5f995c15d814f0a02de459683de8"
+    }
+  },
+  "inputs": {
+    "groups": {
+      "brake": [
+        3701650,
+        256,
+        "id"
+      ],
+      "control_cal": [
+        3701182,
+        512,
+        "id"
+      ],
+      "control_valid": [
+        3701082,
+        256,
+        "id"
+      ],
+      "payload": [
+        3701651,
+        256,
+        "challenge"
+      ],
+      "pilot": [
+        3700012,
+        48,
+        "id"
+      ],
+      "reversal": [
+        3701652,
+        256,
+        "restart"
+      ],
+      "shock": [
+        3701653,
+        256,
+        "future"
+      ],
+      "track": [
+        3701654,
+        256,
+        "id"
+      ]
+    },
+    "unique": 2096
+  }
+}

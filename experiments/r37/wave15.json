@@ -1,0 +1,3 @@
+{
+  "controller_test": {"args":["control37.py","check"],"cpu":2,"gpu":3300,"ram":3700,"after":["control_disjoint"],"out":["control/check.json"]}
+}
