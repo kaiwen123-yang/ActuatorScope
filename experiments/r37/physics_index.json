@@ -1,0 +1,15 @@
+{
+  "source": "022608504ad1ddad253aff8215f1f713db34680e70659393ef6ce594c7ae6bdd",
+  "tables": {
+    "kinematics.csv": {
+      "original": "684f997d32208ed5873f077a5f6d81353b5c2c032e098f98789eb2e785c08076",
+      "parts": {
+        "physics_kinematics.csv": {
+          "rows": 24,
+          "sha": "d84243d3fcdd57efeabd9a8aeed6f62cadb5e2ac0058875007c659709c12e056"
+        }
+      }
+    }
+  },
+  "task": "moment_report"
+}

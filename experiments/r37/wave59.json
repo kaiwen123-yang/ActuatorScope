@@ -1,0 +1,542 @@
+{
+  "moment_input_0_6101": {
+    "after": [
+      "moment_report",
+      "predict_port_6101"
+    ],
+    "args": [
+      "moment_inputs37.py",
+      "6101",
+      "pilot",
+      "valid",
+      "train00",
+      "train01",
+      "train02",
+      "train03",
+      "train04",
+      "train05",
+      "train06",
+      "train07"
+    ],
+    "cpu": 1,
+    "disk": 330,
+    "gpu": 3400,
+    "out": [
+      "moments/state_6101/pilot.json",
+      "moments/state_6101/valid.json",
+      "moments/state_6101/train00.json",
+      "moments/state_6101/train01.json",
+      "moments/state_6101/train02.json",
+      "moments/state_6101/train03.json",
+      "moments/state_6101/train04.json",
+      "moments/state_6101/train05.json",
+      "moments/state_6101/train06.json",
+      "moments/state_6101/train07.json"
+    ],
+    "ram": 3500
+  },
+  "moment_input_0_6102": {
+    "after": [
+      "moment_report",
+      "predict_port_6102"
+    ],
+    "args": [
+      "moment_inputs37.py",
+      "6102",
+      "pilot",
+      "valid",
+      "train00",
+      "train01",
+      "train02",
+      "train03",
+      "train04",
+      "train05",
+      "train06",
+      "train07"
+    ],
+    "cpu": 1,
+    "disk": 330,
+    "gpu": 3400,
+    "out": [
+      "moments/state_6102/pilot.json",
+      "moments/state_6102/valid.json",
+      "moments/state_6102/train00.json",
+      "moments/state_6102/train01.json",
+      "moments/state_6102/train02.json",
+      "moments/state_6102/train03.json",
+      "moments/state_6102/train04.json",
+      "moments/state_6102/train05.json",
+      "moments/state_6102/train06.json",
+      "moments/state_6102/train07.json"
+    ],
+    "ram": 3500
+  },
+  "moment_input_0_6103": {
+    "after": [
+      "moment_report",
+      "predict_port_6103"
+    ],
+    "args": [
+      "moment_inputs37.py",
+      "6103",
+      "pilot",
+      "valid",
+      "train00",
+      "train01",
+      "train02",
+      "train03",
+      "train04",
+      "train05",
+      "train06",
+      "train07"
+    ],
+    "cpu": 1,
+    "disk": 330,
+    "gpu": 3400,
+    "out": [
+      "moments/state_6103/pilot.json",
+      "moments/state_6103/valid.json",
+      "moments/state_6103/train00.json",
+      "moments/state_6103/train01.json",
+      "moments/state_6103/train02.json",
+      "moments/state_6103/train03.json",
+      "moments/state_6103/train04.json",
+      "moments/state_6103/train05.json",
+      "moments/state_6103/train06.json",
+      "moments/state_6103/train07.json"
+    ],
+    "ram": 3500
+  },
+  "moment_input_1_6101": {
+    "after": [
+      "moment_report",
+      "predict_port_6101"
+    ],
+    "args": [
+      "moment_inputs37.py",
+      "6101",
+      "train08",
+      "train09",
+      "train10",
+      "train11",
+      "train12",
+      "train13",
+      "train14",
+      "train15",
+      "train16",
+      "train17"
+    ],
+    "cpu": 1,
+    "disk": 330,
+    "gpu": 3400,
+    "out": [
+      "moments/state_6101/train08.json",
+      "moments/state_6101/train09.json",
+      "moments/state_6101/train10.json",
+      "moments/state_6101/train11.json",
+      "moments/state_6101/train12.json",
+      "moments/state_6101/train13.json",
+      "moments/state_6101/train14.json",
+      "moments/state_6101/train15.json",
+      "moments/state_6101/train16.json",
+      "moments/state_6101/train17.json"
+    ],
+    "ram": 3500
+  },
+  "moment_input_1_6102": {
+    "after": [
+      "moment_report",
+      "predict_port_6102"
+    ],
+    "args": [
+      "moment_inputs37.py",
+      "6102",
+      "train08",
+      "train09",
+      "train10",
+      "train11",
+      "train12",
+      "train13",
+      "train14",
+      "train15",
+      "train16",
+      "train17"
+    ],
+    "cpu": 1,
+    "disk": 330,
+    "gpu": 3400,
+    "out": [
+      "moments/state_6102/train08.json",
+      "moments/state_6102/train09.json",
+      "moments/state_6102/train10.json",
+      "moments/state_6102/train11.json",
+      "moments/state_6102/train12.json",
+      "moments/state_6102/train13.json",
+      "moments/state_6102/train14.json",
+      "moments/state_6102/train15.json",
+      "moments/state_6102/train16.json",
+      "moments/state_6102/train17.json"
+    ],
+    "ram": 3500
+  },
+  "moment_input_1_6103": {
+    "after": [
+      "moment_report",
+      "predict_port_6103"
+    ],
+    "args": [
+      "moment_inputs37.py",
+      "6103",
+      "train08",
+      "train09",
+      "train10",
+      "train11",
+      "train12",
+      "train13",
+      "train14",
+      "train15",
+      "train16",
+      "train17"
+    ],
+    "cpu": 1,
+    "disk": 330,
+    "gpu": 3400,
+    "out": [
+      "moments/state_6103/train08.json",
+      "moments/state_6103/train09.json",
+      "moments/state_6103/train10.json",
+      "moments/state_6103/train11.json",
+      "moments/state_6103/train12.json",
+      "moments/state_6103/train13.json",
+      "moments/state_6103/train14.json",
+      "moments/state_6103/train15.json",
+      "moments/state_6103/train16.json",
+      "moments/state_6103/train17.json"
+    ],
+    "ram": 3500
+  },
+  "moment_input_2_6101": {
+    "after": [
+      "moment_report",
+      "predict_port_6101"
+    ],
+    "args": [
+      "moment_inputs37.py",
+      "6101",
+      "train18",
+      "train19",
+      "train20",
+      "train21",
+      "train22",
+      "train23",
+      "train24",
+      "train25",
+      "train26",
+      "train27"
+    ],
+    "cpu": 1,
+    "disk": 330,
+    "gpu": 3400,
+    "out": [
+      "moments/state_6101/train18.json",
+      "moments/state_6101/train19.json",
+      "moments/state_6101/train20.json",
+      "moments/state_6101/train21.json",
+      "moments/state_6101/train22.json",
+      "moments/state_6101/train23.json",
+      "moments/state_6101/train24.json",
+      "moments/state_6101/train25.json",
+      "moments/state_6101/train26.json",
+      "moments/state_6101/train27.json"
+    ],
+    "ram": 3500
+  },
+  "moment_input_2_6102": {
+    "after": [
+      "moment_report",
+      "predict_port_6102"
+    ],
+    "args": [
+      "moment_inputs37.py",
+      "6102",
+      "train18",
+      "train19",
+      "train20",
+      "train21",
+      "train22",
+      "train23",
+      "train24",
+      "train25",
+      "train26",
+      "train27"
+    ],
+    "cpu": 1,
+    "disk": 330,
+    "gpu": 3400,
+    "out": [
+      "moments/state_6102/train18.json",
+      "moments/state_6102/train19.json",
+      "moments/state_6102/train20.json",
+      "moments/state_6102/train21.json",
+      "moments/state_6102/train22.json",
+      "moments/state_6102/train23.json",
+      "moments/state_6102/train24.json",
+      "moments/state_6102/train25.json",
+      "moments/state_6102/train26.json",
+      "moments/state_6102/train27.json"
+    ],
+    "ram": 3500
+  },
+  "moment_input_2_6103": {
+    "after": [
+      "moment_report",
+      "predict_port_6103"
+    ],
+    "args": [
+      "moment_inputs37.py",
+      "6103",
+      "train18",
+      "train19",
+      "train20",
+      "train21",
+      "train22",
+      "train23",
+      "train24",
+      "train25",
+      "train26",
+      "train27"
+    ],
+    "cpu": 1,
+    "disk": 330,
+    "gpu": 3400,
+    "out": [
+      "moments/state_6103/train18.json",
+      "moments/state_6103/train19.json",
+      "moments/state_6103/train20.json",
+      "moments/state_6103/train21.json",
+      "moments/state_6103/train22.json",
+      "moments/state_6103/train23.json",
+      "moments/state_6103/train24.json",
+      "moments/state_6103/train25.json",
+      "moments/state_6103/train26.json",
+      "moments/state_6103/train27.json"
+    ],
+    "ram": 3500
+  },
+  "moment_input_3_6101": {
+    "after": [
+      "moment_report",
+      "predict_port_6101"
+    ],
+    "args": [
+      "moment_inputs37.py",
+      "6101",
+      "train28",
+      "train29",
+      "train30",
+      "train31",
+      "train32",
+      "train33",
+      "train34",
+      "train35",
+      "train36",
+      "train37"
+    ],
+    "cpu": 1,
+    "disk": 330,
+    "gpu": 3400,
+    "out": [
+      "moments/state_6101/train28.json",
+      "moments/state_6101/train29.json",
+      "moments/state_6101/train30.json",
+      "moments/state_6101/train31.json",
+      "moments/state_6101/train32.json",
+      "moments/state_6101/train33.json",
+      "moments/state_6101/train34.json",
+      "moments/state_6101/train35.json",
+      "moments/state_6101/train36.json",
+      "moments/state_6101/train37.json"
+    ],
+    "ram": 3500
+  },
+  "moment_input_3_6102": {
+    "after": [
+      "moment_report",
+      "predict_port_6102"
+    ],
+    "args": [
+      "moment_inputs37.py",
+      "6102",
+      "train28",
+      "train29",
+      "train30",
+      "train31",
+      "train32",
+      "train33",
+      "train34",
+      "train35",
+      "train36",
+      "train37"
+    ],
+    "cpu": 1,
+    "disk": 330,
+    "gpu": 3400,
+    "out": [
+      "moments/state_6102/train28.json",
+      "moments/state_6102/train29.json",
+      "moments/state_6102/train30.json",
+      "moments/state_6102/train31.json",
+      "moments/state_6102/train32.json",
+      "moments/state_6102/train33.json",
+      "moments/state_6102/train34.json",
+      "moments/state_6102/train35.json",
+      "moments/state_6102/train36.json",
+      "moments/state_6102/train37.json"
+    ],
+    "ram": 3500
+  },
+  "moment_input_3_6103": {
+    "after": [
+      "moment_report",
+      "predict_port_6103"
+    ],
+    "args": [
+      "moment_inputs37.py",
+      "6103",
+      "train28",
+      "train29",
+      "train30",
+      "train31",
+      "train32",
+      "train33",
+      "train34",
+      "train35",
+      "train36",
+      "train37"
+    ],
+    "cpu": 1,
+    "disk": 330,
+    "gpu": 3400,
+    "out": [
+      "moments/state_6103/train28.json",
+      "moments/state_6103/train29.json",
+      "moments/state_6103/train30.json",
+      "moments/state_6103/train31.json",
+      "moments/state_6103/train32.json",
+      "moments/state_6103/train33.json",
+      "moments/state_6103/train34.json",
+      "moments/state_6103/train35.json",
+      "moments/state_6103/train36.json",
+      "moments/state_6103/train37.json"
+    ],
+    "ram": 3500
+  },
+  "moment_input_4_6101": {
+    "after": [
+      "moment_report",
+      "predict_port_6101"
+    ],
+    "args": [
+      "moment_inputs37.py",
+      "6101",
+      "train38",
+      "train39",
+      "train40",
+      "train41",
+      "train42",
+      "train43",
+      "train44",
+      "train45",
+      "train46",
+      "train47"
+    ],
+    "cpu": 1,
+    "disk": 330,
+    "gpu": 3400,
+    "out": [
+      "moments/state_6101/train38.json",
+      "moments/state_6101/train39.json",
+      "moments/state_6101/train40.json",
+      "moments/state_6101/train41.json",
+      "moments/state_6101/train42.json",
+      "moments/state_6101/train43.json",
+      "moments/state_6101/train44.json",
+      "moments/state_6101/train45.json",
+      "moments/state_6101/train46.json",
+      "moments/state_6101/train47.json"
+    ],
+    "ram": 3500
+  },
+  "moment_input_4_6102": {
+    "after": [
+      "moment_report",
+      "predict_port_6102"
+    ],
+    "args": [
+      "moment_inputs37.py",
+      "6102",
+      "train38",
+      "train39",
+      "train40",
+      "train41",
+      "train42",
+      "train43",
+      "train44",
+      "train45",
+      "train46",
+      "train47"
+    ],
+    "cpu": 1,
+    "disk": 330,
+    "gpu": 3400,
+    "out": [
+      "moments/state_6102/train38.json",
+      "moments/state_6102/train39.json",
+      "moments/state_6102/train40.json",
+      "moments/state_6102/train41.json",
+      "moments/state_6102/train42.json",
+      "moments/state_6102/train43.json",
+      "moments/state_6102/train44.json",
+      "moments/state_6102/train45.json",
+      "moments/state_6102/train46.json",
+      "moments/state_6102/train47.json"
+    ],
+    "ram": 3500
+  },
+  "moment_input_4_6103": {
+    "after": [
+      "moment_report",
+      "predict_port_6103"
+    ],
+    "args": [
+      "moment_inputs37.py",
+      "6103",
+      "train38",
+      "train39",
+      "train40",
+      "train41",
+      "train42",
+      "train43",
+      "train44",
+      "train45",
+      "train46",
+      "train47"
+    ],
+    "cpu": 1,
+    "disk": 330,
+    "gpu": 3400,
+    "out": [
+      "moments/state_6103/train38.json",
+      "moments/state_6103/train39.json",
+      "moments/state_6103/train40.json",
+      "moments/state_6103/train41.json",
+      "moments/state_6103/train42.json",
+      "moments/state_6103/train43.json",
+      "moments/state_6103/train44.json",
+      "moments/state_6103/train45.json",
+      "moments/state_6103/train46.json",
+      "moments/state_6103/train47.json"
+    ],
+    "ram": 3500
+  }
+}

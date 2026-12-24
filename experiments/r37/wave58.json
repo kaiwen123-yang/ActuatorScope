@@ -1,0 +1,177 @@
+{
+  "moment_input_0_0": {
+    "after": [
+      "moment_report"
+    ],
+    "args": [
+      "moment_inputs37.py",
+      "0",
+      "pilot",
+      "valid",
+      "train00",
+      "train01",
+      "train02",
+      "train03",
+      "train04",
+      "train05",
+      "train06",
+      "train07"
+    ],
+    "cpu": 2,
+    "disk": 330,
+    "gpu": 3400,
+    "out": [
+      "moments/labels/pilot.json",
+      "moments/labels/valid.json",
+      "moments/labels/train00.json",
+      "moments/labels/train01.json",
+      "moments/labels/train02.json",
+      "moments/labels/train03.json",
+      "moments/labels/train04.json",
+      "moments/labels/train05.json",
+      "moments/labels/train06.json",
+      "moments/labels/train07.json"
+    ],
+    "ram": 3500
+  },
+  "moment_input_1_0": {
+    "after": [
+      "moment_report"
+    ],
+    "args": [
+      "moment_inputs37.py",
+      "0",
+      "train08",
+      "train09",
+      "train10",
+      "train11",
+      "train12",
+      "train13",
+      "train14",
+      "train15",
+      "train16",
+      "train17"
+    ],
+    "cpu": 2,
+    "disk": 330,
+    "gpu": 3400,
+    "out": [
+      "moments/labels/train08.json",
+      "moments/labels/train09.json",
+      "moments/labels/train10.json",
+      "moments/labels/train11.json",
+      "moments/labels/train12.json",
+      "moments/labels/train13.json",
+      "moments/labels/train14.json",
+      "moments/labels/train15.json",
+      "moments/labels/train16.json",
+      "moments/labels/train17.json"
+    ],
+    "ram": 3500
+  },
+  "moment_input_2_0": {
+    "after": [
+      "moment_report"
+    ],
+    "args": [
+      "moment_inputs37.py",
+      "0",
+      "train18",
+      "train19",
+      "train20",
+      "train21",
+      "train22",
+      "train23",
+      "train24",
+      "train25",
+      "train26",
+      "train27"
+    ],
+    "cpu": 2,
+    "disk": 330,
+    "gpu": 3400,
+    "out": [
+      "moments/labels/train18.json",
+      "moments/labels/train19.json",
+      "moments/labels/train20.json",
+      "moments/labels/train21.json",
+      "moments/labels/train22.json",
+      "moments/labels/train23.json",
+      "moments/labels/train24.json",
+      "moments/labels/train25.json",
+      "moments/labels/train26.json",
+      "moments/labels/train27.json"
+    ],
+    "ram": 3500
+  },
+  "moment_input_3_0": {
+    "after": [
+      "moment_report"
+    ],
+    "args": [
+      "moment_inputs37.py",
+      "0",
+      "train28",
+      "train29",
+      "train30",
+      "train31",
+      "train32",
+      "train33",
+      "train34",
+      "train35",
+      "train36",
+      "train37"
+    ],
+    "cpu": 2,
+    "disk": 330,
+    "gpu": 3400,
+    "out": [
+      "moments/labels/train28.json",
+      "moments/labels/train29.json",
+      "moments/labels/train30.json",
+      "moments/labels/train31.json",
+      "moments/labels/train32.json",
+      "moments/labels/train33.json",
+      "moments/labels/train34.json",
+      "moments/labels/train35.json",
+      "moments/labels/train36.json",
+      "moments/labels/train37.json"
+    ],
+    "ram": 3500
+  },
+  "moment_input_4_0": {
+    "after": [
+      "moment_report"
+    ],
+    "args": [
+      "moment_inputs37.py",
+      "0",
+      "train38",
+      "train39",
+      "train40",
+      "train41",
+      "train42",
+      "train43",
+      "train44",
+      "train45",
+      "train46",
+      "train47"
+    ],
+    "cpu": 2,
+    "disk": 330,
+    "gpu": 3400,
+    "out": [
+      "moments/labels/train38.json",
+      "moments/labels/train39.json",
+      "moments/labels/train40.json",
+      "moments/labels/train41.json",
+      "moments/labels/train42.json",
+      "moments/labels/train43.json",
+      "moments/labels/train44.json",
+      "moments/labels/train45.json",
+      "moments/labels/train46.json",
+      "moments/labels/train47.json"
+    ],
+    "ram": 3500
+  }
+}

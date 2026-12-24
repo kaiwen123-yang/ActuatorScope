@@ -1,0 +1,83 @@
+{
+  "moment_report": {
+    "after": [
+      "moment_train00",
+      "moment_train02",
+      "moment_train25",
+      "moment_train47"
+    ],
+    "args": [
+      "interval_moments37.py",
+      "table"
+    ],
+    "cpu": 1,
+    "out": [
+      "moments/report/summary.json"
+    ],
+    "ram": 1500
+  },
+  "moment_train00": {
+    "after": [
+      "table_primary"
+    ],
+    "args": [
+      "interval_moments37.py",
+      "train00"
+    ],
+    "cpu": 3,
+    "disk": 50,
+    "gpu": 2700,
+    "out": [
+      "moments/train00.json"
+    ],
+    "ram": 3500
+  },
+  "moment_train02": {
+    "after": [
+      "table_primary"
+    ],
+    "args": [
+      "interval_moments37.py",
+      "train02"
+    ],
+    "cpu": 3,
+    "disk": 50,
+    "gpu": 2700,
+    "out": [
+      "moments/train02.json"
+    ],
+    "ram": 3500
+  },
+  "moment_train25": {
+    "after": [
+      "table_primary"
+    ],
+    "args": [
+      "interval_moments37.py",
+      "train25"
+    ],
+    "cpu": 3,
+    "disk": 50,
+    "gpu": 2700,
+    "out": [
+      "moments/train25.json"
+    ],
+    "ram": 3500
+  },
+  "moment_train47": {
+    "after": [
+      "table_primary"
+    ],
+    "args": [
+      "interval_moments37.py",
+      "train47"
+    ],
+    "cpu": 3,
+    "disk": 50,
+    "gpu": 2700,
+    "out": [
+      "moments/train47.json"
+    ],
+    "ram": 3500
+  }
+}
