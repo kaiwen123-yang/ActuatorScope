@@ -1,0 +1,884 @@
+{
+  "stat_anchor_0": {
+    "after": [
+      "anchor_0",
+      "object_feedback",
+      "object_challenge",
+      "object_restart",
+      "object_future"
+    ],
+    "args": [
+      "score37.py",
+      "anchor_0"
+    ],
+    "cpu": 1,
+    "out": [
+      "results/anchor_0/scored.json"
+    ],
+    "ram": 2000
+  },
+  "stat_cloud_0": {
+    "after": [
+      "cloud_0",
+      "object_feedback",
+      "object_challenge",
+      "object_restart",
+      "object_future"
+    ],
+    "args": [
+      "score37.py",
+      "cloud_0"
+    ],
+    "cpu": 1,
+    "out": [
+      "results/cloud_0/scored.json"
+    ],
+    "ram": 2000
+  },
+  "stat_direct37_6101": {
+    "after": [
+      "predict_direct37_6101",
+      "object_feedback",
+      "object_challenge",
+      "object_restart",
+      "object_future"
+    ],
+    "args": [
+      "score37.py",
+      "direct37_6101"
+    ],
+    "cpu": 1,
+    "out": [
+      "results/direct37_6101/scored.json"
+    ],
+    "ram": 2000
+  },
+  "stat_direct37_6102": {
+    "after": [
+      "predict_direct37_6102",
+      "object_feedback",
+      "object_challenge",
+      "object_restart",
+      "object_future"
+    ],
+    "args": [
+      "score37.py",
+      "direct37_6102"
+    ],
+    "cpu": 1,
+    "out": [
+      "results/direct37_6102/scored.json"
+    ],
+    "ram": 2000
+  },
+  "stat_direct37_6103": {
+    "after": [
+      "predict_direct37_6103",
+      "object_feedback",
+      "object_challenge",
+      "object_restart",
+      "object_future"
+    ],
+    "args": [
+      "score37.py",
+      "direct37_6103"
+    ],
+    "cpu": 1,
+    "out": [
+      "results/direct37_6103/scored.json"
+    ],
+    "ram": 2000
+  },
+  "stat_equal_5011": {
+    "after": [
+      "equal_5011",
+      "object_feedback",
+      "object_challenge",
+      "object_restart",
+      "object_future"
+    ],
+    "args": [
+      "score37.py",
+      "equal_5011"
+    ],
+    "cpu": 1,
+    "out": [
+      "results/equal_5011/scored.json"
+    ],
+    "ram": 2000
+  },
+  "stat_equal_5012": {
+    "after": [
+      "equal_5012",
+      "object_feedback",
+      "object_challenge",
+      "object_restart",
+      "object_future"
+    ],
+    "args": [
+      "score37.py",
+      "equal_5012"
+    ],
+    "cpu": 1,
+    "out": [
+      "results/equal_5012/scored.json"
+    ],
+    "ram": 2000
+  },
+  "stat_equal_5013": {
+    "after": [
+      "equal_5013",
+      "object_feedback",
+      "object_challenge",
+      "object_restart",
+      "object_future"
+    ],
+    "args": [
+      "score37.py",
+      "equal_5013"
+    ],
+    "cpu": 1,
+    "out": [
+      "results/equal_5013/scored.json"
+    ],
+    "ram": 2000
+  },
+  "stat_free_6101": {
+    "after": [
+      "predict_free_6101",
+      "object_feedback",
+      "object_challenge",
+      "object_restart",
+      "object_future"
+    ],
+    "args": [
+      "score37.py",
+      "free_6101"
+    ],
+    "cpu": 1,
+    "out": [
+      "results/free_6101/scored.json"
+    ],
+    "ram": 2000
+  },
+  "stat_free_6102": {
+    "after": [
+      "predict_free_6102",
+      "object_feedback",
+      "object_challenge",
+      "object_restart",
+      "object_future"
+    ],
+    "args": [
+      "score37.py",
+      "free_6102"
+    ],
+    "cpu": 1,
+    "out": [
+      "results/free_6102/scored.json"
+    ],
+    "ram": 2000
+  },
+  "stat_free_6103": {
+    "after": [
+      "predict_free_6103",
+      "object_feedback",
+      "object_challenge",
+      "object_restart",
+      "object_future"
+    ],
+    "args": [
+      "score37.py",
+      "free_6103"
+    ],
+    "cpu": 1,
+    "out": [
+      "results/free_6103/scored.json"
+    ],
+    "ram": 2000
+  },
+  "stat_gru37_6101": {
+    "after": [
+      "predict_gru37_6101",
+      "object_feedback",
+      "object_challenge",
+      "object_restart",
+      "object_future"
+    ],
+    "args": [
+      "score37.py",
+      "gru37_6101"
+    ],
+    "cpu": 1,
+    "out": [
+      "results/gru37_6101/scored.json"
+    ],
+    "ram": 2000
+  },
+  "stat_gru37_6102": {
+    "after": [
+      "predict_gru37_6102",
+      "object_feedback",
+      "object_challenge",
+      "object_restart",
+      "object_future"
+    ],
+    "args": [
+      "score37.py",
+      "gru37_6102"
+    ],
+    "cpu": 1,
+    "out": [
+      "results/gru37_6102/scored.json"
+    ],
+    "ram": 2000
+  },
+  "stat_gru37_6103": {
+    "after": [
+      "predict_gru37_6103",
+      "object_feedback",
+      "object_challenge",
+      "object_restart",
+      "object_future"
+    ],
+    "args": [
+      "score37.py",
+      "gru37_6103"
+    ],
+    "cpu": 1,
+    "out": [
+      "results/gru37_6103/scored.json"
+    ],
+    "ram": 2000
+  },
+  "stat_gru_5011": {
+    "after": [
+      "gru_5011",
+      "object_feedback",
+      "object_challenge",
+      "object_restart",
+      "object_future"
+    ],
+    "args": [
+      "score37.py",
+      "gru_5011"
+    ],
+    "cpu": 1,
+    "out": [
+      "results/gru_5011/scored.json"
+    ],
+    "ram": 2000
+  },
+  "stat_gru_5012": {
+    "after": [
+      "gru_5012",
+      "object_feedback",
+      "object_challenge",
+      "object_restart",
+      "object_future"
+    ],
+    "args": [
+      "score37.py",
+      "gru_5012"
+    ],
+    "cpu": 1,
+    "out": [
+      "results/gru_5012/scored.json"
+    ],
+    "ram": 2000
+  },
+  "stat_gru_5013": {
+    "after": [
+      "gru_5013",
+      "object_feedback",
+      "object_challenge",
+      "object_restart",
+      "object_future"
+    ],
+    "args": [
+      "score37.py",
+      "gru_5013"
+    ],
+    "cpu": 1,
+    "out": [
+      "results/gru_5013/scored.json"
+    ],
+    "ram": 2000
+  },
+  "stat_hard_6101": {
+    "after": [
+      "predict_hard_6101",
+      "object_feedback",
+      "object_challenge",
+      "object_restart",
+      "object_future"
+    ],
+    "args": [
+      "score37.py",
+      "hard_6101"
+    ],
+    "cpu": 1,
+    "out": [
+      "results/hard_6101/scored.json"
+    ],
+    "ram": 2000
+  },
+  "stat_hard_6102": {
+    "after": [
+      "predict_hard_6102",
+      "object_feedback",
+      "object_challenge",
+      "object_restart",
+      "object_future"
+    ],
+    "args": [
+      "score37.py",
+      "hard_6102"
+    ],
+    "cpu": 1,
+    "out": [
+      "results/hard_6102/scored.json"
+    ],
+    "ram": 2000
+  },
+  "stat_hard_6103": {
+    "after": [
+      "predict_hard_6103",
+      "object_feedback",
+      "object_challenge",
+      "object_restart",
+      "object_future"
+    ],
+    "args": [
+      "score37.py",
+      "hard_6103"
+    ],
+    "cpu": 1,
+    "out": [
+      "results/hard_6103/scored.json"
+    ],
+    "ram": 2000
+  },
+  "stat_joint_5011": {
+    "after": [
+      "joint_5011",
+      "object_feedback",
+      "object_challenge",
+      "object_restart",
+      "object_future"
+    ],
+    "args": [
+      "score37.py",
+      "joint_5011"
+    ],
+    "cpu": 1,
+    "out": [
+      "results/joint_5011/scored.json"
+    ],
+    "ram": 2000
+  },
+  "stat_joint_5012": {
+    "after": [
+      "joint_5012",
+      "object_feedback",
+      "object_challenge",
+      "object_restart",
+      "object_future"
+    ],
+    "args": [
+      "score37.py",
+      "joint_5012"
+    ],
+    "cpu": 1,
+    "out": [
+      "results/joint_5012/scored.json"
+    ],
+    "ram": 2000
+  },
+  "stat_joint_5013": {
+    "after": [
+      "joint_5013",
+      "object_feedback",
+      "object_challenge",
+      "object_restart",
+      "object_future"
+    ],
+    "args": [
+      "score37.py",
+      "joint_5013"
+    ],
+    "cpu": 1,
+    "out": [
+      "results/joint_5013/scored.json"
+    ],
+    "ram": 2000
+  },
+  "stat_map_0": {
+    "after": [
+      "map_0",
+      "object_feedback",
+      "object_challenge",
+      "object_restart",
+      "object_future"
+    ],
+    "args": [
+      "score37.py",
+      "map_0"
+    ],
+    "cpu": 1,
+    "out": [
+      "results/map_0/scored.json"
+    ],
+    "ram": 2000
+  },
+  "stat_nochart_6101": {
+    "after": [
+      "predict_nochart_6101",
+      "object_feedback",
+      "object_challenge",
+      "object_restart",
+      "object_future"
+    ],
+    "args": [
+      "score37.py",
+      "nochart_6101"
+    ],
+    "cpu": 1,
+    "out": [
+      "results/nochart_6101/scored.json"
+    ],
+    "ram": 2000
+  },
+  "stat_nochart_6102": {
+    "after": [
+      "predict_nochart_6102",
+      "object_feedback",
+      "object_challenge",
+      "object_restart",
+      "object_future"
+    ],
+    "args": [
+      "score37.py",
+      "nochart_6102"
+    ],
+    "cpu": 1,
+    "out": [
+      "results/nochart_6102/scored.json"
+    ],
+    "ram": 2000
+  },
+  "stat_nochart_6103": {
+    "after": [
+      "predict_nochart_6103",
+      "object_feedback",
+      "object_challenge",
+      "object_restart",
+      "object_future"
+    ],
+    "args": [
+      "score37.py",
+      "nochart_6103"
+    ],
+    "cpu": 1,
+    "out": [
+      "results/nochart_6103/scored.json"
+    ],
+    "ram": 2000
+  },
+  "stat_nocost_6101": {
+    "after": [
+      "predict_nocost_6101",
+      "object_feedback",
+      "object_challenge",
+      "object_restart",
+      "object_future"
+    ],
+    "args": [
+      "score37.py",
+      "nocost_6101"
+    ],
+    "cpu": 1,
+    "out": [
+      "results/nocost_6101/scored.json"
+    ],
+    "ram": 2000
+  },
+  "stat_nocost_6102": {
+    "after": [
+      "predict_nocost_6102",
+      "object_feedback",
+      "object_challenge",
+      "object_restart",
+      "object_future"
+    ],
+    "args": [
+      "score37.py",
+      "nocost_6102"
+    ],
+    "cpu": 1,
+    "out": [
+      "results/nocost_6102/scored.json"
+    ],
+    "ram": 2000
+  },
+  "stat_nocost_6103": {
+    "after": [
+      "predict_nocost_6103",
+      "object_feedback",
+      "object_challenge",
+      "object_restart",
+      "object_future"
+    ],
+    "args": [
+      "score37.py",
+      "nocost_6103"
+    ],
+    "cpu": 1,
+    "out": [
+      "results/nocost_6103/scored.json"
+    ],
+    "ram": 2000
+  },
+  "stat_noevidence_6101": {
+    "after": [
+      "predict_noevidence_6101",
+      "object_feedback",
+      "object_challenge",
+      "object_restart",
+      "object_future"
+    ],
+    "args": [
+      "score37.py",
+      "noevidence_6101"
+    ],
+    "cpu": 1,
+    "out": [
+      "results/noevidence_6101/scored.json"
+    ],
+    "ram": 2000
+  },
+  "stat_noevidence_6102": {
+    "after": [
+      "predict_noevidence_6102",
+      "object_feedback",
+      "object_challenge",
+      "object_restart",
+      "object_future"
+    ],
+    "args": [
+      "score37.py",
+      "noevidence_6102"
+    ],
+    "cpu": 1,
+    "out": [
+      "results/noevidence_6102/scored.json"
+    ],
+    "ram": 2000
+  },
+  "stat_noevidence_6103": {
+    "after": [
+      "predict_noevidence_6103",
+      "object_feedback",
+      "object_challenge",
+      "object_restart",
+      "object_future"
+    ],
+    "args": [
+      "score37.py",
+      "noevidence_6103"
+    ],
+    "cpu": 1,
+    "out": [
+      "results/noevidence_6103/scored.json"
+    ],
+    "ram": 2000
+  },
+  "stat_nomemory_6101": {
+    "after": [
+      "predict_nomemory_6101",
+      "object_feedback",
+      "object_challenge",
+      "object_restart",
+      "object_future"
+    ],
+    "args": [
+      "score37.py",
+      "nomemory_6101"
+    ],
+    "cpu": 1,
+    "out": [
+      "results/nomemory_6101/scored.json"
+    ],
+    "ram": 2000
+  },
+  "stat_nomemory_6102": {
+    "after": [
+      "predict_nomemory_6102",
+      "object_feedback",
+      "object_challenge",
+      "object_restart",
+      "object_future"
+    ],
+    "args": [
+      "score37.py",
+      "nomemory_6102"
+    ],
+    "cpu": 1,
+    "out": [
+      "results/nomemory_6102/scored.json"
+    ],
+    "ram": 2000
+  },
+  "stat_nomemory_6103": {
+    "after": [
+      "predict_nomemory_6103",
+      "object_feedback",
+      "object_challenge",
+      "object_restart",
+      "object_future"
+    ],
+    "args": [
+      "score37.py",
+      "nomemory_6103"
+    ],
+    "cpu": 1,
+    "out": [
+      "results/nomemory_6103/scored.json"
+    ],
+    "ram": 2000
+  },
+  "stat_nosensor_6101": {
+    "after": [
+      "predict_nosensor_6101",
+      "object_feedback",
+      "object_challenge",
+      "object_restart",
+      "object_future"
+    ],
+    "args": [
+      "score37.py",
+      "nosensor_6101"
+    ],
+    "cpu": 1,
+    "out": [
+      "results/nosensor_6101/scored.json"
+    ],
+    "ram": 2000
+  },
+  "stat_nosensor_6102": {
+    "after": [
+      "predict_nosensor_6102",
+      "object_feedback",
+      "object_challenge",
+      "object_restart",
+      "object_future"
+    ],
+    "args": [
+      "score37.py",
+      "nosensor_6102"
+    ],
+    "cpu": 1,
+    "out": [
+      "results/nosensor_6102/scored.json"
+    ],
+    "ram": 2000
+  },
+  "stat_nosensor_6103": {
+    "after": [
+      "predict_nosensor_6103",
+      "object_feedback",
+      "object_challenge",
+      "object_restart",
+      "object_future"
+    ],
+    "args": [
+      "score37.py",
+      "nosensor_6103"
+    ],
+    "cpu": 1,
+    "out": [
+      "results/nosensor_6103/scored.json"
+    ],
+    "ram": 2000
+  },
+  "stat_pooled_0": {
+    "after": [
+      "pooled_0",
+      "object_feedback",
+      "object_challenge",
+      "object_restart",
+      "object_future"
+    ],
+    "args": [
+      "score37.py",
+      "pooled_0"
+    ],
+    "cpu": 1,
+    "out": [
+      "results/pooled_0/scored.json"
+    ],
+    "ram": 2000
+  },
+  "stat_port_6101": {
+    "after": [
+      "predict_port_6101",
+      "object_feedback",
+      "object_challenge",
+      "object_restart",
+      "object_future"
+    ],
+    "args": [
+      "score37.py",
+      "port_6101"
+    ],
+    "cpu": 1,
+    "out": [
+      "results/port_6101/scored.json"
+    ],
+    "ram": 2000
+  },
+  "stat_port_6102": {
+    "after": [
+      "predict_port_6102",
+      "object_feedback",
+      "object_challenge",
+      "object_restart",
+      "object_future"
+    ],
+    "args": [
+      "score37.py",
+      "port_6102"
+    ],
+    "cpu": 1,
+    "out": [
+      "results/port_6102/scored.json"
+    ],
+    "ram": 2000
+  },
+  "stat_port_6103": {
+    "after": [
+      "predict_port_6103",
+      "object_feedback",
+      "object_challenge",
+      "object_restart",
+      "object_future"
+    ],
+    "args": [
+      "score37.py",
+      "port_6103"
+    ],
+    "cpu": 1,
+    "out": [
+      "results/port_6103/scored.json"
+    ],
+    "ram": 2000
+  },
+  "stat_single_6101": {
+    "after": [
+      "predict_single_6101",
+      "object_feedback",
+      "object_challenge",
+      "object_restart",
+      "object_future"
+    ],
+    "args": [
+      "score37.py",
+      "single_6101"
+    ],
+    "cpu": 1,
+    "out": [
+      "results/single_6101/scored.json"
+    ],
+    "ram": 2000
+  },
+  "stat_single_6102": {
+    "after": [
+      "predict_single_6102",
+      "object_feedback",
+      "object_challenge",
+      "object_restart",
+      "object_future"
+    ],
+    "args": [
+      "score37.py",
+      "single_6102"
+    ],
+    "cpu": 1,
+    "out": [
+      "results/single_6102/scored.json"
+    ],
+    "ram": 2000
+  },
+  "stat_single_6103": {
+    "after": [
+      "predict_single_6103",
+      "object_feedback",
+      "object_challenge",
+      "object_restart",
+      "object_future"
+    ],
+    "args": [
+      "score37.py",
+      "single_6103"
+    ],
+    "cpu": 1,
+    "out": [
+      "results/single_6103/scored.json"
+    ],
+    "ram": 2000
+  },
+  "stat_unpaired_6101": {
+    "after": [
+      "predict_unpaired_6101",
+      "object_feedback",
+      "object_challenge",
+      "object_restart",
+      "object_future"
+    ],
+    "args": [
+      "score37.py",
+      "unpaired_6101"
+    ],
+    "cpu": 1,
+    "out": [
+      "results/unpaired_6101/scored.json"
+    ],
+    "ram": 2000
+  },
+  "stat_unpaired_6102": {
+    "after": [
+      "predict_unpaired_6102",
+      "object_feedback",
+      "object_challenge",
+      "object_restart",
+      "object_future"
+    ],
+    "args": [
+      "score37.py",
+      "unpaired_6102"
+    ],
+    "cpu": 1,
+    "out": [
+      "results/unpaired_6102/scored.json"
+    ],
+    "ram": 2000
+  },
+  "stat_unpaired_6103": {
+    "after": [
+      "predict_unpaired_6103",
+      "object_feedback",
+      "object_challenge",
+      "object_restart",
+      "object_future"
+    ],
+    "args": [
+      "score37.py",
+      "unpaired_6103"
+    ],
+    "cpu": 1,
+    "out": [
+      "results/unpaired_6103/scored.json"
+    ],
+    "ram": 2000
+  }
+}

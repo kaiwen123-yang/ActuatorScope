@@ -83,6 +83,19 @@ def run(wave):
         pending[name] = j
     stamp,cycles = time.monotonic(),usage()
     measured = 0.
+    slots = int(os.getenv('R37_SLOTS','6'))
+    assert slots in range(1,7)
+    dependencies = {k:w.stem for w in PLAN.glob('wave*.json') for k in get(w)}
+    def still_running(node):
+        wave = dependencies.get(node)
+        if not wave:
+            return False
+        with (STATE/(wave+'.lock')).open('a') as fp:
+            try:
+                fcntl.flock(fp,fcntl.LOCK_EX|fcntl.LOCK_NB)
+            except BlockingIOError:
+                return True
+        return False
     while active or pending:
         for name,(p,rec,log) in list(active.items()):
             rc = p.poll()
@@ -96,10 +109,13 @@ def run(wave):
             print(time.strftime('%F %T'),name,rec['status'],rc,flush=True)
             del active[name]
         launched = False
-        if pending and len(active)<6:
+        if pending and len(active)<slots:
             for name,j in list(pending.items()):
                 dep = j.get('after',[])
                 if any(v in pending or v in active for v in dep):
+                    continue
+                if any(v not in jobs and (not receipt(v).is_file() or
+                           get(receipt(v))['status']=='running') and still_running(v) for v in dep):
                     continue
                 if any(not receipt(v).exists() or get(receipt(v))['status']!='ok' for v in dep):
                     write(receipt(name),dict(job=j,status='blocked',after=dep))
@@ -140,7 +156,7 @@ def run(wave):
                 launched = True
                 if memory:
                     break
-                if len(active)>=6:
+                if len(active)>=slots:
                     break
         if active or pending:
             time.sleep(4 if launched else 3)

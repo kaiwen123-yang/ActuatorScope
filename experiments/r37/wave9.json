@@ -1,0 +1,125 @@
+{
+  "table_full": {
+    "after": [
+      "stat_anchor_0",
+      "stat_map_0",
+      "stat_pooled_0",
+      "stat_cloud_0",
+      "stat_joint_5011",
+      "stat_joint_5012",
+      "stat_joint_5013",
+      "stat_equal_5011",
+      "stat_equal_5012",
+      "stat_equal_5013",
+      "stat_gru_5011",
+      "stat_gru_5012",
+      "stat_gru_5013",
+      "stat_port_6101",
+      "stat_port_6102",
+      "stat_port_6103",
+      "stat_gru37_6101",
+      "stat_gru37_6102",
+      "stat_gru37_6103",
+      "stat_direct37_6101",
+      "stat_direct37_6102",
+      "stat_direct37_6103",
+      "stat_nomemory_6101",
+      "stat_nomemory_6102",
+      "stat_nomemory_6103",
+      "stat_free_6101",
+      "stat_free_6102",
+      "stat_free_6103",
+      "stat_nochart_6101",
+      "stat_nochart_6102",
+      "stat_nochart_6103",
+      "stat_single_6101",
+      "stat_single_6102",
+      "stat_single_6103",
+      "stat_unpaired_6101",
+      "stat_unpaired_6102",
+      "stat_unpaired_6103",
+      "stat_nocost_6101",
+      "stat_nocost_6102",
+      "stat_nocost_6103",
+      "stat_noevidence_6101",
+      "stat_noevidence_6102",
+      "stat_noevidence_6103",
+      "stat_hard_6101",
+      "stat_hard_6102",
+      "stat_hard_6103",
+      "stat_nosensor_6101",
+      "stat_nosensor_6102",
+      "stat_nosensor_6103"
+    ],
+    "args": [
+      "table37.py",
+      "full"
+    ],
+    "cpu": 1,
+    "out": [
+      "results/report_full/summary.json"
+    ],
+    "ram": 2000
+  },
+  "table_old": {
+    "after": [
+      "stat_anchor_0",
+      "stat_map_0",
+      "stat_pooled_0",
+      "stat_cloud_0",
+      "stat_joint_5011",
+      "stat_joint_5012",
+      "stat_joint_5013",
+      "stat_equal_5011",
+      "stat_equal_5012",
+      "stat_equal_5013",
+      "stat_gru_5011",
+      "stat_gru_5012",
+      "stat_gru_5013"
+    ],
+    "args": [
+      "table37.py",
+      "old"
+    ],
+    "cpu": 1,
+    "out": [
+      "results/report_old/summary.json"
+    ],
+    "ram": 2000
+  },
+  "table_primary": {
+    "after": [
+      "stat_anchor_0",
+      "stat_map_0",
+      "stat_pooled_0",
+      "stat_cloud_0",
+      "stat_joint_5011",
+      "stat_joint_5012",
+      "stat_joint_5013",
+      "stat_equal_5011",
+      "stat_equal_5012",
+      "stat_equal_5013",
+      "stat_gru_5011",
+      "stat_gru_5012",
+      "stat_gru_5013",
+      "stat_port_6101",
+      "stat_port_6102",
+      "stat_port_6103",
+      "stat_gru37_6101",
+      "stat_gru37_6102",
+      "stat_gru37_6103",
+      "stat_direct37_6101",
+      "stat_direct37_6102",
+      "stat_direct37_6103"
+    ],
+    "args": [
+      "table37.py",
+      "primary"
+    ],
+    "cpu": 1,
+    "out": [
+      "results/report_primary/summary.json"
+    ],
+    "ram": 2000
+  }
+}

@@ -1,0 +1,614 @@
+{
+  "predict_port_6101": {
+    "args": [
+      "freeze37.py",
+      "port",
+      "6101"
+    ],
+    "cpu": 1,
+    "ram": 4500,
+    "gpu": 5500,
+    "disk": 800,
+    "after": [
+      "b0_0_0_port"
+    ],
+    "out": [
+      "meta/locked_port_6101.json"
+    ]
+  },
+  "predict_gru37_6101": {
+    "args": [
+      "freeze37.py",
+      "gru37",
+      "6101"
+    ],
+    "cpu": 1,
+    "ram": 4500,
+    "gpu": 5500,
+    "disk": 800,
+    "after": [
+      "b0_0_1_gru37"
+    ],
+    "out": [
+      "meta/locked_gru37_6101.json"
+    ]
+  },
+  "predict_direct37_6101": {
+    "args": [
+      "freeze37.py",
+      "direct37",
+      "6101"
+    ],
+    "cpu": 1,
+    "ram": 4500,
+    "gpu": 5500,
+    "disk": 800,
+    "after": [
+      "b0_0_2_direct37"
+    ],
+    "out": [
+      "meta/locked_direct37_6101.json"
+    ]
+  },
+  "predict_port_6102": {
+    "args": [
+      "freeze37.py",
+      "port",
+      "6102"
+    ],
+    "cpu": 1,
+    "ram": 4500,
+    "gpu": 5500,
+    "disk": 800,
+    "after": [
+      "b0_1_0_port"
+    ],
+    "out": [
+      "meta/locked_port_6102.json"
+    ]
+  },
+  "predict_gru37_6102": {
+    "args": [
+      "freeze37.py",
+      "gru37",
+      "6102"
+    ],
+    "cpu": 1,
+    "ram": 4500,
+    "gpu": 5500,
+    "disk": 800,
+    "after": [
+      "b0_1_1_gru37"
+    ],
+    "out": [
+      "meta/locked_gru37_6102.json"
+    ]
+  },
+  "predict_direct37_6102": {
+    "args": [
+      "freeze37.py",
+      "direct37",
+      "6102"
+    ],
+    "cpu": 1,
+    "ram": 4500,
+    "gpu": 5500,
+    "disk": 800,
+    "after": [
+      "b0_1_2_direct37"
+    ],
+    "out": [
+      "meta/locked_direct37_6102.json"
+    ]
+  },
+  "predict_port_6103": {
+    "args": [
+      "freeze37.py",
+      "port",
+      "6103"
+    ],
+    "cpu": 1,
+    "ram": 4500,
+    "gpu": 5500,
+    "disk": 800,
+    "after": [
+      "b0_2_0_port"
+    ],
+    "out": [
+      "meta/locked_port_6103.json"
+    ]
+  },
+  "predict_gru37_6103": {
+    "args": [
+      "freeze37.py",
+      "gru37",
+      "6103"
+    ],
+    "cpu": 1,
+    "ram": 4500,
+    "gpu": 5500,
+    "disk": 800,
+    "after": [
+      "b0_2_1_gru37"
+    ],
+    "out": [
+      "meta/locked_gru37_6103.json"
+    ]
+  },
+  "predict_direct37_6103": {
+    "args": [
+      "freeze37.py",
+      "direct37",
+      "6103"
+    ],
+    "cpu": 1,
+    "ram": 4500,
+    "gpu": 5500,
+    "disk": 800,
+    "after": [
+      "b0_2_2_direct37"
+    ],
+    "out": [
+      "meta/locked_direct37_6103.json"
+    ]
+  },
+  "predict_nomemory_6101": {
+    "args": [
+      "freeze37.py",
+      "nomemory",
+      "6101"
+    ],
+    "cpu": 1,
+    "ram": 4500,
+    "gpu": 5500,
+    "disk": 800,
+    "after": [
+      "b1_0_0_nomemory"
+    ],
+    "out": [
+      "meta/locked_nomemory_6101.json"
+    ]
+  },
+  "predict_free_6101": {
+    "args": [
+      "freeze37.py",
+      "free",
+      "6101"
+    ],
+    "cpu": 1,
+    "ram": 4500,
+    "gpu": 5500,
+    "disk": 800,
+    "after": [
+      "b1_0_1_free"
+    ],
+    "out": [
+      "meta/locked_free_6101.json"
+    ]
+  },
+  "predict_nochart_6101": {
+    "args": [
+      "freeze37.py",
+      "nochart",
+      "6101"
+    ],
+    "cpu": 1,
+    "ram": 4500,
+    "gpu": 5500,
+    "disk": 800,
+    "after": [
+      "b1_0_2_nochart"
+    ],
+    "out": [
+      "meta/locked_nochart_6101.json"
+    ]
+  },
+  "predict_nomemory_6102": {
+    "args": [
+      "freeze37.py",
+      "nomemory",
+      "6102"
+    ],
+    "cpu": 1,
+    "ram": 4500,
+    "gpu": 5500,
+    "disk": 800,
+    "after": [
+      "b1_1_0_nomemory"
+    ],
+    "out": [
+      "meta/locked_nomemory_6102.json"
+    ]
+  },
+  "predict_free_6102": {
+    "args": [
+      "freeze37.py",
+      "free",
+      "6102"
+    ],
+    "cpu": 1,
+    "ram": 4500,
+    "gpu": 5500,
+    "disk": 800,
+    "after": [
+      "b1_1_1_free"
+    ],
+    "out": [
+      "meta/locked_free_6102.json"
+    ]
+  },
+  "predict_nochart_6102": {
+    "args": [
+      "freeze37.py",
+      "nochart",
+      "6102"
+    ],
+    "cpu": 1,
+    "ram": 4500,
+    "gpu": 5500,
+    "disk": 800,
+    "after": [
+      "b1_1_2_nochart"
+    ],
+    "out": [
+      "meta/locked_nochart_6102.json"
+    ]
+  },
+  "predict_nomemory_6103": {
+    "args": [
+      "freeze37.py",
+      "nomemory",
+      "6103"
+    ],
+    "cpu": 1,
+    "ram": 4500,
+    "gpu": 5500,
+    "disk": 800,
+    "after": [
+      "b1_2_0_nomemory"
+    ],
+    "out": [
+      "meta/locked_nomemory_6103.json"
+    ]
+  },
+  "predict_free_6103": {
+    "args": [
+      "freeze37.py",
+      "free",
+      "6103"
+    ],
+    "cpu": 1,
+    "ram": 4500,
+    "gpu": 5500,
+    "disk": 800,
+    "after": [
+      "b1_2_1_free"
+    ],
+    "out": [
+      "meta/locked_free_6103.json"
+    ]
+  },
+  "predict_nochart_6103": {
+    "args": [
+      "freeze37.py",
+      "nochart",
+      "6103"
+    ],
+    "cpu": 1,
+    "ram": 4500,
+    "gpu": 5500,
+    "disk": 800,
+    "after": [
+      "b1_2_2_nochart"
+    ],
+    "out": [
+      "meta/locked_nochart_6103.json"
+    ]
+  },
+  "predict_single_6101": {
+    "args": [
+      "freeze37.py",
+      "single",
+      "6101"
+    ],
+    "cpu": 1,
+    "ram": 4500,
+    "gpu": 5500,
+    "disk": 800,
+    "after": [
+      "b2_0_0_single"
+    ],
+    "out": [
+      "meta/locked_single_6101.json"
+    ]
+  },
+  "predict_unpaired_6101": {
+    "args": [
+      "freeze37.py",
+      "unpaired",
+      "6101"
+    ],
+    "cpu": 1,
+    "ram": 4500,
+    "gpu": 5500,
+    "disk": 800,
+    "after": [
+      "b2_0_1_unpaired"
+    ],
+    "out": [
+      "meta/locked_unpaired_6101.json"
+    ]
+  },
+  "predict_nocost_6101": {
+    "args": [
+      "freeze37.py",
+      "nocost",
+      "6101"
+    ],
+    "cpu": 1,
+    "ram": 4500,
+    "gpu": 5500,
+    "disk": 800,
+    "after": [
+      "b2_0_2_nocost"
+    ],
+    "out": [
+      "meta/locked_nocost_6101.json"
+    ]
+  },
+  "predict_single_6102": {
+    "args": [
+      "freeze37.py",
+      "single",
+      "6102"
+    ],
+    "cpu": 1,
+    "ram": 4500,
+    "gpu": 5500,
+    "disk": 800,
+    "after": [
+      "b2_1_0_single"
+    ],
+    "out": [
+      "meta/locked_single_6102.json"
+    ]
+  },
+  "predict_unpaired_6102": {
+    "args": [
+      "freeze37.py",
+      "unpaired",
+      "6102"
+    ],
+    "cpu": 1,
+    "ram": 4500,
+    "gpu": 5500,
+    "disk": 800,
+    "after": [
+      "b2_1_1_unpaired"
+    ],
+    "out": [
+      "meta/locked_unpaired_6102.json"
+    ]
+  },
+  "predict_nocost_6102": {
+    "args": [
+      "freeze37.py",
+      "nocost",
+      "6102"
+    ],
+    "cpu": 1,
+    "ram": 4500,
+    "gpu": 5500,
+    "disk": 800,
+    "after": [
+      "b2_1_2_nocost"
+    ],
+    "out": [
+      "meta/locked_nocost_6102.json"
+    ]
+  },
+  "predict_single_6103": {
+    "args": [
+      "freeze37.py",
+      "single",
+      "6103"
+    ],
+    "cpu": 1,
+    "ram": 4500,
+    "gpu": 5500,
+    "disk": 800,
+    "after": [
+      "b2_2_0_single"
+    ],
+    "out": [
+      "meta/locked_single_6103.json"
+    ]
+  },
+  "predict_unpaired_6103": {
+    "args": [
+      "freeze37.py",
+      "unpaired",
+      "6103"
+    ],
+    "cpu": 1,
+    "ram": 4500,
+    "gpu": 5500,
+    "disk": 800,
+    "after": [
+      "b2_2_1_unpaired"
+    ],
+    "out": [
+      "meta/locked_unpaired_6103.json"
+    ]
+  },
+  "predict_nocost_6103": {
+    "args": [
+      "freeze37.py",
+      "nocost",
+      "6103"
+    ],
+    "cpu": 1,
+    "ram": 4500,
+    "gpu": 5500,
+    "disk": 800,
+    "after": [
+      "b2_2_2_nocost"
+    ],
+    "out": [
+      "meta/locked_nocost_6103.json"
+    ]
+  },
+  "predict_noevidence_6101": {
+    "args": [
+      "freeze37.py",
+      "noevidence",
+      "6101"
+    ],
+    "cpu": 1,
+    "ram": 4500,
+    "gpu": 5500,
+    "disk": 800,
+    "after": [
+      "b3_0_0_noevidence"
+    ],
+    "out": [
+      "meta/locked_noevidence_6101.json"
+    ]
+  },
+  "predict_hard_6101": {
+    "args": [
+      "freeze37.py",
+      "hard",
+      "6101"
+    ],
+    "cpu": 1,
+    "ram": 4500,
+    "gpu": 5500,
+    "disk": 800,
+    "after": [
+      "b3_0_1_hard"
+    ],
+    "out": [
+      "meta/locked_hard_6101.json"
+    ]
+  },
+  "predict_nosensor_6101": {
+    "args": [
+      "freeze37.py",
+      "nosensor",
+      "6101"
+    ],
+    "cpu": 1,
+    "ram": 4500,
+    "gpu": 5500,
+    "disk": 800,
+    "after": [
+      "b3_0_2_nosensor"
+    ],
+    "out": [
+      "meta/locked_nosensor_6101.json"
+    ]
+  },
+  "predict_noevidence_6102": {
+    "args": [
+      "freeze37.py",
+      "noevidence",
+      "6102"
+    ],
+    "cpu": 1,
+    "ram": 4500,
+    "gpu": 5500,
+    "disk": 800,
+    "after": [
+      "b3_1_0_noevidence"
+    ],
+    "out": [
+      "meta/locked_noevidence_6102.json"
+    ]
+  },
+  "predict_hard_6102": {
+    "args": [
+      "freeze37.py",
+      "hard",
+      "6102"
+    ],
+    "cpu": 1,
+    "ram": 4500,
+    "gpu": 5500,
+    "disk": 800,
+    "after": [
+      "b3_1_1_hard"
+    ],
+    "out": [
+      "meta/locked_hard_6102.json"
+    ]
+  },
+  "predict_nosensor_6102": {
+    "args": [
+      "freeze37.py",
+      "nosensor",
+      "6102"
+    ],
+    "cpu": 1,
+    "ram": 4500,
+    "gpu": 5500,
+    "disk": 800,
+    "after": [
+      "b3_1_2_nosensor"
+    ],
+    "out": [
+      "meta/locked_nosensor_6102.json"
+    ]
+  },
+  "predict_noevidence_6103": {
+    "args": [
+      "freeze37.py",
+      "noevidence",
+      "6103"
+    ],
+    "cpu": 1,
+    "ram": 4500,
+    "gpu": 5500,
+    "disk": 800,
+    "after": [
+      "b3_2_0_noevidence"
+    ],
+    "out": [
+      "meta/locked_noevidence_6103.json"
+    ]
+  },
+  "predict_hard_6103": {
+    "args": [
+      "freeze37.py",
+      "hard",
+      "6103"
+    ],
+    "cpu": 1,
+    "ram": 4500,
+    "gpu": 5500,
+    "disk": 800,
+    "after": [
+      "b3_2_1_hard"
+    ],
+    "out": [
+      "meta/locked_hard_6103.json"
+    ]
+  },
+  "predict_nosensor_6103": {
+    "args": [
+      "freeze37.py",
+      "nosensor",
+      "6103"
+    ],
+    "cpu": 1,
+    "ram": 4500,
+    "gpu": 5500,
+    "disk": 800,
+    "after": [
+      "b3_2_2_nosensor"
+    ],
+    "out": [
+      "meta/locked_nosensor_6103.json"
+    ]
+  }
+}
