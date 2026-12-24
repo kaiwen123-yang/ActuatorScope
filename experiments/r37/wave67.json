@@ -1,0 +1,802 @@
+{
+  "score_newlock_0_00_cloud_0": {
+    "after": [
+      "newlock_0_00_cloud_0",
+      "reference_joint_change",
+      "reference_unannounced",
+      "reference_wave",
+      "reference_weighted"
+    ],
+    "args": [
+      "fresh_score37.py",
+      "cloud",
+      "0"
+    ],
+    "cpu": 1,
+    "disk": 50,
+    "out": [
+      "moments/fresh/score/cloud_0.json"
+    ],
+    "ram": 2200
+  },
+  "score_newlock_0_01_equal_5011": {
+    "after": [
+      "newlock_0_01_equal_5011",
+      "reference_joint_change",
+      "reference_unannounced",
+      "reference_wave",
+      "reference_weighted"
+    ],
+    "args": [
+      "fresh_score37.py",
+      "equal",
+      "5011"
+    ],
+    "cpu": 1,
+    "disk": 50,
+    "out": [
+      "moments/fresh/score/equal_5011.json"
+    ],
+    "ram": 2200
+  },
+  "score_newlock_0_02_gru37_6101": {
+    "after": [
+      "newlock_0_02_gru37_6101",
+      "reference_joint_change",
+      "reference_unannounced",
+      "reference_wave",
+      "reference_weighted"
+    ],
+    "args": [
+      "fresh_score37.py",
+      "gru37",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 50,
+    "out": [
+      "moments/fresh/score/gru37_6101.json"
+    ],
+    "ram": 2200
+  },
+  "score_newlock_0_03_direct37_6101": {
+    "after": [
+      "newlock_0_03_direct37_6101",
+      "reference_joint_change",
+      "reference_unannounced",
+      "reference_wave",
+      "reference_weighted"
+    ],
+    "args": [
+      "fresh_score37.py",
+      "direct37",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 50,
+    "out": [
+      "moments/fresh/score/direct37_6101.json"
+    ],
+    "ram": 2200
+  },
+  "score_newlock_0_04_port_6101": {
+    "after": [
+      "newlock_0_04_port_6101",
+      "reference_joint_change",
+      "reference_unannounced",
+      "reference_wave",
+      "reference_weighted"
+    ],
+    "args": [
+      "fresh_score37.py",
+      "port",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 50,
+    "out": [
+      "moments/fresh/score/port_6101.json"
+    ],
+    "ram": 2200
+  },
+  "score_newlock_0_05_portclosed_6101": {
+    "after": [
+      "newlock_0_05_portclosed_6101",
+      "reference_joint_change",
+      "reference_unannounced",
+      "reference_wave",
+      "reference_weighted"
+    ],
+    "args": [
+      "fresh_score37.py",
+      "portclosed",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 50,
+    "out": [
+      "moments/fresh/score/portclosed_6101.json"
+    ],
+    "ram": 2200
+  },
+  "score_newlock_0_06_gruclosed_6101": {
+    "after": [
+      "newlock_0_06_gruclosed_6101",
+      "reference_joint_change",
+      "reference_unannounced",
+      "reference_wave",
+      "reference_weighted"
+    ],
+    "args": [
+      "fresh_score37.py",
+      "gruclosed",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 50,
+    "out": [
+      "moments/fresh/score/gruclosed_6101.json"
+    ],
+    "ram": 2200
+  },
+  "score_newlock_0_07_full_6101": {
+    "after": [
+      "newlock_0_07_full_6101",
+      "reference_joint_change",
+      "reference_unannounced",
+      "reference_wave",
+      "reference_weighted"
+    ],
+    "args": [
+      "fresh_score37.py",
+      "full",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 50,
+    "out": [
+      "moments/fresh/score/full_6101.json"
+    ],
+    "ram": 2200
+  },
+  "score_newlock_0_08_moment_6101": {
+    "after": [
+      "newlock_0_08_moment_6101",
+      "reference_joint_change",
+      "reference_unannounced",
+      "reference_wave",
+      "reference_weighted"
+    ],
+    "args": [
+      "fresh_score37.py",
+      "moment",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 50,
+    "out": [
+      "moments/fresh/score/moment_6101.json"
+    ],
+    "ram": 2200
+  },
+  "score_newlock_0_09_constant_6101": {
+    "after": [
+      "newlock_0_09_constant_6101",
+      "reference_joint_change",
+      "reference_unannounced",
+      "reference_wave",
+      "reference_weighted"
+    ],
+    "args": [
+      "fresh_score37.py",
+      "constant",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 50,
+    "out": [
+      "moments/fresh/score/constant_6101.json"
+    ],
+    "ram": 2200
+  },
+  "score_newlock_0_10_direct_6101": {
+    "after": [
+      "newlock_0_10_direct_6101",
+      "reference_joint_change",
+      "reference_unannounced",
+      "reference_wave",
+      "reference_weighted"
+    ],
+    "args": [
+      "fresh_score37.py",
+      "direct",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 50,
+    "out": [
+      "moments/fresh/score/direct_6101.json"
+    ],
+    "ram": 2200
+  },
+  "score_newlock_0_11_nolabel_6101": {
+    "after": [
+      "newlock_0_11_nolabel_6101",
+      "reference_joint_change",
+      "reference_unannounced",
+      "reference_wave",
+      "reference_weighted"
+    ],
+    "args": [
+      "fresh_score37.py",
+      "nolabel",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 50,
+    "out": [
+      "moments/fresh/score/nolabel_6101.json"
+    ],
+    "ram": 2200
+  },
+  "score_newlock_0_12_uncoupled_6101": {
+    "after": [
+      "newlock_0_12_uncoupled_6101",
+      "reference_joint_change",
+      "reference_unannounced",
+      "reference_wave",
+      "reference_weighted"
+    ],
+    "args": [
+      "fresh_score37.py",
+      "uncoupled",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 50,
+    "out": [
+      "moments/fresh/score/uncoupled_6101.json"
+    ],
+    "ram": 2200
+  },
+  "score_newlock_0_13_composed_6101": {
+    "after": [
+      "newlock_0_13_composed_6101",
+      "reference_joint_change",
+      "reference_unannounced",
+      "reference_wave",
+      "reference_weighted"
+    ],
+    "args": [
+      "fresh_score37.py",
+      "composed",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 50,
+    "out": [
+      "moments/fresh/score/composed_6101.json"
+    ],
+    "ram": 2200
+  },
+  "score_newlock_1_01_equal_5012": {
+    "after": [
+      "newlock_1_01_equal_5012",
+      "reference_joint_change",
+      "reference_unannounced",
+      "reference_wave",
+      "reference_weighted"
+    ],
+    "args": [
+      "fresh_score37.py",
+      "equal",
+      "5012"
+    ],
+    "cpu": 1,
+    "disk": 50,
+    "out": [
+      "moments/fresh/score/equal_5012.json"
+    ],
+    "ram": 2200
+  },
+  "score_newlock_1_02_gru37_6102": {
+    "after": [
+      "newlock_1_02_gru37_6102",
+      "reference_joint_change",
+      "reference_unannounced",
+      "reference_wave",
+      "reference_weighted"
+    ],
+    "args": [
+      "fresh_score37.py",
+      "gru37",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 50,
+    "out": [
+      "moments/fresh/score/gru37_6102.json"
+    ],
+    "ram": 2200
+  },
+  "score_newlock_1_03_direct37_6102": {
+    "after": [
+      "newlock_1_03_direct37_6102",
+      "reference_joint_change",
+      "reference_unannounced",
+      "reference_wave",
+      "reference_weighted"
+    ],
+    "args": [
+      "fresh_score37.py",
+      "direct37",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 50,
+    "out": [
+      "moments/fresh/score/direct37_6102.json"
+    ],
+    "ram": 2200
+  },
+  "score_newlock_1_04_port_6102": {
+    "after": [
+      "newlock_1_04_port_6102",
+      "reference_joint_change",
+      "reference_unannounced",
+      "reference_wave",
+      "reference_weighted"
+    ],
+    "args": [
+      "fresh_score37.py",
+      "port",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 50,
+    "out": [
+      "moments/fresh/score/port_6102.json"
+    ],
+    "ram": 2200
+  },
+  "score_newlock_1_05_portclosed_6102": {
+    "after": [
+      "newlock_1_05_portclosed_6102",
+      "reference_joint_change",
+      "reference_unannounced",
+      "reference_wave",
+      "reference_weighted"
+    ],
+    "args": [
+      "fresh_score37.py",
+      "portclosed",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 50,
+    "out": [
+      "moments/fresh/score/portclosed_6102.json"
+    ],
+    "ram": 2200
+  },
+  "score_newlock_1_06_gruclosed_6102": {
+    "after": [
+      "newlock_1_06_gruclosed_6102",
+      "reference_joint_change",
+      "reference_unannounced",
+      "reference_wave",
+      "reference_weighted"
+    ],
+    "args": [
+      "fresh_score37.py",
+      "gruclosed",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 50,
+    "out": [
+      "moments/fresh/score/gruclosed_6102.json"
+    ],
+    "ram": 2200
+  },
+  "score_newlock_1_07_full_6102": {
+    "after": [
+      "newlock_1_07_full_6102",
+      "reference_joint_change",
+      "reference_unannounced",
+      "reference_wave",
+      "reference_weighted"
+    ],
+    "args": [
+      "fresh_score37.py",
+      "full",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 50,
+    "out": [
+      "moments/fresh/score/full_6102.json"
+    ],
+    "ram": 2200
+  },
+  "score_newlock_1_08_moment_6102": {
+    "after": [
+      "newlock_1_08_moment_6102",
+      "reference_joint_change",
+      "reference_unannounced",
+      "reference_wave",
+      "reference_weighted"
+    ],
+    "args": [
+      "fresh_score37.py",
+      "moment",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 50,
+    "out": [
+      "moments/fresh/score/moment_6102.json"
+    ],
+    "ram": 2200
+  },
+  "score_newlock_1_09_constant_6102": {
+    "after": [
+      "newlock_1_09_constant_6102",
+      "reference_joint_change",
+      "reference_unannounced",
+      "reference_wave",
+      "reference_weighted"
+    ],
+    "args": [
+      "fresh_score37.py",
+      "constant",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 50,
+    "out": [
+      "moments/fresh/score/constant_6102.json"
+    ],
+    "ram": 2200
+  },
+  "score_newlock_1_10_direct_6102": {
+    "after": [
+      "newlock_1_10_direct_6102",
+      "reference_joint_change",
+      "reference_unannounced",
+      "reference_wave",
+      "reference_weighted"
+    ],
+    "args": [
+      "fresh_score37.py",
+      "direct",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 50,
+    "out": [
+      "moments/fresh/score/direct_6102.json"
+    ],
+    "ram": 2200
+  },
+  "score_newlock_1_11_nolabel_6102": {
+    "after": [
+      "newlock_1_11_nolabel_6102",
+      "reference_joint_change",
+      "reference_unannounced",
+      "reference_wave",
+      "reference_weighted"
+    ],
+    "args": [
+      "fresh_score37.py",
+      "nolabel",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 50,
+    "out": [
+      "moments/fresh/score/nolabel_6102.json"
+    ],
+    "ram": 2200
+  },
+  "score_newlock_1_12_uncoupled_6102": {
+    "after": [
+      "newlock_1_12_uncoupled_6102",
+      "reference_joint_change",
+      "reference_unannounced",
+      "reference_wave",
+      "reference_weighted"
+    ],
+    "args": [
+      "fresh_score37.py",
+      "uncoupled",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 50,
+    "out": [
+      "moments/fresh/score/uncoupled_6102.json"
+    ],
+    "ram": 2200
+  },
+  "score_newlock_1_13_composed_6102": {
+    "after": [
+      "newlock_1_13_composed_6102",
+      "reference_joint_change",
+      "reference_unannounced",
+      "reference_wave",
+      "reference_weighted"
+    ],
+    "args": [
+      "fresh_score37.py",
+      "composed",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 50,
+    "out": [
+      "moments/fresh/score/composed_6102.json"
+    ],
+    "ram": 2200
+  },
+  "score_newlock_2_01_equal_5013": {
+    "after": [
+      "newlock_2_01_equal_5013",
+      "reference_joint_change",
+      "reference_unannounced",
+      "reference_wave",
+      "reference_weighted"
+    ],
+    "args": [
+      "fresh_score37.py",
+      "equal",
+      "5013"
+    ],
+    "cpu": 1,
+    "disk": 50,
+    "out": [
+      "moments/fresh/score/equal_5013.json"
+    ],
+    "ram": 2200
+  },
+  "score_newlock_2_02_gru37_6103": {
+    "after": [
+      "newlock_2_02_gru37_6103",
+      "reference_joint_change",
+      "reference_unannounced",
+      "reference_wave",
+      "reference_weighted"
+    ],
+    "args": [
+      "fresh_score37.py",
+      "gru37",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 50,
+    "out": [
+      "moments/fresh/score/gru37_6103.json"
+    ],
+    "ram": 2200
+  },
+  "score_newlock_2_03_direct37_6103": {
+    "after": [
+      "newlock_2_03_direct37_6103",
+      "reference_joint_change",
+      "reference_unannounced",
+      "reference_wave",
+      "reference_weighted"
+    ],
+    "args": [
+      "fresh_score37.py",
+      "direct37",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 50,
+    "out": [
+      "moments/fresh/score/direct37_6103.json"
+    ],
+    "ram": 2200
+  },
+  "score_newlock_2_04_port_6103": {
+    "after": [
+      "newlock_2_04_port_6103",
+      "reference_joint_change",
+      "reference_unannounced",
+      "reference_wave",
+      "reference_weighted"
+    ],
+    "args": [
+      "fresh_score37.py",
+      "port",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 50,
+    "out": [
+      "moments/fresh/score/port_6103.json"
+    ],
+    "ram": 2200
+  },
+  "score_newlock_2_05_portclosed_6103": {
+    "after": [
+      "newlock_2_05_portclosed_6103",
+      "reference_joint_change",
+      "reference_unannounced",
+      "reference_wave",
+      "reference_weighted"
+    ],
+    "args": [
+      "fresh_score37.py",
+      "portclosed",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 50,
+    "out": [
+      "moments/fresh/score/portclosed_6103.json"
+    ],
+    "ram": 2200
+  },
+  "score_newlock_2_06_gruclosed_6103": {
+    "after": [
+      "newlock_2_06_gruclosed_6103",
+      "reference_joint_change",
+      "reference_unannounced",
+      "reference_wave",
+      "reference_weighted"
+    ],
+    "args": [
+      "fresh_score37.py",
+      "gruclosed",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 50,
+    "out": [
+      "moments/fresh/score/gruclosed_6103.json"
+    ],
+    "ram": 2200
+  },
+  "score_newlock_2_07_full_6103": {
+    "after": [
+      "newlock_2_07_full_6103",
+      "reference_joint_change",
+      "reference_unannounced",
+      "reference_wave",
+      "reference_weighted"
+    ],
+    "args": [
+      "fresh_score37.py",
+      "full",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 50,
+    "out": [
+      "moments/fresh/score/full_6103.json"
+    ],
+    "ram": 2200
+  },
+  "score_newlock_2_08_moment_6103": {
+    "after": [
+      "newlock_2_08_moment_6103",
+      "reference_joint_change",
+      "reference_unannounced",
+      "reference_wave",
+      "reference_weighted"
+    ],
+    "args": [
+      "fresh_score37.py",
+      "moment",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 50,
+    "out": [
+      "moments/fresh/score/moment_6103.json"
+    ],
+    "ram": 2200
+  },
+  "score_newlock_2_09_constant_6103": {
+    "after": [
+      "newlock_2_09_constant_6103",
+      "reference_joint_change",
+      "reference_unannounced",
+      "reference_wave",
+      "reference_weighted"
+    ],
+    "args": [
+      "fresh_score37.py",
+      "constant",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 50,
+    "out": [
+      "moments/fresh/score/constant_6103.json"
+    ],
+    "ram": 2200
+  },
+  "score_newlock_2_10_direct_6103": {
+    "after": [
+      "newlock_2_10_direct_6103",
+      "reference_joint_change",
+      "reference_unannounced",
+      "reference_wave",
+      "reference_weighted"
+    ],
+    "args": [
+      "fresh_score37.py",
+      "direct",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 50,
+    "out": [
+      "moments/fresh/score/direct_6103.json"
+    ],
+    "ram": 2200
+  },
+  "score_newlock_2_11_nolabel_6103": {
+    "after": [
+      "newlock_2_11_nolabel_6103",
+      "reference_joint_change",
+      "reference_unannounced",
+      "reference_wave",
+      "reference_weighted"
+    ],
+    "args": [
+      "fresh_score37.py",
+      "nolabel",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 50,
+    "out": [
+      "moments/fresh/score/nolabel_6103.json"
+    ],
+    "ram": 2200
+  },
+  "score_newlock_2_12_uncoupled_6103": {
+    "after": [
+      "newlock_2_12_uncoupled_6103",
+      "reference_joint_change",
+      "reference_unannounced",
+      "reference_wave",
+      "reference_weighted"
+    ],
+    "args": [
+      "fresh_score37.py",
+      "uncoupled",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 50,
+    "out": [
+      "moments/fresh/score/uncoupled_6103.json"
+    ],
+    "ram": 2200
+  },
+  "score_newlock_2_13_composed_6103": {
+    "after": [
+      "newlock_2_13_composed_6103",
+      "reference_joint_change",
+      "reference_unannounced",
+      "reference_wave",
+      "reference_weighted"
+    ],
+    "args": [
+      "fresh_score37.py",
+      "composed",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 50,
+    "out": [
+      "moments/fresh/score/composed_6103.json"
+    ],
+    "ram": 2200
+  }
+}

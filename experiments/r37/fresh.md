@@ -30,3 +30,11 @@ P1 仍有八条输入，最后两条改用余弦叠加与三段换向。P2 以 2
 ## 执行
 
 [wave62](wave62.json)生成原始历史并排重，[wave63](wave63.json)做纯观测侧的初标与物理解。两者分别用 `R37_SLOTS=2 python -Bu tools/r37/queue37.py run wave62` 和 `R37_SLOTS=1 python -Bu tools/r37/queue37.py run wave63` 按锁接续。选择同一版本的 [训练](physics.md)和 [模拟时钟](clock.md)。
+
+## AS-R37B9 · 状态与转移的组合验证
+
+[联合预报](../../tools/r37/fresh_predict37.py)。port 和转移修正使用同一历史估计。full 和 composed 在相同切点有两类时序、每类 8 个状态。对 composed，只把两类的质量各自归一后恢复到历史 B1 的对数归一常数，作为修正器初值。最终统计用 B4 原始 16 份质量。各解释预测期间的报文和动作排队独立。只有实际发出的动作可以更新观测端。额外算力和缓存均为方法代价。
+
+[先导](../../tools/r37/fresh_check37.py) · [结果](composition_check.json)。在 16 条原先导前史上，关闭附加转移时，普通初态和双组初态分别精确还原 port 与 full 的已知命令、闭环预报和质量。相同条件还核对 pulse、shape、retain_dense 三种控制器的发令。将第 15 拍起的目标改写，前 14 拍预测逐值相同，未来发令确实发生变化。该检查不表示新转移训练后改善。
+
+先执行 wave64。wave63 和 64 已启动或完成后，单路运行 wave65 锁定 40 份方法种子组合、每份 10 组预报。wave66 在第一份物理预报签收后按 2 路生成新反馈对象，四组每组另核对前 32 父的积分步长。wave67 读取各完整锁存组合和独立执行回执再评分，wave68 [逐父汇总](../../tools/r37/fresh_score37.py)。例如 `R37_SLOTS=1 python -Bu tools/r37/queue37.py run wave65`。三律每个开发根的 512 个父均分开，期末轨迹不是 512 × 2 × 3 个独立样本。

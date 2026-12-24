@@ -1,0 +1,18 @@
+{
+  "phase_composition": {
+    "after": [
+      "update_0_6101_full",
+      "quadrature_0_moment"
+    ],
+    "args": [
+      "fresh_check37.py"
+    ],
+    "cpu": 1,
+    "disk": 50,
+    "gpu": 6100,
+    "out": [
+      "moments/fresh/pilot.json"
+    ],
+    "ram": 4300
+  }
+}

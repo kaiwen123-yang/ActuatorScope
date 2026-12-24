@@ -1,0 +1,66 @@
+{
+  "reference_joint_change": {
+    "after": [
+      "newlock_0_00_cloud_0"
+    ],
+    "args": [
+      "fresh37.py",
+      "truth",
+      "joint_change"
+    ],
+    "cpu": 2,
+    "disk": 75,
+    "out": [
+      "moments/fresh/joint_change_feedback.json"
+    ],
+    "ram": 2700
+  },
+  "reference_unannounced": {
+    "after": [
+      "newlock_0_00_cloud_0"
+    ],
+    "args": [
+      "fresh37.py",
+      "truth",
+      "unannounced"
+    ],
+    "cpu": 2,
+    "disk": 75,
+    "out": [
+      "moments/fresh/unannounced_feedback.json"
+    ],
+    "ram": 2700
+  },
+  "reference_wave": {
+    "after": [
+      "newlock_0_00_cloud_0"
+    ],
+    "args": [
+      "fresh37.py",
+      "truth",
+      "wave"
+    ],
+    "cpu": 2,
+    "disk": 75,
+    "out": [
+      "moments/fresh/wave_feedback.json"
+    ],
+    "ram": 2700
+  },
+  "reference_weighted": {
+    "after": [
+      "newlock_0_00_cloud_0"
+    ],
+    "args": [
+      "fresh37.py",
+      "truth",
+      "weighted"
+    ],
+    "cpu": 2,
+    "disk": 75,
+    "out": [
+      "moments/fresh/weighted_feedback.json"
+    ],
+    "ram": 2700
+  }
+}

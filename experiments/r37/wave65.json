@@ -1,0 +1,1121 @@
+{
+  "newlock_0_00_cloud_0": {
+    "after": [
+      "phase_composition",
+      "novel_physics_exchange",
+      "novel_physics_joint_change",
+      "novel_physics_load",
+      "novel_physics_long",
+      "novel_physics_mixed",
+      "novel_physics_move",
+      "novel_physics_rest",
+      "novel_physics_unannounced",
+      "novel_physics_wave",
+      "novel_physics_weighted"
+    ],
+    "args": [
+      "fresh_predict37.py",
+      "cloud",
+      "0"
+    ],
+    "cpu": 1,
+    "disk": 430,
+    "gpu": 6800,
+    "out": [
+      "moments/fresh/pred/cloud_0.json"
+    ],
+    "ram": 5400
+  },
+  "newlock_0_01_equal_5011": {
+    "after": [
+      "phase_composition",
+      "novel_physics_exchange",
+      "novel_physics_joint_change",
+      "novel_physics_load",
+      "novel_physics_long",
+      "novel_physics_mixed",
+      "novel_physics_move",
+      "novel_physics_rest",
+      "novel_physics_unannounced",
+      "novel_physics_wave",
+      "novel_physics_weighted"
+    ],
+    "args": [
+      "fresh_predict37.py",
+      "equal",
+      "5011"
+    ],
+    "cpu": 1,
+    "disk": 430,
+    "gpu": 6800,
+    "out": [
+      "moments/fresh/pred/equal_5011.json"
+    ],
+    "ram": 5400
+  },
+  "newlock_0_02_gru37_6101": {
+    "after": [
+      "phase_composition",
+      "novel_physics_exchange",
+      "novel_physics_joint_change",
+      "novel_physics_load",
+      "novel_physics_long",
+      "novel_physics_mixed",
+      "novel_physics_move",
+      "novel_physics_rest",
+      "novel_physics_unannounced",
+      "novel_physics_wave",
+      "novel_physics_weighted",
+      "predict_gru37_6101"
+    ],
+    "args": [
+      "fresh_predict37.py",
+      "gru37",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 430,
+    "gpu": 6800,
+    "out": [
+      "moments/fresh/pred/gru37_6101.json"
+    ],
+    "ram": 5400
+  },
+  "newlock_0_03_direct37_6101": {
+    "after": [
+      "phase_composition",
+      "novel_physics_exchange",
+      "novel_physics_joint_change",
+      "novel_physics_load",
+      "novel_physics_long",
+      "novel_physics_mixed",
+      "novel_physics_move",
+      "novel_physics_rest",
+      "novel_physics_unannounced",
+      "novel_physics_wave",
+      "novel_physics_weighted",
+      "predict_direct37_6101"
+    ],
+    "args": [
+      "fresh_predict37.py",
+      "direct37",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 430,
+    "gpu": 6800,
+    "out": [
+      "moments/fresh/pred/direct37_6101.json"
+    ],
+    "ram": 5400
+  },
+  "newlock_0_04_port_6101": {
+    "after": [
+      "phase_composition",
+      "novel_physics_exchange",
+      "novel_physics_joint_change",
+      "novel_physics_load",
+      "novel_physics_long",
+      "novel_physics_mixed",
+      "novel_physics_move",
+      "novel_physics_rest",
+      "novel_physics_unannounced",
+      "novel_physics_wave",
+      "novel_physics_weighted",
+      "predict_port_6101"
+    ],
+    "args": [
+      "fresh_predict37.py",
+      "port",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 430,
+    "gpu": 6800,
+    "out": [
+      "moments/fresh/pred/port_6101.json"
+    ],
+    "ram": 5400
+  },
+  "newlock_0_05_portclosed_6101": {
+    "after": [
+      "phase_composition",
+      "novel_physics_exchange",
+      "novel_physics_joint_change",
+      "novel_physics_load",
+      "novel_physics_long",
+      "novel_physics_mixed",
+      "novel_physics_move",
+      "novel_physics_rest",
+      "novel_physics_unannounced",
+      "novel_physics_wave",
+      "novel_physics_weighted",
+      "continue_0_0_0_port_6101_closed"
+    ],
+    "args": [
+      "fresh_predict37.py",
+      "portclosed",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 430,
+    "gpu": 6800,
+    "out": [
+      "moments/fresh/pred/portclosed_6101.json"
+    ],
+    "ram": 5400
+  },
+  "newlock_0_06_gruclosed_6101": {
+    "after": [
+      "phase_composition",
+      "novel_physics_exchange",
+      "novel_physics_joint_change",
+      "novel_physics_load",
+      "novel_physics_long",
+      "novel_physics_mixed",
+      "novel_physics_move",
+      "novel_physics_rest",
+      "novel_physics_unannounced",
+      "novel_physics_wave",
+      "novel_physics_weighted",
+      "continue_0_0_1_gru37_6101_closed"
+    ],
+    "args": [
+      "fresh_predict37.py",
+      "gruclosed",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 430,
+    "gpu": 6800,
+    "out": [
+      "moments/fresh/pred/gruclosed_6101.json"
+    ],
+    "ram": 5400
+  },
+  "newlock_0_07_full_6101": {
+    "after": [
+      "phase_composition",
+      "novel_physics_exchange",
+      "novel_physics_joint_change",
+      "novel_physics_load",
+      "novel_physics_long",
+      "novel_physics_mixed",
+      "novel_physics_move",
+      "novel_physics_rest",
+      "novel_physics_unannounced",
+      "novel_physics_wave",
+      "novel_physics_weighted",
+      "update_0_6101_full"
+    ],
+    "args": [
+      "fresh_predict37.py",
+      "full",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 430,
+    "gpu": 6800,
+    "out": [
+      "moments/fresh/pred/full_6101.json"
+    ],
+    "ram": 5400
+  },
+  "newlock_0_08_moment_6101": {
+    "after": [
+      "phase_composition",
+      "novel_physics_exchange",
+      "novel_physics_joint_change",
+      "novel_physics_load",
+      "novel_physics_long",
+      "novel_physics_mixed",
+      "novel_physics_move",
+      "novel_physics_rest",
+      "novel_physics_unannounced",
+      "novel_physics_wave",
+      "novel_physics_weighted",
+      "fitmoment_0_6101_moment"
+    ],
+    "args": [
+      "fresh_predict37.py",
+      "moment",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 430,
+    "gpu": 6800,
+    "out": [
+      "moments/fresh/pred/moment_6101.json"
+    ],
+    "ram": 5400
+  },
+  "newlock_0_09_constant_6101": {
+    "after": [
+      "phase_composition",
+      "novel_physics_exchange",
+      "novel_physics_joint_change",
+      "novel_physics_load",
+      "novel_physics_long",
+      "novel_physics_mixed",
+      "novel_physics_move",
+      "novel_physics_rest",
+      "novel_physics_unannounced",
+      "novel_physics_wave",
+      "novel_physics_weighted",
+      "fitmoment_1_6101_constant"
+    ],
+    "args": [
+      "fresh_predict37.py",
+      "constant",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 430,
+    "gpu": 6800,
+    "out": [
+      "moments/fresh/pred/constant_6101.json"
+    ],
+    "ram": 5400
+  },
+  "newlock_0_10_direct_6101": {
+    "after": [
+      "phase_composition",
+      "novel_physics_exchange",
+      "novel_physics_joint_change",
+      "novel_physics_load",
+      "novel_physics_long",
+      "novel_physics_mixed",
+      "novel_physics_move",
+      "novel_physics_rest",
+      "novel_physics_unannounced",
+      "novel_physics_wave",
+      "novel_physics_weighted",
+      "fitmoment_2_6101_direct"
+    ],
+    "args": [
+      "fresh_predict37.py",
+      "direct",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 430,
+    "gpu": 6800,
+    "out": [
+      "moments/fresh/pred/direct_6101.json"
+    ],
+    "ram": 5400
+  },
+  "newlock_0_11_nolabel_6101": {
+    "after": [
+      "phase_composition",
+      "novel_physics_exchange",
+      "novel_physics_joint_change",
+      "novel_physics_load",
+      "novel_physics_long",
+      "novel_physics_mixed",
+      "novel_physics_move",
+      "novel_physics_rest",
+      "novel_physics_unannounced",
+      "novel_physics_wave",
+      "novel_physics_weighted",
+      "fitmoment_3_6101_nolabel"
+    ],
+    "args": [
+      "fresh_predict37.py",
+      "nolabel",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 430,
+    "gpu": 6800,
+    "out": [
+      "moments/fresh/pred/nolabel_6101.json"
+    ],
+    "ram": 5400
+  },
+  "newlock_0_12_uncoupled_6101": {
+    "after": [
+      "phase_composition",
+      "novel_physics_exchange",
+      "novel_physics_joint_change",
+      "novel_physics_load",
+      "novel_physics_long",
+      "novel_physics_mixed",
+      "novel_physics_move",
+      "novel_physics_rest",
+      "novel_physics_unannounced",
+      "novel_physics_wave",
+      "novel_physics_weighted",
+      "fitmoment_4_6101_uncoupled"
+    ],
+    "args": [
+      "fresh_predict37.py",
+      "uncoupled",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 430,
+    "gpu": 6800,
+    "out": [
+      "moments/fresh/pred/uncoupled_6101.json"
+    ],
+    "ram": 5400
+  },
+  "newlock_0_13_composed_6101": {
+    "after": [
+      "phase_composition",
+      "novel_physics_exchange",
+      "novel_physics_joint_change",
+      "novel_physics_load",
+      "novel_physics_long",
+      "novel_physics_mixed",
+      "novel_physics_move",
+      "novel_physics_rest",
+      "novel_physics_unannounced",
+      "novel_physics_wave",
+      "novel_physics_weighted",
+      "update_0_6101_full",
+      "fitmoment_0_6101_moment"
+    ],
+    "args": [
+      "fresh_predict37.py",
+      "composed",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 430,
+    "gpu": 6800,
+    "out": [
+      "moments/fresh/pred/composed_6101.json"
+    ],
+    "ram": 5400
+  },
+  "newlock_1_01_equal_5012": {
+    "after": [
+      "phase_composition",
+      "novel_physics_exchange",
+      "novel_physics_joint_change",
+      "novel_physics_load",
+      "novel_physics_long",
+      "novel_physics_mixed",
+      "novel_physics_move",
+      "novel_physics_rest",
+      "novel_physics_unannounced",
+      "novel_physics_wave",
+      "novel_physics_weighted"
+    ],
+    "args": [
+      "fresh_predict37.py",
+      "equal",
+      "5012"
+    ],
+    "cpu": 1,
+    "disk": 430,
+    "gpu": 6800,
+    "out": [
+      "moments/fresh/pred/equal_5012.json"
+    ],
+    "ram": 5400
+  },
+  "newlock_1_02_gru37_6102": {
+    "after": [
+      "phase_composition",
+      "novel_physics_exchange",
+      "novel_physics_joint_change",
+      "novel_physics_load",
+      "novel_physics_long",
+      "novel_physics_mixed",
+      "novel_physics_move",
+      "novel_physics_rest",
+      "novel_physics_unannounced",
+      "novel_physics_wave",
+      "novel_physics_weighted",
+      "predict_gru37_6102"
+    ],
+    "args": [
+      "fresh_predict37.py",
+      "gru37",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 430,
+    "gpu": 6800,
+    "out": [
+      "moments/fresh/pred/gru37_6102.json"
+    ],
+    "ram": 5400
+  },
+  "newlock_1_03_direct37_6102": {
+    "after": [
+      "phase_composition",
+      "novel_physics_exchange",
+      "novel_physics_joint_change",
+      "novel_physics_load",
+      "novel_physics_long",
+      "novel_physics_mixed",
+      "novel_physics_move",
+      "novel_physics_rest",
+      "novel_physics_unannounced",
+      "novel_physics_wave",
+      "novel_physics_weighted",
+      "predict_direct37_6102"
+    ],
+    "args": [
+      "fresh_predict37.py",
+      "direct37",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 430,
+    "gpu": 6800,
+    "out": [
+      "moments/fresh/pred/direct37_6102.json"
+    ],
+    "ram": 5400
+  },
+  "newlock_1_04_port_6102": {
+    "after": [
+      "phase_composition",
+      "novel_physics_exchange",
+      "novel_physics_joint_change",
+      "novel_physics_load",
+      "novel_physics_long",
+      "novel_physics_mixed",
+      "novel_physics_move",
+      "novel_physics_rest",
+      "novel_physics_unannounced",
+      "novel_physics_wave",
+      "novel_physics_weighted",
+      "predict_port_6102"
+    ],
+    "args": [
+      "fresh_predict37.py",
+      "port",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 430,
+    "gpu": 6800,
+    "out": [
+      "moments/fresh/pred/port_6102.json"
+    ],
+    "ram": 5400
+  },
+  "newlock_1_05_portclosed_6102": {
+    "after": [
+      "phase_composition",
+      "novel_physics_exchange",
+      "novel_physics_joint_change",
+      "novel_physics_load",
+      "novel_physics_long",
+      "novel_physics_mixed",
+      "novel_physics_move",
+      "novel_physics_rest",
+      "novel_physics_unannounced",
+      "novel_physics_wave",
+      "novel_physics_weighted",
+      "continue_0_1_0_port_6102_closed"
+    ],
+    "args": [
+      "fresh_predict37.py",
+      "portclosed",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 430,
+    "gpu": 6800,
+    "out": [
+      "moments/fresh/pred/portclosed_6102.json"
+    ],
+    "ram": 5400
+  },
+  "newlock_1_06_gruclosed_6102": {
+    "after": [
+      "phase_composition",
+      "novel_physics_exchange",
+      "novel_physics_joint_change",
+      "novel_physics_load",
+      "novel_physics_long",
+      "novel_physics_mixed",
+      "novel_physics_move",
+      "novel_physics_rest",
+      "novel_physics_unannounced",
+      "novel_physics_wave",
+      "novel_physics_weighted",
+      "continue_0_1_1_gru37_6102_closed"
+    ],
+    "args": [
+      "fresh_predict37.py",
+      "gruclosed",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 430,
+    "gpu": 6800,
+    "out": [
+      "moments/fresh/pred/gruclosed_6102.json"
+    ],
+    "ram": 5400
+  },
+  "newlock_1_07_full_6102": {
+    "after": [
+      "phase_composition",
+      "novel_physics_exchange",
+      "novel_physics_joint_change",
+      "novel_physics_load",
+      "novel_physics_long",
+      "novel_physics_mixed",
+      "novel_physics_move",
+      "novel_physics_rest",
+      "novel_physics_unannounced",
+      "novel_physics_wave",
+      "novel_physics_weighted",
+      "update_0_6102_full"
+    ],
+    "args": [
+      "fresh_predict37.py",
+      "full",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 430,
+    "gpu": 6800,
+    "out": [
+      "moments/fresh/pred/full_6102.json"
+    ],
+    "ram": 5400
+  },
+  "newlock_1_08_moment_6102": {
+    "after": [
+      "phase_composition",
+      "novel_physics_exchange",
+      "novel_physics_joint_change",
+      "novel_physics_load",
+      "novel_physics_long",
+      "novel_physics_mixed",
+      "novel_physics_move",
+      "novel_physics_rest",
+      "novel_physics_unannounced",
+      "novel_physics_wave",
+      "novel_physics_weighted",
+      "fitmoment_0_6102_moment"
+    ],
+    "args": [
+      "fresh_predict37.py",
+      "moment",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 430,
+    "gpu": 6800,
+    "out": [
+      "moments/fresh/pred/moment_6102.json"
+    ],
+    "ram": 5400
+  },
+  "newlock_1_09_constant_6102": {
+    "after": [
+      "phase_composition",
+      "novel_physics_exchange",
+      "novel_physics_joint_change",
+      "novel_physics_load",
+      "novel_physics_long",
+      "novel_physics_mixed",
+      "novel_physics_move",
+      "novel_physics_rest",
+      "novel_physics_unannounced",
+      "novel_physics_wave",
+      "novel_physics_weighted",
+      "fitmoment_1_6102_constant"
+    ],
+    "args": [
+      "fresh_predict37.py",
+      "constant",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 430,
+    "gpu": 6800,
+    "out": [
+      "moments/fresh/pred/constant_6102.json"
+    ],
+    "ram": 5400
+  },
+  "newlock_1_10_direct_6102": {
+    "after": [
+      "phase_composition",
+      "novel_physics_exchange",
+      "novel_physics_joint_change",
+      "novel_physics_load",
+      "novel_physics_long",
+      "novel_physics_mixed",
+      "novel_physics_move",
+      "novel_physics_rest",
+      "novel_physics_unannounced",
+      "novel_physics_wave",
+      "novel_physics_weighted",
+      "fitmoment_2_6102_direct"
+    ],
+    "args": [
+      "fresh_predict37.py",
+      "direct",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 430,
+    "gpu": 6800,
+    "out": [
+      "moments/fresh/pred/direct_6102.json"
+    ],
+    "ram": 5400
+  },
+  "newlock_1_11_nolabel_6102": {
+    "after": [
+      "phase_composition",
+      "novel_physics_exchange",
+      "novel_physics_joint_change",
+      "novel_physics_load",
+      "novel_physics_long",
+      "novel_physics_mixed",
+      "novel_physics_move",
+      "novel_physics_rest",
+      "novel_physics_unannounced",
+      "novel_physics_wave",
+      "novel_physics_weighted",
+      "fitmoment_3_6102_nolabel"
+    ],
+    "args": [
+      "fresh_predict37.py",
+      "nolabel",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 430,
+    "gpu": 6800,
+    "out": [
+      "moments/fresh/pred/nolabel_6102.json"
+    ],
+    "ram": 5400
+  },
+  "newlock_1_12_uncoupled_6102": {
+    "after": [
+      "phase_composition",
+      "novel_physics_exchange",
+      "novel_physics_joint_change",
+      "novel_physics_load",
+      "novel_physics_long",
+      "novel_physics_mixed",
+      "novel_physics_move",
+      "novel_physics_rest",
+      "novel_physics_unannounced",
+      "novel_physics_wave",
+      "novel_physics_weighted",
+      "fitmoment_4_6102_uncoupled"
+    ],
+    "args": [
+      "fresh_predict37.py",
+      "uncoupled",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 430,
+    "gpu": 6800,
+    "out": [
+      "moments/fresh/pred/uncoupled_6102.json"
+    ],
+    "ram": 5400
+  },
+  "newlock_1_13_composed_6102": {
+    "after": [
+      "phase_composition",
+      "novel_physics_exchange",
+      "novel_physics_joint_change",
+      "novel_physics_load",
+      "novel_physics_long",
+      "novel_physics_mixed",
+      "novel_physics_move",
+      "novel_physics_rest",
+      "novel_physics_unannounced",
+      "novel_physics_wave",
+      "novel_physics_weighted",
+      "update_0_6102_full",
+      "fitmoment_0_6102_moment"
+    ],
+    "args": [
+      "fresh_predict37.py",
+      "composed",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 430,
+    "gpu": 6800,
+    "out": [
+      "moments/fresh/pred/composed_6102.json"
+    ],
+    "ram": 5400
+  },
+  "newlock_2_01_equal_5013": {
+    "after": [
+      "phase_composition",
+      "novel_physics_exchange",
+      "novel_physics_joint_change",
+      "novel_physics_load",
+      "novel_physics_long",
+      "novel_physics_mixed",
+      "novel_physics_move",
+      "novel_physics_rest",
+      "novel_physics_unannounced",
+      "novel_physics_wave",
+      "novel_physics_weighted"
+    ],
+    "args": [
+      "fresh_predict37.py",
+      "equal",
+      "5013"
+    ],
+    "cpu": 1,
+    "disk": 430,
+    "gpu": 6800,
+    "out": [
+      "moments/fresh/pred/equal_5013.json"
+    ],
+    "ram": 5400
+  },
+  "newlock_2_02_gru37_6103": {
+    "after": [
+      "phase_composition",
+      "novel_physics_exchange",
+      "novel_physics_joint_change",
+      "novel_physics_load",
+      "novel_physics_long",
+      "novel_physics_mixed",
+      "novel_physics_move",
+      "novel_physics_rest",
+      "novel_physics_unannounced",
+      "novel_physics_wave",
+      "novel_physics_weighted",
+      "predict_gru37_6103"
+    ],
+    "args": [
+      "fresh_predict37.py",
+      "gru37",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 430,
+    "gpu": 6800,
+    "out": [
+      "moments/fresh/pred/gru37_6103.json"
+    ],
+    "ram": 5400
+  },
+  "newlock_2_03_direct37_6103": {
+    "after": [
+      "phase_composition",
+      "novel_physics_exchange",
+      "novel_physics_joint_change",
+      "novel_physics_load",
+      "novel_physics_long",
+      "novel_physics_mixed",
+      "novel_physics_move",
+      "novel_physics_rest",
+      "novel_physics_unannounced",
+      "novel_physics_wave",
+      "novel_physics_weighted",
+      "predict_direct37_6103"
+    ],
+    "args": [
+      "fresh_predict37.py",
+      "direct37",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 430,
+    "gpu": 6800,
+    "out": [
+      "moments/fresh/pred/direct37_6103.json"
+    ],
+    "ram": 5400
+  },
+  "newlock_2_04_port_6103": {
+    "after": [
+      "phase_composition",
+      "novel_physics_exchange",
+      "novel_physics_joint_change",
+      "novel_physics_load",
+      "novel_physics_long",
+      "novel_physics_mixed",
+      "novel_physics_move",
+      "novel_physics_rest",
+      "novel_physics_unannounced",
+      "novel_physics_wave",
+      "novel_physics_weighted",
+      "predict_port_6103"
+    ],
+    "args": [
+      "fresh_predict37.py",
+      "port",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 430,
+    "gpu": 6800,
+    "out": [
+      "moments/fresh/pred/port_6103.json"
+    ],
+    "ram": 5400
+  },
+  "newlock_2_05_portclosed_6103": {
+    "after": [
+      "phase_composition",
+      "novel_physics_exchange",
+      "novel_physics_joint_change",
+      "novel_physics_load",
+      "novel_physics_long",
+      "novel_physics_mixed",
+      "novel_physics_move",
+      "novel_physics_rest",
+      "novel_physics_unannounced",
+      "novel_physics_wave",
+      "novel_physics_weighted",
+      "continue_0_2_0_port_6103_closed"
+    ],
+    "args": [
+      "fresh_predict37.py",
+      "portclosed",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 430,
+    "gpu": 6800,
+    "out": [
+      "moments/fresh/pred/portclosed_6103.json"
+    ],
+    "ram": 5400
+  },
+  "newlock_2_06_gruclosed_6103": {
+    "after": [
+      "phase_composition",
+      "novel_physics_exchange",
+      "novel_physics_joint_change",
+      "novel_physics_load",
+      "novel_physics_long",
+      "novel_physics_mixed",
+      "novel_physics_move",
+      "novel_physics_rest",
+      "novel_physics_unannounced",
+      "novel_physics_wave",
+      "novel_physics_weighted",
+      "continue_0_2_1_gru37_6103_closed"
+    ],
+    "args": [
+      "fresh_predict37.py",
+      "gruclosed",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 430,
+    "gpu": 6800,
+    "out": [
+      "moments/fresh/pred/gruclosed_6103.json"
+    ],
+    "ram": 5400
+  },
+  "newlock_2_07_full_6103": {
+    "after": [
+      "phase_composition",
+      "novel_physics_exchange",
+      "novel_physics_joint_change",
+      "novel_physics_load",
+      "novel_physics_long",
+      "novel_physics_mixed",
+      "novel_physics_move",
+      "novel_physics_rest",
+      "novel_physics_unannounced",
+      "novel_physics_wave",
+      "novel_physics_weighted",
+      "update_0_6103_full"
+    ],
+    "args": [
+      "fresh_predict37.py",
+      "full",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 430,
+    "gpu": 6800,
+    "out": [
+      "moments/fresh/pred/full_6103.json"
+    ],
+    "ram": 5400
+  },
+  "newlock_2_08_moment_6103": {
+    "after": [
+      "phase_composition",
+      "novel_physics_exchange",
+      "novel_physics_joint_change",
+      "novel_physics_load",
+      "novel_physics_long",
+      "novel_physics_mixed",
+      "novel_physics_move",
+      "novel_physics_rest",
+      "novel_physics_unannounced",
+      "novel_physics_wave",
+      "novel_physics_weighted",
+      "fitmoment_0_6103_moment"
+    ],
+    "args": [
+      "fresh_predict37.py",
+      "moment",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 430,
+    "gpu": 6800,
+    "out": [
+      "moments/fresh/pred/moment_6103.json"
+    ],
+    "ram": 5400
+  },
+  "newlock_2_09_constant_6103": {
+    "after": [
+      "phase_composition",
+      "novel_physics_exchange",
+      "novel_physics_joint_change",
+      "novel_physics_load",
+      "novel_physics_long",
+      "novel_physics_mixed",
+      "novel_physics_move",
+      "novel_physics_rest",
+      "novel_physics_unannounced",
+      "novel_physics_wave",
+      "novel_physics_weighted",
+      "fitmoment_1_6103_constant"
+    ],
+    "args": [
+      "fresh_predict37.py",
+      "constant",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 430,
+    "gpu": 6800,
+    "out": [
+      "moments/fresh/pred/constant_6103.json"
+    ],
+    "ram": 5400
+  },
+  "newlock_2_10_direct_6103": {
+    "after": [
+      "phase_composition",
+      "novel_physics_exchange",
+      "novel_physics_joint_change",
+      "novel_physics_load",
+      "novel_physics_long",
+      "novel_physics_mixed",
+      "novel_physics_move",
+      "novel_physics_rest",
+      "novel_physics_unannounced",
+      "novel_physics_wave",
+      "novel_physics_weighted",
+      "fitmoment_2_6103_direct"
+    ],
+    "args": [
+      "fresh_predict37.py",
+      "direct",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 430,
+    "gpu": 6800,
+    "out": [
+      "moments/fresh/pred/direct_6103.json"
+    ],
+    "ram": 5400
+  },
+  "newlock_2_11_nolabel_6103": {
+    "after": [
+      "phase_composition",
+      "novel_physics_exchange",
+      "novel_physics_joint_change",
+      "novel_physics_load",
+      "novel_physics_long",
+      "novel_physics_mixed",
+      "novel_physics_move",
+      "novel_physics_rest",
+      "novel_physics_unannounced",
+      "novel_physics_wave",
+      "novel_physics_weighted",
+      "fitmoment_3_6103_nolabel"
+    ],
+    "args": [
+      "fresh_predict37.py",
+      "nolabel",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 430,
+    "gpu": 6800,
+    "out": [
+      "moments/fresh/pred/nolabel_6103.json"
+    ],
+    "ram": 5400
+  },
+  "newlock_2_12_uncoupled_6103": {
+    "after": [
+      "phase_composition",
+      "novel_physics_exchange",
+      "novel_physics_joint_change",
+      "novel_physics_load",
+      "novel_physics_long",
+      "novel_physics_mixed",
+      "novel_physics_move",
+      "novel_physics_rest",
+      "novel_physics_unannounced",
+      "novel_physics_wave",
+      "novel_physics_weighted",
+      "fitmoment_4_6103_uncoupled"
+    ],
+    "args": [
+      "fresh_predict37.py",
+      "uncoupled",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 430,
+    "gpu": 6800,
+    "out": [
+      "moments/fresh/pred/uncoupled_6103.json"
+    ],
+    "ram": 5400
+  },
+  "newlock_2_13_composed_6103": {
+    "after": [
+      "phase_composition",
+      "novel_physics_exchange",
+      "novel_physics_joint_change",
+      "novel_physics_load",
+      "novel_physics_long",
+      "novel_physics_mixed",
+      "novel_physics_move",
+      "novel_physics_rest",
+      "novel_physics_unannounced",
+      "novel_physics_wave",
+      "novel_physics_weighted",
+      "update_0_6103_full",
+      "fitmoment_0_6103_moment"
+    ],
+    "args": [
+      "fresh_predict37.py",
+      "composed",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 430,
+    "gpu": 6800,
+    "out": [
+      "moments/fresh/pred/composed_6103.json"
+    ],
+    "ram": 5400
+  }
+}

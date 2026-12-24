@@ -1,0 +1,21 @@
+{
+  "composed_mass": 0.0,
+  "composed_pulse": true,
+  "composed_retain_dense": true,
+  "composed_sequence": 0.0,
+  "composed_shape": true,
+  "composed_wave": 0.0,
+  "histories": 16,
+  "moment_mass": 0.0,
+  "moment_pulse": true,
+  "moment_retain_dense": true,
+  "moment_sequence": 0.0,
+  "moment_shape": true,
+  "moment_wave": 0.0,
+  "source": {
+    "tools/r37/fresh_check37.py": "ebd80df1ba3b03927ab4cef131f35aa41891a845e030a2a002072ba0105bf776",
+    "tools/r37/fresh_predict37.py": "af61fab1ab395e1e086a30e96d64e4833e64f90b36b3d0088df64d50389d8f96",
+    "tools/r37/moment37.py": "896f090d8acc44aef350d9ad239cd46f1c6baaaefdf2466043e47f93e0eddb62"
+  },
+  "unchanged": 14
+}

@@ -1,0 +1,56 @@
+{
+  "compare_new_dynamics": {
+    "after": [
+      "score_newlock_0_00_cloud_0",
+      "score_newlock_0_01_equal_5011",
+      "score_newlock_0_02_gru37_6101",
+      "score_newlock_0_03_direct37_6101",
+      "score_newlock_0_04_port_6101",
+      "score_newlock_0_05_portclosed_6101",
+      "score_newlock_0_06_gruclosed_6101",
+      "score_newlock_0_07_full_6101",
+      "score_newlock_0_08_moment_6101",
+      "score_newlock_0_09_constant_6101",
+      "score_newlock_0_10_direct_6101",
+      "score_newlock_0_11_nolabel_6101",
+      "score_newlock_0_12_uncoupled_6101",
+      "score_newlock_0_13_composed_6101",
+      "score_newlock_1_01_equal_5012",
+      "score_newlock_1_02_gru37_6102",
+      "score_newlock_1_03_direct37_6102",
+      "score_newlock_1_04_port_6102",
+      "score_newlock_1_05_portclosed_6102",
+      "score_newlock_1_06_gruclosed_6102",
+      "score_newlock_1_07_full_6102",
+      "score_newlock_1_08_moment_6102",
+      "score_newlock_1_09_constant_6102",
+      "score_newlock_1_10_direct_6102",
+      "score_newlock_1_11_nolabel_6102",
+      "score_newlock_1_12_uncoupled_6102",
+      "score_newlock_1_13_composed_6102",
+      "score_newlock_2_01_equal_5013",
+      "score_newlock_2_02_gru37_6103",
+      "score_newlock_2_03_direct37_6103",
+      "score_newlock_2_04_port_6103",
+      "score_newlock_2_05_portclosed_6103",
+      "score_newlock_2_06_gruclosed_6103",
+      "score_newlock_2_07_full_6103",
+      "score_newlock_2_08_moment_6103",
+      "score_newlock_2_09_constant_6103",
+      "score_newlock_2_10_direct_6103",
+      "score_newlock_2_11_nolabel_6103",
+      "score_newlock_2_12_uncoupled_6103",
+      "score_newlock_2_13_composed_6103"
+    ],
+    "args": [
+      "fresh_score37.py",
+      "table"
+    ],
+    "cpu": 1,
+    "disk": 60,
+    "out": [
+      "moments/fresh/report/summary.json"
+    ],
+    "ram": 2300
+  }
+}
