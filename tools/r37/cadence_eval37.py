@@ -57,7 +57,7 @@ def table(stage):
             cache={}
             for j in TIMES:
                 f=ROOT/'values'/f'{m}_{kind}_{j}.npz'
-                assert sha(f)==get(f.with_suffix('.json'))['files'][str(j)]
+                assert sha(f)==get(ROOT/'values'/f'{m}_{kind}.json')['files'][str(j)]
                 z=load(f)['errors']
                 variables=['control_arm','second_arm','interaction','absolute']
                 y=z.mean(0)
