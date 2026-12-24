@@ -1,0 +1,137 @@
+{
+  "constant": {
+    "causal": {
+      "isolated": true,
+      "prefix": 0.0,
+      "records": 32,
+      "restart": 5.564652383327484e-06
+    },
+    "gradient": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "mechanics": {
+      "displacement": 4.336808689942018e-21,
+      "integral": 6.661338147750939e-16,
+      "momentum": 6.505213034913027e-19
+    },
+    "parameters": 922810,
+    "peak_mib": 438,
+    "source": {
+      "tools/r37/moment37.py": "896f090d8acc44aef350d9ad239cd46f1c6baaaefdf2466043e47f93e0eddb62",
+      "tools/r37/moment_fit37.py": "d0eecc42d162f05f8d59ec888fb19a53340710e6ca933e9bfb5b2269779a552a",
+      "tools/r37/moment_inputs37.py": "d21e0ee0ef05e089c0c632f012800dcf797de9dd3e029c3d7c57123e654b6537",
+      "tools/r37/motor37.py": "0cb7053ff147b7ffac6bf5767bb905ab6ff6b5723a9f2036a4263d4fe2350073",
+      "tools/r37/objective37.py": "94be6c8773a0931e4ea6d40017afeae4dc3aa33cf8a755c151caeb9a7c5fb80d"
+    }
+  },
+  "direct": {
+    "causal": {
+      "isolated": true,
+      "prefix": 0.0,
+      "records": 32,
+      "restart": 3.6954879760742188e-06
+    },
+    "gradient": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "mechanics": {
+      "displacement": 4.336808689942018e-21,
+      "integral": 6.661338147750939e-16,
+      "momentum": 6.505213034913027e-19
+    },
+    "parameters": 922810,
+    "peak_mib": 431,
+    "source": {
+      "tools/r37/moment37.py": "896f090d8acc44aef350d9ad239cd46f1c6baaaefdf2466043e47f93e0eddb62",
+      "tools/r37/moment_fit37.py": "d0eecc42d162f05f8d59ec888fb19a53340710e6ca933e9bfb5b2269779a552a",
+      "tools/r37/moment_inputs37.py": "d21e0ee0ef05e089c0c632f012800dcf797de9dd3e029c3d7c57123e654b6537",
+      "tools/r37/motor37.py": "0cb7053ff147b7ffac6bf5767bb905ab6ff6b5723a9f2036a4263d4fe2350073",
+      "tools/r37/objective37.py": "94be6c8773a0931e4ea6d40017afeae4dc3aa33cf8a755c151caeb9a7c5fb80d"
+    }
+  },
+  "moment": {
+    "causal": {
+      "isolated": true,
+      "prefix": 0.0,
+      "records": 32,
+      "restart": 2.514570951461792e-07
+    },
+    "gradient": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "mechanics": {
+      "displacement": 4.336808689942018e-21,
+      "integral": 6.661338147750939e-16,
+      "momentum": 6.505213034913027e-19
+    },
+    "parameters": 922810,
+    "peak_mib": 438,
+    "source": {
+      "tools/r37/moment37.py": "896f090d8acc44aef350d9ad239cd46f1c6baaaefdf2466043e47f93e0eddb62",
+      "tools/r37/moment_fit37.py": "d0eecc42d162f05f8d59ec888fb19a53340710e6ca933e9bfb5b2269779a552a",
+      "tools/r37/moment_inputs37.py": "d21e0ee0ef05e089c0c632f012800dcf797de9dd3e029c3d7c57123e654b6537",
+      "tools/r37/motor37.py": "0cb7053ff147b7ffac6bf5767bb905ab6ff6b5723a9f2036a4263d4fe2350073",
+      "tools/r37/objective37.py": "94be6c8773a0931e4ea6d40017afeae4dc3aa33cf8a755c151caeb9a7c5fb80d"
+    }
+  },
+  "nolabel": {
+    "causal": {
+      "isolated": true,
+      "prefix": 0.0,
+      "records": 32,
+      "restart": 1.2699514627456665e-05
+    },
+    "gradient": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "mechanics": {
+      "displacement": 4.336808689942018e-21,
+      "integral": 6.661338147750939e-16,
+      "momentum": 6.505213034913027e-19
+    },
+    "parameters": 922810,
+    "peak_mib": 438,
+    "source": {
+      "tools/r37/moment37.py": "896f090d8acc44aef350d9ad239cd46f1c6baaaefdf2466043e47f93e0eddb62",
+      "tools/r37/moment_fit37.py": "d0eecc42d162f05f8d59ec888fb19a53340710e6ca933e9bfb5b2269779a552a",
+      "tools/r37/moment_inputs37.py": "d21e0ee0ef05e089c0c632f012800dcf797de9dd3e029c3d7c57123e654b6537",
+      "tools/r37/motor37.py": "0cb7053ff147b7ffac6bf5767bb905ab6ff6b5723a9f2036a4263d4fe2350073",
+      "tools/r37/objective37.py": "94be6c8773a0931e4ea6d40017afeae4dc3aa33cf8a755c151caeb9a7c5fb80d"
+    }
+  },
+  "uncoupled": {
+    "causal": {
+      "isolated": true,
+      "prefix": 0.0,
+      "records": 32,
+      "restart": 9.926734492182732e-07
+    },
+    "gradient": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "mechanics": {
+      "displacement": 4.336808689942018e-21,
+      "integral": 6.661338147750939e-16,
+      "momentum": 6.505213034913027e-19
+    },
+    "parameters": 922810,
+    "peak_mib": 438,
+    "source": {
+      "tools/r37/moment37.py": "896f090d8acc44aef350d9ad239cd46f1c6baaaefdf2466043e47f93e0eddb62",
+      "tools/r37/moment_fit37.py": "d0eecc42d162f05f8d59ec888fb19a53340710e6ca933e9bfb5b2269779a552a",
+      "tools/r37/moment_inputs37.py": "d21e0ee0ef05e089c0c632f012800dcf797de9dd3e029c3d7c57123e654b6537",
+      "tools/r37/motor37.py": "0cb7053ff147b7ffac6bf5767bb905ab6ff6b5723a9f2036a4263d4fe2350073",
+      "tools/r37/objective37.py": "94be6c8773a0931e4ea6d40017afeae4dc3aa33cf8a755c151caeb9a7c5fb80d"
+    }
+  }
+}

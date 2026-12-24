@@ -1,0 +1,87 @@
+{
+  "quadrature_0_moment": {
+    "after": [
+      "moment_input_0_6101",
+      "moment_input_0_0"
+    ],
+    "args": [
+      "moment_fit37.py",
+      "moment"
+    ],
+    "cpu": 1,
+    "disk": 60,
+    "gpu": 7200,
+    "out": [
+      "moments/pilot_moment.json"
+    ],
+    "ram": 4600
+  },
+  "quadrature_1_constant": {
+    "after": [
+      "moment_input_0_6101",
+      "moment_input_0_0"
+    ],
+    "args": [
+      "moment_fit37.py",
+      "constant"
+    ],
+    "cpu": 1,
+    "disk": 60,
+    "gpu": 7200,
+    "out": [
+      "moments/pilot_constant.json"
+    ],
+    "ram": 4600
+  },
+  "quadrature_2_direct": {
+    "after": [
+      "moment_input_0_6101",
+      "moment_input_0_0"
+    ],
+    "args": [
+      "moment_fit37.py",
+      "direct"
+    ],
+    "cpu": 1,
+    "disk": 60,
+    "gpu": 7200,
+    "out": [
+      "moments/pilot_direct.json"
+    ],
+    "ram": 4600
+  },
+  "quadrature_3_nolabel": {
+    "after": [
+      "moment_input_0_6101",
+      "moment_input_0_0"
+    ],
+    "args": [
+      "moment_fit37.py",
+      "nolabel"
+    ],
+    "cpu": 1,
+    "disk": 60,
+    "gpu": 7200,
+    "out": [
+      "moments/pilot_nolabel.json"
+    ],
+    "ram": 4600
+  },
+  "quadrature_4_uncoupled": {
+    "after": [
+      "moment_input_0_6101",
+      "moment_input_0_0"
+    ],
+    "args": [
+      "moment_fit37.py",
+      "uncoupled"
+    ],
+    "cpu": 1,
+    "disk": 60,
+    "gpu": 7200,
+    "out": [
+      "moments/pilot_uncoupled.json"
+    ],
+    "ram": 4600
+  }
+}

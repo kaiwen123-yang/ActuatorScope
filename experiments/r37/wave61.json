@@ -1,0 +1,482 @@
+{
+  "fitmoment_0_6101_moment": {
+    "after": [
+      "quadrature_0_moment",
+      "quadrature_1_constant",
+      "quadrature_2_direct",
+      "quadrature_3_nolabel",
+      "quadrature_4_uncoupled",
+      "moment_input_0_0",
+      "moment_input_0_6101",
+      "moment_input_1_0",
+      "moment_input_1_6101",
+      "moment_input_2_0",
+      "moment_input_2_6101",
+      "moment_input_3_0",
+      "moment_input_3_6101",
+      "moment_input_4_0",
+      "moment_input_4_6101"
+    ],
+    "args": [
+      "moment_train37.py",
+      "moment",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 190,
+    "gpu": 5800,
+    "out": [
+      "moments/models/moment_6101.json",
+      "moments/models/moment_6101.pt"
+    ],
+    "ram": 7100
+  },
+  "fitmoment_0_6102_moment": {
+    "after": [
+      "quadrature_0_moment",
+      "quadrature_1_constant",
+      "quadrature_2_direct",
+      "quadrature_3_nolabel",
+      "quadrature_4_uncoupled",
+      "moment_input_0_0",
+      "moment_input_0_6102",
+      "moment_input_1_0",
+      "moment_input_1_6102",
+      "moment_input_2_0",
+      "moment_input_2_6102",
+      "moment_input_3_0",
+      "moment_input_3_6102",
+      "moment_input_4_0",
+      "moment_input_4_6102"
+    ],
+    "args": [
+      "moment_train37.py",
+      "moment",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 190,
+    "gpu": 5800,
+    "out": [
+      "moments/models/moment_6102.json",
+      "moments/models/moment_6102.pt"
+    ],
+    "ram": 7100
+  },
+  "fitmoment_0_6103_moment": {
+    "after": [
+      "quadrature_0_moment",
+      "quadrature_1_constant",
+      "quadrature_2_direct",
+      "quadrature_3_nolabel",
+      "quadrature_4_uncoupled",
+      "moment_input_0_0",
+      "moment_input_0_6103",
+      "moment_input_1_0",
+      "moment_input_1_6103",
+      "moment_input_2_0",
+      "moment_input_2_6103",
+      "moment_input_3_0",
+      "moment_input_3_6103",
+      "moment_input_4_0",
+      "moment_input_4_6103"
+    ],
+    "args": [
+      "moment_train37.py",
+      "moment",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 190,
+    "gpu": 5800,
+    "out": [
+      "moments/models/moment_6103.json",
+      "moments/models/moment_6103.pt"
+    ],
+    "ram": 7100
+  },
+  "fitmoment_1_6101_constant": {
+    "after": [
+      "quadrature_0_moment",
+      "quadrature_1_constant",
+      "quadrature_2_direct",
+      "quadrature_3_nolabel",
+      "quadrature_4_uncoupled",
+      "moment_input_0_0",
+      "moment_input_0_6101",
+      "moment_input_1_0",
+      "moment_input_1_6101",
+      "moment_input_2_0",
+      "moment_input_2_6101",
+      "moment_input_3_0",
+      "moment_input_3_6101",
+      "moment_input_4_0",
+      "moment_input_4_6101"
+    ],
+    "args": [
+      "moment_train37.py",
+      "constant",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 190,
+    "gpu": 5800,
+    "out": [
+      "moments/models/constant_6101.json",
+      "moments/models/constant_6101.pt"
+    ],
+    "ram": 7100
+  },
+  "fitmoment_1_6102_constant": {
+    "after": [
+      "quadrature_0_moment",
+      "quadrature_1_constant",
+      "quadrature_2_direct",
+      "quadrature_3_nolabel",
+      "quadrature_4_uncoupled",
+      "moment_input_0_0",
+      "moment_input_0_6102",
+      "moment_input_1_0",
+      "moment_input_1_6102",
+      "moment_input_2_0",
+      "moment_input_2_6102",
+      "moment_input_3_0",
+      "moment_input_3_6102",
+      "moment_input_4_0",
+      "moment_input_4_6102"
+    ],
+    "args": [
+      "moment_train37.py",
+      "constant",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 190,
+    "gpu": 5800,
+    "out": [
+      "moments/models/constant_6102.json",
+      "moments/models/constant_6102.pt"
+    ],
+    "ram": 7100
+  },
+  "fitmoment_1_6103_constant": {
+    "after": [
+      "quadrature_0_moment",
+      "quadrature_1_constant",
+      "quadrature_2_direct",
+      "quadrature_3_nolabel",
+      "quadrature_4_uncoupled",
+      "moment_input_0_0",
+      "moment_input_0_6103",
+      "moment_input_1_0",
+      "moment_input_1_6103",
+      "moment_input_2_0",
+      "moment_input_2_6103",
+      "moment_input_3_0",
+      "moment_input_3_6103",
+      "moment_input_4_0",
+      "moment_input_4_6103"
+    ],
+    "args": [
+      "moment_train37.py",
+      "constant",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 190,
+    "gpu": 5800,
+    "out": [
+      "moments/models/constant_6103.json",
+      "moments/models/constant_6103.pt"
+    ],
+    "ram": 7100
+  },
+  "fitmoment_2_6101_direct": {
+    "after": [
+      "quadrature_0_moment",
+      "quadrature_1_constant",
+      "quadrature_2_direct",
+      "quadrature_3_nolabel",
+      "quadrature_4_uncoupled",
+      "moment_input_0_0",
+      "moment_input_0_6101",
+      "moment_input_1_0",
+      "moment_input_1_6101",
+      "moment_input_2_0",
+      "moment_input_2_6101",
+      "moment_input_3_0",
+      "moment_input_3_6101",
+      "moment_input_4_0",
+      "moment_input_4_6101"
+    ],
+    "args": [
+      "moment_train37.py",
+      "direct",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 190,
+    "gpu": 5800,
+    "out": [
+      "moments/models/direct_6101.json",
+      "moments/models/direct_6101.pt"
+    ],
+    "ram": 7100
+  },
+  "fitmoment_2_6102_direct": {
+    "after": [
+      "quadrature_0_moment",
+      "quadrature_1_constant",
+      "quadrature_2_direct",
+      "quadrature_3_nolabel",
+      "quadrature_4_uncoupled",
+      "moment_input_0_0",
+      "moment_input_0_6102",
+      "moment_input_1_0",
+      "moment_input_1_6102",
+      "moment_input_2_0",
+      "moment_input_2_6102",
+      "moment_input_3_0",
+      "moment_input_3_6102",
+      "moment_input_4_0",
+      "moment_input_4_6102"
+    ],
+    "args": [
+      "moment_train37.py",
+      "direct",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 190,
+    "gpu": 5800,
+    "out": [
+      "moments/models/direct_6102.json",
+      "moments/models/direct_6102.pt"
+    ],
+    "ram": 7100
+  },
+  "fitmoment_2_6103_direct": {
+    "after": [
+      "quadrature_0_moment",
+      "quadrature_1_constant",
+      "quadrature_2_direct",
+      "quadrature_3_nolabel",
+      "quadrature_4_uncoupled",
+      "moment_input_0_0",
+      "moment_input_0_6103",
+      "moment_input_1_0",
+      "moment_input_1_6103",
+      "moment_input_2_0",
+      "moment_input_2_6103",
+      "moment_input_3_0",
+      "moment_input_3_6103",
+      "moment_input_4_0",
+      "moment_input_4_6103"
+    ],
+    "args": [
+      "moment_train37.py",
+      "direct",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 190,
+    "gpu": 5800,
+    "out": [
+      "moments/models/direct_6103.json",
+      "moments/models/direct_6103.pt"
+    ],
+    "ram": 7100
+  },
+  "fitmoment_3_6101_nolabel": {
+    "after": [
+      "quadrature_0_moment",
+      "quadrature_1_constant",
+      "quadrature_2_direct",
+      "quadrature_3_nolabel",
+      "quadrature_4_uncoupled",
+      "moment_input_0_0",
+      "moment_input_0_6101",
+      "moment_input_1_0",
+      "moment_input_1_6101",
+      "moment_input_2_0",
+      "moment_input_2_6101",
+      "moment_input_3_0",
+      "moment_input_3_6101",
+      "moment_input_4_0",
+      "moment_input_4_6101"
+    ],
+    "args": [
+      "moment_train37.py",
+      "nolabel",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 190,
+    "gpu": 5800,
+    "out": [
+      "moments/models/nolabel_6101.json",
+      "moments/models/nolabel_6101.pt"
+    ],
+    "ram": 7100
+  },
+  "fitmoment_3_6102_nolabel": {
+    "after": [
+      "quadrature_0_moment",
+      "quadrature_1_constant",
+      "quadrature_2_direct",
+      "quadrature_3_nolabel",
+      "quadrature_4_uncoupled",
+      "moment_input_0_0",
+      "moment_input_0_6102",
+      "moment_input_1_0",
+      "moment_input_1_6102",
+      "moment_input_2_0",
+      "moment_input_2_6102",
+      "moment_input_3_0",
+      "moment_input_3_6102",
+      "moment_input_4_0",
+      "moment_input_4_6102"
+    ],
+    "args": [
+      "moment_train37.py",
+      "nolabel",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 190,
+    "gpu": 5800,
+    "out": [
+      "moments/models/nolabel_6102.json",
+      "moments/models/nolabel_6102.pt"
+    ],
+    "ram": 7100
+  },
+  "fitmoment_3_6103_nolabel": {
+    "after": [
+      "quadrature_0_moment",
+      "quadrature_1_constant",
+      "quadrature_2_direct",
+      "quadrature_3_nolabel",
+      "quadrature_4_uncoupled",
+      "moment_input_0_0",
+      "moment_input_0_6103",
+      "moment_input_1_0",
+      "moment_input_1_6103",
+      "moment_input_2_0",
+      "moment_input_2_6103",
+      "moment_input_3_0",
+      "moment_input_3_6103",
+      "moment_input_4_0",
+      "moment_input_4_6103"
+    ],
+    "args": [
+      "moment_train37.py",
+      "nolabel",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 190,
+    "gpu": 5800,
+    "out": [
+      "moments/models/nolabel_6103.json",
+      "moments/models/nolabel_6103.pt"
+    ],
+    "ram": 7100
+  },
+  "fitmoment_4_6101_uncoupled": {
+    "after": [
+      "quadrature_0_moment",
+      "quadrature_1_constant",
+      "quadrature_2_direct",
+      "quadrature_3_nolabel",
+      "quadrature_4_uncoupled",
+      "moment_input_0_0",
+      "moment_input_0_6101",
+      "moment_input_1_0",
+      "moment_input_1_6101",
+      "moment_input_2_0",
+      "moment_input_2_6101",
+      "moment_input_3_0",
+      "moment_input_3_6101",
+      "moment_input_4_0",
+      "moment_input_4_6101"
+    ],
+    "args": [
+      "moment_train37.py",
+      "uncoupled",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 190,
+    "gpu": 5800,
+    "out": [
+      "moments/models/uncoupled_6101.json",
+      "moments/models/uncoupled_6101.pt"
+    ],
+    "ram": 7100
+  },
+  "fitmoment_4_6102_uncoupled": {
+    "after": [
+      "quadrature_0_moment",
+      "quadrature_1_constant",
+      "quadrature_2_direct",
+      "quadrature_3_nolabel",
+      "quadrature_4_uncoupled",
+      "moment_input_0_0",
+      "moment_input_0_6102",
+      "moment_input_1_0",
+      "moment_input_1_6102",
+      "moment_input_2_0",
+      "moment_input_2_6102",
+      "moment_input_3_0",
+      "moment_input_3_6102",
+      "moment_input_4_0",
+      "moment_input_4_6102"
+    ],
+    "args": [
+      "moment_train37.py",
+      "uncoupled",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 190,
+    "gpu": 5800,
+    "out": [
+      "moments/models/uncoupled_6102.json",
+      "moments/models/uncoupled_6102.pt"
+    ],
+    "ram": 7100
+  },
+  "fitmoment_4_6103_uncoupled": {
+    "after": [
+      "quadrature_0_moment",
+      "quadrature_1_constant",
+      "quadrature_2_direct",
+      "quadrature_3_nolabel",
+      "quadrature_4_uncoupled",
+      "moment_input_0_0",
+      "moment_input_0_6103",
+      "moment_input_1_0",
+      "moment_input_1_6103",
+      "moment_input_2_0",
+      "moment_input_2_6103",
+      "moment_input_3_0",
+      "moment_input_3_6103",
+      "moment_input_4_0",
+      "moment_input_4_6103"
+    ],
+    "args": [
+      "moment_train37.py",
+      "uncoupled",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 190,
+    "gpu": 5800,
+    "out": [
+      "moments/models/uncoupled_6103.json",
+      "moments/models/uncoupled_6103.pt"
+    ],
+    "ram": 7100
+  }
+}
