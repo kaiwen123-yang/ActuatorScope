@@ -1,0 +1,9 @@
+{
+  "arms": 16,
+  "first_gap": 0.0,
+  "inherited_gap": 0.0,
+  "source": {
+    "tools/r37/burden_eval37.py": "f723c69741eced7ff3fc5e5974b7d14610d2bb9092c43cb476bb16364e986faa",
+    "tools/r37/burden_loop37.py": "5523a9b0b3d4420acba449780c1cbbca37925a1632088ba0966a8cba88ee3254"
+  }
+}

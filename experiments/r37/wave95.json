@@ -1,0 +1,37 @@
+{
+  "cost_control_dev": {
+    "after": [
+      "effort_table"
+    ],
+    "args": [
+      "burden_loop37.py",
+      "base"
+    ],
+    "cpu": 2,
+    "disk": 100,
+    "out": [
+      "burden/loop/dev_release.json",
+      "burden/loop/dev_loaded.json",
+      "burden/loop/dev_rotating.json",
+      "burden/loop/dev_shift.json"
+    ],
+    "ram": 2600
+  },
+  "cost_control_test": {
+    "after": [
+      "force_0_6101_paired",
+      "phase_composition"
+    ],
+    "args": [
+      "burden_loop37.py",
+      "check"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "gpu": 5300,
+    "out": [
+      "burden/loop/check.json"
+    ],
+    "ram": 3700
+  }
+}

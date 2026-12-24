@@ -9,7 +9,8 @@ from pathlib import Path
 from base37 import D,TOP,sha,get,write,SEEDS
 
 DEST=TOP/'experiments/r37'
-REPORTS=dict(live='online/report',solo='online/episodes/report',delay='latency/report',
+REPORTS=dict(force='burden/report',forcecontrol='burden/loop/report',
+        live='online/report',solo='online/episodes/report',delay='latency/report',
         audit='audit/ambiguity_primary',common='audit/ambiguity_new',
         held='moments/fresh/report',endpoints='moments/fresh/control/report',
         physics='moments/report',split='results/split_primary',breakdown='results/split_full',
@@ -88,7 +89,7 @@ def export(alias):
 
 
 def training(which):
-    stage={'core':6,'b1':6,'b2':23,'b4':48,'b6':61}[which]
+    stage={'core':6,'b1':6,'b2':23,'b4':48,'b6':61,'c15':91}[which]
     jobs=get(DEST/f'wave{stage}.json')
     rows=[];history=[]
     for k,job in jobs.items():
@@ -105,17 +106,17 @@ def training(which):
             assert sha(f)==receipt['outputs'][str(f.relative_to(D))]
         assert desc['sha']==sha(weights)
         log=desc['curve']
-        rounds={'core':24,'b1':24,'b2':8,'b4':16,'b6':12}[which]
+        rounds={'core':24,'b1':24,'b2':8,'b4':16,'b6':12,'c15':20}[which]
         assert len(log)==rounds and [z['epoch']for z in log]==list(range(1,rounds+1))
         peak=desc.get('peak_mib',desc.get('peak',max(x.get('peak',0)for x in log)))
         params=desc.get('params',desc.get('parameters',592935))
         steps=desc.get('steps',desc.get('updates'))
-        assert steps==(4608 if stage==6 else 2304 if stage==61 else 768)
+        assert steps==(4608 if stage==6 else 2304 if stage==61 else 960 if stage==91 else 768)
         key=[method,seed,extra[0]if extra else 'default']
         rows.append(key+[params,steps,rounds,peak,log[-1]['seconds'],desc['sha'],sha(info),receipt['source']])
         for v in log:
             history.append(key+[v['epoch'],v['seconds'],json.dumps(v['train']),json.dumps(v.get('valid',v.get('val')))])
-    assert len(rows)=={'core':9,'b1':36,'b2':24,'b4':12,'b6':15}[which]
+    assert len(rows)=={'core':9,'b1':36,'b2':24,'b4':12,'b6':15,'c15':12}[which]
     ids=['method','seed','version']
     emit_table(which+'_weights',ids+['parameters','updates','epochs','peak_MiB','elapsed_s',
                           'weight_sha256','record_sha256','script_sha256'],rows)

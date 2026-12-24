@@ -1,0 +1,1190 @@
+{
+  "effort_loop_0_0_0_6101_raw_pulse": {
+    "after": [
+      "cost_control_dev",
+      "cost_control_test"
+    ],
+    "args": [
+      "burden_loop37.py",
+      "raw",
+      "6101",
+      "pulse"
+    ],
+    "cpu": 1,
+    "disk": 75,
+    "gpu": 8900,
+    "out": [
+      "burden/loop/raw_6101_pulse_release.json",
+      "burden/loop/raw_6101_pulse_loaded.json",
+      "burden/loop/raw_6101_pulse_rotating.json",
+      "burden/loop/raw_6101_pulse_shift.json"
+    ],
+    "ram": 5200
+  },
+  "effort_loop_0_0_1_6101_raw_retain": {
+    "after": [
+      "cost_control_dev",
+      "cost_control_test"
+    ],
+    "args": [
+      "burden_loop37.py",
+      "raw",
+      "6101",
+      "retain"
+    ],
+    "cpu": 1,
+    "disk": 75,
+    "gpu": 8900,
+    "out": [
+      "burden/loop/raw_6101_retain_release.json",
+      "burden/loop/raw_6101_retain_loaded.json",
+      "burden/loop/raw_6101_retain_rotating.json",
+      "burden/loop/raw_6101_retain_shift.json"
+    ],
+    "ram": 5200
+  },
+  "effort_loop_0_1_0_6101_envelope_pulse": {
+    "after": [
+      "cost_control_dev",
+      "cost_control_test"
+    ],
+    "args": [
+      "burden_loop37.py",
+      "envelope",
+      "6101",
+      "pulse"
+    ],
+    "cpu": 1,
+    "disk": 75,
+    "gpu": 8900,
+    "out": [
+      "burden/loop/envelope_6101_pulse_release.json",
+      "burden/loop/envelope_6101_pulse_loaded.json",
+      "burden/loop/envelope_6101_pulse_rotating.json",
+      "burden/loop/envelope_6101_pulse_shift.json"
+    ],
+    "ram": 5200
+  },
+  "effort_loop_0_1_1_6101_envelope_retain": {
+    "after": [
+      "cost_control_dev",
+      "cost_control_test"
+    ],
+    "args": [
+      "burden_loop37.py",
+      "envelope",
+      "6101",
+      "retain"
+    ],
+    "cpu": 1,
+    "disk": 75,
+    "gpu": 8900,
+    "out": [
+      "burden/loop/envelope_6101_retain_release.json",
+      "burden/loop/envelope_6101_retain_loaded.json",
+      "burden/loop/envelope_6101_retain_rotating.json",
+      "burden/loop/envelope_6101_retain_shift.json"
+    ],
+    "ram": 5200
+  },
+  "effort_loop_0_2_0_6101_analytic_pulse": {
+    "after": [
+      "cost_control_dev",
+      "cost_control_test"
+    ],
+    "args": [
+      "burden_loop37.py",
+      "analytic",
+      "6101",
+      "pulse"
+    ],
+    "cpu": 1,
+    "disk": 75,
+    "gpu": 8900,
+    "out": [
+      "burden/loop/analytic_6101_pulse_release.json",
+      "burden/loop/analytic_6101_pulse_loaded.json",
+      "burden/loop/analytic_6101_pulse_rotating.json",
+      "burden/loop/analytic_6101_pulse_shift.json"
+    ],
+    "ram": 5200
+  },
+  "effort_loop_0_2_1_6101_analytic_retain": {
+    "after": [
+      "cost_control_dev",
+      "cost_control_test"
+    ],
+    "args": [
+      "burden_loop37.py",
+      "analytic",
+      "6101",
+      "retain"
+    ],
+    "cpu": 1,
+    "disk": 75,
+    "gpu": 8900,
+    "out": [
+      "burden/loop/analytic_6101_retain_release.json",
+      "burden/loop/analytic_6101_retain_loaded.json",
+      "burden/loop/analytic_6101_retain_rotating.json",
+      "burden/loop/analytic_6101_retain_shift.json"
+    ],
+    "ram": 5200
+  },
+  "effort_loop_0_3_0_6101_paired_pulse": {
+    "after": [
+      "cost_control_dev",
+      "cost_control_test"
+    ],
+    "args": [
+      "burden_loop37.py",
+      "paired",
+      "6101",
+      "pulse"
+    ],
+    "cpu": 1,
+    "disk": 75,
+    "gpu": 8900,
+    "out": [
+      "burden/loop/paired_6101_pulse_release.json",
+      "burden/loop/paired_6101_pulse_loaded.json",
+      "burden/loop/paired_6101_pulse_rotating.json",
+      "burden/loop/paired_6101_pulse_shift.json"
+    ],
+    "ram": 5200
+  },
+  "effort_loop_0_3_1_6101_paired_retain": {
+    "after": [
+      "cost_control_dev",
+      "cost_control_test"
+    ],
+    "args": [
+      "burden_loop37.py",
+      "paired",
+      "6101",
+      "retain"
+    ],
+    "cpu": 1,
+    "disk": 75,
+    "gpu": 8900,
+    "out": [
+      "burden/loop/paired_6101_retain_release.json",
+      "burden/loop/paired_6101_retain_loaded.json",
+      "burden/loop/paired_6101_retain_rotating.json",
+      "burden/loop/paired_6101_retain_shift.json"
+    ],
+    "ram": 5200
+  },
+  "effort_loop_0_4_0_6101_action_pulse": {
+    "after": [
+      "cost_control_dev",
+      "cost_control_test"
+    ],
+    "args": [
+      "burden_loop37.py",
+      "action",
+      "6101",
+      "pulse"
+    ],
+    "cpu": 1,
+    "disk": 75,
+    "gpu": 8900,
+    "out": [
+      "burden/loop/action_6101_pulse_release.json",
+      "burden/loop/action_6101_pulse_loaded.json",
+      "burden/loop/action_6101_pulse_rotating.json",
+      "burden/loop/action_6101_pulse_shift.json"
+    ],
+    "ram": 5200
+  },
+  "effort_loop_0_4_1_6101_action_retain": {
+    "after": [
+      "cost_control_dev",
+      "cost_control_test"
+    ],
+    "args": [
+      "burden_loop37.py",
+      "action",
+      "6101",
+      "retain"
+    ],
+    "cpu": 1,
+    "disk": 75,
+    "gpu": 8900,
+    "out": [
+      "burden/loop/action_6101_retain_release.json",
+      "burden/loop/action_6101_retain_loaded.json",
+      "burden/loop/action_6101_retain_rotating.json",
+      "burden/loop/action_6101_retain_shift.json"
+    ],
+    "ram": 5200
+  },
+  "effort_loop_0_5_0_6101_absolute_pulse": {
+    "after": [
+      "cost_control_dev",
+      "cost_control_test"
+    ],
+    "args": [
+      "burden_loop37.py",
+      "absolute",
+      "6101",
+      "pulse"
+    ],
+    "cpu": 1,
+    "disk": 75,
+    "gpu": 8900,
+    "out": [
+      "burden/loop/absolute_6101_pulse_release.json",
+      "burden/loop/absolute_6101_pulse_loaded.json",
+      "burden/loop/absolute_6101_pulse_rotating.json",
+      "burden/loop/absolute_6101_pulse_shift.json"
+    ],
+    "ram": 5200
+  },
+  "effort_loop_0_5_1_6101_absolute_retain": {
+    "after": [
+      "cost_control_dev",
+      "cost_control_test"
+    ],
+    "args": [
+      "burden_loop37.py",
+      "absolute",
+      "6101",
+      "retain"
+    ],
+    "cpu": 1,
+    "disk": 75,
+    "gpu": 8900,
+    "out": [
+      "burden/loop/absolute_6101_retain_release.json",
+      "burden/loop/absolute_6101_retain_loaded.json",
+      "burden/loop/absolute_6101_retain_rotating.json",
+      "burden/loop/absolute_6101_retain_shift.json"
+    ],
+    "ram": 5200
+  },
+  "effort_loop_0_6_0_6101_packet_pulse": {
+    "after": [
+      "cost_control_dev",
+      "cost_control_test"
+    ],
+    "args": [
+      "burden_loop37.py",
+      "packet",
+      "6101",
+      "pulse"
+    ],
+    "cpu": 1,
+    "disk": 75,
+    "gpu": 8900,
+    "out": [
+      "burden/loop/packet_6101_pulse_release.json",
+      "burden/loop/packet_6101_pulse_loaded.json",
+      "burden/loop/packet_6101_pulse_rotating.json",
+      "burden/loop/packet_6101_pulse_shift.json"
+    ],
+    "ram": 5200
+  },
+  "effort_loop_0_6_1_6101_packet_retain": {
+    "after": [
+      "cost_control_dev",
+      "cost_control_test"
+    ],
+    "args": [
+      "burden_loop37.py",
+      "packet",
+      "6101",
+      "retain"
+    ],
+    "cpu": 1,
+    "disk": 75,
+    "gpu": 8900,
+    "out": [
+      "burden/loop/packet_6101_retain_release.json",
+      "burden/loop/packet_6101_retain_loaded.json",
+      "burden/loop/packet_6101_retain_rotating.json",
+      "burden/loop/packet_6101_retain_shift.json"
+    ],
+    "ram": 5200
+  },
+  "effort_loop_0_7_0_6101_shaft_pulse": {
+    "after": [
+      "cost_control_dev",
+      "cost_control_test"
+    ],
+    "args": [
+      "burden_loop37.py",
+      "shaft",
+      "6101",
+      "pulse"
+    ],
+    "cpu": 1,
+    "disk": 75,
+    "gpu": 8900,
+    "out": [
+      "burden/loop/shaft_6101_pulse_release.json",
+      "burden/loop/shaft_6101_pulse_loaded.json",
+      "burden/loop/shaft_6101_pulse_rotating.json",
+      "burden/loop/shaft_6101_pulse_shift.json"
+    ],
+    "ram": 5200
+  },
+  "effort_loop_0_7_1_6101_shaft_retain": {
+    "after": [
+      "cost_control_dev",
+      "cost_control_test"
+    ],
+    "args": [
+      "burden_loop37.py",
+      "shaft",
+      "6101",
+      "retain"
+    ],
+    "cpu": 1,
+    "disk": 75,
+    "gpu": 8900,
+    "out": [
+      "burden/loop/shaft_6101_retain_release.json",
+      "burden/loop/shaft_6101_retain_loaded.json",
+      "burden/loop/shaft_6101_retain_rotating.json",
+      "burden/loop/shaft_6101_retain_shift.json"
+    ],
+    "ram": 5200
+  },
+  "effort_loop_0_8_0_6101_current_pulse": {
+    "after": [
+      "cost_control_dev",
+      "cost_control_test"
+    ],
+    "args": [
+      "burden_loop37.py",
+      "current",
+      "6101",
+      "pulse"
+    ],
+    "cpu": 1,
+    "disk": 75,
+    "gpu": 8900,
+    "out": [
+      "burden/loop/current_6101_pulse_release.json",
+      "burden/loop/current_6101_pulse_loaded.json",
+      "burden/loop/current_6101_pulse_rotating.json",
+      "burden/loop/current_6101_pulse_shift.json"
+    ],
+    "ram": 5200
+  },
+  "effort_loop_0_8_1_6101_current_retain": {
+    "after": [
+      "cost_control_dev",
+      "cost_control_test"
+    ],
+    "args": [
+      "burden_loop37.py",
+      "current",
+      "6101",
+      "retain"
+    ],
+    "cpu": 1,
+    "disk": 75,
+    "gpu": 8900,
+    "out": [
+      "burden/loop/current_6101_retain_release.json",
+      "burden/loop/current_6101_retain_loaded.json",
+      "burden/loop/current_6101_retain_rotating.json",
+      "burden/loop/current_6101_retain_shift.json"
+    ],
+    "ram": 5200
+  },
+  "effort_loop_1_0_0_6102_raw_pulse": {
+    "after": [
+      "cost_control_dev",
+      "cost_control_test"
+    ],
+    "args": [
+      "burden_loop37.py",
+      "raw",
+      "6102",
+      "pulse"
+    ],
+    "cpu": 1,
+    "disk": 75,
+    "gpu": 8900,
+    "out": [
+      "burden/loop/raw_6102_pulse_release.json",
+      "burden/loop/raw_6102_pulse_loaded.json",
+      "burden/loop/raw_6102_pulse_rotating.json",
+      "burden/loop/raw_6102_pulse_shift.json"
+    ],
+    "ram": 5200
+  },
+  "effort_loop_1_0_1_6102_raw_retain": {
+    "after": [
+      "cost_control_dev",
+      "cost_control_test"
+    ],
+    "args": [
+      "burden_loop37.py",
+      "raw",
+      "6102",
+      "retain"
+    ],
+    "cpu": 1,
+    "disk": 75,
+    "gpu": 8900,
+    "out": [
+      "burden/loop/raw_6102_retain_release.json",
+      "burden/loop/raw_6102_retain_loaded.json",
+      "burden/loop/raw_6102_retain_rotating.json",
+      "burden/loop/raw_6102_retain_shift.json"
+    ],
+    "ram": 5200
+  },
+  "effort_loop_1_1_0_6102_envelope_pulse": {
+    "after": [
+      "cost_control_dev",
+      "cost_control_test"
+    ],
+    "args": [
+      "burden_loop37.py",
+      "envelope",
+      "6102",
+      "pulse"
+    ],
+    "cpu": 1,
+    "disk": 75,
+    "gpu": 8900,
+    "out": [
+      "burden/loop/envelope_6102_pulse_release.json",
+      "burden/loop/envelope_6102_pulse_loaded.json",
+      "burden/loop/envelope_6102_pulse_rotating.json",
+      "burden/loop/envelope_6102_pulse_shift.json"
+    ],
+    "ram": 5200
+  },
+  "effort_loop_1_1_1_6102_envelope_retain": {
+    "after": [
+      "cost_control_dev",
+      "cost_control_test"
+    ],
+    "args": [
+      "burden_loop37.py",
+      "envelope",
+      "6102",
+      "retain"
+    ],
+    "cpu": 1,
+    "disk": 75,
+    "gpu": 8900,
+    "out": [
+      "burden/loop/envelope_6102_retain_release.json",
+      "burden/loop/envelope_6102_retain_loaded.json",
+      "burden/loop/envelope_6102_retain_rotating.json",
+      "burden/loop/envelope_6102_retain_shift.json"
+    ],
+    "ram": 5200
+  },
+  "effort_loop_1_2_0_6102_analytic_pulse": {
+    "after": [
+      "cost_control_dev",
+      "cost_control_test"
+    ],
+    "args": [
+      "burden_loop37.py",
+      "analytic",
+      "6102",
+      "pulse"
+    ],
+    "cpu": 1,
+    "disk": 75,
+    "gpu": 8900,
+    "out": [
+      "burden/loop/analytic_6102_pulse_release.json",
+      "burden/loop/analytic_6102_pulse_loaded.json",
+      "burden/loop/analytic_6102_pulse_rotating.json",
+      "burden/loop/analytic_6102_pulse_shift.json"
+    ],
+    "ram": 5200
+  },
+  "effort_loop_1_2_1_6102_analytic_retain": {
+    "after": [
+      "cost_control_dev",
+      "cost_control_test"
+    ],
+    "args": [
+      "burden_loop37.py",
+      "analytic",
+      "6102",
+      "retain"
+    ],
+    "cpu": 1,
+    "disk": 75,
+    "gpu": 8900,
+    "out": [
+      "burden/loop/analytic_6102_retain_release.json",
+      "burden/loop/analytic_6102_retain_loaded.json",
+      "burden/loop/analytic_6102_retain_rotating.json",
+      "burden/loop/analytic_6102_retain_shift.json"
+    ],
+    "ram": 5200
+  },
+  "effort_loop_1_3_0_6102_paired_pulse": {
+    "after": [
+      "cost_control_dev",
+      "cost_control_test"
+    ],
+    "args": [
+      "burden_loop37.py",
+      "paired",
+      "6102",
+      "pulse"
+    ],
+    "cpu": 1,
+    "disk": 75,
+    "gpu": 8900,
+    "out": [
+      "burden/loop/paired_6102_pulse_release.json",
+      "burden/loop/paired_6102_pulse_loaded.json",
+      "burden/loop/paired_6102_pulse_rotating.json",
+      "burden/loop/paired_6102_pulse_shift.json"
+    ],
+    "ram": 5200
+  },
+  "effort_loop_1_3_1_6102_paired_retain": {
+    "after": [
+      "cost_control_dev",
+      "cost_control_test"
+    ],
+    "args": [
+      "burden_loop37.py",
+      "paired",
+      "6102",
+      "retain"
+    ],
+    "cpu": 1,
+    "disk": 75,
+    "gpu": 8900,
+    "out": [
+      "burden/loop/paired_6102_retain_release.json",
+      "burden/loop/paired_6102_retain_loaded.json",
+      "burden/loop/paired_6102_retain_rotating.json",
+      "burden/loop/paired_6102_retain_shift.json"
+    ],
+    "ram": 5200
+  },
+  "effort_loop_1_4_0_6102_action_pulse": {
+    "after": [
+      "cost_control_dev",
+      "cost_control_test"
+    ],
+    "args": [
+      "burden_loop37.py",
+      "action",
+      "6102",
+      "pulse"
+    ],
+    "cpu": 1,
+    "disk": 75,
+    "gpu": 8900,
+    "out": [
+      "burden/loop/action_6102_pulse_release.json",
+      "burden/loop/action_6102_pulse_loaded.json",
+      "burden/loop/action_6102_pulse_rotating.json",
+      "burden/loop/action_6102_pulse_shift.json"
+    ],
+    "ram": 5200
+  },
+  "effort_loop_1_4_1_6102_action_retain": {
+    "after": [
+      "cost_control_dev",
+      "cost_control_test"
+    ],
+    "args": [
+      "burden_loop37.py",
+      "action",
+      "6102",
+      "retain"
+    ],
+    "cpu": 1,
+    "disk": 75,
+    "gpu": 8900,
+    "out": [
+      "burden/loop/action_6102_retain_release.json",
+      "burden/loop/action_6102_retain_loaded.json",
+      "burden/loop/action_6102_retain_rotating.json",
+      "burden/loop/action_6102_retain_shift.json"
+    ],
+    "ram": 5200
+  },
+  "effort_loop_1_5_0_6102_absolute_pulse": {
+    "after": [
+      "cost_control_dev",
+      "cost_control_test"
+    ],
+    "args": [
+      "burden_loop37.py",
+      "absolute",
+      "6102",
+      "pulse"
+    ],
+    "cpu": 1,
+    "disk": 75,
+    "gpu": 8900,
+    "out": [
+      "burden/loop/absolute_6102_pulse_release.json",
+      "burden/loop/absolute_6102_pulse_loaded.json",
+      "burden/loop/absolute_6102_pulse_rotating.json",
+      "burden/loop/absolute_6102_pulse_shift.json"
+    ],
+    "ram": 5200
+  },
+  "effort_loop_1_5_1_6102_absolute_retain": {
+    "after": [
+      "cost_control_dev",
+      "cost_control_test"
+    ],
+    "args": [
+      "burden_loop37.py",
+      "absolute",
+      "6102",
+      "retain"
+    ],
+    "cpu": 1,
+    "disk": 75,
+    "gpu": 8900,
+    "out": [
+      "burden/loop/absolute_6102_retain_release.json",
+      "burden/loop/absolute_6102_retain_loaded.json",
+      "burden/loop/absolute_6102_retain_rotating.json",
+      "burden/loop/absolute_6102_retain_shift.json"
+    ],
+    "ram": 5200
+  },
+  "effort_loop_1_6_0_6102_packet_pulse": {
+    "after": [
+      "cost_control_dev",
+      "cost_control_test"
+    ],
+    "args": [
+      "burden_loop37.py",
+      "packet",
+      "6102",
+      "pulse"
+    ],
+    "cpu": 1,
+    "disk": 75,
+    "gpu": 8900,
+    "out": [
+      "burden/loop/packet_6102_pulse_release.json",
+      "burden/loop/packet_6102_pulse_loaded.json",
+      "burden/loop/packet_6102_pulse_rotating.json",
+      "burden/loop/packet_6102_pulse_shift.json"
+    ],
+    "ram": 5200
+  },
+  "effort_loop_1_6_1_6102_packet_retain": {
+    "after": [
+      "cost_control_dev",
+      "cost_control_test"
+    ],
+    "args": [
+      "burden_loop37.py",
+      "packet",
+      "6102",
+      "retain"
+    ],
+    "cpu": 1,
+    "disk": 75,
+    "gpu": 8900,
+    "out": [
+      "burden/loop/packet_6102_retain_release.json",
+      "burden/loop/packet_6102_retain_loaded.json",
+      "burden/loop/packet_6102_retain_rotating.json",
+      "burden/loop/packet_6102_retain_shift.json"
+    ],
+    "ram": 5200
+  },
+  "effort_loop_1_7_0_6102_shaft_pulse": {
+    "after": [
+      "cost_control_dev",
+      "cost_control_test"
+    ],
+    "args": [
+      "burden_loop37.py",
+      "shaft",
+      "6102",
+      "pulse"
+    ],
+    "cpu": 1,
+    "disk": 75,
+    "gpu": 8900,
+    "out": [
+      "burden/loop/shaft_6102_pulse_release.json",
+      "burden/loop/shaft_6102_pulse_loaded.json",
+      "burden/loop/shaft_6102_pulse_rotating.json",
+      "burden/loop/shaft_6102_pulse_shift.json"
+    ],
+    "ram": 5200
+  },
+  "effort_loop_1_7_1_6102_shaft_retain": {
+    "after": [
+      "cost_control_dev",
+      "cost_control_test"
+    ],
+    "args": [
+      "burden_loop37.py",
+      "shaft",
+      "6102",
+      "retain"
+    ],
+    "cpu": 1,
+    "disk": 75,
+    "gpu": 8900,
+    "out": [
+      "burden/loop/shaft_6102_retain_release.json",
+      "burden/loop/shaft_6102_retain_loaded.json",
+      "burden/loop/shaft_6102_retain_rotating.json",
+      "burden/loop/shaft_6102_retain_shift.json"
+    ],
+    "ram": 5200
+  },
+  "effort_loop_1_8_0_6102_current_pulse": {
+    "after": [
+      "cost_control_dev",
+      "cost_control_test"
+    ],
+    "args": [
+      "burden_loop37.py",
+      "current",
+      "6102",
+      "pulse"
+    ],
+    "cpu": 1,
+    "disk": 75,
+    "gpu": 8900,
+    "out": [
+      "burden/loop/current_6102_pulse_release.json",
+      "burden/loop/current_6102_pulse_loaded.json",
+      "burden/loop/current_6102_pulse_rotating.json",
+      "burden/loop/current_6102_pulse_shift.json"
+    ],
+    "ram": 5200
+  },
+  "effort_loop_1_8_1_6102_current_retain": {
+    "after": [
+      "cost_control_dev",
+      "cost_control_test"
+    ],
+    "args": [
+      "burden_loop37.py",
+      "current",
+      "6102",
+      "retain"
+    ],
+    "cpu": 1,
+    "disk": 75,
+    "gpu": 8900,
+    "out": [
+      "burden/loop/current_6102_retain_release.json",
+      "burden/loop/current_6102_retain_loaded.json",
+      "burden/loop/current_6102_retain_rotating.json",
+      "burden/loop/current_6102_retain_shift.json"
+    ],
+    "ram": 5200
+  },
+  "effort_loop_2_0_0_6103_raw_pulse": {
+    "after": [
+      "cost_control_dev",
+      "cost_control_test"
+    ],
+    "args": [
+      "burden_loop37.py",
+      "raw",
+      "6103",
+      "pulse"
+    ],
+    "cpu": 1,
+    "disk": 75,
+    "gpu": 8900,
+    "out": [
+      "burden/loop/raw_6103_pulse_release.json",
+      "burden/loop/raw_6103_pulse_loaded.json",
+      "burden/loop/raw_6103_pulse_rotating.json",
+      "burden/loop/raw_6103_pulse_shift.json"
+    ],
+    "ram": 5200
+  },
+  "effort_loop_2_0_1_6103_raw_retain": {
+    "after": [
+      "cost_control_dev",
+      "cost_control_test"
+    ],
+    "args": [
+      "burden_loop37.py",
+      "raw",
+      "6103",
+      "retain"
+    ],
+    "cpu": 1,
+    "disk": 75,
+    "gpu": 8900,
+    "out": [
+      "burden/loop/raw_6103_retain_release.json",
+      "burden/loop/raw_6103_retain_loaded.json",
+      "burden/loop/raw_6103_retain_rotating.json",
+      "burden/loop/raw_6103_retain_shift.json"
+    ],
+    "ram": 5200
+  },
+  "effort_loop_2_1_0_6103_envelope_pulse": {
+    "after": [
+      "cost_control_dev",
+      "cost_control_test"
+    ],
+    "args": [
+      "burden_loop37.py",
+      "envelope",
+      "6103",
+      "pulse"
+    ],
+    "cpu": 1,
+    "disk": 75,
+    "gpu": 8900,
+    "out": [
+      "burden/loop/envelope_6103_pulse_release.json",
+      "burden/loop/envelope_6103_pulse_loaded.json",
+      "burden/loop/envelope_6103_pulse_rotating.json",
+      "burden/loop/envelope_6103_pulse_shift.json"
+    ],
+    "ram": 5200
+  },
+  "effort_loop_2_1_1_6103_envelope_retain": {
+    "after": [
+      "cost_control_dev",
+      "cost_control_test"
+    ],
+    "args": [
+      "burden_loop37.py",
+      "envelope",
+      "6103",
+      "retain"
+    ],
+    "cpu": 1,
+    "disk": 75,
+    "gpu": 8900,
+    "out": [
+      "burden/loop/envelope_6103_retain_release.json",
+      "burden/loop/envelope_6103_retain_loaded.json",
+      "burden/loop/envelope_6103_retain_rotating.json",
+      "burden/loop/envelope_6103_retain_shift.json"
+    ],
+    "ram": 5200
+  },
+  "effort_loop_2_2_0_6103_analytic_pulse": {
+    "after": [
+      "cost_control_dev",
+      "cost_control_test"
+    ],
+    "args": [
+      "burden_loop37.py",
+      "analytic",
+      "6103",
+      "pulse"
+    ],
+    "cpu": 1,
+    "disk": 75,
+    "gpu": 8900,
+    "out": [
+      "burden/loop/analytic_6103_pulse_release.json",
+      "burden/loop/analytic_6103_pulse_loaded.json",
+      "burden/loop/analytic_6103_pulse_rotating.json",
+      "burden/loop/analytic_6103_pulse_shift.json"
+    ],
+    "ram": 5200
+  },
+  "effort_loop_2_2_1_6103_analytic_retain": {
+    "after": [
+      "cost_control_dev",
+      "cost_control_test"
+    ],
+    "args": [
+      "burden_loop37.py",
+      "analytic",
+      "6103",
+      "retain"
+    ],
+    "cpu": 1,
+    "disk": 75,
+    "gpu": 8900,
+    "out": [
+      "burden/loop/analytic_6103_retain_release.json",
+      "burden/loop/analytic_6103_retain_loaded.json",
+      "burden/loop/analytic_6103_retain_rotating.json",
+      "burden/loop/analytic_6103_retain_shift.json"
+    ],
+    "ram": 5200
+  },
+  "effort_loop_2_3_0_6103_paired_pulse": {
+    "after": [
+      "cost_control_dev",
+      "cost_control_test"
+    ],
+    "args": [
+      "burden_loop37.py",
+      "paired",
+      "6103",
+      "pulse"
+    ],
+    "cpu": 1,
+    "disk": 75,
+    "gpu": 8900,
+    "out": [
+      "burden/loop/paired_6103_pulse_release.json",
+      "burden/loop/paired_6103_pulse_loaded.json",
+      "burden/loop/paired_6103_pulse_rotating.json",
+      "burden/loop/paired_6103_pulse_shift.json"
+    ],
+    "ram": 5200
+  },
+  "effort_loop_2_3_1_6103_paired_retain": {
+    "after": [
+      "cost_control_dev",
+      "cost_control_test"
+    ],
+    "args": [
+      "burden_loop37.py",
+      "paired",
+      "6103",
+      "retain"
+    ],
+    "cpu": 1,
+    "disk": 75,
+    "gpu": 8900,
+    "out": [
+      "burden/loop/paired_6103_retain_release.json",
+      "burden/loop/paired_6103_retain_loaded.json",
+      "burden/loop/paired_6103_retain_rotating.json",
+      "burden/loop/paired_6103_retain_shift.json"
+    ],
+    "ram": 5200
+  },
+  "effort_loop_2_4_0_6103_action_pulse": {
+    "after": [
+      "cost_control_dev",
+      "cost_control_test"
+    ],
+    "args": [
+      "burden_loop37.py",
+      "action",
+      "6103",
+      "pulse"
+    ],
+    "cpu": 1,
+    "disk": 75,
+    "gpu": 8900,
+    "out": [
+      "burden/loop/action_6103_pulse_release.json",
+      "burden/loop/action_6103_pulse_loaded.json",
+      "burden/loop/action_6103_pulse_rotating.json",
+      "burden/loop/action_6103_pulse_shift.json"
+    ],
+    "ram": 5200
+  },
+  "effort_loop_2_4_1_6103_action_retain": {
+    "after": [
+      "cost_control_dev",
+      "cost_control_test"
+    ],
+    "args": [
+      "burden_loop37.py",
+      "action",
+      "6103",
+      "retain"
+    ],
+    "cpu": 1,
+    "disk": 75,
+    "gpu": 8900,
+    "out": [
+      "burden/loop/action_6103_retain_release.json",
+      "burden/loop/action_6103_retain_loaded.json",
+      "burden/loop/action_6103_retain_rotating.json",
+      "burden/loop/action_6103_retain_shift.json"
+    ],
+    "ram": 5200
+  },
+  "effort_loop_2_5_0_6103_absolute_pulse": {
+    "after": [
+      "cost_control_dev",
+      "cost_control_test"
+    ],
+    "args": [
+      "burden_loop37.py",
+      "absolute",
+      "6103",
+      "pulse"
+    ],
+    "cpu": 1,
+    "disk": 75,
+    "gpu": 8900,
+    "out": [
+      "burden/loop/absolute_6103_pulse_release.json",
+      "burden/loop/absolute_6103_pulse_loaded.json",
+      "burden/loop/absolute_6103_pulse_rotating.json",
+      "burden/loop/absolute_6103_pulse_shift.json"
+    ],
+    "ram": 5200
+  },
+  "effort_loop_2_5_1_6103_absolute_retain": {
+    "after": [
+      "cost_control_dev",
+      "cost_control_test"
+    ],
+    "args": [
+      "burden_loop37.py",
+      "absolute",
+      "6103",
+      "retain"
+    ],
+    "cpu": 1,
+    "disk": 75,
+    "gpu": 8900,
+    "out": [
+      "burden/loop/absolute_6103_retain_release.json",
+      "burden/loop/absolute_6103_retain_loaded.json",
+      "burden/loop/absolute_6103_retain_rotating.json",
+      "burden/loop/absolute_6103_retain_shift.json"
+    ],
+    "ram": 5200
+  },
+  "effort_loop_2_6_0_6103_packet_pulse": {
+    "after": [
+      "cost_control_dev",
+      "cost_control_test"
+    ],
+    "args": [
+      "burden_loop37.py",
+      "packet",
+      "6103",
+      "pulse"
+    ],
+    "cpu": 1,
+    "disk": 75,
+    "gpu": 8900,
+    "out": [
+      "burden/loop/packet_6103_pulse_release.json",
+      "burden/loop/packet_6103_pulse_loaded.json",
+      "burden/loop/packet_6103_pulse_rotating.json",
+      "burden/loop/packet_6103_pulse_shift.json"
+    ],
+    "ram": 5200
+  },
+  "effort_loop_2_6_1_6103_packet_retain": {
+    "after": [
+      "cost_control_dev",
+      "cost_control_test"
+    ],
+    "args": [
+      "burden_loop37.py",
+      "packet",
+      "6103",
+      "retain"
+    ],
+    "cpu": 1,
+    "disk": 75,
+    "gpu": 8900,
+    "out": [
+      "burden/loop/packet_6103_retain_release.json",
+      "burden/loop/packet_6103_retain_loaded.json",
+      "burden/loop/packet_6103_retain_rotating.json",
+      "burden/loop/packet_6103_retain_shift.json"
+    ],
+    "ram": 5200
+  },
+  "effort_loop_2_7_0_6103_shaft_pulse": {
+    "after": [
+      "cost_control_dev",
+      "cost_control_test"
+    ],
+    "args": [
+      "burden_loop37.py",
+      "shaft",
+      "6103",
+      "pulse"
+    ],
+    "cpu": 1,
+    "disk": 75,
+    "gpu": 8900,
+    "out": [
+      "burden/loop/shaft_6103_pulse_release.json",
+      "burden/loop/shaft_6103_pulse_loaded.json",
+      "burden/loop/shaft_6103_pulse_rotating.json",
+      "burden/loop/shaft_6103_pulse_shift.json"
+    ],
+    "ram": 5200
+  },
+  "effort_loop_2_7_1_6103_shaft_retain": {
+    "after": [
+      "cost_control_dev",
+      "cost_control_test"
+    ],
+    "args": [
+      "burden_loop37.py",
+      "shaft",
+      "6103",
+      "retain"
+    ],
+    "cpu": 1,
+    "disk": 75,
+    "gpu": 8900,
+    "out": [
+      "burden/loop/shaft_6103_retain_release.json",
+      "burden/loop/shaft_6103_retain_loaded.json",
+      "burden/loop/shaft_6103_retain_rotating.json",
+      "burden/loop/shaft_6103_retain_shift.json"
+    ],
+    "ram": 5200
+  },
+  "effort_loop_2_8_0_6103_current_pulse": {
+    "after": [
+      "cost_control_dev",
+      "cost_control_test"
+    ],
+    "args": [
+      "burden_loop37.py",
+      "current",
+      "6103",
+      "pulse"
+    ],
+    "cpu": 1,
+    "disk": 75,
+    "gpu": 8900,
+    "out": [
+      "burden/loop/current_6103_pulse_release.json",
+      "burden/loop/current_6103_pulse_loaded.json",
+      "burden/loop/current_6103_pulse_rotating.json",
+      "burden/loop/current_6103_pulse_shift.json"
+    ],
+    "ram": 5200
+  },
+  "effort_loop_2_8_1_6103_current_retain": {
+    "after": [
+      "cost_control_dev",
+      "cost_control_test"
+    ],
+    "args": [
+      "burden_loop37.py",
+      "current",
+      "6103",
+      "retain"
+    ],
+    "cpu": 1,
+    "disk": 75,
+    "gpu": 8900,
+    "out": [
+      "burden/loop/current_6103_retain_release.json",
+      "burden/loop/current_6103_retain_loaded.json",
+      "burden/loop/current_6103_retain_rotating.json",
+      "burden/loop/current_6103_retain_shift.json"
+    ],
+    "ram": 5200
+  }
+}

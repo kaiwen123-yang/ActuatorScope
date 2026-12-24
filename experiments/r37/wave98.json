@@ -1,0 +1,17 @@
+{
+  "reconcile_every_stage": {
+    "after": [
+      "all_outputs",
+      "effort_control_report"
+    ],
+    "args": [
+      "final37.py"
+    ],
+    "cpu": 1,
+    "disk": 25,
+    "out": [
+      "audit/all.json"
+    ],
+    "ram": 2100
+  }
+}
