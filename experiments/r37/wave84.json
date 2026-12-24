@@ -1,0 +1,20 @@
+{
+  "all_outputs": {
+    "after": [
+      "delayed_feedback_table",
+      "r37_all_receipts",
+      "single_table",
+      "online_approved"
+    ],
+    "args": [
+      "audit_delivery37.py",
+      "complete"
+    ],
+    "cpu": 1,
+    "disk": 60,
+    "out": [
+      "audit/delivery.json"
+    ],
+    "ram": 2300
+  }
+}

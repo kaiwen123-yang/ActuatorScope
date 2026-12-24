@@ -1,0 +1,23 @@
+{
+  "online_approved": {
+    "after": [
+      "cpu_revision_full",
+      "cpu_full_quadrature_6102",
+      "cpu_full_quadrature_6103",
+      "cpu_revision_composed",
+      "cpu_live_test_composed_6102",
+      "cpu_live_test_composed_6103"
+    ],
+    "args": [
+      "audit_delivery37.py",
+      "native"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "online/report/summary.json",
+      "online/accepted.json"
+    ],
+    "ram": 1800
+  }
+}
