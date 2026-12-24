@@ -1,0 +1,3351 @@
+{
+  "s": {
+    "down": {
+      "abc": {
+        "breach": 0,
+        "first": 4,
+        "first_diff": [
+          4,
+          439,
+          169,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 0.15690772296604052,
+        "n": 615,
+        "negative": 51
+      },
+      "any_plan": 1285,
+      "changed_first_clairvoyant_mrad": 0.34733325364054823,
+      "clairvoyant_mrad": 1.322637858065943,
+      "different_first_between_models": 4,
+      "first_changes": 277,
+      "gap_by_seed": [
+        -0.008889639832821742,
+        -0.053372565068926354,
+        0.04409029605833896
+      ],
+      "gru": {
+        "breach": 0,
+        "first": 2,
+        "first_diff": [
+          2,
+          440,
+          170,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 0.16296502591384357,
+        "n": 615,
+        "negative": 50
+      },
+      "histories": 2048,
+      "original_four": 27,
+      "parents": 1024
+    },
+    "exact": {
+      "abc": {
+        "breach": 0,
+        "first": 1,
+        "first_diff": [
+          1,
+          605,
+          9,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 0.1755554244073481,
+        "n": 615,
+        "negative": 17
+      },
+      "any_plan": 1558,
+      "changed_first_clairvoyant_mrad": 0.32854213318881303,
+      "clairvoyant_mrad": 1.7513882657769955,
+      "different_first_between_models": 1,
+      "first_changes": 266,
+      "gap_by_seed": [
+        0.01821375644287382,
+        -0.07942422760715626,
+        0.047019248386948514
+      ],
+      "gru": {
+        "breach": 0,
+        "first": 0,
+        "first_diff": [
+          0,
+          613,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 0.18028583199979273,
+        "n": 615,
+        "negative": 14
+      },
+      "histories": 2048,
+      "original_four": 11,
+      "parents": 1024
+    },
+    "far": {
+      "abc": {
+        "breach": 0,
+        "first": 3,
+        "first_diff": [
+          3,
+          195,
+          388,
+          29,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 0.09856145520654397,
+        "n": 615,
+        "negative": 122
+      },
+      "any_plan": 1662,
+      "changed_first_clairvoyant_mrad": 0.6814156279126654,
+      "clairvoyant_mrad": 1.763687224174761,
+      "different_first_between_models": 2,
+      "first_changes": 434,
+      "gap_by_seed": [
+        -0.03178404179561391,
+        0.0009774382081559861,
+        0.04154884003132173
+      ],
+      "gru": {
+        "breach": 0,
+        "first": 1,
+        "first_diff": [
+          1,
+          131,
+          474,
+          9,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 0.09498070972525603,
+        "n": 615,
+        "negative": 119
+      },
+      "histories": 2048,
+      "original_four": 118,
+      "parents": 1024
+    },
+    "friction": {
+      "abc": {
+        "breach": 0,
+        "first": 0,
+        "first_diff": [
+          0,
+          535,
+          76,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 0.169946438561285,
+        "n": 615,
+        "negative": 33
+      },
+      "any_plan": 1383,
+      "changed_first_clairvoyant_mrad": 0.3656320911355261,
+      "clairvoyant_mrad": 1.4867269203755242,
+      "different_first_between_models": 0,
+      "first_changes": 281,
+      "gap_by_seed": [
+        -0.007570206249139696,
+        -0.012984513511700843,
+        0.04781110801111846
+      ],
+      "gru": {
+        "breach": 0,
+        "first": 0,
+        "first_diff": [
+          0,
+          553,
+          60,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 0.16086097581119235,
+        "n": 615,
+        "negative": 47
+      },
+      "histories": 2048,
+      "original_four": 47,
+      "parents": 1024
+    },
+    "heavy": {
+      "abc": {
+        "breach": 0,
+        "first": 0,
+        "first_diff": [
+          0,
+          224,
+          369,
+          22,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 0.09985656177420195,
+        "n": 615,
+        "negative": 79
+      },
+      "any_plan": 1643,
+      "changed_first_clairvoyant_mrad": 0.47345291319303723,
+      "clairvoyant_mrad": 1.6540592584909573,
+      "different_first_between_models": 0,
+      "first_changes": 391,
+      "gap_by_seed": [
+        -0.016789989927628066,
+        0.0047219958556098205,
+        0.022561128254253705
+      ],
+      "gru": {
+        "breach": 0,
+        "first": 0,
+        "first_diff": [
+          0,
+          205,
+          407,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 0.09635885038012347,
+        "n": 615,
+        "negative": 86
+      },
+      "histories": 2048,
+      "original_four": 75,
+      "parents": 1024
+    },
+    "joint": {
+      "abc": {
+        "breach": 0,
+        "first": 3,
+        "first_diff": [
+          3,
+          440,
+          169,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 0.16558470400857453,
+        "n": 615,
+        "negative": 38
+      },
+      "any_plan": 1254,
+      "changed_first_clairvoyant_mrad": 0.3147684141939336,
+      "clairvoyant_mrad": 1.2808948155803506,
+      "different_first_between_models": 2,
+      "first_changes": 262,
+      "gap_by_seed": [
+        -0.007505492586634669,
+        -0.03932919692330198,
+        0.04276300653855489
+      ],
+      "gru": {
+        "breach": 0,
+        "first": 3,
+        "first_diff": [
+          3,
+          457,
+          151,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 0.16694193166570181,
+        "n": 615,
+        "negative": 49
+      },
+      "histories": 2048,
+      "original_four": 20,
+      "parents": 1024
+    },
+    "normal": {
+      "abc": {
+        "breach": 0,
+        "first": 0,
+        "first_diff": [
+          0,
+          598,
+          17,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 0.16860623962673937,
+        "n": 615,
+        "negative": 28
+      },
+      "any_plan": 1579,
+      "changed_first_clairvoyant_mrad": 0.40322592099674204,
+      "clairvoyant_mrad": 1.8042801944766778,
+      "different_first_between_models": 1,
+      "first_changes": 292,
+      "gap_by_seed": [
+        -0.009140687581385445,
+        -0.05377693745408789,
+        0.05139783466612002
+      ],
+      "gru": {
+        "breach": 0,
+        "first": 1,
+        "first_diff": [
+          1,
+          604,
+          10,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 0.17244616974985713,
+        "n": 615,
+        "negative": 38
+      },
+      "histories": 2048,
+      "original_four": 26,
+      "parents": 1024
+    },
+    "rest24": {
+      "abc": {
+        "breach": 0,
+        "first": 0,
+        "first_diff": [
+          0,
+          610,
+          5,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 0.1327281023309252,
+        "n": 615,
+        "negative": 7
+      },
+      "any_plan": 1471,
+      "changed_first_clairvoyant_mrad": 0.31517445920102316,
+      "clairvoyant_mrad": 1.3576060788205202,
+      "different_first_between_models": 0,
+      "first_changes": 257,
+      "gap_by_seed": [
+        -0.017378418617871615,
+        -0.006479503412824132,
+        0.0161317214289302
+      ],
+      "gru": {
+        "breach": 0,
+        "first": 0,
+        "first_diff": [
+          0,
+          612,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 0.13530350253151371,
+        "n": 615,
+        "negative": 19
+      },
+      "histories": 2048,
+      "original_four": 5,
+      "parents": 1024
+    },
+    "rest60": {
+      "abc": {
+        "breach": 0,
+        "first": 0,
+        "first_diff": [
+          0,
+          602,
+          13,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 0.12473332516529445,
+        "n": 615,
+        "negative": 6
+      },
+      "any_plan": 1479,
+      "changed_first_clairvoyant_mrad": 0.33742021462748517,
+      "clairvoyant_mrad": 1.35426210326535,
+      "different_first_between_models": 0,
+      "first_changes": 275,
+      "gap_by_seed": [
+        -0.010832690701814033,
+        -0.00014163071739463871,
+        0.015409275623316718
+      ],
+      "gru": {
+        "breach": 0,
+        "first": 0,
+        "first_diff": [
+          0,
+          607,
+          8,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 0.12325500709725844,
+        "n": 615,
+        "negative": 28
+      },
+      "histories": 2048,
+      "original_four": 1,
+      "parents": 1024
+    },
+    "rest92": {
+      "abc": {
+        "breach": 0,
+        "first": 0,
+        "first_diff": [
+          0,
+          598,
+          17,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 0.1254067609445287,
+        "n": 615,
+        "negative": 16
+      },
+      "any_plan": 1434,
+      "changed_first_clairvoyant_mrad": 0.36358174632688667,
+      "clairvoyant_mrad": 1.3542559501689,
+      "different_first_between_models": 0,
+      "first_changes": 288,
+      "gap_by_seed": [
+        -0.029069185419966,
+        -0.009988014061591534,
+        0.00763563043545352
+      ],
+      "gru": {
+        "breach": 0,
+        "first": 0,
+        "first_diff": [
+          0,
+          608,
+          7,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 0.13588061729323003,
+        "n": 615,
+        "negative": 28
+      },
+      "histories": 2048,
+      "original_four": 5,
+      "parents": 1024
+    },
+    "spring": {
+      "abc": {
+        "breach": 0,
+        "first": 0,
+        "first_diff": [
+          0,
+          499,
+          115,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 0.13985689666222853,
+        "n": 615,
+        "negative": 60
+      },
+      "any_plan": 1429,
+      "changed_first_clairvoyant_mrad": 0.4008827978241185,
+      "clairvoyant_mrad": 1.450474395849589,
+      "different_first_between_models": 0,
+      "first_changes": 314,
+      "gap_by_seed": [
+        -0.011750614977527643,
+        -0.032852564611148966,
+        0.03271815010416062
+      ],
+      "gru": {
+        "breach": 0,
+        "first": 0,
+        "first_diff": [
+          0,
+          525,
+          90,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 0.14381857315706717,
+        "n": 615,
+        "negative": 55
+      },
+      "histories": 2048,
+      "original_four": 40,
+      "parents": 1024
+    },
+    "sticky": {
+      "abc": {
+        "breach": 0,
+        "first": 0,
+        "first_diff": [
+          0,
+          613,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 0.14763275657378466,
+        "n": 615,
+        "negative": 12
+      },
+      "any_plan": 1538,
+      "changed_first_clairvoyant_mrad": 0.3082201879680068,
+      "clairvoyant_mrad": 1.4258413975746567,
+      "different_first_between_models": 0,
+      "first_changes": 263,
+      "gap_by_seed": [
+        -0.01838810853516993,
+        -0.005117142733043974,
+        0.021839750105352718
+      ],
+      "gru": {
+        "breach": 0,
+        "first": 0,
+        "first_diff": [
+          0,
+          615,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 0.14818792362807173,
+        "n": 615,
+        "negative": 13
+      },
+      "histories": 2048,
+      "original_four": 0,
+      "parents": 1024
+    },
+    "sum_counts": {
+      "breach": 0,
+      "first": 11,
+      "n": 7995,
+      "negative": 517
+    },
+    "up": {
+      "abc": {
+        "breach": 0,
+        "first": 0,
+        "first_diff": [
+          0,
+          494,
+          118,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 0.13982959309279316,
+        "n": 615,
+        "negative": 48
+      },
+      "any_plan": 1258,
+      "changed_first_clairvoyant_mrad": 0.3626087412913853,
+      "clairvoyant_mrad": 1.3058370827836157,
+      "different_first_between_models": 0,
+      "first_changes": 282,
+      "gap_by_seed": [
+        -0.011452494962968861,
+        -0.047198860492134564,
+        0.03735442914111522
+      ],
+      "gru": {
+        "breach": 0,
+        "first": 0,
+        "first_diff": [
+          0,
+          514,
+          98,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 0.14692856853078923,
+        "n": 615,
+        "negative": 50
+      },
+      "histories": 2048,
+      "original_four": 33,
+      "parents": 1024
+    }
+  },
+  "t": {
+    "decomposition": {
+      "GRU_only": {
+        "count": 2942,
+        "mrad": -0.056492626827311924
+      },
+      "T_only": {
+        "count": 2942,
+        "mrad": 0.0417781602525708
+      },
+      "different": {
+        "count": 71,
+        "mrad": -0.0002854253789480358
+      }
+    },
+    "down": {
+      "any_plan": 1320,
+      "changed_first_clairvoyant_mrad": 0.33562259874500844,
+      "chosen_nonpositive_prediction": [
+        35,
+        26
+      ],
+      "clairvoyant_mrad": 1.3966059163352749,
+      "contribution": {
+        "GRU_only": [
+          193,
+          -334.597195115678
+        ],
+        "T_only": [
+          193,
+          297.62493136136425
+        ],
+        "different": [
+          14,
+          8.900224402020736
+        ]
+      },
+      "different_first_between_models": 4,
+      "first_changes": 256,
+      "gap_by_seed": [
+        0.0072697680812606295,
+        -0.03356295383990306,
+        0.012586135293655598
+      ],
+      "gru": {
+        "breach": 0,
+        "first": 6,
+        "first_diff": [
+          6,
+          419,
+          166,
+          24,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 0.16494148366554942,
+        "n": 615,
+        "negative": 18
+      },
+      "histories": 2048,
+      "joint": {
+        "breach": 0,
+        "first": 4,
+        "first_diff": [
+          4,
+          400,
+          176,
+          35,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 0.16037246684388717,
+        "n": 615,
+        "negative": 32
+      },
+      "missed": [
+        187,
+        334.77507451176643,
+        334.597195115678
+      ],
+      "original_four": 31,
+      "parents": 1024
+    },
+    "exact": {
+      "any_plan": 1541,
+      "changed_first_clairvoyant_mrad": 0.3611887961586125,
+      "chosen_nonpositive_prediction": [
+        11,
+        10
+      ],
+      "clairvoyant_mrad": 1.7482583297172103,
+      "contribution": {
+        "GRU_only": [
+          224,
+          -392.3895424620083
+        ],
+        "T_only": [
+          224,
+          458.61350188990406
+        ],
+        "different": [
+          0,
+          0.0
+        ]
+      },
+      "different_first_between_models": 0,
+      "first_changes": 295,
+      "gap_by_seed": [
+        0.021103119384535837,
+        -0.026782094560465302,
+        0.038014892865331704
+      ],
+      "gru": {
+        "breach": 0,
+        "first": 0,
+        "first_diff": [
+          0,
+          570,
+          45,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 0.1853749134708315,
+        "n": 615,
+        "negative": 9
+      },
+      "histories": 2048,
+      "joint": {
+        "breach": 0,
+        "first": 0,
+        "first_diff": [
+          0,
+          565,
+          49,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 0.19615355270063226,
+        "n": 615,
+        "negative": 14
+      },
+      "missed": [
+        223,
+        390.4109445437789,
+        392.38954246200825
+      ],
+      "original_four": 11,
+      "parents": 1024
+    },
+    "far": {
+      "any_plan": 1734,
+      "changed_first_clairvoyant_mrad": 0.7069636133652569,
+      "chosen_nonpositive_prediction": [
+        77,
+        65
+      ],
+      "clairvoyant_mrad": 1.881748922835866,
+      "contribution": {
+        "GRU_only": [
+          328,
+          -486.44303144697653
+        ],
+        "T_only": [
+          328,
+          178.9362358693914
+        ],
+        "different": [
+          18,
+          -12.569434457516753
+        ]
+      },
+      "different_first_between_models": 20,
+      "far_5012_second_arm": [
+        {
+          "burden": [
+            -0.2661287784576416,
+            -0.21119638636628324,
+            -0.10973817110061646,
+            -0.13808686392447317
+          ],
+          "gru_plan": 4,
+          "joint_plan": 0,
+          "parent": 817,
+          "plan4_actual": 2.849462605776729,
+          "plan4_estimated": 2.571167230606079,
+          "score": 9.228362641219094
+        },
+        {
+          "burden": [
+            -0.3808578848838806,
+            -0.21001047329042283,
+            -0.15137219429016113,
+            -0.11508656941842588
+          ],
+          "gru_plan": 0,
+          "joint_plan": 4,
+          "parent": 670,
+          "plan4_actual": -2.109439374663225,
+          "plan4_estimated": -0.8860830664634705,
+          "score": 12.630246391201739
+        }
+      ],
+      "first_changes": 455,
+      "gap_by_seed": [
+        -0.012432674581698954,
+        -0.11270124536072484,
+        -0.031153301754403305
+      ],
+      "gru": {
+        "breach": 0,
+        "first": 21,
+        "first_diff": [
+          21,
+          196,
+          323,
+          75,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 0.1238967741170751,
+        "n": 615,
+        "negative": 81
+      },
+      "histories": 2048,
+      "joint": {
+        "breach": 0,
+        "first": 11,
+        "first_diff": [
+          11,
+          172,
+          398,
+          34,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 0.07180103355146605,
+        "n": 615,
+        "negative": 161
+      },
+      "missed": [
+        292,
+        534.0027440302074,
+        486.44303144697653
+      ],
+      "original_four": 114,
+      "parents": 1024
+    },
+    "friction": {
+      "any_plan": 1424,
+      "changed_first_clairvoyant_mrad": 0.3989354939418735,
+      "chosen_nonpositive_prediction": [
+        26,
+        22
+      ],
+      "clairvoyant_mrad": 1.4945124439909487,
+      "contribution": {
+        "GRU_only": [
+          172,
+          -278.2351034921472
+        ],
+        "T_only": [
+          172,
+          236.22443278426212
+        ],
+        "different": [
+          7,
+          -4.388152582241471
+        ]
+      },
+      "different_first_between_models": 5,
+      "first_changes": 316,
+      "gap_by_seed": [
+        0.007706463536673091,
+        -0.029319691207339717,
+        -0.001042447763965464
+      ],
+      "gru": {
+        "breach": 0,
+        "first": 7,
+        "first_diff": [
+          7,
+          515,
+          93,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 0.16498132440648,
+        "n": 615,
+        "negative": 8
+      },
+      "histories": 2048,
+      "joint": {
+        "breach": 0,
+        "first": 5,
+        "first_diff": [
+          5,
+          484,
+          120,
+          6,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 0.15742943259493594,
+        "n": 615,
+        "negative": 37
+      },
+      "missed": [
+        168,
+        273.2692160271108,
+        278.23510349214723
+      ],
+      "original_four": 30,
+      "parents": 1024
+    },
+    "heavy": {
+      "any_plan": 1693,
+      "changed_first_clairvoyant_mrad": 0.46714412379683795,
+      "chosen_nonpositive_prediction": [
+        73,
+        55
+      ],
+      "clairvoyant_mrad": 1.7328942527680526,
+      "contribution": {
+        "GRU_only": [
+          332,
+          -505.182653920598
+        ],
+        "T_only": [
+          332,
+          248.94328701004375
+        ],
+        "different": [
+          11,
+          -16.381427099173024
+        ]
+      },
+      "different_first_between_models": 7,
+      "first_changes": 368,
+      "gap_by_seed": [
+        -0.022028851869040775,
+        -0.07895395891978504,
+        -0.032132811286236344
+      ],
+      "gru": {
+        "breach": 0,
+        "first": 4,
+        "first_diff": [
+          4,
+          278,
+          290,
+          43,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 0.13459430740742373,
+        "n": 615,
+        "negative": 30
+      },
+      "histories": 2048,
+      "joint": {
+        "breach": 0,
+        "first": 7,
+        "first_diff": [
+          7,
+          269,
+          306,
+          33,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 0.09022243338240299,
+        "n": 615,
+        "negative": 86
+      },
+      "missed": [
+        308,
+        498.3804798424244,
+        505.182653920598
+      ],
+      "original_four": 64,
+      "parents": 1024
+    },
+    "joint": {
+      "any_plan": 1229,
+      "changed_first_clairvoyant_mrad": 0.3488538305631712,
+      "chosen_nonpositive_prediction": [
+        56,
+        46
+      ],
+      "clairvoyant_mrad": 1.2765369474929904,
+      "contribution": {
+        "GRU_only": [
+          200,
+          -317.46062794276656
+        ],
+        "T_only": [
+          200,
+          317.82769704314023
+        ],
+        "different": [
+          9,
+          -0.4488434929888534
+        ]
+      },
+      "different_first_between_models": 4,
+      "first_changes": 262,
+      "gap_by_seed": [
+        0.005702458494436314,
+        -0.02620571753798751,
+        0.02046333014090707
+      ],
+      "gru": {
+        "breach": 0,
+        "first": 9,
+        "first_diff": [
+          9,
+          429,
+          149,
+          28,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 0.17251120038087722,
+        "n": 615,
+        "negative": 41
+      },
+      "histories": 2048,
+      "joint": {
+        "breach": 0,
+        "first": 6,
+        "first_diff": [
+          6,
+          382,
+          192,
+          35,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 0.17249789074666255,
+        "n": 615,
+        "negative": 58
+      },
+      "missed": [
+        184,
+        314.6397038595751,
+        317.4606279427666
+      ],
+      "original_four": 26,
+      "parents": 1024
+    },
+    "missed": [
+      2837.0,
+      4524.217454521917,
+      4512.179089951059
+    ],
+    "nonpositive": [
+      436,
+      338
+    ],
+    "normal": {
+      "any_plan": 1601,
+      "changed_first_clairvoyant_mrad": 0.35505836336845,
+      "chosen_nonpositive_prediction": [
+        33,
+        24
+      ],
+      "clairvoyant_mrad": 1.8345726687532915,
+      "contribution": {
+        "GRU_only": [
+          207,
+          -385.4507241759165
+        ],
+        "T_only": [
+          207,
+          286.82929927963494
+        ],
+        "different": [
+          1,
+          2.5304964354274375
+        ]
+      },
+      "different_first_between_models": 0,
+      "first_changes": 274,
+      "gap_by_seed": [
+        0.004324579127373073,
+        -0.038911706584501896,
+        -0.012332271205397581
+      ],
+      "gru": {
+        "breach": 0,
+        "first": 0,
+        "first_diff": [
+          0,
+          584,
+          30,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 0.1827670384950489,
+        "n": 615,
+        "negative": 15
+      },
+      "histories": 2048,
+      "joint": {
+        "breach": 0,
+        "first": 0,
+        "first_diff": [
+          0,
+          566,
+          48,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 0.16712723894087345,
+        "n": 615,
+        "negative": 27
+      },
+      "missed": [
+        204,
+        383.8667648136616,
+        385.45072417591655
+      ],
+      "original_four": 18,
+      "parents": 1024
+    },
+    "records": 79872,
+    "rest24": {
+      "any_plan": 1457,
+      "changed_first_clairvoyant_mrad": 0.28228039569495883,
+      "chosen_nonpositive_prediction": [
+        15,
+        7
+      ],
+      "clairvoyant_mrad": 1.356068441670029,
+      "contribution": {
+        "GRU_only": [
+          198,
+          -227.56750478099474
+        ],
+        "T_only": [
+          198,
+          176.98075484143087
+        ],
+        "different": [
+          2,
+          -2.932606857441577
+        ]
+      },
+      "different_first_between_models": 0,
+      "first_changes": 253,
+      "gap_by_seed": [
+        -0.0036903282887032103,
+        -0.021472071934422295,
+        -0.0009700982129122945
+      ],
+      "gru": {
+        "breach": 0,
+        "first": 0,
+        "first_diff": [
+          0,
+          610,
+          5,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 0.12010911831658692,
+        "n": 615,
+        "negative": 0
+      },
+      "histories": 2048,
+      "joint": {
+        "breach": 0,
+        "first": 0,
+        "first_diff": [
+          0,
+          594,
+          21,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 0.11139828550457431,
+        "n": 615,
+        "negative": 9
+      },
+      "missed": [
+        198,
+        225.93588554672897,
+        227.56750478099474
+      ],
+      "original_four": 2,
+      "parents": 1024
+    },
+    "rest60": {
+      "any_plan": 1466,
+      "changed_first_clairvoyant_mrad": 0.28457924526743617,
+      "chosen_nonpositive_prediction": [
+        24,
+        19
+      ],
+      "clairvoyant_mrad": 1.3847098487420495,
+      "contribution": {
+        "GRU_only": [
+          192,
+          -251.42447150086093
+        ],
+        "T_only": [
+          192,
+          174.69187432719025
+        ],
+        "different": [
+          0,
+          0.0
+        ]
+      },
+      "different_first_between_models": 0,
+      "first_changes": 249,
+      "gap_by_seed": [
+        0.0035334250629445816,
+        -0.026325544152824745,
+        -0.01467496937382623
+      ],
+      "gru": {
+        "breach": 0,
+        "first": 0,
+        "first_diff": [
+          0,
+          613,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 0.1458363297550783,
+        "n": 615,
+        "negative": 8
+      },
+      "histories": 2048,
+      "joint": {
+        "breach": 0,
+        "first": 0,
+        "first_diff": [
+          0,
+          604,
+          11,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 0.13334730026717614,
+        "n": 615,
+        "negative": 29
+      },
+      "missed": [
+        192,
+        250.71624556928873,
+        251.42447150086093
+      ],
+      "original_four": 6,
+      "parents": 1024
+    },
+    "rest92": {
+      "any_plan": 1416,
+      "changed_first_clairvoyant_mrad": 0.3052194030707654,
+      "chosen_nonpositive_prediction": [
+        11,
+        10
+      ],
+      "clairvoyant_mrad": 1.3108629717542954,
+      "contribution": {
+        "GRU_only": [
+          205,
+          -256.524472785671
+        ],
+        "T_only": [
+          205,
+          169.09822987943733
+        ],
+        "different": [
+          1,
+          -1.4336954822218715
+        ]
+      },
+      "different_first_between_models": 0,
+      "first_changes": 265,
+      "gap_by_seed": [
+        -0.00790843678913981,
+        -0.026710124177982006,
+        -0.008770080824116226
+      ],
+      "gru": {
+        "breach": 0,
+        "first": 0,
+        "first_diff": [
+          0,
+          612,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 0.13327697193360746,
+        "n": 615,
+        "negative": 0
+      },
+      "histories": 2048,
+      "joint": {
+        "breach": 0,
+        "first": 0,
+        "first_diff": [
+          0,
+          608,
+          7,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 0.11881409133652814,
+        "n": 615,
+        "negative": 10
+      },
+      "missed": [
+        205,
+        255.16059893369675,
+        256.524472785671
+      ],
+      "original_four": 4,
+      "parents": 1024
+    },
+    "spring": {
+      "any_plan": 1439,
+      "changed_first_clairvoyant_mrad": 0.4030520312332469,
+      "chosen_nonpositive_prediction": [
+        25,
+        18
+      ],
+      "clairvoyant_mrad": 1.427172763404049,
+      "contribution": {
+        "GRU_only": [
+          188,
+          -306.28700376951156
+        ],
+        "T_only": [
+          188,
+          227.31383488610555
+        ],
+        "different": [
+          2,
+          -2.1164644488997872
+        ]
+      },
+      "different_first_between_models": 6,
+      "first_changes": 316,
+      "gap_by_seed": [
+        0.0017821816577769838,
+        -0.030182967325681122,
+        -0.011193761857635768
+      ],
+      "gru": {
+        "breach": 0,
+        "first": 4,
+        "first_diff": [
+          4,
+          514,
+          94,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 0.15554057624394588,
+        "n": 615,
+        "negative": 19
+      },
+      "histories": 2048,
+      "joint": {
+        "breach": 0,
+        "first": 7,
+        "first_diff": [
+          7,
+          475,
+          128,
+          5,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 0.1423423937354326,
+        "n": 615,
+        "negative": 27
+      },
+      "missed": [
+        184,
+        299.2121198773384,
+        306.28700376951156
+      ],
+      "original_four": 42,
+      "parents": 1024
+    },
+    "sticky": {
+      "any_plan": 1533,
+      "changed_first_clairvoyant_mrad": 0.3043715097040205,
+      "chosen_nonpositive_prediction": [
+        16,
+        12
+      ],
+      "clairvoyant_mrad": 1.4630184892465634,
+      "contribution": {
+        "GRU_only": [
+          295,
+          -453.58225848250794
+        ],
+        "T_only": [
+          295,
+          260.9730663687121
+        ],
+        "different": [
+          1,
+          -1.7729452108271389
+        ]
+      },
+      "different_first_between_models": 0,
+      "first_changes": 258,
+      "gap_by_seed": [
+        -0.01797087647132131,
+        -0.04660330638250642,
+        -0.030338970136710802
+      ],
+      "gru": {
+        "breach": 0,
+        "first": 0,
+        "first_diff": [
+          0,
+          612,
+          3,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 0.15793964740101982,
+        "n": 615,
+        "negative": 0
+      },
+      "histories": 2048,
+      "joint": {
+        "breach": 0,
+        "first": 0,
+        "first_diff": [
+          0,
+          615,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 0.12630192973750695,
+        "n": 615,
+        "negative": 16
+      },
+      "missed": [
+        293,
+        447.9361734986305,
+        453.5822584825079
+      ],
+      "original_four": 4,
+      "parents": 1024
+    },
+    "sum_counts": {
+      "breach": 0,
+      "first": 43,
+      "n": 7995,
+      "negative": 538
+    },
+    "up": {
+      "any_plan": 1285,
+      "changed_first_clairvoyant_mrad": 0.353079205503654,
+      "chosen_nonpositive_prediction": [
+        34,
+        24
+      ],
+      "clairvoyant_mrad": 1.337490821753992,
+      "contribution": {
+        "GRU_only": [
+          208,
+          -317.03450007542097
+        ],
+        "T_only": [
+          208,
+          302.84807015271804
+        ],
+        "different": [
+          5,
+          7.815352926524788
+        ]
+      },
+      "different_first_between_models": 0,
+      "first_changes": 279,
+      "gap_by_seed": [
+        -0.002438478511786203,
+        -0.019401252966682485,
+        0.018728854038928534
+      ],
+      "gru": {
+        "breach": 0,
+        "first": 3,
+        "first_diff": [
+          3,
+          501,
+          106,
+          5,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 0.17020385299328725,
+        "n": 615,
+        "negative": 13
+      },
+      "histories": 2048,
+      "joint": {
+        "breach": 0,
+        "first": 3,
+        "first_diff": [
+          3,
+          452,
+          147,
+          13,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 0.16916689384677386,
+        "n": 615,
+        "negative": 32
+      },
+      "missed": [
+        199,
+        315.9115034677088,
+        317.03450007542097
+      ],
+      "original_four": 26,
+      "parents": 1024
+    }
+  },
+  "u": {
+    "check": {
+      "any_plan": 4999,
+      "changed_first_clairvoyant_mrad": 0.01847914797414962,
+      "clairvoyant_mrad": 1.0981381511145138,
+      "different_first_between_models": 0,
+      "first_changes": 101,
+      "gap_by_seed": [
+        -0.16666456183841075,
+        0.03278203175322801,
+        0.09275318626960562
+      ],
+      "gru": {
+        "breach": 2,
+        "first": 0,
+        "first_diff": [
+          0,
+          3175,
+          3370,
+          713,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 0.6081382213175927,
+        "n": 7258,
+        "negative": 5
+      },
+      "histories": 8192,
+      "original_four": 10,
+      "parents": 4096,
+      "phase": {
+        "breach": 0,
+        "first": 0,
+        "first_diff": [
+          0,
+          2962,
+          3244,
+          693,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 0.5944284400457336,
+        "n": 6899,
+        "negative": 5
+      },
+      "point": {
+        "breach": 0,
+        "first": 1,
+        "first_diff": [
+          1,
+          2992,
+          3394,
+          847,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 0.6285905915043835,
+        "n": 7234,
+        "negative": 5
+      }
+    },
+    "clock": {
+      "any_plan": 1103,
+      "changed_first_clairvoyant_mrad": 0.04641676796035323,
+      "clairvoyant_mrad": 0.9623652421427054,
+      "different_first_between_models": 3,
+      "first_changes": 33,
+      "gap_by_seed": [
+        -0.1484538572763932,
+        0.006261060804808706,
+        0.0735446553927816
+      ],
+      "gru": {
+        "breach": 0,
+        "first": 15,
+        "first_diff": [
+          15,
+          600,
+          770,
+          220,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 0.549184645381112,
+        "n": 1605,
+        "negative": 0
+      },
+      "histories": 2048,
+      "original_four": 10,
+      "parents": 1024,
+      "phase": {
+        "breach": 0,
+        "first": 14,
+        "first_diff": [
+          14,
+          546,
+          694,
+          239,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 0.5263019316881777,
+        "n": 1493,
+        "negative": 0
+      },
+      "point": {
+        "breach": 0,
+        "first": 14,
+        "first_diff": [
+          14,
+          564,
+          717,
+          269,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 0.5509199683099567,
+        "n": 1564,
+        "negative": 1
+      }
+    },
+    "combined": {
+      "any_plan": 1094,
+      "changed_first_clairvoyant_mrad": 0.03870949145570312,
+      "clairvoyant_mrad": 0.9703777135911154,
+      "different_first_between_models": 2,
+      "first_changes": 38,
+      "gap_by_seed": [
+        -0.20666275660665365,
+        0.009132020956090874,
+        0.06710670087107025
+      ],
+      "gru": {
+        "breach": 0,
+        "first": 4,
+        "first_diff": [
+          4,
+          447,
+          670,
+          247,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 0.4871054242288311,
+        "n": 1368,
+        "negative": 0
+      },
+      "histories": 2048,
+      "original_four": 8,
+      "parents": 1024,
+      "phase": {
+        "breach": 0,
+        "first": 4,
+        "first_diff": [
+          4,
+          387,
+          593,
+          230,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 0.44363074596900026,
+        "n": 1214,
+        "negative": 0
+      },
+      "point": {
+        "breach": 0,
+        "first": 7,
+        "first_diff": [
+          7,
+          399,
+          611,
+          244,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 0.4670406000970699,
+        "n": 1261,
+        "negative": 0
+      }
+    },
+    "down": {
+      "any_plan": 1187,
+      "changed_first_clairvoyant_mrad": 0.03774972453291615,
+      "clairvoyant_mrad": 1.0725498716574355,
+      "different_first_between_models": 0,
+      "first_changes": 45,
+      "gap_by_seed": [
+        -0.16522438189631697,
+        0.03696092957563883,
+        0.0787191947591963
+      ],
+      "gru": {
+        "breach": 0,
+        "first": 2,
+        "first_diff": [
+          2,
+          597,
+          795,
+          293,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 0.5977641353600011,
+        "n": 1687,
+        "negative": 0
+      },
+      "histories": 2048,
+      "original_four": 5,
+      "parents": 1024,
+      "phase": {
+        "breach": 0,
+        "first": 2,
+        "first_diff": [
+          2,
+          595,
+          723,
+          292,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 0.5812493828395071,
+        "n": 1612,
+        "negative": 0
+      },
+      "point": {
+        "breach": 0,
+        "first": 1,
+        "first_diff": [
+          1,
+          605,
+          740,
+          353,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 0.6160482228957496,
+        "n": 1699,
+        "negative": 0
+      }
+    },
+    "exact": {
+      "any_plan": 1388,
+      "changed_first_clairvoyant_mrad": 0.04041185333960495,
+      "clairvoyant_mrad": 1.3414836176003204,
+      "different_first_between_models": 0,
+      "first_changes": 41,
+      "gap_by_seed": [
+        -0.13987315868910127,
+        0.021026921025255926,
+        0.015454782343960728
+      ],
+      "gru": {
+        "breach": 0,
+        "first": 6,
+        "first_diff": [
+          6,
+          2215,
+          711,
+          51,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 0.9998463893504655,
+        "n": 2983,
+        "negative": 0
+      },
+      "histories": 2048,
+      "original_four": 6,
+      "parents": 1024,
+      "phase": {
+        "breach": 0,
+        "first": 6,
+        "first_diff": [
+          6,
+          2035,
+          687,
+          45,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 0.9653825709105041,
+        "n": 2773,
+        "negative": 0
+      },
+      "point": {
+        "breach": 0,
+        "first": 6,
+        "first_diff": [
+          6,
+          2081,
+          785,
+          47,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 1.0244204703580695,
+        "n": 2919,
+        "negative": 0
+      }
+    },
+    "far": {
+      "any_plan": 1591,
+      "changed_first_clairvoyant_mrad": 0.13895305462724056,
+      "clairvoyant_mrad": 1.2514769951020843,
+      "different_first_between_models": 8,
+      "first_changes": 148,
+      "gap_by_seed": [
+        -0.35483170247860996,
+        -0.010037884932234191,
+        0.08081104125881709
+      ],
+      "gru": {
+        "breach": 0,
+        "first": 11,
+        "first_diff": [
+          11,
+          172,
+          658,
+          1108,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 0.6017514286193615,
+        "n": 1949,
+        "negative": 0
+      },
+      "histories": 2048,
+      "original_four": 30,
+      "parents": 1024,
+      "phase": {
+        "breach": 0,
+        "first": 7,
+        "first_diff": [
+          7,
+          139,
+          530,
+          903,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 0.5070652465686858,
+        "n": 1579,
+        "negative": 0
+      },
+      "point": {
+        "breach": 0,
+        "first": 10,
+        "first_diff": [
+          10,
+          124,
+          520,
+          1017,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 0.5468866032864486,
+        "n": 1671,
+        "negative": 0
+      }
+    },
+    "friction": {
+      "any_plan": 1317,
+      "changed_first_clairvoyant_mrad": 0.04061907018947753,
+      "clairvoyant_mrad": 1.177721748204654,
+      "different_first_between_models": 1,
+      "first_changes": 43,
+      "gap_by_seed": [
+        -0.2290517890195153,
+        0.009618828536411115,
+        0.0843535750713538
+      ],
+      "gru": {
+        "breach": 0,
+        "first": 1,
+        "first_diff": [
+          1,
+          962,
+          786,
+          307,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 0.6809022281772753,
+        "n": 2056,
+        "negative": 0
+      },
+      "histories": 2048,
+      "original_four": 10,
+      "parents": 1024,
+      "phase": {
+        "breach": 0,
+        "first": 0,
+        "first_diff": [
+          0,
+          886,
+          730,
+          268,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 0.6358757663733584,
+        "n": 1884,
+        "negative": 0
+      },
+      "point": {
+        "breach": 0,
+        "first": 0,
+        "first_diff": [
+          0,
+          931,
+          754,
+          326,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 0.6859793758802074,
+        "n": 2011,
+        "negative": 1
+      }
+    },
+    "heavy": {
+      "any_plan": 1641,
+      "changed_first_clairvoyant_mrad": 0.06879589515800393,
+      "clairvoyant_mrad": 1.4178407114239588,
+      "different_first_between_models": 1,
+      "first_changes": 85,
+      "gap_by_seed": [
+        -0.41644871369830555,
+        0.009071308588470575,
+        0.16113867033212592
+      ],
+      "gru": {
+        "breach": 0,
+        "first": 1,
+        "first_diff": [
+          1,
+          283,
+          1020,
+          829,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 0.6888543172561686,
+        "n": 2133,
+        "negative": 0
+      },
+      "histories": 2048,
+      "original_four": 19,
+      "parents": 1024,
+      "phase": {
+        "breach": 0,
+        "first": 0,
+        "first_diff": [
+          0,
+          216,
+          900,
+          713,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 0.6067747389969324,
+        "n": 1829,
+        "negative": 0
+      },
+      "point": {
+        "breach": 0,
+        "first": 0,
+        "first_diff": [
+          0,
+          222,
+          922,
+          870,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 0.6781244599025711,
+        "n": 2014,
+        "negative": 0
+      }
+    },
+    "idle_all": {
+      "any_plan": 1072,
+      "changed_first_clairvoyant_mrad": 0.0,
+      "clairvoyant_mrad": 0.9222224536834748,
+      "different_first_between_models": 0,
+      "first_changes": 0,
+      "gap_by_seed": [
+        -0.022157077488057397,
+        0.07227223218917925,
+        0.17117549652886896
+      ],
+      "gru": {
+        "breach": 0,
+        "first": 0,
+        "first_diff": [
+          0,
+          215,
+          707,
+          14,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 0.31603078186193284,
+        "n": 936,
+        "negative": 0
+      },
+      "histories": 2048,
+      "original_four": 0,
+      "parents": 1024,
+      "phase": {
+        "breach": 9,
+        "first": 0,
+        "first_diff": [
+          0,
+          215,
+          850,
+          18,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 0.3897943322719298,
+        "n": 1083,
+        "negative": 5
+      },
+      "point": {
+        "breach": 6,
+        "first": 0,
+        "first_diff": [
+          0,
+          217,
+          850,
+          25,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 0.3920735259842187,
+        "n": 1092,
+        "negative": 3
+      }
+    },
+    "idle_f": {
+      "any_plan": 1092,
+      "changed_first_clairvoyant_mrad": 0.0,
+      "clairvoyant_mrad": 0.9628940271574402,
+      "different_first_between_models": 0,
+      "first_changes": 0,
+      "gap_by_seed": [
+        -0.09124062498402183,
+        0.036215810843356316,
+        0.1366175709023356
+      ],
+      "gru": {
+        "breach": 0,
+        "first": 0,
+        "first_diff": [
+          0,
+          297,
+          1153,
+          59,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 0.5285344005826503,
+        "n": 1509,
+        "negative": 7
+      },
+      "histories": 2048,
+      "original_four": 0,
+      "parents": 1024,
+      "phase": {
+        "breach": 0,
+        "first": 0,
+        "first_diff": [
+          0,
+          285,
+          1223,
+          50,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 0.5557319861698738,
+        "n": 1558,
+        "negative": 5
+      },
+      "point": {
+        "breach": 0,
+        "first": 0,
+        "first_diff": [
+          0,
+          276,
+          1246,
+          69,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 0.569872533127958,
+        "n": 1591,
+        "negative": 7
+      }
+    },
+    "idle_j": {
+      "any_plan": 1091,
+      "changed_first_clairvoyant_mrad": 0.0,
+      "clairvoyant_mrad": 0.8945755721327332,
+      "different_first_between_models": 0,
+      "first_changes": 0,
+      "gap_by_seed": [
+        -0.02560067040224563,
+        0.10416056674823887,
+        0.19533187409255467
+      ],
+      "gru": {
+        "breach": 0,
+        "first": 0,
+        "first_diff": [
+          0,
+          179,
+          677,
+          38,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 0.3001568901970865,
+        "n": 894,
+        "negative": 0
+      },
+      "histories": 2048,
+      "original_four": 0,
+      "parents": 1024,
+      "phase": {
+        "breach": 0,
+        "first": 0,
+        "first_diff": [
+          0,
+          185,
+          871,
+          42,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 0.39145414700993575,
+        "n": 1098,
+        "negative": 0
+      },
+      "point": {
+        "breach": 0,
+        "first": 0,
+        "first_diff": [
+          0,
+          179,
+          854,
+          59,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 0.3882084822732564,
+        "n": 1092,
+        "negative": 0
+      }
+    },
+    "idle_k": {
+      "any_plan": 1158,
+      "changed_first_clairvoyant_mrad": 0.0,
+      "clairvoyant_mrad": 0.9767818444688101,
+      "different_first_between_models": 0,
+      "first_changes": 0,
+      "gap_by_seed": [
+        -0.08040545549092797,
+        0.03978231879815039,
+        0.1349694286944135
+      ],
+      "gru": {
+        "breach": 0,
+        "first": 0,
+        "first_diff": [
+          0,
+          380,
+          1207,
+          53,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 0.5610092086887677,
+        "n": 1640,
+        "negative": 6
+      },
+      "histories": 2048,
+      "original_four": 0,
+      "parents": 1024,
+      "phase": {
+        "breach": 0,
+        "first": 0,
+        "first_diff": [
+          0,
+          366,
+          1269,
+          50,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 0.592457972689313,
+        "n": 1685,
+        "negative": 10
+      },
+      "point": {
+        "breach": 0,
+        "first": 0,
+        "first_diff": [
+          0,
+          378,
+          1281,
+          81,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 0.6110367985210119,
+        "n": 1740,
+        "negative": 9
+      }
+    },
+    "joint": {
+      "any_plan": 1147,
+      "changed_first_clairvoyant_mrad": 0.05728373964156997,
+      "clairvoyant_mrad": 1.0627933076086207,
+      "different_first_between_models": 5,
+      "first_changes": 46,
+      "gap_by_seed": [
+        -0.18860962761724132,
+        0.016026927146347795,
+        0.05410445530507281
+      ],
+      "gru": {
+        "breach": 0,
+        "first": 5,
+        "first_diff": [
+          5,
+          622,
+          704,
+          273,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 0.5678907578859711,
+        "n": 1604,
+        "negative": 0
+      },
+      "histories": 2048,
+      "original_four": 15,
+      "parents": 1024,
+      "phase": {
+        "breach": 0,
+        "first": 10,
+        "first_diff": [
+          10,
+          559,
+          625,
+          238,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 0.5283980094973642,
+        "n": 1432,
+        "negative": 0
+      },
+      "point": {
+        "breach": 0,
+        "first": 11,
+        "first_diff": [
+          11,
+          576,
+          646,
+          257,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 0.5530568019630087,
+        "n": 1490,
+        "negative": 0
+      }
+    },
+    "normal": {
+      "any_plan": 1426,
+      "changed_first_clairvoyant_mrad": 0.02877114031763043,
+      "clairvoyant_mrad": 1.378435271670218,
+      "different_first_between_models": 0,
+      "first_changes": 49,
+      "gap_by_seed": [
+        -0.20461192936197697,
+        -0.006820625132483104,
+        0.05852122629671805
+      ],
+      "gru": {
+        "breach": 0,
+        "first": 0,
+        "first_diff": [
+          0,
+          1791,
+          817,
+          58,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 0.9230234546104175,
+        "n": 2666,
+        "negative": 0
+      },
+      "histories": 2048,
+      "original_four": 2,
+      "parents": 1024,
+      "phase": {
+        "breach": 0,
+        "first": 0,
+        "first_diff": [
+          0,
+          1668,
+          716,
+          61,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 0.8720530118778367,
+        "n": 2445,
+        "negative": 0
+      },
+      "point": {
+        "breach": 0,
+        "first": 0,
+        "first_diff": [
+          0,
+          1738,
+          798,
+          73,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 0.9336033549023384,
+        "n": 2609,
+        "negative": 0
+      }
+    },
+    "rest24": {
+      "any_plan": 1319,
+      "changed_first_clairvoyant_mrad": 0.0,
+      "clairvoyant_mrad": 1.077761695506136,
+      "different_first_between_models": 0,
+      "first_changes": 0,
+      "gap_by_seed": [
+        -0.17287957813046345,
+        -0.002784259489124719,
+        0.10544726789805889
+      ],
+      "gru": {
+        "breach": 0,
+        "first": 0,
+        "first_diff": [
+          0,
+          902,
+          871,
+          118,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 0.5366111789485236,
+        "n": 1891,
+        "negative": 0
+      },
+      "histories": 2048,
+      "original_four": 0,
+      "parents": 1024,
+      "phase": {
+        "breach": 0,
+        "first": 0,
+        "first_diff": [
+          0,
+          795,
+          848,
+          90,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 0.5132056557080139,
+        "n": 1733,
+        "negative": 0
+      },
+      "point": {
+        "breach": 0,
+        "first": 0,
+        "first_diff": [
+          0,
+          773,
+          950,
+          136,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 0.5615336680965911,
+        "n": 1859,
+        "negative": 0
+      }
+    },
+    "rest60": {
+      "any_plan": 1348,
+      "changed_first_clairvoyant_mrad": 0.0,
+      "clairvoyant_mrad": 1.0911825725474142,
+      "different_first_between_models": 0,
+      "first_changes": 0,
+      "gap_by_seed": [
+        -0.12512940458043792,
+        0.02810408653231923,
+        0.14682560622109758
+      ],
+      "gru": {
+        "breach": 0,
+        "first": 0,
+        "first_diff": [
+          0,
+          849,
+          883,
+          100,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 0.528182819902052,
+        "n": 1832,
+        "negative": 0
+      },
+      "histories": 2048,
+      "original_four": 0,
+      "parents": 1024,
+      "phase": {
+        "breach": 0,
+        "first": 0,
+        "first_diff": [
+          0,
+          811,
+          893,
+          124,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 0.5447829159597116,
+        "n": 1828,
+        "negative": 0
+      },
+      "point": {
+        "breach": 0,
+        "first": 0,
+        "first_diff": [
+          0,
+          807,
+          938,
+          174,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 0.5778262162243327,
+        "n": 1919,
+        "negative": 0
+      }
+    },
+    "rest92": {
+      "any_plan": 1420,
+      "changed_first_clairvoyant_mrad": 0.0,
+      "clairvoyant_mrad": 1.170074503079114,
+      "different_first_between_models": 0,
+      "first_changes": 0,
+      "gap_by_seed": [
+        -0.15032249817159102,
+        0.03790403037554069,
+        0.1204603566275966
+      ],
+      "gru": {
+        "breach": 0,
+        "first": 0,
+        "first_diff": [
+          0,
+          927,
+          865,
+          83,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 0.5403378727460478,
+        "n": 1875,
+        "negative": 0
+      },
+      "histories": 2048,
+      "original_four": 0,
+      "parents": 1024,
+      "phase": {
+        "breach": 0,
+        "first": 0,
+        "first_diff": [
+          0,
+          900,
+          867,
+          86,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 0.5430185023565631,
+        "n": 1853,
+        "negative": 0
+      },
+      "point": {
+        "breach": 0,
+        "first": 0,
+        "first_diff": [
+          0,
+          868,
+          951,
+          112,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 0.5794072446253747,
+        "n": 1931,
+        "negative": 1
+      }
+    },
+    "rest99": {
+      "any_plan": 1185,
+      "changed_first_clairvoyant_mrad": 0.0,
+      "clairvoyant_mrad": 0.9978699138384608,
+      "different_first_between_models": 0,
+      "first_changes": 0,
+      "gap_by_seed": [
+        -0.1289556940293811,
+        0.00682925123760514,
+        0.08511682992625055
+      ],
+      "gru": {
+        "breach": 0,
+        "first": 0,
+        "first_diff": [
+          0,
+          445,
+          1326,
+          49,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 0.6043089909654845,
+        "n": 1820,
+        "negative": 0
+      },
+      "histories": 2048,
+      "original_four": 0,
+      "parents": 1024,
+      "phase": {
+        "breach": 0,
+        "first": 0,
+        "first_diff": [
+          0,
+          411,
+          1265,
+          45,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 0.5919724533436427,
+        "n": 1721,
+        "negative": 0
+      },
+      "point": {
+        "breach": 0,
+        "first": 0,
+        "first_diff": [
+          0,
+          403,
+          1288,
+          72,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 0.6116672422128413,
+        "n": 1763,
+        "negative": 0
+      }
+    },
+    "spring": {
+      "any_plan": 1302,
+      "changed_first_clairvoyant_mrad": 0.018818427158239306,
+      "clairvoyant_mrad": 1.1006011682984056,
+      "different_first_between_models": 0,
+      "first_changes": 28,
+      "gap_by_seed": [
+        -0.2165890662311382,
+        0.00487649213281016,
+        0.10422851242394773
+      ],
+      "gru": {
+        "breach": 0,
+        "first": 0,
+        "first_diff": [
+          0,
+          960,
+          676,
+          266,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 0.6032335491526181,
+        "n": 1902,
+        "negative": 1
+      },
+      "histories": 2048,
+      "original_four": 4,
+      "parents": 1024,
+      "phase": {
+        "breach": 0,
+        "first": 0,
+        "first_diff": [
+          0,
+          929,
+          582,
+          245,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 0.5674055285944913,
+        "n": 1756,
+        "negative": 0
+      },
+      "point": {
+        "breach": 0,
+        "first": 0,
+        "first_diff": [
+          0,
+          957,
+          625,
+          293,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 0.609047851137199,
+        "n": 1875,
+        "negative": 0
+      }
+    },
+    "sticky": {
+      "any_plan": 1491,
+      "changed_first_clairvoyant_mrad": 0.0,
+      "clairvoyant_mrad": 1.269924557314635,
+      "different_first_between_models": 0,
+      "first_changes": 0,
+      "gap_by_seed": [
+        -0.13425090777937485,
+        0.003079681671875701,
+        0.06576165035090899
+      ],
+      "gru": {
+        "breach": 0,
+        "first": 0,
+        "first_diff": [
+          0,
+          1918,
+          911,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 0.7834496009837313,
+        "n": 2829,
+        "negative": 0
+      },
+      "histories": 2048,
+      "original_four": 0,
+      "parents": 1024,
+      "phase": {
+        "breach": 0,
+        "first": 0,
+        "first_diff": [
+          0,
+          1848,
+          842,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 0.7616464090648679,
+        "n": 2690,
+        "negative": 0
+      },
+      "point": {
+        "breach": 0,
+        "first": 0,
+        "first_diff": [
+          0,
+          1799,
+          956,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 0.7954886348945278,
+        "n": 2755,
+        "negative": 0
+      }
+    },
+    "sum_counts": {
+      "breach": 435,
+      "first": 45,
+      "n": 43280,
+      "negative": 299
+    },
+    "unseen": {
+      "any_plan": 1103,
+      "changed_first_clairvoyant_mrad": 0.01402578316712973,
+      "clairvoyant_mrad": 1.0143450132031804,
+      "different_first_between_models": 2,
+      "first_changes": 15,
+      "gap_by_seed": [
+        -0.1132608090979677,
+        -0.00015210356973960944,
+        0.025663381300614102
+      ],
+      "gru": {
+        "breach": 455,
+        "first": 2,
+        "first_diff": [
+          2,
+          706,
+          694,
+          280,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 0.3625833109058451,
+        "n": 1682,
+        "negative": 295
+      },
+      "histories": 2048,
+      "original_four": 2,
+      "parents": 1024,
+      "phase": {
+        "breach": 426,
+        "first": 0,
+        "first_diff": [
+          0,
+          648,
+          636,
+          258,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 0.333333467116814,
+        "n": 1542,
+        "negative": 274
+      },
+      "point": {
+        "breach": 473,
+        "first": 0,
+        "first_diff": [
+          0,
+          660,
+          696,
+          294,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 0.3570419537762614,
+        "n": 1650,
+        "negative": 305
+      },
+      "twins": {
+        "common_oracle": 0.45658608092642566,
+        "failed_but_common": 72,
+        "failed_conflict": 5,
+        "failed_missing": 102,
+        "failed_parents": 179,
+        "individual_oracle": 1.0143520530420327,
+        "oracle_gap": 0.557765972115607,
+        "shared_feasible_positive": 306
+      }
+    },
+    "up": {
+      "any_plan": 1179,
+      "changed_first_clairvoyant_mrad": 0.061719866934839156,
+      "clairvoyant_mrad": 1.0677858427052358,
+      "different_first_between_models": 4,
+      "first_changes": 56,
+      "gap_by_seed": [
+        -0.14408644648286578,
+        0.048251708583454164,
+        0.0873982527003396
+      ],
+      "gru": {
+        "breach": 0,
+        "first": 2,
+        "first_diff": [
+          2,
+          655,
+          685,
+          257,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 0.572094245705734,
+        "n": 1599,
+        "negative": 0
+      },
+      "histories": 2048,
+      "original_four": 14,
+      "parents": 1024,
+      "phase": {
+        "breach": 0,
+        "first": 2,
+        "first_diff": [
+          2,
+          583,
+          743,
+          245,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 0.56928208397271,
+        "n": 1573,
+        "negative": 0
+      },
+      "point": {
+        "breach": 0,
+        "first": 4,
+        "first_diff": [
+          4,
+          624,
+          765,
+          274,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "gain_mrad": 0.6027176462646238,
+        "n": 1667,
+        "negative": 0
+      }
+    }
+  }
+}

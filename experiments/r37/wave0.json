@@ -1,0 +1,5 @@
+{
+  "legacy": {"args":["retrospect.py"],"cpu": 1,"out":["results/retrospect.json"]},
+  "timing": {"args":["history37.py","history"],"cpu": 1,"out":["results/history.json"]},
+  "measured": {"args":["history37.py","telemetry"],"cpu": 1,"out":["results/telemetry.json"]}
+}
