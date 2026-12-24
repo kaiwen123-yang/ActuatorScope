@@ -1,0 +1,62 @@
+{
+  "replay_query_6101": {
+    "after": [
+      "encode_0_6101",
+      "encode_2_6101",
+      "encode_4_6101",
+      "encode_6_6101",
+      "encode_8_6101"
+    ],
+    "args": [
+      "query_check37.py",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 5800,
+    "out": [
+      "query/check_6101.json"
+    ],
+    "ram": 4500
+  },
+  "replay_query_6102": {
+    "after": [
+      "encode_0_6102",
+      "encode_2_6102",
+      "encode_4_6102",
+      "encode_6_6102",
+      "encode_8_6102"
+    ],
+    "args": [
+      "query_check37.py",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 5800,
+    "out": [
+      "query/check_6102.json"
+    ],
+    "ram": 4500
+  },
+  "replay_query_6103": {
+    "after": [
+      "encode_0_6103",
+      "encode_2_6103",
+      "encode_4_6103",
+      "encode_6_6103",
+      "encode_8_6103"
+    ],
+    "args": [
+      "query_check37.py",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 100,
+    "gpu": 5800,
+    "out": [
+      "query/check_6103.json"
+    ],
+    "ram": 4500
+  }
+}

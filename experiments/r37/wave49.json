@@ -1,0 +1,594 @@
+{
+  "query_0_normal_6101": {
+    "after": [
+      "encode_0_6101",
+      "encode_2_6101",
+      "encode_4_6101",
+      "encode_6_6101",
+      "encode_8_6101",
+      "decision_0_target",
+      "decision_1_target",
+      "decision_2_target",
+      "decision_3_target",
+      "decision_4_target"
+    ],
+    "args": [
+      "query_eval37.py",
+      "normal",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 250,
+    "gpu": 5600,
+    "out": [
+      "query/scores/normal_6101.json"
+    ],
+    "ram": 4500
+  },
+  "query_0_normal_6102": {
+    "after": [
+      "encode_0_6102",
+      "encode_2_6102",
+      "encode_4_6102",
+      "encode_6_6102",
+      "encode_8_6102",
+      "decision_0_target",
+      "decision_1_target",
+      "decision_2_target",
+      "decision_3_target",
+      "decision_4_target"
+    ],
+    "args": [
+      "query_eval37.py",
+      "normal",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 250,
+    "gpu": 5600,
+    "out": [
+      "query/scores/normal_6102.json"
+    ],
+    "ram": 4500
+  },
+  "query_0_normal_6103": {
+    "after": [
+      "encode_0_6103",
+      "encode_2_6103",
+      "encode_4_6103",
+      "encode_6_6103",
+      "encode_8_6103",
+      "decision_0_target",
+      "decision_1_target",
+      "decision_2_target",
+      "decision_3_target",
+      "decision_4_target"
+    ],
+    "args": [
+      "query_eval37.py",
+      "normal",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 250,
+    "gpu": 5600,
+    "out": [
+      "query/scores/normal_6103.json"
+    ],
+    "ram": 4500
+  },
+  "query_1_flush_6101": {
+    "after": [
+      "encode_0_6101",
+      "encode_2_6101",
+      "encode_4_6101",
+      "encode_6_6101",
+      "encode_8_6101",
+      "decision_0_target",
+      "decision_1_target",
+      "decision_2_target",
+      "decision_3_target",
+      "decision_4_target"
+    ],
+    "args": [
+      "query_eval37.py",
+      "flush",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 250,
+    "gpu": 5600,
+    "out": [
+      "query/scores/flush_6101.json"
+    ],
+    "ram": 4500
+  },
+  "query_1_flush_6102": {
+    "after": [
+      "encode_0_6102",
+      "encode_2_6102",
+      "encode_4_6102",
+      "encode_6_6102",
+      "encode_8_6102",
+      "decision_0_target",
+      "decision_1_target",
+      "decision_2_target",
+      "decision_3_target",
+      "decision_4_target"
+    ],
+    "args": [
+      "query_eval37.py",
+      "flush",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 250,
+    "gpu": 5600,
+    "out": [
+      "query/scores/flush_6102.json"
+    ],
+    "ram": 4500
+  },
+  "query_1_flush_6103": {
+    "after": [
+      "encode_0_6103",
+      "encode_2_6103",
+      "encode_4_6103",
+      "encode_6_6103",
+      "encode_8_6103",
+      "decision_0_target",
+      "decision_1_target",
+      "decision_2_target",
+      "decision_3_target",
+      "decision_4_target"
+    ],
+    "args": [
+      "query_eval37.py",
+      "flush",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 250,
+    "gpu": 5600,
+    "out": [
+      "query/scores/flush_6103.json"
+    ],
+    "ram": 4500
+  },
+  "query_2_uniform_6101": {
+    "after": [
+      "encode_0_6101",
+      "encode_2_6101",
+      "encode_4_6101",
+      "encode_6_6101",
+      "encode_8_6101",
+      "decision_0_target",
+      "decision_1_target",
+      "decision_2_target",
+      "decision_3_target",
+      "decision_4_target"
+    ],
+    "args": [
+      "query_eval37.py",
+      "uniform",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 250,
+    "gpu": 5600,
+    "out": [
+      "query/scores/uniform_6101.json"
+    ],
+    "ram": 4500
+  },
+  "query_2_uniform_6102": {
+    "after": [
+      "encode_0_6102",
+      "encode_2_6102",
+      "encode_4_6102",
+      "encode_6_6102",
+      "encode_8_6102",
+      "decision_0_target",
+      "decision_1_target",
+      "decision_2_target",
+      "decision_3_target",
+      "decision_4_target"
+    ],
+    "args": [
+      "query_eval37.py",
+      "uniform",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 250,
+    "gpu": 5600,
+    "out": [
+      "query/scores/uniform_6102.json"
+    ],
+    "ram": 4500
+  },
+  "query_2_uniform_6103": {
+    "after": [
+      "encode_0_6103",
+      "encode_2_6103",
+      "encode_4_6103",
+      "encode_6_6103",
+      "encode_8_6103",
+      "decision_0_target",
+      "decision_1_target",
+      "decision_2_target",
+      "decision_3_target",
+      "decision_4_target"
+    ],
+    "args": [
+      "query_eval37.py",
+      "uniform",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 250,
+    "gpu": 5600,
+    "out": [
+      "query/scores/uniform_6103.json"
+    ],
+    "ram": 4500
+  },
+  "query_3_mass_6101": {
+    "after": [
+      "encode_0_6101",
+      "encode_2_6101",
+      "encode_4_6101",
+      "encode_6_6101",
+      "encode_8_6101",
+      "decision_0_target",
+      "decision_1_target",
+      "decision_2_target",
+      "decision_3_target",
+      "decision_4_target",
+      "update_1_6101_mass"
+    ],
+    "args": [
+      "query_eval37.py",
+      "mass",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 250,
+    "gpu": 5600,
+    "out": [
+      "query/scores/mass_6101.json"
+    ],
+    "ram": 4500
+  },
+  "query_3_mass_6102": {
+    "after": [
+      "encode_0_6102",
+      "encode_2_6102",
+      "encode_4_6102",
+      "encode_6_6102",
+      "encode_8_6102",
+      "decision_0_target",
+      "decision_1_target",
+      "decision_2_target",
+      "decision_3_target",
+      "decision_4_target",
+      "update_1_6102_mass"
+    ],
+    "args": [
+      "query_eval37.py",
+      "mass",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 250,
+    "gpu": 5600,
+    "out": [
+      "query/scores/mass_6102.json"
+    ],
+    "ram": 4500
+  },
+  "query_3_mass_6103": {
+    "after": [
+      "encode_0_6103",
+      "encode_2_6103",
+      "encode_4_6103",
+      "encode_6_6103",
+      "encode_8_6103",
+      "decision_0_target",
+      "decision_1_target",
+      "decision_2_target",
+      "decision_3_target",
+      "decision_4_target",
+      "update_1_6103_mass"
+    ],
+    "args": [
+      "query_eval37.py",
+      "mass",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 250,
+    "gpu": 5600,
+    "out": [
+      "query/scores/mass_6103.json"
+    ],
+    "ram": 4500
+  },
+  "query_4_state_6101": {
+    "after": [
+      "encode_0_6101",
+      "encode_2_6101",
+      "encode_4_6101",
+      "encode_6_6101",
+      "encode_8_6101",
+      "decision_0_target",
+      "decision_1_target",
+      "decision_2_target",
+      "decision_3_target",
+      "decision_4_target",
+      "update_2_6101_state"
+    ],
+    "args": [
+      "query_eval37.py",
+      "state",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 250,
+    "gpu": 5600,
+    "out": [
+      "query/scores/state_6101.json"
+    ],
+    "ram": 4500
+  },
+  "query_4_state_6102": {
+    "after": [
+      "encode_0_6102",
+      "encode_2_6102",
+      "encode_4_6102",
+      "encode_6_6102",
+      "encode_8_6102",
+      "decision_0_target",
+      "decision_1_target",
+      "decision_2_target",
+      "decision_3_target",
+      "decision_4_target",
+      "update_2_6102_state"
+    ],
+    "args": [
+      "query_eval37.py",
+      "state",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 250,
+    "gpu": 5600,
+    "out": [
+      "query/scores/state_6102.json"
+    ],
+    "ram": 4500
+  },
+  "query_4_state_6103": {
+    "after": [
+      "encode_0_6103",
+      "encode_2_6103",
+      "encode_4_6103",
+      "encode_6_6103",
+      "encode_8_6103",
+      "decision_0_target",
+      "decision_1_target",
+      "decision_2_target",
+      "decision_3_target",
+      "decision_4_target",
+      "update_2_6103_state"
+    ],
+    "args": [
+      "query_eval37.py",
+      "state",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 250,
+    "gpu": 5600,
+    "out": [
+      "query/scores/state_6103.json"
+    ],
+    "ram": 4500
+  },
+  "query_5_unpaired_6101": {
+    "after": [
+      "encode_0_6101",
+      "encode_2_6101",
+      "encode_4_6101",
+      "encode_6_6101",
+      "encode_8_6101",
+      "decision_0_target",
+      "decision_1_target",
+      "decision_2_target",
+      "decision_3_target",
+      "decision_4_target",
+      "update_3_6101_unpaired"
+    ],
+    "args": [
+      "query_eval37.py",
+      "unpaired",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 250,
+    "gpu": 5600,
+    "out": [
+      "query/scores/unpaired_6101.json"
+    ],
+    "ram": 4500
+  },
+  "query_5_unpaired_6102": {
+    "after": [
+      "encode_0_6102",
+      "encode_2_6102",
+      "encode_4_6102",
+      "encode_6_6102",
+      "encode_8_6102",
+      "decision_0_target",
+      "decision_1_target",
+      "decision_2_target",
+      "decision_3_target",
+      "decision_4_target",
+      "update_3_6102_unpaired"
+    ],
+    "args": [
+      "query_eval37.py",
+      "unpaired",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 250,
+    "gpu": 5600,
+    "out": [
+      "query/scores/unpaired_6102.json"
+    ],
+    "ram": 4500
+  },
+  "query_5_unpaired_6103": {
+    "after": [
+      "encode_0_6103",
+      "encode_2_6103",
+      "encode_4_6103",
+      "encode_6_6103",
+      "encode_8_6103",
+      "decision_0_target",
+      "decision_1_target",
+      "decision_2_target",
+      "decision_3_target",
+      "decision_4_target",
+      "update_3_6103_unpaired"
+    ],
+    "args": [
+      "query_eval37.py",
+      "unpaired",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 250,
+    "gpu": 5600,
+    "out": [
+      "query/scores/unpaired_6103.json"
+    ],
+    "ram": 4500
+  },
+  "query_6_full_6101": {
+    "after": [
+      "encode_0_6101",
+      "encode_2_6101",
+      "encode_4_6101",
+      "encode_6_6101",
+      "encode_8_6101",
+      "decision_0_target",
+      "decision_1_target",
+      "decision_2_target",
+      "decision_3_target",
+      "decision_4_target",
+      "update_0_6101_full"
+    ],
+    "args": [
+      "query_eval37.py",
+      "full",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 250,
+    "gpu": 5600,
+    "out": [
+      "query/scores/full_6101.json"
+    ],
+    "ram": 4500
+  },
+  "query_6_full_6102": {
+    "after": [
+      "encode_0_6102",
+      "encode_2_6102",
+      "encode_4_6102",
+      "encode_6_6102",
+      "encode_8_6102",
+      "decision_0_target",
+      "decision_1_target",
+      "decision_2_target",
+      "decision_3_target",
+      "decision_4_target",
+      "update_0_6102_full"
+    ],
+    "args": [
+      "query_eval37.py",
+      "full",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 250,
+    "gpu": 5600,
+    "out": [
+      "query/scores/full_6102.json"
+    ],
+    "ram": 4500
+  },
+  "query_6_full_6103": {
+    "after": [
+      "encode_0_6103",
+      "encode_2_6103",
+      "encode_4_6103",
+      "encode_6_6103",
+      "encode_8_6103",
+      "decision_0_target",
+      "decision_1_target",
+      "decision_2_target",
+      "decision_3_target",
+      "decision_4_target",
+      "update_0_6103_full"
+    ],
+    "args": [
+      "query_eval37.py",
+      "full",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 250,
+    "gpu": 5600,
+    "out": [
+      "query/scores/full_6103.json"
+    ],
+    "ram": 4500
+  },
+  "query_table": {
+    "after": [
+      "query_0_normal_6101",
+      "query_0_normal_6102",
+      "query_0_normal_6103",
+      "query_1_flush_6101",
+      "query_1_flush_6102",
+      "query_1_flush_6103",
+      "query_2_uniform_6101",
+      "query_2_uniform_6102",
+      "query_2_uniform_6103",
+      "query_3_mass_6101",
+      "query_3_mass_6102",
+      "query_3_mass_6103",
+      "query_4_state_6101",
+      "query_4_state_6102",
+      "query_4_state_6103",
+      "query_5_unpaired_6101",
+      "query_5_unpaired_6102",
+      "query_5_unpaired_6103",
+      "query_6_full_6101",
+      "query_6_full_6102",
+      "query_6_full_6103"
+    ],
+    "args": [
+      "query_eval37.py",
+      "table"
+    ],
+    "cpu": 1,
+    "out": [
+      "query/report/summary.json"
+    ],
+    "ram": 2400
+  }
+}
