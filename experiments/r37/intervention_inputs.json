@@ -1,0 +1,360 @@
+{
+  "pilot": {
+    "branches": 4096,
+    "compare": 0.0026538551319390535,
+    "parents": 128,
+    "sha": "8b72c220d58d36f506e1ddbe9fddc0119e66185a7dde7ec8334005279ca98fe8",
+    "source": {
+      "tools/r37/intervention37.py": "065998dcce9365eb523d9fc384f70e9966278abc7b6ab825bd4ad33a4eb62380",
+      "tools/r37/laws37.py": "c9c8ed3001301d9b96eb7cf03bfe09621f7dd89da9fc91ec611eec29c82cf895",
+      "tools/r37/plant37.py": "89749114ab38ddb1dc1d66de5dd8d702a37809c28321cd842e8507df62d469af"
+    }
+  },
+  "preflight": [
+    {
+      "family": "closed",
+      "name": "port",
+      "peak": 1910,
+      "source": {
+        "tools/r37/bank37.py": "cdb89c1b66d5d60c2bed1cb01c4f55867afbc6196333cee5a237ad883b4262bd",
+        "tools/r37/credit37.py": "fc5c57db864bf69cd3c21dfd6a88f61f89ad80e48892e5c511763335698a5d5f",
+        "tools/r37/feedback37.py": "a83315c9e557a3374dccfadc6b7e716399fff981223dc3c3d22bf18d98df9389",
+        "tools/r37/intervention37.py": "065998dcce9365eb523d9fc384f70e9966278abc7b6ab825bd4ad33a4eb62380",
+        "tools/r37/laws37.py": "c9c8ed3001301d9b96eb7cf03bfe09621f7dd89da9fc91ec611eec29c82cf895",
+        "tools/r37/learn37.py": "ce50efe16976e65d429c672415e1b81a4824563ce40c2b7f96ea2226e36fa0fd",
+        "tools/r37/motor37.py": "0cb7053ff147b7ffac6bf5767bb905ab6ff6b5723a9f2036a4263d4fe2350073",
+        "tools/r37/objective37.py": "94be6c8773a0931e4ea6d40017afeae4dc3aa33cf8a755c151caeb9a7c5fb80d"
+      },
+      "stats": [
+        {
+          "grad_error": 0.0,
+          "length": 112,
+          "loss": 5.633993148803711,
+          "metric_gap": 0.0
+        },
+        {
+          "grad_error": 0.0,
+          "length": 176,
+          "loss": 4.979517459869385,
+          "metric_gap": 0.0
+        },
+        {
+          "grad_error": 0.0,
+          "length": 112,
+          "loss": 4.972301483154297,
+          "metric_gap": 0.0
+        }
+      ]
+    },
+    {
+      "family": "closed",
+      "name": "gru37",
+      "peak": 2320,
+      "source": {
+        "tools/r37/bank37.py": "cdb89c1b66d5d60c2bed1cb01c4f55867afbc6196333cee5a237ad883b4262bd",
+        "tools/r37/credit37.py": "fc5c57db864bf69cd3c21dfd6a88f61f89ad80e48892e5c511763335698a5d5f",
+        "tools/r37/feedback37.py": "a83315c9e557a3374dccfadc6b7e716399fff981223dc3c3d22bf18d98df9389",
+        "tools/r37/intervention37.py": "065998dcce9365eb523d9fc384f70e9966278abc7b6ab825bd4ad33a4eb62380",
+        "tools/r37/laws37.py": "c9c8ed3001301d9b96eb7cf03bfe09621f7dd89da9fc91ec611eec29c82cf895",
+        "tools/r37/learn37.py": "ce50efe16976e65d429c672415e1b81a4824563ce40c2b7f96ea2226e36fa0fd",
+        "tools/r37/motor37.py": "0cb7053ff147b7ffac6bf5767bb905ab6ff6b5723a9f2036a4263d4fe2350073",
+        "tools/r37/objective37.py": "94be6c8773a0931e4ea6d40017afeae4dc3aa33cf8a755c151caeb9a7c5fb80d"
+      },
+      "stats": [
+        {
+          "grad_error": 0.0,
+          "length": 112,
+          "loss": 5.225883960723877,
+          "metric_gap": 0.0
+        },
+        {
+          "grad_error": 0.0,
+          "length": 176,
+          "loss": 4.654196262359619,
+          "metric_gap": 0.0
+        },
+        {
+          "grad_error": 0.0,
+          "length": 112,
+          "loss": 4.579412460327148,
+          "metric_gap": 0.0
+        }
+      ]
+    }
+  ],
+  "train00": {
+    "branches": 32768,
+    "compare": 0.0026760133914649487,
+    "parents": 1024,
+    "sha": "4c35ef197a773ee1f4ff29ad951f25fc51238c2a3d239cb343c333ffa45246a6",
+    "source": {
+      "tools/r37/intervention37.py": "065998dcce9365eb523d9fc384f70e9966278abc7b6ab825bd4ad33a4eb62380",
+      "tools/r37/laws37.py": "c9c8ed3001301d9b96eb7cf03bfe09621f7dd89da9fc91ec611eec29c82cf895",
+      "tools/r37/plant37.py": "89749114ab38ddb1dc1d66de5dd8d702a37809c28321cd842e8507df62d469af"
+    }
+  },
+  "train01": {
+    "branches": 32768,
+    "compare": 0.0027288696728646755,
+    "parents": 1024,
+    "sha": "208a1b64911836f8ecc0e24a94e7d54647ced37123857bd3c813e5ada2631bd1",
+    "source": {
+      "tools/r37/intervention37.py": "065998dcce9365eb523d9fc384f70e9966278abc7b6ab825bd4ad33a4eb62380",
+      "tools/r37/laws37.py": "c9c8ed3001301d9b96eb7cf03bfe09621f7dd89da9fc91ec611eec29c82cf895",
+      "tools/r37/plant37.py": "89749114ab38ddb1dc1d66de5dd8d702a37809c28321cd842e8507df62d469af"
+    }
+  },
+  "train02": {
+    "branches": 32768,
+    "compare": 0.002713810419663787,
+    "parents": 1024,
+    "sha": "d3375435e96543b64b16cf723b65307d58892b90824d43b5cc3571d2ae797d04",
+    "source": {
+      "tools/r37/intervention37.py": "065998dcce9365eb523d9fc384f70e9966278abc7b6ab825bd4ad33a4eb62380",
+      "tools/r37/laws37.py": "c9c8ed3001301d9b96eb7cf03bfe09621f7dd89da9fc91ec611eec29c82cf895",
+      "tools/r37/plant37.py": "89749114ab38ddb1dc1d66de5dd8d702a37809c28321cd842e8507df62d469af"
+    }
+  },
+  "train03": {
+    "branches": 32768,
+    "compare": 0.002704025711864233,
+    "parents": 1024,
+    "sha": "43e040f84ec916cf9596bb81dad951a287de6dca17614ba1bb52793f99b0e8bd",
+    "source": {
+      "tools/r37/intervention37.py": "065998dcce9365eb523d9fc384f70e9966278abc7b6ab825bd4ad33a4eb62380",
+      "tools/r37/laws37.py": "c9c8ed3001301d9b96eb7cf03bfe09621f7dd89da9fc91ec611eec29c82cf895",
+      "tools/r37/plant37.py": "89749114ab38ddb1dc1d66de5dd8d702a37809c28321cd842e8507df62d469af"
+    }
+  },
+  "train04": {
+    "branches": 32768,
+    "compare": 0.0026926572900265455,
+    "parents": 1024,
+    "sha": "dd841169c88b59451277db44cbe1d5c6fda6e382e2ef4f09f15f43bc656e81dd",
+    "source": {
+      "tools/r37/intervention37.py": "065998dcce9365eb523d9fc384f70e9966278abc7b6ab825bd4ad33a4eb62380",
+      "tools/r37/laws37.py": "c9c8ed3001301d9b96eb7cf03bfe09621f7dd89da9fc91ec611eec29c82cf895",
+      "tools/r37/plant37.py": "89749114ab38ddb1dc1d66de5dd8d702a37809c28321cd842e8507df62d469af"
+    }
+  },
+  "train05": {
+    "branches": 32768,
+    "compare": 0.00266126892529428,
+    "parents": 1024,
+    "sha": "1a6d040c03b006d0a2bdb18bf9f0272321b632bb859211f30de013ce4a86ebc6",
+    "source": {
+      "tools/r37/intervention37.py": "065998dcce9365eb523d9fc384f70e9966278abc7b6ab825bd4ad33a4eb62380",
+      "tools/r37/laws37.py": "c9c8ed3001301d9b96eb7cf03bfe09621f7dd89da9fc91ec611eec29c82cf895",
+      "tools/r37/plant37.py": "89749114ab38ddb1dc1d66de5dd8d702a37809c28321cd842e8507df62d469af"
+    }
+  },
+  "train06": {
+    "branches": 32768,
+    "compare": 0.002640550723299384,
+    "parents": 1024,
+    "sha": "1b04229b1dc674c490dcf39aa2b8ed9f9152190a9a3594365946d0b3aa50aa41",
+    "source": {
+      "tools/r37/intervention37.py": "065998dcce9365eb523d9fc384f70e9966278abc7b6ab825bd4ad33a4eb62380",
+      "tools/r37/laws37.py": "c9c8ed3001301d9b96eb7cf03bfe09621f7dd89da9fc91ec611eec29c82cf895",
+      "tools/r37/plant37.py": "89749114ab38ddb1dc1d66de5dd8d702a37809c28321cd842e8507df62d469af"
+    }
+  },
+  "train07": {
+    "branches": 32768,
+    "compare": 0.0027541525196284056,
+    "parents": 1024,
+    "sha": "03baeebac89debbe180bb62261f4f20390950de67f0f7fe333a131623f9c6e14",
+    "source": {
+      "tools/r37/intervention37.py": "065998dcce9365eb523d9fc384f70e9966278abc7b6ab825bd4ad33a4eb62380",
+      "tools/r37/laws37.py": "c9c8ed3001301d9b96eb7cf03bfe09621f7dd89da9fc91ec611eec29c82cf895",
+      "tools/r37/plant37.py": "89749114ab38ddb1dc1d66de5dd8d702a37809c28321cd842e8507df62d469af"
+    }
+  },
+  "train08": {
+    "branches": 32768,
+    "compare": 0.0027230933774262667,
+    "parents": 1024,
+    "sha": "f4d58924195bebf2f53157b75bd1d9e71955e18c48bcd7fad90f4118f1e75bdd",
+    "source": {
+      "tools/r37/intervention37.py": "065998dcce9365eb523d9fc384f70e9966278abc7b6ab825bd4ad33a4eb62380",
+      "tools/r37/laws37.py": "c9c8ed3001301d9b96eb7cf03bfe09621f7dd89da9fc91ec611eec29c82cf895",
+      "tools/r37/plant37.py": "89749114ab38ddb1dc1d66de5dd8d702a37809c28321cd842e8507df62d469af"
+    }
+  },
+  "train09": {
+    "branches": 32768,
+    "compare": 0.002728656865656376,
+    "parents": 1024,
+    "sha": "5d44b4be24a9d9eed3c099b8c8aebd83f93d6357726dee7a8a539d2965f13dd5",
+    "source": {
+      "tools/r37/intervention37.py": "065998dcce9365eb523d9fc384f70e9966278abc7b6ab825bd4ad33a4eb62380",
+      "tools/r37/laws37.py": "c9c8ed3001301d9b96eb7cf03bfe09621f7dd89da9fc91ec611eec29c82cf895",
+      "tools/r37/plant37.py": "89749114ab38ddb1dc1d66de5dd8d702a37809c28321cd842e8507df62d469af"
+    }
+  },
+  "train10": {
+    "branches": 32768,
+    "compare": 0.0027682094369083643,
+    "parents": 1024,
+    "sha": "0df7ae92bf6c3c4eb72b25fe0b4b171131673fce4f1de462bacd71c0c5192203",
+    "source": {
+      "tools/r37/intervention37.py": "065998dcce9365eb523d9fc384f70e9966278abc7b6ab825bd4ad33a4eb62380",
+      "tools/r37/laws37.py": "c9c8ed3001301d9b96eb7cf03bfe09621f7dd89da9fc91ec611eec29c82cf895",
+      "tools/r37/plant37.py": "89749114ab38ddb1dc1d66de5dd8d702a37809c28321cd842e8507df62d469af"
+    }
+  },
+  "train11": {
+    "branches": 32768,
+    "compare": 0.002712712623178959,
+    "parents": 1024,
+    "sha": "f1e491fc9c1979faa3c52e23f6adb4f6648188e697437c2d4d7f9f0010c3e5b6",
+    "source": {
+      "tools/r37/intervention37.py": "065998dcce9365eb523d9fc384f70e9966278abc7b6ab825bd4ad33a4eb62380",
+      "tools/r37/laws37.py": "c9c8ed3001301d9b96eb7cf03bfe09621f7dd89da9fc91ec611eec29c82cf895",
+      "tools/r37/plant37.py": "89749114ab38ddb1dc1d66de5dd8d702a37809c28321cd842e8507df62d469af"
+    }
+  },
+  "train12": {
+    "branches": 32768,
+    "compare": 0.0026294321287423372,
+    "parents": 1024,
+    "sha": "91827faca62e335f9b8511d47d15f6a145554f963965b612e92e3b72281c09c8",
+    "source": {
+      "tools/r37/intervention37.py": "065998dcce9365eb523d9fc384f70e9966278abc7b6ab825bd4ad33a4eb62380",
+      "tools/r37/laws37.py": "c9c8ed3001301d9b96eb7cf03bfe09621f7dd89da9fc91ec611eec29c82cf895",
+      "tools/r37/plant37.py": "89749114ab38ddb1dc1d66de5dd8d702a37809c28321cd842e8507df62d469af"
+    }
+  },
+  "train13": {
+    "branches": 32768,
+    "compare": 0.002665378851816058,
+    "parents": 1024,
+    "sha": "dd8995154fc43d2cee76bbea87fe7636dd9ce8f07469fec228760ab73a485247",
+    "source": {
+      "tools/r37/intervention37.py": "065998dcce9365eb523d9fc384f70e9966278abc7b6ab825bd4ad33a4eb62380",
+      "tools/r37/laws37.py": "c9c8ed3001301d9b96eb7cf03bfe09621f7dd89da9fc91ec611eec29c82cf895",
+      "tools/r37/plant37.py": "89749114ab38ddb1dc1d66de5dd8d702a37809c28321cd842e8507df62d469af"
+    }
+  },
+  "train14": {
+    "branches": 32768,
+    "compare": 0.0027129107620567083,
+    "parents": 1024,
+    "sha": "b9b4ae7a62768ed59c698becf5041fa8a387f5dea4c7eff4f605f9a3847d8415",
+    "source": {
+      "tools/r37/intervention37.py": "065998dcce9365eb523d9fc384f70e9966278abc7b6ab825bd4ad33a4eb62380",
+      "tools/r37/laws37.py": "c9c8ed3001301d9b96eb7cf03bfe09621f7dd89da9fc91ec611eec29c82cf895",
+      "tools/r37/plant37.py": "89749114ab38ddb1dc1d66de5dd8d702a37809c28321cd842e8507df62d469af"
+    }
+  },
+  "train15": {
+    "branches": 32768,
+    "compare": 0.0027120590675622225,
+    "parents": 1024,
+    "sha": "5dfeb56c214cd4ab259300cf8a0d6084c2cb06811f1183e06c4d4a2d977e0523",
+    "source": {
+      "tools/r37/intervention37.py": "065998dcce9365eb523d9fc384f70e9966278abc7b6ab825bd4ad33a4eb62380",
+      "tools/r37/laws37.py": "c9c8ed3001301d9b96eb7cf03bfe09621f7dd89da9fc91ec611eec29c82cf895",
+      "tools/r37/plant37.py": "89749114ab38ddb1dc1d66de5dd8d702a37809c28321cd842e8507df62d469af"
+    }
+  },
+  "train16": {
+    "branches": 32768,
+    "compare": 0.002644132822751999,
+    "parents": 1024,
+    "sha": "4c8e8c68c1bf193f87e1ed8dbdd520b0b10b6d48d3077532bf13de9848f66014",
+    "source": {
+      "tools/r37/intervention37.py": "065998dcce9365eb523d9fc384f70e9966278abc7b6ab825bd4ad33a4eb62380",
+      "tools/r37/laws37.py": "c9c8ed3001301d9b96eb7cf03bfe09621f7dd89da9fc91ec611eec29c82cf895",
+      "tools/r37/plant37.py": "89749114ab38ddb1dc1d66de5dd8d702a37809c28321cd842e8507df62d469af"
+    }
+  },
+  "train17": {
+    "branches": 32768,
+    "compare": 0.0027152260299772024,
+    "parents": 1024,
+    "sha": "332217eecaa3fab17dd115b4843100afa14f37e81e48d2714473436af4939dda",
+    "source": {
+      "tools/r37/intervention37.py": "065998dcce9365eb523d9fc384f70e9966278abc7b6ab825bd4ad33a4eb62380",
+      "tools/r37/laws37.py": "c9c8ed3001301d9b96eb7cf03bfe09621f7dd89da9fc91ec611eec29c82cf895",
+      "tools/r37/plant37.py": "89749114ab38ddb1dc1d66de5dd8d702a37809c28321cd842e8507df62d469af"
+    }
+  },
+  "train18": {
+    "branches": 32768,
+    "compare": 0.002672792412340641,
+    "parents": 1024,
+    "sha": "7d4e9d701a4da8479de45ebdc01e31444112722c9f22cb303fb8d003989585be",
+    "source": {
+      "tools/r37/intervention37.py": "065998dcce9365eb523d9fc384f70e9966278abc7b6ab825bd4ad33a4eb62380",
+      "tools/r37/laws37.py": "c9c8ed3001301d9b96eb7cf03bfe09621f7dd89da9fc91ec611eec29c82cf895",
+      "tools/r37/plant37.py": "89749114ab38ddb1dc1d66de5dd8d702a37809c28321cd842e8507df62d469af"
+    }
+  },
+  "train19": {
+    "branches": 32768,
+    "compare": 0.0026930482126772404,
+    "parents": 1024,
+    "sha": "ebb1001eb7db26d9d21c00e50f769ed804314837c96e01957571937bdef53534",
+    "source": {
+      "tools/r37/intervention37.py": "065998dcce9365eb523d9fc384f70e9966278abc7b6ab825bd4ad33a4eb62380",
+      "tools/r37/laws37.py": "c9c8ed3001301d9b96eb7cf03bfe09621f7dd89da9fc91ec611eec29c82cf895",
+      "tools/r37/plant37.py": "89749114ab38ddb1dc1d66de5dd8d702a37809c28321cd842e8507df62d469af"
+    }
+  },
+  "train20": {
+    "branches": 32768,
+    "compare": 0.00266713323071599,
+    "parents": 1024,
+    "sha": "13b0a22ef85a9ca76b8d632384505d39c5b8336779f8a1c4ad5afe87b4159cb5",
+    "source": {
+      "tools/r37/intervention37.py": "065998dcce9365eb523d9fc384f70e9966278abc7b6ab825bd4ad33a4eb62380",
+      "tools/r37/laws37.py": "c9c8ed3001301d9b96eb7cf03bfe09621f7dd89da9fc91ec611eec29c82cf895",
+      "tools/r37/plant37.py": "89749114ab38ddb1dc1d66de5dd8d702a37809c28321cd842e8507df62d469af"
+    }
+  },
+  "train21": {
+    "branches": 32768,
+    "compare": 0.0026740615721791983,
+    "parents": 1024,
+    "sha": "5fc1e071f78ed34a343474b65a65dffb3ea0837eed809c06b3c2016f574d68c9",
+    "source": {
+      "tools/r37/intervention37.py": "065998dcce9365eb523d9fc384f70e9966278abc7b6ab825bd4ad33a4eb62380",
+      "tools/r37/laws37.py": "c9c8ed3001301d9b96eb7cf03bfe09621f7dd89da9fc91ec611eec29c82cf895",
+      "tools/r37/plant37.py": "89749114ab38ddb1dc1d66de5dd8d702a37809c28321cd842e8507df62d469af"
+    }
+  },
+  "train22": {
+    "branches": 32768,
+    "compare": 0.0026891673915088177,
+    "parents": 1024,
+    "sha": "7893d201a744019a2bb78990983db23bb8db24b1c4edc7ebd67f78c88668d7f5",
+    "source": {
+      "tools/r37/intervention37.py": "065998dcce9365eb523d9fc384f70e9966278abc7b6ab825bd4ad33a4eb62380",
+      "tools/r37/laws37.py": "c9c8ed3001301d9b96eb7cf03bfe09621f7dd89da9fc91ec611eec29c82cf895",
+      "tools/r37/plant37.py": "89749114ab38ddb1dc1d66de5dd8d702a37809c28321cd842e8507df62d469af"
+    }
+  },
+  "train23": {
+    "branches": 32768,
+    "compare": 0.0026678936555981636,
+    "parents": 1024,
+    "sha": "4a5c9c264123e88c6fef6b3fb553209b0961183decd11fcfe1c7953ed2cc8309",
+    "source": {
+      "tools/r37/intervention37.py": "065998dcce9365eb523d9fc384f70e9966278abc7b6ab825bd4ad33a4eb62380",
+      "tools/r37/laws37.py": "c9c8ed3001301d9b96eb7cf03bfe09621f7dd89da9fc91ec611eec29c82cf895",
+      "tools/r37/plant37.py": "89749114ab38ddb1dc1d66de5dd8d702a37809c28321cd842e8507df62d469af"
+    }
+  },
+  "valid": {
+    "branches": 32768,
+    "compare": 0.0026941155083477497,
+    "parents": 1024,
+    "sha": "b6f333dfecb484d870149d6c60415951284d65d2321960045a861abdb97b4a73",
+    "source": {
+      "tools/r37/intervention37.py": "065998dcce9365eb523d9fc384f70e9966278abc7b6ab825bd4ad33a4eb62380",
+      "tools/r37/laws37.py": "c9c8ed3001301d9b96eb7cf03bfe09621f7dd89da9fc91ec611eec29c82cf895",
+      "tools/r37/plant37.py": "89749114ab38ddb1dc1d66de5dd8d702a37809c28321cd842e8507df62d469af"
+    }
+  }
+}

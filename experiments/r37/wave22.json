@@ -1,0 +1,4 @@
+{
+  "credit_pilot_gru": {"args":["credit37.py","gru37","closed"],"cpu":1,"ram":10000,"gpu":10000,"after":["interventions0","interventions2"],"out":["interventions/test_gru37_closed.json"]},
+  "credit_pilot_port": {"args":["credit37.py","port","closed"],"cpu":1,"ram":13000,"gpu":12500,"after":["interventions0","interventions2"],"out":["interventions/test_port_closed.json"]}
+}

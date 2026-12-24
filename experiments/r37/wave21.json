@@ -1,0 +1,106 @@
+{
+  "interventions0": {
+    "after": [
+      "independent"
+    ],
+    "args": [
+      "intervention37.py",
+      "train00",
+      "train04",
+      "train08",
+      "train12",
+      "train16",
+      "train20",
+      "pilot"
+    ],
+    "cpu": 3,
+    "disk": 500,
+    "out": [
+      "interventions/train00.json",
+      "interventions/train04.json",
+      "interventions/train08.json",
+      "interventions/train12.json",
+      "interventions/train16.json",
+      "interventions/train20.json",
+      "interventions/pilot.json"
+    ],
+    "ram": 3600
+  },
+  "interventions1": {
+    "after": [
+      "independent"
+    ],
+    "args": [
+      "intervention37.py",
+      "train01",
+      "train05",
+      "train09",
+      "train13",
+      "train17",
+      "train21",
+      "valid"
+    ],
+    "cpu": 3,
+    "disk": 500,
+    "out": [
+      "interventions/train01.json",
+      "interventions/train05.json",
+      "interventions/train09.json",
+      "interventions/train13.json",
+      "interventions/train17.json",
+      "interventions/train21.json",
+      "interventions/valid.json"
+    ],
+    "ram": 3600
+  },
+  "interventions2": {
+    "after": [
+      "independent"
+    ],
+    "args": [
+      "intervention37.py",
+      "train02",
+      "train06",
+      "train10",
+      "train14",
+      "train18",
+      "train22"
+    ],
+    "cpu": 3,
+    "disk": 500,
+    "out": [
+      "interventions/train02.json",
+      "interventions/train06.json",
+      "interventions/train10.json",
+      "interventions/train14.json",
+      "interventions/train18.json",
+      "interventions/train22.json"
+    ],
+    "ram": 3600
+  },
+  "interventions3": {
+    "after": [
+      "independent"
+    ],
+    "args": [
+      "intervention37.py",
+      "train03",
+      "train07",
+      "train11",
+      "train15",
+      "train19",
+      "train23"
+    ],
+    "cpu": 3,
+    "disk": 500,
+    "out": [
+      "interventions/train03.json",
+      "interventions/train07.json",
+      "interventions/train11.json",
+      "interventions/train15.json",
+      "interventions/train19.json",
+      "interventions/train23.json"
+    ],
+    "ram": 3600
+  }
+}

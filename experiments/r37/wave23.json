@@ -1,0 +1,578 @@
+{
+  "continue_0_0_0_port_6101_closed": {
+    "after": [
+      "predict_port_6101",
+      "credit_pilot_port",
+      "interventions0",
+      "interventions1",
+      "interventions2",
+      "interventions3"
+    ],
+    "args": [
+      "fitcredit37.py",
+      "port",
+      "6101",
+      "closed"
+    ],
+    "cpu": 2,
+    "disk": 180,
+    "gpu": 9800,
+    "out": [
+      "interventions/models/port_6101_closed.pt",
+      "interventions/models/port_6101_closed.json"
+    ],
+    "ram": 15500
+  },
+  "continue_0_0_1_gru37_6101_closed": {
+    "after": [
+      "predict_gru37_6101",
+      "credit_pilot_gru",
+      "interventions0",
+      "interventions1",
+      "interventions2",
+      "interventions3"
+    ],
+    "args": [
+      "fitcredit37.py",
+      "gru37",
+      "6101",
+      "closed"
+    ],
+    "cpu": 2,
+    "disk": 180,
+    "gpu": 9800,
+    "out": [
+      "interventions/models/gru37_6101_closed.pt",
+      "interventions/models/gru37_6101_closed.json"
+    ],
+    "ram": 15500
+  },
+  "continue_0_1_0_port_6102_closed": {
+    "after": [
+      "predict_port_6102",
+      "credit_pilot_port",
+      "interventions0",
+      "interventions1",
+      "interventions2",
+      "interventions3"
+    ],
+    "args": [
+      "fitcredit37.py",
+      "port",
+      "6102",
+      "closed"
+    ],
+    "cpu": 2,
+    "disk": 180,
+    "gpu": 9800,
+    "out": [
+      "interventions/models/port_6102_closed.pt",
+      "interventions/models/port_6102_closed.json"
+    ],
+    "ram": 15500
+  },
+  "continue_0_1_1_gru37_6102_closed": {
+    "after": [
+      "predict_gru37_6102",
+      "credit_pilot_gru",
+      "interventions0",
+      "interventions1",
+      "interventions2",
+      "interventions3"
+    ],
+    "args": [
+      "fitcredit37.py",
+      "gru37",
+      "6102",
+      "closed"
+    ],
+    "cpu": 2,
+    "disk": 180,
+    "gpu": 9800,
+    "out": [
+      "interventions/models/gru37_6102_closed.pt",
+      "interventions/models/gru37_6102_closed.json"
+    ],
+    "ram": 15500
+  },
+  "continue_0_2_0_port_6103_closed": {
+    "after": [
+      "predict_port_6103",
+      "credit_pilot_port",
+      "interventions0",
+      "interventions1",
+      "interventions2",
+      "interventions3"
+    ],
+    "args": [
+      "fitcredit37.py",
+      "port",
+      "6103",
+      "closed"
+    ],
+    "cpu": 2,
+    "disk": 180,
+    "gpu": 9800,
+    "out": [
+      "interventions/models/port_6103_closed.pt",
+      "interventions/models/port_6103_closed.json"
+    ],
+    "ram": 15500
+  },
+  "continue_0_2_1_gru37_6103_closed": {
+    "after": [
+      "predict_gru37_6103",
+      "credit_pilot_gru",
+      "interventions0",
+      "interventions1",
+      "interventions2",
+      "interventions3"
+    ],
+    "args": [
+      "fitcredit37.py",
+      "gru37",
+      "6103",
+      "closed"
+    ],
+    "cpu": 2,
+    "disk": 180,
+    "gpu": 9800,
+    "out": [
+      "interventions/models/gru37_6103_closed.pt",
+      "interventions/models/gru37_6103_closed.json"
+    ],
+    "ram": 15500
+  },
+  "continue_1_0_0_port_6101_open": {
+    "after": [
+      "predict_port_6101",
+      "credit_pilot_port",
+      "interventions0",
+      "interventions1",
+      "interventions2",
+      "interventions3"
+    ],
+    "args": [
+      "fitcredit37.py",
+      "port",
+      "6101",
+      "open"
+    ],
+    "cpu": 2,
+    "disk": 180,
+    "gpu": 9800,
+    "out": [
+      "interventions/models/port_6101_open.pt",
+      "interventions/models/port_6101_open.json"
+    ],
+    "ram": 15500
+  },
+  "continue_1_0_1_gru37_6101_open": {
+    "after": [
+      "predict_gru37_6101",
+      "credit_pilot_gru",
+      "interventions0",
+      "interventions1",
+      "interventions2",
+      "interventions3"
+    ],
+    "args": [
+      "fitcredit37.py",
+      "gru37",
+      "6101",
+      "open"
+    ],
+    "cpu": 2,
+    "disk": 180,
+    "gpu": 9800,
+    "out": [
+      "interventions/models/gru37_6101_open.pt",
+      "interventions/models/gru37_6101_open.json"
+    ],
+    "ram": 15500
+  },
+  "continue_1_1_0_port_6102_open": {
+    "after": [
+      "predict_port_6102",
+      "credit_pilot_port",
+      "interventions0",
+      "interventions1",
+      "interventions2",
+      "interventions3"
+    ],
+    "args": [
+      "fitcredit37.py",
+      "port",
+      "6102",
+      "open"
+    ],
+    "cpu": 2,
+    "disk": 180,
+    "gpu": 9800,
+    "out": [
+      "interventions/models/port_6102_open.pt",
+      "interventions/models/port_6102_open.json"
+    ],
+    "ram": 15500
+  },
+  "continue_1_1_1_gru37_6102_open": {
+    "after": [
+      "predict_gru37_6102",
+      "credit_pilot_gru",
+      "interventions0",
+      "interventions1",
+      "interventions2",
+      "interventions3"
+    ],
+    "args": [
+      "fitcredit37.py",
+      "gru37",
+      "6102",
+      "open"
+    ],
+    "cpu": 2,
+    "disk": 180,
+    "gpu": 9800,
+    "out": [
+      "interventions/models/gru37_6102_open.pt",
+      "interventions/models/gru37_6102_open.json"
+    ],
+    "ram": 15500
+  },
+  "continue_1_2_0_port_6103_open": {
+    "after": [
+      "predict_port_6103",
+      "credit_pilot_port",
+      "interventions0",
+      "interventions1",
+      "interventions2",
+      "interventions3"
+    ],
+    "args": [
+      "fitcredit37.py",
+      "port",
+      "6103",
+      "open"
+    ],
+    "cpu": 2,
+    "disk": 180,
+    "gpu": 9800,
+    "out": [
+      "interventions/models/port_6103_open.pt",
+      "interventions/models/port_6103_open.json"
+    ],
+    "ram": 15500
+  },
+  "continue_1_2_1_gru37_6103_open": {
+    "after": [
+      "predict_gru37_6103",
+      "credit_pilot_gru",
+      "interventions0",
+      "interventions1",
+      "interventions2",
+      "interventions3"
+    ],
+    "args": [
+      "fitcredit37.py",
+      "gru37",
+      "6103",
+      "open"
+    ],
+    "cpu": 2,
+    "disk": 180,
+    "gpu": 9800,
+    "out": [
+      "interventions/models/gru37_6103_open.pt",
+      "interventions/models/gru37_6103_open.json"
+    ],
+    "ram": 15500
+  },
+  "continue_2_0_0_port_6101_actiononly": {
+    "after": [
+      "predict_port_6101",
+      "credit_pilot_port",
+      "interventions0",
+      "interventions1",
+      "interventions2",
+      "interventions3"
+    ],
+    "args": [
+      "fitcredit37.py",
+      "port",
+      "6101",
+      "actiononly"
+    ],
+    "cpu": 2,
+    "disk": 180,
+    "gpu": 9800,
+    "out": [
+      "interventions/models/port_6101_actiononly.pt",
+      "interventions/models/port_6101_actiononly.json"
+    ],
+    "ram": 15500
+  },
+  "continue_2_0_1_gru37_6101_actiononly": {
+    "after": [
+      "predict_gru37_6101",
+      "credit_pilot_gru",
+      "interventions0",
+      "interventions1",
+      "interventions2",
+      "interventions3"
+    ],
+    "args": [
+      "fitcredit37.py",
+      "gru37",
+      "6101",
+      "actiononly"
+    ],
+    "cpu": 2,
+    "disk": 180,
+    "gpu": 9800,
+    "out": [
+      "interventions/models/gru37_6101_actiononly.pt",
+      "interventions/models/gru37_6101_actiononly.json"
+    ],
+    "ram": 15500
+  },
+  "continue_2_1_0_port_6102_actiononly": {
+    "after": [
+      "predict_port_6102",
+      "credit_pilot_port",
+      "interventions0",
+      "interventions1",
+      "interventions2",
+      "interventions3"
+    ],
+    "args": [
+      "fitcredit37.py",
+      "port",
+      "6102",
+      "actiononly"
+    ],
+    "cpu": 2,
+    "disk": 180,
+    "gpu": 9800,
+    "out": [
+      "interventions/models/port_6102_actiononly.pt",
+      "interventions/models/port_6102_actiononly.json"
+    ],
+    "ram": 15500
+  },
+  "continue_2_1_1_gru37_6102_actiononly": {
+    "after": [
+      "predict_gru37_6102",
+      "credit_pilot_gru",
+      "interventions0",
+      "interventions1",
+      "interventions2",
+      "interventions3"
+    ],
+    "args": [
+      "fitcredit37.py",
+      "gru37",
+      "6102",
+      "actiononly"
+    ],
+    "cpu": 2,
+    "disk": 180,
+    "gpu": 9800,
+    "out": [
+      "interventions/models/gru37_6102_actiononly.pt",
+      "interventions/models/gru37_6102_actiononly.json"
+    ],
+    "ram": 15500
+  },
+  "continue_2_2_0_port_6103_actiononly": {
+    "after": [
+      "predict_port_6103",
+      "credit_pilot_port",
+      "interventions0",
+      "interventions1",
+      "interventions2",
+      "interventions3"
+    ],
+    "args": [
+      "fitcredit37.py",
+      "port",
+      "6103",
+      "actiononly"
+    ],
+    "cpu": 2,
+    "disk": 180,
+    "gpu": 9800,
+    "out": [
+      "interventions/models/port_6103_actiononly.pt",
+      "interventions/models/port_6103_actiononly.json"
+    ],
+    "ram": 15500
+  },
+  "continue_2_2_1_gru37_6103_actiononly": {
+    "after": [
+      "predict_gru37_6103",
+      "credit_pilot_gru",
+      "interventions0",
+      "interventions1",
+      "interventions2",
+      "interventions3"
+    ],
+    "args": [
+      "fitcredit37.py",
+      "gru37",
+      "6103",
+      "actiononly"
+    ],
+    "cpu": 2,
+    "disk": 180,
+    "gpu": 9800,
+    "out": [
+      "interventions/models/gru37_6103_actiononly.pt",
+      "interventions/models/gru37_6103_actiononly.json"
+    ],
+    "ram": 15500
+  },
+  "continue_3_0_0_port_6101_nocredit": {
+    "after": [
+      "predict_port_6101",
+      "credit_pilot_port",
+      "interventions0",
+      "interventions1",
+      "interventions2",
+      "interventions3"
+    ],
+    "args": [
+      "fitcredit37.py",
+      "port",
+      "6101",
+      "nocredit"
+    ],
+    "cpu": 2,
+    "disk": 180,
+    "gpu": 9800,
+    "out": [
+      "interventions/models/port_6101_nocredit.pt",
+      "interventions/models/port_6101_nocredit.json"
+    ],
+    "ram": 15500
+  },
+  "continue_3_0_1_gru37_6101_nocredit": {
+    "after": [
+      "predict_gru37_6101",
+      "credit_pilot_gru",
+      "interventions0",
+      "interventions1",
+      "interventions2",
+      "interventions3"
+    ],
+    "args": [
+      "fitcredit37.py",
+      "gru37",
+      "6101",
+      "nocredit"
+    ],
+    "cpu": 2,
+    "disk": 180,
+    "gpu": 9800,
+    "out": [
+      "interventions/models/gru37_6101_nocredit.pt",
+      "interventions/models/gru37_6101_nocredit.json"
+    ],
+    "ram": 15500
+  },
+  "continue_3_1_0_port_6102_nocredit": {
+    "after": [
+      "predict_port_6102",
+      "credit_pilot_port",
+      "interventions0",
+      "interventions1",
+      "interventions2",
+      "interventions3"
+    ],
+    "args": [
+      "fitcredit37.py",
+      "port",
+      "6102",
+      "nocredit"
+    ],
+    "cpu": 2,
+    "disk": 180,
+    "gpu": 9800,
+    "out": [
+      "interventions/models/port_6102_nocredit.pt",
+      "interventions/models/port_6102_nocredit.json"
+    ],
+    "ram": 15500
+  },
+  "continue_3_1_1_gru37_6102_nocredit": {
+    "after": [
+      "predict_gru37_6102",
+      "credit_pilot_gru",
+      "interventions0",
+      "interventions1",
+      "interventions2",
+      "interventions3"
+    ],
+    "args": [
+      "fitcredit37.py",
+      "gru37",
+      "6102",
+      "nocredit"
+    ],
+    "cpu": 2,
+    "disk": 180,
+    "gpu": 9800,
+    "out": [
+      "interventions/models/gru37_6102_nocredit.pt",
+      "interventions/models/gru37_6102_nocredit.json"
+    ],
+    "ram": 15500
+  },
+  "continue_3_2_0_port_6103_nocredit": {
+    "after": [
+      "predict_port_6103",
+      "credit_pilot_port",
+      "interventions0",
+      "interventions1",
+      "interventions2",
+      "interventions3"
+    ],
+    "args": [
+      "fitcredit37.py",
+      "port",
+      "6103",
+      "nocredit"
+    ],
+    "cpu": 2,
+    "disk": 180,
+    "gpu": 9800,
+    "out": [
+      "interventions/models/port_6103_nocredit.pt",
+      "interventions/models/port_6103_nocredit.json"
+    ],
+    "ram": 15500
+  },
+  "continue_3_2_1_gru37_6103_nocredit": {
+    "after": [
+      "predict_gru37_6103",
+      "credit_pilot_gru",
+      "interventions0",
+      "interventions1",
+      "interventions2",
+      "interventions3"
+    ],
+    "args": [
+      "fitcredit37.py",
+      "gru37",
+      "6103",
+      "nocredit"
+    ],
+    "cpu": 2,
+    "disk": 180,
+    "gpu": 9800,
+    "out": [
+      "interventions/models/gru37_6103_nocredit.pt",
+      "interventions/models/gru37_6103_nocredit.json"
+    ],
+    "ram": 15500
+  }
+}
