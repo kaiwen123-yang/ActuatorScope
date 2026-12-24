@@ -1,0 +1,24 @@
+{
+  "source": "b2f03e2f9918c0991b744133a579351239fbc6ff552be804a89279633abfe554",
+  "tables": {
+    "cadence.csv": {
+      "original": "7144f2dfae9bc75472da4ae78d25d4605b52cf3d69ea1e8c83aab0e8d61b2dfc",
+      "parts": {
+        "cadence_cadence.csv": {
+          "rows": 1200,
+          "sha": "6510cb330d8a3b216e25a5a3a75becd59acb5b23285b2176be4454415066b783"
+        }
+      }
+    },
+    "impacts.csv": {
+      "original": "0ebe59cb14189da9a057acc87d9998f84b99fdb3dc0fe9470faf084ad0068bf0",
+      "parts": {
+        "cadence_impacts.csv": {
+          "rows": 3960,
+          "sha": "51b8a020e7652c1164a0c9e9d7bed28044220941bf0156753ad4174477c90911"
+        }
+      }
+    }
+  },
+  "task": "cad_table_full"
+}

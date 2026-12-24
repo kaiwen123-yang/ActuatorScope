@@ -1,0 +1,33 @@
+{
+  "source": "186ad9a2e480e1d882908b1d187a81673f88358858819ac4b5bbd2fb084f9b7f",
+  "tables": {
+    "cutpoints.csv": {
+      "original": "4509f2d4733bf462f56e2a9ecb95de830ab060272a7ac6c670842bba91a0c895",
+      "parts": {
+        "cut_cutpoints.csv": {
+          "rows": 384,
+          "sha": "06e5d21f78bb9db36b6c89538286caf24b2e9c01c7b11721af1a0fa2305b4fb3"
+        }
+      }
+    },
+    "mean.csv": {
+      "original": "9762563bf98cff5900052a3a8a70df4b3d5346fd9b1f15b7ec678f0520550030",
+      "parts": {
+        "cut_mean.csv": {
+          "rows": 192,
+          "sha": "4476d92aea73420d5a7bca86cb626946bb88366f75f6dac89899bac3ec20152c"
+        }
+      }
+    },
+    "paired.csv": {
+      "original": "ed4a9c93034eabbd93a140bb2ab75ec09cbd51aa5599fffe98a05b00e28ec7cf",
+      "parts": {
+        "cut_paired.csv": {
+          "rows": 128,
+          "sha": "fd99fe222a5497a6d9bb35b5c5050bff4570e5055926ee8d284abbca04804ecf"
+        }
+      }
+    }
+  },
+  "task": "readout_table_full"
+}
