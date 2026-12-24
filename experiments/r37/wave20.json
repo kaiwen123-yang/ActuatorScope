@@ -1,0 +1,109 @@
+{
+  "compare_active_full": {
+    "after": [
+      "value_0_cloud_0",
+      "value_1_equal_5011",
+      "value_1_equal_5012",
+      "value_1_equal_5013",
+      "value_2_port_6101",
+      "value_2_port_6102",
+      "value_2_port_6103",
+      "value_3_gru37_6101",
+      "value_3_gru37_6102",
+      "value_3_gru37_6103"
+    ],
+    "args": [
+      "comparison37.py",
+      "active",
+      "full"
+    ],
+    "cpu": 1,
+    "out": [
+      "results/information_full/summary.json"
+    ],
+    "ram": 2500
+  },
+  "compare_active_old": {
+    "after": [
+      "value_0_cloud_0",
+      "value_1_equal_5011",
+      "value_1_equal_5012",
+      "value_1_equal_5013"
+    ],
+    "args": [
+      "comparison37.py",
+      "active",
+      "old"
+    ],
+    "cpu": 1,
+    "out": [
+      "results/information_old/summary.json"
+    ],
+    "ram": 2500
+  },
+  "compare_control_full": {
+    "after": [
+      "score_mpc_0_0_0_cloud",
+      "score_mpc_0_0_1_anchor",
+      "score_mpc_0_1_2_equal",
+      "score_mpc_0_1_3_gru37",
+      "score_mpc_0_1_4_port",
+      "score_mpc_0_2_2_equal",
+      "score_mpc_0_2_3_gru37",
+      "score_mpc_0_2_4_port",
+      "score_mpc_0_3_2_equal",
+      "score_mpc_0_3_3_gru37",
+      "score_mpc_0_3_4_port",
+      "score_mpc_1_0_0_cloud",
+      "score_mpc_1_0_1_anchor",
+      "score_mpc_1_1_2_equal",
+      "score_mpc_1_1_3_gru37",
+      "score_mpc_1_1_4_port",
+      "score_mpc_1_2_2_equal",
+      "score_mpc_1_2_3_gru37",
+      "score_mpc_1_2_4_port",
+      "score_mpc_1_3_2_equal",
+      "score_mpc_1_3_3_gru37",
+      "score_mpc_1_3_4_port",
+      "score_mpc_2_0_0_cloud",
+      "score_mpc_2_1_4_port",
+      "score_mpc_2_2_4_port",
+      "score_mpc_2_3_4_port"
+    ],
+    "args": [
+      "comparison37.py",
+      "control",
+      "full"
+    ],
+    "cpu": 1,
+    "out": [
+      "results/control_full/summary.json"
+    ],
+    "ram": 2500
+  },
+  "compare_control_old": {
+    "after": [
+      "score_mpc_0_0_0_cloud",
+      "score_mpc_0_0_1_anchor",
+      "score_mpc_0_1_2_equal",
+      "score_mpc_0_2_2_equal",
+      "score_mpc_0_3_2_equal",
+      "score_mpc_1_0_0_cloud",
+      "score_mpc_1_0_1_anchor",
+      "score_mpc_1_1_2_equal",
+      "score_mpc_1_2_2_equal",
+      "score_mpc_1_3_2_equal",
+      "score_mpc_2_0_0_cloud"
+    ],
+    "args": [
+      "comparison37.py",
+      "control",
+      "old"
+    ],
+    "cpu": 1,
+    "out": [
+      "results/control_old/summary.json"
+    ],
+    "ram": 2500
+  }
+}

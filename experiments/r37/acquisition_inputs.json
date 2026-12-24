@@ -1,0 +1,50 @@
+{
+  "acquire": {
+    "branches": 64512,
+    "count": 1024,
+    "input": "0c93bb99fc9ea5f294efdbf8ed9db3f35d0853e8e104bf253a30b95d203ca6b5",
+    "sha": "da3f2c49cc72bd89f18a301f09ef4285c3e9806e95cde158f313083d7d820e39",
+    "source": {
+      "tools/r37/information37.py": "3dcc8d0d4a5f9d8ea16ed5943b8cf010d5dece0ada0dd8ead5dd72d1a3055294",
+      "tools/r37/plant37.py": "89749114ab38ddb1dc1d66de5dd8d702a37809c28321cd842e8507df62d469af",
+      "tools/r37/value37.py": "fd19924265a12c4d28195268bbc6b70f2708314dd2693ac99aaed1961ef154ef"
+    },
+    "visible": "afd0e55b4a739ef31d03ec5969222c686ba12c4dc607b5264641f13269d713e1"
+  },
+  "acquire_delay": {
+    "branches": 64512,
+    "count": 1024,
+    "input": "b3dbd62ad51b607a8551fd76742c07c02072cb53d9e878b76c1cabfc71cf2e91",
+    "sha": "94cb9717433ae486022eaf36ed70decb8c9f0d737e7902f4df53bfc848fc496f",
+    "source": {
+      "tools/r37/information37.py": "3dcc8d0d4a5f9d8ea16ed5943b8cf010d5dece0ada0dd8ead5dd72d1a3055294",
+      "tools/r37/plant37.py": "89749114ab38ddb1dc1d66de5dd8d702a37809c28321cd842e8507df62d469af",
+      "tools/r37/value37.py": "fd19924265a12c4d28195268bbc6b70f2708314dd2693ac99aaed1961ef154ef"
+    },
+    "visible": "0e45e99a2a15ec54b2b4de30940d25985f561a9dbf1cba40a98e4e8936361a7b"
+  },
+  "acquire_future": {
+    "branches": 64512,
+    "count": 1024,
+    "input": "5ec8fec2d75c412662365ecb48f809c357f14f99acdec7bcbfe06da22c33fedc",
+    "sha": "4851be818bed47a97ee9430764b7bdae6d650b79f68912b51fef5d56f7d6b29b",
+    "source": {
+      "tools/r37/information37.py": "3dcc8d0d4a5f9d8ea16ed5943b8cf010d5dece0ada0dd8ead5dd72d1a3055294",
+      "tools/r37/plant37.py": "89749114ab38ddb1dc1d66de5dd8d702a37809c28321cd842e8507df62d469af",
+      "tools/r37/value37.py": "fd19924265a12c4d28195268bbc6b70f2708314dd2693ac99aaed1961ef154ef"
+    },
+    "visible": "4ec9602350e2c08a5f3646a71019f743ba43b6ad7da29e12e450a34318e5159e"
+  },
+  "acquire_hard": {
+    "branches": 64512,
+    "count": 1024,
+    "input": "bf4a687eb16acb46630afbf81e5914ee0538f846eedc3b7757228bb298470554",
+    "sha": "44e761a99ad702984df35392e43c21f6540fef12ac91fbc43b09665fbbc1ecdc",
+    "source": {
+      "tools/r37/information37.py": "3dcc8d0d4a5f9d8ea16ed5943b8cf010d5dece0ada0dd8ead5dd72d1a3055294",
+      "tools/r37/plant37.py": "89749114ab38ddb1dc1d66de5dd8d702a37809c28321cd842e8507df62d469af",
+      "tools/r37/value37.py": "fd19924265a12c4d28195268bbc6b70f2708314dd2693ac99aaed1961ef154ef"
+    },
+    "visible": "332a58e00b2c137159de52d475e7dc88a9b4399b4c8dade81babbbd661e4fb53"
+  }
+}

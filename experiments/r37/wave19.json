@@ -1,0 +1,458 @@
+{
+  "observe_queries": {
+    "after": [
+      "query_0_cloud_0"
+    ],
+    "args": [
+      "value37.py",
+      "truth",
+      "acquire",
+      "acquire_hard",
+      "acquire_delay",
+      "acquire_future"
+    ],
+    "cpu": 4,
+    "out": [
+      "information/real/acquire.json",
+      "information/real/acquire_hard.json",
+      "information/real/acquire_delay.json",
+      "information/real/acquire_future.json"
+    ]
+  },
+  "query_0_cloud_0": {
+    "after": [
+      "info_demo"
+    ],
+    "args": [
+      "information37.py",
+      "cloud",
+      "0",
+      "acquire",
+      "acquire_hard",
+      "acquire_delay",
+      "acquire_future"
+    ],
+    "cpu": 1,
+    "gpu": 3900,
+    "out": [
+      "information/forecasts/cloud_0_acquire.json",
+      "information/forecasts/cloud_0_acquire_hard.json",
+      "information/forecasts/cloud_0_acquire_delay.json",
+      "information/forecasts/cloud_0_acquire_future.json"
+    ],
+    "ram": 4500
+  },
+  "query_1_equal_5011": {
+    "after": [
+      "info_demo"
+    ],
+    "args": [
+      "information37.py",
+      "equal",
+      "5011",
+      "acquire",
+      "acquire_hard",
+      "acquire_delay",
+      "acquire_future"
+    ],
+    "cpu": 1,
+    "gpu": 3900,
+    "out": [
+      "information/forecasts/equal_5011_acquire.json",
+      "information/forecasts/equal_5011_acquire_hard.json",
+      "information/forecasts/equal_5011_acquire_delay.json",
+      "information/forecasts/equal_5011_acquire_future.json"
+    ],
+    "ram": 4500
+  },
+  "query_1_equal_5012": {
+    "after": [
+      "info_demo"
+    ],
+    "args": [
+      "information37.py",
+      "equal",
+      "5012",
+      "acquire",
+      "acquire_hard",
+      "acquire_delay",
+      "acquire_future"
+    ],
+    "cpu": 1,
+    "gpu": 3900,
+    "out": [
+      "information/forecasts/equal_5012_acquire.json",
+      "information/forecasts/equal_5012_acquire_hard.json",
+      "information/forecasts/equal_5012_acquire_delay.json",
+      "information/forecasts/equal_5012_acquire_future.json"
+    ],
+    "ram": 4500
+  },
+  "query_1_equal_5013": {
+    "after": [
+      "info_demo"
+    ],
+    "args": [
+      "information37.py",
+      "equal",
+      "5013",
+      "acquire",
+      "acquire_hard",
+      "acquire_delay",
+      "acquire_future"
+    ],
+    "cpu": 1,
+    "gpu": 3900,
+    "out": [
+      "information/forecasts/equal_5013_acquire.json",
+      "information/forecasts/equal_5013_acquire_hard.json",
+      "information/forecasts/equal_5013_acquire_delay.json",
+      "information/forecasts/equal_5013_acquire_future.json"
+    ],
+    "ram": 4500
+  },
+  "query_2_port_6101": {
+    "after": [
+      "info_demo",
+      "predict_port_6101"
+    ],
+    "args": [
+      "information37.py",
+      "port",
+      "6101",
+      "acquire",
+      "acquire_hard",
+      "acquire_delay",
+      "acquire_future"
+    ],
+    "cpu": 1,
+    "gpu": 3900,
+    "out": [
+      "information/forecasts/port_6101_acquire.json",
+      "information/forecasts/port_6101_acquire_hard.json",
+      "information/forecasts/port_6101_acquire_delay.json",
+      "information/forecasts/port_6101_acquire_future.json"
+    ],
+    "ram": 4500
+  },
+  "query_2_port_6102": {
+    "after": [
+      "info_demo",
+      "predict_port_6102"
+    ],
+    "args": [
+      "information37.py",
+      "port",
+      "6102",
+      "acquire",
+      "acquire_hard",
+      "acquire_delay",
+      "acquire_future"
+    ],
+    "cpu": 1,
+    "gpu": 3900,
+    "out": [
+      "information/forecasts/port_6102_acquire.json",
+      "information/forecasts/port_6102_acquire_hard.json",
+      "information/forecasts/port_6102_acquire_delay.json",
+      "information/forecasts/port_6102_acquire_future.json"
+    ],
+    "ram": 4500
+  },
+  "query_2_port_6103": {
+    "after": [
+      "info_demo",
+      "predict_port_6103"
+    ],
+    "args": [
+      "information37.py",
+      "port",
+      "6103",
+      "acquire",
+      "acquire_hard",
+      "acquire_delay",
+      "acquire_future"
+    ],
+    "cpu": 1,
+    "gpu": 3900,
+    "out": [
+      "information/forecasts/port_6103_acquire.json",
+      "information/forecasts/port_6103_acquire_hard.json",
+      "information/forecasts/port_6103_acquire_delay.json",
+      "information/forecasts/port_6103_acquire_future.json"
+    ],
+    "ram": 4500
+  },
+  "query_3_gru37_6101": {
+    "after": [
+      "info_demo",
+      "predict_gru37_6101"
+    ],
+    "args": [
+      "information37.py",
+      "gru37",
+      "6101",
+      "acquire",
+      "acquire_hard",
+      "acquire_delay",
+      "acquire_future"
+    ],
+    "cpu": 1,
+    "gpu": 3900,
+    "out": [
+      "information/forecasts/gru37_6101_acquire.json",
+      "information/forecasts/gru37_6101_acquire_hard.json",
+      "information/forecasts/gru37_6101_acquire_delay.json",
+      "information/forecasts/gru37_6101_acquire_future.json"
+    ],
+    "ram": 4500
+  },
+  "query_3_gru37_6102": {
+    "after": [
+      "info_demo",
+      "predict_gru37_6102"
+    ],
+    "args": [
+      "information37.py",
+      "gru37",
+      "6102",
+      "acquire",
+      "acquire_hard",
+      "acquire_delay",
+      "acquire_future"
+    ],
+    "cpu": 1,
+    "gpu": 3900,
+    "out": [
+      "information/forecasts/gru37_6102_acquire.json",
+      "information/forecasts/gru37_6102_acquire_hard.json",
+      "information/forecasts/gru37_6102_acquire_delay.json",
+      "information/forecasts/gru37_6102_acquire_future.json"
+    ],
+    "ram": 4500
+  },
+  "query_3_gru37_6103": {
+    "after": [
+      "info_demo",
+      "predict_gru37_6103"
+    ],
+    "args": [
+      "information37.py",
+      "gru37",
+      "6103",
+      "acquire",
+      "acquire_hard",
+      "acquire_delay",
+      "acquire_future"
+    ],
+    "cpu": 1,
+    "gpu": 3900,
+    "out": [
+      "information/forecasts/gru37_6103_acquire.json",
+      "information/forecasts/gru37_6103_acquire_hard.json",
+      "information/forecasts/gru37_6103_acquire_delay.json",
+      "information/forecasts/gru37_6103_acquire_future.json"
+    ],
+    "ram": 4500
+  },
+  "value_0_cloud_0": {
+    "after": [
+      "query_0_cloud_0",
+      "observe_queries"
+    ],
+    "args": [
+      "value37.py",
+      "cloud",
+      "0",
+      "acquire",
+      "acquire_hard",
+      "acquire_delay",
+      "acquire_future"
+    ],
+    "cpu": 2,
+    "out": [
+      "information/scores/cloud_0_acquire.json"
+    ],
+    "ram": 3700
+  },
+  "value_1_equal_5011": {
+    "after": [
+      "query_1_equal_5011",
+      "observe_queries"
+    ],
+    "args": [
+      "value37.py",
+      "equal",
+      "5011",
+      "acquire",
+      "acquire_hard",
+      "acquire_delay",
+      "acquire_future"
+    ],
+    "cpu": 2,
+    "out": [
+      "information/scores/equal_5011_acquire.json"
+    ],
+    "ram": 3700
+  },
+  "value_1_equal_5012": {
+    "after": [
+      "query_1_equal_5012",
+      "observe_queries"
+    ],
+    "args": [
+      "value37.py",
+      "equal",
+      "5012",
+      "acquire",
+      "acquire_hard",
+      "acquire_delay",
+      "acquire_future"
+    ],
+    "cpu": 2,
+    "out": [
+      "information/scores/equal_5012_acquire.json"
+    ],
+    "ram": 3700
+  },
+  "value_1_equal_5013": {
+    "after": [
+      "query_1_equal_5013",
+      "observe_queries"
+    ],
+    "args": [
+      "value37.py",
+      "equal",
+      "5013",
+      "acquire",
+      "acquire_hard",
+      "acquire_delay",
+      "acquire_future"
+    ],
+    "cpu": 2,
+    "out": [
+      "information/scores/equal_5013_acquire.json"
+    ],
+    "ram": 3700
+  },
+  "value_2_port_6101": {
+    "after": [
+      "query_2_port_6101",
+      "observe_queries"
+    ],
+    "args": [
+      "value37.py",
+      "port",
+      "6101",
+      "acquire",
+      "acquire_hard",
+      "acquire_delay",
+      "acquire_future"
+    ],
+    "cpu": 2,
+    "out": [
+      "information/scores/port_6101_acquire.json"
+    ],
+    "ram": 3700
+  },
+  "value_2_port_6102": {
+    "after": [
+      "query_2_port_6102",
+      "observe_queries"
+    ],
+    "args": [
+      "value37.py",
+      "port",
+      "6102",
+      "acquire",
+      "acquire_hard",
+      "acquire_delay",
+      "acquire_future"
+    ],
+    "cpu": 2,
+    "out": [
+      "information/scores/port_6102_acquire.json"
+    ],
+    "ram": 3700
+  },
+  "value_2_port_6103": {
+    "after": [
+      "query_2_port_6103",
+      "observe_queries"
+    ],
+    "args": [
+      "value37.py",
+      "port",
+      "6103",
+      "acquire",
+      "acquire_hard",
+      "acquire_delay",
+      "acquire_future"
+    ],
+    "cpu": 2,
+    "out": [
+      "information/scores/port_6103_acquire.json"
+    ],
+    "ram": 3700
+  },
+  "value_3_gru37_6101": {
+    "after": [
+      "query_3_gru37_6101",
+      "observe_queries"
+    ],
+    "args": [
+      "value37.py",
+      "gru37",
+      "6101",
+      "acquire",
+      "acquire_hard",
+      "acquire_delay",
+      "acquire_future"
+    ],
+    "cpu": 2,
+    "out": [
+      "information/scores/gru37_6101_acquire.json"
+    ],
+    "ram": 3700
+  },
+  "value_3_gru37_6102": {
+    "after": [
+      "query_3_gru37_6102",
+      "observe_queries"
+    ],
+    "args": [
+      "value37.py",
+      "gru37",
+      "6102",
+      "acquire",
+      "acquire_hard",
+      "acquire_delay",
+      "acquire_future"
+    ],
+    "cpu": 2,
+    "out": [
+      "information/scores/gru37_6102_acquire.json"
+    ],
+    "ram": 3700
+  },
+  "value_3_gru37_6103": {
+    "after": [
+      "query_3_gru37_6103",
+      "observe_queries"
+    ],
+    "args": [
+      "value37.py",
+      "gru37",
+      "6103",
+      "acquire",
+      "acquire_hard",
+      "acquire_delay",
+      "acquire_future"
+    ],
+    "cpu": 2,
+    "out": [
+      "information/scores/gru37_6103_acquire.json"
+    ],
+    "ram": 3700
+  }
+}
