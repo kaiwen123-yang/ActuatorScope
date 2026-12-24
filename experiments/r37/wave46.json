@@ -1,0 +1,479 @@
+{
+  "encode_0_6101": {
+    "after": [
+      "decision_0_prepare",
+      "predict_port_6101"
+    ],
+    "args": [
+      "query_state37.py",
+      "6101",
+      "demo",
+      "validation"
+    ],
+    "cpu": 1,
+    "gpu": 4800,
+    "out": [
+      "query/encoded_6101/demo.json",
+      "query/encoded_6101/validation.json"
+    ],
+    "ram": 3600
+  },
+  "encode_0_6102": {
+    "after": [
+      "decision_0_prepare",
+      "predict_port_6102"
+    ],
+    "args": [
+      "query_state37.py",
+      "6102",
+      "demo",
+      "validation"
+    ],
+    "cpu": 1,
+    "gpu": 4800,
+    "out": [
+      "query/encoded_6102/demo.json",
+      "query/encoded_6102/validation.json"
+    ],
+    "ram": 3600
+  },
+  "encode_0_6103": {
+    "after": [
+      "decision_0_prepare",
+      "predict_port_6103"
+    ],
+    "args": [
+      "query_state37.py",
+      "6103",
+      "demo",
+      "validation"
+    ],
+    "cpu": 1,
+    "gpu": 4800,
+    "out": [
+      "query/encoded_6103/demo.json",
+      "query/encoded_6103/validation.json"
+    ],
+    "ram": 3600
+  },
+  "encode_2_6101": {
+    "after": [
+      "decision_1_prepare",
+      "predict_port_6101"
+    ],
+    "args": [
+      "query_state37.py",
+      "6101",
+      "learn00",
+      "learn04",
+      "learn08",
+      "learn12",
+      "learn16",
+      "learn20",
+      "probe00",
+      "probe04",
+      "probe08",
+      "probe12"
+    ],
+    "cpu": 1,
+    "gpu": 4800,
+    "out": [
+      "query/encoded_6101/learn00.json",
+      "query/encoded_6101/learn04.json",
+      "query/encoded_6101/learn08.json",
+      "query/encoded_6101/learn12.json",
+      "query/encoded_6101/learn16.json",
+      "query/encoded_6101/learn20.json",
+      "query/encoded_6101/probe00.json",
+      "query/encoded_6101/probe04.json",
+      "query/encoded_6101/probe08.json",
+      "query/encoded_6101/probe12.json"
+    ],
+    "ram": 3600
+  },
+  "encode_2_6102": {
+    "after": [
+      "decision_1_prepare",
+      "predict_port_6102"
+    ],
+    "args": [
+      "query_state37.py",
+      "6102",
+      "learn00",
+      "learn04",
+      "learn08",
+      "learn12",
+      "learn16",
+      "learn20",
+      "probe00",
+      "probe04",
+      "probe08",
+      "probe12"
+    ],
+    "cpu": 1,
+    "gpu": 4800,
+    "out": [
+      "query/encoded_6102/learn00.json",
+      "query/encoded_6102/learn04.json",
+      "query/encoded_6102/learn08.json",
+      "query/encoded_6102/learn12.json",
+      "query/encoded_6102/learn16.json",
+      "query/encoded_6102/learn20.json",
+      "query/encoded_6102/probe00.json",
+      "query/encoded_6102/probe04.json",
+      "query/encoded_6102/probe08.json",
+      "query/encoded_6102/probe12.json"
+    ],
+    "ram": 3600
+  },
+  "encode_2_6103": {
+    "after": [
+      "decision_1_prepare",
+      "predict_port_6103"
+    ],
+    "args": [
+      "query_state37.py",
+      "6103",
+      "learn00",
+      "learn04",
+      "learn08",
+      "learn12",
+      "learn16",
+      "learn20",
+      "probe00",
+      "probe04",
+      "probe08",
+      "probe12"
+    ],
+    "cpu": 1,
+    "gpu": 4800,
+    "out": [
+      "query/encoded_6103/learn00.json",
+      "query/encoded_6103/learn04.json",
+      "query/encoded_6103/learn08.json",
+      "query/encoded_6103/learn12.json",
+      "query/encoded_6103/learn16.json",
+      "query/encoded_6103/learn20.json",
+      "query/encoded_6103/probe00.json",
+      "query/encoded_6103/probe04.json",
+      "query/encoded_6103/probe08.json",
+      "query/encoded_6103/probe12.json"
+    ],
+    "ram": 3600
+  },
+  "encode_4_6101": {
+    "after": [
+      "decision_2_prepare",
+      "predict_port_6101"
+    ],
+    "args": [
+      "query_state37.py",
+      "6101",
+      "learn01",
+      "learn05",
+      "learn09",
+      "learn13",
+      "learn17",
+      "learn21",
+      "probe01",
+      "probe05",
+      "probe09",
+      "probe13"
+    ],
+    "cpu": 1,
+    "gpu": 4800,
+    "out": [
+      "query/encoded_6101/learn01.json",
+      "query/encoded_6101/learn05.json",
+      "query/encoded_6101/learn09.json",
+      "query/encoded_6101/learn13.json",
+      "query/encoded_6101/learn17.json",
+      "query/encoded_6101/learn21.json",
+      "query/encoded_6101/probe01.json",
+      "query/encoded_6101/probe05.json",
+      "query/encoded_6101/probe09.json",
+      "query/encoded_6101/probe13.json"
+    ],
+    "ram": 3600
+  },
+  "encode_4_6102": {
+    "after": [
+      "decision_2_prepare",
+      "predict_port_6102"
+    ],
+    "args": [
+      "query_state37.py",
+      "6102",
+      "learn01",
+      "learn05",
+      "learn09",
+      "learn13",
+      "learn17",
+      "learn21",
+      "probe01",
+      "probe05",
+      "probe09",
+      "probe13"
+    ],
+    "cpu": 1,
+    "gpu": 4800,
+    "out": [
+      "query/encoded_6102/learn01.json",
+      "query/encoded_6102/learn05.json",
+      "query/encoded_6102/learn09.json",
+      "query/encoded_6102/learn13.json",
+      "query/encoded_6102/learn17.json",
+      "query/encoded_6102/learn21.json",
+      "query/encoded_6102/probe01.json",
+      "query/encoded_6102/probe05.json",
+      "query/encoded_6102/probe09.json",
+      "query/encoded_6102/probe13.json"
+    ],
+    "ram": 3600
+  },
+  "encode_4_6103": {
+    "after": [
+      "decision_2_prepare",
+      "predict_port_6103"
+    ],
+    "args": [
+      "query_state37.py",
+      "6103",
+      "learn01",
+      "learn05",
+      "learn09",
+      "learn13",
+      "learn17",
+      "learn21",
+      "probe01",
+      "probe05",
+      "probe09",
+      "probe13"
+    ],
+    "cpu": 1,
+    "gpu": 4800,
+    "out": [
+      "query/encoded_6103/learn01.json",
+      "query/encoded_6103/learn05.json",
+      "query/encoded_6103/learn09.json",
+      "query/encoded_6103/learn13.json",
+      "query/encoded_6103/learn17.json",
+      "query/encoded_6103/learn21.json",
+      "query/encoded_6103/probe01.json",
+      "query/encoded_6103/probe05.json",
+      "query/encoded_6103/probe09.json",
+      "query/encoded_6103/probe13.json"
+    ],
+    "ram": 3600
+  },
+  "encode_6_6101": {
+    "after": [
+      "decision_3_prepare",
+      "predict_port_6101"
+    ],
+    "args": [
+      "query_state37.py",
+      "6101",
+      "learn02",
+      "learn06",
+      "learn10",
+      "learn14",
+      "learn18",
+      "learn22",
+      "probe02",
+      "probe06",
+      "probe10",
+      "probe14"
+    ],
+    "cpu": 1,
+    "gpu": 4800,
+    "out": [
+      "query/encoded_6101/learn02.json",
+      "query/encoded_6101/learn06.json",
+      "query/encoded_6101/learn10.json",
+      "query/encoded_6101/learn14.json",
+      "query/encoded_6101/learn18.json",
+      "query/encoded_6101/learn22.json",
+      "query/encoded_6101/probe02.json",
+      "query/encoded_6101/probe06.json",
+      "query/encoded_6101/probe10.json",
+      "query/encoded_6101/probe14.json"
+    ],
+    "ram": 3600
+  },
+  "encode_6_6102": {
+    "after": [
+      "decision_3_prepare",
+      "predict_port_6102"
+    ],
+    "args": [
+      "query_state37.py",
+      "6102",
+      "learn02",
+      "learn06",
+      "learn10",
+      "learn14",
+      "learn18",
+      "learn22",
+      "probe02",
+      "probe06",
+      "probe10",
+      "probe14"
+    ],
+    "cpu": 1,
+    "gpu": 4800,
+    "out": [
+      "query/encoded_6102/learn02.json",
+      "query/encoded_6102/learn06.json",
+      "query/encoded_6102/learn10.json",
+      "query/encoded_6102/learn14.json",
+      "query/encoded_6102/learn18.json",
+      "query/encoded_6102/learn22.json",
+      "query/encoded_6102/probe02.json",
+      "query/encoded_6102/probe06.json",
+      "query/encoded_6102/probe10.json",
+      "query/encoded_6102/probe14.json"
+    ],
+    "ram": 3600
+  },
+  "encode_6_6103": {
+    "after": [
+      "decision_3_prepare",
+      "predict_port_6103"
+    ],
+    "args": [
+      "query_state37.py",
+      "6103",
+      "learn02",
+      "learn06",
+      "learn10",
+      "learn14",
+      "learn18",
+      "learn22",
+      "probe02",
+      "probe06",
+      "probe10",
+      "probe14"
+    ],
+    "cpu": 1,
+    "gpu": 4800,
+    "out": [
+      "query/encoded_6103/learn02.json",
+      "query/encoded_6103/learn06.json",
+      "query/encoded_6103/learn10.json",
+      "query/encoded_6103/learn14.json",
+      "query/encoded_6103/learn18.json",
+      "query/encoded_6103/learn22.json",
+      "query/encoded_6103/probe02.json",
+      "query/encoded_6103/probe06.json",
+      "query/encoded_6103/probe10.json",
+      "query/encoded_6103/probe14.json"
+    ],
+    "ram": 3600
+  },
+  "encode_8_6101": {
+    "after": [
+      "decision_4_prepare",
+      "predict_port_6101"
+    ],
+    "args": [
+      "query_state37.py",
+      "6101",
+      "learn03",
+      "learn07",
+      "learn11",
+      "learn15",
+      "learn19",
+      "learn23",
+      "probe03",
+      "probe07",
+      "probe11",
+      "probe15"
+    ],
+    "cpu": 1,
+    "gpu": 4800,
+    "out": [
+      "query/encoded_6101/learn03.json",
+      "query/encoded_6101/learn07.json",
+      "query/encoded_6101/learn11.json",
+      "query/encoded_6101/learn15.json",
+      "query/encoded_6101/learn19.json",
+      "query/encoded_6101/learn23.json",
+      "query/encoded_6101/probe03.json",
+      "query/encoded_6101/probe07.json",
+      "query/encoded_6101/probe11.json",
+      "query/encoded_6101/probe15.json"
+    ],
+    "ram": 3600
+  },
+  "encode_8_6102": {
+    "after": [
+      "decision_4_prepare",
+      "predict_port_6102"
+    ],
+    "args": [
+      "query_state37.py",
+      "6102",
+      "learn03",
+      "learn07",
+      "learn11",
+      "learn15",
+      "learn19",
+      "learn23",
+      "probe03",
+      "probe07",
+      "probe11",
+      "probe15"
+    ],
+    "cpu": 1,
+    "gpu": 4800,
+    "out": [
+      "query/encoded_6102/learn03.json",
+      "query/encoded_6102/learn07.json",
+      "query/encoded_6102/learn11.json",
+      "query/encoded_6102/learn15.json",
+      "query/encoded_6102/learn19.json",
+      "query/encoded_6102/learn23.json",
+      "query/encoded_6102/probe03.json",
+      "query/encoded_6102/probe07.json",
+      "query/encoded_6102/probe11.json",
+      "query/encoded_6102/probe15.json"
+    ],
+    "ram": 3600
+  },
+  "encode_8_6103": {
+    "after": [
+      "decision_4_prepare",
+      "predict_port_6103"
+    ],
+    "args": [
+      "query_state37.py",
+      "6103",
+      "learn03",
+      "learn07",
+      "learn11",
+      "learn15",
+      "learn19",
+      "learn23",
+      "probe03",
+      "probe07",
+      "probe11",
+      "probe15"
+    ],
+    "cpu": 1,
+    "gpu": 4800,
+    "out": [
+      "query/encoded_6103/learn03.json",
+      "query/encoded_6103/learn07.json",
+      "query/encoded_6103/learn11.json",
+      "query/encoded_6103/learn15.json",
+      "query/encoded_6103/learn19.json",
+      "query/encoded_6103/learn23.json",
+      "query/encoded_6103/probe03.json",
+      "query/encoded_6103/probe07.json",
+      "query/encoded_6103/probe11.json",
+      "query/encoded_6103/probe15.json"
+    ],
+    "ram": 3600
+  }
+}

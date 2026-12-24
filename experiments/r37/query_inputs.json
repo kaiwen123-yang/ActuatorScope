@@ -1,0 +1,404 @@
+{
+  "checks": {
+    "full": {
+      "additional_parameters": 592935,
+      "grad": [
+        [
+          0.0,
+          9.386655807495117
+        ],
+        [
+          0.0,
+          9.737987518310547
+        ],
+        [
+          0.0,
+          9.371452331542969
+        ]
+      ],
+      "peak": 378,
+      "source": {
+        "tools/r37/bank37.py": "cdb89c1b66d5d60c2bed1cb01c4f55867afbc6196333cee5a237ad883b4262bd",
+        "tools/r37/cadence37.py": "b6ffdef28274cadd065683f542c315b1d62075ffdad7377ee2e8734e83c0af0a",
+        "tools/r37/motor37.py": "0cb7053ff147b7ffac6bf5767bb905ab6ff6b5723a9f2036a4263d4fe2350073",
+        "tools/r37/query_fit37.py": "b07a305a86e4d1299cbbaa47e54e985ca828596973a53e8cf688b427d2534ca6",
+        "tools/r37/query_state37.py": "ae139d4ece85761970b5aa16a5a7a605a9c9921e8e497c69c060aecbd2514b0f"
+      }
+    },
+    "mass": {
+      "additional_parameters": 592935,
+      "grad": [
+        [
+          0.0,
+          9.38628101348877
+        ],
+        [
+          0.0,
+          9.737406730651855
+        ],
+        [
+          0.0,
+          9.37814998626709
+        ]
+      ],
+      "peak": 110,
+      "source": {
+        "tools/r37/bank37.py": "cdb89c1b66d5d60c2bed1cb01c4f55867afbc6196333cee5a237ad883b4262bd",
+        "tools/r37/cadence37.py": "b6ffdef28274cadd065683f542c315b1d62075ffdad7377ee2e8734e83c0af0a",
+        "tools/r37/motor37.py": "0cb7053ff147b7ffac6bf5767bb905ab6ff6b5723a9f2036a4263d4fe2350073",
+        "tools/r37/query_fit37.py": "b07a305a86e4d1299cbbaa47e54e985ca828596973a53e8cf688b427d2534ca6",
+        "tools/r37/query_state37.py": "ae139d4ece85761970b5aa16a5a7a605a9c9921e8e497c69c060aecbd2514b0f"
+      }
+    },
+    "state": {
+      "additional_parameters": 592935,
+      "grad": [
+        [
+          0.0,
+          9.386759757995605
+        ],
+        [
+          0.0,
+          9.740537643432617
+        ],
+        [
+          0.0,
+          9.379446029663086
+        ]
+      ],
+      "peak": 382,
+      "source": {
+        "tools/r37/bank37.py": "cdb89c1b66d5d60c2bed1cb01c4f55867afbc6196333cee5a237ad883b4262bd",
+        "tools/r37/cadence37.py": "b6ffdef28274cadd065683f542c315b1d62075ffdad7377ee2e8734e83c0af0a",
+        "tools/r37/motor37.py": "0cb7053ff147b7ffac6bf5767bb905ab6ff6b5723a9f2036a4263d4fe2350073",
+        "tools/r37/query_fit37.py": "b07a305a86e4d1299cbbaa47e54e985ca828596973a53e8cf688b427d2534ca6",
+        "tools/r37/query_state37.py": "ae139d4ece85761970b5aa16a5a7a605a9c9921e8e497c69c060aecbd2514b0f"
+      }
+    },
+    "unpaired": {
+      "additional_parameters": 592935,
+      "grad": [
+        [
+          0.0,
+          7.1247663497924805
+        ],
+        [
+          0.0,
+          7.302550315856934
+        ],
+        [
+          0.0,
+          7.113466262817383
+        ]
+      ],
+      "peak": 378,
+      "source": {
+        "tools/r37/bank37.py": "cdb89c1b66d5d60c2bed1cb01c4f55867afbc6196333cee5a237ad883b4262bd",
+        "tools/r37/cadence37.py": "b6ffdef28274cadd065683f542c315b1d62075ffdad7377ee2e8734e83c0af0a",
+        "tools/r37/motor37.py": "0cb7053ff147b7ffac6bf5767bb905ab6ff6b5723a9f2036a4263d4fe2350073",
+        "tools/r37/query_fit37.py": "b07a305a86e4d1299cbbaa47e54e985ca828596973a53e8cf688b427d2534ca6",
+        "tools/r37/query_state37.py": "ae139d4ece85761970b5aa16a5a7a605a9c9921e8e497c69c060aecbd2514b0f"
+      }
+    }
+  },
+  "panels": {
+    "demo": [
+      3700019,
+      48,
+      157,
+      "id"
+    ],
+    "learn00": [
+      3700400,
+      512,
+      153,
+      "id"
+    ],
+    "learn01": [
+      3700401,
+      512,
+      154,
+      "id"
+    ],
+    "learn02": [
+      3700402,
+      512,
+      155,
+      "id"
+    ],
+    "learn03": [
+      3700403,
+      512,
+      156,
+      "id"
+    ],
+    "learn04": [
+      3700404,
+      512,
+      157,
+      "id"
+    ],
+    "learn05": [
+      3700405,
+      512,
+      158,
+      "id"
+    ],
+    "learn06": [
+      3700406,
+      512,
+      159,
+      "id"
+    ],
+    "learn07": [
+      3700407,
+      512,
+      160,
+      "id"
+    ],
+    "learn08": [
+      3700408,
+      512,
+      153,
+      "id"
+    ],
+    "learn09": [
+      3700409,
+      512,
+      154,
+      "id"
+    ],
+    "learn10": [
+      3700410,
+      512,
+      155,
+      "id"
+    ],
+    "learn11": [
+      3700411,
+      512,
+      156,
+      "id"
+    ],
+    "learn12": [
+      3700412,
+      512,
+      157,
+      "id"
+    ],
+    "learn13": [
+      3700413,
+      512,
+      158,
+      "id"
+    ],
+    "learn14": [
+      3700414,
+      512,
+      159,
+      "id"
+    ],
+    "learn15": [
+      3700415,
+      512,
+      160,
+      "id"
+    ],
+    "learn16": [
+      3700416,
+      512,
+      153,
+      "id"
+    ],
+    "learn17": [
+      3700417,
+      512,
+      154,
+      "id"
+    ],
+    "learn18": [
+      3700418,
+      512,
+      155,
+      "id"
+    ],
+    "learn19": [
+      3700419,
+      512,
+      156,
+      "id"
+    ],
+    "learn20": [
+      3700420,
+      512,
+      157,
+      "id"
+    ],
+    "learn21": [
+      3700421,
+      512,
+      158,
+      "id"
+    ],
+    "learn22": [
+      3700422,
+      512,
+      159,
+      "id"
+    ],
+    "learn23": [
+      3700423,
+      512,
+      160,
+      "id"
+    ],
+    "probe00": [
+      3701340,
+      256,
+      153,
+      "id"
+    ],
+    "probe01": [
+      3701341,
+      256,
+      154,
+      "id"
+    ],
+    "probe02": [
+      3701342,
+      256,
+      155,
+      "id"
+    ],
+    "probe03": [
+      3701343,
+      256,
+      156,
+      "id"
+    ],
+    "probe04": [
+      3701344,
+      256,
+      157,
+      "id"
+    ],
+    "probe05": [
+      3701345,
+      256,
+      158,
+      "id"
+    ],
+    "probe06": [
+      3701346,
+      256,
+      159,
+      "id"
+    ],
+    "probe07": [
+      3701347,
+      256,
+      160,
+      "id"
+    ],
+    "probe08": [
+      3701348,
+      256,
+      153,
+      "challenge"
+    ],
+    "probe09": [
+      3701349,
+      256,
+      154,
+      "challenge"
+    ],
+    "probe10": [
+      3701350,
+      256,
+      155,
+      "challenge"
+    ],
+    "probe11": [
+      3701351,
+      256,
+      156,
+      "challenge"
+    ],
+    "probe12": [
+      3701352,
+      256,
+      157,
+      "challenge"
+    ],
+    "probe13": [
+      3701353,
+      256,
+      158,
+      "challenge"
+    ],
+    "probe14": [
+      3701354,
+      256,
+      159,
+      "challenge"
+    ],
+    "probe15": [
+      3701355,
+      256,
+      160,
+      "challenge"
+    ],
+    "validation": [
+      3701066,
+      512,
+      156,
+      "id"
+    ]
+  },
+  "query": 16944,
+  "raw": {
+    "demo": "412c7d3084d38923336ab310bc458d280a4f0f6bdfb158595e44837e72d827e3",
+    "learn00": "ef0927e1656e14a5ef7ca3d48de4abfb5c82f583f1334efc220ea60c26d00a6f",
+    "learn01": "1183f1e123d6789aaac2311a1839767589b949ccc8d475429b6c929923f21214",
+    "learn02": "f61d2fe68f0033f6d89d4e588cf69f8880e1b738bdecf54c4a435c7ad8c98e81",
+    "learn03": "54be1017e8c35ad18c31bb4153c4dce5be3ced1085abd6215d9c00827e6ad91b",
+    "learn04": "be4946e6a0789dcc64cb471a0eddd6ea54a76258ad048f477619502b413af524",
+    "learn05": "a49240abd53ad613a1313cd877445cdeea7c6f44ea4afa7d193f26b3fb3ba0a9",
+    "learn06": "ab936b7f936fa0d904fedf50da7ab2d5db710643b2c289567381002888d80307",
+    "learn07": "f7c838904535b01d79bfee861e665a79207d5696fb36b4c0f926abc39b78b4d0",
+    "learn08": "93d1a09cf81860a97f4064d0d179637fca685d5315fedf4d36a11088abca32cc",
+    "learn09": "6b58696bd5808ee9f98648dd4b335179ac7f1b3fae990b118b6d76e3e1812fed",
+    "learn10": "e146043a02708b9d38aa384541ea247e5a44f8e86f10a5faa476cfeaca060d31",
+    "learn11": "e14779cda35378ec2cccf3e02afd89eeb09d42051edcfc2353ea63e9905a5f14",
+    "learn12": "6f660287fb2fe9837101fea8977c92cda369ba5b17d07b4ada47b52e2d4e8433",
+    "learn13": "59096be544836eb15a1cd35466782c25d1d4b00fad601b01efeb3b1e59a38303",
+    "learn14": "087c835aef4b90e302998414b697ee5563be81c2d299e01888a9958faa5abdb6",
+    "learn15": "a96ed055a55ae8e19c64365d4fd8b0e487595531a130494e20092c347b1cb2af",
+    "learn16": "8c77a44bc769abe6e9164a67cda4997644e8535aa6500800315a63797b535713",
+    "learn17": "0c41d15c5ffbde4981d3971f9578d43616b1f110d214e2e9f1a3cca3675bb670",
+    "learn18": "2f05e8f7bee80a99026a9ac1c5adafab4a8811ae4fefd0aaf82371e8f41b2950",
+    "learn19": "5668abd5ee68a6096fe344066577135a23f25a26f7c062b71cd157f28365cb61",
+    "learn20": "aa1f68dc62a3acc4d660592d3c6dbce20a18026350432600310743c4c9345d6a",
+    "learn21": "d037f09c8a03269496def99a4b69b85b59426b8e638bf77c80eed2cd9ee072d3",
+    "learn22": "d68772b98effc66f396b9030cdb28e95a643a880e1a16f988e91e972b6ee06d3",
+    "learn23": "448eb7bf4af975bd70301ae0614ba4d99c936e4ce81b5b71d5b418b88bcd27c0",
+    "probe00": "242ec6f4ee9231e2241411c52655460f6d6fdc0af06870beef7299e283c2ac41",
+    "probe01": "03175701239e4e722a6ab3fb542b417bf8ae103e743637036951ac7183cc67b6",
+    "probe02": "9b3bf17f9a549d715f2d5e3a33dba84b429468801338228e7897214086cb2fe4",
+    "probe03": "287998b252e57f0ee0e3b567145743f6a2926e7e2dbf08d1e5bbc09ac3786258",
+    "probe04": "462c01ee9223d63f09f13b11ecc31f3d8b01d61894be35537f019be92a39ce2c",
+    "probe05": "3062028da8ec79fb36bae12be14f1f9fe2f76aaad5970ce175cca65ccbf77df5",
+    "probe06": "c18cbd29cfe3177ea1c9b44057dd8a3cb9df49cc8582f291da48557e72d0461f",
+    "probe07": "35c723b70662b380086d98c362c95fd3c0a011215474270b6563ec2837f08e30",
+    "probe08": "c6ad1e76d6e5ba8385eb30be5158d9863ac84653bc6ba68aa123538eaeb98fbe",
+    "probe09": "53b6901ce58e60328c0153de0a75737c9630c44f7e0fd8a8bcd63ccc29640936",
+    "probe10": "fa9ba10a2eee8571094bbef9c8cbff4a9de7c6b661bb8c25fe044c246a5927e9",
+    "probe11": "e4a430474d6a6244c8fbe16f8c2798aa81b131591139369c711d131b13aec6e2",
+    "probe12": "14258edfafaabbdbccb61c44ec1351ba14361794b05d8e50b66c52f6673c30ed",
+    "probe13": "b5607598a0d8b21d45f703fe46ed5641c306accf350d26a1489b9222356a5625",
+    "probe14": "dc6695492b6240b9eeff1bf4a0e99e43f1ac96a1b83de3e142c87110f67d255b",
+    "probe15": "a3ebd24466bfa36b8a672ee782248e48db4f9650d71581d32c6bf3c92f67d91d",
+    "validation": "cded6ff47a135f4ba1e9898a40657a028270e96e588213f1fd8325bcc842ce15"
+  },
+  "total": 83424
+}

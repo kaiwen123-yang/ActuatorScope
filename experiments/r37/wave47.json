@@ -1,0 +1,70 @@
+{
+  "innovation_full": {
+    "after": [
+      "encode_2_6101",
+      "decision_1_target"
+    ],
+    "args": [
+      "query_fit37.py",
+      "pilot",
+      "full"
+    ],
+    "cpu": 1,
+    "gpu": 9000,
+    "out": [
+      "query/pilot_full.json"
+    ],
+    "ram": 6600
+  },
+  "innovation_mass": {
+    "after": [
+      "encode_2_6101",
+      "decision_1_target"
+    ],
+    "args": [
+      "query_fit37.py",
+      "pilot",
+      "mass"
+    ],
+    "cpu": 1,
+    "gpu": 9000,
+    "out": [
+      "query/pilot_mass.json"
+    ],
+    "ram": 6600
+  },
+  "innovation_state": {
+    "after": [
+      "encode_2_6101",
+      "decision_1_target"
+    ],
+    "args": [
+      "query_fit37.py",
+      "pilot",
+      "state"
+    ],
+    "cpu": 1,
+    "gpu": 9000,
+    "out": [
+      "query/pilot_state.json"
+    ],
+    "ram": 6600
+  },
+  "innovation_unpaired": {
+    "after": [
+      "encode_2_6101",
+      "decision_1_target"
+    ],
+    "args": [
+      "query_fit37.py",
+      "pilot",
+      "unpaired"
+    ],
+    "cpu": 1,
+    "gpu": 9000,
+    "out": [
+      "query/pilot_unpaired.json"
+    ],
+    "ram": 6600
+  }
+}

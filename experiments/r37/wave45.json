@@ -1,0 +1,320 @@
+{
+  "decision_0_prepare": {
+    "after": [
+      "decision_unique"
+    ],
+    "args": [
+      "query_data37.py",
+      "prepare",
+      "demo",
+      "validation"
+    ],
+    "cpu": 2,
+    "disk": 1800,
+    "gpu": 4100,
+    "out": [
+      "query/estimate/demo.json",
+      "query/estimate/validation.json"
+    ],
+    "ram": 4000
+  },
+  "decision_0_target": {
+    "after": [
+      "decision_unique"
+    ],
+    "args": [
+      "query_data37.py",
+      "target",
+      "demo",
+      "validation"
+    ],
+    "cpu": 4,
+    "disk": 1800,
+    "gpu": 0,
+    "out": [
+      "query/teachers/demo.json",
+      "query/teachers/validation.json"
+    ],
+    "ram": 4000
+  },
+  "decision_1_prepare": {
+    "after": [
+      "decision_unique"
+    ],
+    "args": [
+      "query_data37.py",
+      "prepare",
+      "learn00",
+      "learn04",
+      "learn08",
+      "learn12",
+      "learn16",
+      "learn20",
+      "probe00",
+      "probe04",
+      "probe08",
+      "probe12"
+    ],
+    "cpu": 2,
+    "disk": 1800,
+    "gpu": 4100,
+    "out": [
+      "query/estimate/learn00.json",
+      "query/estimate/learn04.json",
+      "query/estimate/learn08.json",
+      "query/estimate/learn12.json",
+      "query/estimate/learn16.json",
+      "query/estimate/learn20.json",
+      "query/estimate/probe00.json",
+      "query/estimate/probe04.json",
+      "query/estimate/probe08.json",
+      "query/estimate/probe12.json"
+    ],
+    "ram": 4000
+  },
+  "decision_1_target": {
+    "after": [
+      "decision_unique"
+    ],
+    "args": [
+      "query_data37.py",
+      "target",
+      "learn00",
+      "learn04",
+      "learn08",
+      "learn12",
+      "learn16",
+      "learn20",
+      "probe00",
+      "probe04",
+      "probe08",
+      "probe12"
+    ],
+    "cpu": 4,
+    "disk": 1800,
+    "gpu": 0,
+    "out": [
+      "query/teachers/learn00.json",
+      "query/teachers/learn04.json",
+      "query/teachers/learn08.json",
+      "query/teachers/learn12.json",
+      "query/teachers/learn16.json",
+      "query/teachers/learn20.json",
+      "query/teachers/probe00.json",
+      "query/teachers/probe04.json",
+      "query/teachers/probe08.json",
+      "query/teachers/probe12.json"
+    ],
+    "ram": 4000
+  },
+  "decision_2_prepare": {
+    "after": [
+      "decision_unique"
+    ],
+    "args": [
+      "query_data37.py",
+      "prepare",
+      "learn01",
+      "learn05",
+      "learn09",
+      "learn13",
+      "learn17",
+      "learn21",
+      "probe01",
+      "probe05",
+      "probe09",
+      "probe13"
+    ],
+    "cpu": 2,
+    "disk": 1800,
+    "gpu": 4100,
+    "out": [
+      "query/estimate/learn01.json",
+      "query/estimate/learn05.json",
+      "query/estimate/learn09.json",
+      "query/estimate/learn13.json",
+      "query/estimate/learn17.json",
+      "query/estimate/learn21.json",
+      "query/estimate/probe01.json",
+      "query/estimate/probe05.json",
+      "query/estimate/probe09.json",
+      "query/estimate/probe13.json"
+    ],
+    "ram": 4000
+  },
+  "decision_2_target": {
+    "after": [
+      "decision_unique"
+    ],
+    "args": [
+      "query_data37.py",
+      "target",
+      "learn01",
+      "learn05",
+      "learn09",
+      "learn13",
+      "learn17",
+      "learn21",
+      "probe01",
+      "probe05",
+      "probe09",
+      "probe13"
+    ],
+    "cpu": 4,
+    "disk": 1800,
+    "gpu": 0,
+    "out": [
+      "query/teachers/learn01.json",
+      "query/teachers/learn05.json",
+      "query/teachers/learn09.json",
+      "query/teachers/learn13.json",
+      "query/teachers/learn17.json",
+      "query/teachers/learn21.json",
+      "query/teachers/probe01.json",
+      "query/teachers/probe05.json",
+      "query/teachers/probe09.json",
+      "query/teachers/probe13.json"
+    ],
+    "ram": 4000
+  },
+  "decision_3_prepare": {
+    "after": [
+      "decision_unique"
+    ],
+    "args": [
+      "query_data37.py",
+      "prepare",
+      "learn02",
+      "learn06",
+      "learn10",
+      "learn14",
+      "learn18",
+      "learn22",
+      "probe02",
+      "probe06",
+      "probe10",
+      "probe14"
+    ],
+    "cpu": 2,
+    "disk": 1800,
+    "gpu": 4100,
+    "out": [
+      "query/estimate/learn02.json",
+      "query/estimate/learn06.json",
+      "query/estimate/learn10.json",
+      "query/estimate/learn14.json",
+      "query/estimate/learn18.json",
+      "query/estimate/learn22.json",
+      "query/estimate/probe02.json",
+      "query/estimate/probe06.json",
+      "query/estimate/probe10.json",
+      "query/estimate/probe14.json"
+    ],
+    "ram": 4000
+  },
+  "decision_3_target": {
+    "after": [
+      "decision_unique"
+    ],
+    "args": [
+      "query_data37.py",
+      "target",
+      "learn02",
+      "learn06",
+      "learn10",
+      "learn14",
+      "learn18",
+      "learn22",
+      "probe02",
+      "probe06",
+      "probe10",
+      "probe14"
+    ],
+    "cpu": 4,
+    "disk": 1800,
+    "gpu": 0,
+    "out": [
+      "query/teachers/learn02.json",
+      "query/teachers/learn06.json",
+      "query/teachers/learn10.json",
+      "query/teachers/learn14.json",
+      "query/teachers/learn18.json",
+      "query/teachers/learn22.json",
+      "query/teachers/probe02.json",
+      "query/teachers/probe06.json",
+      "query/teachers/probe10.json",
+      "query/teachers/probe14.json"
+    ],
+    "ram": 4000
+  },
+  "decision_4_prepare": {
+    "after": [
+      "decision_unique"
+    ],
+    "args": [
+      "query_data37.py",
+      "prepare",
+      "learn03",
+      "learn07",
+      "learn11",
+      "learn15",
+      "learn19",
+      "learn23",
+      "probe03",
+      "probe07",
+      "probe11",
+      "probe15"
+    ],
+    "cpu": 2,
+    "disk": 1800,
+    "gpu": 4100,
+    "out": [
+      "query/estimate/learn03.json",
+      "query/estimate/learn07.json",
+      "query/estimate/learn11.json",
+      "query/estimate/learn15.json",
+      "query/estimate/learn19.json",
+      "query/estimate/learn23.json",
+      "query/estimate/probe03.json",
+      "query/estimate/probe07.json",
+      "query/estimate/probe11.json",
+      "query/estimate/probe15.json"
+    ],
+    "ram": 4000
+  },
+  "decision_4_target": {
+    "after": [
+      "decision_unique"
+    ],
+    "args": [
+      "query_data37.py",
+      "target",
+      "learn03",
+      "learn07",
+      "learn11",
+      "learn15",
+      "learn19",
+      "learn23",
+      "probe03",
+      "probe07",
+      "probe11",
+      "probe15"
+    ],
+    "cpu": 4,
+    "disk": 1800,
+    "gpu": 0,
+    "out": [
+      "query/teachers/learn03.json",
+      "query/teachers/learn07.json",
+      "query/teachers/learn11.json",
+      "query/teachers/learn15.json",
+      "query/teachers/learn19.json",
+      "query/teachers/learn23.json",
+      "query/teachers/probe03.json",
+      "query/teachers/probe07.json",
+      "query/teachers/probe11.json",
+      "query/teachers/probe15.json"
+    ],
+    "ram": 4000
+  }
+}

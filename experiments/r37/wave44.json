@@ -1,0 +1,173 @@
+{
+  "decision_raw0": {
+    "after": [
+      "control_disjoint",
+      "register_update"
+    ],
+    "args": [
+      "query_data37.py",
+      "raw",
+      "demo",
+      "validation"
+    ],
+    "cpu": 3,
+    "out": [
+      "query/primary/demo.json",
+      "query/primary/validation.json"
+    ],
+    "ram": 2900
+  },
+  "decision_raw1": {
+    "after": [
+      "control_disjoint",
+      "register_update"
+    ],
+    "args": [
+      "query_data37.py",
+      "raw",
+      "learn00",
+      "learn04",
+      "learn08",
+      "learn12",
+      "learn16",
+      "learn20",
+      "probe00",
+      "probe04",
+      "probe08",
+      "probe12"
+    ],
+    "cpu": 3,
+    "out": [
+      "query/primary/learn00.json",
+      "query/primary/learn04.json",
+      "query/primary/learn08.json",
+      "query/primary/learn12.json",
+      "query/primary/learn16.json",
+      "query/primary/learn20.json",
+      "query/primary/probe00.json",
+      "query/primary/probe04.json",
+      "query/primary/probe08.json",
+      "query/primary/probe12.json"
+    ],
+    "ram": 2900
+  },
+  "decision_raw2": {
+    "after": [
+      "control_disjoint",
+      "register_update"
+    ],
+    "args": [
+      "query_data37.py",
+      "raw",
+      "learn01",
+      "learn05",
+      "learn09",
+      "learn13",
+      "learn17",
+      "learn21",
+      "probe01",
+      "probe05",
+      "probe09",
+      "probe13"
+    ],
+    "cpu": 3,
+    "out": [
+      "query/primary/learn01.json",
+      "query/primary/learn05.json",
+      "query/primary/learn09.json",
+      "query/primary/learn13.json",
+      "query/primary/learn17.json",
+      "query/primary/learn21.json",
+      "query/primary/probe01.json",
+      "query/primary/probe05.json",
+      "query/primary/probe09.json",
+      "query/primary/probe13.json"
+    ],
+    "ram": 2900
+  },
+  "decision_raw3": {
+    "after": [
+      "control_disjoint",
+      "register_update"
+    ],
+    "args": [
+      "query_data37.py",
+      "raw",
+      "learn02",
+      "learn06",
+      "learn10",
+      "learn14",
+      "learn18",
+      "learn22",
+      "probe02",
+      "probe06",
+      "probe10",
+      "probe14"
+    ],
+    "cpu": 3,
+    "out": [
+      "query/primary/learn02.json",
+      "query/primary/learn06.json",
+      "query/primary/learn10.json",
+      "query/primary/learn14.json",
+      "query/primary/learn18.json",
+      "query/primary/learn22.json",
+      "query/primary/probe02.json",
+      "query/primary/probe06.json",
+      "query/primary/probe10.json",
+      "query/primary/probe14.json"
+    ],
+    "ram": 2900
+  },
+  "decision_raw4": {
+    "after": [
+      "control_disjoint",
+      "register_update"
+    ],
+    "args": [
+      "query_data37.py",
+      "raw",
+      "learn03",
+      "learn07",
+      "learn11",
+      "learn15",
+      "learn19",
+      "learn23",
+      "probe03",
+      "probe07",
+      "probe11",
+      "probe15"
+    ],
+    "cpu": 3,
+    "out": [
+      "query/primary/learn03.json",
+      "query/primary/learn07.json",
+      "query/primary/learn11.json",
+      "query/primary/learn15.json",
+      "query/primary/learn19.json",
+      "query/primary/learn23.json",
+      "query/primary/probe03.json",
+      "query/primary/probe07.json",
+      "query/primary/probe11.json",
+      "query/primary/probe15.json"
+    ],
+    "ram": 2900
+  },
+  "decision_unique": {
+    "after": [
+      "decision_raw0",
+      "decision_raw1",
+      "decision_raw2",
+      "decision_raw3",
+      "decision_raw4"
+    ],
+    "args": [
+      "query_data37.py",
+      "disjoint"
+    ],
+    "cpu": 1,
+    "out": [
+      "query/disjoint.json"
+    ]
+  }
+}
