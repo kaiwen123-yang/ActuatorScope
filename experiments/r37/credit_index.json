@@ -1,0 +1,24 @@
+{
+  "source": "dfa2b6159739ac05ec09e226375a41139ec0b448499ff3d4f861bfdc8d0fce6a",
+  "tables": {
+    "credit.csv": {
+      "original": "bb0ac918451932fc693f3404e15327203c36a69dad9438b9756dececd819a878",
+      "parts": {
+        "credit_credit.csv": {
+          "rows": 738,
+          "sha": "dd0e2504eeed82730afa22f0f9420a8a2c8aacbdf45a9ed7a6928a376010e91d"
+        }
+      }
+    },
+    "supervision.csv": {
+      "original": "6f27cfd366f20adf7b68d0d73f1772530b78a57d3e71a7c45e1afb2195503875",
+      "parts": {
+        "credit_supervision.csv": {
+          "rows": 820,
+          "sha": "bbba072a0234916be95dae210757befc0c86ae578e6b128355334a522545d311"
+        }
+      }
+    }
+  },
+  "task": "credit_report"
+}

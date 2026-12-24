@@ -1,12 +1,12 @@
 # 在发指令以前，预报电机会怎样带动负载
 
-**AS-R37V2 · 2026-12-24 · R37 联合研究在 D57 运行。** B1 主判、主动辨识和基础控制已签收。新状态与区间转移接入同一个虚拟执行器。核心实验和交接共用 R37 的运行清单，先查回执与已有 tmux。 [当期证据](experiments/r37/handoff.md) · [六条研究任务](experiments/r37/README.md) · [协议](experiments/r37/protocol.md) · [接续](docs/17_并行执行提示词.md)。实物与正式封存关闭。
+**AS-R37REV1 · 2026-12-24 · 科学审查完成，研究暂停。** [结论](experiments/r37/science_review.md) · [消融](experiments/r37/review_results.md) · [证据](experiments/r37/review_evidence.md) · [研究判据](experiments/r37/review_design.md)。99 份权重及主要模拟结果已生成，最终汇总 1 项报错、3 项受阻。未恢复开发、训练、实验、外检或实物。
 
 ## R37 方法
 
-[同一控制器换世界模型](experiments/r37/control_main.md)和 [实收报文能否改变动作](experiments/r37/evidence.md)说明两种分离。状态提早更新可能只降低预报误差；换控制器可能改变跟踪与负担之间的取舍。下一步用独立开发根检验 [帧内力的时间分布](experiments/r37/physics.md)和 [求解期间的反馈](experiments/r37/two_rate.md)。
+[同一控制器换世界模型](experiments/r37/control_main.md)和 [实收报文能否改变动作](experiments/r37/evidence.md)说明两种分离。状态提早更新可能只降低预报误差；换控制器可能改变跟踪与负担之间的取舍。已用独立抽取的合成开发根检验 [帧内力的时间分布](experiments/r37/physics.md)和 [求解期间的反馈](experiments/r37/two_rate.md)。
 
-主干的局部交互优势尚不能解释控制优势。当前检验 [机电状态的更新时间](experiments/r37/query.md)、[反馈监督](experiments/r37/credit.md)、[更换后续反馈策略的实际代价](experiments/r37/suffix.md)。
+主干的局部交互优势尚不能解释控制优势。本轮已检验 [机电状态的更新时间](experiments/r37/query.md)、[反馈监督](experiments/r37/credit.md)、[更换后续反馈策略的实际代价](experiments/r37/suffix.md)。
 
 A 估计哪些未消除的机理分歧会在证据到达前改变控制。B 持续维护驱动和负载两侧、传动及摩擦记忆，用同一转移预报真实历史和未执行控制。C 在相同机理上比较控制作用，在不同机理间比较作用的变化，执行前将反馈控制器副本接入各自的预测。任务由给定指令推广到只给目标和控制律。旧风险排序和八案退回诊断。
 

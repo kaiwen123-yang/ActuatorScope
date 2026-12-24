@@ -1,0 +1,42 @@
+{
+  "source": "8c192820f63e6b3161ad852f303701a0513aa5b89b1eb95b10421005e84241e0",
+  "tables": {
+    "loop.csv": {
+      "original": "7e94331f5833835049de156572a95bef5ae61fc442fd8fa37c6eb596f7e5f7d7",
+      "parts": {
+        "forcecontrol_loop.csv": {
+          "rows": 72,
+          "sha": "c4a290cf5542af87816b594cbcd81a818de9aa98f32196d38122cdb2cb4dd640"
+        }
+      }
+    },
+    "primary.csv": {
+      "original": "1cc130c9adf92469b3c534ac5bde544880c8bd3aa1edfcbbae5fbfbc4d8f5837",
+      "parts": {
+        "forcecontrol_primary.csv": {
+          "rows": 256,
+          "sha": "2fe688a10098586a41beb280b1885d3e1c1373c7cdf1cf2a3e8fac695ab5b2f2"
+        }
+      }
+    },
+    "seed.csv": {
+      "original": "2e79bfca6d0b1c7720872261b547e1e4bf4b0de3356ea7f917854bca7117e1d2",
+      "parts": {
+        "forcecontrol_seed.csv": {
+          "rows": 216,
+          "sha": "90ba8b88d5f12d90fa82505b8683283b35376c6306954468851fe7cce6599910"
+        }
+      }
+    },
+    "tails.csv": {
+      "original": "49362c80a32cba1b39d8a8a8d3a7cb9118be2add27446b084351ff20b3da3485",
+      "parts": {
+        "forcecontrol_tails.csv": {
+          "rows": 1080,
+          "sha": "24bfb5c336ffb945b2566f4deaeaac165febbf8e7cda25dcc613d976c1293627"
+        }
+      }
+    }
+  },
+  "task": "effort_control_report"
+}

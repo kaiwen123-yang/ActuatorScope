@@ -1,0 +1,51 @@
+{
+  "source": "de3998571b6db5dd1fb4da6a303ba70972009d4344e9fa799696c8e84f6d25ff",
+  "tables": {
+    "transfer_action.csv": {
+      "original": "b7e1fffbe15fc4ab2eb6a0b4cd2607a04d7d5caa37ad687f6e510268376ef965",
+      "parts": {
+        "transfer_transfer_action.csv": {
+          "rows": 88,
+          "sha": "d5cfe82394aa09c0539abde7a1da8569ee02c8afe4e18eb3d19c4042b7484137"
+        }
+      }
+    },
+    "transfer_motion.csv": {
+      "original": "5547a47a3c156aecfd4cf9fdf672b2eb30d24bf65bce3b260647b4511763d646",
+      "parts": {
+        "transfer_transfer_motion.csv": {
+          "rows": 52,
+          "sha": "6ab64ab488e6882d1d2d4eb6d2c2c2dcd60ca7f6e6477e9153a4aee6500efdc2"
+        }
+      }
+    },
+    "transfer_seeds.csv": {
+      "original": "d615a41b911b3ed72d9f7e9a754e6f37e0479197f8b444aad8e992c8b224b2dc",
+      "parts": {
+        "transfer_transfer_seeds.csv": {
+          "rows": 232,
+          "sha": "fca0039413029453ad89e4c43572966662911ccbe5382bf4d34b501afbe23396"
+        }
+      }
+    },
+    "transfer_tails.csv": {
+      "original": "067b8f2796c6a05581d21718cf20843ceb5a30f097c75e21a0579befc604ccab",
+      "parts": {
+        "transfer_transfer_tails.csv": {
+          "rows": 880,
+          "sha": "ecddd1706097bda59db1f2e20cdfa2abbfab3d67bba915ced930295398f55805"
+        }
+      }
+    },
+    "transfer_tests.csv": {
+      "original": "940cd43f6e0953b8565b93c3a7d587fc99918443b2d8641a8c1aa2488dc7cec5",
+      "parts": {
+        "transfer_transfer_tests.csv": {
+          "rows": 176,
+          "sha": "b35355c14a87815057fd911a95bf68101160abe36ee330b9efc41ac4b6b8161e"
+        }
+      }
+    }
+  },
+  "task": "summary_all"
+}

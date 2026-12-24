@@ -1,0 +1,60 @@
+{
+  "source": "719bc2d77ec0e03a11b889d97aeae0ccb92d63bdec11022461ea9ec585e3da83",
+  "tables": {
+    "checks.csv": {
+      "original": "51cb791904926e956f29a6eed324f70216505a72bfd6c9c58cb4e3b5a9a56157",
+      "parts": {
+        "held_checks.csv": {
+          "rows": 336,
+          "sha": "03c984e85635d4447dde250d2fe0ce00bf04c1a26c1cdcebfe722afc052cc181"
+        }
+      }
+    },
+    "components.csv": {
+      "original": "598f8a268aa94c97937f0722256cfe3c456f3d58eabf57db546b56990dc7092f",
+      "parts": {
+        "held_components.csv": {
+          "rows": 140,
+          "sha": "688c35ebd61ae008572e3a94f8be091cca0a37bb715079956e4dfb93577c197b"
+        }
+      }
+    },
+    "controller.csv": {
+      "original": "bad1ef211a60510a1746765eff43dcbe1059b4f39382a7839c33d656f6910660",
+      "parts": {
+        "held_controller.csv": {
+          "rows": 5040,
+          "sha": "08e727293c1ea327edced782233e036268bbe9c8d7c57c8cac2176ba70910745"
+        }
+      }
+    },
+    "numerical.csv": {
+      "original": "3c592a3e3800ae0474a207b0244960130edae3a6881e5ae4bb30cdea76753547",
+      "parts": {
+        "held_numerical.csv": {
+          "rows": 4,
+          "sha": "53288701ff432744f04dd82f1a7fc683c326b3b9b8647003f3d309644c0400e4"
+        }
+      }
+    },
+    "seeds.csv": {
+      "original": "bdbca93536291879d2aa8b259b08966184ac2ca3957ab0f015acc0d1fcd0b4f1",
+      "parts": {
+        "held_seeds.csv": {
+          "rows": 2880,
+          "sha": "886dd1953ce0e8218cdc9773a9c5d814e50463d52b919678815e6fc798e8783e"
+        }
+      }
+    },
+    "trajectory.csv": {
+      "original": "344229ff0a1f8a17afd57087198fd1645696db7290741ccf7d97a6694332441d",
+      "parts": {
+        "held_trajectory.csv": {
+          "rows": 4088,
+          "sha": "f8f6bbf4905dab441a919b5c22415f198064ed898ee54205fc5d7d8a1e4e77a8"
+        }
+      }
+    }
+  },
+  "task": "compare_new_dynamics"
+}

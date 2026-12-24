@@ -1,6 +1,6 @@
 # ActuatorScope
 
-**AS-R37V2 · 2026-12-24 · R37 联合研究在 D57 运行。** B1 主判、主动辨识和基础控制已签收。新状态与区间转移接入同一个虚拟执行器。核心实验和交接共用 R37 的运行清单，先查回执与已有 tmux。 [当期证据](experiments/r37/handoff.md) · [六条研究任务](experiments/r37/README.md) · [协议](experiments/r37/protocol.md) · [接续](docs/17_并行执行提示词.md)。实物与正式封存关闭。
+**AS-R37REV1 · 2026-12-24 · 科学审查完成，研究暂停。** [结论](experiments/r37/science_review.md) · [消融](experiments/r37/review_results.md) · [证据](experiments/r37/review_evidence.md) · [研究判据](experiments/r37/review_design.md)。99 份权重及主要模拟结果已生成，最终汇总 1 项报错、3 项受阻。未恢复开发、训练、实验、外检或实物。
 
 [单电机调用与计时](experiments/r37/stream.md) · [控制方案替换与重演](experiments/r37/suffix.md) · [运行与复算](experiments/r37/handoff.md) · [工作日志](logs/daily/)
 
@@ -8,7 +8,7 @@
 
 ## 本轮要回答的问题
 
-能否从低频历史恢复驱动、传动与负载的多种可信状态，由模型自行生成反馈，让未参与辨识的控制律接续运行？同时比较首拍、延后动作和完整回合代价，检验电流与轴矩。T 已有预测增益，尚未证明独立控制收益。
+能否从低频历史恢复驱动、传动与负载的多种可信状态，由模型自行生成反馈，让未参与辨识的控制律接续运行？同时比较首拍、延后动作和完整回合代价，检验电流与轴矩。R37 在五组无额外等待的开发任务中，full 相对 GRU 的跟踪改善成立。固定 80 ms 生效时刻，跟踪未超过同样预演等待段的强物理。负担不增加和实机有效性仍待验证。
 
 ## R36 及更早记录，状态按原日期理解
 

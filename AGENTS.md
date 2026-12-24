@@ -1,12 +1,12 @@
 # ActuatorScope 协作约定
 
-**AS-R37V2 · 2026-12-24 · R37 联合研究在 D57 运行。** B1 主判、主动辨识和基础控制已签收。新状态与区间转移接入同一个虚拟执行器。核心实验和交接共用 R37 的运行清单，先查回执与已有 tmux。 [当期证据](experiments/r37/handoff.md) · [六条研究任务](experiments/r37/README.md) · [协议](experiments/r37/protocol.md) · [接续](docs/17_并行执行提示词.md)。实物与正式封存关闭。
+**AS-R37REV1 · 2026-12-24 · 科学审查完成，研究暂停。** [结论](experiments/r37/science_review.md) · [消融](experiments/r37/review_results.md) · [证据](experiments/r37/review_evidence.md) · [研究判据](experiments/r37/review_design.md)。99 份权重及主要模拟结果已生成，最终汇总 1 项报错、3 项受阻。未恢复开发、训练、实验、外检或实物。
 
-先看[当前进度](experiments/r37/README.md)、[协议](experiments/r37/protocol.md)、[计划](docs/09_研究主线与执行计划.md)、[接续](docs/17_并行执行提示词.md)和[最近日志](logs/daily/)。授权包含 P1 剩余问题、P2 未见反馈律、A/B/C 联合开发、仿真控制诊断、并行训练与复算、发布核验及可重建冗余清理。正式封存与实物全部关闭。真实接线、使能、运动、加载、新采集或接触试验须先单独讨论。
+先看[当前进度](experiments/r37/README.md)、[协议](experiments/r37/protocol.md)、[计划](docs/09_研究主线与执行计划.md)、[接续](docs/17_并行执行提示词.md)和[最近日志](logs/daily/)。此前的启动安排只用于解释历史进度。用户明确恢复前只读审查，不改实验代码、不重跑或补跑队列，不清理受控数据。正式封存与实物全部关闭。真实接线、使能、运动、加载、新采集或接触试验须先单独讨论。
 
 ## 当前数据与权限
 
-[主结果](experiments/r37/primary.md)、[A 时序](experiments/r37/evidence.md)、[独立复算与更正](experiments/r37/validation.md)、[C 代价](experiments/r37/control_main.md) 已经完成。不能用三种子内部重复扩大父数。新增 [B6 区间转移](experiments/r37/physics.md)、[与 B4 的组合](experiments/r37/fresh.md)、[新控制交叉](experiments/r37/fresh_control.md)、[单实例](experiments/r37/online.md) 和 [计算延迟](experiments/r37/two_rate.md) 按独立表判读。单实例 CPU 的第一版两份 6101 报告作废，改查 wave78。旧的进程成功状态不能替代数值核验。
+[主结果](experiments/r37/primary.md)、[A 时序](experiments/r37/evidence.md)、[独立复算与更正](experiments/r37/validation.md)、[C 代价](experiments/r37/control_main.md) 已经完成。不能用三种子内部重复扩大父数。新增 [B6 区间转移](experiments/r37/physics.md)、[与 B4 的组合](experiments/r37/fresh.md)、[新控制交叉](experiments/r37/fresh_control.md)、[单实例](experiments/r37/online.md) 和 [计算延迟](experiments/r37/two_rate.md) 按独立表判读。R37 中 full 是 B1 转移加 B4 状态，composed 用 B6 预演且仍用 B1 恢复历史。不能把主动探测、B2、C15、等待实验以及不同外环的结果拼成已验证的一套控制器。单实例 CPU 的第一版两份 6101 报告作废，改查 wave78。旧的进程成功状态不能替代数值核验。
 
 ## 研究目标与本轮范围
 
@@ -14,7 +14,7 @@
 
 1. 仅用 SSH 在 D57 工作，保持 CODEX_HOOK=0。先对齐远端 main、受控 RUN 的 base/tree、独立索引与现有进程。局部检出中未展开的路径不属于待删文件。按本次明确路径暂存，对发布树检查差异，禁止整树提交。
 2. R36 S/T/U 的暂停已结束其研究批次。[结果](experiments/r36/p1_final_review/README.md)、[联合方法](experiments/r36/p1_joint.md)与[旧协议](experiments/r36/abc3_protocol.md)保留，旧作业不重启。五项旧 E26 未跟踪文件已单独复算并发布，见 [AS-R37H1](experiments/r37/legacy26.md)。
-3. 既有 RUN 下使用 r37 隔离新数据、检查点和回执。先查状态，再续现有任务。让 tmux 按真实依赖和成功回执推进，失败保留日志并隔离受影响的后项。主机 25 核是总配额，与其他项目共享。没有后台完成时限。严禁停止其他项目。
+3. 用户恢复研究后，在既有 RUN 下使用 r37 隔离新数据、检查点和回执。先查状态，再续现有任务。让 tmux 按真实依赖和成功回执推进，失败保留日志并隔离受影响的后项。主机 25 核是总配额，与其他项目共享。没有后台完成时限。严禁停止其他项目。
 4. 每批先列假设、机理和动作、测量与监督、分组、控制权限、基线和反例。把固定计划、只改变第一拍、反馈预报与真实独立闭环收益分开。先存预报，再核对真实轨迹。原负结果和追加结果分开。按北京时间记日志、同步状态并推送核验，下一次事件记录已完成的远端核对。
 
 ## 三项研究假设与顺序

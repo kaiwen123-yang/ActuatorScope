@@ -1,0 +1,24 @@
+{
+  "source": "79b03f31702c8a3036d7f9eab3a4872afdf0646f7a3d9ac2fb609cf60b86df14",
+  "tables": {
+    "plateau.csv": {
+      "original": "af44dcf1aa71b4550bad5cff97e981acfebd50562b44b9ed7b8edbeef681cbd8",
+      "parts": {
+        "common_plateau.csv": {
+          "rows": 14,
+          "sha": "5dc919f554a60adf4f91490b9807bba90af2f53541bd2ead71e9acf5ea47d671"
+        }
+      }
+    },
+    "ties.csv": {
+      "original": "9f7900dce2d11dfb29089702850248d463602fecafef035ef304cb2c56445522",
+      "parts": {
+        "common_ties.csv": {
+          "rows": 26,
+          "sha": "c5e2a882511f5df7a38177da98360c55f3b759d8efaa93319b7a39723287a976"
+        }
+      }
+    }
+  },
+  "task": "plateau_new"
+}
