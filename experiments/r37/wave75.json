@@ -1,0 +1,119 @@
+{
+  "live_test_composed_6101": {
+    "after": [
+      "update_0_6101_full",
+      "phase_composition",
+      "fitmoment_0_6101_moment"
+    ],
+    "args": [
+      "online_test37.py",
+      "gpu",
+      "composed",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 40,
+    "gpu": 5100,
+    "out": [
+      "online/composed_6101_reference.json"
+    ],
+    "ram": 4500
+  },
+  "live_test_composed_6102": {
+    "after": [
+      "update_0_6102_full",
+      "phase_composition",
+      "fitmoment_0_6102_moment"
+    ],
+    "args": [
+      "online_test37.py",
+      "gpu",
+      "composed",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 40,
+    "gpu": 5100,
+    "out": [
+      "online/composed_6102_reference.json"
+    ],
+    "ram": 4500
+  },
+  "live_test_composed_6103": {
+    "after": [
+      "update_0_6103_full",
+      "phase_composition",
+      "fitmoment_0_6103_moment"
+    ],
+    "args": [
+      "online_test37.py",
+      "gpu",
+      "composed",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 40,
+    "gpu": 5100,
+    "out": [
+      "online/composed_6103_reference.json"
+    ],
+    "ram": 4500
+  },
+  "live_test_full_6101": {
+    "after": [
+      "update_0_6101_full",
+      "phase_composition"
+    ],
+    "args": [
+      "online_test37.py",
+      "gpu",
+      "full",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 40,
+    "gpu": 5100,
+    "out": [
+      "online/full_6101_reference.json"
+    ],
+    "ram": 4500
+  },
+  "live_test_full_6102": {
+    "after": [
+      "update_0_6102_full",
+      "phase_composition"
+    ],
+    "args": [
+      "online_test37.py",
+      "gpu",
+      "full",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 40,
+    "gpu": 5100,
+    "out": [
+      "online/full_6102_reference.json"
+    ],
+    "ram": 4500
+  },
+  "live_test_full_6103": {
+    "after": [
+      "update_0_6103_full",
+      "phase_composition"
+    ],
+    "args": [
+      "online_test37.py",
+      "gpu",
+      "full",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 40,
+    "gpu": 5100,
+    "out": [
+      "online/full_6103_reference.json"
+    ],
+    "ram": 4500
+  }
+}

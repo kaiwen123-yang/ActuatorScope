@@ -1,0 +1,38 @@
+{
+  "cpu_full_quadrature_6102": {
+    "after": [
+      "cpu_live_test_full_6102"
+    ],
+    "args": [
+      "online_test37.py",
+      "redo",
+      "full",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "online/recomputed/full_6102_cpu.json",
+      "online/recomputed/full_6102_rows.json"
+    ],
+    "ram": 2700
+  },
+  "cpu_full_quadrature_6103": {
+    "after": [
+      "cpu_live_test_full_6103"
+    ],
+    "args": [
+      "online_test37.py",
+      "redo",
+      "full",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "online/recomputed/full_6103_cpu.json",
+      "online/recomputed/full_6103_rows.json"
+    ],
+    "ram": 2700
+  }
+}

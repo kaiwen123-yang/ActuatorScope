@@ -1,0 +1,243 @@
+{
+  "single_composed_6101_retain_dense": {
+    "after": [
+      "control_phase_1_0_09_composed_6101_retain_dense",
+      "cpu_live_test_composed_6101"
+    ],
+    "args": [
+      "online_replay37.py",
+      "composed",
+      "6101",
+      "retain_dense"
+    ],
+    "cpu": 1,
+    "disk": 40,
+    "out": [
+      "online/episodes/composed_6101_retain_dense.json"
+    ],
+    "ram": 2500
+  },
+  "single_composed_6101_shape": {
+    "after": [
+      "control_phase_0_0_09_composed_6101_shape",
+      "cpu_live_test_composed_6101"
+    ],
+    "args": [
+      "online_replay37.py",
+      "composed",
+      "6101",
+      "shape"
+    ],
+    "cpu": 1,
+    "disk": 40,
+    "out": [
+      "online/episodes/composed_6101_shape.json"
+    ],
+    "ram": 2500
+  },
+  "single_composed_6102_retain_dense": {
+    "after": [
+      "control_phase_1_1_09_composed_6102_retain_dense",
+      "cpu_live_test_composed_6102"
+    ],
+    "args": [
+      "online_replay37.py",
+      "composed",
+      "6102",
+      "retain_dense"
+    ],
+    "cpu": 1,
+    "disk": 40,
+    "out": [
+      "online/episodes/composed_6102_retain_dense.json"
+    ],
+    "ram": 2500
+  },
+  "single_composed_6102_shape": {
+    "after": [
+      "control_phase_0_1_09_composed_6102_shape",
+      "cpu_live_test_composed_6102"
+    ],
+    "args": [
+      "online_replay37.py",
+      "composed",
+      "6102",
+      "shape"
+    ],
+    "cpu": 1,
+    "disk": 40,
+    "out": [
+      "online/episodes/composed_6102_shape.json"
+    ],
+    "ram": 2500
+  },
+  "single_composed_6103_retain_dense": {
+    "after": [
+      "control_phase_1_2_09_composed_6103_retain_dense",
+      "cpu_live_test_composed_6103"
+    ],
+    "args": [
+      "online_replay37.py",
+      "composed",
+      "6103",
+      "retain_dense"
+    ],
+    "cpu": 1,
+    "disk": 40,
+    "out": [
+      "online/episodes/composed_6103_retain_dense.json"
+    ],
+    "ram": 2500
+  },
+  "single_composed_6103_shape": {
+    "after": [
+      "control_phase_0_2_09_composed_6103_shape",
+      "cpu_live_test_composed_6103"
+    ],
+    "args": [
+      "online_replay37.py",
+      "composed",
+      "6103",
+      "shape"
+    ],
+    "cpu": 1,
+    "disk": 40,
+    "out": [
+      "online/episodes/composed_6103_shape.json"
+    ],
+    "ram": 2500
+  },
+  "single_full_6101_retain_dense": {
+    "after": [
+      "control_phase_1_0_06_full_6101_retain_dense",
+      "cpu_live_test_full_6101"
+    ],
+    "args": [
+      "online_replay37.py",
+      "full",
+      "6101",
+      "retain_dense"
+    ],
+    "cpu": 1,
+    "disk": 40,
+    "out": [
+      "online/episodes/full_6101_retain_dense.json"
+    ],
+    "ram": 2500
+  },
+  "single_full_6101_shape": {
+    "after": [
+      "control_phase_0_0_06_full_6101_shape",
+      "cpu_live_test_full_6101"
+    ],
+    "args": [
+      "online_replay37.py",
+      "full",
+      "6101",
+      "shape"
+    ],
+    "cpu": 1,
+    "disk": 40,
+    "out": [
+      "online/episodes/full_6101_shape.json"
+    ],
+    "ram": 2500
+  },
+  "single_full_6102_retain_dense": {
+    "after": [
+      "control_phase_1_1_06_full_6102_retain_dense",
+      "cpu_live_test_full_6102"
+    ],
+    "args": [
+      "online_replay37.py",
+      "full",
+      "6102",
+      "retain_dense"
+    ],
+    "cpu": 1,
+    "disk": 40,
+    "out": [
+      "online/episodes/full_6102_retain_dense.json"
+    ],
+    "ram": 2500
+  },
+  "single_full_6102_shape": {
+    "after": [
+      "control_phase_0_1_06_full_6102_shape",
+      "cpu_live_test_full_6102"
+    ],
+    "args": [
+      "online_replay37.py",
+      "full",
+      "6102",
+      "shape"
+    ],
+    "cpu": 1,
+    "disk": 40,
+    "out": [
+      "online/episodes/full_6102_shape.json"
+    ],
+    "ram": 2500
+  },
+  "single_full_6103_retain_dense": {
+    "after": [
+      "control_phase_1_2_06_full_6103_retain_dense",
+      "cpu_live_test_full_6103"
+    ],
+    "args": [
+      "online_replay37.py",
+      "full",
+      "6103",
+      "retain_dense"
+    ],
+    "cpu": 1,
+    "disk": 40,
+    "out": [
+      "online/episodes/full_6103_retain_dense.json"
+    ],
+    "ram": 2500
+  },
+  "single_full_6103_shape": {
+    "after": [
+      "control_phase_0_2_06_full_6103_shape",
+      "cpu_live_test_full_6103"
+    ],
+    "args": [
+      "online_replay37.py",
+      "full",
+      "6103",
+      "shape"
+    ],
+    "cpu": 1,
+    "disk": 40,
+    "out": [
+      "online/episodes/full_6103_shape.json"
+    ],
+    "ram": 2500
+  },
+  "single_table": {
+    "after": [
+      "single_full_6101_shape",
+      "single_full_6101_retain_dense",
+      "single_full_6102_shape",
+      "single_full_6102_retain_dense",
+      "single_full_6103_shape",
+      "single_full_6103_retain_dense",
+      "single_composed_6101_shape",
+      "single_composed_6101_retain_dense",
+      "single_composed_6102_shape",
+      "single_composed_6102_retain_dense",
+      "single_composed_6103_shape",
+      "single_composed_6103_retain_dense"
+    ],
+    "args": [
+      "online_replay37.py",
+      "table"
+    ],
+    "cpu": 1,
+    "out": [
+      "online/episodes/report/summary.json"
+    ],
+    "ram": 1900
+  }
+}

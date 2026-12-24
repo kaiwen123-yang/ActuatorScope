@@ -1,0 +1,110 @@
+{
+  "cpu_live_test_composed_6101": {
+    "after": [
+      "live_test_composed_6101"
+    ],
+    "args": [
+      "online_test37.py",
+      "cpu",
+      "composed",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 45,
+    "out": [
+      "online/composed_6101_cpu.json",
+      "online/composed_6101_rows.json"
+    ],
+    "ram": 2400
+  },
+  "cpu_live_test_composed_6102": {
+    "after": [
+      "live_test_composed_6102"
+    ],
+    "args": [
+      "online_test37.py",
+      "cpu",
+      "composed",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 45,
+    "out": [
+      "online/composed_6102_cpu.json",
+      "online/composed_6102_rows.json"
+    ],
+    "ram": 2400
+  },
+  "cpu_live_test_composed_6103": {
+    "after": [
+      "live_test_composed_6103"
+    ],
+    "args": [
+      "online_test37.py",
+      "cpu",
+      "composed",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 45,
+    "out": [
+      "online/composed_6103_cpu.json",
+      "online/composed_6103_rows.json"
+    ],
+    "ram": 2400
+  },
+  "cpu_live_test_full_6101": {
+    "after": [
+      "live_test_full_6101"
+    ],
+    "args": [
+      "online_test37.py",
+      "cpu",
+      "full",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 45,
+    "out": [
+      "online/full_6101_cpu.json",
+      "online/full_6101_rows.json"
+    ],
+    "ram": 2400
+  },
+  "cpu_live_test_full_6102": {
+    "after": [
+      "live_test_full_6102"
+    ],
+    "args": [
+      "online_test37.py",
+      "cpu",
+      "full",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 45,
+    "out": [
+      "online/full_6102_cpu.json",
+      "online/full_6102_rows.json"
+    ],
+    "ram": 2400
+  },
+  "cpu_live_test_full_6103": {
+    "after": [
+      "live_test_full_6103"
+    ],
+    "args": [
+      "online_test37.py",
+      "cpu",
+      "full",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 45,
+    "out": [
+      "online/full_6103_cpu.json",
+      "online/full_6103_rows.json"
+    ],
+    "ram": 2400
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "cpu_revision_composed": {
+    "after": [
+      "cpu_live_test_composed_6101"
+    ],
+    "args": [
+      "online_test37.py",
+      "redo",
+      "composed",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "online/recomputed/composed_6101_cpu.json",
+      "online/recomputed/composed_6101_rows.json"
+    ],
+    "ram": 2700
+  },
+  "cpu_revision_full": {
+    "after": [
+      "cpu_live_test_full_6101"
+    ],
+    "args": [
+      "online_test37.py",
+      "redo",
+      "full",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "online/recomputed/full_6101_cpu.json",
+      "online/recomputed/full_6101_rows.json"
+    ],
+    "ram": 2700
+  }
+}
