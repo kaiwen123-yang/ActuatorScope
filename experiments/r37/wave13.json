@@ -1,0 +1,754 @@
+{
+  "cross_00_anchor_0": {
+    "after": [
+      "timing_input0"
+    ],
+    "args": [
+      "cross_eval37.py",
+      "anchor",
+      "0",
+      "3"
+    ],
+    "cpu": 1,
+    "gpu": 5200,
+    "out": [
+      "cross/scored_anchor_0.json"
+    ],
+    "ram": 3700
+  },
+  "cross_00_anchor_1": {
+    "after": [
+      "timing_input1"
+    ],
+    "args": [
+      "cross_eval37.py",
+      "anchor",
+      "1",
+      "3"
+    ],
+    "cpu": 1,
+    "gpu": 5200,
+    "out": [
+      "cross/scored_anchor_1.json"
+    ],
+    "ram": 3700
+  },
+  "cross_00_anchor_2": {
+    "after": [
+      "timing_input2"
+    ],
+    "args": [
+      "cross_eval37.py",
+      "anchor",
+      "2",
+      "3"
+    ],
+    "cpu": 1,
+    "gpu": 5200,
+    "out": [
+      "cross/scored_anchor_2.json"
+    ],
+    "ram": 3700
+  },
+  "cross_01_pooled_0": {
+    "after": [
+      "timing_input0"
+    ],
+    "args": [
+      "cross_eval37.py",
+      "pooled",
+      "0",
+      "3"
+    ],
+    "cpu": 1,
+    "gpu": 5200,
+    "out": [
+      "cross/scored_pooled_0.json"
+    ],
+    "ram": 3700
+  },
+  "cross_01_pooled_1": {
+    "after": [
+      "timing_input1"
+    ],
+    "args": [
+      "cross_eval37.py",
+      "pooled",
+      "1",
+      "3"
+    ],
+    "cpu": 1,
+    "gpu": 5200,
+    "out": [
+      "cross/scored_pooled_1.json"
+    ],
+    "ram": 3700
+  },
+  "cross_01_pooled_2": {
+    "after": [
+      "timing_input2"
+    ],
+    "args": [
+      "cross_eval37.py",
+      "pooled",
+      "2",
+      "3"
+    ],
+    "cpu": 1,
+    "gpu": 5200,
+    "out": [
+      "cross/scored_pooled_2.json"
+    ],
+    "ram": 3700
+  },
+  "cross_02_joint_0": {
+    "after": [
+      "timing_input0"
+    ],
+    "args": [
+      "cross_eval37.py",
+      "joint",
+      "0",
+      "3"
+    ],
+    "cpu": 1,
+    "gpu": 5200,
+    "out": [
+      "cross/scored_joint_0.json"
+    ],
+    "ram": 3700
+  },
+  "cross_02_joint_1": {
+    "after": [
+      "timing_input1"
+    ],
+    "args": [
+      "cross_eval37.py",
+      "joint",
+      "1",
+      "3"
+    ],
+    "cpu": 1,
+    "gpu": 5200,
+    "out": [
+      "cross/scored_joint_1.json"
+    ],
+    "ram": 3700
+  },
+  "cross_02_joint_2": {
+    "after": [
+      "timing_input2"
+    ],
+    "args": [
+      "cross_eval37.py",
+      "joint",
+      "2",
+      "3"
+    ],
+    "cpu": 1,
+    "gpu": 5200,
+    "out": [
+      "cross/scored_joint_2.json"
+    ],
+    "ram": 3700
+  },
+  "cross_03_equal_0": {
+    "after": [
+      "timing_input0"
+    ],
+    "args": [
+      "cross_eval37.py",
+      "equal",
+      "0",
+      "3"
+    ],
+    "cpu": 1,
+    "gpu": 5200,
+    "out": [
+      "cross/scored_equal_0.json"
+    ],
+    "ram": 3700
+  },
+  "cross_03_equal_1": {
+    "after": [
+      "timing_input1"
+    ],
+    "args": [
+      "cross_eval37.py",
+      "equal",
+      "1",
+      "3"
+    ],
+    "cpu": 1,
+    "gpu": 5200,
+    "out": [
+      "cross/scored_equal_1.json"
+    ],
+    "ram": 3700
+  },
+  "cross_03_equal_2": {
+    "after": [
+      "timing_input2"
+    ],
+    "args": [
+      "cross_eval37.py",
+      "equal",
+      "2",
+      "3"
+    ],
+    "cpu": 1,
+    "gpu": 5200,
+    "out": [
+      "cross/scored_equal_2.json"
+    ],
+    "ram": 3700
+  },
+  "cross_04_gru_0": {
+    "after": [
+      "timing_input0"
+    ],
+    "args": [
+      "cross_eval37.py",
+      "gru",
+      "0",
+      "3"
+    ],
+    "cpu": 1,
+    "gpu": 5200,
+    "out": [
+      "cross/scored_gru_0.json"
+    ],
+    "ram": 3700
+  },
+  "cross_04_gru_1": {
+    "after": [
+      "timing_input1"
+    ],
+    "args": [
+      "cross_eval37.py",
+      "gru",
+      "1",
+      "3"
+    ],
+    "cpu": 1,
+    "gpu": 5200,
+    "out": [
+      "cross/scored_gru_1.json"
+    ],
+    "ram": 3700
+  },
+  "cross_04_gru_2": {
+    "after": [
+      "timing_input2"
+    ],
+    "args": [
+      "cross_eval37.py",
+      "gru",
+      "2",
+      "3"
+    ],
+    "cpu": 1,
+    "gpu": 5200,
+    "out": [
+      "cross/scored_gru_2.json"
+    ],
+    "ram": 3700
+  },
+  "cross_05_port_0": {
+    "after": [
+      "timing_input0",
+      "predict_port_6101",
+      "predict_port_6102",
+      "predict_port_6103"
+    ],
+    "args": [
+      "cross_eval37.py",
+      "port",
+      "0",
+      "3"
+    ],
+    "cpu": 1,
+    "gpu": 5200,
+    "out": [
+      "cross/scored_port_0.json"
+    ],
+    "ram": 3700
+  },
+  "cross_05_port_1": {
+    "after": [
+      "timing_input1",
+      "predict_port_6101",
+      "predict_port_6102",
+      "predict_port_6103"
+    ],
+    "args": [
+      "cross_eval37.py",
+      "port",
+      "1",
+      "3"
+    ],
+    "cpu": 1,
+    "gpu": 5200,
+    "out": [
+      "cross/scored_port_1.json"
+    ],
+    "ram": 3700
+  },
+  "cross_05_port_2": {
+    "after": [
+      "timing_input2",
+      "predict_port_6101",
+      "predict_port_6102",
+      "predict_port_6103"
+    ],
+    "args": [
+      "cross_eval37.py",
+      "port",
+      "2",
+      "3"
+    ],
+    "cpu": 1,
+    "gpu": 5200,
+    "out": [
+      "cross/scored_port_2.json"
+    ],
+    "ram": 3700
+  },
+  "cross_06_gru37_0": {
+    "after": [
+      "timing_input0",
+      "predict_gru37_6101",
+      "predict_gru37_6102",
+      "predict_gru37_6103"
+    ],
+    "args": [
+      "cross_eval37.py",
+      "gru37",
+      "0",
+      "3"
+    ],
+    "cpu": 1,
+    "gpu": 5200,
+    "out": [
+      "cross/scored_gru37_0.json"
+    ],
+    "ram": 3700
+  },
+  "cross_06_gru37_1": {
+    "after": [
+      "timing_input1",
+      "predict_gru37_6101",
+      "predict_gru37_6102",
+      "predict_gru37_6103"
+    ],
+    "args": [
+      "cross_eval37.py",
+      "gru37",
+      "1",
+      "3"
+    ],
+    "cpu": 1,
+    "gpu": 5200,
+    "out": [
+      "cross/scored_gru37_1.json"
+    ],
+    "ram": 3700
+  },
+  "cross_06_gru37_2": {
+    "after": [
+      "timing_input2",
+      "predict_gru37_6101",
+      "predict_gru37_6102",
+      "predict_gru37_6103"
+    ],
+    "args": [
+      "cross_eval37.py",
+      "gru37",
+      "2",
+      "3"
+    ],
+    "cpu": 1,
+    "gpu": 5200,
+    "out": [
+      "cross/scored_gru37_2.json"
+    ],
+    "ram": 3700
+  },
+  "cross_07_direct37_0": {
+    "after": [
+      "timing_input0",
+      "predict_direct37_6101",
+      "predict_direct37_6102",
+      "predict_direct37_6103"
+    ],
+    "args": [
+      "cross_eval37.py",
+      "direct37",
+      "0",
+      "3"
+    ],
+    "cpu": 1,
+    "gpu": 5200,
+    "out": [
+      "cross/scored_direct37_0.json"
+    ],
+    "ram": 3700
+  },
+  "cross_07_direct37_1": {
+    "after": [
+      "timing_input1",
+      "predict_direct37_6101",
+      "predict_direct37_6102",
+      "predict_direct37_6103"
+    ],
+    "args": [
+      "cross_eval37.py",
+      "direct37",
+      "1",
+      "3"
+    ],
+    "cpu": 1,
+    "gpu": 5200,
+    "out": [
+      "cross/scored_direct37_1.json"
+    ],
+    "ram": 3700
+  },
+  "cross_07_direct37_2": {
+    "after": [
+      "timing_input2",
+      "predict_direct37_6101",
+      "predict_direct37_6102",
+      "predict_direct37_6103"
+    ],
+    "args": [
+      "cross_eval37.py",
+      "direct37",
+      "2",
+      "3"
+    ],
+    "cpu": 1,
+    "gpu": 5200,
+    "out": [
+      "cross/scored_direct37_2.json"
+    ],
+    "ram": 3700
+  },
+  "cross_08_nomemory_0": {
+    "after": [
+      "timing_input0",
+      "predict_nomemory_6101",
+      "predict_nomemory_6102",
+      "predict_nomemory_6103"
+    ],
+    "args": [
+      "cross_eval37.py",
+      "nomemory",
+      "0",
+      "3"
+    ],
+    "cpu": 1,
+    "gpu": 5200,
+    "out": [
+      "cross/scored_nomemory_0.json"
+    ],
+    "ram": 3700
+  },
+  "cross_08_nomemory_1": {
+    "after": [
+      "timing_input1",
+      "predict_nomemory_6101",
+      "predict_nomemory_6102",
+      "predict_nomemory_6103"
+    ],
+    "args": [
+      "cross_eval37.py",
+      "nomemory",
+      "1",
+      "3"
+    ],
+    "cpu": 1,
+    "gpu": 5200,
+    "out": [
+      "cross/scored_nomemory_1.json"
+    ],
+    "ram": 3700
+  },
+  "cross_08_nomemory_2": {
+    "after": [
+      "timing_input2",
+      "predict_nomemory_6101",
+      "predict_nomemory_6102",
+      "predict_nomemory_6103"
+    ],
+    "args": [
+      "cross_eval37.py",
+      "nomemory",
+      "2",
+      "3"
+    ],
+    "cpu": 1,
+    "gpu": 5200,
+    "out": [
+      "cross/scored_nomemory_2.json"
+    ],
+    "ram": 3700
+  },
+  "cross_09_hard_0": {
+    "after": [
+      "timing_input0",
+      "predict_hard_6101",
+      "predict_hard_6102",
+      "predict_hard_6103"
+    ],
+    "args": [
+      "cross_eval37.py",
+      "hard",
+      "0",
+      "3"
+    ],
+    "cpu": 1,
+    "gpu": 5200,
+    "out": [
+      "cross/scored_hard_0.json"
+    ],
+    "ram": 3700
+  },
+  "cross_09_hard_1": {
+    "after": [
+      "timing_input1",
+      "predict_hard_6101",
+      "predict_hard_6102",
+      "predict_hard_6103"
+    ],
+    "args": [
+      "cross_eval37.py",
+      "hard",
+      "1",
+      "3"
+    ],
+    "cpu": 1,
+    "gpu": 5200,
+    "out": [
+      "cross/scored_hard_1.json"
+    ],
+    "ram": 3700
+  },
+  "cross_09_hard_2": {
+    "after": [
+      "timing_input2",
+      "predict_hard_6101",
+      "predict_hard_6102",
+      "predict_hard_6103"
+    ],
+    "args": [
+      "cross_eval37.py",
+      "hard",
+      "2",
+      "3"
+    ],
+    "cpu": 1,
+    "gpu": 5200,
+    "out": [
+      "cross/scored_hard_2.json"
+    ],
+    "ram": 3700
+  },
+  "cross_10_single_0": {
+    "after": [
+      "timing_input0",
+      "predict_single_6101",
+      "predict_single_6102",
+      "predict_single_6103"
+    ],
+    "args": [
+      "cross_eval37.py",
+      "single",
+      "0",
+      "3"
+    ],
+    "cpu": 1,
+    "gpu": 5200,
+    "out": [
+      "cross/scored_single_0.json"
+    ],
+    "ram": 3700
+  },
+  "cross_10_single_1": {
+    "after": [
+      "timing_input1",
+      "predict_single_6101",
+      "predict_single_6102",
+      "predict_single_6103"
+    ],
+    "args": [
+      "cross_eval37.py",
+      "single",
+      "1",
+      "3"
+    ],
+    "cpu": 1,
+    "gpu": 5200,
+    "out": [
+      "cross/scored_single_1.json"
+    ],
+    "ram": 3700
+  },
+  "cross_10_single_2": {
+    "after": [
+      "timing_input2",
+      "predict_single_6101",
+      "predict_single_6102",
+      "predict_single_6103"
+    ],
+    "args": [
+      "cross_eval37.py",
+      "single",
+      "2",
+      "3"
+    ],
+    "cpu": 1,
+    "gpu": 5200,
+    "out": [
+      "cross/scored_single_2.json"
+    ],
+    "ram": 3700
+  },
+  "cross_11_nochart_0": {
+    "after": [
+      "timing_input0",
+      "predict_nochart_6101",
+      "predict_nochart_6102",
+      "predict_nochart_6103"
+    ],
+    "args": [
+      "cross_eval37.py",
+      "nochart",
+      "0",
+      "3"
+    ],
+    "cpu": 1,
+    "gpu": 5200,
+    "out": [
+      "cross/scored_nochart_0.json"
+    ],
+    "ram": 3700
+  },
+  "cross_11_nochart_1": {
+    "after": [
+      "timing_input1",
+      "predict_nochart_6101",
+      "predict_nochart_6102",
+      "predict_nochart_6103"
+    ],
+    "args": [
+      "cross_eval37.py",
+      "nochart",
+      "1",
+      "3"
+    ],
+    "cpu": 1,
+    "gpu": 5200,
+    "out": [
+      "cross/scored_nochart_1.json"
+    ],
+    "ram": 3700
+  },
+  "cross_11_nochart_2": {
+    "after": [
+      "timing_input2",
+      "predict_nochart_6101",
+      "predict_nochart_6102",
+      "predict_nochart_6103"
+    ],
+    "args": [
+      "cross_eval37.py",
+      "nochart",
+      "2",
+      "3"
+    ],
+    "cpu": 1,
+    "gpu": 5200,
+    "out": [
+      "cross/scored_nochart_2.json"
+    ],
+    "ram": 3700
+  },
+  "time_table_full": {
+    "after": [
+      "cross_00_anchor_0",
+      "cross_00_anchor_1",
+      "cross_00_anchor_2",
+      "cross_01_pooled_0",
+      "cross_01_pooled_1",
+      "cross_01_pooled_2",
+      "cross_02_joint_0",
+      "cross_02_joint_1",
+      "cross_02_joint_2",
+      "cross_03_equal_0",
+      "cross_03_equal_1",
+      "cross_03_equal_2",
+      "cross_04_gru_0",
+      "cross_04_gru_1",
+      "cross_04_gru_2",
+      "cross_05_port_0",
+      "cross_05_port_1",
+      "cross_05_port_2",
+      "cross_06_gru37_0",
+      "cross_06_gru37_1",
+      "cross_06_gru37_2",
+      "cross_07_direct37_0",
+      "cross_07_direct37_1",
+      "cross_07_direct37_2",
+      "cross_08_nomemory_0",
+      "cross_08_nomemory_1",
+      "cross_08_nomemory_2",
+      "cross_09_hard_0",
+      "cross_09_hard_1",
+      "cross_09_hard_2",
+      "cross_10_single_0",
+      "cross_10_single_1",
+      "cross_10_single_2",
+      "cross_11_nochart_0",
+      "cross_11_nochart_1",
+      "cross_11_nochart_2"
+    ],
+    "args": [
+      "cross_eval37.py",
+      "table",
+      "full"
+    ],
+    "cpu": 1,
+    "out": [
+      "cross/table_full/summary.json"
+    ]
+  },
+  "time_table_old": {
+    "after": [
+      "cross_00_anchor_0",
+      "cross_00_anchor_1",
+      "cross_00_anchor_2",
+      "cross_01_pooled_0",
+      "cross_01_pooled_1",
+      "cross_01_pooled_2",
+      "cross_02_joint_0",
+      "cross_02_joint_1",
+      "cross_02_joint_2",
+      "cross_03_equal_0",
+      "cross_03_equal_1",
+      "cross_03_equal_2",
+      "cross_04_gru_0",
+      "cross_04_gru_1",
+      "cross_04_gru_2"
+    ],
+    "args": [
+      "cross_eval37.py",
+      "table",
+      "old"
+    ],
+    "cpu": 1,
+    "out": [
+      "cross/table_old/summary.json"
+    ]
+  }
+}

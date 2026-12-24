@@ -1,5 +1,7 @@
 # ActuatorScope 协作约定
 
+**AS-R37P1X · 2026-12-24 · D57 合成开发进行中。** [运行登记和结果](experiments/r37/README.md) · [B 机电学习](experiments/r37/learning.md) · [P1 时序](experiments/r37/cross.md) · [P2 闭环预报参照](experiments/r37/baselines.md)。预载位置与静置长度已独立控制。未见反馈律基准已实跑，新模型仍须单独计分。先查 python -B tools/r37/queue37.py status 和已有 tmux，不重复运行。实物与正式封存关闭。
+
 **AS-R37A0 · 2026-12-24 · R37 已获准开展 D57 离线联合研究。** 先看[当前进度](experiments/r37/README.md)、[协议](experiments/r37/protocol.md)、[计划](docs/09_研究主线与执行计划.md)、[接续](docs/17_并行执行提示词.md)和[最近日志](logs/daily/)。授权包含 P1 剩余问题、P2 未见反馈律、A/B/C 联合开发、仿真控制诊断、并行训练与复算、发布核验及可重建冗余清理。正式封存与实物全部关闭。真实接线、使能、运动、加载、新采集或接触试验须先单独讨论。
 
 ## 研究目标与本轮范围
