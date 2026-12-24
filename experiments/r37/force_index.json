@@ -1,0 +1,51 @@
+{
+  "source": "9c7e7092c1c47a939caab8a4ddc5ea33a634f3e27850878d7075f7b9204dd4f4",
+  "tables": {
+    "controllers.csv": {
+      "original": "04f60e6d254a4ad622c91b50737c2c481b84c8bb67efe9ba4401120252cf1e94",
+      "parts": {
+        "force_controllers.csv": {
+          "rows": 40,
+          "sha": "8e8e818f035b26874c35bc1cc6bc1c4cc8adfd1713691874eb749e67da4a4558"
+        }
+      }
+    },
+    "first.csv": {
+      "original": "911f5c392792ea29ca86410b0db49f1bba0613aba599ca0aaba5688085639057",
+      "parts": {
+        "force_first.csv": {
+          "rows": 36,
+          "sha": "e48fdc54ad0c1563ed571b4fcd6ac1eb7cd9c8b90bc49777fe68dce8e846a884"
+        }
+      }
+    },
+    "seeds.csv": {
+      "original": "d84185e036ed5d92a210d8eb548a938ba227296c3f969de8e6fa9773223c0681",
+      "parts": {
+        "force_seeds.csv": {
+          "rows": 108,
+          "sha": "75580d87f9e0301bade47b271181d83d95275b5895e23d098358a94c81142b54"
+        }
+      }
+    },
+    "tail.csv": {
+      "original": "41bc32204ff70467ccac136d89b41dcb298a7be942ec5e6b85249fe4fde4f0d8",
+      "parts": {
+        "force_tail.csv": {
+          "rows": 72,
+          "sha": "2b94c11244a4d35cf0d3185a3090c10513b084f47453ab61e897052d417cfd35"
+        }
+      }
+    },
+    "tests.csv": {
+      "original": "ad2781ea4cc6011e8127f8b2abcae591ca92a702ef0963e105a9c09e242ce59a",
+      "parts": {
+        "force_tests.csv": {
+          "rows": 224,
+          "sha": "70c92a4eadffab051327086bd20cef67ed1ab514bf344eb582ac682530941f6c"
+        }
+      }
+    }
+  },
+  "task": "effort_table"
+}
