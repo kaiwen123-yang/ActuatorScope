@@ -1,0 +1,50 @@
+{
+  "design": "AS-R36B",
+  "examples": [
+    {
+      "exits": 7,
+      "id": 0,
+      "measured": 27.023571741025627,
+      "passed": true,
+      "plan": 60,
+      "predicted": 26.997466102304156
+    },
+    {
+      "exits": 1,
+      "id": 1,
+      "measured": 22.173532512382714,
+      "passed": true,
+      "plan": 59,
+      "predicted": 22.156859644887312
+    },
+    {
+      "exits": 2,
+      "id": 2,
+      "measured": 45.29517015260326,
+      "passed": true,
+      "plan": 4,
+      "predicted": 45.284305924094
+    },
+    {
+      "exits": 1,
+      "id": 5,
+      "measured": 34.602170626723094,
+      "passed": true,
+      "plan": 23,
+      "predicted": 35.069413227194445
+    },
+    {
+      "exits": 1,
+      "id": 84,
+      "measured": 36.27017764938355,
+      "passed": false,
+      "plan": 47,
+      "predicted": 37.10100811082659
+    }
+  ],
+  "hardware": false,
+  "max_parameter_difference": 1.4439225196824501e-06,
+  "scope": "development_only",
+  "sealed": false,
+  "seed": 3601
+}
