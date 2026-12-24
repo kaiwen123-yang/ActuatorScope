@@ -1,0 +1,3 @@
+{
+  "information_bound":{"args":["opportunity37.py"],"cpu":2,"ram":3200,"after":["observe_queries"],"out":["information/support/check.json","information/support/availability.csv"]}
+}
