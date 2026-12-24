@@ -1,0 +1,24 @@
+{
+  "source": "f0d03e77a2576bd96c23c6424c11a50a2fcd0fe0b25fc84db24415eaf42da4ff",
+  "tables": {
+    "components.csv": {
+      "original": "c4e5d650aaee2209cfd46fd3b87a54481836adb343f6a0d5547833919d632603",
+      "parts": {
+        "split_components.csv": {
+          "rows": 180,
+          "sha": "ec8480ebc3e85b8e19f9fea8f2cab49655c5c478352f11ce64b363ae234f73ce"
+        }
+      }
+    },
+    "zero.csv": {
+      "original": "924122f12b89b04d9da6260e28e7d2dfc3da42d7c6bbc670f2dd27f42d113b01",
+      "parts": {
+        "split_zero.csv": {
+          "rows": 40,
+          "sha": "dc17461d93037011de9db70d69a7d3081de1b507501ba6321477521a19fd473c"
+        }
+      }
+    }
+  },
+  "task": "component_primary"
+}

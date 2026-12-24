@@ -1,0 +1,59 @@
+{
+  "source": "2cf413d5a9728e2d2d8cff3bbf63b87beec5832f4de7c8383789c517604a80c7",
+  "tables": {
+    "controllers.csv": {
+      "original": "3a31b55cad2e208d63a5fe602af7c9d157b233625320a03e791846eefbadad1c",
+      "parts": {
+        "primary_controllers.csv": {
+          "rows": 4800,
+          "sha": "d8e9cff8fea7e2789d95b5fac370f072dfb3bbf1e6db7e868705ebb823646b62"
+        }
+      }
+    },
+    "metrics.csv": {
+      "original": "21a4b5ae6689ed6497dce1a19227aa4df7388b961742d9f90e9349264fea47dc",
+      "parts": {
+        "primary_metrics.csv": {
+          "rows": 2830,
+          "sha": "ed4bcfe680594693720432529a87ffa7a004d714abbdc6604b27930873d9a719"
+        }
+      }
+    },
+    "overview.json": {
+      "original": "7c1bb3820aa22295c711cffb4c7328be0d388b6777980e6c5942cdcf10971a85",
+      "parts": {
+        "primary_overview.json": {
+          "sha": "7c1bb3820aa22295c711cffb4c7328be0d388b6777980e6c5942cdcf10971a85"
+        }
+      }
+    },
+    "paired.csv": {
+      "original": "14ab817208260f238866149a63db32009e59cb3621dcf57a8570aa7c13b9ec8a",
+      "parts": {
+        "primary_paired.csv": {
+          "rows": 108,
+          "sha": "96edbc0d057ffce7c941a6ba92fcaa1eb4aec2855b41cc1b6f9881d821ccf944"
+        }
+      }
+    },
+    "seeds.csv": {
+      "original": "883567febd187de5ee15513f137e55a05e46e0e8bcefbf482b728ed7a0918a0b",
+      "parts": {
+        "primary_seeds.csv": {
+          "rows": 6226,
+          "sha": "322da9ed0c32d03c44e5a3a6fb126d426b92f29743df3e0ea8eb744160505f54"
+        }
+      }
+    },
+    "tails.csv": {
+      "original": "013e821a44aadde03c6f035c3effd10e76b828510254c0b8bda232c6084e7fcf",
+      "parts": {
+        "primary_tails.csv": {
+          "rows": 570,
+          "sha": "4f91d125a1f3d68d484f6924c39567b372c588ed85a8dbe5491cfd9af2a36973"
+        }
+      }
+    }
+  },
+  "task": "table_primary"
+}

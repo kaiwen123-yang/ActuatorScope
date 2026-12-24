@@ -1,10 +1,10 @@
 # 在发指令以前，预报电机会怎样带动负载
 
-**AS-R37P1X · 2026-12-24 · D57 合成开发进行中。** [运行登记和结果](experiments/r37/README.md) · [B 机电学习](experiments/r37/learning.md) · [P1 时序](experiments/r37/cross.md) · [P2 闭环预报参照](experiments/r37/baselines.md)。预载位置与静置长度已独立控制。未见反馈律基准已实跑，新模型仍须单独计分。先查 python -B tools/r37/queue37.py status 和已有 tmux，不重复运行。实物与正式封存关闭。
-
-**AS-R37A0 · 2026-12-24 · 已恢复 D57 离线开发。** [R37 进度与六项任务](experiments/r37/README.md) · [联合协议](experiments/r37/protocol.md) · [交接](docs/17_并行执行提示词.md)。P1 预载与持续状态、P2 未见反馈律并行。实物和正式封存关闭。
+**AS-R37P2A · 2026-12-24 · D57 合成开发进行中。** 主干三种架构各三份已签收。port 的 P1 为 32/68，P2 为 26/40，相对同信息 GRU 分别为 2/17 和 1/8。重启后预载交互仍弱于零交互。已接续反馈监督、任意时刻机电更新和连续重规划。 [当期证据](experiments/r37/primary.md) · [六条研究任务](experiments/r37/README.md) · [协议](experiments/r37/protocol.md) · [接续](docs/17_并行执行提示词.md)。实物与正式封存关闭。
 
 ## R37 方法
+
+主干的局部交互优势尚不能解释控制优势。当前检验 [机电状态的更新时间](experiments/r37/query.md)、[反馈监督](experiments/r37/credit.md)、[更换后续反馈策略的实际代价](experiments/r37/suffix.md)。
 
 A 估计哪些未消除的机理分歧会在证据到达前改变控制。B 持续维护驱动和负载两侧、传动及摩擦记忆，用同一转移预报真实历史和未执行控制。C 在相同机理上比较控制作用，在不同机理间比较作用的变化，执行前将反馈控制器副本接入各自的预测。任务由给定指令推广到只给目标和控制律。旧风险排序和八案退回诊断。
 

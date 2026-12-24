@@ -9,7 +9,8 @@ from pathlib import Path
 from base37 import D,TOP,sha,get,write,SEEDS
 
 DEST=TOP/'experiments/r37'
-REPORTS=dict(primary='results/report_primary',main='results/report_full',
+REPORTS=dict(split='results/split_primary',breakdown='results/split_full',
+        primary='results/report_primary',main='results/report_full',
         pretransfer='results/transfer_legacy',transfer='results/transfer_all',
         preliminary='results/transfer_main',credit='results/credit',
         preloads='cross/table_full',cadence='cadence/report_full',

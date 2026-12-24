@@ -1,0 +1,30 @@
+{
+  "component_full": {
+    "after": [
+      "table_full"
+    ],
+    "args": [
+      "split37.py",
+      "full"
+    ],
+    "cpu": 1,
+    "out": [
+      "results/split_full/summary.json"
+    ],
+    "ram": 2200
+  },
+  "component_primary": {
+    "after": [
+      "table_primary"
+    ],
+    "args": [
+      "split37.py",
+      "primary"
+    ],
+    "cpu": 1,
+    "out": [
+      "results/split_primary/summary.json"
+    ],
+    "ram": 2200
+  }
+}
