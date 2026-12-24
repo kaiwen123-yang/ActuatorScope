@@ -1,0 +1,42 @@
+{
+  "source": "52a477ab64cfa2fa9df255475af07b6458586fb36ece0aee8072205b9f58f824",
+  "tables": {
+    "cases.csv": {
+      "original": "7e4c1d9ac8a0655d0f816d6df5499d229bf5bab8c5cc1d61231c13b1a8ae0ff5",
+      "parts": {
+        "mpc_cases.csv": {
+          "rows": 1290,
+          "sha": "0ebd9fb4f7210975e509b66259f63820cc81d14ee9d1dbc332325c1e61f0177f"
+        }
+      }
+    },
+    "contrasts.csv": {
+      "original": "27498ad5c72b29b4eed2e1823c1af59a74c60d714dc2c9914bc99ac54ba5acab",
+      "parts": {
+        "mpc_contrasts.csv": {
+          "rows": 1890,
+          "sha": "b4fae6de14e58c84c68791513ccb1c07df745aea376890e0961201c7a9e01323"
+        }
+      }
+    },
+    "control.csv": {
+      "original": "add65a0329b91ee2ff2e471a858e830dde7420de6e36e7fa227cdd38f54b52b8",
+      "parts": {
+        "mpc_control.csv": {
+          "rows": 86,
+          "sha": "a98a40ad669f4ff3609eec10e058b57de64ff1d6c68263565dae10242ad61dbb"
+        }
+      }
+    },
+    "control_seeds.csv": {
+      "original": "aa2a1dd08af74961c47fa5adc67f3b735f885d29d1164d46ffaf2752d9c8a2db",
+      "parts": {
+        "mpc_control_seeds.csv": {
+          "rows": 188,
+          "sha": "fede6eff662ad3d4acd36bbe8a63e14e149c270641964b7546726a55edf9fd80"
+        }
+      }
+    }
+  },
+  "task": "compare_control_full"
+}

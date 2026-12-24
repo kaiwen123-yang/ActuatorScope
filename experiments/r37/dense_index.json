@@ -1,0 +1,33 @@
+{
+  "source": "e20a4bce414dae9dfe3faec9bc4dfa36bf63a077e2fb4b87bc0983fc9ca224a6",
+  "tables": {
+    "interval.csv": {
+      "original": "8727379fda4fc063f0670933fcb4431eb0631828beb74a3d3fb02688cf9b08f9",
+      "parts": {
+        "dense_interval.csv": {
+          "rows": 80,
+          "sha": "5bc29f9f4e59b82944e5ec9b761f76056ae89f1a5516074be4ced3c7683f5e2a"
+        }
+      }
+    },
+    "interval_seeds.csv": {
+      "original": "a7f84e7bbe5c7d57c563419a1984e901d639b7052bb0afc08a48e47b87e03c01",
+      "parts": {
+        "dense_interval_seeds.csv": {
+          "rows": 200,
+          "sha": "0a53b07f875ef69f69ed3ad01e6f95457108a0f78614f38f545d0aad7ad11321"
+        }
+      }
+    },
+    "interval_tests.csv": {
+      "original": "83dd5747797d5111968f57228146e2b92ee60ead5831eb688bb4db1ba37fd0ea",
+      "parts": {
+        "dense_interval_tests.csv": {
+          "rows": 420,
+          "sha": "7078fa947b95ca703a1b017c29bc9342ca2755cae23acedc7a4ea90fdeb6109a"
+        }
+      }
+    }
+  },
+  "task": "dense_report_all"
+}
