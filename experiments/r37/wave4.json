@@ -1,0 +1,226 @@
+{
+  "anchor_0": {
+    "after": [
+      "closedtest"
+    ],
+    "args": [
+      "feedback37.py",
+      "anchor",
+      "0"
+    ],
+    "cpu": 1,
+    "gpu": 3000,
+    "out": [
+      "meta/locked_anchor_0.json"
+    ],
+    "ram": 3400
+  },
+  "closedtest": {
+    "after": [
+      "bank00",
+      "bank01"
+    ],
+    "args": [
+      "feedback37.py",
+      "test"
+    ],
+    "cpu": 1,
+    "gpu": 3600,
+    "out": [
+      "results/closed_test.json"
+    ],
+    "ram": 3000
+  },
+  "cloud_0": {
+    "after": [
+      "closedtest"
+    ],
+    "args": [
+      "feedback37.py",
+      "cloud",
+      "0"
+    ],
+    "cpu": 1,
+    "gpu": 3000,
+    "out": [
+      "meta/locked_cloud_0.json"
+    ],
+    "ram": 3400
+  },
+  "equal_5011": {
+    "after": [
+      "closedtest"
+    ],
+    "args": [
+      "feedback37.py",
+      "equal",
+      "5011"
+    ],
+    "cpu": 1,
+    "gpu": 3000,
+    "out": [
+      "meta/locked_equal_5011.json"
+    ],
+    "ram": 3400
+  },
+  "equal_5012": {
+    "after": [
+      "closedtest"
+    ],
+    "args": [
+      "feedback37.py",
+      "equal",
+      "5012"
+    ],
+    "cpu": 1,
+    "gpu": 3000,
+    "out": [
+      "meta/locked_equal_5012.json"
+    ],
+    "ram": 3400
+  },
+  "equal_5013": {
+    "after": [
+      "closedtest"
+    ],
+    "args": [
+      "feedback37.py",
+      "equal",
+      "5013"
+    ],
+    "cpu": 1,
+    "gpu": 3000,
+    "out": [
+      "meta/locked_equal_5013.json"
+    ],
+    "ram": 3400
+  },
+  "gru_5011": {
+    "after": [
+      "closedtest"
+    ],
+    "args": [
+      "feedback37.py",
+      "gru",
+      "5011"
+    ],
+    "cpu": 1,
+    "gpu": 3000,
+    "out": [
+      "meta/locked_gru_5011.json"
+    ],
+    "ram": 3400
+  },
+  "gru_5012": {
+    "after": [
+      "closedtest"
+    ],
+    "args": [
+      "feedback37.py",
+      "gru",
+      "5012"
+    ],
+    "cpu": 1,
+    "gpu": 3000,
+    "out": [
+      "meta/locked_gru_5012.json"
+    ],
+    "ram": 3400
+  },
+  "gru_5013": {
+    "after": [
+      "closedtest"
+    ],
+    "args": [
+      "feedback37.py",
+      "gru",
+      "5013"
+    ],
+    "cpu": 1,
+    "gpu": 3000,
+    "out": [
+      "meta/locked_gru_5013.json"
+    ],
+    "ram": 3400
+  },
+  "joint_5011": {
+    "after": [
+      "closedtest"
+    ],
+    "args": [
+      "feedback37.py",
+      "joint",
+      "5011"
+    ],
+    "cpu": 1,
+    "gpu": 3000,
+    "out": [
+      "meta/locked_joint_5011.json"
+    ],
+    "ram": 3400
+  },
+  "joint_5012": {
+    "after": [
+      "closedtest"
+    ],
+    "args": [
+      "feedback37.py",
+      "joint",
+      "5012"
+    ],
+    "cpu": 1,
+    "gpu": 3000,
+    "out": [
+      "meta/locked_joint_5012.json"
+    ],
+    "ram": 3400
+  },
+  "joint_5013": {
+    "after": [
+      "closedtest"
+    ],
+    "args": [
+      "feedback37.py",
+      "joint",
+      "5013"
+    ],
+    "cpu": 1,
+    "gpu": 3000,
+    "out": [
+      "meta/locked_joint_5013.json"
+    ],
+    "ram": 3400
+  },
+  "map_0": {
+    "after": [
+      "closedtest"
+    ],
+    "args": [
+      "feedback37.py",
+      "map",
+      "0"
+    ],
+    "cpu": 1,
+    "gpu": 3000,
+    "out": [
+      "meta/locked_map_0.json"
+    ],
+    "ram": 3400
+  },
+  "pooled_0": {
+    "after": [
+      "closedtest"
+    ],
+    "args": [
+      "feedback37.py",
+      "pooled",
+      "0"
+    ],
+    "cpu": 1,
+    "gpu": 3000,
+    "out": [
+      "meta/locked_pooled_0.json"
+    ],
+    "ram": 3400
+  }
+}

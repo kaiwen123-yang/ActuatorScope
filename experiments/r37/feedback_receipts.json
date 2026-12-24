@@ -1,0 +1,344 @@
+{
+  "laws": {
+    "causal": {
+      "anchor": 9.98377799987793e-07,
+      "cloud": 8.344650268554688e-07,
+      "equal": 9.5367431640625e-07,
+      "gru": 4.443526268005371e-05,
+      "joint": 1.0132789611816406e-06
+    },
+    "laws": 4,
+    "max_gap": 1.4901161193847656e-08,
+    "steps": 50,
+    "streams": 512
+  },
+  "locked": {
+    "anchor_0": {
+      "files": {
+        "challenge": "f5a4661bf9b9e427511589b341b791a714279354d21ff2604ca4bc9768a439d0",
+        "feedback": "a22895a84b3ac9769584f0c6635601fee3fc817c7d96f2edca9f6eea9b62e599",
+        "future": "6118cee69e4962739c4fcd8435c42e3bd2ec987d56eae2da7465da5259335c8d",
+        "heavy": "90760190fb1e327c851042c18f8ec4308f05ed53549392450a3c84e16f46af5c",
+        "id": "163422575216d2e51427424d065053d392cb97c4aa1d1f585dc9a9462919679c",
+        "idle": "a2c0734c787a9128b1a82c725558817ceeb8811a9664c28c0a8ede81b488e11f",
+        "long": "fae8578187eaf73f57b6e54b938dc816fab31ca617578cb8d2e659b4b721d443",
+        "matched": "f8dba479065d45ad800624778d6d0402fb0ae839004bede57e9ffc66bdac5b78",
+        "post": "5214a17eaf0260b97fc6182e9e48fbe4b62edff13573a93a2b03b927027bf99f",
+        "restart": "057fd26622087323780638bd00f727ecc7038b0bb442c48898af4ab80adcf9fc",
+        "truechange": "c14b89dc370858358a8530a0ad9a5f64f3d50bc6f0aa5acf2d78e439b1649beb"
+      },
+      "source": {
+        "tools/r37/bank37.py": "cdb89c1b66d5d60c2bed1cb01c4f55867afbc6196333cee5a237ad883b4262bd",
+        "tools/r37/feedback37.py": "673a608663382cd8f7e4d1529452c3896ce4f1ee5acc6234b57cced7a7b5c858",
+        "tools/r37/laws37.py": "c9c8ed3001301d9b96eb7cf03bfe09621f7dd89da9fc91ec611eec29c82cf895"
+      }
+    },
+    "cloud_0": {
+      "files": {
+        "challenge": "bebd88bc2734c6d83e098b20eebee11b77d6ead400c6a7531e62420c7d6800da",
+        "feedback": "29a7d8df9b81dd0aa40af92ad869e7a869254f7c3bd29918a86fac73aa46d08a",
+        "future": "c8162709339b12d18e6bc282ef2c094bd2c36a8640dff7db7fa3938abbb62fa8",
+        "heavy": "1d6b2e5c52f390662756c755ede011e140dedc78c52da69ba329fa062cb9ce79",
+        "id": "cad1c7e963895b3b419972e14eaac7ff9a4413a0012c2aade27068884ffe8c26",
+        "idle": "d69dd9c58da0e8b539eb5b2b21a0fede90768dc0c0fd06e5cca0424e73334767",
+        "long": "3bf77fdd6ab1a0f8e4cef469a1a2486e6c903ee12630c319bc5f205e31781eef",
+        "matched": "a2fa7b782b2872d14d70ac95952c87a89078bf1aafc6ba712e8bbf13e18168f0",
+        "post": "dd54a8374d6f1f7f77f0ea29918c20840df947e71346e93121154b9c07aadde2",
+        "restart": "fa0eebc85c90092c4bf20b9a5aecc954448d0fd82586c8cd8dc1f732712cf635",
+        "truechange": "561a67ca66e58395b3c3696da216a5fb6c0a513d6d11a13acec305f7b2dc2735"
+      },
+      "source": {
+        "tools/r37/bank37.py": "cdb89c1b66d5d60c2bed1cb01c4f55867afbc6196333cee5a237ad883b4262bd",
+        "tools/r37/feedback37.py": "673a608663382cd8f7e4d1529452c3896ce4f1ee5acc6234b57cced7a7b5c858",
+        "tools/r37/laws37.py": "c9c8ed3001301d9b96eb7cf03bfe09621f7dd89da9fc91ec611eec29c82cf895"
+      }
+    },
+    "equal_5011": {
+      "files": {
+        "challenge": "b8ff23d866a5d87c9a1be94606dd685b32272e6c1d15b44db4aaa9f58e2db4cf",
+        "feedback": "b625e3227eed50ebfa22d90c917576ee4244d8e6ebe3333dedb4e3e9dc0347e7",
+        "future": "c937e484be8c40f2b68652278cf41f826546b80bf7bc828855c0bdfe5711c370",
+        "heavy": "9aef5b69cf94dc9553b2fbe4130ddff77ad1fe5bb890d438b2435073b203a246",
+        "id": "f40b6514316dc158aeed96dc4428d0e827cf9ada11b5e5812c2d2a0c87dced65",
+        "idle": "b63f1a17d74f7755897e209d7e36b1c767e66a368d534b53e8366668a190fffa",
+        "long": "56ddb8e8b5f3befa0b4524966f642c795370e758161905c7acc425dfb46f0c3c",
+        "matched": "78cdcfcc83d2962e106a6baf6089f50258ae3eaf7d21fbab13338ab46380a503",
+        "post": "e1bfa9b566071a6fa789284a8260c4da2f3eda9ed244d60f8406b6774e188347",
+        "restart": "7811b38e76e31a35419a93e4a1c4b54196199ac8609a189a2425ef33ba66eebf",
+        "truechange": "f7089d79bcd53e0e917f3899a8a5cb089172532eb1f0540d54b632d5cfab1069"
+      },
+      "source": {
+        "tools/r37/bank37.py": "cdb89c1b66d5d60c2bed1cb01c4f55867afbc6196333cee5a237ad883b4262bd",
+        "tools/r37/feedback37.py": "673a608663382cd8f7e4d1529452c3896ce4f1ee5acc6234b57cced7a7b5c858",
+        "tools/r37/laws37.py": "c9c8ed3001301d9b96eb7cf03bfe09621f7dd89da9fc91ec611eec29c82cf895",
+        "weights": "659d760fabea8115a6519031928c05ced4669f1f949c9db19a17baf08dce2ebb"
+      }
+    },
+    "equal_5012": {
+      "files": {
+        "challenge": "804fa4b0c800efe2978531bd11561ce256c837c2fa9d8790c7f94b33e7c97795",
+        "feedback": "8b30d1cd78329caa51380532656bd9dfbe6314fd77cf478936696ad5e70bb5e2",
+        "future": "480ef7e063082fca121d1369999b0cdfc024f1d13a49aa3166f3e3db097d7f68",
+        "heavy": "1f7bf2a58e1c40eb216b02d06a31022896480338fbb139139c25f9a8ea703a0e",
+        "id": "099ef82b8f576c305dc291c1cac8a24232ff86370af751c5a59f73fe6e0ca8c3",
+        "idle": "a42e1c26e6abb72fab9ab48ff1c25e10761e32169bc954590337d0554fa8e6be",
+        "long": "88b42a028f3ecf49ecac59cb42153f6ecf2ee885c26f003d0d7ecb0a5ca4cd41",
+        "matched": "9a7bfee1bf548eca978a635154938f5f75a8805b172286a0a88f122363eb9514",
+        "post": "0d8dda82eb912c130f5632182ceada8f5642bf1ff08f9d9f553f55beae3c5dd4",
+        "restart": "ffecb0df7392ddb1d6fdb4f5f5cfff721ee5e891647c9ae4ef2b7d542f6236e3",
+        "truechange": "13c7d63df414c9fe61cbea8510cc38a8fa2c0d495f9eaebcdae6e5379c3d40f4"
+      },
+      "source": {
+        "tools/r37/bank37.py": "cdb89c1b66d5d60c2bed1cb01c4f55867afbc6196333cee5a237ad883b4262bd",
+        "tools/r37/feedback37.py": "673a608663382cd8f7e4d1529452c3896ce4f1ee5acc6234b57cced7a7b5c858",
+        "tools/r37/laws37.py": "c9c8ed3001301d9b96eb7cf03bfe09621f7dd89da9fc91ec611eec29c82cf895",
+        "weights": "918974c36fc70f5be7cacab266ac0d1ab7bc350359b1f8c9545eff7266858a95"
+      }
+    },
+    "equal_5013": {
+      "files": {
+        "challenge": "2006a50c35129d6ca053c2befbf7fb54becb258395b6023d20b418f37ef372fd",
+        "feedback": "c6c19ae6cf162a8ad684037b0cc2e0d931399901986cb6213447f9469d8cd5c6",
+        "future": "743256b7a600c8098ff4dc7f786776135dc67920faf74e5c0b5a67e5f564fa7f",
+        "heavy": "a513a1c136fb78b3ac50b614c2e462f22d9e1788a3b9cad27a873d6e1de770f2",
+        "id": "6000a44043070bedafcf9897721f7fed77cc67aa5f78d4b7cdb8345740a923b0",
+        "idle": "7ff19502dca343de67fa32223ea1487edbc4ef6152c081c8e76e4452ccc3a5ef",
+        "long": "3950189d6a9c0c236d4546a52b7fe1f14df963af7279a889c1c06f5c7795ecc4",
+        "matched": "43e83e96fbb6a6a4b0197f5ff2808dc7dca8a75adcbc30495702e55022fa99dc",
+        "post": "64bcdd4345ba4bdc4d16b4f0db7a4ced4ffdcf7cab86a3d596179827c9e28ced",
+        "restart": "da58a0268e44f3ba1ed3a98de6e7244b0aae93aab412f6a112b15c66abc53ac9",
+        "truechange": "34857b0ac12867e195cef6bd5449e8f0792076799d891b11201b2e011fbe4d18"
+      },
+      "source": {
+        "tools/r37/bank37.py": "cdb89c1b66d5d60c2bed1cb01c4f55867afbc6196333cee5a237ad883b4262bd",
+        "tools/r37/feedback37.py": "673a608663382cd8f7e4d1529452c3896ce4f1ee5acc6234b57cced7a7b5c858",
+        "tools/r37/laws37.py": "c9c8ed3001301d9b96eb7cf03bfe09621f7dd89da9fc91ec611eec29c82cf895",
+        "weights": "fd14dc1a25fe63478144c731019ae971c7f825266344998d878a8471e9ce7fd2"
+      }
+    },
+    "gru_5011": {
+      "files": {
+        "challenge": "daaa4b5bd09643bf8d58c2f8d61412877ae3b62ab6e40c817034654310aadea8",
+        "feedback": "f8ffa88a3a3c9fda410604c831711ab1e15d2792e662e25e830969649d720344",
+        "future": "6ee0d4e78016f4662a2de11ce3fb191508c6aa44b39eab034d99fd468a405698",
+        "heavy": "36d26141cdaf61707eb8cf3edcce934965ec67be62efdf1f027795f478798e9c",
+        "id": "5266b951e561dcbda406d310256117ad9e7cd5a7c8078734b2f869fd884ee457",
+        "idle": "926fb034b070db0ca23399a979e0bfa0c2108f6c82a8d8fd959c89135aea4dcb",
+        "long": "5d086b290b91d772de86ab2e8dcf910c79aada2803d2d59ef0b7e5914153ebfd",
+        "matched": "87151d1e8f8c9bf93b588b1bce17c1fbdd3afc7ed49411809879a9da828e6f78",
+        "post": "e1e10e63202b6f1194e1e5fa17f8f6ada093b916f4e7f7e3662967769abb89d1",
+        "restart": "ac7909887dd5b9ad855a15a6716c45904f61366f26c35ec5973c08704af47948",
+        "truechange": "012701b9237bf92cc9718e173b38f522b5cc48c05ed5339d28c98001bb7d84ed"
+      },
+      "source": {
+        "tools/r37/bank37.py": "cdb89c1b66d5d60c2bed1cb01c4f55867afbc6196333cee5a237ad883b4262bd",
+        "tools/r37/feedback37.py": "673a608663382cd8f7e4d1529452c3896ce4f1ee5acc6234b57cced7a7b5c858",
+        "tools/r37/laws37.py": "c9c8ed3001301d9b96eb7cf03bfe09621f7dd89da9fc91ec611eec29c82cf895",
+        "weights": "5ce423ed5a149671f3dd40c9c9752bf862d4e8565965c94aeace339c9ebf8572"
+      }
+    },
+    "gru_5012": {
+      "files": {
+        "challenge": "9ad5c1288bd733ae2cafa82c512aa8b9383056806ad1bbbedf4a558eb2c1d941",
+        "feedback": "6500d6db8337d2b2b0ba28166b2f6daf48466495ceb16d935b7c6ff92cb67d6e",
+        "future": "6e7b771e30cb39714b242d50a0fb20403abeac8a9bcc4e9f82d623219d3cb08e",
+        "heavy": "c45730f00a7c573d4e98be7467654d458efda8064f95f5fdfea20338bd8b057b",
+        "id": "47f4f5731d3a8611060b2c0a30f26dc3dda099f86150e9eb82fb6d4973d4f614",
+        "idle": "56735dab8986bfe022732d8a42728c00c025c1bfe5d288fc558b0aec10df0154",
+        "long": "fc5cef2eb00958e7b0d6da94e9c6eda9b366d11bc9bd1944029e7f3adef1b983",
+        "matched": "520ef13b1eb53b586ac53eab675af482ac66b7cc0dac667b4dbbcb5d83397edb",
+        "post": "d32d35fcfdfe309e751ad2f3381c092e77d815624cab2edd22d616312d0b4ccc",
+        "restart": "7288f926b848f14c511cfc6083a348d54c6a1a1e42284b20ca4e5c6d0cec413e",
+        "truechange": "a61f091cd1b97b371f8ff0d37a2a60f69536734de8025a0d288754eb43dac1da"
+      },
+      "source": {
+        "tools/r37/bank37.py": "cdb89c1b66d5d60c2bed1cb01c4f55867afbc6196333cee5a237ad883b4262bd",
+        "tools/r37/feedback37.py": "673a608663382cd8f7e4d1529452c3896ce4f1ee5acc6234b57cced7a7b5c858",
+        "tools/r37/laws37.py": "c9c8ed3001301d9b96eb7cf03bfe09621f7dd89da9fc91ec611eec29c82cf895",
+        "weights": "960a2922426e0109bb21b341e284577bfd87d4edf976f1e2fbda401a25c1e126"
+      }
+    },
+    "gru_5013": {
+      "files": {
+        "challenge": "e54e4628f09239ab0ff1f9128148fbd1280afa41bf653441ac4e6eb27a88cb99",
+        "feedback": "4c525602fe2eafad0ee8f50dcb133fe732abf27a90a31697853f4cbcbceb2782",
+        "future": "10ae576a0239322496155ef79fc5f3ef0d6967d3b599b34b30ab8af963264147",
+        "heavy": "a0abb8fd38037f0125178d56d90a2615c6ed2e4ac4b51ee7909ce9a19b5b4d56",
+        "id": "baf803ed1130f40a5448f340e2aaaa742a6cfdadc6f4e77b28569e68151aedd2",
+        "idle": "09dd9bfc2ab3036c2298ef5b19a13f29d5a02520646f50fd31070d8b5fc10bb2",
+        "long": "18b421984787a068ac3dc3892f4701d952a5157eee0fc3d1731ad70338da08d5",
+        "matched": "4f3b0046bf270bce5bcef1161b663e441de226a247306a3abddd6db76625d4eb",
+        "post": "368aeaae704f1647f89b05712162992d04c3d2b6998521482764e51f28df19dd",
+        "restart": "0542782a4d4d36fafe3bf7263199485d1ec31b7201b84b7beae80de3cb9bf31f",
+        "truechange": "75252820c5e14d8a72ac6af9ad3d8ab1190fc9822cc7af8741b65385447928e8"
+      },
+      "source": {
+        "tools/r37/bank37.py": "cdb89c1b66d5d60c2bed1cb01c4f55867afbc6196333cee5a237ad883b4262bd",
+        "tools/r37/feedback37.py": "673a608663382cd8f7e4d1529452c3896ce4f1ee5acc6234b57cced7a7b5c858",
+        "tools/r37/laws37.py": "c9c8ed3001301d9b96eb7cf03bfe09621f7dd89da9fc91ec611eec29c82cf895",
+        "weights": "bed8b8f24f6bf68088aa711257d0831861826bcd66d0e7d459d800fcf254d3ca"
+      }
+    },
+    "joint_5011": {
+      "files": {
+        "challenge": "a5bbf9149f291fd3d8b3032864995ee49ce929fe85c8a229901bdd4953dfb18d",
+        "feedback": "411b5b037dc0ac9431193f5b1276bb0c521daeff649ad3ab3c4fefc27c0a211e",
+        "future": "69c5abb4aafe4034962eba0a33f335ece98071f959a83b66d339f779b5a6cbad",
+        "heavy": "f761fb34c29143277b0b9927990bc44ffbfd6062014b39fb2c7581299cd24d8c",
+        "id": "99a582e9d993a3db739fe22e9de2ab294a229191afe94bb202d6d1e5925396be",
+        "idle": "c8ab837c7d63672aff908aa0b99d1b7000592d3e69cfce71b8c5fad6afd19bf5",
+        "long": "3e662d92add01a0822ad5abc3222e3ceba96900ba0a1c669e23c6dc88f95a44e",
+        "matched": "d96f0de5f5d1b071c3fe545c587fd2fc64c1f4fbe333e76ea1f0230bfbf9382e",
+        "post": "95bdcb088e998ee63b21dac51c7e455ee0bbf8ac21a508f23299576fadb9b828",
+        "restart": "d7ee416b8253b84c5a90ad5a1890032959cb543bb0a3ca3f3ccbb3009fbd01b4",
+        "truechange": "7b353480db06e83471246f3a35c2553d45f80ea0656c3253cc9d2ca7801973db"
+      },
+      "source": {
+        "tools/r37/bank37.py": "cdb89c1b66d5d60c2bed1cb01c4f55867afbc6196333cee5a237ad883b4262bd",
+        "tools/r37/feedback37.py": "673a608663382cd8f7e4d1529452c3896ce4f1ee5acc6234b57cced7a7b5c858",
+        "tools/r37/laws37.py": "c9c8ed3001301d9b96eb7cf03bfe09621f7dd89da9fc91ec611eec29c82cf895",
+        "weights": "34ae7026e7d459807a15f6ed720b5645dc022592e327f52eabfdb099d10c5e23"
+      }
+    },
+    "joint_5012": {
+      "files": {
+        "challenge": "5a277033223d91d60a770b02a03de4efad7a91407eb3feb5b6575632347377d4",
+        "feedback": "3dd624112a9971a9803ed71540c9e5242cab04a839885377d89084427ea56dc0",
+        "future": "f0a8039a3190aa7a08f2f0f759422ac238b899875990443987df1088d55c8b96",
+        "heavy": "fef249731da0a69d6fcb6fae8280b11abf26bc3e34355bf57ebee5b5b6d99585",
+        "id": "75290f90577975bbc651210e0b1d4f6fba1740a7ec6c7104d11c26843cf5918b",
+        "idle": "9e4c0553c63e8bcdc406c993c2bf50ab04add963ff4cededa251697181d95fe9",
+        "long": "bca2167ecec88bbd34fa321415c087e592bf4e37a8f07161e20a59062d5d05c4",
+        "matched": "0dbd40c9e7de03cbeffe6bacbdd51ea2c3807a477318e772a326e3d1fac757bd",
+        "post": "d87c0426e2ee2aa48c8c74d4e8e839de273add71924a63e4fda2111e893b3186",
+        "restart": "f313b18b82df070c4a06d7f91f6e483fb9bd5c5ee1d6d204583960bfe52d53af",
+        "truechange": "4de10daa465e15e5c95bff1fc48f576301eb05da727f5c1a561679660510553f"
+      },
+      "source": {
+        "tools/r37/bank37.py": "cdb89c1b66d5d60c2bed1cb01c4f55867afbc6196333cee5a237ad883b4262bd",
+        "tools/r37/feedback37.py": "673a608663382cd8f7e4d1529452c3896ce4f1ee5acc6234b57cced7a7b5c858",
+        "tools/r37/laws37.py": "c9c8ed3001301d9b96eb7cf03bfe09621f7dd89da9fc91ec611eec29c82cf895",
+        "weights": "b0bf7bf0fe379d45fa63b5080489b85bd32f88d8cd4d03e5f95c0adc73d9240c"
+      }
+    },
+    "joint_5013": {
+      "files": {
+        "challenge": "39a2cda177db2a5766ed59c95529553ae17b93bce5f84a97412830a70461f67e",
+        "feedback": "0e4c54976cf6add756b328e95a5578160c57afb31704e37d7fd91e1dde9bbfb8",
+        "future": "b9078eb0f59c4a4e88f670a23bd49730e53bbf377d7f2f28cf49799ecdb89f52",
+        "heavy": "7daf354c54e965d65b4e57b07917fab1f0c16a8851a045e1075cad538e7e30f7",
+        "id": "f27ccf081521aa4e991e92b67b2fd09c1e559ed20de788759c007b54e62c2542",
+        "idle": "949603850c284862ae8d4f4adb677233fd4ec9a5fbca7416156fd7c14eb6213e",
+        "long": "7c303112e7a59655fc5421b0f4ffd0c6057ada1f3d9a5a3afdbe522c34a49146",
+        "matched": "41eb0108f3e1921035cc0e1f112fbe27c9a56692b973fbd7d77b9bba11e57d79",
+        "post": "56eca9dc29e8c813bd0c25cb7af21cd338160b9ea0aae33c1a66ab07fabd64f9",
+        "restart": "006b268b35586ee33b14639467bb25871f5f69211a9023605b89b7098fb9b9fc",
+        "truechange": "ef11a8dd74204aee720e2a0662325e60a6add0e4412c3e25c1957361a8c27617"
+      },
+      "source": {
+        "tools/r37/bank37.py": "cdb89c1b66d5d60c2bed1cb01c4f55867afbc6196333cee5a237ad883b4262bd",
+        "tools/r37/feedback37.py": "673a608663382cd8f7e4d1529452c3896ce4f1ee5acc6234b57cced7a7b5c858",
+        "tools/r37/laws37.py": "c9c8ed3001301d9b96eb7cf03bfe09621f7dd89da9fc91ec611eec29c82cf895",
+        "weights": "c462ac25b1855d50ae00cd205d4081273430ad2998b5c51d6a42857dd0208180"
+      }
+    },
+    "map_0": {
+      "files": {
+        "challenge": "83dadc8c96d1d0b71176198c85292b0629665cdd84318698490f9ff624d1fc5f",
+        "feedback": "169a9b54a03655fb55bc8e206c27b372a0b0ddb0dd43af2171acc2d94cc2a679",
+        "future": "a8b185c9b52c53e29b5eba5b26f89309adc69a7dca01e8462632e6e75f4fcb0d",
+        "heavy": "cd1bf902d7d698554829fb8593d8218353692e7bf7c77469b691d8fdc8a7c308",
+        "id": "db5dab41db0777cf652dc6590ebda9c5aede7766e92880437e1f9a4506cee0d5",
+        "idle": "a1a54bf68f5ca9974eb609a9be64132d3cfa97e082865e56cb6241bf046ccbda",
+        "long": "0ae020e4df1840f11c871763c4dfd1406f2ec95075c1c62bfd183969218e70d9",
+        "matched": "259af29d54f71b230b7d736fff125a2717237347c3655467aeabad321730144f",
+        "post": "62f8762ebd55f238fd33d29f46463712ca185aa659b39da9809b05cee17e2174",
+        "restart": "53115d8cf86ec93bf5ac12574279846bbda7e512c542fd0f3d6751d59b156f69",
+        "truechange": "d5e0ff5824a58ab4f55c0b035d686bd3287547d9ea9170cf593c31d204b92dfd"
+      },
+      "source": {
+        "tools/r37/bank37.py": "cdb89c1b66d5d60c2bed1cb01c4f55867afbc6196333cee5a237ad883b4262bd",
+        "tools/r37/feedback37.py": "673a608663382cd8f7e4d1529452c3896ce4f1ee5acc6234b57cced7a7b5c858",
+        "tools/r37/laws37.py": "c9c8ed3001301d9b96eb7cf03bfe09621f7dd89da9fc91ec611eec29c82cf895"
+      }
+    },
+    "pooled_0": {
+      "files": {
+        "challenge": "62a33b0a6ed018373baefd5f43f9e9bec14b6b9c726c324a5854e279af03b362",
+        "feedback": "e9a3f734dc2716e4d229895707bd5df30bb05f9340e89c263f7dac41b6ef8eb2",
+        "future": "a9429d1a7ac84b8600d0ea1f2f214bf6905e14aeb7fdce28f49ec6408b5ba217",
+        "heavy": "1d6b2e5c52f390662756c755ede011e140dedc78c52da69ba329fa062cb9ce79",
+        "id": "cad1c7e963895b3b419972e14eaac7ff9a4413a0012c2aade27068884ffe8c26",
+        "idle": "d69dd9c58da0e8b539eb5b2b21a0fede90768dc0c0fd06e5cca0424e73334767",
+        "long": "3bf77fdd6ab1a0f8e4cef469a1a2486e6c903ee12630c319bc5f205e31781eef",
+        "matched": "a2fa7b782b2872d14d70ac95952c87a89078bf1aafc6ba712e8bbf13e18168f0",
+        "post": "dd54a8374d6f1f7f77f0ea29918c20840df947e71346e93121154b9c07aadde2",
+        "restart": "7a3295ccdf230b83b538ca38fce93acdfd27a73a3ac01de74d7e2721fbaece17",
+        "truechange": "561a67ca66e58395b3c3696da216a5fb6c0a513d6d11a13acec305f7b2dc2735"
+      },
+      "source": {
+        "tools/r37/bank37.py": "cdb89c1b66d5d60c2bed1cb01c4f55867afbc6196333cee5a237ad883b4262bd",
+        "tools/r37/feedback37.py": "673a608663382cd8f7e4d1529452c3896ce4f1ee5acc6234b57cced7a7b5c858",
+        "tools/r37/laws37.py": "c9c8ed3001301d9b96eb7cf03bfe09621f7dd89da9fc91ec611eec29c82cf895"
+      }
+    }
+  },
+  "objects": {
+    "challenge": {
+      "first_command_max_rad": 4.00347625190145e-09,
+      "n": 1024,
+      "sha": "440ba93c35045746fb131980530bbf138dbb67e558027f09b783b832aba53a13",
+      "step_halving_max": [
+        0.0005585053606381798,
+        0.00029991407861459235,
+        0.014037927373951632,
+        0.011168425415888597,
+        0.00022145752711874578,
+        0.01183945760638156,
+        0.017025982595973987
+      ]
+    },
+    "feedback": {
+      "first_command_max_rad": 3.9717524616400546e-09,
+      "n": 1024,
+      "sha": "9ab1eace28d0b00953ac06079df3901f48de0bea8eef6bd9982a9fac5c5ad18a",
+      "step_halving_max": [
+        0.00033684854563490645,
+        9.969908504161608e-05,
+        0.006312863512758116,
+        0.0028929358768041147,
+        0.00030795758156802527,
+        0.0022887042260022854,
+        0.004568813702468172
+      ]
+    },
+    "future": {
+      "first_command_max_rad": 4.008615196726684e-09,
+      "n": 1024,
+      "sha": "cefe7cddbb4bc34101f1c379e67d5164d2f7320ed45506144c1751116807c057",
+      "step_halving_max": [
+        0.0005585053606381798,
+        0.0004085273477626994,
+        0.03257679392821571,
+        0.0110634844385086,
+        0.00017859695887100825,
+        0.013434870671330847,
+        0.014606094987390378
+      ]
+    },
+    "restart": {
+      "first_command_max_rad": 4.012454375701413e-09,
+      "n": 1024,
+      "sha": "389b4e2873ee10ae3165a8190fca6ab7884af4fe7122d79ee5ec3b6aafa36927",
+      "step_halving_max": [
+        0.00045378560551852937,
+        0.00022195748750894473,
+        0.015687557500680904,
+        0.007456084065307442,
+        0.00015820188366030136,
+        0.013096548152455926,
+        0.007456084065307442
+      ]
+    }
+  }
+}

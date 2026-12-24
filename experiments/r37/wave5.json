@@ -1,0 +1,110 @@
+{
+  "object_challenge": {
+    "after": [
+      "anchor_0",
+      "closedtest",
+      "cloud_0",
+      "equal_5011",
+      "equal_5012",
+      "equal_5013",
+      "gru_5011",
+      "gru_5012",
+      "gru_5013",
+      "joint_5011",
+      "joint_5012",
+      "joint_5013",
+      "map_0",
+      "pooled_0"
+    ],
+    "args": [
+      "object37.py",
+      "challenge"
+    ],
+    "cpu": 4,
+    "out": [
+      "p2/challenge.json"
+    ],
+    "ram": 2100
+  },
+  "object_feedback": {
+    "after": [
+      "anchor_0",
+      "closedtest",
+      "cloud_0",
+      "equal_5011",
+      "equal_5012",
+      "equal_5013",
+      "gru_5011",
+      "gru_5012",
+      "gru_5013",
+      "joint_5011",
+      "joint_5012",
+      "joint_5013",
+      "map_0",
+      "pooled_0"
+    ],
+    "args": [
+      "object37.py",
+      "feedback"
+    ],
+    "cpu": 4,
+    "out": [
+      "p2/feedback.json"
+    ],
+    "ram": 2100
+  },
+  "object_future": {
+    "after": [
+      "anchor_0",
+      "closedtest",
+      "cloud_0",
+      "equal_5011",
+      "equal_5012",
+      "equal_5013",
+      "gru_5011",
+      "gru_5012",
+      "gru_5013",
+      "joint_5011",
+      "joint_5012",
+      "joint_5013",
+      "map_0",
+      "pooled_0"
+    ],
+    "args": [
+      "object37.py",
+      "future"
+    ],
+    "cpu": 4,
+    "out": [
+      "p2/future.json"
+    ],
+    "ram": 2100
+  },
+  "object_restart": {
+    "after": [
+      "anchor_0",
+      "closedtest",
+      "cloud_0",
+      "equal_5011",
+      "equal_5012",
+      "equal_5013",
+      "gru_5011",
+      "gru_5012",
+      "gru_5013",
+      "joint_5011",
+      "joint_5012",
+      "joint_5013",
+      "map_0",
+      "pooled_0"
+    ],
+    "args": [
+      "object37.py",
+      "restart"
+    ],
+    "cpu": 4,
+    "out": [
+      "p2/restart.json"
+    ],
+    "ram": 2100
+  }
+}
