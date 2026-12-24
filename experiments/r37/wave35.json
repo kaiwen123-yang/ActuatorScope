@@ -1,0 +1,588 @@
+{
+  "cad_0_0_pooled": {
+    "after": [
+      "probe_time_idle_load"
+    ],
+    "args": [
+      "cadence_eval37.py",
+      "pooled",
+      "idle_load"
+    ],
+    "cpu": 1,
+    "gpu": 4900,
+    "out": [
+      "cadence/values/pooled_idle_load.json"
+    ],
+    "ram": 4800
+  },
+  "cad_0_1_joint": {
+    "after": [
+      "probe_time_idle_load"
+    ],
+    "args": [
+      "cadence_eval37.py",
+      "joint",
+      "idle_load"
+    ],
+    "cpu": 1,
+    "gpu": 4900,
+    "out": [
+      "cadence/values/joint_idle_load.json"
+    ],
+    "ram": 4800
+  },
+  "cad_0_2_equal": {
+    "after": [
+      "probe_time_idle_load"
+    ],
+    "args": [
+      "cadence_eval37.py",
+      "equal",
+      "idle_load"
+    ],
+    "cpu": 1,
+    "gpu": 4900,
+    "out": [
+      "cadence/values/equal_idle_load.json"
+    ],
+    "ram": 4800
+  },
+  "cad_0_3_gru": {
+    "after": [
+      "probe_time_idle_load"
+    ],
+    "args": [
+      "cadence_eval37.py",
+      "gru",
+      "idle_load"
+    ],
+    "cpu": 1,
+    "gpu": 4900,
+    "out": [
+      "cadence/values/gru_idle_load.json"
+    ],
+    "ram": 4800
+  },
+  "cad_0_4_port": {
+    "after": [
+      "probe_time_idle_load",
+      "predict_port_6101",
+      "predict_port_6102",
+      "predict_port_6103"
+    ],
+    "args": [
+      "cadence_eval37.py",
+      "port",
+      "idle_load"
+    ],
+    "cpu": 1,
+    "gpu": 4900,
+    "out": [
+      "cadence/values/port_idle_load.json"
+    ],
+    "ram": 4800
+  },
+  "cad_0_5_gru37": {
+    "after": [
+      "probe_time_idle_load",
+      "predict_gru37_6101",
+      "predict_gru37_6102",
+      "predict_gru37_6103"
+    ],
+    "args": [
+      "cadence_eval37.py",
+      "gru37",
+      "idle_load"
+    ],
+    "cpu": 1,
+    "gpu": 4900,
+    "out": [
+      "cadence/values/gru37_idle_load.json"
+    ],
+    "ram": 4800
+  },
+  "cad_1_0_pooled": {
+    "after": [
+      "probe_time_dry"
+    ],
+    "args": [
+      "cadence_eval37.py",
+      "pooled",
+      "dry"
+    ],
+    "cpu": 1,
+    "gpu": 4900,
+    "out": [
+      "cadence/values/pooled_dry.json"
+    ],
+    "ram": 4800
+  },
+  "cad_1_1_joint": {
+    "after": [
+      "probe_time_dry"
+    ],
+    "args": [
+      "cadence_eval37.py",
+      "joint",
+      "dry"
+    ],
+    "cpu": 1,
+    "gpu": 4900,
+    "out": [
+      "cadence/values/joint_dry.json"
+    ],
+    "ram": 4800
+  },
+  "cad_1_2_equal": {
+    "after": [
+      "probe_time_dry"
+    ],
+    "args": [
+      "cadence_eval37.py",
+      "equal",
+      "dry"
+    ],
+    "cpu": 1,
+    "gpu": 4900,
+    "out": [
+      "cadence/values/equal_dry.json"
+    ],
+    "ram": 4800
+  },
+  "cad_1_3_gru": {
+    "after": [
+      "probe_time_dry"
+    ],
+    "args": [
+      "cadence_eval37.py",
+      "gru",
+      "dry"
+    ],
+    "cpu": 1,
+    "gpu": 4900,
+    "out": [
+      "cadence/values/gru_dry.json"
+    ],
+    "ram": 4800
+  },
+  "cad_1_4_port": {
+    "after": [
+      "probe_time_dry",
+      "predict_port_6101",
+      "predict_port_6102",
+      "predict_port_6103"
+    ],
+    "args": [
+      "cadence_eval37.py",
+      "port",
+      "dry"
+    ],
+    "cpu": 1,
+    "gpu": 4900,
+    "out": [
+      "cadence/values/port_dry.json"
+    ],
+    "ram": 4800
+  },
+  "cad_1_5_gru37": {
+    "after": [
+      "probe_time_dry",
+      "predict_gru37_6101",
+      "predict_gru37_6102",
+      "predict_gru37_6103"
+    ],
+    "args": [
+      "cadence_eval37.py",
+      "gru37",
+      "dry"
+    ],
+    "cpu": 1,
+    "gpu": 4900,
+    "out": [
+      "cadence/values/gru37_dry.json"
+    ],
+    "ram": 4800
+  },
+  "cad_2_0_pooled": {
+    "after": [
+      "probe_time_gear"
+    ],
+    "args": [
+      "cadence_eval37.py",
+      "pooled",
+      "gear"
+    ],
+    "cpu": 1,
+    "gpu": 4900,
+    "out": [
+      "cadence/values/pooled_gear.json"
+    ],
+    "ram": 4800
+  },
+  "cad_2_1_joint": {
+    "after": [
+      "probe_time_gear"
+    ],
+    "args": [
+      "cadence_eval37.py",
+      "joint",
+      "gear"
+    ],
+    "cpu": 1,
+    "gpu": 4900,
+    "out": [
+      "cadence/values/joint_gear.json"
+    ],
+    "ram": 4800
+  },
+  "cad_2_2_equal": {
+    "after": [
+      "probe_time_gear"
+    ],
+    "args": [
+      "cadence_eval37.py",
+      "equal",
+      "gear"
+    ],
+    "cpu": 1,
+    "gpu": 4900,
+    "out": [
+      "cadence/values/equal_gear.json"
+    ],
+    "ram": 4800
+  },
+  "cad_2_3_gru": {
+    "after": [
+      "probe_time_gear"
+    ],
+    "args": [
+      "cadence_eval37.py",
+      "gru",
+      "gear"
+    ],
+    "cpu": 1,
+    "gpu": 4900,
+    "out": [
+      "cadence/values/gru_gear.json"
+    ],
+    "ram": 4800
+  },
+  "cad_2_4_port": {
+    "after": [
+      "probe_time_gear",
+      "predict_port_6101",
+      "predict_port_6102",
+      "predict_port_6103"
+    ],
+    "args": [
+      "cadence_eval37.py",
+      "port",
+      "gear"
+    ],
+    "cpu": 1,
+    "gpu": 4900,
+    "out": [
+      "cadence/values/port_gear.json"
+    ],
+    "ram": 4800
+  },
+  "cad_2_5_gru37": {
+    "after": [
+      "probe_time_gear",
+      "predict_gru37_6101",
+      "predict_gru37_6102",
+      "predict_gru37_6103"
+    ],
+    "args": [
+      "cadence_eval37.py",
+      "gru37",
+      "gear"
+    ],
+    "cpu": 1,
+    "gpu": 4900,
+    "out": [
+      "cadence/values/gru37_gear.json"
+    ],
+    "ram": 4800
+  },
+  "cad_3_0_pooled": {
+    "after": [
+      "probe_time_idle_mix"
+    ],
+    "args": [
+      "cadence_eval37.py",
+      "pooled",
+      "idle_mix"
+    ],
+    "cpu": 1,
+    "gpu": 4900,
+    "out": [
+      "cadence/values/pooled_idle_mix.json"
+    ],
+    "ram": 4800
+  },
+  "cad_3_1_joint": {
+    "after": [
+      "probe_time_idle_mix"
+    ],
+    "args": [
+      "cadence_eval37.py",
+      "joint",
+      "idle_mix"
+    ],
+    "cpu": 1,
+    "gpu": 4900,
+    "out": [
+      "cadence/values/joint_idle_mix.json"
+    ],
+    "ram": 4800
+  },
+  "cad_3_2_equal": {
+    "after": [
+      "probe_time_idle_mix"
+    ],
+    "args": [
+      "cadence_eval37.py",
+      "equal",
+      "idle_mix"
+    ],
+    "cpu": 1,
+    "gpu": 4900,
+    "out": [
+      "cadence/values/equal_idle_mix.json"
+    ],
+    "ram": 4800
+  },
+  "cad_3_3_gru": {
+    "after": [
+      "probe_time_idle_mix"
+    ],
+    "args": [
+      "cadence_eval37.py",
+      "gru",
+      "idle_mix"
+    ],
+    "cpu": 1,
+    "gpu": 4900,
+    "out": [
+      "cadence/values/gru_idle_mix.json"
+    ],
+    "ram": 4800
+  },
+  "cad_3_4_port": {
+    "after": [
+      "probe_time_idle_mix",
+      "predict_port_6101",
+      "predict_port_6102",
+      "predict_port_6103"
+    ],
+    "args": [
+      "cadence_eval37.py",
+      "port",
+      "idle_mix"
+    ],
+    "cpu": 1,
+    "gpu": 4900,
+    "out": [
+      "cadence/values/port_idle_mix.json"
+    ],
+    "ram": 4800
+  },
+  "cad_3_5_gru37": {
+    "after": [
+      "probe_time_idle_mix",
+      "predict_gru37_6101",
+      "predict_gru37_6102",
+      "predict_gru37_6103"
+    ],
+    "args": [
+      "cadence_eval37.py",
+      "gru37",
+      "idle_mix"
+    ],
+    "cpu": 1,
+    "gpu": 4900,
+    "out": [
+      "cadence/values/gru37_idle_mix.json"
+    ],
+    "ram": 4800
+  },
+  "cad_4_0_pooled": {
+    "after": [
+      "probe_time_preload"
+    ],
+    "args": [
+      "cadence_eval37.py",
+      "pooled",
+      "preload"
+    ],
+    "cpu": 1,
+    "gpu": 4900,
+    "out": [
+      "cadence/values/pooled_preload.json"
+    ],
+    "ram": 4800
+  },
+  "cad_4_1_joint": {
+    "after": [
+      "probe_time_preload"
+    ],
+    "args": [
+      "cadence_eval37.py",
+      "joint",
+      "preload"
+    ],
+    "cpu": 1,
+    "gpu": 4900,
+    "out": [
+      "cadence/values/joint_preload.json"
+    ],
+    "ram": 4800
+  },
+  "cad_4_2_equal": {
+    "after": [
+      "probe_time_preload"
+    ],
+    "args": [
+      "cadence_eval37.py",
+      "equal",
+      "preload"
+    ],
+    "cpu": 1,
+    "gpu": 4900,
+    "out": [
+      "cadence/values/equal_preload.json"
+    ],
+    "ram": 4800
+  },
+  "cad_4_3_gru": {
+    "after": [
+      "probe_time_preload"
+    ],
+    "args": [
+      "cadence_eval37.py",
+      "gru",
+      "preload"
+    ],
+    "cpu": 1,
+    "gpu": 4900,
+    "out": [
+      "cadence/values/gru_preload.json"
+    ],
+    "ram": 4800
+  },
+  "cad_4_4_port": {
+    "after": [
+      "probe_time_preload",
+      "predict_port_6101",
+      "predict_port_6102",
+      "predict_port_6103"
+    ],
+    "args": [
+      "cadence_eval37.py",
+      "port",
+      "preload"
+    ],
+    "cpu": 1,
+    "gpu": 4900,
+    "out": [
+      "cadence/values/port_preload.json"
+    ],
+    "ram": 4800
+  },
+  "cad_4_5_gru37": {
+    "after": [
+      "probe_time_preload",
+      "predict_gru37_6101",
+      "predict_gru37_6102",
+      "predict_gru37_6103"
+    ],
+    "args": [
+      "cadence_eval37.py",
+      "gru37",
+      "preload"
+    ],
+    "cpu": 1,
+    "gpu": 4900,
+    "out": [
+      "cadence/values/gru37_preload.json"
+    ],
+    "ram": 4800
+  },
+  "cad_table_full": {
+    "after": [
+      "cad_0_0_pooled",
+      "cad_1_0_pooled",
+      "cad_2_0_pooled",
+      "cad_3_0_pooled",
+      "cad_4_0_pooled",
+      "cad_0_1_joint",
+      "cad_1_1_joint",
+      "cad_2_1_joint",
+      "cad_3_1_joint",
+      "cad_4_1_joint",
+      "cad_0_2_equal",
+      "cad_1_2_equal",
+      "cad_2_2_equal",
+      "cad_3_2_equal",
+      "cad_4_2_equal",
+      "cad_0_3_gru",
+      "cad_1_3_gru",
+      "cad_2_3_gru",
+      "cad_3_3_gru",
+      "cad_4_3_gru",
+      "cad_0_4_port",
+      "cad_1_4_port",
+      "cad_2_4_port",
+      "cad_3_4_port",
+      "cad_4_4_port",
+      "cad_0_5_gru37",
+      "cad_1_5_gru37",
+      "cad_2_5_gru37",
+      "cad_3_5_gru37",
+      "cad_4_5_gru37"
+    ],
+    "args": [
+      "cadence_eval37.py",
+      "table",
+      "full"
+    ],
+    "cpu": 1,
+    "out": [
+      "cadence/report_full/summary.json"
+    ]
+  },
+  "cad_table_old": {
+    "after": [
+      "cad_0_0_pooled",
+      "cad_1_0_pooled",
+      "cad_2_0_pooled",
+      "cad_3_0_pooled",
+      "cad_4_0_pooled",
+      "cad_0_1_joint",
+      "cad_1_1_joint",
+      "cad_2_1_joint",
+      "cad_3_1_joint",
+      "cad_4_1_joint",
+      "cad_0_2_equal",
+      "cad_1_2_equal",
+      "cad_2_2_equal",
+      "cad_3_2_equal",
+      "cad_4_2_equal",
+      "cad_0_3_gru",
+      "cad_1_3_gru",
+      "cad_2_3_gru",
+      "cad_3_3_gru",
+      "cad_4_3_gru"
+    ],
+    "args": [
+      "cadence_eval37.py",
+      "table",
+      "old"
+    ],
+    "cpu": 1,
+    "out": [
+      "cadence/report_old/summary.json"
+    ]
+  }
+}

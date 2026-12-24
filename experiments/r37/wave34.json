@@ -1,0 +1,92 @@
+{
+  "probe_time_dry": {
+    "after": [
+      "cadence_preflight",
+      "timing_input0",
+      "timing_input1",
+      "timing_input2"
+    ],
+    "args": [
+      "cadence37.py",
+      "dry"
+    ],
+    "cpu": 3,
+    "gpu": 4200,
+    "out": [
+      "cadence/dry.json"
+    ],
+    "ram": 4000
+  },
+  "probe_time_gear": {
+    "after": [
+      "cadence_preflight",
+      "timing_input0",
+      "timing_input1",
+      "timing_input2"
+    ],
+    "args": [
+      "cadence37.py",
+      "gear"
+    ],
+    "cpu": 3,
+    "gpu": 4200,
+    "out": [
+      "cadence/gear.json"
+    ],
+    "ram": 4000
+  },
+  "probe_time_idle_load": {
+    "after": [
+      "cadence_preflight",
+      "timing_input0",
+      "timing_input1",
+      "timing_input2"
+    ],
+    "args": [
+      "cadence37.py",
+      "idle_load"
+    ],
+    "cpu": 3,
+    "gpu": 4200,
+    "out": [
+      "cadence/idle_load.json"
+    ],
+    "ram": 4000
+  },
+  "probe_time_idle_mix": {
+    "after": [
+      "cadence_preflight",
+      "timing_input0",
+      "timing_input1",
+      "timing_input2"
+    ],
+    "args": [
+      "cadence37.py",
+      "idle_mix"
+    ],
+    "cpu": 3,
+    "gpu": 4200,
+    "out": [
+      "cadence/idle_mix.json"
+    ],
+    "ram": 4000
+  },
+  "probe_time_preload": {
+    "after": [
+      "cadence_preflight",
+      "timing_input0",
+      "timing_input1",
+      "timing_input2"
+    ],
+    "args": [
+      "cadence37.py",
+      "preload"
+    ],
+    "cpu": 3,
+    "gpu": 4200,
+    "out": [
+      "cadence/preload.json"
+    ],
+    "ram": 4000
+  }
+}
