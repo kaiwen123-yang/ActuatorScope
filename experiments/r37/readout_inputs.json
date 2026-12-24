@@ -1,0 +1,489 @@
+{
+  "cal": {
+    "parents": 256,
+    "seed": 3701673,
+    "sha": "244e61a345748a630cdc763ed14a454acd9b5d864074e3205372b57d22b4d8cf"
+  },
+  "cases": [
+    {
+      "cell": [
+        "idle_load",
+        38,
+        2
+      ],
+      "hidden": "df0c7c7cb0afd8d9e8b20143177aea36bdcd8903d7bed346cbfd7a6189b24e8a",
+      "parents": 256,
+      "sha": "bc68f35dfd9ac66899dd97c137008aaddbc5367e60664d01d52f21872db926e1",
+      "source": {
+        "tools/r37/cadence37.py": "b6ffdef28274cadd065683f542c315b1d62075ffdad7377ee2e8734e83c0af0a",
+        "tools/r37/readout37.py": "98a094548a1ecf665fc734d45a7c9523b44cc29261c3cd80e28f5c42ad7822ff"
+      },
+      "tail": 3
+    },
+    {
+      "cell": [
+        "idle_load",
+        38,
+        4
+      ],
+      "hidden": "f00d970ce480a76c35e530711406c58fdd7cfd7c4d3e59816f607597db9fd761",
+      "parents": 256,
+      "sha": "628c4e97e0b33937da53549dffa835833db323d33beca04b486e2b288154d4ec",
+      "source": {
+        "tools/r37/cadence37.py": "b6ffdef28274cadd065683f542c315b1d62075ffdad7377ee2e8734e83c0af0a",
+        "tools/r37/readout37.py": "98a094548a1ecf665fc734d45a7c9523b44cc29261c3cd80e28f5c42ad7822ff"
+      },
+      "tail": 5
+    },
+    {
+      "cell": [
+        "idle_load",
+        38,
+        5
+      ],
+      "hidden": "8bf6427d70a4b74ca6981458b60ac594e9736c77db60da8218b203419b2a50f4",
+      "parents": 256,
+      "sha": "7d11ea3cd35d9ea72276132899e8f1755d424da123100b0ef29a223be8daf88a",
+      "source": {
+        "tools/r37/cadence37.py": "b6ffdef28274cadd065683f542c315b1d62075ffdad7377ee2e8734e83c0af0a",
+        "tools/r37/readout37.py": "98a094548a1ecf665fc734d45a7c9523b44cc29261c3cd80e28f5c42ad7822ff"
+      },
+      "tail": 6
+    },
+    {
+      "cell": [
+        "idle_load",
+        38,
+        6
+      ],
+      "hidden": "7b6d5a4058e16583bc563a6f0271e19ca5e35c2c95a41f7003be2e785fe62088",
+      "parents": 256,
+      "sha": "c6cbb7316a5ea264e3815cb22bc3dc300c574531803a580f4bc872ce683a1569",
+      "source": {
+        "tools/r37/cadence37.py": "b6ffdef28274cadd065683f542c315b1d62075ffdad7377ee2e8734e83c0af0a",
+        "tools/r37/readout37.py": "98a094548a1ecf665fc734d45a7c9523b44cc29261c3cd80e28f5c42ad7822ff"
+      },
+      "tail": 7
+    },
+    {
+      "cell": [
+        "idle_load",
+        40,
+        2
+      ],
+      "hidden": "c0968a2cf8255c09985e49cb79bf812a0c6e4f331de37cdca5d38c42ecae851c",
+      "parents": 256,
+      "sha": "9bf954ae6b66220133082bf57ebc65e0b06211406b8ed0c9643e6521952b90f4",
+      "source": {
+        "tools/r37/cadence37.py": "b6ffdef28274cadd065683f542c315b1d62075ffdad7377ee2e8734e83c0af0a",
+        "tools/r37/readout37.py": "98a094548a1ecf665fc734d45a7c9523b44cc29261c3cd80e28f5c42ad7822ff"
+      },
+      "tail": 5
+    },
+    {
+      "cell": [
+        "idle_load",
+        40,
+        4
+      ],
+      "hidden": "f63d2aaf270061e98edfe27b78f5663ce0912405cfc77d33dbe392d1566069a2",
+      "parents": 256,
+      "sha": "ecdcead89bebcd0bc6188040178cd8a693a666594edc0fa927b3a1d2acc4192e",
+      "source": {
+        "tools/r37/cadence37.py": "b6ffdef28274cadd065683f542c315b1d62075ffdad7377ee2e8734e83c0af0a",
+        "tools/r37/readout37.py": "98a094548a1ecf665fc734d45a7c9523b44cc29261c3cd80e28f5c42ad7822ff"
+      },
+      "tail": 7
+    },
+    {
+      "cell": [
+        "idle_load",
+        40,
+        5
+      ],
+      "hidden": "626bbbe2d6f7645c35f0aaca57b65d6df3574ca54f3ea6f0032cde25d3c3396b",
+      "parents": 256,
+      "sha": "114f01b3d9b01f54a0b2df941492d5c32a7ed2dc6f277c3a32e22cb1f0d026a0",
+      "source": {
+        "tools/r37/cadence37.py": "b6ffdef28274cadd065683f542c315b1d62075ffdad7377ee2e8734e83c0af0a",
+        "tools/r37/readout37.py": "98a094548a1ecf665fc734d45a7c9523b44cc29261c3cd80e28f5c42ad7822ff"
+      },
+      "tail": 8
+    },
+    {
+      "cell": [
+        "idle_load",
+        40,
+        6
+      ],
+      "hidden": "2f53c39de1c6d929bc0c4fa4c0ae50b46a38d148c143bfaf7f45533769b5f1c1",
+      "parents": 256,
+      "sha": "7ccdeed483cbeb72f9c89478089e2419b7e86196f596b48f2555cc81169c45bb",
+      "source": {
+        "tools/r37/cadence37.py": "b6ffdef28274cadd065683f542c315b1d62075ffdad7377ee2e8734e83c0af0a",
+        "tools/r37/readout37.py": "98a094548a1ecf665fc734d45a7c9523b44cc29261c3cd80e28f5c42ad7822ff"
+      },
+      "tail": 1
+    },
+    {
+      "cell": [
+        "idle_load",
+        42,
+        2
+      ],
+      "hidden": "666bbbaf6a79598253ea15846b2217fa44d61ff0ee1527b7f4f17aaa4b9186ef",
+      "parents": 256,
+      "sha": "e18efd15e35de16c33a09cd0b165d5a8a6750545c9126f8a32c88c2162ec68ab",
+      "source": {
+        "tools/r37/cadence37.py": "b6ffdef28274cadd065683f542c315b1d62075ffdad7377ee2e8734e83c0af0a",
+        "tools/r37/readout37.py": "98a094548a1ecf665fc734d45a7c9523b44cc29261c3cd80e28f5c42ad7822ff"
+      },
+      "tail": 7
+    },
+    {
+      "cell": [
+        "idle_load",
+        42,
+        4
+      ],
+      "hidden": "237a9403d3a59c07f21411e1e7c08ac5f5e7a3ad2d82d6bc4e8deb42ff81a88f",
+      "parents": 256,
+      "sha": "2ed2965785b0d7e2bad467c1ebf54354654c9d74185949e0c7f839282e84d201",
+      "source": {
+        "tools/r37/cadence37.py": "b6ffdef28274cadd065683f542c315b1d62075ffdad7377ee2e8734e83c0af0a",
+        "tools/r37/readout37.py": "98a094548a1ecf665fc734d45a7c9523b44cc29261c3cd80e28f5c42ad7822ff"
+      },
+      "tail": 1
+    },
+    {
+      "cell": [
+        "idle_load",
+        42,
+        5
+      ],
+      "hidden": "4673ef8a3e89157956e81adf74be1c669372991f69d515d46500301a5ec96435",
+      "parents": 256,
+      "sha": "d547563b959d5595cfd62119aed33890ab15c1ccd9e124ae5f628f20ba630fdd",
+      "source": {
+        "tools/r37/cadence37.py": "b6ffdef28274cadd065683f542c315b1d62075ffdad7377ee2e8734e83c0af0a",
+        "tools/r37/readout37.py": "98a094548a1ecf665fc734d45a7c9523b44cc29261c3cd80e28f5c42ad7822ff"
+      },
+      "tail": 2
+    },
+    {
+      "cell": [
+        "idle_load",
+        42,
+        6
+      ],
+      "hidden": "dedf2fb86f1afa3dd53a3a38a7c4354f679b4c2b27b31f4d6d1d11722fd67f45",
+      "parents": 256,
+      "sha": "6afdb611e8bdf909f6aa5af8a63b6aa30eb343828086e41e6b7baeb5667f4af2",
+      "source": {
+        "tools/r37/cadence37.py": "b6ffdef28274cadd065683f542c315b1d62075ffdad7377ee2e8734e83c0af0a",
+        "tools/r37/readout37.py": "98a094548a1ecf665fc734d45a7c9523b44cc29261c3cd80e28f5c42ad7822ff"
+      },
+      "tail": 3
+    },
+    {
+      "cell": [
+        "idle_load",
+        44,
+        2
+      ],
+      "hidden": "d6381099dd3b32a58a4516dbe517c81f3d777b94e655e81403d1b3b0112dc9b3",
+      "parents": 256,
+      "sha": "d982f6aaa777b1d47557952b404b891eca582acc5d66942f80035dcdc5da6da2",
+      "source": {
+        "tools/r37/cadence37.py": "b6ffdef28274cadd065683f542c315b1d62075ffdad7377ee2e8734e83c0af0a",
+        "tools/r37/readout37.py": "98a094548a1ecf665fc734d45a7c9523b44cc29261c3cd80e28f5c42ad7822ff"
+      },
+      "tail": 1
+    },
+    {
+      "cell": [
+        "idle_load",
+        44,
+        4
+      ],
+      "hidden": "71fd1a3b09131bfac0fd7690149084dc0fc92773c20e61b6496faf487423e539",
+      "parents": 256,
+      "sha": "32c165bfb32de5d5cf5172e939168c5b9ecbd759e59466fd0466a84fb54522b8",
+      "source": {
+        "tools/r37/cadence37.py": "b6ffdef28274cadd065683f542c315b1d62075ffdad7377ee2e8734e83c0af0a",
+        "tools/r37/readout37.py": "98a094548a1ecf665fc734d45a7c9523b44cc29261c3cd80e28f5c42ad7822ff"
+      },
+      "tail": 3
+    },
+    {
+      "cell": [
+        "idle_load",
+        44,
+        5
+      ],
+      "hidden": "fba45244eb1f6e7e43bee55ecbad46d9da654af0adc0687095db37ed705008e3",
+      "parents": 256,
+      "sha": "8c3ff06d26ac3e0784a14d47d357f771c70c4e663d24522097754645c43ae34a",
+      "source": {
+        "tools/r37/cadence37.py": "b6ffdef28274cadd065683f542c315b1d62075ffdad7377ee2e8734e83c0af0a",
+        "tools/r37/readout37.py": "98a094548a1ecf665fc734d45a7c9523b44cc29261c3cd80e28f5c42ad7822ff"
+      },
+      "tail": 4
+    },
+    {
+      "cell": [
+        "idle_load",
+        44,
+        6
+      ],
+      "hidden": "fe6a9c554509eec946e84ab79d09b525dca808ecba313a73bf390405d99c1f3b",
+      "parents": 256,
+      "sha": "2602d3f9be12c44646795a085bfa88846f355adb03adbb4ba1eccb0ee61c7055",
+      "source": {
+        "tools/r37/cadence37.py": "b6ffdef28274cadd065683f542c315b1d62075ffdad7377ee2e8734e83c0af0a",
+        "tools/r37/readout37.py": "98a094548a1ecf665fc734d45a7c9523b44cc29261c3cd80e28f5c42ad7822ff"
+      },
+      "tail": 5
+    },
+    {
+      "cell": [
+        "idle_mix",
+        38,
+        2
+      ],
+      "hidden": "4565fdb5f7e29cb5c78d4c169a887eafd3d8b3dc6ac18074b09b675e322d0eba",
+      "parents": 256,
+      "sha": "77c7964294e8483a57af3585fda137fbd5d83696276339af2ccbc752a9d7ed2d",
+      "source": {
+        "tools/r37/cadence37.py": "b6ffdef28274cadd065683f542c315b1d62075ffdad7377ee2e8734e83c0af0a",
+        "tools/r37/readout37.py": "98a094548a1ecf665fc734d45a7c9523b44cc29261c3cd80e28f5c42ad7822ff"
+      },
+      "tail": 3
+    },
+    {
+      "cell": [
+        "idle_mix",
+        38,
+        4
+      ],
+      "hidden": "bba6f99371cd7308492ed128541a1ceb7066bfa79144c96d156137094e7eeef2",
+      "parents": 256,
+      "sha": "86450588d7b838eecfba5c0316e2ecff036a8968457d465171430693a4cdb5a2",
+      "source": {
+        "tools/r37/cadence37.py": "b6ffdef28274cadd065683f542c315b1d62075ffdad7377ee2e8734e83c0af0a",
+        "tools/r37/readout37.py": "98a094548a1ecf665fc734d45a7c9523b44cc29261c3cd80e28f5c42ad7822ff"
+      },
+      "tail": 5
+    },
+    {
+      "cell": [
+        "idle_mix",
+        38,
+        5
+      ],
+      "hidden": "8ce01951425c16a5bc0cad01fbb6e004ea9edab70c67afc97ff53fa652ca1461",
+      "parents": 256,
+      "sha": "6d4a4e46bc4a26368f60066c958009d45ae525bc4f031b88c6061299ca56ee93",
+      "source": {
+        "tools/r37/cadence37.py": "b6ffdef28274cadd065683f542c315b1d62075ffdad7377ee2e8734e83c0af0a",
+        "tools/r37/readout37.py": "98a094548a1ecf665fc734d45a7c9523b44cc29261c3cd80e28f5c42ad7822ff"
+      },
+      "tail": 6
+    },
+    {
+      "cell": [
+        "idle_mix",
+        38,
+        6
+      ],
+      "hidden": "a47a79c08a8eb3efb58d8a1af5192094eaa2bc2001a9a8e979480c5419f25b91",
+      "parents": 256,
+      "sha": "4f7f3ecf9c53ee032d0900b8426e2e8c3ad72dd4546d6ea92ff2768ffe98f35a",
+      "source": {
+        "tools/r37/cadence37.py": "b6ffdef28274cadd065683f542c315b1d62075ffdad7377ee2e8734e83c0af0a",
+        "tools/r37/readout37.py": "98a094548a1ecf665fc734d45a7c9523b44cc29261c3cd80e28f5c42ad7822ff"
+      },
+      "tail": 7
+    },
+    {
+      "cell": [
+        "idle_mix",
+        40,
+        2
+      ],
+      "hidden": "5e90fa95af3ff5c8214b49b38b4903f15199e99bae2ad429da0ef6fea60b58c1",
+      "parents": 256,
+      "sha": "62ffcbd6c79bf01f108114509980ef7f786e1744a01f46fc7c5bb835dbe7a4cb",
+      "source": {
+        "tools/r37/cadence37.py": "b6ffdef28274cadd065683f542c315b1d62075ffdad7377ee2e8734e83c0af0a",
+        "tools/r37/readout37.py": "98a094548a1ecf665fc734d45a7c9523b44cc29261c3cd80e28f5c42ad7822ff"
+      },
+      "tail": 5
+    },
+    {
+      "cell": [
+        "idle_mix",
+        40,
+        4
+      ],
+      "hidden": "7172bba46db25a2ba4355b3c4603e1b5a6fdae342b38f0418c49993dba2779f9",
+      "parents": 256,
+      "sha": "030f0ee4a1c0440a4d980d27fc539b7e006e615d250c259b9113f287c9ee82d7",
+      "source": {
+        "tools/r37/cadence37.py": "b6ffdef28274cadd065683f542c315b1d62075ffdad7377ee2e8734e83c0af0a",
+        "tools/r37/readout37.py": "98a094548a1ecf665fc734d45a7c9523b44cc29261c3cd80e28f5c42ad7822ff"
+      },
+      "tail": 7
+    },
+    {
+      "cell": [
+        "idle_mix",
+        40,
+        5
+      ],
+      "hidden": "66da38095bd2495fd1d282e9aa010e0f133c7e1912c2f8b7922b3ae2b4efcfd2",
+      "parents": 256,
+      "sha": "2180f6e620cab8c8264f86d62094e48f53efe659b13d8f8557e401ecc4e643c9",
+      "source": {
+        "tools/r37/cadence37.py": "b6ffdef28274cadd065683f542c315b1d62075ffdad7377ee2e8734e83c0af0a",
+        "tools/r37/readout37.py": "98a094548a1ecf665fc734d45a7c9523b44cc29261c3cd80e28f5c42ad7822ff"
+      },
+      "tail": 8
+    },
+    {
+      "cell": [
+        "idle_mix",
+        40,
+        6
+      ],
+      "hidden": "5853e0790ed8bec61e8ee20e00939a9124be67781ccef020db7e3181d86b198c",
+      "parents": 256,
+      "sha": "98e1508057ec628ecc2388bfb758c78f329435a0ff37c98c0b51771483bbd82e",
+      "source": {
+        "tools/r37/cadence37.py": "b6ffdef28274cadd065683f542c315b1d62075ffdad7377ee2e8734e83c0af0a",
+        "tools/r37/readout37.py": "98a094548a1ecf665fc734d45a7c9523b44cc29261c3cd80e28f5c42ad7822ff"
+      },
+      "tail": 1
+    },
+    {
+      "cell": [
+        "idle_mix",
+        42,
+        2
+      ],
+      "hidden": "fde84d6a8dd5e3088f21e7c00e085ae28409de8f41e25b06e73c9df109e49161",
+      "parents": 256,
+      "sha": "641393ae279d96b65a74c750989cbbd8ae1f34cc3c5fae3a20258de097689747",
+      "source": {
+        "tools/r37/cadence37.py": "b6ffdef28274cadd065683f542c315b1d62075ffdad7377ee2e8734e83c0af0a",
+        "tools/r37/readout37.py": "98a094548a1ecf665fc734d45a7c9523b44cc29261c3cd80e28f5c42ad7822ff"
+      },
+      "tail": 7
+    },
+    {
+      "cell": [
+        "idle_mix",
+        42,
+        4
+      ],
+      "hidden": "2721064294dc440ee284489a08bb4b6422dc9a331f8220294622d180d22995b3",
+      "parents": 256,
+      "sha": "c87efdd401d3def500a905df437d30caf17e797c0b0fb74fae73bce80af74e0c",
+      "source": {
+        "tools/r37/cadence37.py": "b6ffdef28274cadd065683f542c315b1d62075ffdad7377ee2e8734e83c0af0a",
+        "tools/r37/readout37.py": "98a094548a1ecf665fc734d45a7c9523b44cc29261c3cd80e28f5c42ad7822ff"
+      },
+      "tail": 1
+    },
+    {
+      "cell": [
+        "idle_mix",
+        42,
+        5
+      ],
+      "hidden": "8db14fafbeeba4e4aee741f9985181196fecab0ae7142c43e24ca7103720c810",
+      "parents": 256,
+      "sha": "f35922d000138373ed452085d3587b272b72c4e2fbbd5723cac78622514e80ae",
+      "source": {
+        "tools/r37/cadence37.py": "b6ffdef28274cadd065683f542c315b1d62075ffdad7377ee2e8734e83c0af0a",
+        "tools/r37/readout37.py": "98a094548a1ecf665fc734d45a7c9523b44cc29261c3cd80e28f5c42ad7822ff"
+      },
+      "tail": 2
+    },
+    {
+      "cell": [
+        "idle_mix",
+        42,
+        6
+      ],
+      "hidden": "352be62a8872e970d8e75bde7e8fdd3aa00817ca9ba3ebf96776fceafd090aa5",
+      "parents": 256,
+      "sha": "0ceaf7bba957f2ec313c5df8a19a1a09c44f7bfceccd395c083a3e06a9a0d5d2",
+      "source": {
+        "tools/r37/cadence37.py": "b6ffdef28274cadd065683f542c315b1d62075ffdad7377ee2e8734e83c0af0a",
+        "tools/r37/readout37.py": "98a094548a1ecf665fc734d45a7c9523b44cc29261c3cd80e28f5c42ad7822ff"
+      },
+      "tail": 3
+    },
+    {
+      "cell": [
+        "idle_mix",
+        44,
+        2
+      ],
+      "hidden": "8d3dd9a865dc8bc557f36a048a89f592a8165cfd4e3c048eac450699c2c626c0",
+      "parents": 256,
+      "sha": "ac14a9c479d03a0b75f974e9f44622ba22a90708619dbf060270f440770bda32",
+      "source": {
+        "tools/r37/cadence37.py": "b6ffdef28274cadd065683f542c315b1d62075ffdad7377ee2e8734e83c0af0a",
+        "tools/r37/readout37.py": "98a094548a1ecf665fc734d45a7c9523b44cc29261c3cd80e28f5c42ad7822ff"
+      },
+      "tail": 1
+    },
+    {
+      "cell": [
+        "idle_mix",
+        44,
+        4
+      ],
+      "hidden": "0c086a962c9cf59e8b72980841b3aadbae86a49adb5d731108fd7314e9a2a474",
+      "parents": 256,
+      "sha": "5d6d5919984b2d753eb707d3805042bee650eb0b666fb76590fc069bcd5ce86c",
+      "source": {
+        "tools/r37/cadence37.py": "b6ffdef28274cadd065683f542c315b1d62075ffdad7377ee2e8734e83c0af0a",
+        "tools/r37/readout37.py": "98a094548a1ecf665fc734d45a7c9523b44cc29261c3cd80e28f5c42ad7822ff"
+      },
+      "tail": 3
+    },
+    {
+      "cell": [
+        "idle_mix",
+        44,
+        5
+      ],
+      "hidden": "c98edbafa6c6c60c608161634bb99a0dc63e94afcdd2da5f5f2cbdba5ea2b145",
+      "parents": 256,
+      "sha": "77ea375a42429d6e8136b0b683433e2d534f73d67e90c41e7a7b6b37ff30e996",
+      "source": {
+        "tools/r37/cadence37.py": "b6ffdef28274cadd065683f542c315b1d62075ffdad7377ee2e8734e83c0af0a",
+        "tools/r37/readout37.py": "98a094548a1ecf665fc734d45a7c9523b44cc29261c3cd80e28f5c42ad7822ff"
+      },
+      "tail": 4
+    },
+    {
+      "cell": [
+        "idle_mix",
+        44,
+        6
+      ],
+      "hidden": "e0e8058b1cf61e4ee362c23f61a0c7472e42e3ac08dd5a1386aa381f37470e14",
+      "parents": 256,
+      "sha": "1e6aa114a777385b87c77875e14f3f95b0f08fb0e8750642308410ceacbc9da0",
+      "source": {
+        "tools/r37/cadence37.py": "b6ffdef28274cadd065683f542c315b1d62075ffdad7377ee2e8734e83c0af0a",
+        "tools/r37/readout37.py": "98a094548a1ecf665fc734d45a7c9523b44cc29261c3cd80e28f5c42ad7822ff"
+      },
+      "tail": 5
+    }
+  ]
+}

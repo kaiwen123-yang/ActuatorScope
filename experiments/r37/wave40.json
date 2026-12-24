@@ -1,0 +1,165 @@
+{
+  "execution_0": {
+    "after": [
+      "partial_inputs_0"
+    ],
+    "args": [
+      "readout37.py",
+      "actual",
+      "0"
+    ],
+    "cpu": 3,
+    "out": [
+      "readout/actual/part0.json"
+    ],
+    "ram": 2300
+  },
+  "execution_1": {
+    "after": [
+      "partial_inputs_1"
+    ],
+    "args": [
+      "readout37.py",
+      "actual",
+      "1"
+    ],
+    "cpu": 3,
+    "out": [
+      "readout/actual/part1.json"
+    ],
+    "ram": 2300
+  },
+  "execution_2": {
+    "after": [
+      "partial_inputs_2"
+    ],
+    "args": [
+      "readout37.py",
+      "actual",
+      "2"
+    ],
+    "cpu": 3,
+    "out": [
+      "readout/actual/part2.json"
+    ],
+    "ram": 2300
+  },
+  "execution_3": {
+    "after": [
+      "partial_inputs_3"
+    ],
+    "args": [
+      "readout37.py",
+      "actual",
+      "3"
+    ],
+    "cpu": 3,
+    "out": [
+      "readout/actual/part3.json"
+    ],
+    "ram": 2300
+  },
+  "partial_inputs_0": {
+    "after": [
+      "register_update"
+    ],
+    "args": [
+      "readout37.py",
+      "0"
+    ],
+    "cpu": 2,
+    "gpu": 3400,
+    "out": [
+      "readout/visible/idle_load_38_2.json",
+      "readout/visible/idle_load_40_2.json",
+      "readout/visible/idle_load_42_2.json",
+      "readout/visible/idle_load_44_2.json",
+      "readout/visible/idle_mix_38_2.json",
+      "readout/visible/idle_mix_40_2.json",
+      "readout/visible/idle_mix_42_2.json",
+      "readout/visible/idle_mix_44_2.json"
+    ],
+    "ram": 4100
+  },
+  "partial_inputs_1": {
+    "after": [
+      "register_update"
+    ],
+    "args": [
+      "readout37.py",
+      "1"
+    ],
+    "cpu": 2,
+    "gpu": 3400,
+    "out": [
+      "readout/visible/idle_load_38_4.json",
+      "readout/visible/idle_load_40_4.json",
+      "readout/visible/idle_load_42_4.json",
+      "readout/visible/idle_load_44_4.json",
+      "readout/visible/idle_mix_38_4.json",
+      "readout/visible/idle_mix_40_4.json",
+      "readout/visible/idle_mix_42_4.json",
+      "readout/visible/idle_mix_44_4.json"
+    ],
+    "ram": 4100
+  },
+  "partial_inputs_2": {
+    "after": [
+      "register_update"
+    ],
+    "args": [
+      "readout37.py",
+      "2"
+    ],
+    "cpu": 2,
+    "gpu": 3400,
+    "out": [
+      "readout/visible/idle_load_38_5.json",
+      "readout/visible/idle_load_40_5.json",
+      "readout/visible/idle_load_42_5.json",
+      "readout/visible/idle_load_44_5.json",
+      "readout/visible/idle_mix_38_5.json",
+      "readout/visible/idle_mix_40_5.json",
+      "readout/visible/idle_mix_42_5.json",
+      "readout/visible/idle_mix_44_5.json"
+    ],
+    "ram": 4100
+  },
+  "partial_inputs_3": {
+    "after": [
+      "register_update"
+    ],
+    "args": [
+      "readout37.py",
+      "3"
+    ],
+    "cpu": 2,
+    "gpu": 3400,
+    "out": [
+      "readout/visible/idle_load_38_6.json",
+      "readout/visible/idle_load_40_6.json",
+      "readout/visible/idle_load_42_6.json",
+      "readout/visible/idle_load_44_6.json",
+      "readout/visible/idle_mix_38_6.json",
+      "readout/visible/idle_mix_40_6.json",
+      "readout/visible/idle_mix_42_6.json",
+      "readout/visible/idle_mix_44_6.json"
+    ],
+    "ram": 4100
+  },
+  "register_update": {
+    "after": [
+      "transfer_data"
+    ],
+    "args": [
+      "readout37.py",
+      "init"
+    ],
+    "cpu": 2,
+    "gpu": 3100,
+    "out": [
+      "readout/initial.json"
+    ],
+    "ram": 3100
+  }
+}

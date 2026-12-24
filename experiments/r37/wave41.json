@@ -1,0 +1,206 @@
+{
+  "readout_0_idle_load": {
+    "after": [
+      "execution_0",
+      "execution_1",
+      "execution_2",
+      "execution_3"
+    ],
+    "args": [
+      "readout_eval37.py",
+      "cloud",
+      "idle_load"
+    ],
+    "cpu": 1,
+    "gpu": 6100,
+    "out": [
+      "readout/lock_cloud_idle_load.json"
+    ],
+    "ram": 5300
+  },
+  "readout_0_idle_mix": {
+    "after": [
+      "execution_0",
+      "execution_1",
+      "execution_2",
+      "execution_3"
+    ],
+    "args": [
+      "readout_eval37.py",
+      "cloud",
+      "idle_mix"
+    ],
+    "cpu": 1,
+    "gpu": 6100,
+    "out": [
+      "readout/lock_cloud_idle_mix.json"
+    ],
+    "ram": 5300
+  },
+  "readout_1_idle_load": {
+    "after": [
+      "execution_0",
+      "execution_1",
+      "execution_2",
+      "execution_3"
+    ],
+    "args": [
+      "readout_eval37.py",
+      "equal",
+      "idle_load"
+    ],
+    "cpu": 1,
+    "gpu": 6100,
+    "out": [
+      "readout/lock_equal_idle_load.json"
+    ],
+    "ram": 5300
+  },
+  "readout_1_idle_mix": {
+    "after": [
+      "execution_0",
+      "execution_1",
+      "execution_2",
+      "execution_3"
+    ],
+    "args": [
+      "readout_eval37.py",
+      "equal",
+      "idle_mix"
+    ],
+    "cpu": 1,
+    "gpu": 6100,
+    "out": [
+      "readout/lock_equal_idle_mix.json"
+    ],
+    "ram": 5300
+  },
+  "readout_2_idle_load": {
+    "after": [
+      "execution_0",
+      "execution_1",
+      "execution_2",
+      "execution_3",
+      "predict_port_6101",
+      "predict_port_6102",
+      "predict_port_6103"
+    ],
+    "args": [
+      "readout_eval37.py",
+      "port",
+      "idle_load"
+    ],
+    "cpu": 1,
+    "gpu": 6100,
+    "out": [
+      "readout/lock_port_idle_load.json"
+    ],
+    "ram": 5300
+  },
+  "readout_2_idle_mix": {
+    "after": [
+      "execution_0",
+      "execution_1",
+      "execution_2",
+      "execution_3",
+      "predict_port_6101",
+      "predict_port_6102",
+      "predict_port_6103"
+    ],
+    "args": [
+      "readout_eval37.py",
+      "port",
+      "idle_mix"
+    ],
+    "cpu": 1,
+    "gpu": 6100,
+    "out": [
+      "readout/lock_port_idle_mix.json"
+    ],
+    "ram": 5300
+  },
+  "readout_3_idle_load": {
+    "after": [
+      "execution_0",
+      "execution_1",
+      "execution_2",
+      "execution_3",
+      "predict_gru37_6101",
+      "predict_gru37_6102",
+      "predict_gru37_6103"
+    ],
+    "args": [
+      "readout_eval37.py",
+      "gru37",
+      "idle_load"
+    ],
+    "cpu": 1,
+    "gpu": 6100,
+    "out": [
+      "readout/lock_gru37_idle_load.json"
+    ],
+    "ram": 5300
+  },
+  "readout_3_idle_mix": {
+    "after": [
+      "execution_0",
+      "execution_1",
+      "execution_2",
+      "execution_3",
+      "predict_gru37_6101",
+      "predict_gru37_6102",
+      "predict_gru37_6103"
+    ],
+    "args": [
+      "readout_eval37.py",
+      "gru37",
+      "idle_mix"
+    ],
+    "cpu": 1,
+    "gpu": 6100,
+    "out": [
+      "readout/lock_gru37_idle_mix.json"
+    ],
+    "ram": 5300
+  },
+  "readout_table_full": {
+    "after": [
+      "readout_0_idle_load",
+      "readout_0_idle_mix",
+      "readout_1_idle_load",
+      "readout_1_idle_mix",
+      "readout_2_idle_load",
+      "readout_2_idle_mix",
+      "readout_3_idle_load",
+      "readout_3_idle_mix"
+    ],
+    "args": [
+      "readout_eval37.py",
+      "table",
+      "full"
+    ],
+    "cpu": 1,
+    "out": [
+      "readout/report_full/summary.json"
+    ],
+    "ram": 2700
+  },
+  "readout_table_old": {
+    "after": [
+      "readout_0_idle_load",
+      "readout_0_idle_mix",
+      "readout_1_idle_load",
+      "readout_1_idle_mix"
+    ],
+    "args": [
+      "readout_eval37.py",
+      "table",
+      "old"
+    ],
+    "cpu": 1,
+    "out": [
+      "readout/report_old/summary.json"
+    ],
+    "ram": 2700
+  }
+}
