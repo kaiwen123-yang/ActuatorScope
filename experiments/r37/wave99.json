@@ -1,0 +1,18 @@
+{
+  "check_schedule": {
+    "after": [
+      "delayed_feedback_table",
+      "online_approved"
+    ],
+    "args": [
+      "application37.py",
+      "check"
+    ],
+    "cpu": 1,
+    "disk": 80,
+    "out": [
+      "application/pilot.json"
+    ],
+    "ram": 2400
+  }
+}

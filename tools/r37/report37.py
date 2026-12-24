@@ -9,7 +9,7 @@ from pathlib import Path
 from base37 import D,TOP,sha,get,write,SEEDS
 
 DEST=TOP/'experiments/r37'
-REPORTS=dict(force='burden/report',forcecontrol='burden/loop/report',
+REPORTS=dict(service='application/report',force='burden/report',forcecontrol='burden/loop/report',
         live='online/report',solo='online/episodes/report',delay='latency/report',
         audit='audit/ambiguity_primary',common='audit/ambiguity_new',
         held='moments/fresh/report',endpoints='moments/fresh/control/report',

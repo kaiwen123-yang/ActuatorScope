@@ -1,0 +1,17 @@
+{
+  "complete_receipts": {
+    "after": [
+      "budget_report",
+      "reconcile_every_stage"
+    ],
+    "args": [
+      "ledger37.py"
+    ],
+    "cpu": 1,
+    "disk": 40,
+    "out": [
+      "audit/ledger.json"
+    ],
+    "ram": 2000
+  }
+}

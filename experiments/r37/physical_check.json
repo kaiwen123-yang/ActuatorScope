@@ -1,0 +1,9 @@
+{
+  "deferred": true,
+  "ideal_identical": true,
+  "models": 4,
+  "parents": 4,
+  "shift_ms": 121,
+  "source": "bfb8027a161e52ef706e1747c21f91e7d7680ce85c63ee29810d0ad5a049938a",
+  "step_ms": 20
+}
