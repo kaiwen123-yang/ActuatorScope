@@ -1,0 +1,240 @@
+{
+  "independent": {
+    "after": [
+      "plant",
+      "source0",
+      "source1",
+      "source2",
+      "source3",
+      "source4",
+      "source5"
+    ],
+    "args": [
+      "draw37.py",
+      "verify"
+    ],
+    "cpu": 1,
+    "out": [
+      "results/distinct.json"
+    ]
+  },
+  "plant": {
+    "args": [
+      "draw37.py",
+      "pilot"
+    ],
+    "cpu": 2,
+    "out": [
+      "results/simulator.json",
+      "meta/pilot.raw.json"
+    ]
+  },
+  "source0": {
+    "after": [
+      "plant"
+    ],
+    "args": [
+      "draw37.py",
+      "valid",
+      "cal",
+      "id",
+      "heavy",
+      "idle",
+      "post",
+      "long",
+      "truechange",
+      "matched"
+    ],
+    "cpu": 3,
+    "disk": 1400,
+    "out": [
+      "meta/valid.raw.json",
+      "meta/cal.raw.json",
+      "meta/id.raw.json",
+      "meta/heavy.raw.json",
+      "meta/idle.raw.json",
+      "meta/post.raw.json",
+      "meta/long.raw.json",
+      "meta/truechange.raw.json",
+      "meta/matched.raw.json"
+    ],
+    "ram": 1800
+  },
+  "source1": {
+    "after": [
+      "plant"
+    ],
+    "args": [
+      "draw37.py",
+      "feedback",
+      "challenge",
+      "restart",
+      "future",
+      "acquire",
+      "acquire_hard",
+      "acquire_delay",
+      "acquire_future"
+    ],
+    "cpu": 3,
+    "disk": 1400,
+    "out": [
+      "meta/feedback.raw.json",
+      "meta/challenge.raw.json",
+      "meta/restart.raw.json",
+      "meta/future.raw.json",
+      "meta/acquire.raw.json",
+      "meta/acquire_hard.raw.json",
+      "meta/acquire_delay.raw.json",
+      "meta/acquire_future.raw.json"
+    ],
+    "ram": 1800
+  },
+  "source2": {
+    "after": [
+      "plant"
+    ],
+    "args": [
+      "draw37.py",
+      "train00",
+      "train04",
+      "train08",
+      "train12",
+      "train16",
+      "train20",
+      "train24",
+      "train28",
+      "train32",
+      "train36",
+      "train40",
+      "train44"
+    ],
+    "cpu": 3,
+    "disk": 1400,
+    "out": [
+      "meta/train00.raw.json",
+      "meta/train04.raw.json",
+      "meta/train08.raw.json",
+      "meta/train12.raw.json",
+      "meta/train16.raw.json",
+      "meta/train20.raw.json",
+      "meta/train24.raw.json",
+      "meta/train28.raw.json",
+      "meta/train32.raw.json",
+      "meta/train36.raw.json",
+      "meta/train40.raw.json",
+      "meta/train44.raw.json"
+    ],
+    "ram": 1800
+  },
+  "source3": {
+    "after": [
+      "plant"
+    ],
+    "args": [
+      "draw37.py",
+      "train01",
+      "train05",
+      "train09",
+      "train13",
+      "train17",
+      "train21",
+      "train25",
+      "train29",
+      "train33",
+      "train37",
+      "train41",
+      "train45"
+    ],
+    "cpu": 3,
+    "disk": 1400,
+    "out": [
+      "meta/train01.raw.json",
+      "meta/train05.raw.json",
+      "meta/train09.raw.json",
+      "meta/train13.raw.json",
+      "meta/train17.raw.json",
+      "meta/train21.raw.json",
+      "meta/train25.raw.json",
+      "meta/train29.raw.json",
+      "meta/train33.raw.json",
+      "meta/train37.raw.json",
+      "meta/train41.raw.json",
+      "meta/train45.raw.json"
+    ],
+    "ram": 1800
+  },
+  "source4": {
+    "after": [
+      "plant"
+    ],
+    "args": [
+      "draw37.py",
+      "train02",
+      "train06",
+      "train10",
+      "train14",
+      "train18",
+      "train22",
+      "train26",
+      "train30",
+      "train34",
+      "train38",
+      "train42",
+      "train46"
+    ],
+    "cpu": 3,
+    "disk": 1400,
+    "out": [
+      "meta/train02.raw.json",
+      "meta/train06.raw.json",
+      "meta/train10.raw.json",
+      "meta/train14.raw.json",
+      "meta/train18.raw.json",
+      "meta/train22.raw.json",
+      "meta/train26.raw.json",
+      "meta/train30.raw.json",
+      "meta/train34.raw.json",
+      "meta/train38.raw.json",
+      "meta/train42.raw.json",
+      "meta/train46.raw.json"
+    ],
+    "ram": 1800
+  },
+  "source5": {
+    "after": [
+      "plant"
+    ],
+    "args": [
+      "draw37.py",
+      "train03",
+      "train07",
+      "train11",
+      "train15",
+      "train19",
+      "train23",
+      "train27",
+      "train31",
+      "train35",
+      "train39",
+      "train43",
+      "train47"
+    ],
+    "cpu": 3,
+    "disk": 1400,
+    "out": [
+      "meta/train03.raw.json",
+      "meta/train07.raw.json",
+      "meta/train11.raw.json",
+      "meta/train15.raw.json",
+      "meta/train19.raw.json",
+      "meta/train23.raw.json",
+      "meta/train27.raw.json",
+      "meta/train31.raw.json",
+      "meta/train35.raw.json",
+      "meta/train39.raw.json",
+      "meta/train43.raw.json",
+      "meta/train47.raw.json"
+    ],
+    "ram": 1800
+  }
+}

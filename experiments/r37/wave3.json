@@ -1,0 +1,238 @@
+{
+  "bank00": {
+    "after": [
+      "banktest",
+      "fit0"
+    ],
+    "args": [
+      "bank37.py",
+      "pilot",
+      "cal",
+      "challenge",
+      "future",
+      "acquire_hard",
+      "acquire_future",
+      "heavy",
+      "post",
+      "truechange"
+    ],
+    "cpu": 2,
+    "disk": 2400,
+    "gpu": 3300,
+    "out": [
+      "p1/pilot.bank.json",
+      "p1/cal.bank.json",
+      "p1/challenge.bank.json",
+      "p1/future.bank.json",
+      "p1/acquire_hard.bank.json",
+      "p1/acquire_future.bank.json",
+      "p1/heavy.bank.json",
+      "p1/post.bank.json",
+      "p1/truechange.bank.json"
+    ],
+    "ram": 4000
+  },
+  "bank01": {
+    "after": [
+      "banktest",
+      "fit0"
+    ],
+    "args": [
+      "bank37.py",
+      "valid",
+      "feedback",
+      "restart",
+      "acquire",
+      "acquire_delay",
+      "id",
+      "idle",
+      "long",
+      "matched"
+    ],
+    "cpu": 2,
+    "disk": 2400,
+    "gpu": 3300,
+    "out": [
+      "p1/valid.bank.json",
+      "p1/feedback.bank.json",
+      "p1/restart.bank.json",
+      "p1/acquire.bank.json",
+      "p1/acquire_delay.bank.json",
+      "p1/id.bank.json",
+      "p1/idle.bank.json",
+      "p1/long.bank.json",
+      "p1/matched.bank.json"
+    ],
+    "ram": 4000
+  },
+  "bank10": {
+    "after": [
+      "banktest",
+      "fit1"
+    ],
+    "args": [
+      "bank37.py",
+      "train00",
+      "train04",
+      "train08",
+      "train12",
+      "train16",
+      "train20",
+      "train24",
+      "train28",
+      "train32",
+      "train36",
+      "train40",
+      "train44"
+    ],
+    "cpu": 2,
+    "disk": 2400,
+    "gpu": 3300,
+    "out": [
+      "p1/train00.bank.json",
+      "p1/train04.bank.json",
+      "p1/train08.bank.json",
+      "p1/train12.bank.json",
+      "p1/train16.bank.json",
+      "p1/train20.bank.json",
+      "p1/train24.bank.json",
+      "p1/train28.bank.json",
+      "p1/train32.bank.json",
+      "p1/train36.bank.json",
+      "p1/train40.bank.json",
+      "p1/train44.bank.json"
+    ],
+    "ram": 4000
+  },
+  "bank11": {
+    "after": [
+      "banktest",
+      "fit1"
+    ],
+    "args": [
+      "bank37.py",
+      "train02",
+      "train06",
+      "train10",
+      "train14",
+      "train18",
+      "train22",
+      "train26",
+      "train30",
+      "train34",
+      "train38",
+      "train42",
+      "train46"
+    ],
+    "cpu": 2,
+    "disk": 2400,
+    "gpu": 3300,
+    "out": [
+      "p1/train02.bank.json",
+      "p1/train06.bank.json",
+      "p1/train10.bank.json",
+      "p1/train14.bank.json",
+      "p1/train18.bank.json",
+      "p1/train22.bank.json",
+      "p1/train26.bank.json",
+      "p1/train30.bank.json",
+      "p1/train34.bank.json",
+      "p1/train38.bank.json",
+      "p1/train42.bank.json",
+      "p1/train46.bank.json"
+    ],
+    "ram": 4000
+  },
+  "bank20": {
+    "after": [
+      "banktest",
+      "fit2"
+    ],
+    "args": [
+      "bank37.py",
+      "train01",
+      "train05",
+      "train09",
+      "train13",
+      "train17",
+      "train21",
+      "train25",
+      "train29",
+      "train33",
+      "train37",
+      "train41",
+      "train45"
+    ],
+    "cpu": 2,
+    "disk": 2400,
+    "gpu": 3300,
+    "out": [
+      "p1/train01.bank.json",
+      "p1/train05.bank.json",
+      "p1/train09.bank.json",
+      "p1/train13.bank.json",
+      "p1/train17.bank.json",
+      "p1/train21.bank.json",
+      "p1/train25.bank.json",
+      "p1/train29.bank.json",
+      "p1/train33.bank.json",
+      "p1/train37.bank.json",
+      "p1/train41.bank.json",
+      "p1/train45.bank.json"
+    ],
+    "ram": 4000
+  },
+  "bank21": {
+    "after": [
+      "banktest",
+      "fit2"
+    ],
+    "args": [
+      "bank37.py",
+      "train03",
+      "train07",
+      "train11",
+      "train15",
+      "train19",
+      "train23",
+      "train27",
+      "train31",
+      "train35",
+      "train39",
+      "train43",
+      "train47"
+    ],
+    "cpu": 2,
+    "disk": 2400,
+    "gpu": 3300,
+    "out": [
+      "p1/train03.bank.json",
+      "p1/train07.bank.json",
+      "p1/train11.bank.json",
+      "p1/train15.bank.json",
+      "p1/train19.bank.json",
+      "p1/train23.bank.json",
+      "p1/train27.bank.json",
+      "p1/train31.bank.json",
+      "p1/train35.bank.json",
+      "p1/train39.bank.json",
+      "p1/train43.bank.json",
+      "p1/train47.bank.json"
+    ],
+    "ram": 4000
+  },
+  "banktest": {
+    "after": [
+      "fit0"
+    ],
+    "args": [
+      "bank37.py",
+      "audit"
+    ],
+    "cpu": 1,
+    "gpu": 3000,
+    "out": [
+      "results/bank_test.json"
+    ]
+  }
+}
