@@ -1,0 +1,3 @@
+{
+  "regenerate": {"args":["recover37.py","verify"],"cpu":1,"ram":4000,"gpu":2600,"disk":600,"out":["results/regeneration.json"]}
+}
