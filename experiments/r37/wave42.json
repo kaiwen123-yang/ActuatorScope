@@ -1,0 +1,44 @@
+{
+  "port_cpu_6101": {
+    "after": [
+      "predict_port_6101"
+    ],
+    "args": [
+      "stream_test37.py",
+      "6101"
+    ],
+    "cpu": 1,
+    "out": [
+      "results/stream_6101.json"
+    ],
+    "ram": 2900
+  },
+  "port_cpu_6102": {
+    "after": [
+      "predict_port_6102"
+    ],
+    "args": [
+      "stream_test37.py",
+      "6102"
+    ],
+    "cpu": 1,
+    "out": [
+      "results/stream_6102.json"
+    ],
+    "ram": 2900
+  },
+  "port_cpu_6103": {
+    "after": [
+      "predict_port_6103"
+    ],
+    "args": [
+      "stream_test37.py",
+      "6103"
+    ],
+    "cpu": 1,
+    "out": [
+      "results/stream_6103.json"
+    ],
+    "ram": 2900
+  }
+}
