@@ -1,0 +1,75 @@
+{
+  "timing_dense_challenge": {
+    "after": [
+      "time_support_challenge"
+    ],
+    "args": [
+      "alias37.py",
+      "challenge"
+    ],
+    "cpu": 4,
+    "out": [
+      "timing/challenge_alias.json"
+    ],
+    "ram": 3100
+  },
+  "timing_dense_feedback": {
+    "after": [
+      "time_support_feedback"
+    ],
+    "args": [
+      "alias37.py",
+      "feedback"
+    ],
+    "cpu": 4,
+    "out": [
+      "timing/feedback_alias.json"
+    ],
+    "ram": 3100
+  },
+  "timing_dense_future": {
+    "after": [
+      "time_support_future"
+    ],
+    "args": [
+      "alias37.py",
+      "future"
+    ],
+    "cpu": 4,
+    "out": [
+      "timing/future_alias.json"
+    ],
+    "ram": 3100
+  },
+  "timing_dense_restart": {
+    "after": [
+      "time_support_restart"
+    ],
+    "args": [
+      "alias37.py",
+      "restart"
+    ],
+    "cpu": 4,
+    "out": [
+      "timing/restart_alias.json"
+    ],
+    "ram": 3100
+  },
+  "timing_dense_table": {
+    "after": [
+      "timing_dense_feedback",
+      "timing_dense_challenge",
+      "timing_dense_restart",
+      "timing_dense_future"
+    ],
+    "args": [
+      "alias37.py",
+      "collect"
+    ],
+    "cpu": 1,
+    "out": [
+      "timing/sensitivity.csv",
+      "timing/sensitivity.json"
+    ]
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "refine_clock_challenge": {
+    "after": [
+      "timing_dense_challenge"
+    ],
+    "args": [
+      "alias_refine37.py",
+      "challenge"
+    ],
+    "cpu": 4,
+    "out": [
+      "timing/challenge_refined.json"
+    ],
+    "ram": 3400
+  },
+  "refine_clock_feedback": {
+    "after": [
+      "timing_dense_feedback"
+    ],
+    "args": [
+      "alias_refine37.py",
+      "feedback"
+    ],
+    "cpu": 4,
+    "out": [
+      "timing/feedback_refined.json"
+    ],
+    "ram": 3400
+  },
+  "refine_clock_future": {
+    "after": [
+      "timing_dense_future"
+    ],
+    "args": [
+      "alias_refine37.py",
+      "future"
+    ],
+    "cpu": 4,
+    "out": [
+      "timing/future_refined.json"
+    ],
+    "ram": 3400
+  },
+  "refine_clock_restart": {
+    "after": [
+      "timing_dense_restart"
+    ],
+    "args": [
+      "alias_refine37.py",
+      "restart"
+    ],
+    "cpu": 4,
+    "out": [
+      "timing/restart_refined.json"
+    ],
+    "ram": 3400
+  },
+  "refine_clock_table": {
+    "after": [
+      "refine_clock_feedback",
+      "refine_clock_challenge",
+      "refine_clock_restart",
+      "refine_clock_future"
+    ],
+    "args": [
+      "alias_refine37.py",
+      "collect"
+    ],
+    "cpu": 1,
+    "out": [
+      "timing/refined.csv",
+      "timing/witnesses.json"
+    ]
+  }
+}

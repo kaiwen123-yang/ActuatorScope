@@ -1,0 +1,93 @@
+{
+  "time_summary_all": {
+    "after": [
+      "time_support_feedback",
+      "time_support_challenge",
+      "time_support_restart",
+      "time_support_future",
+      "credit_report"
+    ],
+    "args": [
+      "timing37.py",
+      "all"
+    ],
+    "cpu": 1,
+    "out": [
+      "timing/all.json"
+    ],
+    "ram": 2800
+  },
+  "time_summary_old": {
+    "after": [
+      "time_support_feedback",
+      "time_support_challenge",
+      "time_support_restart",
+      "time_support_future"
+    ],
+    "args": [
+      "timing37.py",
+      "old"
+    ],
+    "cpu": 1,
+    "out": [
+      "timing/old.json"
+    ],
+    "ram": 2800
+  },
+  "time_support_challenge": {
+    "after": [
+      "object_challenge"
+    ],
+    "args": [
+      "timing37.py",
+      "challenge"
+    ],
+    "cpu": 4,
+    "out": [
+      "timing/challenge.json"
+    ],
+    "ram": 3000
+  },
+  "time_support_feedback": {
+    "after": [
+      "object_feedback"
+    ],
+    "args": [
+      "timing37.py",
+      "feedback"
+    ],
+    "cpu": 4,
+    "out": [
+      "timing/feedback.json"
+    ],
+    "ram": 3000
+  },
+  "time_support_future": {
+    "after": [
+      "object_future"
+    ],
+    "args": [
+      "timing37.py",
+      "future"
+    ],
+    "cpu": 4,
+    "out": [
+      "timing/future.json"
+    ],
+    "ram": 3000
+  },
+  "time_support_restart": {
+    "after": [
+      "object_restart"
+    ],
+    "args": [
+      "timing37.py",
+      "restart"
+    ],
+    "cpu": 4,
+    "out": [
+      "timing/restart.json"
+    ],
+    "ram": 3000
+  }
+}

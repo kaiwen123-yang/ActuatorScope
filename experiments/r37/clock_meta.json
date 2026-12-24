@@ -1,0 +1,94 @@
+{
+  "maximum_refinement": [
+    0.0010896819477674846,
+    1.9079594800242017e-05,
+    0.013261553029615625,
+    0.00017152552170217328
+  ],
+  "original": [
+    {
+      "data": "4586a656f149193b59f3c5dfbb139271b2a803f20a85a9751ee7fcc4b7971ee7",
+      "feasibility_flip_histories": 464,
+      "group": "feedback",
+      "mean_controller_regret_floor": 0.00019802432884730246,
+      "mean_half_diameter": 1.2283723042516077,
+      "minimum_uniform_rmse": 0.9455993527269416,
+      "multi": 1018,
+      "no_event_histories": 625,
+      "parents": 512,
+      "phase_count": 6547,
+      "ranking_flip_histories": 38,
+      "same_observations": true,
+      "source": {
+        "tools/r36/p1u_clock.py": "a200a2a2145498074bb40b4a6e8d7144d988a6252fd939d4b1c0d2ea4902a76b",
+        "tools/r37/timing37.py": "5cc84edfd45e49c3235a24e0e64827662b00458c17053d47bb571a6166b85baa"
+      },
+      "truth": "9ab1eace28d0b00953ac06079df3901f48de0bea8eef6bd9982a9fac5c5ad18a"
+    },
+    {
+      "data": "902028253fc60c624d887dcc6e458bb79a577df6341424349ac7051c8c70087b",
+      "feasibility_flip_histories": 502,
+      "group": "challenge",
+      "mean_controller_regret_floor": 4.522027240613791e-05,
+      "mean_half_diameter": 1.0980285703008843,
+      "minimum_uniform_rmse": 0.8574915792084913,
+      "multi": 1014,
+      "no_event_histories": 625,
+      "parents": 512,
+      "phase_count": 6287,
+      "ranking_flip_histories": 19,
+      "same_observations": true,
+      "source": {
+        "tools/r36/p1u_clock.py": "a200a2a2145498074bb40b4a6e8d7144d988a6252fd939d4b1c0d2ea4902a76b",
+        "tools/r37/timing37.py": "5cc84edfd45e49c3235a24e0e64827662b00458c17053d47bb571a6166b85baa"
+      },
+      "truth": "440ba93c35045746fb131980530bbf138dbb67e558027f09b783b832aba53a13"
+    },
+    {
+      "data": "2833ba4ca1fe1350f6499a0c3bdc8c3b131de1aeb517e1e0c055482367a7b9f1",
+      "feasibility_flip_histories": 504,
+      "group": "restart",
+      "mean_controller_regret_floor": 0.00019274867647940935,
+      "mean_half_diameter": 1.2068334319325085,
+      "minimum_uniform_rmse": 0.9005793761276173,
+      "multi": 1016,
+      "no_event_histories": 512,
+      "parents": 512,
+      "phase_count": 6561,
+      "ranking_flip_histories": 41,
+      "same_observations": true,
+      "source": {
+        "tools/r36/p1u_clock.py": "a200a2a2145498074bb40b4a6e8d7144d988a6252fd939d4b1c0d2ea4902a76b",
+        "tools/r37/timing37.py": "5cc84edfd45e49c3235a24e0e64827662b00458c17053d47bb571a6166b85baa"
+      },
+      "truth": "389b4e2873ee10ae3165a8190fca6ab7884af4fe7122d79ee5ec3b6aafa36927"
+    },
+    {
+      "data": "efcc32d3fec84126eb8311208d53014e761a3e938529a5e559d0ba1642ed616e",
+      "feasibility_flip_histories": 423,
+      "group": "future",
+      "mean_controller_regret_floor": 0.00014875846747573578,
+      "mean_half_diameter": 1.358856343138655,
+      "minimum_uniform_rmse": 1.0221381997256325,
+      "multi": 1016,
+      "no_event_histories": 512,
+      "parents": 512,
+      "phase_count": 6568,
+      "ranking_flip_histories": 37,
+      "same_observations": true,
+      "source": {
+        "tools/r36/p1u_clock.py": "a200a2a2145498074bb40b4a6e8d7144d988a6252fd939d4b1c0d2ea4902a76b",
+        "tools/r37/timing37.py": "5cc84edfd45e49c3235a24e0e64827662b00458c17053d47bb571a6166b85baa"
+      },
+      "truth": "cefe7cddbb4bc34101f1c379e67d5164d2f7320ed45506144c1751116807c057"
+    }
+  ],
+  "out": "64392e439200b6f4504b48430caf83a3f7b76c12c6bec193b91a5da21dcdc2ba",
+  "rows": 64,
+  "switches": [
+    344,
+    396,
+    322,
+    319
+  ]
+}
