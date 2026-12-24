@@ -1,0 +1,959 @@
+{
+  "a00_test_port": {
+    "after": [
+      "bank10",
+      "bank11",
+      "bank20",
+      "bank21"
+    ],
+    "args": [
+      "learn37.py",
+      "test",
+      "port"
+    ],
+    "cpu": 1,
+    "gpu": 10800,
+    "out": [
+      "meta/test_port_576.json"
+    ],
+    "ram": 12500
+  },
+  "a00_verify_port": {
+    "after": [
+      "a00_test_port"
+    ],
+    "args": [
+      "gradient37.py",
+      "port"
+    ],
+    "cpu": 1,
+    "gpu": 12000,
+    "out": [
+      "meta/gradient_port.json"
+    ],
+    "ram": 13000
+  },
+  "a01_test_gru37": {
+    "after": [
+      "bank10",
+      "bank11",
+      "bank20",
+      "bank21"
+    ],
+    "args": [
+      "learn37.py",
+      "test",
+      "gru37"
+    ],
+    "cpu": 1,
+    "gpu": 10800,
+    "out": [
+      "meta/test_gru37_576.json"
+    ],
+    "ram": 12500
+  },
+  "a01_verify_gru37": {
+    "after": [
+      "a01_test_gru37"
+    ],
+    "args": [
+      "gradient37.py",
+      "gru37"
+    ],
+    "cpu": 1,
+    "gpu": 12000,
+    "out": [
+      "meta/gradient_gru37.json"
+    ],
+    "ram": 13000
+  },
+  "a02_test_direct37": {
+    "after": [
+      "bank10",
+      "bank11",
+      "bank20",
+      "bank21"
+    ],
+    "args": [
+      "learn37.py",
+      "test",
+      "direct37"
+    ],
+    "cpu": 1,
+    "gpu": 10800,
+    "out": [
+      "meta/test_direct37_576.json"
+    ],
+    "ram": 12500
+  },
+  "a02_verify_direct37": {
+    "after": [
+      "a02_test_direct37"
+    ],
+    "args": [
+      "gradient37.py",
+      "direct37"
+    ],
+    "cpu": 1,
+    "gpu": 12000,
+    "out": [
+      "meta/gradient_direct37.json"
+    ],
+    "ram": 13000
+  },
+  "a03_test_nomemory": {
+    "after": [
+      "bank10",
+      "bank11",
+      "bank20",
+      "bank21"
+    ],
+    "args": [
+      "learn37.py",
+      "test",
+      "nomemory"
+    ],
+    "cpu": 1,
+    "gpu": 10800,
+    "out": [
+      "meta/test_nomemory_576.json"
+    ],
+    "ram": 12500
+  },
+  "a04_test_free": {
+    "after": [
+      "bank10",
+      "bank11",
+      "bank20",
+      "bank21"
+    ],
+    "args": [
+      "learn37.py",
+      "test",
+      "free"
+    ],
+    "cpu": 1,
+    "gpu": 10800,
+    "out": [
+      "meta/test_free_576.json"
+    ],
+    "ram": 12500
+  },
+  "a05_test_nochart": {
+    "after": [
+      "bank10",
+      "bank11",
+      "bank20",
+      "bank21"
+    ],
+    "args": [
+      "learn37.py",
+      "test",
+      "nochart"
+    ],
+    "cpu": 1,
+    "gpu": 10800,
+    "out": [
+      "meta/test_nochart_576.json"
+    ],
+    "ram": 12500
+  },
+  "a06_test_single": {
+    "after": [
+      "bank10",
+      "bank11",
+      "bank20",
+      "bank21"
+    ],
+    "args": [
+      "learn37.py",
+      "test",
+      "single"
+    ],
+    "cpu": 1,
+    "gpu": 10800,
+    "out": [
+      "meta/test_single_576.json"
+    ],
+    "ram": 12500
+  },
+  "a07_test_unpaired": {
+    "after": [
+      "bank10",
+      "bank11",
+      "bank20",
+      "bank21"
+    ],
+    "args": [
+      "learn37.py",
+      "test",
+      "unpaired"
+    ],
+    "cpu": 1,
+    "gpu": 10800,
+    "out": [
+      "meta/test_unpaired_576.json"
+    ],
+    "ram": 12500
+  },
+  "a08_test_nocost": {
+    "after": [
+      "bank10",
+      "bank11",
+      "bank20",
+      "bank21"
+    ],
+    "args": [
+      "learn37.py",
+      "test",
+      "nocost"
+    ],
+    "cpu": 1,
+    "gpu": 10800,
+    "out": [
+      "meta/test_nocost_576.json"
+    ],
+    "ram": 12500
+  },
+  "a09_test_noevidence": {
+    "after": [
+      "bank10",
+      "bank11",
+      "bank20",
+      "bank21"
+    ],
+    "args": [
+      "learn37.py",
+      "test",
+      "noevidence"
+    ],
+    "cpu": 1,
+    "gpu": 10800,
+    "out": [
+      "meta/test_noevidence_576.json"
+    ],
+    "ram": 12500
+  },
+  "a10_test_hard": {
+    "after": [
+      "bank10",
+      "bank11",
+      "bank20",
+      "bank21"
+    ],
+    "args": [
+      "learn37.py",
+      "test",
+      "hard"
+    ],
+    "cpu": 1,
+    "gpu": 10800,
+    "out": [
+      "meta/test_hard_576.json"
+    ],
+    "ram": 12500
+  },
+  "a11_test_nosensor": {
+    "after": [
+      "bank10",
+      "bank11",
+      "bank20",
+      "bank21"
+    ],
+    "args": [
+      "learn37.py",
+      "test",
+      "nosensor"
+    ],
+    "cpu": 1,
+    "gpu": 10800,
+    "out": [
+      "meta/test_nosensor_576.json"
+    ],
+    "ram": 12500
+  },
+  "b0_0_0_port": {
+    "after": [
+      "a00_test_port",
+      "a00_verify_port"
+    ],
+    "args": [
+      "learn37.py",
+      "port",
+      "6101"
+    ],
+    "cpu": 2,
+    "disk": 230,
+    "gpu": 11800,
+    "out": [
+      "models/port_6101_24_48_576.pt",
+      "models/port_6101_24_48_576.json"
+    ],
+    "ram": 19000
+  },
+  "b0_0_1_gru37": {
+    "after": [
+      "a01_test_gru37",
+      "a01_verify_gru37"
+    ],
+    "args": [
+      "learn37.py",
+      "gru37",
+      "6101"
+    ],
+    "cpu": 2,
+    "disk": 230,
+    "gpu": 11800,
+    "out": [
+      "models/gru37_6101_24_48_576.pt",
+      "models/gru37_6101_24_48_576.json"
+    ],
+    "ram": 19000
+  },
+  "b0_0_2_direct37": {
+    "after": [
+      "a02_test_direct37",
+      "a02_verify_direct37"
+    ],
+    "args": [
+      "learn37.py",
+      "direct37",
+      "6101"
+    ],
+    "cpu": 2,
+    "disk": 230,
+    "gpu": 11800,
+    "out": [
+      "models/direct37_6101_24_48_576.pt",
+      "models/direct37_6101_24_48_576.json"
+    ],
+    "ram": 19000
+  },
+  "b0_1_0_port": {
+    "after": [
+      "a00_test_port",
+      "a00_verify_port"
+    ],
+    "args": [
+      "learn37.py",
+      "port",
+      "6102"
+    ],
+    "cpu": 2,
+    "disk": 230,
+    "gpu": 11800,
+    "out": [
+      "models/port_6102_24_48_576.pt",
+      "models/port_6102_24_48_576.json"
+    ],
+    "ram": 19000
+  },
+  "b0_1_1_gru37": {
+    "after": [
+      "a01_test_gru37",
+      "a01_verify_gru37"
+    ],
+    "args": [
+      "learn37.py",
+      "gru37",
+      "6102"
+    ],
+    "cpu": 2,
+    "disk": 230,
+    "gpu": 11800,
+    "out": [
+      "models/gru37_6102_24_48_576.pt",
+      "models/gru37_6102_24_48_576.json"
+    ],
+    "ram": 19000
+  },
+  "b0_1_2_direct37": {
+    "after": [
+      "a02_test_direct37",
+      "a02_verify_direct37"
+    ],
+    "args": [
+      "learn37.py",
+      "direct37",
+      "6102"
+    ],
+    "cpu": 2,
+    "disk": 230,
+    "gpu": 11800,
+    "out": [
+      "models/direct37_6102_24_48_576.pt",
+      "models/direct37_6102_24_48_576.json"
+    ],
+    "ram": 19000
+  },
+  "b0_2_0_port": {
+    "after": [
+      "a00_test_port",
+      "a00_verify_port"
+    ],
+    "args": [
+      "learn37.py",
+      "port",
+      "6103"
+    ],
+    "cpu": 2,
+    "disk": 230,
+    "gpu": 11800,
+    "out": [
+      "models/port_6103_24_48_576.pt",
+      "models/port_6103_24_48_576.json"
+    ],
+    "ram": 19000
+  },
+  "b0_2_1_gru37": {
+    "after": [
+      "a01_test_gru37",
+      "a01_verify_gru37"
+    ],
+    "args": [
+      "learn37.py",
+      "gru37",
+      "6103"
+    ],
+    "cpu": 2,
+    "disk": 230,
+    "gpu": 11800,
+    "out": [
+      "models/gru37_6103_24_48_576.pt",
+      "models/gru37_6103_24_48_576.json"
+    ],
+    "ram": 19000
+  },
+  "b0_2_2_direct37": {
+    "after": [
+      "a02_test_direct37",
+      "a02_verify_direct37"
+    ],
+    "args": [
+      "learn37.py",
+      "direct37",
+      "6103"
+    ],
+    "cpu": 2,
+    "disk": 230,
+    "gpu": 11800,
+    "out": [
+      "models/direct37_6103_24_48_576.pt",
+      "models/direct37_6103_24_48_576.json"
+    ],
+    "ram": 19000
+  },
+  "b1_0_0_nomemory": {
+    "after": [
+      "a03_test_nomemory",
+      "a00_verify_port"
+    ],
+    "args": [
+      "learn37.py",
+      "nomemory",
+      "6101"
+    ],
+    "cpu": 2,
+    "disk": 230,
+    "gpu": 11800,
+    "out": [
+      "models/nomemory_6101_24_48_576.pt",
+      "models/nomemory_6101_24_48_576.json"
+    ],
+    "ram": 19000
+  },
+  "b1_0_1_free": {
+    "after": [
+      "a04_test_free",
+      "a00_verify_port"
+    ],
+    "args": [
+      "learn37.py",
+      "free",
+      "6101"
+    ],
+    "cpu": 2,
+    "disk": 230,
+    "gpu": 11800,
+    "out": [
+      "models/free_6101_24_48_576.pt",
+      "models/free_6101_24_48_576.json"
+    ],
+    "ram": 19000
+  },
+  "b1_0_2_nochart": {
+    "after": [
+      "a05_test_nochart",
+      "a00_verify_port"
+    ],
+    "args": [
+      "learn37.py",
+      "nochart",
+      "6101"
+    ],
+    "cpu": 2,
+    "disk": 230,
+    "gpu": 11800,
+    "out": [
+      "models/nochart_6101_24_48_576.pt",
+      "models/nochart_6101_24_48_576.json"
+    ],
+    "ram": 19000
+  },
+  "b1_1_0_nomemory": {
+    "after": [
+      "a03_test_nomemory",
+      "a00_verify_port"
+    ],
+    "args": [
+      "learn37.py",
+      "nomemory",
+      "6102"
+    ],
+    "cpu": 2,
+    "disk": 230,
+    "gpu": 11800,
+    "out": [
+      "models/nomemory_6102_24_48_576.pt",
+      "models/nomemory_6102_24_48_576.json"
+    ],
+    "ram": 19000
+  },
+  "b1_1_1_free": {
+    "after": [
+      "a04_test_free",
+      "a00_verify_port"
+    ],
+    "args": [
+      "learn37.py",
+      "free",
+      "6102"
+    ],
+    "cpu": 2,
+    "disk": 230,
+    "gpu": 11800,
+    "out": [
+      "models/free_6102_24_48_576.pt",
+      "models/free_6102_24_48_576.json"
+    ],
+    "ram": 19000
+  },
+  "b1_1_2_nochart": {
+    "after": [
+      "a05_test_nochart",
+      "a00_verify_port"
+    ],
+    "args": [
+      "learn37.py",
+      "nochart",
+      "6102"
+    ],
+    "cpu": 2,
+    "disk": 230,
+    "gpu": 11800,
+    "out": [
+      "models/nochart_6102_24_48_576.pt",
+      "models/nochart_6102_24_48_576.json"
+    ],
+    "ram": 19000
+  },
+  "b1_2_0_nomemory": {
+    "after": [
+      "a03_test_nomemory",
+      "a00_verify_port"
+    ],
+    "args": [
+      "learn37.py",
+      "nomemory",
+      "6103"
+    ],
+    "cpu": 2,
+    "disk": 230,
+    "gpu": 11800,
+    "out": [
+      "models/nomemory_6103_24_48_576.pt",
+      "models/nomemory_6103_24_48_576.json"
+    ],
+    "ram": 19000
+  },
+  "b1_2_1_free": {
+    "after": [
+      "a04_test_free",
+      "a00_verify_port"
+    ],
+    "args": [
+      "learn37.py",
+      "free",
+      "6103"
+    ],
+    "cpu": 2,
+    "disk": 230,
+    "gpu": 11800,
+    "out": [
+      "models/free_6103_24_48_576.pt",
+      "models/free_6103_24_48_576.json"
+    ],
+    "ram": 19000
+  },
+  "b1_2_2_nochart": {
+    "after": [
+      "a05_test_nochart",
+      "a00_verify_port"
+    ],
+    "args": [
+      "learn37.py",
+      "nochart",
+      "6103"
+    ],
+    "cpu": 2,
+    "disk": 230,
+    "gpu": 11800,
+    "out": [
+      "models/nochart_6103_24_48_576.pt",
+      "models/nochart_6103_24_48_576.json"
+    ],
+    "ram": 19000
+  },
+  "b2_0_0_single": {
+    "after": [
+      "a06_test_single",
+      "a00_verify_port"
+    ],
+    "args": [
+      "learn37.py",
+      "single",
+      "6101"
+    ],
+    "cpu": 2,
+    "disk": 230,
+    "gpu": 11800,
+    "out": [
+      "models/single_6101_24_48_576.pt",
+      "models/single_6101_24_48_576.json"
+    ],
+    "ram": 19000
+  },
+  "b2_0_1_unpaired": {
+    "after": [
+      "a07_test_unpaired",
+      "a00_verify_port"
+    ],
+    "args": [
+      "learn37.py",
+      "unpaired",
+      "6101"
+    ],
+    "cpu": 2,
+    "disk": 230,
+    "gpu": 11800,
+    "out": [
+      "models/unpaired_6101_24_48_576.pt",
+      "models/unpaired_6101_24_48_576.json"
+    ],
+    "ram": 19000
+  },
+  "b2_0_2_nocost": {
+    "after": [
+      "a08_test_nocost",
+      "a00_verify_port"
+    ],
+    "args": [
+      "learn37.py",
+      "nocost",
+      "6101"
+    ],
+    "cpu": 2,
+    "disk": 230,
+    "gpu": 11800,
+    "out": [
+      "models/nocost_6101_24_48_576.pt",
+      "models/nocost_6101_24_48_576.json"
+    ],
+    "ram": 19000
+  },
+  "b2_1_0_single": {
+    "after": [
+      "a06_test_single",
+      "a00_verify_port"
+    ],
+    "args": [
+      "learn37.py",
+      "single",
+      "6102"
+    ],
+    "cpu": 2,
+    "disk": 230,
+    "gpu": 11800,
+    "out": [
+      "models/single_6102_24_48_576.pt",
+      "models/single_6102_24_48_576.json"
+    ],
+    "ram": 19000
+  },
+  "b2_1_1_unpaired": {
+    "after": [
+      "a07_test_unpaired",
+      "a00_verify_port"
+    ],
+    "args": [
+      "learn37.py",
+      "unpaired",
+      "6102"
+    ],
+    "cpu": 2,
+    "disk": 230,
+    "gpu": 11800,
+    "out": [
+      "models/unpaired_6102_24_48_576.pt",
+      "models/unpaired_6102_24_48_576.json"
+    ],
+    "ram": 19000
+  },
+  "b2_1_2_nocost": {
+    "after": [
+      "a08_test_nocost",
+      "a00_verify_port"
+    ],
+    "args": [
+      "learn37.py",
+      "nocost",
+      "6102"
+    ],
+    "cpu": 2,
+    "disk": 230,
+    "gpu": 11800,
+    "out": [
+      "models/nocost_6102_24_48_576.pt",
+      "models/nocost_6102_24_48_576.json"
+    ],
+    "ram": 19000
+  },
+  "b2_2_0_single": {
+    "after": [
+      "a06_test_single",
+      "a00_verify_port"
+    ],
+    "args": [
+      "learn37.py",
+      "single",
+      "6103"
+    ],
+    "cpu": 2,
+    "disk": 230,
+    "gpu": 11800,
+    "out": [
+      "models/single_6103_24_48_576.pt",
+      "models/single_6103_24_48_576.json"
+    ],
+    "ram": 19000
+  },
+  "b2_2_1_unpaired": {
+    "after": [
+      "a07_test_unpaired",
+      "a00_verify_port"
+    ],
+    "args": [
+      "learn37.py",
+      "unpaired",
+      "6103"
+    ],
+    "cpu": 2,
+    "disk": 230,
+    "gpu": 11800,
+    "out": [
+      "models/unpaired_6103_24_48_576.pt",
+      "models/unpaired_6103_24_48_576.json"
+    ],
+    "ram": 19000
+  },
+  "b2_2_2_nocost": {
+    "after": [
+      "a08_test_nocost",
+      "a00_verify_port"
+    ],
+    "args": [
+      "learn37.py",
+      "nocost",
+      "6103"
+    ],
+    "cpu": 2,
+    "disk": 230,
+    "gpu": 11800,
+    "out": [
+      "models/nocost_6103_24_48_576.pt",
+      "models/nocost_6103_24_48_576.json"
+    ],
+    "ram": 19000
+  },
+  "b3_0_0_noevidence": {
+    "after": [
+      "a09_test_noevidence",
+      "a00_verify_port"
+    ],
+    "args": [
+      "learn37.py",
+      "noevidence",
+      "6101"
+    ],
+    "cpu": 2,
+    "disk": 230,
+    "gpu": 11800,
+    "out": [
+      "models/noevidence_6101_24_48_576.pt",
+      "models/noevidence_6101_24_48_576.json"
+    ],
+    "ram": 19000
+  },
+  "b3_0_1_hard": {
+    "after": [
+      "a10_test_hard",
+      "a00_verify_port"
+    ],
+    "args": [
+      "learn37.py",
+      "hard",
+      "6101"
+    ],
+    "cpu": 2,
+    "disk": 230,
+    "gpu": 11800,
+    "out": [
+      "models/hard_6101_24_48_576.pt",
+      "models/hard_6101_24_48_576.json"
+    ],
+    "ram": 19000
+  },
+  "b3_0_2_nosensor": {
+    "after": [
+      "a11_test_nosensor",
+      "a00_verify_port"
+    ],
+    "args": [
+      "learn37.py",
+      "nosensor",
+      "6101"
+    ],
+    "cpu": 2,
+    "disk": 230,
+    "gpu": 11800,
+    "out": [
+      "models/nosensor_6101_24_48_576.pt",
+      "models/nosensor_6101_24_48_576.json"
+    ],
+    "ram": 19000
+  },
+  "b3_1_0_noevidence": {
+    "after": [
+      "a09_test_noevidence",
+      "a00_verify_port"
+    ],
+    "args": [
+      "learn37.py",
+      "noevidence",
+      "6102"
+    ],
+    "cpu": 2,
+    "disk": 230,
+    "gpu": 11800,
+    "out": [
+      "models/noevidence_6102_24_48_576.pt",
+      "models/noevidence_6102_24_48_576.json"
+    ],
+    "ram": 19000
+  },
+  "b3_1_1_hard": {
+    "after": [
+      "a10_test_hard",
+      "a00_verify_port"
+    ],
+    "args": [
+      "learn37.py",
+      "hard",
+      "6102"
+    ],
+    "cpu": 2,
+    "disk": 230,
+    "gpu": 11800,
+    "out": [
+      "models/hard_6102_24_48_576.pt",
+      "models/hard_6102_24_48_576.json"
+    ],
+    "ram": 19000
+  },
+  "b3_1_2_nosensor": {
+    "after": [
+      "a11_test_nosensor",
+      "a00_verify_port"
+    ],
+    "args": [
+      "learn37.py",
+      "nosensor",
+      "6102"
+    ],
+    "cpu": 2,
+    "disk": 230,
+    "gpu": 11800,
+    "out": [
+      "models/nosensor_6102_24_48_576.pt",
+      "models/nosensor_6102_24_48_576.json"
+    ],
+    "ram": 19000
+  },
+  "b3_2_0_noevidence": {
+    "after": [
+      "a09_test_noevidence",
+      "a00_verify_port"
+    ],
+    "args": [
+      "learn37.py",
+      "noevidence",
+      "6103"
+    ],
+    "cpu": 2,
+    "disk": 230,
+    "gpu": 11800,
+    "out": [
+      "models/noevidence_6103_24_48_576.pt",
+      "models/noevidence_6103_24_48_576.json"
+    ],
+    "ram": 19000
+  },
+  "b3_2_1_hard": {
+    "after": [
+      "a10_test_hard",
+      "a00_verify_port"
+    ],
+    "args": [
+      "learn37.py",
+      "hard",
+      "6103"
+    ],
+    "cpu": 2,
+    "disk": 230,
+    "gpu": 11800,
+    "out": [
+      "models/hard_6103_24_48_576.pt",
+      "models/hard_6103_24_48_576.json"
+    ],
+    "ram": 19000
+  },
+  "b3_2_2_nosensor": {
+    "after": [
+      "a11_test_nosensor",
+      "a00_verify_port"
+    ],
+    "args": [
+      "learn37.py",
+      "nosensor",
+      "6103"
+    ],
+    "cpu": 2,
+    "disk": 230,
+    "gpu": 11800,
+    "out": [
+      "models/nosensor_6103_24_48_576.pt",
+      "models/nosensor_6103_24_48_576.json"
+    ],
+    "ram": 19000
+  }
+}
