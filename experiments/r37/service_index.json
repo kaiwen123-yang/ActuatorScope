@@ -1,0 +1,42 @@
+{
+  "source": "320cab34dd6cd99b8d5884e3a58d495b317084b221490feb7bc9f7ed8c7c9d17",
+  "tables": {
+    "clock.csv": {
+      "original": "b705e706f9a062695594c49c59715add5ca90cd5c27ae6670276fc4cc3897bab",
+      "parts": {
+        "service_clock.csv": {
+          "rows": 36,
+          "sha": "6aaf9a839f9b2cd6b90140dea7c8b8c06ca35ebbc51fe0db4caa8300a82dd6e6"
+        }
+      }
+    },
+    "seeds.csv": {
+      "original": "5cb312077bff0b3f21512cc16a07fa8460867089aa76828bd1c8f60e755a1c70",
+      "parts": {
+        "service_seeds.csv": {
+          "rows": 100,
+          "sha": "6883db8634b33924f923fcb7e5e92f0c1256fc3b0f27cd374dd38ec44148ba26"
+        }
+      }
+    },
+    "tails.csv": {
+      "original": "0cc6cf5d7b922c2bd4fdb2d17bd4857d10dd9939d098e824b5cd3e1830d1e8f7",
+      "parts": {
+        "service_tails.csv": {
+          "rows": 72,
+          "sha": "429e1cce35eefeffc1aec5ac8d80dc4b84cd5bcc4e4e8e1ea21b1b6853baf39c"
+        }
+      }
+    },
+    "tests.csv": {
+      "original": "183e7d392a1a76dc68157a508836525487a46f91d0a1ca5a468dcf7f93044457",
+      "parts": {
+        "service_tests.csv": {
+          "rows": 228,
+          "sha": "ac62b009c4d688facd3620c80259480ece76c00f8f75a3975cd6859715a30f23"
+        }
+      }
+    }
+  },
+  "task": "budget_report"
+}
