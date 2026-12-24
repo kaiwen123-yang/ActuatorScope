@@ -1,0 +1,21 @@
+{
+  "cache": {
+    "content": {
+      "e26api.json": {
+        "blob": "e1d5e37df1daac045e400dd1aa37f1e39a70d3f3",
+        "bytes": 992,
+        "sha": "d6b9e5e14e3267e7ab7559166419c5535041450eb3c42cb87256dc783920609a"
+      },
+      "e26k.json": {
+        "blob": "7f04f1f45d336db162f4d25c059113f63bf3d18e",
+        "bytes": 4565,
+        "sha": "f7c1607b125adca4d105740671c04a7aae0fb485c6eaeb6b14e4e107ca5ff05c"
+      }
+    },
+    "revision": "ebca9cc075cb9411f8b0ab2466758c00e9ffb86a"
+  },
+  "scan": {
+    "count": 3598,
+    "groups": []
+  }
+}
