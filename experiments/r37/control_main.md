@@ -35,6 +35,10 @@ port 用 pulse 时实际 RMS 为 21.895 mrad，shape 为 22.143 mrad。shape 相
 
 [完整对照](dense_interval.csv) · [预定与诊断下界](dense_interval_tests.csv) · [优化种子](dense_interval_seeds.csv) · [指纹](dense_index.json)
 
+![port、GRU、equal 和物理方案的跟踪改善与实际负担变化](c6_tradeoff.svg)
+
+两图均从公开表提取原始数值，复算用 [figures37](../../tools/r37/figures37.py)。
+
 ## 3　另四组新对象和新参考
 
 [C4 设计](transfer.md)。四个独立根共 1024 父。留出 F1/F2 预报在 600 ms 计分。真实控制使用共同的 dev，和前表的五个任务分开。port 与 GRU 的轨迹误差分别为 5.5760、5.5449 mrad，均不及旧 equal 的 5.2920。对应性能预报误差为 2.0463、2.0472、1.9830 mrad。实际执行 shape 时收益分别为 8.0671、7.8187、7.8023 mrad，负担增加率为 29.59%、30.21%、28.87%。预报排名和实际控制效果不一致。未将 B2 反馈接续的效果填入此表。

@@ -1,8 +1,10 @@
 # 在发指令以前，预报电机会怎样带动负载
 
-**AS-R37P2A · 2026-12-24 · D57 合成开发进行中。** 主干三种架构各三份已签收。port 的 P1 为 32/68，P2 为 26/40，相对同信息 GRU 分别为 2/17 和 1/8。重启后预载交互仍弱于零交互。已接续反馈监督、任意时刻机电更新和连续重规划。 [当期证据](experiments/r37/primary.md) · [六条研究任务](experiments/r37/README.md) · [协议](experiments/r37/protocol.md) · [接续](docs/17_并行执行提示词.md)。实物与正式封存关闭。
+**AS-R37V2 · 2026-12-24 · R37 联合研究在 D57 运行。** B1 主判、主动辨识和基础控制已签收。新状态与区间转移接入同一个虚拟执行器。核心实验和交接共用 R37 的运行清单，先查回执与已有 tmux。 [当期证据](experiments/r37/handoff.md) · [六条研究任务](experiments/r37/README.md) · [协议](experiments/r37/protocol.md) · [接续](docs/17_并行执行提示词.md)。实物与正式封存关闭。
 
 ## R37 方法
+
+[同一控制器换世界模型](experiments/r37/control_main.md)和 [实收报文能否改变动作](experiments/r37/evidence.md)说明两种分离。状态提早更新可能只降低预报误差；换控制器可能改变跟踪与负担之间的取舍。下一步用独立开发根检验 [帧内力的时间分布](experiments/r37/physics.md)和 [求解期间的反馈](experiments/r37/two_rate.md)。
 
 主干的局部交互优势尚不能解释控制优势。当前检验 [机电状态的更新时间](experiments/r37/query.md)、[反馈监督](experiments/r37/credit.md)、[更换后续反馈策略的实际代价](experiments/r37/suffix.md)。
 

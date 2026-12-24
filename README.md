@@ -1,8 +1,10 @@
 # ActuatorScope
 
-**AS-R37P2A · 2026-12-24 · D57 合成开发进行中。** 主干三种架构各三份已签收。port 的 P1 为 32/68，P2 为 26/40，相对同信息 GRU 分别为 2/17 和 1/8。重启后预载交互仍弱于零交互。已接续反馈监督、任意时刻机电更新和连续重规划。 [当期证据](experiments/r37/primary.md) · [六条研究任务](experiments/r37/README.md) · [协议](experiments/r37/protocol.md) · [接续](docs/17_并行执行提示词.md)。实物与正式封存关闭。
+**AS-R37V2 · 2026-12-24 · R37 联合研究在 D57 运行。** B1 主判、主动辨识和基础控制已签收。新状态与区间转移接入同一个虚拟执行器。核心实验和交接共用 R37 的运行清单，先查回执与已有 tmux。 [当期证据](experiments/r37/handoff.md) · [六条研究任务](experiments/r37/README.md) · [协议](experiments/r37/protocol.md) · [接续](docs/17_并行执行提示词.md)。实物与正式封存关闭。
 
 [单电机调用与计时](experiments/r37/stream.md) · [控制方案替换与重演](experiments/r37/suffix.md) · [运行与复算](experiments/r37/handoff.md) · [工作日志](logs/daily/)
+
+[P1/P2 配对差图](experiments/r37/b1_paired.svg) · [帧内筛选的收益和负担图](experiments/r37/c6_tradeoff.svg) · [单轴联合接口](experiments/r37/online.md) · [计算期间的控制](experiments/r37/two_rate.md)
 
 ## 本轮要回答的问题
 

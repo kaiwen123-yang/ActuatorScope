@@ -1,8 +1,12 @@
 # ActuatorScope 协作约定
 
-**AS-R37P2A · 2026-12-24 · D57 合成开发进行中。** 主干三种架构各三份已签收。port 的 P1 为 32/68，P2 为 26/40，相对同信息 GRU 分别为 2/17 和 1/8。重启后预载交互仍弱于零交互。已接续反馈监督、任意时刻机电更新和连续重规划。 [当期证据](experiments/r37/primary.md) · [六条研究任务](experiments/r37/README.md) · [协议](experiments/r37/protocol.md) · [接续](docs/17_并行执行提示词.md)。实物与正式封存关闭。
+**AS-R37V2 · 2026-12-24 · R37 联合研究在 D57 运行。** B1 主判、主动辨识和基础控制已签收。新状态与区间转移接入同一个虚拟执行器。核心实验和交接共用 R37 的运行清单，先查回执与已有 tmux。 [当期证据](experiments/r37/handoff.md) · [六条研究任务](experiments/r37/README.md) · [协议](experiments/r37/protocol.md) · [接续](docs/17_并行执行提示词.md)。实物与正式封存关闭。
 
 先看[当前进度](experiments/r37/README.md)、[协议](experiments/r37/protocol.md)、[计划](docs/09_研究主线与执行计划.md)、[接续](docs/17_并行执行提示词.md)和[最近日志](logs/daily/)。授权包含 P1 剩余问题、P2 未见反馈律、A/B/C 联合开发、仿真控制诊断、并行训练与复算、发布核验及可重建冗余清理。正式封存与实物全部关闭。真实接线、使能、运动、加载、新采集或接触试验须先单独讨论。
+
+## 当前数据与权限
+
+[主结果](experiments/r37/primary.md)、[A 时序](experiments/r37/evidence.md)、[独立复算与更正](experiments/r37/validation.md)、[C 代价](experiments/r37/control_main.md) 已经完成。不能用三种子内部重复扩大父数。新增 [B6 区间转移](experiments/r37/physics.md)、[与 B4 的组合](experiments/r37/fresh.md)、[新控制交叉](experiments/r37/fresh_control.md)、[单实例](experiments/r37/online.md) 和 [计算延迟](experiments/r37/two_rate.md) 按独立表判读。单实例 CPU 的第一版两份 6101 报告作废，改查 wave78。旧的进程成功状态不能替代数值核验。
 
 ## 研究目标与本轮范围
 

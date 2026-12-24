@@ -1,0 +1,260 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1260" height="1490" viewBox="0 0 1260 1490" role="img" aria-labelledby="title desc">
+<title id="title">相同观测下，port 在哪些任务比 GRU 更准？</title>
+<desc id="desc">25 项直接配对。横轴向右有利于 port。P1 两项交互与 P2 一项轨迹的同时下界超过零。</desc>
+<style>text{font-family:Inter,"Noto Sans CJK SC","Microsoft YaHei","PingFang SC",sans-serif;font-variant-numeric:tabular-nums}</style>
+<rect x="0" y="0" width="1260" height="1490" fill="#FFFFFF" rx="0"/>
+<rect x="0" y="0" width="1260" height="9" fill="#00735D" rx="0"/>
+<text x="48.00" y="49.00" font-size="16" fill="#506677" font-weight="700" text-anchor="start">ACTUATORSCOPE    /    R37     ·     B1     /     01</text>
+<text x="48.00" y="101.00" font-size="35" fill="#112D3E" font-weight="700" text-anchor="start">相同观测下，port 在哪些任务比 GRU 更准？</text>
+<text x="48.00" y="140.00" font-size="19" fill="#506677" font-weight="400" text-anchor="start">比较相同的设备父。点为 GRU 误差减 port 误差，线段为各自家族同时校正的双侧区间，单位 mrad。</text>
+<circle cx="59.00" cy="181" r="6" fill="#00735D" stroke="#00735D" stroke-width="2.6"/>
+<text x="76.00" y="187.00" font-size="17" fill="#112D3E" font-weight="400" text-anchor="start">区间在零右侧</text>
+<circle cx="300.00" cy="181" r="6" fill="#FFFFFF" stroke="#506677" stroke-width="2.6"/>
+<text x="317.00" y="187.00" font-size="17" fill="#112D3E" font-weight="400" text-anchor="start">含零</text>
+<rect x="451" y="175" width="12" height="12" fill="#A53C15" rx="0"/>
+<text x="474.00" y="187.00" font-size="17" fill="#112D3E" font-weight="400" text-anchor="start">区间在零左侧</text>
+<text x="1207.00" y="187.00" font-size="17" fill="#506677" font-weight="400" text-anchor="end">三种子先在父内平均</text>
+<text x="270.00" y="229.00" font-size="16" fill="#506677" font-weight="400" text-anchor="middle">-0.3</text>
+<text x="358.00" y="229.00" font-size="16" fill="#506677" font-weight="400" text-anchor="middle">-0.2</text>
+<text x="446.00" y="229.00" font-size="16" fill="#506677" font-weight="400" text-anchor="middle">-0.1</text>
+<text x="534.00" y="229.00" font-size="16" fill="#506677" font-weight="400" text-anchor="middle">0</text>
+<text x="622.00" y="229.00" font-size="16" fill="#506677" font-weight="400" text-anchor="middle">+0.1</text>
+<text x="710.00" y="229.00" font-size="16" fill="#506677" font-weight="400" text-anchor="middle">+0.2</text>
+<text x="798.00" y="229.00" font-size="16" fill="#506677" font-weight="400" text-anchor="middle">+0.3</text>
+<text x="886.00" y="229.00" font-size="16" fill="#506677" font-weight="400" text-anchor="middle">+0.4</text>
+<text x="1080.00" y="230.00" font-size="17" fill="#506677" font-weight="400" text-anchor="end">差值</text>
+<text x="1206.00" y="230.00" font-size="17" fill="#506677" font-weight="400" text-anchor="end">下界</text>
+<rect x="39" y="252" width="1182" height="37" fill="#F2F6F8" rx="4"/>
+<text x="54.00" y="277.00" font-size="18" fill="#112D3E" font-weight="700" text-anchor="start">P1   七个动作作用差</text>
+<text x="1204.00" y="277.00" font-size="16" fill="#506677" font-weight="400" text-anchor="end">每组 1024 个独立父</text>
+<line x1="270.00" y1="290.00" x2="270.00" y2="542.00" stroke="#D7E3E8" stroke-width="1" stroke-linecap="round"/>
+<line x1="358.00" y1="290.00" x2="358.00" y2="542.00" stroke="#D7E3E8" stroke-width="1" stroke-linecap="round"/>
+<line x1="446.00" y1="290.00" x2="446.00" y2="542.00" stroke="#D7E3E8" stroke-width="1" stroke-linecap="round"/>
+<line x1="534.00" y1="290.00" x2="534.00" y2="542.00" stroke="#506677" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="622.00" y1="290.00" x2="622.00" y2="542.00" stroke="#D7E3E8" stroke-width="1" stroke-linecap="round"/>
+<line x1="710.00" y1="290.00" x2="710.00" y2="542.00" stroke="#D7E3E8" stroke-width="1" stroke-linecap="round"/>
+<line x1="798.00" y1="290.00" x2="798.00" y2="542.00" stroke="#D7E3E8" stroke-width="1" stroke-linecap="round"/>
+<line x1="886.00" y1="290.00" x2="886.00" y2="542.00" stroke="#D7E3E8" stroke-width="1" stroke-linecap="round"/>
+<text x="56.00" y="314.00" font-size="17" fill="#112D3E" font-weight="400" text-anchor="start">混合</text>
+<line x1="378.64" y1="308.00" x2="552.48" y2="308.00" stroke="#506677" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="378.64" y1="303.00" x2="378.64" y2="313.00" stroke="#506677" stroke-width="2" stroke-linecap="round"/>
+<line x1="552.48" y1="303.00" x2="552.48" y2="313.00" stroke="#506677" stroke-width="2" stroke-linecap="round"/>
+<circle cx="465.56" cy="308" r="5" fill="#FFFFFF" stroke="#506677" stroke-width="2.6"/>
+<text x="1080.00" y="314.00" font-size="17" fill="#506677" font-weight="700" text-anchor="end">-0.0778</text>
+<text x="1206.00" y="314.00" font-size="17" fill="#112D3E" font-weight="400" text-anchor="end">-0.1765</text>
+<text x="56.00" y="350.00" font-size="17" fill="#112D3E" font-weight="400" text-anchor="start">重载组合</text>
+<line x1="296.38" y1="344.00" x2="468.68" y2="344.00" stroke="#A53C15" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="296.38" y1="339.00" x2="296.38" y2="349.00" stroke="#A53C15" stroke-width="2" stroke-linecap="round"/>
+<line x1="468.68" y1="339.00" x2="468.68" y2="349.00" stroke="#A53C15" stroke-width="2" stroke-linecap="round"/>
+<rect x="377.53" y="339" width="10" height="10" fill="#A53C15" rx="0"/>
+<text x="1080.00" y="350.00" font-size="17" fill="#A53C15" font-weight="700" text-anchor="end">-0.1721</text>
+<text x="1206.00" y="350.00" font-size="17" fill="#112D3E" font-weight="400" text-anchor="end">-0.2700</text>
+<text x="56.00" y="386.00" font-size="17" fill="#112D3E" font-weight="400" text-anchor="start">未重启</text>
+<line x1="442.42" y1="380.00" x2="583.79" y2="380.00" stroke="#506677" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="442.42" y1="375.00" x2="442.42" y2="385.00" stroke="#506677" stroke-width="2" stroke-linecap="round"/>
+<line x1="583.79" y1="375.00" x2="583.79" y2="385.00" stroke="#506677" stroke-width="2" stroke-linecap="round"/>
+<circle cx="513.10" cy="380" r="5" fill="#FFFFFF" stroke="#506677" stroke-width="2.6"/>
+<text x="1080.00" y="386.00" font-size="17" fill="#506677" font-weight="700" text-anchor="end">-0.0237</text>
+<text x="1206.00" y="386.00" font-size="17" fill="#112D3E" font-weight="400" text-anchor="end">-0.1041</text>
+<text x="56.00" y="422.00" font-size="17" fill="#112D3E" font-weight="400" text-anchor="start">重启五拍</text>
+<line x1="389.64" y1="416.00" x2="520.18" y2="416.00" stroke="#A53C15" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="389.64" y1="411.00" x2="389.64" y2="421.00" stroke="#A53C15" stroke-width="2" stroke-linecap="round"/>
+<line x1="520.18" y1="411.00" x2="520.18" y2="421.00" stroke="#A53C15" stroke-width="2" stroke-linecap="round"/>
+<rect x="449.91" y="411" width="10" height="10" fill="#A53C15" rx="0"/>
+<text x="1080.00" y="422.00" font-size="17" fill="#A53C15" font-weight="700" text-anchor="end">-0.0899</text>
+<text x="1206.00" y="422.00" font-size="17" fill="#112D3E" font-weight="400" text-anchor="end">-0.1640</text>
+<text x="56.00" y="458.00" font-size="17" fill="#112D3E" font-weight="400" text-anchor="start">长静置后重启</text>
+<line x1="408.49" y1="452.00" x2="535.35" y2="452.00" stroke="#506677" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="408.49" y1="447.00" x2="408.49" y2="457.00" stroke="#506677" stroke-width="2" stroke-linecap="round"/>
+<line x1="535.35" y1="447.00" x2="535.35" y2="457.00" stroke="#506677" stroke-width="2" stroke-linecap="round"/>
+<circle cx="471.92" cy="452" r="5" fill="#FFFFFF" stroke="#506677" stroke-width="2.6"/>
+<text x="1080.00" y="458.00" font-size="17" fill="#506677" font-weight="700" text-anchor="end">-0.0705</text>
+<text x="1206.00" y="458.00" font-size="17" fill="#112D3E" font-weight="400" text-anchor="end">-0.1426</text>
+<text x="56.00" y="494.00" font-size="17" fill="#112D3E" font-weight="400" text-anchor="start">静置中换载</text>
+<line x1="487.70" y1="488.00" x2="642.80" y2="488.00" stroke="#506677" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="487.70" y1="483.00" x2="487.70" y2="493.00" stroke="#506677" stroke-width="2" stroke-linecap="round"/>
+<line x1="642.80" y1="483.00" x2="642.80" y2="493.00" stroke="#506677" stroke-width="2" stroke-linecap="round"/>
+<circle cx="565.25" cy="488" r="5" fill="#FFFFFF" stroke="#506677" stroke-width="2.6"/>
+<text x="1080.00" y="494.00" font-size="17" fill="#506677" font-weight="700" text-anchor="end">+0.0355</text>
+<text x="1206.00" y="494.00" font-size="17" fill="#112D3E" font-weight="400" text-anchor="end">-0.0526</text>
+<text x="56.00" y="530.00" font-size="17" fill="#112D3E" font-weight="400" text-anchor="start">匹配机理</text>
+<line x1="493.86" y1="524.00" x2="533.62" y2="524.00" stroke="#A53C15" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="493.86" y1="519.00" x2="493.86" y2="529.00" stroke="#A53C15" stroke-width="2" stroke-linecap="round"/>
+<line x1="533.62" y1="519.00" x2="533.62" y2="529.00" stroke="#A53C15" stroke-width="2" stroke-linecap="round"/>
+<rect x="508.74" y="519" width="10" height="10" fill="#A53C15" rx="0"/>
+<text x="1080.00" y="530.00" font-size="17" fill="#A53C15" font-weight="700" text-anchor="end">-0.0230</text>
+<text x="1206.00" y="530.00" font-size="17" fill="#112D3E" font-weight="400" text-anchor="end">-0.0456</text>
+<rect x="39" y="552" width="1182" height="37" fill="#F2F6F8" rx="4"/>
+<text x="54.00" y="577.00" font-size="18" fill="#112D3E" font-weight="700" text-anchor="start">P1   给定命令的负载角轨迹</text>
+<text x="1204.00" y="577.00" font-size="16" fill="#506677" font-weight="400" text-anchor="end">每组 1024 个独立父</text>
+<line x1="270.00" y1="590.00" x2="270.00" y2="842.00" stroke="#D7E3E8" stroke-width="1" stroke-linecap="round"/>
+<line x1="358.00" y1="590.00" x2="358.00" y2="842.00" stroke="#D7E3E8" stroke-width="1" stroke-linecap="round"/>
+<line x1="446.00" y1="590.00" x2="446.00" y2="842.00" stroke="#D7E3E8" stroke-width="1" stroke-linecap="round"/>
+<line x1="534.00" y1="590.00" x2="534.00" y2="842.00" stroke="#506677" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="622.00" y1="590.00" x2="622.00" y2="842.00" stroke="#D7E3E8" stroke-width="1" stroke-linecap="round"/>
+<line x1="710.00" y1="590.00" x2="710.00" y2="842.00" stroke="#D7E3E8" stroke-width="1" stroke-linecap="round"/>
+<line x1="798.00" y1="590.00" x2="798.00" y2="842.00" stroke="#D7E3E8" stroke-width="1" stroke-linecap="round"/>
+<line x1="886.00" y1="590.00" x2="886.00" y2="842.00" stroke="#D7E3E8" stroke-width="1" stroke-linecap="round"/>
+<text x="56.00" y="614.00" font-size="17" fill="#112D3E" font-weight="400" text-anchor="start">混合</text>
+<line x1="420.63" y1="608.00" x2="606.92" y2="608.00" stroke="#506677" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="420.63" y1="603.00" x2="420.63" y2="613.00" stroke="#506677" stroke-width="2" stroke-linecap="round"/>
+<line x1="606.92" y1="603.00" x2="606.92" y2="613.00" stroke="#506677" stroke-width="2" stroke-linecap="round"/>
+<circle cx="513.77" cy="608" r="5" fill="#FFFFFF" stroke="#506677" stroke-width="2.6"/>
+<text x="1080.00" y="614.00" font-size="17" fill="#506677" font-weight="700" text-anchor="end">-0.0230</text>
+<text x="1206.00" y="614.00" font-size="17" fill="#112D3E" font-weight="400" text-anchor="end">-0.1288</text>
+<text x="56.00" y="650.00" font-size="17" fill="#112D3E" font-weight="400" text-anchor="start">重载组合</text>
+<line x1="348.69" y1="644.00" x2="524.82" y2="644.00" stroke="#A53C15" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="348.69" y1="639.00" x2="348.69" y2="649.00" stroke="#A53C15" stroke-width="2" stroke-linecap="round"/>
+<line x1="524.82" y1="639.00" x2="524.82" y2="649.00" stroke="#A53C15" stroke-width="2" stroke-linecap="round"/>
+<rect x="431.76" y="639" width="10" height="10" fill="#A53C15" rx="0"/>
+<text x="1080.00" y="650.00" font-size="17" fill="#A53C15" font-weight="700" text-anchor="end">-0.1105</text>
+<text x="1206.00" y="650.00" font-size="17" fill="#112D3E" font-weight="400" text-anchor="end">-0.2106</text>
+<text x="56.00" y="686.00" font-size="17" fill="#112D3E" font-weight="400" text-anchor="start">未重启</text>
+<line x1="452.79" y1="680.00" x2="586.05" y2="680.00" stroke="#506677" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="452.79" y1="675.00" x2="452.79" y2="685.00" stroke="#506677" stroke-width="2" stroke-linecap="round"/>
+<line x1="586.05" y1="675.00" x2="586.05" y2="685.00" stroke="#506677" stroke-width="2" stroke-linecap="round"/>
+<circle cx="519.42" cy="680" r="5" fill="#FFFFFF" stroke="#506677" stroke-width="2.6"/>
+<text x="1080.00" y="686.00" font-size="17" fill="#506677" font-weight="700" text-anchor="end">-0.0166</text>
+<text x="1206.00" y="686.00" font-size="17" fill="#112D3E" font-weight="400" text-anchor="end">-0.0923</text>
+<text x="56.00" y="722.00" font-size="17" fill="#112D3E" font-weight="400" text-anchor="start">重启五拍</text>
+<line x1="399.41" y1="716.00" x2="535.96" y2="716.00" stroke="#506677" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="399.41" y1="711.00" x2="399.41" y2="721.00" stroke="#506677" stroke-width="2" stroke-linecap="round"/>
+<line x1="535.96" y1="711.00" x2="535.96" y2="721.00" stroke="#506677" stroke-width="2" stroke-linecap="round"/>
+<circle cx="467.68" cy="716" r="5" fill="#FFFFFF" stroke="#506677" stroke-width="2.6"/>
+<text x="1080.00" y="722.00" font-size="17" fill="#506677" font-weight="700" text-anchor="end">-0.0754</text>
+<text x="1206.00" y="722.00" font-size="17" fill="#112D3E" font-weight="400" text-anchor="end">-0.1529</text>
+<text x="56.00" y="758.00" font-size="17" fill="#112D3E" font-weight="400" text-anchor="start">长静置后重启</text>
+<line x1="417.93" y1="752.00" x2="558.58" y2="752.00" stroke="#506677" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="417.93" y1="747.00" x2="417.93" y2="757.00" stroke="#506677" stroke-width="2" stroke-linecap="round"/>
+<line x1="558.58" y1="747.00" x2="558.58" y2="757.00" stroke="#506677" stroke-width="2" stroke-linecap="round"/>
+<circle cx="488.26" cy="752" r="5" fill="#FFFFFF" stroke="#506677" stroke-width="2.6"/>
+<text x="1080.00" y="758.00" font-size="17" fill="#506677" font-weight="700" text-anchor="end">-0.0520</text>
+<text x="1206.00" y="758.00" font-size="17" fill="#112D3E" font-weight="400" text-anchor="end">-0.1319</text>
+<text x="56.00" y="794.00" font-size="17" fill="#112D3E" font-weight="400" text-anchor="start">静置中换载</text>
+<line x1="517.04" y1="788.00" x2="681.39" y2="788.00" stroke="#506677" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="517.04" y1="783.00" x2="517.04" y2="793.00" stroke="#506677" stroke-width="2" stroke-linecap="round"/>
+<line x1="681.39" y1="783.00" x2="681.39" y2="793.00" stroke="#506677" stroke-width="2" stroke-linecap="round"/>
+<circle cx="599.22" cy="788" r="5" fill="#FFFFFF" stroke="#506677" stroke-width="2.6"/>
+<text x="1080.00" y="794.00" font-size="17" fill="#506677" font-weight="700" text-anchor="end">+0.0741</text>
+<text x="1206.00" y="794.00" font-size="17" fill="#112D3E" font-weight="400" text-anchor="end">-0.0193</text>
+<text x="56.00" y="830.00" font-size="17" fill="#112D3E" font-weight="400" text-anchor="start">匹配机理</text>
+<line x1="484.18" y1="824.00" x2="541.56" y2="824.00" stroke="#506677" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="484.18" y1="819.00" x2="484.18" y2="829.00" stroke="#506677" stroke-width="2" stroke-linecap="round"/>
+<line x1="541.56" y1="819.00" x2="541.56" y2="829.00" stroke="#506677" stroke-width="2" stroke-linecap="round"/>
+<circle cx="512.87" cy="824" r="5" fill="#FFFFFF" stroke="#506677" stroke-width="2.6"/>
+<text x="1080.00" y="830.00" font-size="17" fill="#506677" font-weight="700" text-anchor="end">-0.0240</text>
+<text x="1206.00" y="830.00" font-size="17" fill="#112D3E" font-weight="400" text-anchor="end">-0.0566</text>
+<rect x="39" y="852" width="1182" height="37" fill="#F2F6F8" rx="4"/>
+<text x="54.00" y="877.00" font-size="18" fill="#112D3E" font-weight="700" text-anchor="start">P1   两个机理之间的响应差</text>
+<text x="1204.00" y="877.00" font-size="16" fill="#506677" font-weight="400" text-anchor="end">每组 1024 个独立父</text>
+<line x1="270.00" y1="890.00" x2="270.00" y2="998.00" stroke="#D7E3E8" stroke-width="1" stroke-linecap="round"/>
+<line x1="358.00" y1="890.00" x2="358.00" y2="998.00" stroke="#D7E3E8" stroke-width="1" stroke-linecap="round"/>
+<line x1="446.00" y1="890.00" x2="446.00" y2="998.00" stroke="#D7E3E8" stroke-width="1" stroke-linecap="round"/>
+<line x1="534.00" y1="890.00" x2="534.00" y2="998.00" stroke="#506677" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="622.00" y1="890.00" x2="622.00" y2="998.00" stroke="#D7E3E8" stroke-width="1" stroke-linecap="round"/>
+<line x1="710.00" y1="890.00" x2="710.00" y2="998.00" stroke="#D7E3E8" stroke-width="1" stroke-linecap="round"/>
+<line x1="798.00" y1="890.00" x2="798.00" y2="998.00" stroke="#D7E3E8" stroke-width="1" stroke-linecap="round"/>
+<line x1="886.00" y1="890.00" x2="886.00" y2="998.00" stroke="#D7E3E8" stroke-width="1" stroke-linecap="round"/>
+<text x="56.00" y="914.00" font-size="17" fill="#112D3E" font-weight="400" text-anchor="start">未重启</text>
+<line x1="357.39" y1="908.00" x2="610.57" y2="908.00" stroke="#506677" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="357.39" y1="903.00" x2="357.39" y2="913.00" stroke="#506677" stroke-width="2" stroke-linecap="round"/>
+<line x1="610.57" y1="903.00" x2="610.57" y2="913.00" stroke="#506677" stroke-width="2" stroke-linecap="round"/>
+<circle cx="483.98" cy="908" r="5" fill="#FFFFFF" stroke="#506677" stroke-width="2.6"/>
+<text x="1080.00" y="914.00" font-size="17" fill="#506677" font-weight="700" text-anchor="end">-0.0568</text>
+<text x="1206.00" y="914.00" font-size="17" fill="#112D3E" font-weight="400" text-anchor="end">-0.2007</text>
+<text x="56.00" y="950.00" font-size="17" fill="#112D3E" font-weight="400" text-anchor="start">重启五拍</text>
+<line x1="691.30" y1="944.00" x2="898.03" y2="944.00" stroke="#00735D" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="691.30" y1="939.00" x2="691.30" y2="949.00" stroke="#00735D" stroke-width="2" stroke-linecap="round"/>
+<line x1="898.03" y1="939.00" x2="898.03" y2="949.00" stroke="#00735D" stroke-width="2" stroke-linecap="round"/>
+<circle cx="794.67" cy="944" r="5" fill="#00735D" stroke="#00735D" stroke-width="2.6"/>
+<text x="1080.00" y="950.00" font-size="17" fill="#00735D" font-weight="700" text-anchor="end">+0.2962</text>
+<text x="1206.00" y="950.00" font-size="17" fill="#112D3E" font-weight="400" text-anchor="end">+0.1787</text>
+<text x="56.00" y="986.00" font-size="17" fill="#112D3E" font-weight="400" text-anchor="start">长静置后重启</text>
+<line x1="632.75" y1="980.00" x2="793.04" y2="980.00" stroke="#00735D" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="632.75" y1="975.00" x2="632.75" y2="985.00" stroke="#00735D" stroke-width="2" stroke-linecap="round"/>
+<line x1="793.04" y1="975.00" x2="793.04" y2="985.00" stroke="#00735D" stroke-width="2" stroke-linecap="round"/>
+<circle cx="712.89" cy="980" r="5" fill="#00735D" stroke="#00735D" stroke-width="2.6"/>
+<text x="1080.00" y="986.00" font-size="17" fill="#00735D" font-weight="700" text-anchor="end">+0.2033</text>
+<text x="1206.00" y="986.00" font-size="17" fill="#112D3E" font-weight="400" text-anchor="end">+0.1122</text>
+<rect x="39" y="1008" width="1182" height="37" fill="#F2F6F8" rx="4"/>
+<text x="54.00" y="1033.00" font-size="18" fill="#112D3E" font-weight="700" text-anchor="start">P2   未见反馈律的负载角轨迹</text>
+<text x="1204.00" y="1033.00" font-size="16" fill="#506677" font-weight="400" text-anchor="end">每组 512 个独立父</text>
+<line x1="270.00" y1="1046.00" x2="270.00" y2="1190.00" stroke="#D7E3E8" stroke-width="1" stroke-linecap="round"/>
+<line x1="358.00" y1="1046.00" x2="358.00" y2="1190.00" stroke="#D7E3E8" stroke-width="1" stroke-linecap="round"/>
+<line x1="446.00" y1="1046.00" x2="446.00" y2="1190.00" stroke="#D7E3E8" stroke-width="1" stroke-linecap="round"/>
+<line x1="534.00" y1="1046.00" x2="534.00" y2="1190.00" stroke="#506677" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="622.00" y1="1046.00" x2="622.00" y2="1190.00" stroke="#D7E3E8" stroke-width="1" stroke-linecap="round"/>
+<line x1="710.00" y1="1046.00" x2="710.00" y2="1190.00" stroke="#D7E3E8" stroke-width="1" stroke-linecap="round"/>
+<line x1="798.00" y1="1046.00" x2="798.00" y2="1190.00" stroke="#D7E3E8" stroke-width="1" stroke-linecap="round"/>
+<line x1="886.00" y1="1046.00" x2="886.00" y2="1190.00" stroke="#D7E3E8" stroke-width="1" stroke-linecap="round"/>
+<text x="56.00" y="1070.00" font-size="17" fill="#112D3E" font-weight="400" text-anchor="start">混合</text>
+<line x1="549.95" y1="1064.00" x2="677.74" y2="1064.00" stroke="#00735D" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="549.95" y1="1059.00" x2="549.95" y2="1069.00" stroke="#00735D" stroke-width="2" stroke-linecap="round"/>
+<line x1="677.74" y1="1059.00" x2="677.74" y2="1069.00" stroke="#00735D" stroke-width="2" stroke-linecap="round"/>
+<circle cx="613.84" cy="1064" r="5" fill="#00735D" stroke="#00735D" stroke-width="2.6"/>
+<text x="1080.00" y="1070.00" font-size="17" fill="#00735D" font-weight="700" text-anchor="end">+0.0907</text>
+<text x="1206.00" y="1070.00" font-size="17" fill="#112D3E" font-weight="400" text-anchor="end">+0.0181</text>
+<text x="56.00" y="1106.00" font-size="17" fill="#112D3E" font-weight="400" text-anchor="start">重载组合</text>
+<line x1="483.16" y1="1100.00" x2="625.92" y2="1100.00" stroke="#506677" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="483.16" y1="1095.00" x2="483.16" y2="1105.00" stroke="#506677" stroke-width="2" stroke-linecap="round"/>
+<line x1="625.92" y1="1095.00" x2="625.92" y2="1105.00" stroke="#506677" stroke-width="2" stroke-linecap="round"/>
+<circle cx="554.54" cy="1100" r="5" fill="#FFFFFF" stroke="#506677" stroke-width="2.6"/>
+<text x="1080.00" y="1106.00" font-size="17" fill="#506677" font-weight="700" text-anchor="end">+0.0233</text>
+<text x="1206.00" y="1106.00" font-size="17" fill="#112D3E" font-weight="400" text-anchor="end">-0.0578</text>
+<text x="56.00" y="1142.00" font-size="17" fill="#112D3E" font-weight="400" text-anchor="start">静置四变后重启</text>
+<line x1="414.03" y1="1136.00" x2="576.25" y2="1136.00" stroke="#506677" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="414.03" y1="1131.00" x2="414.03" y2="1141.00" stroke="#506677" stroke-width="2" stroke-linecap="round"/>
+<line x1="576.25" y1="1131.00" x2="576.25" y2="1141.00" stroke="#506677" stroke-width="2" stroke-linecap="round"/>
+<circle cx="495.14" cy="1136" r="5" fill="#FFFFFF" stroke="#506677" stroke-width="2.6"/>
+<text x="1080.00" y="1142.00" font-size="17" fill="#506677" font-weight="700" text-anchor="end">-0.0442</text>
+<text x="1206.00" y="1142.00" font-size="17" fill="#112D3E" font-weight="400" text-anchor="end">-0.1363</text>
+<text x="56.00" y="1178.00" font-size="17" fill="#112D3E" font-weight="400" text-anchor="start">未来才变</text>
+<line x1="472.28" y1="1172.00" x2="538.68" y2="1172.00" stroke="#506677" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="472.28" y1="1167.00" x2="472.28" y2="1177.00" stroke="#506677" stroke-width="2" stroke-linecap="round"/>
+<line x1="538.68" y1="1167.00" x2="538.68" y2="1177.00" stroke="#506677" stroke-width="2" stroke-linecap="round"/>
+<circle cx="505.48" cy="1172" r="5" fill="#FFFFFF" stroke="#506677" stroke-width="2.6"/>
+<text x="1080.00" y="1178.00" font-size="17" fill="#506677" font-weight="700" text-anchor="end">-0.0324</text>
+<text x="1206.00" y="1178.00" font-size="17" fill="#112D3E" font-weight="400" text-anchor="end">-0.0701</text>
+<rect x="39" y="1200" width="1182" height="37" fill="#F2F6F8" rx="4"/>
+<text x="54.00" y="1225.00" font-size="18" fill="#112D3E" font-weight="700" text-anchor="start">P2   未见反馈律的回合跟踪代价</text>
+<text x="1204.00" y="1225.00" font-size="16" fill="#506677" font-weight="400" text-anchor="end">每组 512 个独立父</text>
+<line x1="270.00" y1="1238.00" x2="270.00" y2="1382.00" stroke="#D7E3E8" stroke-width="1" stroke-linecap="round"/>
+<line x1="358.00" y1="1238.00" x2="358.00" y2="1382.00" stroke="#D7E3E8" stroke-width="1" stroke-linecap="round"/>
+<line x1="446.00" y1="1238.00" x2="446.00" y2="1382.00" stroke="#D7E3E8" stroke-width="1" stroke-linecap="round"/>
+<line x1="534.00" y1="1238.00" x2="534.00" y2="1382.00" stroke="#506677" stroke-width="1.7" stroke-linecap="round"/>
+<line x1="622.00" y1="1238.00" x2="622.00" y2="1382.00" stroke="#D7E3E8" stroke-width="1" stroke-linecap="round"/>
+<line x1="710.00" y1="1238.00" x2="710.00" y2="1382.00" stroke="#D7E3E8" stroke-width="1" stroke-linecap="round"/>
+<line x1="798.00" y1="1238.00" x2="798.00" y2="1382.00" stroke="#D7E3E8" stroke-width="1" stroke-linecap="round"/>
+<line x1="886.00" y1="1238.00" x2="886.00" y2="1382.00" stroke="#D7E3E8" stroke-width="1" stroke-linecap="round"/>
+<text x="56.00" y="1262.00" font-size="17" fill="#112D3E" font-weight="400" text-anchor="start">混合</text>
+<line x1="513.41" y1="1256.00" x2="600.60" y2="1256.00" stroke="#506677" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="513.41" y1="1251.00" x2="513.41" y2="1261.00" stroke="#506677" stroke-width="2" stroke-linecap="round"/>
+<line x1="600.60" y1="1251.00" x2="600.60" y2="1261.00" stroke="#506677" stroke-width="2" stroke-linecap="round"/>
+<circle cx="557.01" cy="1256" r="5" fill="#FFFFFF" stroke="#506677" stroke-width="2.6"/>
+<text x="1080.00" y="1262.00" font-size="17" fill="#506677" font-weight="700" text-anchor="end">+0.0261</text>
+<text x="1206.00" y="1262.00" font-size="17" fill="#112D3E" font-weight="400" text-anchor="end">-0.0234</text>
+<text x="56.00" y="1298.00" font-size="17" fill="#112D3E" font-weight="400" text-anchor="start">重载组合</text>
+<line x1="521.94" y1="1292.00" x2="602.57" y2="1292.00" stroke="#506677" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="521.94" y1="1287.00" x2="521.94" y2="1297.00" stroke="#506677" stroke-width="2" stroke-linecap="round"/>
+<line x1="602.57" y1="1287.00" x2="602.57" y2="1297.00" stroke="#506677" stroke-width="2" stroke-linecap="round"/>
+<circle cx="562.25" cy="1292" r="5" fill="#FFFFFF" stroke="#506677" stroke-width="2.6"/>
+<text x="1080.00" y="1298.00" font-size="17" fill="#506677" font-weight="700" text-anchor="end">+0.0321</text>
+<text x="1206.00" y="1298.00" font-size="17" fill="#112D3E" font-weight="400" text-anchor="end">-0.0137</text>
+<text x="56.00" y="1334.00" font-size="17" fill="#112D3E" font-weight="400" text-anchor="start">静置四变后重启</text>
+<line x1="495.95" y1="1328.00" x2="598.78" y2="1328.00" stroke="#506677" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="495.95" y1="1323.00" x2="495.95" y2="1333.00" stroke="#506677" stroke-width="2" stroke-linecap="round"/>
+<line x1="598.78" y1="1323.00" x2="598.78" y2="1333.00" stroke="#506677" stroke-width="2" stroke-linecap="round"/>
+<circle cx="547.36" cy="1328" r="5" fill="#FFFFFF" stroke="#506677" stroke-width="2.6"/>
+<text x="1080.00" y="1334.00" font-size="17" fill="#506677" font-weight="700" text-anchor="end">+0.0152</text>
+<text x="1206.00" y="1334.00" font-size="17" fill="#112D3E" font-weight="400" text-anchor="end">-0.0432</text>
+<text x="56.00" y="1370.00" font-size="17" fill="#112D3E" font-weight="400" text-anchor="start">未来才变</text>
+<line x1="511.16" y1="1364.00" x2="562.41" y2="1364.00" stroke="#506677" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="511.16" y1="1359.00" x2="511.16" y2="1369.00" stroke="#506677" stroke-width="2" stroke-linecap="round"/>
+<line x1="562.41" y1="1359.00" x2="562.41" y2="1369.00" stroke="#506677" stroke-width="2" stroke-linecap="round"/>
+<circle cx="536.78" cy="1364" r="5" fill="#FFFFFF" stroke="#506677" stroke-width="2.6"/>
+<text x="1080.00" y="1370.00" font-size="17" fill="#506677" font-weight="700" text-anchor="end">+0.0032</text>
+<text x="1206.00" y="1370.00" font-size="17" fill="#112D3E" font-weight="400" text-anchor="end">-0.0260</text>
+<line x1="48.00" y1="1395.00" x2="1212.00" y2="1395.00" stroke="#D7E3E8" stroke-width="1" stroke-linecap="round"/>
+<text x="48.00" y="1426.00" font-size="18" fill="#506677" font-weight="400" text-anchor="start">P1 校正 68 项，P2 校正 40 项。图中仅列其中直接对同信息 GRU 的 17 项和 8 项。</text>
+<text x="48.00" y="1457.00" font-size="17" fill="#506677" font-weight="400" text-anchor="start">重启后的交互误差比 GRU 小，仍高于零交互。具体对照见 primary.md 和 split_zero.csv。</text>
+</svg>
