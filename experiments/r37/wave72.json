@@ -1,0 +1,31 @@
+{
+  "graph_review": {
+    "after": [
+      "table_primary",
+      "phase_composition"
+    ],
+    "args": [
+      "reconcile37.py",
+      "snapshot"
+    ],
+    "cpu": 1,
+    "out": [
+      "audit/snapshot.json"
+    ],
+    "ram": 1800
+  },
+  "primary_review": {
+    "after": [
+      "table_primary"
+    ],
+    "args": [
+      "reconcile37.py",
+      "primary"
+    ],
+    "cpu": 1,
+    "out": [
+      "audit/primary.json"
+    ],
+    "ram": 2600
+  }
+}

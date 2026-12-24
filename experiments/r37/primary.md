@@ -74,3 +74,5 @@
 - [签名与训练规模](core_weights.csv) · [216 行逐轮训练及验证](core_epochs.csv) · [B1 目标各列](../../tools/r37/objective37.py)。train 末尾另有梯度范数。计时和显存为每个任务自报，不能将它们当作整卡监测。
 - [逐条件指标](primary_metrics.csv) · [逐控制律](primary_controllers.csv) · [种子](primary_seeds.csv) · [尾部](primary_tails.csv) · [机器可读摘要](primary_overview.json) · [原始与发布指纹](primary_index.json) · [分解指纹](split_index.json)。
 - 复算从 [B1](learning.md) 与 [反馈律](feedback.md)的输入开始。波次 7 预报、8 评分、9 汇总，须各在上游执行锁已存在或完成后启动。运行 `python -Bu tools/r37/queue37.py run wave56` 可做分解，primary 已签收即可执行对应半批，full 需完整消融。受控环境运行 `python -B tools/r37/report37.py core primary split` 复核输出并导出。详见 [交接](handoff.md)。
+
+[后续独立复算和同史平局](validation.md)补充了性能绝对误差的平区间和严格正号计数的舍入敏感性。原下界和方向未改变。

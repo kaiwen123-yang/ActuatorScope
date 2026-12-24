@@ -1,0 +1,90 @@
+{
+  "archive_reads": 125,
+  "comparisons": {
+    "P1": 68,
+    "P2": 40
+  },
+  "max_abs_mrad": 3.552713678800501e-15,
+  "max_parent_error": 1.1324274851176597e-14,
+  "numbers": 540,
+  "positive": {
+    "P1": 32,
+    "P2": 26
+  },
+  "signs": [
+    {
+      "alternate": 273,
+      "different": 1,
+      "group": "challenge",
+      "largest_mrad": 1.4802973661668753e-16,
+      "metric": "track_mrad",
+      "original": 272,
+      "other": "gru37"
+    },
+    {
+      "alternate": 330,
+      "different": 1,
+      "group": "challenge",
+      "largest_mrad": 7.401486830834377e-17,
+      "metric": "track_mrad",
+      "original": 329,
+      "other": "direct37"
+    },
+    {
+      "alternate": 305,
+      "different": 1,
+      "group": "challenge",
+      "largest_mrad": 2.220446049250313e-16,
+      "metric": "track_mrad",
+      "original": 304,
+      "other": "pooled"
+    },
+    {
+      "alternate": 231,
+      "different": 39,
+      "group": "future",
+      "largest_mrad": 8.881784197001252e-16,
+      "metric": "track_mrad",
+      "original": 206,
+      "other": "gru37"
+    },
+    {
+      "alternate": 254,
+      "different": 50,
+      "group": "future",
+      "largest_mrad": 1.1842378929335002e-15,
+      "metric": "track_mrad",
+      "original": 232,
+      "other": "direct37"
+    },
+    {
+      "alternate": 229,
+      "different": 45,
+      "group": "future",
+      "largest_mrad": 1.1842378929335002e-15,
+      "metric": "track_mrad",
+      "original": 200,
+      "other": "anchor"
+    },
+    {
+      "alternate": 216,
+      "different": 46,
+      "group": "future",
+      "largest_mrad": 1.4802973661668755e-15,
+      "metric": "track_mrad",
+      "original": 192,
+      "other": "pooled"
+    },
+    {
+      "alternate": 229,
+      "different": 58,
+      "group": "future",
+      "largest_mrad": 1.4802973661668755e-15,
+      "metric": "track_mrad",
+      "original": 199,
+      "other": "cloud"
+    }
+  ],
+  "source": "ed3c1cce09bfadc38226bdb6c8f3b4d8f2dd15755deeff1dcbec3a08882493b7",
+  "summary": "14ab817208260f238866149a63db32009e59cb3621dcf57a8570aa7c13b9ec8a"
+}

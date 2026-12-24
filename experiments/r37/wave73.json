@@ -1,0 +1,30 @@
+{
+  "plateau_new": {
+    "after": [
+      "compare_new_dynamics"
+    ],
+    "args": [
+      "ambiguity37.py",
+      "new"
+    ],
+    "cpu": 1,
+    "out": [
+      "audit/ambiguity_new/summary.json"
+    ],
+    "ram": 2400
+  },
+  "plateau_primary": {
+    "after": [
+      "primary_review"
+    ],
+    "args": [
+      "ambiguity37.py",
+      "primary"
+    ],
+    "cpu": 1,
+    "out": [
+      "audit/ambiguity_primary/summary.json"
+    ],
+    "ram": 2400
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "r37_all_receipts": {
+    "after": [
+      "cad_table_full",
+      "cad_table_old",
+      "compare_active_full",
+      "compare_active_old",
+      "compare_control_full",
+      "compare_control_old",
+      "compare_new_dynamics",
+      "component_full",
+      "component_primary",
+      "dense_report_all",
+      "dense_report_old",
+      "information_bound",
+      "interval_check_0_sample",
+      "interval_check_1_mid",
+      "interval_check_2_phase",
+      "legacy",
+      "legacy26",
+      "measured",
+      "new_control_totals",
+      "port_cpu_6101",
+      "port_cpu_6102",
+      "port_cpu_6103",
+      "query_table",
+      "readout_table_full",
+      "readout_table_old",
+      "refine_clock_table",
+      "regenerate",
+      "replay_query_6101",
+      "replay_query_6102",
+      "replay_query_6103",
+      "standalone",
+      "suffix_table_all",
+      "suffix_table_main",
+      "summary_all",
+      "summary_legacy",
+      "summary_main",
+      "table_old",
+      "time_summary_all",
+      "time_summary_old",
+      "time_table_full",
+      "time_table_old",
+      "timing",
+      "timing_dense_table",
+      "graph_review",
+      "primary_review",
+      "plateau_new",
+      "plateau_primary"
+    ],
+    "args": [
+      "reconcile37.py",
+      "final"
+    ],
+    "cpu": 1,
+    "disk": 30,
+    "out": [
+      "audit/final.json"
+    ],
+    "ram": 1600
+  }
+}
