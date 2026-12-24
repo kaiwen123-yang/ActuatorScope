@@ -1,0 +1,81 @@
+{
+  "transfer_base": {
+    "after": [
+      "transfer_data"
+    ],
+    "args": [
+      "transfer37.py",
+      "predict",
+      "cloud",
+      "0",
+      "old"
+    ],
+    "cpu": 1,
+    "gpu": 3000,
+    "out": [
+      "transfer/cloud_0_old/smooth.json",
+      "transfer/cloud_0_old/stiff.json",
+      "transfer/cloud_0_old/stopped.json",
+      "transfer/cloud_0_old/later.json"
+    ],
+    "ram": 2700
+  },
+  "transfer_data": {
+    "after": [
+      "control_disjoint"
+    ],
+    "args": [
+      "transfer37.py",
+      "data"
+    ],
+    "cpu": 3,
+    "gpu": 3100,
+    "out": [
+      "transfer/distinct.json",
+      "tasks/smooth.json",
+      "tasks/stiff.json",
+      "tasks/stopped.json",
+      "tasks/later.json"
+    ],
+    "ram": 3500
+  },
+  "transfer_dev": {
+    "after": [
+      "transfer_base"
+    ],
+    "args": [
+      "transfer37.py",
+      "execute",
+      "anchor",
+      "0",
+      "old",
+      "dev"
+    ],
+    "cpu": 1,
+    "gpu": 3200,
+    "out": [
+      "transfer/decisions/anchor_0_old_dev/smooth.json",
+      "transfer/decisions/anchor_0_old_dev/stiff.json",
+      "transfer/decisions/anchor_0_old_dev/stopped.json",
+      "transfer/decisions/anchor_0_old_dev/later.json"
+    ],
+    "ram": 2500
+  },
+  "transfer_object": {
+    "after": [
+      "transfer_base"
+    ],
+    "args": [
+      "transfer37.py",
+      "truth"
+    ],
+    "cpu": 3,
+    "out": [
+      "transfer/objects/smooth.json",
+      "transfer/objects/stiff.json",
+      "transfer/objects/stopped.json",
+      "transfer/objects/later.json"
+    ],
+    "ram": 2000
+  }
+}

@@ -1,0 +1,495 @@
+{
+  "credit_lock_0_0_0_port_6101_closed": {
+    "after": [
+      "continue_0_0_0_port_6101_closed"
+    ],
+    "args": [
+      "credit_eval37.py",
+      "port",
+      "6101",
+      "closed"
+    ],
+    "cpu": 1,
+    "disk": 640,
+    "gpu": 4900,
+    "out": [
+      "meta/locked_portclosed_6101.json",
+      "results/portclosed_6101/scored.json"
+    ],
+    "ram": 4400
+  },
+  "credit_lock_0_0_1_gru37_6101_closed": {
+    "after": [
+      "continue_0_0_1_gru37_6101_closed"
+    ],
+    "args": [
+      "credit_eval37.py",
+      "gru37",
+      "6101",
+      "closed"
+    ],
+    "cpu": 1,
+    "disk": 640,
+    "gpu": 4900,
+    "out": [
+      "meta/locked_gru37closed_6101.json",
+      "results/gru37closed_6101/scored.json"
+    ],
+    "ram": 4400
+  },
+  "credit_lock_0_1_0_port_6102_closed": {
+    "after": [
+      "continue_0_1_0_port_6102_closed"
+    ],
+    "args": [
+      "credit_eval37.py",
+      "port",
+      "6102",
+      "closed"
+    ],
+    "cpu": 1,
+    "disk": 640,
+    "gpu": 4900,
+    "out": [
+      "meta/locked_portclosed_6102.json",
+      "results/portclosed_6102/scored.json"
+    ],
+    "ram": 4400
+  },
+  "credit_lock_0_1_1_gru37_6102_closed": {
+    "after": [
+      "continue_0_1_1_gru37_6102_closed"
+    ],
+    "args": [
+      "credit_eval37.py",
+      "gru37",
+      "6102",
+      "closed"
+    ],
+    "cpu": 1,
+    "disk": 640,
+    "gpu": 4900,
+    "out": [
+      "meta/locked_gru37closed_6102.json",
+      "results/gru37closed_6102/scored.json"
+    ],
+    "ram": 4400
+  },
+  "credit_lock_0_2_0_port_6103_closed": {
+    "after": [
+      "continue_0_2_0_port_6103_closed"
+    ],
+    "args": [
+      "credit_eval37.py",
+      "port",
+      "6103",
+      "closed"
+    ],
+    "cpu": 1,
+    "disk": 640,
+    "gpu": 4900,
+    "out": [
+      "meta/locked_portclosed_6103.json",
+      "results/portclosed_6103/scored.json"
+    ],
+    "ram": 4400
+  },
+  "credit_lock_0_2_1_gru37_6103_closed": {
+    "after": [
+      "continue_0_2_1_gru37_6103_closed"
+    ],
+    "args": [
+      "credit_eval37.py",
+      "gru37",
+      "6103",
+      "closed"
+    ],
+    "cpu": 1,
+    "disk": 640,
+    "gpu": 4900,
+    "out": [
+      "meta/locked_gru37closed_6103.json",
+      "results/gru37closed_6103/scored.json"
+    ],
+    "ram": 4400
+  },
+  "credit_lock_1_0_0_port_6101_open": {
+    "after": [
+      "continue_1_0_0_port_6101_open"
+    ],
+    "args": [
+      "credit_eval37.py",
+      "port",
+      "6101",
+      "open"
+    ],
+    "cpu": 1,
+    "disk": 640,
+    "gpu": 4900,
+    "out": [
+      "meta/locked_portopen_6101.json",
+      "results/portopen_6101/scored.json"
+    ],
+    "ram": 4400
+  },
+  "credit_lock_1_0_1_gru37_6101_open": {
+    "after": [
+      "continue_1_0_1_gru37_6101_open"
+    ],
+    "args": [
+      "credit_eval37.py",
+      "gru37",
+      "6101",
+      "open"
+    ],
+    "cpu": 1,
+    "disk": 640,
+    "gpu": 4900,
+    "out": [
+      "meta/locked_gru37open_6101.json",
+      "results/gru37open_6101/scored.json"
+    ],
+    "ram": 4400
+  },
+  "credit_lock_1_1_0_port_6102_open": {
+    "after": [
+      "continue_1_1_0_port_6102_open"
+    ],
+    "args": [
+      "credit_eval37.py",
+      "port",
+      "6102",
+      "open"
+    ],
+    "cpu": 1,
+    "disk": 640,
+    "gpu": 4900,
+    "out": [
+      "meta/locked_portopen_6102.json",
+      "results/portopen_6102/scored.json"
+    ],
+    "ram": 4400
+  },
+  "credit_lock_1_1_1_gru37_6102_open": {
+    "after": [
+      "continue_1_1_1_gru37_6102_open"
+    ],
+    "args": [
+      "credit_eval37.py",
+      "gru37",
+      "6102",
+      "open"
+    ],
+    "cpu": 1,
+    "disk": 640,
+    "gpu": 4900,
+    "out": [
+      "meta/locked_gru37open_6102.json",
+      "results/gru37open_6102/scored.json"
+    ],
+    "ram": 4400
+  },
+  "credit_lock_1_2_0_port_6103_open": {
+    "after": [
+      "continue_1_2_0_port_6103_open"
+    ],
+    "args": [
+      "credit_eval37.py",
+      "port",
+      "6103",
+      "open"
+    ],
+    "cpu": 1,
+    "disk": 640,
+    "gpu": 4900,
+    "out": [
+      "meta/locked_portopen_6103.json",
+      "results/portopen_6103/scored.json"
+    ],
+    "ram": 4400
+  },
+  "credit_lock_1_2_1_gru37_6103_open": {
+    "after": [
+      "continue_1_2_1_gru37_6103_open"
+    ],
+    "args": [
+      "credit_eval37.py",
+      "gru37",
+      "6103",
+      "open"
+    ],
+    "cpu": 1,
+    "disk": 640,
+    "gpu": 4900,
+    "out": [
+      "meta/locked_gru37open_6103.json",
+      "results/gru37open_6103/scored.json"
+    ],
+    "ram": 4400
+  },
+  "credit_lock_2_0_0_port_6101_actiononly": {
+    "after": [
+      "continue_2_0_0_port_6101_actiononly"
+    ],
+    "args": [
+      "credit_eval37.py",
+      "port",
+      "6101",
+      "actiononly"
+    ],
+    "cpu": 1,
+    "disk": 640,
+    "gpu": 4900,
+    "out": [
+      "meta/locked_portactiononly_6101.json",
+      "results/portactiononly_6101/scored.json"
+    ],
+    "ram": 4400
+  },
+  "credit_lock_2_0_1_gru37_6101_actiononly": {
+    "after": [
+      "continue_2_0_1_gru37_6101_actiononly"
+    ],
+    "args": [
+      "credit_eval37.py",
+      "gru37",
+      "6101",
+      "actiononly"
+    ],
+    "cpu": 1,
+    "disk": 640,
+    "gpu": 4900,
+    "out": [
+      "meta/locked_gru37actiononly_6101.json",
+      "results/gru37actiononly_6101/scored.json"
+    ],
+    "ram": 4400
+  },
+  "credit_lock_2_1_0_port_6102_actiononly": {
+    "after": [
+      "continue_2_1_0_port_6102_actiononly"
+    ],
+    "args": [
+      "credit_eval37.py",
+      "port",
+      "6102",
+      "actiononly"
+    ],
+    "cpu": 1,
+    "disk": 640,
+    "gpu": 4900,
+    "out": [
+      "meta/locked_portactiononly_6102.json",
+      "results/portactiononly_6102/scored.json"
+    ],
+    "ram": 4400
+  },
+  "credit_lock_2_1_1_gru37_6102_actiononly": {
+    "after": [
+      "continue_2_1_1_gru37_6102_actiononly"
+    ],
+    "args": [
+      "credit_eval37.py",
+      "gru37",
+      "6102",
+      "actiononly"
+    ],
+    "cpu": 1,
+    "disk": 640,
+    "gpu": 4900,
+    "out": [
+      "meta/locked_gru37actiononly_6102.json",
+      "results/gru37actiononly_6102/scored.json"
+    ],
+    "ram": 4400
+  },
+  "credit_lock_2_2_0_port_6103_actiononly": {
+    "after": [
+      "continue_2_2_0_port_6103_actiononly"
+    ],
+    "args": [
+      "credit_eval37.py",
+      "port",
+      "6103",
+      "actiononly"
+    ],
+    "cpu": 1,
+    "disk": 640,
+    "gpu": 4900,
+    "out": [
+      "meta/locked_portactiononly_6103.json",
+      "results/portactiononly_6103/scored.json"
+    ],
+    "ram": 4400
+  },
+  "credit_lock_2_2_1_gru37_6103_actiononly": {
+    "after": [
+      "continue_2_2_1_gru37_6103_actiononly"
+    ],
+    "args": [
+      "credit_eval37.py",
+      "gru37",
+      "6103",
+      "actiononly"
+    ],
+    "cpu": 1,
+    "disk": 640,
+    "gpu": 4900,
+    "out": [
+      "meta/locked_gru37actiononly_6103.json",
+      "results/gru37actiononly_6103/scored.json"
+    ],
+    "ram": 4400
+  },
+  "credit_lock_3_0_0_port_6101_nocredit": {
+    "after": [
+      "continue_3_0_0_port_6101_nocredit"
+    ],
+    "args": [
+      "credit_eval37.py",
+      "port",
+      "6101",
+      "nocredit"
+    ],
+    "cpu": 1,
+    "disk": 640,
+    "gpu": 4900,
+    "out": [
+      "meta/locked_portnocredit_6101.json",
+      "results/portnocredit_6101/scored.json"
+    ],
+    "ram": 4400
+  },
+  "credit_lock_3_0_1_gru37_6101_nocredit": {
+    "after": [
+      "continue_3_0_1_gru37_6101_nocredit"
+    ],
+    "args": [
+      "credit_eval37.py",
+      "gru37",
+      "6101",
+      "nocredit"
+    ],
+    "cpu": 1,
+    "disk": 640,
+    "gpu": 4900,
+    "out": [
+      "meta/locked_gru37nocredit_6101.json",
+      "results/gru37nocredit_6101/scored.json"
+    ],
+    "ram": 4400
+  },
+  "credit_lock_3_1_0_port_6102_nocredit": {
+    "after": [
+      "continue_3_1_0_port_6102_nocredit"
+    ],
+    "args": [
+      "credit_eval37.py",
+      "port",
+      "6102",
+      "nocredit"
+    ],
+    "cpu": 1,
+    "disk": 640,
+    "gpu": 4900,
+    "out": [
+      "meta/locked_portnocredit_6102.json",
+      "results/portnocredit_6102/scored.json"
+    ],
+    "ram": 4400
+  },
+  "credit_lock_3_1_1_gru37_6102_nocredit": {
+    "after": [
+      "continue_3_1_1_gru37_6102_nocredit"
+    ],
+    "args": [
+      "credit_eval37.py",
+      "gru37",
+      "6102",
+      "nocredit"
+    ],
+    "cpu": 1,
+    "disk": 640,
+    "gpu": 4900,
+    "out": [
+      "meta/locked_gru37nocredit_6102.json",
+      "results/gru37nocredit_6102/scored.json"
+    ],
+    "ram": 4400
+  },
+  "credit_lock_3_2_0_port_6103_nocredit": {
+    "after": [
+      "continue_3_2_0_port_6103_nocredit"
+    ],
+    "args": [
+      "credit_eval37.py",
+      "port",
+      "6103",
+      "nocredit"
+    ],
+    "cpu": 1,
+    "disk": 640,
+    "gpu": 4900,
+    "out": [
+      "meta/locked_portnocredit_6103.json",
+      "results/portnocredit_6103/scored.json"
+    ],
+    "ram": 4400
+  },
+  "credit_lock_3_2_1_gru37_6103_nocredit": {
+    "after": [
+      "continue_3_2_1_gru37_6103_nocredit"
+    ],
+    "args": [
+      "credit_eval37.py",
+      "gru37",
+      "6103",
+      "nocredit"
+    ],
+    "cpu": 1,
+    "disk": 640,
+    "gpu": 4900,
+    "out": [
+      "meta/locked_gru37nocredit_6103.json",
+      "results/gru37nocredit_6103/scored.json"
+    ],
+    "ram": 4400
+  },
+  "credit_report": {
+    "after": [
+      "credit_lock_0_0_0_port_6101_closed",
+      "credit_lock_0_0_1_gru37_6101_closed",
+      "credit_lock_0_1_0_port_6102_closed",
+      "credit_lock_0_1_1_gru37_6102_closed",
+      "credit_lock_0_2_0_port_6103_closed",
+      "credit_lock_0_2_1_gru37_6103_closed",
+      "credit_lock_1_0_0_port_6101_open",
+      "credit_lock_1_0_1_gru37_6101_open",
+      "credit_lock_1_1_0_port_6102_open",
+      "credit_lock_1_1_1_gru37_6102_open",
+      "credit_lock_1_2_0_port_6103_open",
+      "credit_lock_1_2_1_gru37_6103_open",
+      "credit_lock_2_0_0_port_6101_actiononly",
+      "credit_lock_2_0_1_gru37_6101_actiononly",
+      "credit_lock_2_1_0_port_6102_actiononly",
+      "credit_lock_2_1_1_gru37_6102_actiononly",
+      "credit_lock_2_2_0_port_6103_actiononly",
+      "credit_lock_2_2_1_gru37_6103_actiononly",
+      "credit_lock_3_0_0_port_6101_nocredit",
+      "credit_lock_3_0_1_gru37_6101_nocredit",
+      "credit_lock_3_1_0_port_6102_nocredit",
+      "credit_lock_3_1_1_gru37_6102_nocredit",
+      "credit_lock_3_2_0_port_6103_nocredit",
+      "credit_lock_3_2_1_gru37_6103_nocredit",
+      "table_primary"
+    ],
+    "args": [
+      "credit_eval37.py",
+      "compare"
+    ],
+    "cpu": 1,
+    "out": [
+      "results/credit/summary.json"
+    ]
+  }
+}

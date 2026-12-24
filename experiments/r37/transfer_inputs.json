@@ -1,0 +1,85 @@
+{
+  "groups": {
+    "later": [
+      3701453,
+      256,
+      "future"
+    ],
+    "smooth": [
+      3701450,
+      256,
+      "id"
+    ],
+    "stiff": [
+      3701451,
+      256,
+      "challenge"
+    ],
+    "stopped": [
+      3701452,
+      256,
+      "restart"
+    ]
+  },
+  "n": 1024,
+  "observed": {
+    "later": {
+      "parents": 256,
+      "seed": 3701453,
+      "source": {
+        "tools/r37/draw37.py": "4279fb427fa0b5d6d4af3507cc71fb23115e74e5f567dbd94a504235e44541c7",
+        "tools/r37/transfer37.py": "a33ce2d2b72a198269e273817f0f4051c87158bf0830c9a67d13cc8a5e3172a7"
+      },
+      "truth": "56ee2049c1cdefd03b3dbcf883af517f5aa2f9cfa3a6df724cd188f2c35f1c59",
+      "visible": "e260e4dcc2f5d36411b6be525a766dc2ff6fc1d9f7a20d2abe2ee4011bf20081"
+    },
+    "smooth": {
+      "parents": 256,
+      "seed": 3701450,
+      "source": {
+        "tools/r37/draw37.py": "4279fb427fa0b5d6d4af3507cc71fb23115e74e5f567dbd94a504235e44541c7",
+        "tools/r37/transfer37.py": "a33ce2d2b72a198269e273817f0f4051c87158bf0830c9a67d13cc8a5e3172a7"
+      },
+      "truth": "12da5207e1e7c9f24820e8021dbadc9dd21bfd2af5bb6da16e77e4256a88ef91",
+      "visible": "875f8652e3c111738e6ed07b255bc817bc643ccea2c04cc3ed44e61a6e140b87"
+    },
+    "stiff": {
+      "parents": 256,
+      "seed": 3701451,
+      "source": {
+        "tools/r37/draw37.py": "4279fb427fa0b5d6d4af3507cc71fb23115e74e5f567dbd94a504235e44541c7",
+        "tools/r37/transfer37.py": "a33ce2d2b72a198269e273817f0f4051c87158bf0830c9a67d13cc8a5e3172a7"
+      },
+      "truth": "ffd9dc40c0667ff284da5840f2fe9f29d32b106b393fb6d96240e9bf4ea909b5",
+      "visible": "bf0cc3e99a39cbc0879920ceea068b19faabcd643e251876bb41075b4a34054b"
+    },
+    "stopped": {
+      "parents": 256,
+      "seed": 3701452,
+      "source": {
+        "tools/r37/draw37.py": "4279fb427fa0b5d6d4af3507cc71fb23115e74e5f567dbd94a504235e44541c7",
+        "tools/r37/transfer37.py": "a33ce2d2b72a198269e273817f0f4051c87158bf0830c9a67d13cc8a5e3172a7"
+      },
+      "truth": "7ac8242f8e04a6fa4aa9752d152e0e36877798bd3f0d8823827ff054bf3e1414",
+      "visible": "ddc5c9bd575fe1e80bb4176bad798c5437cf81c8c60fc1e8dbf504eeadb6afdd"
+    }
+  },
+  "simulated": {
+    "later": {
+      "sha": "c8fa4f75f1e554b0dd3130722f3bd703f54c367854bad71ea4dc6b9db99f66a5",
+      "source": "a33ce2d2b72a198269e273817f0f4051c87158bf0830c9a67d13cc8a5e3172a7"
+    },
+    "smooth": {
+      "sha": "64246d5ab0a3515ae802724e5ffa089cffa23e5a3478f7b158d3061830f6f8ea",
+      "source": "a33ce2d2b72a198269e273817f0f4051c87158bf0830c9a67d13cc8a5e3172a7"
+    },
+    "stiff": {
+      "sha": "69a11c52987c61fc08e43ad5f6d4d50e0f71e04357ed855a2b7aef7dee725b72",
+      "source": "a33ce2d2b72a198269e273817f0f4051c87158bf0830c9a67d13cc8a5e3172a7"
+    },
+    "stopped": {
+      "sha": "63bb745b5b5398b2a1c0cd44bdc44608fd2247e6bcf9e0d4b1edc267c7d5d1aa",
+      "source": "a33ce2d2b72a198269e273817f0f4051c87158bf0830c9a67d13cc8a5e3172a7"
+    }
+  }
+}

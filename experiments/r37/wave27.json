@@ -1,0 +1,780 @@
+{
+  "fresh_0_anchor_0_old": {
+    "after": [
+      "transfer_data"
+    ],
+    "args": [
+      "transfer37.py",
+      "predict",
+      "anchor",
+      "0",
+      "old"
+    ],
+    "cpu": 1,
+    "disk": 280,
+    "gpu": 4500,
+    "out": [
+      "transfer/anchor_0_old/smooth.json",
+      "transfer/anchor_0_old/stiff.json",
+      "transfer/anchor_0_old/stopped.json",
+      "transfer/anchor_0_old/later.json"
+    ],
+    "ram": 3900
+  },
+  "fresh_0_equal_5011_old": {
+    "after": [
+      "transfer_data"
+    ],
+    "args": [
+      "transfer37.py",
+      "predict",
+      "equal",
+      "5011",
+      "old"
+    ],
+    "cpu": 1,
+    "disk": 280,
+    "gpu": 4500,
+    "out": [
+      "transfer/equal_5011_old/smooth.json",
+      "transfer/equal_5011_old/stiff.json",
+      "transfer/equal_5011_old/stopped.json",
+      "transfer/equal_5011_old/later.json"
+    ],
+    "ram": 3900
+  },
+  "fresh_0_equal_5012_old": {
+    "after": [
+      "transfer_data"
+    ],
+    "args": [
+      "transfer37.py",
+      "predict",
+      "equal",
+      "5012",
+      "old"
+    ],
+    "cpu": 1,
+    "disk": 280,
+    "gpu": 4500,
+    "out": [
+      "transfer/equal_5012_old/smooth.json",
+      "transfer/equal_5012_old/stiff.json",
+      "transfer/equal_5012_old/stopped.json",
+      "transfer/equal_5012_old/later.json"
+    ],
+    "ram": 3900
+  },
+  "fresh_0_equal_5013_old": {
+    "after": [
+      "transfer_data"
+    ],
+    "args": [
+      "transfer37.py",
+      "predict",
+      "equal",
+      "5013",
+      "old"
+    ],
+    "cpu": 1,
+    "disk": 280,
+    "gpu": 4500,
+    "out": [
+      "transfer/equal_5013_old/smooth.json",
+      "transfer/equal_5013_old/stiff.json",
+      "transfer/equal_5013_old/stopped.json",
+      "transfer/equal_5013_old/later.json"
+    ],
+    "ram": 3900
+  },
+  "fresh_0_gru37_6101_old": {
+    "after": [
+      "transfer_data",
+      "predict_gru37_6101"
+    ],
+    "args": [
+      "transfer37.py",
+      "predict",
+      "gru37",
+      "6101",
+      "old"
+    ],
+    "cpu": 1,
+    "disk": 280,
+    "gpu": 4500,
+    "out": [
+      "transfer/gru37_6101_old/smooth.json",
+      "transfer/gru37_6101_old/stiff.json",
+      "transfer/gru37_6101_old/stopped.json",
+      "transfer/gru37_6101_old/later.json"
+    ],
+    "ram": 3900
+  },
+  "fresh_0_gru37_6102_old": {
+    "after": [
+      "transfer_data",
+      "predict_gru37_6102"
+    ],
+    "args": [
+      "transfer37.py",
+      "predict",
+      "gru37",
+      "6102",
+      "old"
+    ],
+    "cpu": 1,
+    "disk": 280,
+    "gpu": 4500,
+    "out": [
+      "transfer/gru37_6102_old/smooth.json",
+      "transfer/gru37_6102_old/stiff.json",
+      "transfer/gru37_6102_old/stopped.json",
+      "transfer/gru37_6102_old/later.json"
+    ],
+    "ram": 3900
+  },
+  "fresh_0_gru37_6103_old": {
+    "after": [
+      "transfer_data",
+      "predict_gru37_6103"
+    ],
+    "args": [
+      "transfer37.py",
+      "predict",
+      "gru37",
+      "6103",
+      "old"
+    ],
+    "cpu": 1,
+    "disk": 280,
+    "gpu": 4500,
+    "out": [
+      "transfer/gru37_6103_old/smooth.json",
+      "transfer/gru37_6103_old/stiff.json",
+      "transfer/gru37_6103_old/stopped.json",
+      "transfer/gru37_6103_old/later.json"
+    ],
+    "ram": 3900
+  },
+  "fresh_0_port_6101_old": {
+    "after": [
+      "transfer_data",
+      "predict_port_6101"
+    ],
+    "args": [
+      "transfer37.py",
+      "predict",
+      "port",
+      "6101",
+      "old"
+    ],
+    "cpu": 1,
+    "disk": 280,
+    "gpu": 4500,
+    "out": [
+      "transfer/port_6101_old/smooth.json",
+      "transfer/port_6101_old/stiff.json",
+      "transfer/port_6101_old/stopped.json",
+      "transfer/port_6101_old/later.json"
+    ],
+    "ram": 3900
+  },
+  "fresh_0_port_6102_old": {
+    "after": [
+      "transfer_data",
+      "predict_port_6102"
+    ],
+    "args": [
+      "transfer37.py",
+      "predict",
+      "port",
+      "6102",
+      "old"
+    ],
+    "cpu": 1,
+    "disk": 280,
+    "gpu": 4500,
+    "out": [
+      "transfer/port_6102_old/smooth.json",
+      "transfer/port_6102_old/stiff.json",
+      "transfer/port_6102_old/stopped.json",
+      "transfer/port_6102_old/later.json"
+    ],
+    "ram": 3900
+  },
+  "fresh_0_port_6103_old": {
+    "after": [
+      "transfer_data",
+      "predict_port_6103"
+    ],
+    "args": [
+      "transfer37.py",
+      "predict",
+      "port",
+      "6103",
+      "old"
+    ],
+    "cpu": 1,
+    "disk": 280,
+    "gpu": 4500,
+    "out": [
+      "transfer/port_6103_old/smooth.json",
+      "transfer/port_6103_old/stiff.json",
+      "transfer/port_6103_old/stopped.json",
+      "transfer/port_6103_old/later.json"
+    ],
+    "ram": 3900
+  },
+  "fresh_1_gru37_6101_closed": {
+    "after": [
+      "transfer_data",
+      "credit_lock_0_0_1_gru37_6101_closed"
+    ],
+    "args": [
+      "transfer37.py",
+      "predict",
+      "gru37",
+      "6101",
+      "closed"
+    ],
+    "cpu": 1,
+    "disk": 280,
+    "gpu": 4500,
+    "out": [
+      "transfer/gru37_6101_closed/smooth.json",
+      "transfer/gru37_6101_closed/stiff.json",
+      "transfer/gru37_6101_closed/stopped.json",
+      "transfer/gru37_6101_closed/later.json"
+    ],
+    "ram": 3900
+  },
+  "fresh_1_gru37_6102_closed": {
+    "after": [
+      "transfer_data",
+      "credit_lock_0_1_1_gru37_6102_closed"
+    ],
+    "args": [
+      "transfer37.py",
+      "predict",
+      "gru37",
+      "6102",
+      "closed"
+    ],
+    "cpu": 1,
+    "disk": 280,
+    "gpu": 4500,
+    "out": [
+      "transfer/gru37_6102_closed/smooth.json",
+      "transfer/gru37_6102_closed/stiff.json",
+      "transfer/gru37_6102_closed/stopped.json",
+      "transfer/gru37_6102_closed/later.json"
+    ],
+    "ram": 3900
+  },
+  "fresh_1_gru37_6103_closed": {
+    "after": [
+      "transfer_data",
+      "credit_lock_0_2_1_gru37_6103_closed"
+    ],
+    "args": [
+      "transfer37.py",
+      "predict",
+      "gru37",
+      "6103",
+      "closed"
+    ],
+    "cpu": 1,
+    "disk": 280,
+    "gpu": 4500,
+    "out": [
+      "transfer/gru37_6103_closed/smooth.json",
+      "transfer/gru37_6103_closed/stiff.json",
+      "transfer/gru37_6103_closed/stopped.json",
+      "transfer/gru37_6103_closed/later.json"
+    ],
+    "ram": 3900
+  },
+  "fresh_1_port_6101_closed": {
+    "after": [
+      "transfer_data",
+      "credit_lock_0_0_0_port_6101_closed"
+    ],
+    "args": [
+      "transfer37.py",
+      "predict",
+      "port",
+      "6101",
+      "closed"
+    ],
+    "cpu": 1,
+    "disk": 280,
+    "gpu": 4500,
+    "out": [
+      "transfer/port_6101_closed/smooth.json",
+      "transfer/port_6101_closed/stiff.json",
+      "transfer/port_6101_closed/stopped.json",
+      "transfer/port_6101_closed/later.json"
+    ],
+    "ram": 3900
+  },
+  "fresh_1_port_6102_closed": {
+    "after": [
+      "transfer_data",
+      "credit_lock_0_1_0_port_6102_closed"
+    ],
+    "args": [
+      "transfer37.py",
+      "predict",
+      "port",
+      "6102",
+      "closed"
+    ],
+    "cpu": 1,
+    "disk": 280,
+    "gpu": 4500,
+    "out": [
+      "transfer/port_6102_closed/smooth.json",
+      "transfer/port_6102_closed/stiff.json",
+      "transfer/port_6102_closed/stopped.json",
+      "transfer/port_6102_closed/later.json"
+    ],
+    "ram": 3900
+  },
+  "fresh_1_port_6103_closed": {
+    "after": [
+      "transfer_data",
+      "credit_lock_0_2_0_port_6103_closed"
+    ],
+    "args": [
+      "transfer37.py",
+      "predict",
+      "port",
+      "6103",
+      "closed"
+    ],
+    "cpu": 1,
+    "disk": 280,
+    "gpu": 4500,
+    "out": [
+      "transfer/port_6103_closed/smooth.json",
+      "transfer/port_6103_closed/stiff.json",
+      "transfer/port_6103_closed/stopped.json",
+      "transfer/port_6103_closed/later.json"
+    ],
+    "ram": 3900
+  },
+  "fresh_2_gru37_6101_open": {
+    "after": [
+      "transfer_data",
+      "credit_lock_1_0_1_gru37_6101_open"
+    ],
+    "args": [
+      "transfer37.py",
+      "predict",
+      "gru37",
+      "6101",
+      "open"
+    ],
+    "cpu": 1,
+    "disk": 280,
+    "gpu": 4500,
+    "out": [
+      "transfer/gru37_6101_open/smooth.json",
+      "transfer/gru37_6101_open/stiff.json",
+      "transfer/gru37_6101_open/stopped.json",
+      "transfer/gru37_6101_open/later.json"
+    ],
+    "ram": 3900
+  },
+  "fresh_2_gru37_6102_open": {
+    "after": [
+      "transfer_data",
+      "credit_lock_1_1_1_gru37_6102_open"
+    ],
+    "args": [
+      "transfer37.py",
+      "predict",
+      "gru37",
+      "6102",
+      "open"
+    ],
+    "cpu": 1,
+    "disk": 280,
+    "gpu": 4500,
+    "out": [
+      "transfer/gru37_6102_open/smooth.json",
+      "transfer/gru37_6102_open/stiff.json",
+      "transfer/gru37_6102_open/stopped.json",
+      "transfer/gru37_6102_open/later.json"
+    ],
+    "ram": 3900
+  },
+  "fresh_2_gru37_6103_open": {
+    "after": [
+      "transfer_data",
+      "credit_lock_1_2_1_gru37_6103_open"
+    ],
+    "args": [
+      "transfer37.py",
+      "predict",
+      "gru37",
+      "6103",
+      "open"
+    ],
+    "cpu": 1,
+    "disk": 280,
+    "gpu": 4500,
+    "out": [
+      "transfer/gru37_6103_open/smooth.json",
+      "transfer/gru37_6103_open/stiff.json",
+      "transfer/gru37_6103_open/stopped.json",
+      "transfer/gru37_6103_open/later.json"
+    ],
+    "ram": 3900
+  },
+  "fresh_2_port_6101_open": {
+    "after": [
+      "transfer_data",
+      "credit_lock_1_0_0_port_6101_open"
+    ],
+    "args": [
+      "transfer37.py",
+      "predict",
+      "port",
+      "6101",
+      "open"
+    ],
+    "cpu": 1,
+    "disk": 280,
+    "gpu": 4500,
+    "out": [
+      "transfer/port_6101_open/smooth.json",
+      "transfer/port_6101_open/stiff.json",
+      "transfer/port_6101_open/stopped.json",
+      "transfer/port_6101_open/later.json"
+    ],
+    "ram": 3900
+  },
+  "fresh_2_port_6102_open": {
+    "after": [
+      "transfer_data",
+      "credit_lock_1_1_0_port_6102_open"
+    ],
+    "args": [
+      "transfer37.py",
+      "predict",
+      "port",
+      "6102",
+      "open"
+    ],
+    "cpu": 1,
+    "disk": 280,
+    "gpu": 4500,
+    "out": [
+      "transfer/port_6102_open/smooth.json",
+      "transfer/port_6102_open/stiff.json",
+      "transfer/port_6102_open/stopped.json",
+      "transfer/port_6102_open/later.json"
+    ],
+    "ram": 3900
+  },
+  "fresh_2_port_6103_open": {
+    "after": [
+      "transfer_data",
+      "credit_lock_1_2_0_port_6103_open"
+    ],
+    "args": [
+      "transfer37.py",
+      "predict",
+      "port",
+      "6103",
+      "open"
+    ],
+    "cpu": 1,
+    "disk": 280,
+    "gpu": 4500,
+    "out": [
+      "transfer/port_6103_open/smooth.json",
+      "transfer/port_6103_open/stiff.json",
+      "transfer/port_6103_open/stopped.json",
+      "transfer/port_6103_open/later.json"
+    ],
+    "ram": 3900
+  },
+  "fresh_3_gru37_6101_actiononly": {
+    "after": [
+      "transfer_data",
+      "credit_lock_2_0_1_gru37_6101_actiononly"
+    ],
+    "args": [
+      "transfer37.py",
+      "predict",
+      "gru37",
+      "6101",
+      "actiononly"
+    ],
+    "cpu": 1,
+    "disk": 280,
+    "gpu": 4500,
+    "out": [
+      "transfer/gru37_6101_actiononly/smooth.json",
+      "transfer/gru37_6101_actiononly/stiff.json",
+      "transfer/gru37_6101_actiononly/stopped.json",
+      "transfer/gru37_6101_actiononly/later.json"
+    ],
+    "ram": 3900
+  },
+  "fresh_3_gru37_6102_actiononly": {
+    "after": [
+      "transfer_data",
+      "credit_lock_2_1_1_gru37_6102_actiononly"
+    ],
+    "args": [
+      "transfer37.py",
+      "predict",
+      "gru37",
+      "6102",
+      "actiononly"
+    ],
+    "cpu": 1,
+    "disk": 280,
+    "gpu": 4500,
+    "out": [
+      "transfer/gru37_6102_actiononly/smooth.json",
+      "transfer/gru37_6102_actiononly/stiff.json",
+      "transfer/gru37_6102_actiononly/stopped.json",
+      "transfer/gru37_6102_actiononly/later.json"
+    ],
+    "ram": 3900
+  },
+  "fresh_3_gru37_6103_actiononly": {
+    "after": [
+      "transfer_data",
+      "credit_lock_2_2_1_gru37_6103_actiononly"
+    ],
+    "args": [
+      "transfer37.py",
+      "predict",
+      "gru37",
+      "6103",
+      "actiononly"
+    ],
+    "cpu": 1,
+    "disk": 280,
+    "gpu": 4500,
+    "out": [
+      "transfer/gru37_6103_actiononly/smooth.json",
+      "transfer/gru37_6103_actiononly/stiff.json",
+      "transfer/gru37_6103_actiononly/stopped.json",
+      "transfer/gru37_6103_actiononly/later.json"
+    ],
+    "ram": 3900
+  },
+  "fresh_3_port_6101_actiononly": {
+    "after": [
+      "transfer_data",
+      "credit_lock_2_0_0_port_6101_actiononly"
+    ],
+    "args": [
+      "transfer37.py",
+      "predict",
+      "port",
+      "6101",
+      "actiononly"
+    ],
+    "cpu": 1,
+    "disk": 280,
+    "gpu": 4500,
+    "out": [
+      "transfer/port_6101_actiononly/smooth.json",
+      "transfer/port_6101_actiononly/stiff.json",
+      "transfer/port_6101_actiononly/stopped.json",
+      "transfer/port_6101_actiononly/later.json"
+    ],
+    "ram": 3900
+  },
+  "fresh_3_port_6102_actiononly": {
+    "after": [
+      "transfer_data",
+      "credit_lock_2_1_0_port_6102_actiononly"
+    ],
+    "args": [
+      "transfer37.py",
+      "predict",
+      "port",
+      "6102",
+      "actiononly"
+    ],
+    "cpu": 1,
+    "disk": 280,
+    "gpu": 4500,
+    "out": [
+      "transfer/port_6102_actiononly/smooth.json",
+      "transfer/port_6102_actiononly/stiff.json",
+      "transfer/port_6102_actiononly/stopped.json",
+      "transfer/port_6102_actiononly/later.json"
+    ],
+    "ram": 3900
+  },
+  "fresh_3_port_6103_actiononly": {
+    "after": [
+      "transfer_data",
+      "credit_lock_2_2_0_port_6103_actiononly"
+    ],
+    "args": [
+      "transfer37.py",
+      "predict",
+      "port",
+      "6103",
+      "actiononly"
+    ],
+    "cpu": 1,
+    "disk": 280,
+    "gpu": 4500,
+    "out": [
+      "transfer/port_6103_actiononly/smooth.json",
+      "transfer/port_6103_actiononly/stiff.json",
+      "transfer/port_6103_actiononly/stopped.json",
+      "transfer/port_6103_actiononly/later.json"
+    ],
+    "ram": 3900
+  },
+  "fresh_4_gru37_6101_nocredit": {
+    "after": [
+      "transfer_data",
+      "credit_lock_3_0_1_gru37_6101_nocredit"
+    ],
+    "args": [
+      "transfer37.py",
+      "predict",
+      "gru37",
+      "6101",
+      "nocredit"
+    ],
+    "cpu": 1,
+    "disk": 280,
+    "gpu": 4500,
+    "out": [
+      "transfer/gru37_6101_nocredit/smooth.json",
+      "transfer/gru37_6101_nocredit/stiff.json",
+      "transfer/gru37_6101_nocredit/stopped.json",
+      "transfer/gru37_6101_nocredit/later.json"
+    ],
+    "ram": 3900
+  },
+  "fresh_4_gru37_6102_nocredit": {
+    "after": [
+      "transfer_data",
+      "credit_lock_3_1_1_gru37_6102_nocredit"
+    ],
+    "args": [
+      "transfer37.py",
+      "predict",
+      "gru37",
+      "6102",
+      "nocredit"
+    ],
+    "cpu": 1,
+    "disk": 280,
+    "gpu": 4500,
+    "out": [
+      "transfer/gru37_6102_nocredit/smooth.json",
+      "transfer/gru37_6102_nocredit/stiff.json",
+      "transfer/gru37_6102_nocredit/stopped.json",
+      "transfer/gru37_6102_nocredit/later.json"
+    ],
+    "ram": 3900
+  },
+  "fresh_4_gru37_6103_nocredit": {
+    "after": [
+      "transfer_data",
+      "credit_lock_3_2_1_gru37_6103_nocredit"
+    ],
+    "args": [
+      "transfer37.py",
+      "predict",
+      "gru37",
+      "6103",
+      "nocredit"
+    ],
+    "cpu": 1,
+    "disk": 280,
+    "gpu": 4500,
+    "out": [
+      "transfer/gru37_6103_nocredit/smooth.json",
+      "transfer/gru37_6103_nocredit/stiff.json",
+      "transfer/gru37_6103_nocredit/stopped.json",
+      "transfer/gru37_6103_nocredit/later.json"
+    ],
+    "ram": 3900
+  },
+  "fresh_4_port_6101_nocredit": {
+    "after": [
+      "transfer_data",
+      "credit_lock_3_0_0_port_6101_nocredit"
+    ],
+    "args": [
+      "transfer37.py",
+      "predict",
+      "port",
+      "6101",
+      "nocredit"
+    ],
+    "cpu": 1,
+    "disk": 280,
+    "gpu": 4500,
+    "out": [
+      "transfer/port_6101_nocredit/smooth.json",
+      "transfer/port_6101_nocredit/stiff.json",
+      "transfer/port_6101_nocredit/stopped.json",
+      "transfer/port_6101_nocredit/later.json"
+    ],
+    "ram": 3900
+  },
+  "fresh_4_port_6102_nocredit": {
+    "after": [
+      "transfer_data",
+      "credit_lock_3_1_0_port_6102_nocredit"
+    ],
+    "args": [
+      "transfer37.py",
+      "predict",
+      "port",
+      "6102",
+      "nocredit"
+    ],
+    "cpu": 1,
+    "disk": 280,
+    "gpu": 4500,
+    "out": [
+      "transfer/port_6102_nocredit/smooth.json",
+      "transfer/port_6102_nocredit/stiff.json",
+      "transfer/port_6102_nocredit/stopped.json",
+      "transfer/port_6102_nocredit/later.json"
+    ],
+    "ram": 3900
+  },
+  "fresh_4_port_6103_nocredit": {
+    "after": [
+      "transfer_data",
+      "credit_lock_3_2_0_port_6103_nocredit"
+    ],
+    "args": [
+      "transfer37.py",
+      "predict",
+      "port",
+      "6103",
+      "nocredit"
+    ],
+    "cpu": 1,
+    "disk": 280,
+    "gpu": 4500,
+    "out": [
+      "transfer/port_6103_nocredit/smooth.json",
+      "transfer/port_6103_nocredit/stiff.json",
+      "transfer/port_6103_nocredit/stopped.json",
+      "transfer/port_6103_nocredit/later.json"
+    ],
+    "ram": 3900
+  }
+}
