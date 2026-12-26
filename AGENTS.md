@@ -1,6 +1,6 @@
 # ActuatorScope 协作约定
 
-**AS-R38U14 · D57 合成开发**　用完整已发命令检查前缀等价，96 次先导通过。只复算 U、M 原方向菜单的普通递归对照，保留未改的执行表。 [本项依据](experiments/r38/prefix.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
+**AS-R38R24 · D57 合成开发**　公开接触训练日 17 包均已核验。关节消息到达间隔中位 1.88 ms，电流改变间隔约 20 ms。18 份拟合只用训练日。 [本项依据](experiments/r38/contact_fit.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
 
 **本轮收口。** 只完成[已登记三项](experiments/r38/close_scope.md)与同会话科学自审。结束即暂停，等用户单独检查。历史计划不构成追加实验权限。
 

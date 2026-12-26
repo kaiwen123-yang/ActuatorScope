@@ -1,0 +1,33 @@
+{
+  "archive": "3d7393da0b623d08db1c32b09c03f7faa84b36bffcce2724ebaf110c2fc44c91",
+  "files": {
+    "contact_fit_changes.csv": "0ff5ea381c8221f4284337d25ce9c2a2b8b394ab9c8e49c4b41e80e6c74dec71",
+    "contact_fit_checked.json": "a73fcb7c58c0f511d1d8fbba73aa07325262f83202cf6a57a5353796b66b3e43",
+    "contact_fit_clock.json": "af0fb3f8282249b8ff404f4a099504ce8b2b60cdb87d1a4f025b306b57d84a1e",
+    "contact_fit_files.csv": "fff56797650c83128dbef149e24bd7d979da45a7f92e23e0122483edbf876778",
+    "contact_fit_timing.csv": "3e8d36605113d2880f8bc5a79b9ad6e6287e13ebc35e75c3ea5da1b1ca10a786",
+    "contact_training_rows.csv": "01a9e43fbe41aa76dbdf511038f3dc90947e73d4b0b706b1d1ddecf8ca084dd1",
+    "contact_training_trace.csv": "b77f1ca0a1ae80629ff553cdda7f45f57775d3f45504ddf3ad9506cb01ce4b74",
+    "contact_training_weights.csv": "a263385a741c90ee0e58dee1691bed3da75a7c8a40f6e79ab1b2c6e2fb2cf497"
+  },
+  "program": {
+    "tools/r38/contact_bag38.py": "f39c1bc6220c23da1ab2f36741244fb93d99316d720541e59426446d49f7eafe",
+    "tools/r38/contact_clock38.py": "6afc038cac6ac5736fdbe82b3fb7b1ac04cf44d07183e7c2d5b849b524fd2233",
+    "tools/r38/contact_fit38.py": "97a8e727116e4b7b97c5cba2a6e7055d118dee153bee1aa755abe333e5eab40a",
+    "tools/r38/contact_source38.py": "4828001beea3029f4b477eb4df1dbfaae3ab4fbfac84ee9a22196246058f2fe1"
+  },
+  "steps": 21600,
+  "summaries": {
+    "fast": {
+      "scale": 10.548550171125086,
+      "summary": "7cd0102b8039cf02424e0e3c21692e860759f63fa80fbe58c5091ae27051f62a",
+      "weights": 9
+    },
+    "grid50": {
+      "scale": 10.54152800177572,
+      "summary": "9b1ef33c8003830ea1ab8fc035b493fb4db965af012e156930a30694192fea4d",
+      "weights": 9
+    }
+  },
+  "training": 17
+}

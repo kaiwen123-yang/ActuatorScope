@@ -1,0 +1,10 @@
+{
+  "changes": "0ff5ea381c8221f4284337d25ce9c2a2b8b394ab9c8e49c4b41e80e6c74dec71",
+  "files": 17,
+  "groups": "fff56797650c83128dbef149e24bd7d979da45a7f92e23e0122483edbf876778",
+  "input": "a73fcb7c58c0f511d1d8fbba73aa07325262f83202cf6a57a5353796b66b3e43",
+  "source": {
+    "tools/r38/contact_clock38.py": "6afc038cac6ac5736fdbe82b3fb7b1ac04cf44d07183e7c2d5b849b524fd2233"
+  },
+  "timing": "3e8d36605113d2880f8bc5a79b9ad6e6287e13ebc35e75c3ea5da1b1ca10a786"
+}
