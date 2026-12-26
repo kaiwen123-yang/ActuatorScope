@@ -1,6 +1,6 @@
 # ActuatorScope 协作约定
 
-**AS-R38V1 · D57 合成开发**　九张图串联历史证据。普通递归的等时域反例、多解筛选的代价、真实施力方向的敏感性与时延均分开列出。U 正在训练。 [本项依据](experiments/r38/figures.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
+**AS-R38U7 · D57 合成开发**　将逐请求核对全部 28 条控制路径，并在另外 192 父上比较计时和名义执行。第一批六份权重已训练完成，其他任务继续。 [本项依据](experiments/r38/program_cpu.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
 
 只用现有受控 RUN 的 r38 目录和 tools/r38、experiments/r38。R37 历史只读，1 项签收报错、3 项受阻，已做[跨波次核验](experiments/r38/r37_ledger.json)。不要重启旧队列。每项工作同步现行入口和当日日志。
 
