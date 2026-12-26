@@ -1,0 +1,74 @@
+{
+  "bytes": 17124649,
+  "figures": {
+    "actual_force.svg": "68a9480cdde304bad5afcff7315e929fd4cb6e286d4c6866f000be1217f2a139",
+    "decision_time.svg": "5a7a8077331d6034aa914bcebabe08071ab326963f5fe9c802610e835dec3c76",
+    "firmware_change.svg": "48770af3f1a96b6c29e881a1eb0e368586488e242a28f9ea3509988e8bf6d0cb",
+    "latency_cost.svg": "30a8928a8ff48cbe662e68bebc8225756dd775675e44efced67e7c050efb0e19",
+    "method.svg": "25dacf083a06584f1f761d8f48fcc44bc276d21c97192551f2544ee416c16b49",
+    "moment_age.svg": "b500447de6148783a77d641d9602838a2282305f62f705832e4471b259869124",
+    "policy_risk.svg": "452a61ad0aa96edf998ba9fda5aa3e37fdc0778aa195487c2647a223397bf78b",
+    "role_effect.svg": "d056a9fc80749d65ad8a73a670e8465accea96517b72f49112bbc8d30f7e6107",
+    "training_horizon.svg": "28656ab8abc105dfcb8cbeb73f31624fee90a040fef192e4f3cdc188810fc239"
+  },
+  "opened": [],
+  "original": "185da79c5767474056b7673bc9950d480c3f56ec",
+  "removed": [
+    {
+      "bytes": 67401,
+      "name": "check_actual_force.png",
+      "sha256": "77eb3cdaefee3367a0b514680fedd45189649c53384fa1df145a2df5f35c8a95"
+    },
+    {
+      "bytes": 75280,
+      "name": "check_decision_time.png",
+      "sha256": "1ac169e9a986b4609082e8c53596ba185db969251f2a01f7b41ac5551a5d166d"
+    },
+    {
+      "bytes": 57035,
+      "name": "check_firmware_change.png",
+      "sha256": "5fdef76ede684f29119ca3d244c5261c0476c505797528cd179b0ba455fbe34d"
+    },
+    {
+      "bytes": 69516,
+      "name": "check_latency_cost.png",
+      "sha256": "ef3836f732205371e0d3a29525f41ba982a522cb0d19b5afa549d0b44548e7c3"
+    },
+    {
+      "bytes": 107931,
+      "name": "check_method.png",
+      "sha256": "ef23d1240ed52a2e77f87e0ed3222ffa2c9e085a0e1ba18c7308bba1930d34c5"
+    },
+    {
+      "bytes": 70025,
+      "name": "check_moment_age.png",
+      "sha256": "e69f6d6704dde4d1745e8588f49424edaba403faaa35c3d5a15033152d4ef79f"
+    },
+    {
+      "bytes": 65547,
+      "name": "check_policy_risk.png",
+      "sha256": "2cac8c222cf9bca76264b44560b38005512a95246a09c95bc0e9f261ad6b2049"
+    },
+    {
+      "bytes": 66475,
+      "name": "check_role_effect.png",
+      "sha256": "b7d2b5584fb38d6ec8919909789e863a6688e59f76f87b9d096bef51f16539f4"
+    },
+    {
+      "bytes": 106708,
+      "name": "check_training_horizon.png",
+      "sha256": "6d4e282cd7198c332ec2246d6d7538a8f894d54b172d047683d85661853c1aa6"
+    },
+    {
+      "bytes": 16437364,
+      "name": "NotoSansCJKsc-Regular.otf",
+      "sha256": "2c76254f6fc379fddfce0a7e84fb5385bb135d3e399294f6eeb6680d0365b74b"
+    },
+    {
+      "bytes": 1367,
+      "name": "preview.py",
+      "sha256": "e085d56ac390df3614a502a13764b4f70cb12383e30d1f4f9cfa7ebb3984aa23"
+    }
+  ],
+  "verified": "2d438e0691030a9e5ef09e05f4ab3b0701042506"
+}

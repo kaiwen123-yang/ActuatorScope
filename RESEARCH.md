@@ -1,6 +1,6 @@
 # 在发指令以前，预报电机会怎样带动负载
 
-**AS-R38R23 · D57 合成开发**　接触时序程序验证不会把保持的同一外测消息当成连续新证据。两日数据全部收齐并核验后才允许评价。 [本项依据](experiments/r38/contact_plan.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
+**AS-R38H4 · D57 合成开发**　在 2d438e0 阶段逐对象核验 723 个提交、4,949 个树和 7,078 个内容对象。三项 Release 对应六份附件不变，临时预览已清理。 [本项依据](experiments/r38/legacy.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
 
 **本轮收口。** 只完成[已登记三项](experiments/r38/close_scope.md)与同会话科学自审。结束即暂停，等用户单独检查。历史计划不构成追加实验权限。
 
