@@ -1,6 +1,6 @@
 # ActuatorScope 协作约定
 
-**AS-R38M10 · D57 合成开发**　M 的同前缀更正完成。共同采样时跟踪有 11/16 项不如递归、16/16 项不如 U drive。冻结守卫下 480 项未见明确差异。 [本项依据](experiments/r38/memory_control_result.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
+**AS-R38H7 · D57 合成开发**　19 张作业图核对 987/987、5,643 件、1,955 条依赖，U 与 M 含更正重建 15,400,960 个发令值。跨日测力另行验收。 [本项依据](experiments/r38/reproduction.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
 
 **本轮收口。** 只完成[已登记三项](experiments/r38/close_scope.md)与同会话科学自审。结束即暂停，等用户单独检查。历史计划不构成追加实验权限。
 

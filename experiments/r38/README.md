@@ -4,7 +4,25 @@
 
 **控制勘误。** [U15 同前缀复算](prefix_u.md)撤回 U12 方向搜索对同训练递归的八项优势。同一电机同一起点、已发命令前缀逐值相同的候选，必须复用等价状态和输出。原始执行表只用于追溯。
 
+## 先查发生了哪些变化
+
+|要查的问题|判断依据|
+|---|---|
+|原始目标和极早期实验究竟是什么|[最早换向、P01–P33、R36 和 R37](history.md) · [600 次历史提交](events.csv) · [六份 Release 附件](releases.json) · [旧导出补齐](legacy.md)|
+|哪种量能称为力|[两侧动力学及三种力矩](signals.md) · [U 外矩检验](program_prediction.md) · [独立接触力](gravity.md)|
+|新增报文是否来得及发挥作用|[两动作上限](information_result.md) · [主动激励](active_result.md) · [真实发令时刻](arrival.md)|
+|修订、未见程序及多解效果能否归因|[修订与替代解释](revision_result.md) · [外矩分离](separation_result.md) · [N](latent_prediction.md) · [T 时域勘误](duration_result.md) · [X 程序偏移](firmware_result.md) · [E 失配](adaptation_result.md) · [启动检验](initial_result.md)|
+|实际控制是谁带来的|[最初闭环](control_result.md) · [N 的独立控制](latent_control_result.md) · [J7 风险](policy_result.md) · [固定判别器](swap_result.md) · [候选、排序与筛选](factor_result.md) · [U12 原表](program_control_result.md) · **[U15 勘误](prefix_u.md)**|
+|修订后的机电模型真的更好吗|[U 预报](program_prediction.md) · [M 的同方程历史更新](memory_plan.md) · [M 预报](memory_prediction.md) · **[M 闭环及更正](memory_control_result.md)**|
+|同一计算预算能否落地|[单例测时](light_result.md) · [U 流式实施与允许位差异](program_cpu_result.md) · [共同前缀的物理不变量](prefix.md)|
+|自采和公开数据验证了什么|[输入及权限](records_plan.md) · [往返与阶跃](timing_records.md) · [跨波形及 PACE](response_result.md) · [六轴留族](coupling.md) · [OMX 空载与独立测力](offset.md) · [高负载协作臂](contact_plan.md)|
+|本次程序如何复算，失败怎么留|[复算、版本和失败记录](reproduction.md) · [按北京时间的工作记录](../../logs/daily/) · [论文最近邻和边界](literature.md) · [九张图](figures.md)|
+
+下面逐条记录保留各自提交时的认识与在途状态。**时间较早的“通过”“下一步”或“正在运行”均按当时版本阅读。** 一个阶段的完成不会自动证明联合方法占优。
+
 ## 最新记录
+
+**AS-R38H7**　[全量核对十九张作业图，公开数值更正后的复算入口](reproduction.md)。19 张作业图核对 987/987、5,643 件、1,955 条依赖，U 与 M 含更正重建 15,400,960 个发令值。跨日测力另行验收。
 
 **AS-R38M10**　[核验全部实际控制与更正对照，否定持续修订已具备控制优势](memory_control_result.md)。M 的同前缀更正完成。共同采样时跟踪有 11/16 项不如递归、16/16 项不如 U drive。冻结守卫下 480 项未见明确差异。
 
@@ -280,7 +298,7 @@ B 保留部分可观测的神经物理多假设机电世界模型。连续推进
 
 C 保留机理与动作双重干预学习及约束闭环控制。每种解释下按自己的虚拟报文续策，已发队列不改，跟踪与逐项负担分别验收。先把闭环实际执行同固定命令、单纯选律和首拍结果分开，再问三项机制是否真的互相增强。
 
-## 下一步
+## 本轮开始时的问题，保留原始顺序
 
 围绕[上次审查](../r37/review_design.md)的同一命题推进 A 证据时序、B 修订归因、B 释放与换载、B 等预算对照、C 条件风险、C 等发令时刻闭环。先按原主干和强对照核对力矩与运动预报，独立开发批次按事前方案评分。未登记的实验不计完成。P1、P2、P3、P4 各自判定。
 
