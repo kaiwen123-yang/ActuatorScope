@@ -1,0 +1,910 @@
+{
+  "durcheck_belief": {
+    "after": [
+      "dursplit",
+      "nmodel_belief_6101"
+    ],
+    "args": [
+      "horizon_train38.py",
+      "pilot",
+      "belief"
+    ],
+    "cpu": 1,
+    "disk": 16,
+    "gpu": 5400,
+    "out": [
+      "duration/results/pilot_belief.json"
+    ],
+    "ram": 4100,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_teacher38.py",
+      "latent_train38.py"
+    ]
+  },
+  "durcheck_neural": {
+    "after": [
+      "dursplit",
+      "nmodel_neural_6101"
+    ],
+    "args": [
+      "horizon_train38.py",
+      "pilot",
+      "neural"
+    ],
+    "cpu": 1,
+    "disk": 16,
+    "gpu": 5400,
+    "out": [
+      "duration/results/pilot_neural.json"
+    ],
+    "ram": 4100,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_teacher38.py",
+      "latent_train38.py"
+    ]
+  },
+  "durcheck_nodiff": {
+    "after": [
+      "dursplit",
+      "nmodel_nodiff_6101"
+    ],
+    "args": [
+      "horizon_train38.py",
+      "pilot",
+      "nodiff"
+    ],
+    "cpu": 1,
+    "disk": 16,
+    "gpu": 5400,
+    "out": [
+      "duration/results/pilot_nodiff.json"
+    ],
+    "ram": 4100,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_teacher38.py",
+      "latent_train38.py"
+    ]
+  },
+  "durcheck_point": {
+    "after": [
+      "dursplit",
+      "nmodel_point_6101"
+    ],
+    "args": [
+      "horizon_train38.py",
+      "pilot",
+      "point"
+    ],
+    "cpu": 1,
+    "disk": 16,
+    "gpu": 5400,
+    "out": [
+      "duration/results/pilot_point.json"
+    ],
+    "ram": 4100,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_teacher38.py",
+      "latent_train38.py"
+    ]
+  },
+  "durfit_belief_long_6101": {
+    "after": [
+      "durcheck_belief",
+      "nmodel_belief_6101"
+    ],
+    "args": [
+      "horizon_train38.py",
+      "train",
+      "belief",
+      "long",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 130,
+    "gpu": 16100,
+    "out": [
+      "duration/models/belief_long_6101.pt",
+      "duration/models/belief_long_6101.json",
+      "duration/models/belief_long_6101.resume"
+    ],
+    "ram": 4400,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_teacher38.py",
+      "latent_train38.py"
+    ]
+  },
+  "durfit_belief_long_6102": {
+    "after": [
+      "durcheck_belief",
+      "nmodel_belief_6102"
+    ],
+    "args": [
+      "horizon_train38.py",
+      "train",
+      "belief",
+      "long",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 130,
+    "gpu": 16100,
+    "out": [
+      "duration/models/belief_long_6102.pt",
+      "duration/models/belief_long_6102.json",
+      "duration/models/belief_long_6102.resume"
+    ],
+    "ram": 4400,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_teacher38.py",
+      "latent_train38.py"
+    ]
+  },
+  "durfit_belief_long_6103": {
+    "after": [
+      "durcheck_belief",
+      "nmodel_belief_6103"
+    ],
+    "args": [
+      "horizon_train38.py",
+      "train",
+      "belief",
+      "long",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 130,
+    "gpu": 16100,
+    "out": [
+      "duration/models/belief_long_6103.pt",
+      "duration/models/belief_long_6103.json",
+      "duration/models/belief_long_6103.resume"
+    ],
+    "ram": 4400,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_teacher38.py",
+      "latent_train38.py"
+    ]
+  },
+  "durfit_belief_short_6101": {
+    "after": [
+      "durcheck_belief",
+      "nmodel_belief_6101"
+    ],
+    "args": [
+      "horizon_train38.py",
+      "train",
+      "belief",
+      "short",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 130,
+    "gpu": 16100,
+    "out": [
+      "duration/models/belief_short_6101.pt",
+      "duration/models/belief_short_6101.json",
+      "duration/models/belief_short_6101.resume"
+    ],
+    "ram": 4400,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_teacher38.py",
+      "latent_train38.py"
+    ]
+  },
+  "durfit_belief_short_6102": {
+    "after": [
+      "durcheck_belief",
+      "nmodel_belief_6102"
+    ],
+    "args": [
+      "horizon_train38.py",
+      "train",
+      "belief",
+      "short",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 130,
+    "gpu": 16100,
+    "out": [
+      "duration/models/belief_short_6102.pt",
+      "duration/models/belief_short_6102.json",
+      "duration/models/belief_short_6102.resume"
+    ],
+    "ram": 4400,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_teacher38.py",
+      "latent_train38.py"
+    ]
+  },
+  "durfit_belief_short_6103": {
+    "after": [
+      "durcheck_belief",
+      "nmodel_belief_6103"
+    ],
+    "args": [
+      "horizon_train38.py",
+      "train",
+      "belief",
+      "short",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 130,
+    "gpu": 16100,
+    "out": [
+      "duration/models/belief_short_6103.pt",
+      "duration/models/belief_short_6103.json",
+      "duration/models/belief_short_6103.resume"
+    ],
+    "ram": 4400,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_teacher38.py",
+      "latent_train38.py"
+    ]
+  },
+  "durfit_neural_long_6101": {
+    "after": [
+      "durcheck_neural",
+      "nmodel_neural_6101"
+    ],
+    "args": [
+      "horizon_train38.py",
+      "train",
+      "neural",
+      "long",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 130,
+    "gpu": 16100,
+    "out": [
+      "duration/models/neural_long_6101.pt",
+      "duration/models/neural_long_6101.json",
+      "duration/models/neural_long_6101.resume"
+    ],
+    "ram": 4400,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_teacher38.py",
+      "latent_train38.py"
+    ]
+  },
+  "durfit_neural_long_6102": {
+    "after": [
+      "durcheck_neural",
+      "nmodel_neural_6102"
+    ],
+    "args": [
+      "horizon_train38.py",
+      "train",
+      "neural",
+      "long",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 130,
+    "gpu": 16100,
+    "out": [
+      "duration/models/neural_long_6102.pt",
+      "duration/models/neural_long_6102.json",
+      "duration/models/neural_long_6102.resume"
+    ],
+    "ram": 4400,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_teacher38.py",
+      "latent_train38.py"
+    ]
+  },
+  "durfit_neural_long_6103": {
+    "after": [
+      "durcheck_neural",
+      "nmodel_neural_6103"
+    ],
+    "args": [
+      "horizon_train38.py",
+      "train",
+      "neural",
+      "long",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 130,
+    "gpu": 16100,
+    "out": [
+      "duration/models/neural_long_6103.pt",
+      "duration/models/neural_long_6103.json",
+      "duration/models/neural_long_6103.resume"
+    ],
+    "ram": 4400,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_teacher38.py",
+      "latent_train38.py"
+    ]
+  },
+  "durfit_neural_short_6101": {
+    "after": [
+      "durcheck_neural",
+      "nmodel_neural_6101"
+    ],
+    "args": [
+      "horizon_train38.py",
+      "train",
+      "neural",
+      "short",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 130,
+    "gpu": 16100,
+    "out": [
+      "duration/models/neural_short_6101.pt",
+      "duration/models/neural_short_6101.json",
+      "duration/models/neural_short_6101.resume"
+    ],
+    "ram": 4400,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_teacher38.py",
+      "latent_train38.py"
+    ]
+  },
+  "durfit_neural_short_6102": {
+    "after": [
+      "durcheck_neural",
+      "nmodel_neural_6102"
+    ],
+    "args": [
+      "horizon_train38.py",
+      "train",
+      "neural",
+      "short",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 130,
+    "gpu": 16100,
+    "out": [
+      "duration/models/neural_short_6102.pt",
+      "duration/models/neural_short_6102.json",
+      "duration/models/neural_short_6102.resume"
+    ],
+    "ram": 4400,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_teacher38.py",
+      "latent_train38.py"
+    ]
+  },
+  "durfit_neural_short_6103": {
+    "after": [
+      "durcheck_neural",
+      "nmodel_neural_6103"
+    ],
+    "args": [
+      "horizon_train38.py",
+      "train",
+      "neural",
+      "short",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 130,
+    "gpu": 16100,
+    "out": [
+      "duration/models/neural_short_6103.pt",
+      "duration/models/neural_short_6103.json",
+      "duration/models/neural_short_6103.resume"
+    ],
+    "ram": 4400,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_teacher38.py",
+      "latent_train38.py"
+    ]
+  },
+  "durfit_nodiff_long_6101": {
+    "after": [
+      "durcheck_nodiff",
+      "nmodel_nodiff_6101"
+    ],
+    "args": [
+      "horizon_train38.py",
+      "train",
+      "nodiff",
+      "long",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 130,
+    "gpu": 16100,
+    "out": [
+      "duration/models/nodiff_long_6101.pt",
+      "duration/models/nodiff_long_6101.json",
+      "duration/models/nodiff_long_6101.resume"
+    ],
+    "ram": 4400,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_teacher38.py",
+      "latent_train38.py"
+    ]
+  },
+  "durfit_nodiff_long_6102": {
+    "after": [
+      "durcheck_nodiff",
+      "nmodel_nodiff_6102"
+    ],
+    "args": [
+      "horizon_train38.py",
+      "train",
+      "nodiff",
+      "long",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 130,
+    "gpu": 16100,
+    "out": [
+      "duration/models/nodiff_long_6102.pt",
+      "duration/models/nodiff_long_6102.json",
+      "duration/models/nodiff_long_6102.resume"
+    ],
+    "ram": 4400,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_teacher38.py",
+      "latent_train38.py"
+    ]
+  },
+  "durfit_nodiff_long_6103": {
+    "after": [
+      "durcheck_nodiff",
+      "nmodel_nodiff_6103"
+    ],
+    "args": [
+      "horizon_train38.py",
+      "train",
+      "nodiff",
+      "long",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 130,
+    "gpu": 16100,
+    "out": [
+      "duration/models/nodiff_long_6103.pt",
+      "duration/models/nodiff_long_6103.json",
+      "duration/models/nodiff_long_6103.resume"
+    ],
+    "ram": 4400,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_teacher38.py",
+      "latent_train38.py"
+    ]
+  },
+  "durfit_nodiff_short_6101": {
+    "after": [
+      "durcheck_nodiff",
+      "nmodel_nodiff_6101"
+    ],
+    "args": [
+      "horizon_train38.py",
+      "train",
+      "nodiff",
+      "short",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 130,
+    "gpu": 16100,
+    "out": [
+      "duration/models/nodiff_short_6101.pt",
+      "duration/models/nodiff_short_6101.json",
+      "duration/models/nodiff_short_6101.resume"
+    ],
+    "ram": 4400,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_teacher38.py",
+      "latent_train38.py"
+    ]
+  },
+  "durfit_nodiff_short_6102": {
+    "after": [
+      "durcheck_nodiff",
+      "nmodel_nodiff_6102"
+    ],
+    "args": [
+      "horizon_train38.py",
+      "train",
+      "nodiff",
+      "short",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 130,
+    "gpu": 16100,
+    "out": [
+      "duration/models/nodiff_short_6102.pt",
+      "duration/models/nodiff_short_6102.json",
+      "duration/models/nodiff_short_6102.resume"
+    ],
+    "ram": 4400,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_teacher38.py",
+      "latent_train38.py"
+    ]
+  },
+  "durfit_nodiff_short_6103": {
+    "after": [
+      "durcheck_nodiff",
+      "nmodel_nodiff_6103"
+    ],
+    "args": [
+      "horizon_train38.py",
+      "train",
+      "nodiff",
+      "short",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 130,
+    "gpu": 16100,
+    "out": [
+      "duration/models/nodiff_short_6103.pt",
+      "duration/models/nodiff_short_6103.json",
+      "duration/models/nodiff_short_6103.resume"
+    ],
+    "ram": 4400,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_teacher38.py",
+      "latent_train38.py"
+    ]
+  },
+  "durfit_point_long_6101": {
+    "after": [
+      "durcheck_point",
+      "nmodel_point_6101"
+    ],
+    "args": [
+      "horizon_train38.py",
+      "train",
+      "point",
+      "long",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 130,
+    "gpu": 16100,
+    "out": [
+      "duration/models/point_long_6101.pt",
+      "duration/models/point_long_6101.json",
+      "duration/models/point_long_6101.resume"
+    ],
+    "ram": 4400,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_teacher38.py",
+      "latent_train38.py"
+    ]
+  },
+  "durfit_point_long_6102": {
+    "after": [
+      "durcheck_point",
+      "nmodel_point_6102"
+    ],
+    "args": [
+      "horizon_train38.py",
+      "train",
+      "point",
+      "long",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 130,
+    "gpu": 16100,
+    "out": [
+      "duration/models/point_long_6102.pt",
+      "duration/models/point_long_6102.json",
+      "duration/models/point_long_6102.resume"
+    ],
+    "ram": 4400,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_teacher38.py",
+      "latent_train38.py"
+    ]
+  },
+  "durfit_point_long_6103": {
+    "after": [
+      "durcheck_point",
+      "nmodel_point_6103"
+    ],
+    "args": [
+      "horizon_train38.py",
+      "train",
+      "point",
+      "long",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 130,
+    "gpu": 16100,
+    "out": [
+      "duration/models/point_long_6103.pt",
+      "duration/models/point_long_6103.json",
+      "duration/models/point_long_6103.resume"
+    ],
+    "ram": 4400,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_teacher38.py",
+      "latent_train38.py"
+    ]
+  },
+  "durfit_point_short_6101": {
+    "after": [
+      "durcheck_point",
+      "nmodel_point_6101"
+    ],
+    "args": [
+      "horizon_train38.py",
+      "train",
+      "point",
+      "short",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 130,
+    "gpu": 16100,
+    "out": [
+      "duration/models/point_short_6101.pt",
+      "duration/models/point_short_6101.json",
+      "duration/models/point_short_6101.resume"
+    ],
+    "ram": 4400,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_teacher38.py",
+      "latent_train38.py"
+    ]
+  },
+  "durfit_point_short_6102": {
+    "after": [
+      "durcheck_point",
+      "nmodel_point_6102"
+    ],
+    "args": [
+      "horizon_train38.py",
+      "train",
+      "point",
+      "short",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 130,
+    "gpu": 16100,
+    "out": [
+      "duration/models/point_short_6102.pt",
+      "duration/models/point_short_6102.json",
+      "duration/models/point_short_6102.resume"
+    ],
+    "ram": 4400,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_teacher38.py",
+      "latent_train38.py"
+    ]
+  },
+  "durfit_point_short_6103": {
+    "after": [
+      "durcheck_point",
+      "nmodel_point_6103"
+    ],
+    "args": [
+      "horizon_train38.py",
+      "train",
+      "point",
+      "short",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 130,
+    "gpu": 16100,
+    "out": [
+      "duration/models/point_short_6103.pt",
+      "duration/models/point_short_6103.json",
+      "duration/models/point_short_6103.resume"
+    ],
+    "ram": 4400,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_teacher38.py",
+      "latent_train38.py"
+    ]
+  }
+}

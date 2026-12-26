@@ -1,6 +1,6 @@
 # 在发指令以前，预报电机会怎样带动负载
 
-**AS-R38X6 · D57 合成开发**　原程序偏移和突然释放下 56 项配对误差全有退步，证明不了对未知固件的普遍外推。 [本项依据](experiments/r38/firmware_result.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
+**AS-R38T3 · D57 合成开发**　补充数据 74 项已验。12 个扰动实验中，短时梯度不受后四十拍影响，长时梯度均改变。 [本项依据](experiments/r38/horizon_plan.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
 
 ## R37 及更早记录，按原日期理解
 

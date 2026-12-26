@@ -1,0 +1,508 @@
+{
+  "checks": [
+    {
+      "method": "belief",
+      "source": {
+        "tools/r38/core38.py": "d88df37a04f95a3cdef33aea1b33aa1de3fb4579d4261b674e10af08b53da162",
+        "tools/r38/horizon_data38.py": "9b16bf0c2461f046c5c7fbfa3c4e71b39b790d70deac6bfdf34d2371ea9027b7",
+        "tools/r38/horizon_train38.py": "9856775f66c4741c1fb192b1b51b36d5f99d7c4e5065eb8773ea3c1035b2d461",
+        "tools/r38/latent38.cu": "89ae741189a5c8a5b7d640a7ff4be6aa0ccf50f9c598533a619e60df9771a9c9",
+        "tools/r38/latent_data38.py": "2afbc9960c44579b216a3a4a77a51e43160da3612b24ac8843fd8528615a0244",
+        "tools/r38/latent_mechanics38.py": "7f17db6effe5c738beb127855636e02c4669555d51d5a6608f7681c4369f404a",
+        "tools/r38/latent_observer38.py": "c7f3c49495779d99c0f8d5bc2e8fb1754477f22d15979b811d2909176963938e",
+        "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+        "tools/r38/latent_train38.py": "0b4677299aaadd33921b9e8fb266bdcaa54f8c45cdc8d36796fee08019c2d0f5"
+      },
+      "tests": [
+        {
+          "block": "t00",
+          "histories": 128,
+          "history": 157,
+          "long": 1.151068925857544,
+          "long_gradient_change": 0.08747629076242447,
+          "short": 0.9827375411987305,
+          "short_gradient_gap": 0.0
+        },
+        {
+          "block": "t01",
+          "histories": 128,
+          "history": 160,
+          "long": 1.219712257385254,
+          "long_gradient_change": 0.08515056222677231,
+          "short": 1.0812275409698486,
+          "short_gradient_gap": 0.0
+        },
+        {
+          "block": "t02",
+          "histories": 128,
+          "history": 224,
+          "long": 1.1233725547790527,
+          "long_gradient_change": 0.10337857156991959,
+          "short": 0.9701461791992188,
+          "short_gradient_gap": 0.0
+        }
+      ]
+    },
+    {
+      "method": "neural",
+      "source": {
+        "tools/r38/core38.py": "d88df37a04f95a3cdef33aea1b33aa1de3fb4579d4261b674e10af08b53da162",
+        "tools/r38/horizon_data38.py": "9b16bf0c2461f046c5c7fbfa3c4e71b39b790d70deac6bfdf34d2371ea9027b7",
+        "tools/r38/horizon_train38.py": "9856775f66c4741c1fb192b1b51b36d5f99d7c4e5065eb8773ea3c1035b2d461",
+        "tools/r38/latent38.cu": "89ae741189a5c8a5b7d640a7ff4be6aa0ccf50f9c598533a619e60df9771a9c9",
+        "tools/r38/latent_data38.py": "2afbc9960c44579b216a3a4a77a51e43160da3612b24ac8843fd8528615a0244",
+        "tools/r38/latent_mechanics38.py": "7f17db6effe5c738beb127855636e02c4669555d51d5a6608f7681c4369f404a",
+        "tools/r38/latent_observer38.py": "c7f3c49495779d99c0f8d5bc2e8fb1754477f22d15979b811d2909176963938e",
+        "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+        "tools/r38/latent_train38.py": "0b4677299aaadd33921b9e8fb266bdcaa54f8c45cdc8d36796fee08019c2d0f5"
+      },
+      "tests": [
+        {
+          "block": "t00",
+          "histories": 128,
+          "history": 157,
+          "long": 1.5536084175109863,
+          "long_gradient_change": 1.1874549388885498,
+          "short": 1.0582940578460693,
+          "short_gradient_gap": 0.0
+        },
+        {
+          "block": "t01",
+          "histories": 128,
+          "history": 160,
+          "long": 1.7148876190185547,
+          "long_gradient_change": 1.3261477947235107,
+          "short": 1.2416211366653442,
+          "short_gradient_gap": 0.0
+        },
+        {
+          "block": "t02",
+          "histories": 128,
+          "history": 224,
+          "long": 1.6536966562271118,
+          "long_gradient_change": 1.113966703414917,
+          "short": 1.1689722537994385,
+          "short_gradient_gap": 0.0
+        }
+      ]
+    },
+    {
+      "method": "nodiff",
+      "source": {
+        "tools/r38/core38.py": "d88df37a04f95a3cdef33aea1b33aa1de3fb4579d4261b674e10af08b53da162",
+        "tools/r38/horizon_data38.py": "9b16bf0c2461f046c5c7fbfa3c4e71b39b790d70deac6bfdf34d2371ea9027b7",
+        "tools/r38/horizon_train38.py": "9856775f66c4741c1fb192b1b51b36d5f99d7c4e5065eb8773ea3c1035b2d461",
+        "tools/r38/latent38.cu": "89ae741189a5c8a5b7d640a7ff4be6aa0ccf50f9c598533a619e60df9771a9c9",
+        "tools/r38/latent_data38.py": "2afbc9960c44579b216a3a4a77a51e43160da3612b24ac8843fd8528615a0244",
+        "tools/r38/latent_mechanics38.py": "7f17db6effe5c738beb127855636e02c4669555d51d5a6608f7681c4369f404a",
+        "tools/r38/latent_observer38.py": "c7f3c49495779d99c0f8d5bc2e8fb1754477f22d15979b811d2909176963938e",
+        "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+        "tools/r38/latent_train38.py": "0b4677299aaadd33921b9e8fb266bdcaa54f8c45cdc8d36796fee08019c2d0f5"
+      },
+      "tests": [
+        {
+          "block": "t00",
+          "histories": 128,
+          "history": 157,
+          "long": 0.9965518712997437,
+          "long_gradient_change": 0.13752320408821106,
+          "short": 0.8816251754760742,
+          "short_gradient_gap": 0.0
+        },
+        {
+          "block": "t01",
+          "histories": 128,
+          "history": 160,
+          "long": 1.0094959735870361,
+          "long_gradient_change": 0.10417857766151428,
+          "short": 0.928318977355957,
+          "short_gradient_gap": 0.0
+        },
+        {
+          "block": "t02",
+          "histories": 128,
+          "history": 224,
+          "long": 0.9917965531349182,
+          "long_gradient_change": 0.08467677980661392,
+          "short": 0.8913622498512268,
+          "short_gradient_gap": 0.0
+        }
+      ]
+    },
+    {
+      "method": "point",
+      "source": {
+        "tools/r38/core38.py": "d88df37a04f95a3cdef33aea1b33aa1de3fb4579d4261b674e10af08b53da162",
+        "tools/r38/horizon_data38.py": "9b16bf0c2461f046c5c7fbfa3c4e71b39b790d70deac6bfdf34d2371ea9027b7",
+        "tools/r38/horizon_train38.py": "9856775f66c4741c1fb192b1b51b36d5f99d7c4e5065eb8773ea3c1035b2d461",
+        "tools/r38/latent38.cu": "89ae741189a5c8a5b7d640a7ff4be6aa0ccf50f9c598533a619e60df9771a9c9",
+        "tools/r38/latent_data38.py": "2afbc9960c44579b216a3a4a77a51e43160da3612b24ac8843fd8528615a0244",
+        "tools/r38/latent_mechanics38.py": "7f17db6effe5c738beb127855636e02c4669555d51d5a6608f7681c4369f404a",
+        "tools/r38/latent_observer38.py": "c7f3c49495779d99c0f8d5bc2e8fb1754477f22d15979b811d2909176963938e",
+        "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+        "tools/r38/latent_train38.py": "0b4677299aaadd33921b9e8fb266bdcaa54f8c45cdc8d36796fee08019c2d0f5"
+      },
+      "tests": [
+        {
+          "block": "t00",
+          "histories": 128,
+          "history": 157,
+          "long": 1.1758085489273071,
+          "long_gradient_change": 0.10254280269145966,
+          "short": 0.9903110265731812,
+          "short_gradient_gap": 0.0
+        },
+        {
+          "block": "t01",
+          "histories": 128,
+          "history": 160,
+          "long": 1.2754451036453247,
+          "long_gradient_change": 0.08351089805364609,
+          "short": 1.1079531908035278,
+          "short_gradient_gap": 0.0
+        },
+        {
+          "block": "t02",
+          "histories": 128,
+          "history": 224,
+          "long": 1.2123398780822754,
+          "long_gradient_change": 0.08374808728694916,
+          "short": 1.043893814086914,
+          "short_gradient_gap": 0.0
+        }
+      ]
+    }
+  ],
+  "inputs": {
+    "additional_roots": 4096,
+    "base": "c9a5295c056e635b3adbc53b14adf90d8d286a2e2107234e193068b7b1825bd2",
+    "files": {
+      "ntrain00": "259b5d5ad82d3e210a8c535fb9dcadf450c592c942d394273ef63a461e6e3b88",
+      "ntrain01": "75978bba4933952db3ce98d17e270bc0d36c93139db0742252d050b77db2cce2",
+      "ntrain02": "f7ace31ca8560322318a8591b3421691b46983a8b0053e3f5e9791179fbddf4a",
+      "ntrain03": "0e917ed03c2a3f91dac8289ae3df18d3985b1630ad15da015ab34817500d36d9",
+      "ntrain04": "87eafaaf7eeea6c7e3841697e1667ab13c07f32e1ccbf24091d5ed547c3492c7",
+      "ntrain05": "a6dfb206707c90f18e1e2803f5d33798a8426676172c08021cbbf9207d3dcd1d",
+      "ntrain06": "d0310e7e7b14f561c1fef8852e87bbd7847ed4f0b5e36f77718ac8280db61845",
+      "ntrain07": "5994d6e0a44d58845efa4576721616b110968e330836adfa5bac8b65ff2a4bdb",
+      "ntrain08": "9b481a1577e5df6642afeb0ef2f50758e6d44baf89967db77156e3dc656b603b",
+      "ntrain09": "9954c4387fe67064e2cc354875fcf357d621a8e5a346c9c09f17d0bfaf9b7076",
+      "ntrain10": "4ecb23dea5b10e01311e77f1cb6c2989cec9b8d4b615318b2ea4277438710505",
+      "ntrain11": "b7731990b38cec20ca7fc30eae7b6e8ab9441a69853f72a3ccc3c5e3cbe8b7f0",
+      "ntrain12": "91e2cb0b2c948d6adafed8905747d21fc3b74325ce9bb4c3ba3f77bf98b06d7a",
+      "ntrain13": "8aaba3b586f2d650d82e57379b81b61fab856e616195eeb6ce55d82e31abe214",
+      "ntrain14": "414cc34247de27acafd9e9a242752b83ad5aa30964ed743dc4b5e2363446a178",
+      "ntrain15": "15d2e24563d50a884b2b4cf213bdaf7720a445a8a3f5d2a9dcbf24b116cd6435",
+      "ntrain16": "d4e7a3bd136452c794732a84058d5b3014b4bb2d51851219d85287f01af3a348",
+      "ntrain17": "c36f6333b98a61b468d0da8b6542af6f1181609a32454c3b7126b21922be2411",
+      "ntrain18": "19e03db5e8ac9dc7fb29cffa87859fca79348e2900db8b615af8cb5ac4a618b4",
+      "ntrain19": "596f4a13f8ea280775f093f700df5930cea4e80bdaddc8fb16a73c409715ea4c",
+      "ntrain20": "f954b8f1efdcd076e9b263a71dc4442fcba70d7595464e9c9bd908538e14f816",
+      "ntrain21": "8bb8b6791e8f517d81e80e3e4c2d948316060f2d85ff0d02349fdf1e76bb6c2f",
+      "ntrain22": "8d746ac6083e1fcbcb2e0f9903c6a6245511134e95c5f74bc7009c3d461575ee",
+      "ntrain23": "f591c9b6a26b75aa9aa923677ff39073c06117c97b9d780eccc84670b92482e5",
+      "ntrain24": "e0c3516448a6f9a8b5034f5853772805d0b86b5f07c70e89606a9908910250ed",
+      "ntrain25": "d36e1a424861601618958480cb2c764331b3ac61d4d72c2aef3667eb8fe6c32b",
+      "ntrain26": "c5b92210d0be4ea912e8f0587fa800d1fe5fad0d9830667909d319e262d8c80b",
+      "ntrain27": "e114b8f2bb1ef15a4d4271cc5858d33a4cad12b2ca48e0c7e2968a379101352f",
+      "ntrain28": "edcf2f10ab1f6900bf8ec006f48453ccfece0ed7da713d802daa372ed8509937",
+      "ntrain29": "a940c649e68a3f904bc696342973c698724ad5f8a21a3a1b579550e2e024a8db",
+      "ntrain30": "c0584ef4462cee93504af4d35d6fea64d65189105b9f4bda1f098ff47dfdfc5a",
+      "ntrain31": "80f87447aac5283f14ead5d8b1522d913784b7e3b276abd35d3f84c98487077f",
+      "nvalid": "7238ed92606eaabc1d484205343a83dcc39b2085cd5df83b66438fbd024ad46d",
+      "t00": "3aa51a2094c80607b21d3f74773b115990cfa01d7639ef9565a520a4b2e48a39",
+      "t01": "265312067617ab3050628fd623d5fdd2b114848f0e6446d04108dc4fbf3ca79d",
+      "t02": "7605fd1ca14c1b28381f04f557a96af316b038010566df37fe28b682646a72b3",
+      "t03": "0d0122a9a0b64249b0e92dfebeb37e46ee8da5d740675388827c01a1d9d65a01",
+      "t04": "25f7aef1b8368b6fd57cc64b93e455fdb5cd484b38ec494f48177daa20fa2d13",
+      "t05": "a83e1ef5d18cea788952ee813d9a77656b072475af95c82c66083c872e703543",
+      "t06": "4a4a5e6324c3378337fe78b594978b468cd0ea1fddd026297be872631af5b7f5",
+      "t07": "c6f912f6e5baaed6f761e1b40087078bcfaa3d47b5c2f9c2675302d413854ee6",
+      "t08": "774bb585c976aa42a5b4565c86480be5f67abd793d69f057edf980e5e8c03f46",
+      "t09": "d1e2371186e7345ba88da3f80c9652c647e8bbe019f7224f8f56ae951a5026d1",
+      "t10": "f6771764ef65981d45de5c254b5b8a6085e4b7638c1151b82c8ebf2d4937d300",
+      "t11": "fc5bf9cddd10b0b8bfc3862e6eda60f945970452cb82d954970a67e51ce68f85",
+      "t12": "6b9ad48499597fbb3d7988d496568c741ca2b5d5637a35fe2da6ac6cb435e042",
+      "t13": "592bbe9a2ed5314f2282c343544a34bf82bc1d502ac87ce12d8d7f51aa02f638",
+      "t14": "72e99a781ff9cf0a6201b252c37a839fd2c5359ba2ce791241432276fc050750",
+      "t15": "463a3610054a928587c3210b3ec1443b76924e3b46bec58e51385d9593767f8f",
+      "t16": "b02c152bf89b93dd4c436791e456b6f290dbe800a7e02c951ee8e8e88ad30d13",
+      "t17": "6e8d7deb71c73a5975dfa5a83a381ea7864efe789cc9147d08212ccb445f0d51",
+      "t18": "4ddd4c6518f9e9a7ff84f08bf62bc0fb8f9cc4a490799e161cc73b40343c8ed9",
+      "t19": "51abcd3ee5875e15221fef1f4a5977cc9c887db34ffbd98b089a3657df0fe413",
+      "t20": "417ae60212fe85ec71ba75950d6feaaf69a9c9fff5eebe9b25f53ef8ec69f171",
+      "t21": "00d95c2fa920c410b3660fea2505b88359638ceb9dbc5b0531be0368714e4a05",
+      "t22": "e2102365877316922f750b585fffec328ae12ea63d27d6cdcbeda6e9d99cf67d",
+      "t23": "9d733cea45be25a99ac683fc65aa767e2716a5a0a9814fc8892ec44124e4ac32",
+      "t24": "b78f2656050f10011854ad17ed12e7371d91c67089dea7efd2e484dc82cdbc1a",
+      "t25": "0feef0692c27388438b4c9771e392e140e100cac10c6bb74bfa9b0f063ba5481",
+      "t26": "a76b952dc71257615ca62b3c90586885b289188b23136d9b192bbdacde7d8ed2",
+      "t27": "ddd419226f3b82fbb0ee0b9e40516a6570bc51c20a99235420484fe082ec0365",
+      "t28": "ccecb7515e5f1ab3c80ec573b9aa50f79fe390d5eb0c35793ef04385bce62a83",
+      "t29": "bb28199daee78ee4d250aa09d1045da667d3c2a3eb8d47279e40abd52790b02a",
+      "t30": "372331f52b5d989f52c579c35580086c57365b50677b0b48dab0b7bdee810bbb",
+      "t31": "6ae1a04b4822affa3a56bd42c17017cb9f88bb90e722b56d72c22215e79707db"
+    },
+    "tests": {
+      "duration_external": {
+        "counts": {
+          "clock": 0,
+          "dry": 0,
+          "external": 512,
+          "external_mix": 0,
+          "future": 0,
+          "gear": 0,
+          "idle_load": 0,
+          "idle_mix": 0,
+          "load": 0,
+          "mix": 0,
+          "preload": 0,
+          "stationary": 0
+        },
+        "parents": 512,
+        "physics": "fcb7de446bae9862dc3e2c6537126316dc923da08c5676d3ad6c60871e6688fd",
+        "source": {
+          "tools/r36/p1m.py": "8f92da1c8c2a52177f01262e6ca4cb216f91b4202e5e9bee4d62f1be33060ac9",
+          "tools/r37/draw37.py": "4279fb427fa0b5d6d4af3507cc71fb23115e74e5f567dbd94a504235e44541c7",
+          "tools/r37/plant37.py": "89749114ab38ddb1dc1d66de5dd8d702a37809c28321cd842e8507df62d469af",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "spec": [
+          3803106,
+          512,
+          160,
+          "external"
+        ],
+        "teacher": "8564656847ba20727e9791fb58f5de7dcf9e7cb41393c616c8c2460e0e8568d4",
+        "visible": "fa2e573042714ec687320fb7c9f674d13816e526d83f5e7c5abf825f4e7b57ba"
+      },
+      "duration_external_mix": {
+        "counts": {
+          "clock": 0,
+          "dry": 0,
+          "external": 0,
+          "external_mix": 512,
+          "future": 0,
+          "gear": 0,
+          "idle_load": 0,
+          "idle_mix": 0,
+          "load": 0,
+          "mix": 0,
+          "preload": 0,
+          "stationary": 0
+        },
+        "parents": 512,
+        "physics": "b95d55ed5c9d5c7b39928dbb0cb8481ff34ab40018f86d61c78a637787600862",
+        "source": {
+          "tools/r36/p1m.py": "8f92da1c8c2a52177f01262e6ca4cb216f91b4202e5e9bee4d62f1be33060ac9",
+          "tools/r37/draw37.py": "4279fb427fa0b5d6d4af3507cc71fb23115e74e5f567dbd94a504235e44541c7",
+          "tools/r37/plant37.py": "89749114ab38ddb1dc1d66de5dd8d702a37809c28321cd842e8507df62d469af",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "spec": [
+          3803107,
+          512,
+          160,
+          "external_mix"
+        ],
+        "teacher": "1242e6cc06d91401198b16c474fd00172a5ab44e9e957c60877b2d0de72e33bc",
+        "visible": "8f8f207d2c13f65e02c3ae5b90ea1d419632f4bb5ffb027512f39c26d07ed5c7"
+      },
+      "duration_heavy": {
+        "counts": {
+          "clock": 57,
+          "dry": 57,
+          "external": 0,
+          "external_mix": 0,
+          "future": 0,
+          "gear": 57,
+          "idle_load": 57,
+          "idle_mix": 56,
+          "load": 57,
+          "mix": 57,
+          "preload": 57,
+          "stationary": 57
+        },
+        "parents": 512,
+        "physics": "3f1353f19e84993e4cfd636825b4bc6de5977e4c941195fc4edfaffed574f87f",
+        "source": {
+          "tools/r36/p1m.py": "8f92da1c8c2a52177f01262e6ca4cb216f91b4202e5e9bee4d62f1be33060ac9",
+          "tools/r37/draw37.py": "4279fb427fa0b5d6d4af3507cc71fb23115e74e5f567dbd94a504235e44541c7",
+          "tools/r37/plant37.py": "89749114ab38ddb1dc1d66de5dd8d702a37809c28321cd842e8507df62d469af",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "spec": [
+          3803101,
+          512,
+          160,
+          "heavy"
+        ],
+        "teacher": "1d207d40288e966e4c4793e886bd530c9d547958130431a56a94043cc757c4d9",
+        "visible": "1973d2d3982f4aade68cf78a790b98a1b576ce921c26c494fef436e8c034ccfd"
+      },
+      "duration_inertia": {
+        "counts": {
+          "clock": 0,
+          "dry": 0,
+          "external": 0,
+          "external_mix": 0,
+          "future": 0,
+          "gear": 0,
+          "idle_load": 512,
+          "idle_mix": 0,
+          "load": 0,
+          "mix": 0,
+          "preload": 0,
+          "stationary": 0
+        },
+        "parents": 512,
+        "physics": "96816055b80f9cab7a9674f14abc97605cc52896c6a52ecbbeb7ce4ce58f2c88",
+        "source": {
+          "tools/r36/p1m.py": "8f92da1c8c2a52177f01262e6ca4cb216f91b4202e5e9bee4d62f1be33060ac9",
+          "tools/r37/draw37.py": "4279fb427fa0b5d6d4af3507cc71fb23115e74e5f567dbd94a504235e44541c7",
+          "tools/r37/plant37.py": "89749114ab38ddb1dc1d66de5dd8d702a37809c28321cd842e8507df62d469af",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "spec": [
+          3803105,
+          512,
+          160,
+          "inertia"
+        ],
+        "teacher": "ae1d7fc0b1d4b991fd9b4841020362c5df8d5e69bbb5ae560c4fdc2edc0e9bfb",
+        "visible": "fcd1dff50d5c135763fc05a8a6ab9c4de10eaf6852382ce65bec0d399a2a3163"
+      },
+      "duration_long": {
+        "counts": {
+          "clock": 0,
+          "dry": 0,
+          "external": 0,
+          "external_mix": 0,
+          "future": 0,
+          "gear": 0,
+          "idle_load": 0,
+          "idle_mix": 0,
+          "load": 0,
+          "mix": 0,
+          "preload": 512,
+          "stationary": 0
+        },
+        "parents": 512,
+        "physics": "17315f2d7b4e978c5eb4c916157c78b3d908f951de0c449606157d23f7d686de",
+        "source": {
+          "tools/r36/p1m.py": "8f92da1c8c2a52177f01262e6ca4cb216f91b4202e5e9bee4d62f1be33060ac9",
+          "tools/r37/draw37.py": "4279fb427fa0b5d6d4af3507cc71fb23115e74e5f567dbd94a504235e44541c7",
+          "tools/r37/plant37.py": "89749114ab38ddb1dc1d66de5dd8d702a37809c28321cd842e8507df62d469af",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "spec": [
+          3803104,
+          512,
+          224,
+          "long"
+        ],
+        "teacher": "f84823795d5340a473102389b407f4dd5d6512e115d7b43147dc34c889a0f314",
+        "visible": "bcf034fa149e7cd3eb79811ebdca12ced07c1862fe71fef1765b47154e70299c"
+      },
+      "duration_move": {
+        "counts": {
+          "clock": 0,
+          "dry": 0,
+          "external": 0,
+          "external_mix": 0,
+          "future": 0,
+          "gear": 0,
+          "idle_load": 0,
+          "idle_mix": 0,
+          "load": 0,
+          "mix": 0,
+          "preload": 512,
+          "stationary": 0
+        },
+        "parents": 512,
+        "physics": "59ee76d70eb477b67193618cf2f29c9bf0b0e7eda8a4c7fcc24576b1cfbce832",
+        "source": {
+          "tools/r36/p1m.py": "8f92da1c8c2a52177f01262e6ca4cb216f91b4202e5e9bee4d62f1be33060ac9",
+          "tools/r37/draw37.py": "4279fb427fa0b5d6d4af3507cc71fb23115e74e5f567dbd94a504235e44541c7",
+          "tools/r37/plant37.py": "89749114ab38ddb1dc1d66de5dd8d702a37809c28321cd842e8507df62d469af",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "spec": [
+          3803103,
+          512,
+          160,
+          "move"
+        ],
+        "teacher": "c94d59d394a09a1fcefd08c9dc7d016e36be9987e6fbaea514d0a2069f0e5047",
+        "visible": "476657ad5b6e83ac6701dc37095fa38b8f242054214efeff090203a85f201f4d"
+      },
+      "duration_ordinary": {
+        "counts": {
+          "clock": 57,
+          "dry": 57,
+          "external": 0,
+          "external_mix": 0,
+          "future": 0,
+          "gear": 57,
+          "idle_load": 57,
+          "idle_mix": 56,
+          "load": 57,
+          "mix": 57,
+          "preload": 57,
+          "stationary": 57
+        },
+        "parents": 512,
+        "physics": "aeef079497b88d2117b0c14a6347e7344d3a26ba94b7bc222c3072cb128baad5",
+        "source": {
+          "tools/r36/p1m.py": "8f92da1c8c2a52177f01262e6ca4cb216f91b4202e5e9bee4d62f1be33060ac9",
+          "tools/r37/draw37.py": "4279fb427fa0b5d6d4af3507cc71fb23115e74e5f567dbd94a504235e44541c7",
+          "tools/r37/plant37.py": "89749114ab38ddb1dc1d66de5dd8d702a37809c28321cd842e8507df62d469af",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "spec": [
+          3803100,
+          512,
+          160,
+          "ordinary"
+        ],
+        "teacher": "1d2d0e71aca003cbaf63027f06598ebd2392a23eecaaf7f29adf824b66d77a5f",
+        "visible": "3591289c39f63ce38960b735493c90822ce393b69aab82acc52194a87089bc8a"
+      },
+      "duration_rest": {
+        "counts": {
+          "clock": 0,
+          "dry": 0,
+          "external": 0,
+          "external_mix": 0,
+          "future": 0,
+          "gear": 0,
+          "idle_load": 0,
+          "idle_mix": 0,
+          "load": 0,
+          "mix": 0,
+          "preload": 512,
+          "stationary": 0
+        },
+        "parents": 512,
+        "physics": "17bdcbfefaf6e8e1a42f7a45ee6082c65d1e5094b665ab577d3a153dae9c3842",
+        "source": {
+          "tools/r36/p1m.py": "8f92da1c8c2a52177f01262e6ca4cb216f91b4202e5e9bee4d62f1be33060ac9",
+          "tools/r37/draw37.py": "4279fb427fa0b5d6d4af3507cc71fb23115e74e5f567dbd94a504235e44541c7",
+          "tools/r37/plant37.py": "89749114ab38ddb1dc1d66de5dd8d702a37809c28321cd842e8507df62d469af",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "spec": [
+          3803102,
+          512,
+          160,
+          "rest"
+        ],
+        "teacher": "a049d70507f4eb6e98ecabebc80d923db0a713a23476620a6a82a2f6978e02b5",
+        "visible": "356cf3784e74129e9a21525baed3f7b4777084fd6f67ad02229da7dd35c2cdf9"
+      }
+    },
+    "train": 65536,
+    "unique": 119520,
+    "valid": 1024
+  }
+}

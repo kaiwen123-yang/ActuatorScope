@@ -1,6 +1,6 @@
 # ActuatorScope 协作约定
 
-**AS-R38X6 · D57 合成开发**　原程序偏移和突然释放下 56 项配对误差全有退步，证明不了对未知固件的普遍外推。 [本项依据](experiments/r38/firmware_result.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
+**AS-R38T3 · D57 合成开发**　补充数据 74 项已验。12 个扰动实验中，短时梯度不受后四十拍影响，长时梯度均改变。 [本项依据](experiments/r38/horizon_plan.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
 
 只用现有受控 RUN 的 r38 目录和 tools/r38、experiments/r38。R37 历史只读，1 项签收报错、3 项受阻，已做[跨波次核验](experiments/r38/r37_ledger.json)。不要重启旧队列。每项工作同步现行入口和当日日志。
 
