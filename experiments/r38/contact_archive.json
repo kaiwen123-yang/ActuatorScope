@@ -1,0 +1,530 @@
+{
+  "authors": [
+    "Katsampiris Salgado, Konstantinos",
+    "Haninger, Kevin"
+  ],
+  "central_sha256": "7f1b11e4ceb883a86b38cce393de7183c73322d7f777f9eafc88e092fe647b4c",
+  "doi": "10.5281/zenodo.7240050",
+  "license": "CC BY 4.0",
+  "lookup": {
+    "03_01": {
+      "crc32": 2774053255,
+      "encoded": 4461008,
+      "method": 8,
+      "offset": 59101759,
+      "path": "data/2022_08_03_calpak/1.bag",
+      "size": 24056826,
+      "stop": 63562825
+    },
+    "03_02": {
+      "crc32": 1754775724,
+      "encoded": 3420159,
+      "method": 8,
+      "offset": 85328750,
+      "path": "data/2022_08_03_calpak/2.bag",
+      "size": 17857350,
+      "stop": 88748967
+    },
+    "03_03": {
+      "crc32": 542908992,
+      "encoded": 8646333,
+      "method": 8,
+      "offset": 88748967,
+      "path": "data/2022_08_03_calpak/3.bag",
+      "size": 45518058,
+      "stop": 97395358
+    },
+    "03_04": {
+      "crc32": 3799100351,
+      "encoded": 9104431,
+      "method": 8,
+      "offset": 97395358,
+      "path": "data/2022_08_03_calpak/4.bag",
+      "size": 49491042,
+      "stop": 106499847
+    },
+    "03_05": {
+      "crc32": 3392676771,
+      "encoded": 11589102,
+      "method": 8,
+      "offset": 106499847,
+      "path": "data/2022_08_03_calpak/5.bag",
+      "size": 61805098,
+      "stop": 118089007
+    },
+    "03_06": {
+      "crc32": 4235655755,
+      "encoded": 8081520,
+      "method": 8,
+      "offset": 118089007,
+      "path": "data/2022_08_03_calpak/6.bag",
+      "size": 42648313,
+      "stop": 126170585
+    },
+    "03_07": {
+      "crc32": 1741364074,
+      "encoded": 2614638,
+      "method": 8,
+      "offset": 126170585,
+      "path": "data/2022_08_03_calpak/7.bag",
+      "size": 13792373,
+      "stop": 128785281
+    },
+    "03_08": {
+      "crc32": 2118027040,
+      "encoded": 30342572,
+      "method": 8,
+      "offset": 128785281,
+      "path": "data/2022_08_03_calpak/8.bag",
+      "size": 162227306,
+      "stop": 159127911
+    },
+    "03_09": {
+      "crc32": 685235398,
+      "encoded": 2667712,
+      "method": 8,
+      "offset": 159127911,
+      "path": "data/2022_08_03_calpak/9.bag",
+      "size": 14639673,
+      "stop": 161795681
+    },
+    "03_10": {
+      "crc32": 4267090148,
+      "encoded": 4075049,
+      "method": 8,
+      "offset": 63562825,
+      "path": "data/2022_08_03_calpak/10.bag",
+      "size": 22739683,
+      "stop": 67637933
+    },
+    "03_11": {
+      "crc32": 2559707572,
+      "encoded": 1698388,
+      "method": 8,
+      "offset": 67637933,
+      "path": "data/2022_08_03_calpak/11.bag",
+      "size": 9429893,
+      "stop": 69336380
+    },
+    "03_12": {
+      "crc32": 3663943373,
+      "encoded": 3747251,
+      "method": 8,
+      "offset": 69336380,
+      "path": "data/2022_08_03_calpak/12.bag",
+      "size": 20961355,
+      "stop": 73083690
+    },
+    "03_13": {
+      "crc32": 2776453139,
+      "encoded": 2440273,
+      "method": 8,
+      "offset": 73083690,
+      "path": "data/2022_08_03_calpak/13.bag",
+      "size": 13530652,
+      "stop": 75524022
+    },
+    "03_14": {
+      "crc32": 1695290161,
+      "encoded": 2133202,
+      "method": 8,
+      "offset": 75524022,
+      "path": "data/2022_08_03_calpak/14.bag",
+      "size": 12128490,
+      "stop": 77657283
+    },
+    "03_15": {
+      "crc32": 3742571923,
+      "encoded": 2237200,
+      "method": 8,
+      "offset": 77657283,
+      "path": "data/2022_08_03_calpak/15.bag",
+      "size": 12115582,
+      "stop": 79894542
+    },
+    "03_16": {
+      "crc32": 3037171775,
+      "encoded": 2599234,
+      "method": 8,
+      "offset": 79894542,
+      "path": "data/2022_08_03_calpak/16.bag",
+      "size": 14655135,
+      "stop": 82493835
+    },
+    "03_17": {
+      "crc32": 2823219255,
+      "encoded": 2834856,
+      "method": 8,
+      "offset": 82493835,
+      "path": "data/2022_08_03_calpak/17.bag",
+      "size": 15483281,
+      "stop": 85328750
+    },
+    "04_01": {
+      "crc32": 3974261603,
+      "encoded": 4235135,
+      "method": 8,
+      "offset": 215576905,
+      "path": "data/2022_08_04_calpak/1.bag",
+      "size": 20814386,
+      "stop": 219812098
+    },
+    "04_02": {
+      "crc32": 1500942577,
+      "encoded": 12391328,
+      "method": 8,
+      "offset": 418189517,
+      "path": "data/2022_08_04_calpak/2.bag",
+      "size": 61839026,
+      "stop": 430580903
+    },
+    "04_03": {
+      "crc32": 3157723335,
+      "encoded": 15379720,
+      "method": 8,
+      "offset": 528953237,
+      "path": "data/2022_08_04_calpak/3.bag",
+      "size": 74700744,
+      "stop": 544333015
+    },
+    "04_04": {
+      "crc32": 530877087,
+      "encoded": 17020002,
+      "method": 8,
+      "offset": 701413502,
+      "path": "data/2022_08_04_calpak/4.bag",
+      "size": 83938448,
+      "stop": 718433562
+    },
+    "04_05": {
+      "crc32": 1512920274,
+      "encoded": 9823501,
+      "method": 8,
+      "offset": 718433562,
+      "path": "data/2022_08_04_calpak/5.bag",
+      "size": 46488028,
+      "stop": 728257121
+    },
+    "04_06": {
+      "crc32": 1157564679,
+      "encoded": 12537079,
+      "method": 8,
+      "offset": 728257121,
+      "path": "data/2022_08_04_calpak/6.bag",
+      "size": 63268788,
+      "stop": 740794258
+    },
+    "04_07": {
+      "crc32": 2399703996,
+      "encoded": 13091129,
+      "method": 8,
+      "offset": 740794258,
+      "path": "data/2022_08_04_calpak/7.bag",
+      "size": 61655354,
+      "stop": 753885445
+    },
+    "04_08": {
+      "crc32": 4028963047,
+      "encoded": 12491407,
+      "method": 8,
+      "offset": 753885445,
+      "path": "data/2022_08_04_calpak/8.bag",
+      "size": 60031160,
+      "stop": 766376910
+    },
+    "04_09": {
+      "crc32": 2867229417,
+      "encoded": 21947724,
+      "method": 8,
+      "offset": 766376910,
+      "path": "data/2022_08_04_calpak/9.bag",
+      "size": 108218031,
+      "stop": 788324692
+    },
+    "04_10": {
+      "crc32": 3408829179,
+      "encoded": 30334029,
+      "method": 8,
+      "offset": 219812098,
+      "path": "data/2022_08_04_calpak/10.bag",
+      "size": 148974532,
+      "stop": 250146186
+    },
+    "04_11": {
+      "crc32": 1063341850,
+      "encoded": 20701708,
+      "method": 8,
+      "offset": 250146186,
+      "path": "data/2022_08_04_calpak/11.bag",
+      "size": 100482974,
+      "stop": 270847953
+    },
+    "04_12": {
+      "crc32": 1446485347,
+      "encoded": 21510008,
+      "method": 8,
+      "offset": 270847953,
+      "path": "data/2022_08_04_calpak/12.bag",
+      "size": 103894104,
+      "stop": 292358020
+    },
+    "04_13": {
+      "crc32": 569822431,
+      "encoded": 14098855,
+      "method": 8,
+      "offset": 292358020,
+      "path": "data/2022_08_04_calpak/13.bag",
+      "size": 67589387,
+      "stop": 306456934
+    },
+    "04_14": {
+      "crc32": 1163154484,
+      "encoded": 15687434,
+      "method": 8,
+      "offset": 306456934,
+      "path": "data/2022_08_04_calpak/14.bag",
+      "size": 76290076,
+      "stop": 322144427
+    },
+    "04_15": {
+      "crc32": 4030376979,
+      "encoded": 34122573,
+      "method": 8,
+      "offset": 322144427,
+      "path": "data/2022_08_04_calpak/15.bag",
+      "size": 166492339,
+      "stop": 356267059
+    },
+    "04_16": {
+      "crc32": 3873231717,
+      "encoded": 25351762,
+      "method": 8,
+      "offset": 356267059,
+      "path": "data/2022_08_04_calpak/16.bag",
+      "size": 124476761,
+      "stop": 381618880
+    },
+    "04_17": {
+      "crc32": 2008593302,
+      "encoded": 9715266,
+      "method": 8,
+      "offset": 381618880,
+      "path": "data/2022_08_04_calpak/17.bag",
+      "size": 49406395,
+      "stop": 391334205
+    },
+    "04_18": {
+      "crc32": 3501272627,
+      "encoded": 16432379,
+      "method": 8,
+      "offset": 391334205,
+      "path": "data/2022_08_04_calpak/18.bag",
+      "size": 81775697,
+      "stop": 407766643
+    },
+    "04_19": {
+      "crc32": 1342551324,
+      "encoded": 10422815,
+      "method": 8,
+      "offset": 407766643,
+      "path": "data/2022_08_04_calpak/19.bag",
+      "size": 52073013,
+      "stop": 418189517
+    },
+    "04_20": {
+      "crc32": 3004085864,
+      "encoded": 9112390,
+      "method": 8,
+      "offset": 430580903,
+      "path": "data/2022_08_04_calpak/20.bag",
+      "size": 45839232,
+      "stop": 439693352
+    },
+    "04_21": {
+      "crc32": 417633114,
+      "encoded": 7555024,
+      "method": 8,
+      "offset": 439693352,
+      "path": "data/2022_08_04_calpak/21.bag",
+      "size": 36877536,
+      "stop": 447248435
+    },
+    "04_22": {
+      "crc32": 1119436687,
+      "encoded": 10226095,
+      "method": 8,
+      "offset": 447248435,
+      "path": "data/2022_08_04_calpak/22.bag",
+      "size": 51036643,
+      "stop": 457474589
+    },
+    "04_23": {
+      "crc32": 143467592,
+      "encoded": 8651080,
+      "method": 8,
+      "offset": 457474589,
+      "path": "data/2022_08_04_calpak/23.bag",
+      "size": 43920687,
+      "stop": 466125728
+    },
+    "04_24": {
+      "crc32": 2923643618,
+      "encoded": 9763477,
+      "method": 8,
+      "offset": 466125728,
+      "path": "data/2022_08_04_calpak/24.bag",
+      "size": 48684949,
+      "stop": 475889264
+    },
+    "04_25": {
+      "crc32": 458727899,
+      "encoded": 9919000,
+      "method": 8,
+      "offset": 475889264,
+      "path": "data/2022_08_04_calpak/25.bag",
+      "size": 49065409,
+      "stop": 485808323
+    },
+    "04_26": {
+      "crc32": 3150279882,
+      "encoded": 8799698,
+      "method": 8,
+      "offset": 485808323,
+      "path": "data/2022_08_04_calpak/26.bag",
+      "size": 53393057,
+      "stop": 494608080
+    },
+    "04_27": {
+      "crc32": 3609882034,
+      "encoded": 8016128,
+      "method": 8,
+      "offset": 494608080,
+      "path": "data/2022_08_04_calpak/27.bag",
+      "size": 48834985,
+      "stop": 502624267
+    },
+    "04_28": {
+      "crc32": 2396974566,
+      "encoded": 9455878,
+      "method": 8,
+      "offset": 502624267,
+      "path": "data/2022_08_04_calpak/28.bag",
+      "size": 47346416,
+      "stop": 512080204
+    },
+    "04_29": {
+      "crc32": 4294178892,
+      "encoded": 16872974,
+      "method": 8,
+      "offset": 512080204,
+      "path": "data/2022_08_04_calpak/29.bag",
+      "size": 83851691,
+      "stop": 528953237
+    },
+    "04_30": {
+      "crc32": 428270241,
+      "encoded": 21041842,
+      "method": 8,
+      "offset": 544333015,
+      "path": "data/2022_08_04_calpak/30.bag",
+      "size": 106594390,
+      "stop": 565374916
+    },
+    "04_31": {
+      "crc32": 847878137,
+      "encoded": 11074598,
+      "method": 8,
+      "offset": 565374916,
+      "path": "data/2022_08_04_calpak/31.bag",
+      "size": 55885377,
+      "stop": 576449573
+    },
+    "04_32": {
+      "crc32": 1369505568,
+      "encoded": 22416203,
+      "method": 8,
+      "offset": 576449573,
+      "path": "data/2022_08_04_calpak/32.bag",
+      "size": 108051253,
+      "stop": 598865835
+    },
+    "04_33": {
+      "crc32": 4284744413,
+      "encoded": 13673784,
+      "method": 8,
+      "offset": 598865835,
+      "path": "data/2022_08_04_calpak/33.bag",
+      "size": 66582788,
+      "stop": 612539678
+    },
+    "04_34": {
+      "crc32": 16114735,
+      "encoded": 31248489,
+      "method": 8,
+      "offset": 612539678,
+      "path": "data/2022_08_04_calpak/34.bag",
+      "size": 154290304,
+      "stop": 643788226
+    },
+    "04_35": {
+      "crc32": 886334345,
+      "encoded": 19665959,
+      "method": 8,
+      "offset": 643788226,
+      "path": "data/2022_08_04_calpak/35.bag",
+      "size": 95239440,
+      "stop": 663454244
+    },
+    "04_36": {
+      "crc32": 774853088,
+      "encoded": 13155365,
+      "method": 8,
+      "offset": 663454244,
+      "path": "data/2022_08_04_calpak/36.bag",
+      "size": 64110108,
+      "stop": 676609668
+    },
+    "04_37": {
+      "crc32": 4064009869,
+      "encoded": 14640077,
+      "method": 8,
+      "offset": 676609668,
+      "path": "data/2022_08_04_calpak/37.bag",
+      "size": 71281447,
+      "stop": 691249804
+    },
+    "04_38": {
+      "crc32": 3691523120,
+      "encoded": 10163639,
+      "method": 8,
+      "offset": 691249804,
+      "path": "data/2022_08_04_calpak/38.bag",
+      "size": 49437100,
+      "stop": 701413502
+    },
+    "doc_3": {
+      "crc32": 4022330354,
+      "encoded": 15246,
+      "method": 8,
+      "offset": 215561540,
+      "path": "data/2022_08_03_calpak/README_1.docx",
+      "size": 17993,
+      "stop": 215576852
+    },
+    "doc_4": {
+      "crc32": 1159832161,
+      "encoded": 18634,
+      "method": 8,
+      "offset": 788324692,
+      "path": "data/2022_08_04_calpak/README_2.docx",
+      "size": 22150,
+      "stop": 788343392
+    }
+  },
+  "md5_source": "md5:c67b6072ffc1ad5ae627fc464422d158",
+  "members": 98,
+  "size": 788355579,
+  "title": "High Payload Collaborative Robot - Joint States/Motor Current/TCP Force-Torque",
+  "url": "https://zenodo.org/api/records/7240050/files/data.zip/content",
+  "whole_zip_verified": false
+}
