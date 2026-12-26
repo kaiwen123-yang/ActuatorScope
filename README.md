@@ -1,6 +1,6 @@
 # ActuatorScope
 
-**AS-R38C8 · D57 合成开发**　新五组的机理与动作方向验证进入独立执行，主闭环按原登记继续。 [本项依据](experiments/r38/direction_plan.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
+**AS-R38C9 · D57 合成开发**　实测时长能翻转 joint 与 GRU 的跟踪顺序，同时间主判另验。 [本项依据](experiments/r38/service_result.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
 
 ## R37 及更早记录，按原日期理解
 

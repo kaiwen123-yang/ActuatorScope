@@ -1,0 +1,264 @@
+{
+  "full": {
+    "clock": {
+      "full": "fd6b85e5997746049209737fed27969bb53591aa0d2271d62da7e51bf4cedb76",
+      "hot": "fb991dc3a41cd10ef11b18dde23b7c5b007e47cc24c56c3526ae93ad9b1e0715",
+      "joint": "e83f2e8910e5d92793b0a8d7a55c48b4490bbf12be0d99a026ec9ebd704f4da0"
+    },
+    "files": [
+      {
+        "group": "track",
+        "sha": "49e6bc81c5812620d34f80cb8de543bf5a5d769541c868f55012221e472a1fb7"
+      },
+      {
+        "group": "loaded",
+        "sha": "4de5f9f933ab09f5ce1b6ffd0c0519f664af65cc93e1ce23e6fd1b49a1283ecc"
+      },
+      {
+        "group": "restart",
+        "sha": "975543f7988e87b1caeab3ee87c4e8c2d8eb539bc7bf60cde2e37bb60df921f1"
+      },
+      {
+        "group": "surprise",
+        "sha": "7c379c78b92608b09b15de1bb0e3df4dbfaebbeab64ecab3fe38978daaa33b84"
+      },
+      {
+        "group": "push",
+        "sha": "cd7c8bc1b79bbdc8542e032d02f88f7e2defcc8ccb4020eefe7c30d6e181ece4"
+      }
+    ],
+    "method": "full",
+    "parents_each": 48,
+    "seed": 6101,
+    "services": [
+      "nominal",
+      "all",
+      "pruned",
+      "hot_pruned",
+      "joint_pruned"
+    ],
+    "source": {
+      "tools/r38/closed38.py": "6172d6d46574359043bff42ea7589aa7540c329d0a3c5db3d76ed56b88ca2ffc",
+      "tools/r38/service_loop38.py": "b7bd448a99f6d06c56240fd062d36e552aad307324fe396b9c6788ea2eb3a55e",
+      "tools/r38/stream38.py": "ece7868838f3912af89f8d79ac81c9bed1e9ee07b1024c57d1bf127586978e2c"
+    }
+  },
+  "gru": {
+    "clock": {
+      "gru": "971b090334870a4926ed9a2a29189a0d4fc08a566eae8f1fc3e51d64d4842fcc",
+      "hot": "fb991dc3a41cd10ef11b18dde23b7c5b007e47cc24c56c3526ae93ad9b1e0715",
+      "joint": "e83f2e8910e5d92793b0a8d7a55c48b4490bbf12be0d99a026ec9ebd704f4da0"
+    },
+    "files": [
+      {
+        "group": "track",
+        "sha": "5f5b818ffa7d00b621d70e1c989df70bacc3657b2d67920625aae283e682390a"
+      },
+      {
+        "group": "loaded",
+        "sha": "4f37b892c5305e49a58620744777ce1917fbfd47cb246c3a7f856ab753136017"
+      },
+      {
+        "group": "restart",
+        "sha": "11dbc9d039366577a263e258359ae8a16d063b29a00b5c9fff5053817218446f"
+      },
+      {
+        "group": "surprise",
+        "sha": "3db04d39b34d11f6b3cdca06c46ca675ad1d1cb1ec96f89f02e7a3bf1bc6b814"
+      },
+      {
+        "group": "push",
+        "sha": "24dc411ad9810c9e8488720fc4c42ac6b3e07712903fe33a86caea9a28e19c75"
+      }
+    ],
+    "method": "gru",
+    "parents_each": 48,
+    "seed": 6101,
+    "services": [
+      "nominal",
+      "all",
+      "pruned",
+      "hot_pruned",
+      "joint_pruned"
+    ],
+    "source": {
+      "tools/r38/closed38.py": "6172d6d46574359043bff42ea7589aa7540c329d0a3c5db3d76ed56b88ca2ffc",
+      "tools/r38/service_loop38.py": "b7bd448a99f6d06c56240fd062d36e552aad307324fe396b9c6788ea2eb3a55e",
+      "tools/r38/stream38.py": "ece7868838f3912af89f8d79ac81c9bed1e9ee07b1024c57d1bf127586978e2c"
+    }
+  },
+  "hot": {
+    "clock": {
+      "hot": "fb991dc3a41cd10ef11b18dde23b7c5b007e47cc24c56c3526ae93ad9b1e0715",
+      "joint": "e83f2e8910e5d92793b0a8d7a55c48b4490bbf12be0d99a026ec9ebd704f4da0"
+    },
+    "files": [
+      {
+        "group": "track",
+        "sha": "02069aeab86e736d60082ea44747011ca653afd114fe17d85fcf8248682208a5"
+      },
+      {
+        "group": "loaded",
+        "sha": "0b7731456e7b9f5fa57293cd795863eb791883b412cbeeb50727754080195eaa"
+      },
+      {
+        "group": "restart",
+        "sha": "599e1e5ed51a8bff7b0dcfc51986e3bb7a9b473f50031b932a4895f236c9adb0"
+      },
+      {
+        "group": "surprise",
+        "sha": "324dfddaacd1c03dd10e0a69648820151e0285ac8c64610551971e8d36be2410"
+      },
+      {
+        "group": "push",
+        "sha": "a67e33de6f9274bd04523c6fc6a835ff3642304af4bb8c1ac196bfdbfbaaa821"
+      }
+    ],
+    "method": "hot",
+    "parents_each": 48,
+    "seed": 6101,
+    "services": [
+      "nominal",
+      "all",
+      "pruned",
+      "hot_pruned",
+      "joint_pruned"
+    ],
+    "source": {
+      "tools/r38/closed38.py": "6172d6d46574359043bff42ea7589aa7540c329d0a3c5db3d76ed56b88ca2ffc",
+      "tools/r38/service_loop38.py": "b7bd448a99f6d06c56240fd062d36e552aad307324fe396b9c6788ea2eb3a55e",
+      "tools/r38/stream38.py": "ece7868838f3912af89f8d79ac81c9bed1e9ee07b1024c57d1bf127586978e2c"
+    }
+  },
+  "joint": {
+    "clock": {
+      "hot": "fb991dc3a41cd10ef11b18dde23b7c5b007e47cc24c56c3526ae93ad9b1e0715",
+      "joint": "e83f2e8910e5d92793b0a8d7a55c48b4490bbf12be0d99a026ec9ebd704f4da0"
+    },
+    "files": [
+      {
+        "group": "track",
+        "sha": "26ac76fa672abb3092291a8ac3c3aefb78db9df46eacba113f38e0fc2450bdab"
+      },
+      {
+        "group": "loaded",
+        "sha": "50a0cc6f6d1bb66ce5e69a0de1ac2f725558e92cb300fa255cd8d6bc3c18af2d"
+      },
+      {
+        "group": "restart",
+        "sha": "7364967ae2f71bb0501b34de9723f909cea0d788c74ce10fb082eda694441ae0"
+      },
+      {
+        "group": "surprise",
+        "sha": "9258d91b733d2ddd3f4aa6ca67f11cb69cd063c5aaea6331f12c94684f608472"
+      },
+      {
+        "group": "push",
+        "sha": "a541630a721071038b09146b6c2387334a023be214361ec3131e62037aa4e08c"
+      }
+    ],
+    "method": "joint",
+    "parents_each": 48,
+    "seed": 6101,
+    "services": [
+      "nominal",
+      "all",
+      "pruned",
+      "hot_pruned",
+      "joint_pruned"
+    ],
+    "source": {
+      "tools/r38/closed38.py": "6172d6d46574359043bff42ea7589aa7540c329d0a3c5db3d76ed56b88ca2ffc",
+      "tools/r38/service_loop38.py": "b7bd448a99f6d06c56240fd062d36e552aad307324fe396b9c6788ea2eb3a55e",
+      "tools/r38/stream38.py": "ece7868838f3912af89f8d79ac81c9bed1e9ee07b1024c57d1bf127586978e2c"
+    }
+  },
+  "plain": {
+    "clock": {
+      "hot": "fb991dc3a41cd10ef11b18dde23b7c5b007e47cc24c56c3526ae93ad9b1e0715",
+      "joint": "e83f2e8910e5d92793b0a8d7a55c48b4490bbf12be0d99a026ec9ebd704f4da0",
+      "plain": "ad4942525e7124967101c2ed460212b70f0c62ecb14575e478427d7bb816a87e"
+    },
+    "files": [
+      {
+        "group": "track",
+        "sha": "2271fdc2d40c2eeff86d06ff436dc60aa0325ac3023daa97de6a68d4f736c4b6"
+      },
+      {
+        "group": "loaded",
+        "sha": "76fb860b4534ac99af919e7cddd04ee3bd1dc496bc0a718be50a59071324c544"
+      },
+      {
+        "group": "restart",
+        "sha": "588425a69a5c23e97751a08e521480cca58344f0978369d1068a1fec9cd4c068"
+      },
+      {
+        "group": "surprise",
+        "sha": "4c5f7be30bffe01f4a292e0189dac5a2eda2efc7ed9f8e68f7b57d3c6d7173bb"
+      },
+      {
+        "group": "push",
+        "sha": "7a25796f6a50f76b85497564329bc092e158a0c0cc02ed9ee7908c2577948d1b"
+      }
+    ],
+    "method": "plain",
+    "parents_each": 48,
+    "seed": 6101,
+    "services": [
+      "nominal",
+      "all",
+      "pruned",
+      "hot_pruned",
+      "joint_pruned"
+    ],
+    "source": {
+      "tools/r38/closed38.py": "6172d6d46574359043bff42ea7589aa7540c329d0a3c5db3d76ed56b88ca2ffc",
+      "tools/r38/service_loop38.py": "b7bd448a99f6d06c56240fd062d36e552aad307324fe396b9c6788ea2eb3a55e",
+      "tools/r38/stream38.py": "ece7868838f3912af89f8d79ac81c9bed1e9ee07b1024c57d1bf127586978e2c"
+    }
+  },
+  "weighted": {
+    "clock": {
+      "hot": "fb991dc3a41cd10ef11b18dde23b7c5b007e47cc24c56c3526ae93ad9b1e0715",
+      "joint": "e83f2e8910e5d92793b0a8d7a55c48b4490bbf12be0d99a026ec9ebd704f4da0",
+      "weighted": "da25e0efa5e61ee8fe0f91ad78a6773d5344bd093815de7436fcd16ba68dea73"
+    },
+    "files": [
+      {
+        "group": "track",
+        "sha": "9a84d625d7c73cb30133d497a3106e0b17597ae65527e26949ecc882b991afbc"
+      },
+      {
+        "group": "loaded",
+        "sha": "c9960f7d3f733a1d8b9faa4848998754a0b356acc68f4fa1d56509c51836aaea"
+      },
+      {
+        "group": "restart",
+        "sha": "7d86b2132342d81c0f5004b11e07ef91016cd8e880fd0585b3bb4de4f0c9727c"
+      },
+      {
+        "group": "surprise",
+        "sha": "27592554117b7cf86a736eff5450773d13925fe99f9a8ac9fe2c7750697d916e"
+      },
+      {
+        "group": "push",
+        "sha": "3964613f3c336074d7373450c0964ceb2c4eed6fb4815b06ba7c4a03ccf370db"
+      }
+    ],
+    "method": "weighted",
+    "parents_each": 48,
+    "seed": 6101,
+    "services": [
+      "nominal",
+      "all",
+      "pruned",
+      "hot_pruned",
+      "joint_pruned"
+    ],
+    "source": {
+      "tools/r38/closed38.py": "6172d6d46574359043bff42ea7589aa7540c329d0a3c5db3d76ed56b88ca2ffc",
+      "tools/r38/service_loop38.py": "b7bd448a99f6d06c56240fd062d36e552aad307324fe396b9c6788ea2eb3a55e",
+      "tools/r38/stream38.py": "ece7868838f3912af89f8d79ac81c9bed1e9ee07b1024c57d1bf127586978e2c"
+    }
+  }
+}
