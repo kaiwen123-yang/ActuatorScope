@@ -1,0 +1,1352 @@
+{
+  "forecast_pilot": {
+    "after": [
+      "separation"
+    ],
+    "args": [
+      "predict38.py",
+      "check"
+    ],
+    "cpu": 1,
+    "disk": 16,
+    "gpu": 7000,
+    "out": [
+      "results/forecast_check.json"
+    ],
+    "ram": 4200,
+    "sources": [
+      "core38.py",
+      "model38.py",
+      "predict38.py"
+    ]
+  },
+  "law_external": {
+    "after": [
+      "seal"
+    ],
+    "args": [
+      "score38.py",
+      "policy",
+      "external"
+    ],
+    "cpu": 2,
+    "disk": 55,
+    "gpu": 0,
+    "out": [
+      "results/actual_external.npz",
+      "results/actual_external.json"
+    ],
+    "ram": 3800,
+    "sources": [
+      "core38.py",
+      "model38.py",
+      "plant38.py",
+      "predict38.py",
+      "score38.py"
+    ]
+  },
+  "law_external_mix": {
+    "after": [
+      "seal"
+    ],
+    "args": [
+      "score38.py",
+      "policy",
+      "external_mix"
+    ],
+    "cpu": 2,
+    "disk": 55,
+    "gpu": 0,
+    "out": [
+      "results/actual_external_mix.npz",
+      "results/actual_external_mix.json"
+    ],
+    "ram": 3800,
+    "sources": [
+      "core38.py",
+      "model38.py",
+      "plant38.py",
+      "predict38.py",
+      "score38.py"
+    ]
+  },
+  "law_heavy": {
+    "after": [
+      "seal"
+    ],
+    "args": [
+      "score38.py",
+      "policy",
+      "heavy"
+    ],
+    "cpu": 2,
+    "disk": 55,
+    "gpu": 0,
+    "out": [
+      "results/actual_heavy.npz",
+      "results/actual_heavy.json"
+    ],
+    "ram": 3800,
+    "sources": [
+      "core38.py",
+      "model38.py",
+      "plant38.py",
+      "predict38.py",
+      "score38.py"
+    ]
+  },
+  "law_inertia": {
+    "after": [
+      "seal"
+    ],
+    "args": [
+      "score38.py",
+      "policy",
+      "inertia"
+    ],
+    "cpu": 2,
+    "disk": 55,
+    "gpu": 0,
+    "out": [
+      "results/actual_inertia.npz",
+      "results/actual_inertia.json"
+    ],
+    "ram": 3800,
+    "sources": [
+      "core38.py",
+      "model38.py",
+      "plant38.py",
+      "predict38.py",
+      "score38.py"
+    ]
+  },
+  "law_long": {
+    "after": [
+      "seal"
+    ],
+    "args": [
+      "score38.py",
+      "policy",
+      "long"
+    ],
+    "cpu": 2,
+    "disk": 55,
+    "gpu": 0,
+    "out": [
+      "results/actual_long.npz",
+      "results/actual_long.json"
+    ],
+    "ram": 3800,
+    "sources": [
+      "core38.py",
+      "model38.py",
+      "plant38.py",
+      "predict38.py",
+      "score38.py"
+    ]
+  },
+  "law_move": {
+    "after": [
+      "seal"
+    ],
+    "args": [
+      "score38.py",
+      "policy",
+      "move"
+    ],
+    "cpu": 2,
+    "disk": 55,
+    "gpu": 0,
+    "out": [
+      "results/actual_move.npz",
+      "results/actual_move.json"
+    ],
+    "ram": 3800,
+    "sources": [
+      "core38.py",
+      "model38.py",
+      "plant38.py",
+      "predict38.py",
+      "score38.py"
+    ]
+  },
+  "law_ordinary": {
+    "after": [
+      "seal"
+    ],
+    "args": [
+      "score38.py",
+      "policy",
+      "ordinary"
+    ],
+    "cpu": 2,
+    "disk": 55,
+    "gpu": 0,
+    "out": [
+      "results/actual_ordinary.npz",
+      "results/actual_ordinary.json"
+    ],
+    "ram": 3800,
+    "sources": [
+      "core38.py",
+      "model38.py",
+      "plant38.py",
+      "predict38.py",
+      "score38.py"
+    ]
+  },
+  "law_rest": {
+    "after": [
+      "seal"
+    ],
+    "args": [
+      "score38.py",
+      "policy",
+      "rest"
+    ],
+    "cpu": 2,
+    "disk": 55,
+    "gpu": 0,
+    "out": [
+      "results/actual_rest.npz",
+      "results/actual_rest.json"
+    ],
+    "ram": 3800,
+    "sources": [
+      "core38.py",
+      "model38.py",
+      "plant38.py",
+      "predict38.py",
+      "score38.py"
+    ]
+  },
+  "predict_cloud_0": {
+    "after": [
+      "forecast_pilot"
+    ],
+    "args": [
+      "predict38.py",
+      "cloud",
+      "0"
+    ],
+    "cpu": 1,
+    "disk": 125,
+    "gpu": 7800,
+    "out": [
+      "pred/cloud_0_ordinary.npz",
+      "pred/cloud_0_heavy.npz",
+      "pred/cloud_0_rest.npz",
+      "pred/cloud_0_move.npz",
+      "pred/cloud_0_long.npz",
+      "pred/cloud_0_inertia.npz",
+      "pred/cloud_0_external.npz",
+      "pred/cloud_0_external_mix.npz",
+      "pred/cloud_0.json"
+    ],
+    "ram": 3900,
+    "sources": [
+      "core38.py",
+      "model38.py",
+      "predict38.py"
+    ]
+  },
+  "predict_direct_6101": {
+    "after": [
+      "forecast_pilot",
+      "train_6101_2_direct"
+    ],
+    "args": [
+      "predict38.py",
+      "direct",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 125,
+    "gpu": 7800,
+    "out": [
+      "pred/direct_6101_ordinary.npz",
+      "pred/direct_6101_heavy.npz",
+      "pred/direct_6101_rest.npz",
+      "pred/direct_6101_move.npz",
+      "pred/direct_6101_long.npz",
+      "pred/direct_6101_inertia.npz",
+      "pred/direct_6101_external.npz",
+      "pred/direct_6101_external_mix.npz",
+      "pred/direct_6101.json"
+    ],
+    "ram": 3900,
+    "sources": [
+      "core38.py",
+      "model38.py",
+      "predict38.py"
+    ]
+  },
+  "predict_direct_6102": {
+    "after": [
+      "forecast_pilot",
+      "train_6102_2_direct"
+    ],
+    "args": [
+      "predict38.py",
+      "direct",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 125,
+    "gpu": 7800,
+    "out": [
+      "pred/direct_6102_ordinary.npz",
+      "pred/direct_6102_heavy.npz",
+      "pred/direct_6102_rest.npz",
+      "pred/direct_6102_move.npz",
+      "pred/direct_6102_long.npz",
+      "pred/direct_6102_inertia.npz",
+      "pred/direct_6102_external.npz",
+      "pred/direct_6102_external_mix.npz",
+      "pred/direct_6102.json"
+    ],
+    "ram": 3900,
+    "sources": [
+      "core38.py",
+      "model38.py",
+      "predict38.py"
+    ]
+  },
+  "predict_direct_6103": {
+    "after": [
+      "forecast_pilot",
+      "train_6103_2_direct"
+    ],
+    "args": [
+      "predict38.py",
+      "direct",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 125,
+    "gpu": 7800,
+    "out": [
+      "pred/direct_6103_ordinary.npz",
+      "pred/direct_6103_heavy.npz",
+      "pred/direct_6103_rest.npz",
+      "pred/direct_6103_move.npz",
+      "pred/direct_6103_long.npz",
+      "pred/direct_6103_inertia.npz",
+      "pred/direct_6103_external.npz",
+      "pred/direct_6103_external_mix.npz",
+      "pred/direct_6103.json"
+    ],
+    "ram": 3900,
+    "sources": [
+      "core38.py",
+      "model38.py",
+      "predict38.py"
+    ]
+  },
+  "predict_equal_5011": {
+    "after": [
+      "forecast_pilot"
+    ],
+    "args": [
+      "predict38.py",
+      "equal",
+      "5011"
+    ],
+    "cpu": 1,
+    "disk": 125,
+    "gpu": 7800,
+    "out": [
+      "pred/equal_5011_ordinary.npz",
+      "pred/equal_5011_heavy.npz",
+      "pred/equal_5011_rest.npz",
+      "pred/equal_5011_move.npz",
+      "pred/equal_5011_long.npz",
+      "pred/equal_5011_inertia.npz",
+      "pred/equal_5011_external.npz",
+      "pred/equal_5011_external_mix.npz",
+      "pred/equal_5011.json"
+    ],
+    "ram": 3900,
+    "sources": [
+      "core38.py",
+      "model38.py",
+      "predict38.py"
+    ]
+  },
+  "predict_equal_5012": {
+    "after": [
+      "forecast_pilot"
+    ],
+    "args": [
+      "predict38.py",
+      "equal",
+      "5012"
+    ],
+    "cpu": 1,
+    "disk": 125,
+    "gpu": 7800,
+    "out": [
+      "pred/equal_5012_ordinary.npz",
+      "pred/equal_5012_heavy.npz",
+      "pred/equal_5012_rest.npz",
+      "pred/equal_5012_move.npz",
+      "pred/equal_5012_long.npz",
+      "pred/equal_5012_inertia.npz",
+      "pred/equal_5012_external.npz",
+      "pred/equal_5012_external_mix.npz",
+      "pred/equal_5012.json"
+    ],
+    "ram": 3900,
+    "sources": [
+      "core38.py",
+      "model38.py",
+      "predict38.py"
+    ]
+  },
+  "predict_equal_5013": {
+    "after": [
+      "forecast_pilot"
+    ],
+    "args": [
+      "predict38.py",
+      "equal",
+      "5013"
+    ],
+    "cpu": 1,
+    "disk": 125,
+    "gpu": 7800,
+    "out": [
+      "pred/equal_5013_ordinary.npz",
+      "pred/equal_5013_heavy.npz",
+      "pred/equal_5013_rest.npz",
+      "pred/equal_5013_move.npz",
+      "pred/equal_5013_long.npz",
+      "pred/equal_5013_inertia.npz",
+      "pred/equal_5013_external.npz",
+      "pred/equal_5013_external_mix.npz",
+      "pred/equal_5013.json"
+    ],
+    "ram": 3900,
+    "sources": [
+      "core38.py",
+      "model38.py",
+      "predict38.py"
+    ]
+  },
+  "predict_fixedmass_6101": {
+    "after": [
+      "forecast_pilot",
+      "train_6101_6_fixedmass"
+    ],
+    "args": [
+      "predict38.py",
+      "fixedmass",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 125,
+    "gpu": 7800,
+    "out": [
+      "pred/fixedmass_6101_ordinary.npz",
+      "pred/fixedmass_6101_heavy.npz",
+      "pred/fixedmass_6101_rest.npz",
+      "pred/fixedmass_6101_move.npz",
+      "pred/fixedmass_6101_long.npz",
+      "pred/fixedmass_6101_inertia.npz",
+      "pred/fixedmass_6101_external.npz",
+      "pred/fixedmass_6101_external_mix.npz",
+      "pred/fixedmass_6101.json"
+    ],
+    "ram": 3900,
+    "sources": [
+      "core38.py",
+      "model38.py",
+      "predict38.py"
+    ]
+  },
+  "predict_fixedmass_6102": {
+    "after": [
+      "forecast_pilot",
+      "train_6102_6_fixedmass"
+    ],
+    "args": [
+      "predict38.py",
+      "fixedmass",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 125,
+    "gpu": 7800,
+    "out": [
+      "pred/fixedmass_6102_ordinary.npz",
+      "pred/fixedmass_6102_heavy.npz",
+      "pred/fixedmass_6102_rest.npz",
+      "pred/fixedmass_6102_move.npz",
+      "pred/fixedmass_6102_long.npz",
+      "pred/fixedmass_6102_inertia.npz",
+      "pred/fixedmass_6102_external.npz",
+      "pred/fixedmass_6102_external_mix.npz",
+      "pred/fixedmass_6102.json"
+    ],
+    "ram": 3900,
+    "sources": [
+      "core38.py",
+      "model38.py",
+      "predict38.py"
+    ]
+  },
+  "predict_fixedmass_6103": {
+    "after": [
+      "forecast_pilot",
+      "train_6103_6_fixedmass"
+    ],
+    "args": [
+      "predict38.py",
+      "fixedmass",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 125,
+    "gpu": 7800,
+    "out": [
+      "pred/fixedmass_6103_ordinary.npz",
+      "pred/fixedmass_6103_heavy.npz",
+      "pred/fixedmass_6103_rest.npz",
+      "pred/fixedmass_6103_move.npz",
+      "pred/fixedmass_6103_long.npz",
+      "pred/fixedmass_6103_inertia.npz",
+      "pred/fixedmass_6103_external.npz",
+      "pred/fixedmass_6103_external_mix.npz",
+      "pred/fixedmass_6103.json"
+    ],
+    "ram": 3900,
+    "sources": [
+      "core38.py",
+      "model38.py",
+      "predict38.py"
+    ]
+  },
+  "predict_full_6101": {
+    "after": [
+      "forecast_pilot"
+    ],
+    "args": [
+      "predict38.py",
+      "full",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 125,
+    "gpu": 7800,
+    "out": [
+      "pred/full_6101_ordinary.npz",
+      "pred/full_6101_heavy.npz",
+      "pred/full_6101_rest.npz",
+      "pred/full_6101_move.npz",
+      "pred/full_6101_long.npz",
+      "pred/full_6101_inertia.npz",
+      "pred/full_6101_external.npz",
+      "pred/full_6101_external_mix.npz",
+      "pred/full_6101.json"
+    ],
+    "ram": 3900,
+    "sources": [
+      "core38.py",
+      "model38.py",
+      "predict38.py"
+    ]
+  },
+  "predict_full_6102": {
+    "after": [
+      "forecast_pilot"
+    ],
+    "args": [
+      "predict38.py",
+      "full",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 125,
+    "gpu": 7800,
+    "out": [
+      "pred/full_6102_ordinary.npz",
+      "pred/full_6102_heavy.npz",
+      "pred/full_6102_rest.npz",
+      "pred/full_6102_move.npz",
+      "pred/full_6102_long.npz",
+      "pred/full_6102_inertia.npz",
+      "pred/full_6102_external.npz",
+      "pred/full_6102_external_mix.npz",
+      "pred/full_6102.json"
+    ],
+    "ram": 3900,
+    "sources": [
+      "core38.py",
+      "model38.py",
+      "predict38.py"
+    ]
+  },
+  "predict_full_6103": {
+    "after": [
+      "forecast_pilot"
+    ],
+    "args": [
+      "predict38.py",
+      "full",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 125,
+    "gpu": 7800,
+    "out": [
+      "pred/full_6103_ordinary.npz",
+      "pred/full_6103_heavy.npz",
+      "pred/full_6103_rest.npz",
+      "pred/full_6103_move.npz",
+      "pred/full_6103_long.npz",
+      "pred/full_6103_inertia.npz",
+      "pred/full_6103_external.npz",
+      "pred/full_6103_external_mix.npz",
+      "pred/full_6103.json"
+    ],
+    "ram": 3900,
+    "sources": [
+      "core38.py",
+      "model38.py",
+      "predict38.py"
+    ]
+  },
+  "predict_gru37_6101": {
+    "after": [
+      "forecast_pilot"
+    ],
+    "args": [
+      "predict38.py",
+      "gru37",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 125,
+    "gpu": 7800,
+    "out": [
+      "pred/gru37_6101_ordinary.npz",
+      "pred/gru37_6101_heavy.npz",
+      "pred/gru37_6101_rest.npz",
+      "pred/gru37_6101_move.npz",
+      "pred/gru37_6101_long.npz",
+      "pred/gru37_6101_inertia.npz",
+      "pred/gru37_6101_external.npz",
+      "pred/gru37_6101_external_mix.npz",
+      "pred/gru37_6101.json"
+    ],
+    "ram": 3900,
+    "sources": [
+      "core38.py",
+      "model38.py",
+      "predict38.py"
+    ]
+  },
+  "predict_gru37_6102": {
+    "after": [
+      "forecast_pilot"
+    ],
+    "args": [
+      "predict38.py",
+      "gru37",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 125,
+    "gpu": 7800,
+    "out": [
+      "pred/gru37_6102_ordinary.npz",
+      "pred/gru37_6102_heavy.npz",
+      "pred/gru37_6102_rest.npz",
+      "pred/gru37_6102_move.npz",
+      "pred/gru37_6102_long.npz",
+      "pred/gru37_6102_inertia.npz",
+      "pred/gru37_6102_external.npz",
+      "pred/gru37_6102_external_mix.npz",
+      "pred/gru37_6102.json"
+    ],
+    "ram": 3900,
+    "sources": [
+      "core38.py",
+      "model38.py",
+      "predict38.py"
+    ]
+  },
+  "predict_gru37_6103": {
+    "after": [
+      "forecast_pilot"
+    ],
+    "args": [
+      "predict38.py",
+      "gru37",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 125,
+    "gpu": 7800,
+    "out": [
+      "pred/gru37_6103_ordinary.npz",
+      "pred/gru37_6103_heavy.npz",
+      "pred/gru37_6103_rest.npz",
+      "pred/gru37_6103_move.npz",
+      "pred/gru37_6103_long.npz",
+      "pred/gru37_6103_inertia.npz",
+      "pred/gru37_6103_external.npz",
+      "pred/gru37_6103_external_mix.npz",
+      "pred/gru37_6103.json"
+    ],
+    "ram": 3900,
+    "sources": [
+      "core38.py",
+      "model38.py",
+      "predict38.py"
+    ]
+  },
+  "predict_gru_6101": {
+    "after": [
+      "forecast_pilot",
+      "train_6101_4_gru"
+    ],
+    "args": [
+      "predict38.py",
+      "gru",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 125,
+    "gpu": 7800,
+    "out": [
+      "pred/gru_6101_ordinary.npz",
+      "pred/gru_6101_heavy.npz",
+      "pred/gru_6101_rest.npz",
+      "pred/gru_6101_move.npz",
+      "pred/gru_6101_long.npz",
+      "pred/gru_6101_inertia.npz",
+      "pred/gru_6101_external.npz",
+      "pred/gru_6101_external_mix.npz",
+      "pred/gru_6101.json"
+    ],
+    "ram": 3900,
+    "sources": [
+      "core38.py",
+      "model38.py",
+      "predict38.py"
+    ]
+  },
+  "predict_gru_6102": {
+    "after": [
+      "forecast_pilot",
+      "train_6102_4_gru"
+    ],
+    "args": [
+      "predict38.py",
+      "gru",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 125,
+    "gpu": 7800,
+    "out": [
+      "pred/gru_6102_ordinary.npz",
+      "pred/gru_6102_heavy.npz",
+      "pred/gru_6102_rest.npz",
+      "pred/gru_6102_move.npz",
+      "pred/gru_6102_long.npz",
+      "pred/gru_6102_inertia.npz",
+      "pred/gru_6102_external.npz",
+      "pred/gru_6102_external_mix.npz",
+      "pred/gru_6102.json"
+    ],
+    "ram": 3900,
+    "sources": [
+      "core38.py",
+      "model38.py",
+      "predict38.py"
+    ]
+  },
+  "predict_gru_6103": {
+    "after": [
+      "forecast_pilot",
+      "train_6103_4_gru"
+    ],
+    "args": [
+      "predict38.py",
+      "gru",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 125,
+    "gpu": 7800,
+    "out": [
+      "pred/gru_6103_ordinary.npz",
+      "pred/gru_6103_heavy.npz",
+      "pred/gru_6103_rest.npz",
+      "pred/gru_6103_move.npz",
+      "pred/gru_6103_long.npz",
+      "pred/gru_6103_inertia.npz",
+      "pred/gru_6103_external.npz",
+      "pred/gru_6103_external_mix.npz",
+      "pred/gru_6103.json"
+    ],
+    "ram": 3900,
+    "sources": [
+      "core38.py",
+      "model38.py",
+      "predict38.py"
+    ]
+  },
+  "predict_joint_6101": {
+    "after": [
+      "forecast_pilot",
+      "train_6101_0_joint"
+    ],
+    "args": [
+      "predict38.py",
+      "joint",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 125,
+    "gpu": 7800,
+    "out": [
+      "pred/joint_6101_ordinary.npz",
+      "pred/joint_6101_heavy.npz",
+      "pred/joint_6101_rest.npz",
+      "pred/joint_6101_move.npz",
+      "pred/joint_6101_long.npz",
+      "pred/joint_6101_inertia.npz",
+      "pred/joint_6101_external.npz",
+      "pred/joint_6101_external_mix.npz",
+      "pred/joint_6101.json"
+    ],
+    "ram": 3900,
+    "sources": [
+      "core38.py",
+      "model38.py",
+      "predict38.py"
+    ]
+  },
+  "predict_joint_6102": {
+    "after": [
+      "forecast_pilot",
+      "train_6102_0_joint"
+    ],
+    "args": [
+      "predict38.py",
+      "joint",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 125,
+    "gpu": 7800,
+    "out": [
+      "pred/joint_6102_ordinary.npz",
+      "pred/joint_6102_heavy.npz",
+      "pred/joint_6102_rest.npz",
+      "pred/joint_6102_move.npz",
+      "pred/joint_6102_long.npz",
+      "pred/joint_6102_inertia.npz",
+      "pred/joint_6102_external.npz",
+      "pred/joint_6102_external_mix.npz",
+      "pred/joint_6102.json"
+    ],
+    "ram": 3900,
+    "sources": [
+      "core38.py",
+      "model38.py",
+      "predict38.py"
+    ]
+  },
+  "predict_joint_6103": {
+    "after": [
+      "forecast_pilot",
+      "train_6103_0_joint"
+    ],
+    "args": [
+      "predict38.py",
+      "joint",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 125,
+    "gpu": 7800,
+    "out": [
+      "pred/joint_6103_ordinary.npz",
+      "pred/joint_6103_heavy.npz",
+      "pred/joint_6103_rest.npz",
+      "pred/joint_6103_move.npz",
+      "pred/joint_6103_long.npz",
+      "pred/joint_6103_inertia.npz",
+      "pred/joint_6103_external.npz",
+      "pred/joint_6103_external_mix.npz",
+      "pred/joint_6103.json"
+    ],
+    "ram": 3900,
+    "sources": [
+      "core38.py",
+      "model38.py",
+      "predict38.py"
+    ]
+  },
+  "predict_plain_6101": {
+    "after": [
+      "forecast_pilot",
+      "train_6101_1_plain"
+    ],
+    "args": [
+      "predict38.py",
+      "plain",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 125,
+    "gpu": 7800,
+    "out": [
+      "pred/plain_6101_ordinary.npz",
+      "pred/plain_6101_heavy.npz",
+      "pred/plain_6101_rest.npz",
+      "pred/plain_6101_move.npz",
+      "pred/plain_6101_long.npz",
+      "pred/plain_6101_inertia.npz",
+      "pred/plain_6101_external.npz",
+      "pred/plain_6101_external_mix.npz",
+      "pred/plain_6101.json"
+    ],
+    "ram": 3900,
+    "sources": [
+      "core38.py",
+      "model38.py",
+      "predict38.py"
+    ]
+  },
+  "predict_plain_6102": {
+    "after": [
+      "forecast_pilot",
+      "train_6102_1_plain"
+    ],
+    "args": [
+      "predict38.py",
+      "plain",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 125,
+    "gpu": 7800,
+    "out": [
+      "pred/plain_6102_ordinary.npz",
+      "pred/plain_6102_heavy.npz",
+      "pred/plain_6102_rest.npz",
+      "pred/plain_6102_move.npz",
+      "pred/plain_6102_long.npz",
+      "pred/plain_6102_inertia.npz",
+      "pred/plain_6102_external.npz",
+      "pred/plain_6102_external_mix.npz",
+      "pred/plain_6102.json"
+    ],
+    "ram": 3900,
+    "sources": [
+      "core38.py",
+      "model38.py",
+      "predict38.py"
+    ]
+  },
+  "predict_plain_6103": {
+    "after": [
+      "forecast_pilot",
+      "train_6103_1_plain"
+    ],
+    "args": [
+      "predict38.py",
+      "plain",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 125,
+    "gpu": 7800,
+    "out": [
+      "pred/plain_6103_ordinary.npz",
+      "pred/plain_6103_heavy.npz",
+      "pred/plain_6103_rest.npz",
+      "pred/plain_6103_move.npz",
+      "pred/plain_6103_long.npz",
+      "pred/plain_6103_inertia.npz",
+      "pred/plain_6103_external.npz",
+      "pred/plain_6103_external_mix.npz",
+      "pred/plain_6103.json"
+    ],
+    "ram": 3900,
+    "sources": [
+      "core38.py",
+      "model38.py",
+      "predict38.py"
+    ]
+  },
+  "predict_port_6101": {
+    "after": [
+      "forecast_pilot"
+    ],
+    "args": [
+      "predict38.py",
+      "port",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 125,
+    "gpu": 7800,
+    "out": [
+      "pred/port_6101_ordinary.npz",
+      "pred/port_6101_heavy.npz",
+      "pred/port_6101_rest.npz",
+      "pred/port_6101_move.npz",
+      "pred/port_6101_long.npz",
+      "pred/port_6101_inertia.npz",
+      "pred/port_6101_external.npz",
+      "pred/port_6101_external_mix.npz",
+      "pred/port_6101.json"
+    ],
+    "ram": 3900,
+    "sources": [
+      "core38.py",
+      "model38.py",
+      "predict38.py"
+    ]
+  },
+  "predict_port_6102": {
+    "after": [
+      "forecast_pilot"
+    ],
+    "args": [
+      "predict38.py",
+      "port",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 125,
+    "gpu": 7800,
+    "out": [
+      "pred/port_6102_ordinary.npz",
+      "pred/port_6102_heavy.npz",
+      "pred/port_6102_rest.npz",
+      "pred/port_6102_move.npz",
+      "pred/port_6102_long.npz",
+      "pred/port_6102_inertia.npz",
+      "pred/port_6102_external.npz",
+      "pred/port_6102_external_mix.npz",
+      "pred/port_6102.json"
+    ],
+    "ram": 3900,
+    "sources": [
+      "core38.py",
+      "model38.py",
+      "predict38.py"
+    ]
+  },
+  "predict_port_6103": {
+    "after": [
+      "forecast_pilot"
+    ],
+    "args": [
+      "predict38.py",
+      "port",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 125,
+    "gpu": 7800,
+    "out": [
+      "pred/port_6103_ordinary.npz",
+      "pred/port_6103_heavy.npz",
+      "pred/port_6103_rest.npz",
+      "pred/port_6103_move.npz",
+      "pred/port_6103_long.npz",
+      "pred/port_6103_inertia.npz",
+      "pred/port_6103_external.npz",
+      "pred/port_6103_external_mix.npz",
+      "pred/port_6103.json"
+    ],
+    "ram": 3900,
+    "sources": [
+      "core38.py",
+      "model38.py",
+      "predict38.py"
+    ]
+  },
+  "predict_retain_6101": {
+    "after": [
+      "forecast_pilot",
+      "train_6101_5_retain"
+    ],
+    "args": [
+      "predict38.py",
+      "retain",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 125,
+    "gpu": 7800,
+    "out": [
+      "pred/retain_6101_ordinary.npz",
+      "pred/retain_6101_heavy.npz",
+      "pred/retain_6101_rest.npz",
+      "pred/retain_6101_move.npz",
+      "pred/retain_6101_long.npz",
+      "pred/retain_6101_inertia.npz",
+      "pred/retain_6101_external.npz",
+      "pred/retain_6101_external_mix.npz",
+      "pred/retain_6101.json"
+    ],
+    "ram": 3900,
+    "sources": [
+      "core38.py",
+      "model38.py",
+      "predict38.py"
+    ]
+  },
+  "predict_retain_6102": {
+    "after": [
+      "forecast_pilot",
+      "train_6102_5_retain"
+    ],
+    "args": [
+      "predict38.py",
+      "retain",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 125,
+    "gpu": 7800,
+    "out": [
+      "pred/retain_6102_ordinary.npz",
+      "pred/retain_6102_heavy.npz",
+      "pred/retain_6102_rest.npz",
+      "pred/retain_6102_move.npz",
+      "pred/retain_6102_long.npz",
+      "pred/retain_6102_inertia.npz",
+      "pred/retain_6102_external.npz",
+      "pred/retain_6102_external_mix.npz",
+      "pred/retain_6102.json"
+    ],
+    "ram": 3900,
+    "sources": [
+      "core38.py",
+      "model38.py",
+      "predict38.py"
+    ]
+  },
+  "predict_retain_6103": {
+    "after": [
+      "forecast_pilot",
+      "train_6103_5_retain"
+    ],
+    "args": [
+      "predict38.py",
+      "retain",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 125,
+    "gpu": 7800,
+    "out": [
+      "pred/retain_6103_ordinary.npz",
+      "pred/retain_6103_heavy.npz",
+      "pred/retain_6103_rest.npz",
+      "pred/retain_6103_move.npz",
+      "pred/retain_6103_long.npz",
+      "pred/retain_6103_inertia.npz",
+      "pred/retain_6103_external.npz",
+      "pred/retain_6103_external_mix.npz",
+      "pred/retain_6103.json"
+    ],
+    "ram": 3900,
+    "sources": [
+      "core38.py",
+      "model38.py",
+      "predict38.py"
+    ]
+  },
+  "predict_unpaired_6101": {
+    "after": [
+      "forecast_pilot",
+      "train_6101_3_unpaired"
+    ],
+    "args": [
+      "predict38.py",
+      "unpaired",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 125,
+    "gpu": 7800,
+    "out": [
+      "pred/unpaired_6101_ordinary.npz",
+      "pred/unpaired_6101_heavy.npz",
+      "pred/unpaired_6101_rest.npz",
+      "pred/unpaired_6101_move.npz",
+      "pred/unpaired_6101_long.npz",
+      "pred/unpaired_6101_inertia.npz",
+      "pred/unpaired_6101_external.npz",
+      "pred/unpaired_6101_external_mix.npz",
+      "pred/unpaired_6101.json"
+    ],
+    "ram": 3900,
+    "sources": [
+      "core38.py",
+      "model38.py",
+      "predict38.py"
+    ]
+  },
+  "predict_unpaired_6102": {
+    "after": [
+      "forecast_pilot",
+      "train_6102_3_unpaired"
+    ],
+    "args": [
+      "predict38.py",
+      "unpaired",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 125,
+    "gpu": 7800,
+    "out": [
+      "pred/unpaired_6102_ordinary.npz",
+      "pred/unpaired_6102_heavy.npz",
+      "pred/unpaired_6102_rest.npz",
+      "pred/unpaired_6102_move.npz",
+      "pred/unpaired_6102_long.npz",
+      "pred/unpaired_6102_inertia.npz",
+      "pred/unpaired_6102_external.npz",
+      "pred/unpaired_6102_external_mix.npz",
+      "pred/unpaired_6102.json"
+    ],
+    "ram": 3900,
+    "sources": [
+      "core38.py",
+      "model38.py",
+      "predict38.py"
+    ]
+  },
+  "predict_unpaired_6103": {
+    "after": [
+      "forecast_pilot",
+      "train_6103_3_unpaired"
+    ],
+    "args": [
+      "predict38.py",
+      "unpaired",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 125,
+    "gpu": 7800,
+    "out": [
+      "pred/unpaired_6103_ordinary.npz",
+      "pred/unpaired_6103_heavy.npz",
+      "pred/unpaired_6103_rest.npz",
+      "pred/unpaired_6103_move.npz",
+      "pred/unpaired_6103_long.npz",
+      "pred/unpaired_6103_inertia.npz",
+      "pred/unpaired_6103_external.npz",
+      "pred/unpaired_6103_external_mix.npz",
+      "pred/unpaired_6103.json"
+    ],
+    "ram": 3900,
+    "sources": [
+      "core38.py",
+      "model38.py",
+      "predict38.py"
+    ]
+  },
+  "score_predictions": {
+    "after": [
+      "law_ordinary",
+      "law_heavy",
+      "law_rest",
+      "law_move",
+      "law_long",
+      "law_inertia",
+      "law_external",
+      "law_external_mix"
+    ],
+    "args": [
+      "score38.py",
+      "score"
+    ],
+    "cpu": 1,
+    "disk": 16,
+    "gpu": 0,
+    "out": [
+      "results/prediction.csv",
+      "results/prediction_primary.csv",
+      "results/prediction_zero.csv",
+      "results/prediction_more.csv",
+      "results/prediction_seeds.csv"
+    ],
+    "ram": 4200,
+    "sources": [
+      "core38.py",
+      "model38.py",
+      "predict38.py",
+      "score38.py"
+    ]
+  },
+  "seal": {
+    "after": [
+      "predict_joint_6101",
+      "predict_joint_6102",
+      "predict_joint_6103",
+      "predict_plain_6101",
+      "predict_plain_6102",
+      "predict_plain_6103",
+      "predict_direct_6101",
+      "predict_direct_6102",
+      "predict_direct_6103",
+      "predict_unpaired_6101",
+      "predict_unpaired_6102",
+      "predict_unpaired_6103",
+      "predict_gru_6101",
+      "predict_gru_6102",
+      "predict_gru_6103",
+      "predict_retain_6101",
+      "predict_retain_6102",
+      "predict_retain_6103",
+      "predict_fixedmass_6101",
+      "predict_fixedmass_6102",
+      "predict_fixedmass_6103",
+      "predict_port_6101",
+      "predict_port_6102",
+      "predict_port_6103",
+      "predict_gru37_6101",
+      "predict_gru37_6102",
+      "predict_gru37_6103",
+      "predict_full_6101",
+      "predict_full_6102",
+      "predict_full_6103",
+      "predict_equal_5011",
+      "predict_equal_5012",
+      "predict_equal_5013",
+      "predict_cloud_0"
+    ],
+    "args": [
+      "score38.py",
+      "freeze"
+    ],
+    "cpu": 1,
+    "disk": 16,
+    "gpu": 0,
+    "out": [
+      "pred/locked.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "model38.py",
+      "predict38.py",
+      "score38.py"
+    ]
+  }
+}

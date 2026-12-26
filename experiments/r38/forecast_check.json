@@ -1,0 +1,50 @@
+{
+  "cloud": {
+    "first": 11,
+    "rows": 8
+  },
+  "direct": {
+    "first": 11,
+    "rows": 8
+  },
+  "equal": {
+    "first": 11,
+    "rows": 8
+  },
+  "fixedmass": {
+    "first": 11,
+    "rows": 8
+  },
+  "full": {
+    "first": 11,
+    "rows": 8
+  },
+  "gru": {
+    "first": 11,
+    "rows": 8
+  },
+  "gru37": {
+    "first": 11,
+    "rows": 8
+  },
+  "joint": {
+    "first": 11,
+    "rows": 8
+  },
+  "plain": {
+    "first": 11,
+    "rows": 8
+  },
+  "port": {
+    "first": 11,
+    "rows": 8
+  },
+  "retain": {
+    "first": 11,
+    "rows": 8
+  },
+  "unpaired": {
+    "first": 11,
+    "rows": 8
+  }
+}
