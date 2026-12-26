@@ -1,0 +1,3 @@
+group,available,parent,seed,onset,received,first_lowlevel,first_eligible,proposal,scheduled,command,beneficial_frame,improvement_mrad,base_mrad,shared_mrad,own_mrad,burden_shared,burden_own
+improved,161,502,6101,7,8,8,8,12,16,16,17,0.343144217023827,26.036051511893426,24.573725933579755,24.23058171655593,1,1
+worsened,159,428,6101,5,6,6,8,8,12,12,13,-0.37417790342436774,36.77414444850312,34.72332223143078,35.097500134855146,0,0

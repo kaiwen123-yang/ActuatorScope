@@ -1,6 +1,6 @@
 # ActuatorScope 协作约定
 
-**AS-R38N6 · D57 合成开发**　11 个新模型及干预通过时钟检查，旧 6144 个反馈轨迹逐值重合。训练完毕将按签收接续 536 份预报。 [本项依据](experiments/r38/latent_forecast_plan.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
+**AS-R38I6 · D57 合成开发**　第二臂上层实际改令 939/1536。负担事件有净减少，整段跟踪增量区间跨零。 [本项依据](experiments/r38/arrival.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
 
 只用现有受控 RUN 的 r38 目录和 tools/r38、experiments/r38。R37 历史只读，1 项签收报错、3 项受阻，已做[跨波次核验](experiments/r38/r37_ledger.json)。不要重启旧队列。每项工作同步现行入口和当日日志。
 
