@@ -1,6 +1,6 @@
 # 在发指令以前，预报电机会怎样带动负载
 
-**AS-R38C2 · D57 合成开发**　独立闭环任务按训练回执并行推进，尚未判定协同。 [本项依据](experiments/r38/loop.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
+**AS-R38C3 · D57 合成开发**　闭环分支逐份验收，逐父配对与失误分解等待全部执行。 [本项依据](experiments/r38/loop.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
 
 ## R37 及更早记录，按原日期理解
 
