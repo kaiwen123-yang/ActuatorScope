@@ -1,6 +1,6 @@
 # ActuatorScope
 
-**AS-R38R19 · D57 合成开发**　两个真实接触包的自带时钟相差数百秒。已固定按接收时间核查 55 个源记录，不将其解释成物理延迟。U 训练继续。 [本项依据](experiments/r38/contact_source.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
+**AS-R38U9 · D57 合成开发**　交互量平方误差拆成方向与幅度，14 个构造例及五组区间检查通过。保留原来的开发判据。 [本项依据](experiments/r38/program_energy.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
 
 ## R37 及更早记录，按原日期理解
 
