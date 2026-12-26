@@ -1,0 +1,72 @@
+{
+  "pilot": {
+    "exact_native_rows": 116,
+    "half_step_rmse": [
+      1.6394333879664818e-06,
+      0.0003348892191793126,
+      8.970876523182439e-05,
+      1.51192764812879e-06,
+      0.0002554003701476234,
+      8.706687738733834e-05,
+      1.631844146987987e-06,
+      0.0004339198048080614,
+      6.983133782327443e-05,
+      4.466404733679535e-05
+    ],
+    "max_grid_amp": 2.849570406536105,
+    "max_grid_shaft": 3.5666462303109383,
+    "resumed": 128
+  },
+  "pilot_banks": {
+    "pilot": {
+      "median_fit": 0.1522607058286667,
+      "parents": 64,
+      "peak_mib": 441.6015625,
+      "sha": "e6920f8323b1e9205be36f5c79e10c938bce38f2bd7c431ca48ce67a408e0d21",
+      "version": {
+        "tools/r36/p1t_coordinates.py": "f203c956576e69d6c954d83932e98b63bff564121b36e7e3d8affb52c5ae2129",
+        "tools/r36/p1t_evidence.py": "598fe417e730d7ac7dd67f412e877e8db2c91f9c8aad9c53b4744fcdd0a172ff",
+        "tools/r37/bank37.py": "cdb89c1b66d5d60c2bed1cb01c4f55867afbc6196333cee5a237ad883b4262bd",
+        "tools/r37/fit37.py": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a",
+        "tools/r38/prepare38.py": "a135e6f71524aefc9adf08cf5ddd21447d16f0ba6834388c6204ae4037d72f93"
+      },
+      "visible": "ac1c9eba2142fb15f8aa03d9a2a32f06e7d613fc51b9e8a976af9a6a9c2d0ac9"
+    },
+    "pilot_shift": {
+      "median_fit": 0.10911230742931366,
+      "parents": 64,
+      "peak_mib": 441.6015625,
+      "sha": "829bf5f7abdbe418d57af136d82981676e485cb24fb20b6695f295ac7d158504",
+      "version": {
+        "tools/r36/p1t_coordinates.py": "f203c956576e69d6c954d83932e98b63bff564121b36e7e3d8affb52c5ae2129",
+        "tools/r36/p1t_evidence.py": "598fe417e730d7ac7dd67f412e877e8db2c91f9c8aad9c53b4744fcdd0a172ff",
+        "tools/r37/bank37.py": "cdb89c1b66d5d60c2bed1cb01c4f55867afbc6196333cee5a237ad883b4262bd",
+        "tools/r37/fit37.py": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a",
+        "tools/r38/prepare38.py": "a135e6f71524aefc9adf08cf5ddd21447d16f0ba6834388c6204ae4037d72f93"
+      },
+      "visible": "6b94d62e3fcc99bad75f83ff1dc80fd003301ca608d7c6745dd1edd6bc5a7963"
+    }
+  },
+  "pilot_shift": {
+    "exact_native_rows": 128,
+    "half_step_rmse": [
+      1.3846091165113592e-06,
+      0.0003375309135066593,
+      7.906348246068128e-05,
+      1.255921116964e-06,
+      0.00017902025116850432,
+      8.553281807509499e-05,
+      1.3293186587756965e-06,
+      0.00032521602267773786,
+      6.988809219049193e-05,
+      3.679515593822467e-05
+    ],
+    "max_grid_amp": 2.8139110543757004,
+    "max_grid_shaft": 3.8358467268551957,
+    "resumed": 128
+  },
+  "sign_q_rad": [
+    0.001385406534093128,
+    -0.001385406534093128
+  ]
+}
