@@ -1,0 +1,248 @@
+{
+  "gru_6101_contrast": {
+    "method": "gru",
+    "owner": "train_6101_4_gru",
+    "rule": "contrast",
+    "seed": 6101
+  },
+  "gru_6101_fixed": {
+    "method": "gru",
+    "owner": "train_6101_4_gru",
+    "rule": "fixed",
+    "seed": 6101
+  },
+  "gru_6101_mean_dir": {
+    "method": "gru",
+    "owner": "train_6101_4_gru",
+    "rule": "mean_dir",
+    "seed": 6101
+  },
+  "gru_6101_raw_dir": {
+    "method": "gru",
+    "owner": "train_6101_4_gru",
+    "rule": "raw_dir",
+    "seed": 6101
+  },
+  "gru_6101_stencil": {
+    "method": "gru",
+    "owner": "train_6101_4_gru",
+    "rule": "stencil",
+    "seed": 6101
+  },
+  "gru_6102_contrast": {
+    "method": "gru",
+    "owner": "train_6102_4_gru",
+    "rule": "contrast",
+    "seed": 6102
+  },
+  "gru_6102_fixed": {
+    "method": "gru",
+    "owner": "train_6102_4_gru",
+    "rule": "fixed",
+    "seed": 6102
+  },
+  "gru_6102_mean_dir": {
+    "method": "gru",
+    "owner": "train_6102_4_gru",
+    "rule": "mean_dir",
+    "seed": 6102
+  },
+  "gru_6102_raw_dir": {
+    "method": "gru",
+    "owner": "train_6102_4_gru",
+    "rule": "raw_dir",
+    "seed": 6102
+  },
+  "gru_6102_stencil": {
+    "method": "gru",
+    "owner": "train_6102_4_gru",
+    "rule": "stencil",
+    "seed": 6102
+  },
+  "gru_6103_contrast": {
+    "method": "gru",
+    "owner": "train_6103_4_gru",
+    "rule": "contrast",
+    "seed": 6103
+  },
+  "gru_6103_fixed": {
+    "method": "gru",
+    "owner": "train_6103_4_gru",
+    "rule": "fixed",
+    "seed": 6103
+  },
+  "gru_6103_mean_dir": {
+    "method": "gru",
+    "owner": "train_6103_4_gru",
+    "rule": "mean_dir",
+    "seed": 6103
+  },
+  "gru_6103_raw_dir": {
+    "method": "gru",
+    "owner": "train_6103_4_gru",
+    "rule": "raw_dir",
+    "seed": 6103
+  },
+  "gru_6103_stencil": {
+    "method": "gru",
+    "owner": "train_6103_4_gru",
+    "rule": "stencil",
+    "seed": 6103
+  },
+  "hot_0_contrast": {
+    "method": "hot",
+    "owner": null,
+    "rule": "contrast",
+    "seed": 0
+  },
+  "hot_0_fixed": {
+    "method": "hot",
+    "owner": null,
+    "rule": "fixed",
+    "seed": 0
+  },
+  "hot_0_mean_dir": {
+    "method": "hot",
+    "owner": null,
+    "rule": "mean_dir",
+    "seed": 0
+  },
+  "hot_0_raw_dir": {
+    "method": "hot",
+    "owner": null,
+    "rule": "raw_dir",
+    "seed": 0
+  },
+  "hot_0_stencil": {
+    "method": "hot",
+    "owner": null,
+    "rule": "stencil",
+    "seed": 0
+  },
+  "joint_6101_contrast": {
+    "method": "joint",
+    "owner": "train_6101_0_joint",
+    "rule": "contrast",
+    "seed": 6101
+  },
+  "joint_6101_fixed": {
+    "method": "joint",
+    "owner": "train_6101_0_joint",
+    "rule": "fixed",
+    "seed": 6101
+  },
+  "joint_6101_mean_dir": {
+    "method": "joint",
+    "owner": "train_6101_0_joint",
+    "rule": "mean_dir",
+    "seed": 6101
+  },
+  "joint_6101_raw_dir": {
+    "method": "joint",
+    "owner": "train_6101_0_joint",
+    "rule": "raw_dir",
+    "seed": 6101
+  },
+  "joint_6101_stencil": {
+    "method": "joint",
+    "owner": "train_6101_0_joint",
+    "rule": "stencil",
+    "seed": 6101
+  },
+  "joint_6102_contrast": {
+    "method": "joint",
+    "owner": "train_6102_0_joint",
+    "rule": "contrast",
+    "seed": 6102
+  },
+  "joint_6102_fixed": {
+    "method": "joint",
+    "owner": "train_6102_0_joint",
+    "rule": "fixed",
+    "seed": 6102
+  },
+  "joint_6102_mean_dir": {
+    "method": "joint",
+    "owner": "train_6102_0_joint",
+    "rule": "mean_dir",
+    "seed": 6102
+  },
+  "joint_6102_raw_dir": {
+    "method": "joint",
+    "owner": "train_6102_0_joint",
+    "rule": "raw_dir",
+    "seed": 6102
+  },
+  "joint_6102_stencil": {
+    "method": "joint",
+    "owner": "train_6102_0_joint",
+    "rule": "stencil",
+    "seed": 6102
+  },
+  "joint_6103_contrast": {
+    "method": "joint",
+    "owner": "train_6103_0_joint",
+    "rule": "contrast",
+    "seed": 6103
+  },
+  "joint_6103_fixed": {
+    "method": "joint",
+    "owner": "train_6103_0_joint",
+    "rule": "fixed",
+    "seed": 6103
+  },
+  "joint_6103_mean_dir": {
+    "method": "joint",
+    "owner": "train_6103_0_joint",
+    "rule": "mean_dir",
+    "seed": 6103
+  },
+  "joint_6103_raw_dir": {
+    "method": "joint",
+    "owner": "train_6103_0_joint",
+    "rule": "raw_dir",
+    "seed": 6103
+  },
+  "joint_6103_stencil": {
+    "method": "joint",
+    "owner": "train_6103_0_joint",
+    "rule": "stencil",
+    "seed": 6103
+  },
+  "unpaired_6101_contrast": {
+    "method": "unpaired",
+    "owner": "train_6101_3_unpaired",
+    "rule": "contrast",
+    "seed": 6101
+  },
+  "unpaired_6101_fixed": {
+    "method": "unpaired",
+    "owner": "train_6101_3_unpaired",
+    "rule": "fixed",
+    "seed": 6101
+  },
+  "unpaired_6102_contrast": {
+    "method": "unpaired",
+    "owner": "train_6102_3_unpaired",
+    "rule": "contrast",
+    "seed": 6102
+  },
+  "unpaired_6102_fixed": {
+    "method": "unpaired",
+    "owner": "train_6102_3_unpaired",
+    "rule": "fixed",
+    "seed": 6102
+  },
+  "unpaired_6103_contrast": {
+    "method": "unpaired",
+    "owner": "train_6103_3_unpaired",
+    "rule": "contrast",
+    "seed": 6103
+  },
+  "unpaired_6103_fixed": {
+    "method": "unpaired",
+    "owner": "train_6103_3_unpaired",
+    "rule": "fixed",
+    "seed": 6103
+  }
+}

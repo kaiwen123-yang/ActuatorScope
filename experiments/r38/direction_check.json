@@ -1,0 +1,16 @@
+{
+  "fixed_maximum": {
+    "gru": 0.0,
+    "hot": 0.0,
+    "joint": 0.0
+  },
+  "max_covariance_error": 2.6645352591003757e-15,
+  "minimum_eigenvalue": 0.588551408290278,
+  "version": {
+    "tools/r38/closed38.py": "6172d6d46574359043bff42ea7589aa7540c329d0a3c5db3d76ed56b88ca2ffc",
+    "tools/r38/direction38.py": "8ca80f8ca2aa63162b493ac13faa43f814193feb72852a8f9b5f871afbe6fc4a",
+    "tools/r38/episode38.py": "30db6513fe80f2abf6ef7724e895cbcca879e1d616c0589c4e101178f6914f14",
+    "tools/r38/planner38.py": "477a6b749c41edd545b67bb41c4fbaa138ec37d73479a3d6478cc1a172d09ba4",
+    "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+  }
+}
