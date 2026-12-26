@@ -1,6 +1,6 @@
 # 在发指令以前，预报电机会怎样带动负载
 
-**AS-R38M1 · D57 合成开发**　历史神经记忆尚未等于跨切点持续的机电状态。登记五组机理证据、三种快状态干扰和六个同训版本，三条研究问题沿用原定义。 [本项依据](experiments/r38/memory_plan.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
+**AS-R38M2 · D57 合成开发**　历史八拍与两段四拍逐值相同。30 个有效坐标的最大相对导数误差低于 1.41e−6，收包时移对已发命令所致的终态导数为零。 [本项依据](experiments/r38/memory_implementation.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
 
 ## R37 及更早记录，按原日期理解
 

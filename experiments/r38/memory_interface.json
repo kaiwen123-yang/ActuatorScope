@@ -1,0 +1,104 @@
+{
+  "algebra": {
+    "eigen_min": -1.2789034951135554e-14,
+    "tests": 114,
+    "worst": 1.4210854715202004e-14
+  },
+  "methods": [
+    {
+      "histories": 16,
+      "method": "memory",
+      "parameters": 1163080,
+      "ticks": 160,
+      "worlds": 6
+    },
+    {
+      "histories": 16,
+      "method": "memory",
+      "parameters": 1163080,
+      "ticks": 224,
+      "worlds": 6
+    },
+    {
+      "histories": 16,
+      "method": "direct",
+      "parameters": 1163080,
+      "ticks": 160,
+      "worlds": 6
+    },
+    {
+      "histories": 16,
+      "method": "direct",
+      "parameters": 1163080,
+      "ticks": 224,
+      "worlds": 6
+    },
+    {
+      "histories": 16,
+      "method": "reset",
+      "parameters": 1163080,
+      "ticks": 160,
+      "worlds": 6
+    },
+    {
+      "histories": 16,
+      "method": "reset",
+      "parameters": 1163080,
+      "ticks": 224,
+      "worlds": 6
+    },
+    {
+      "histories": 16,
+      "method": "anchor",
+      "parameters": 1127837,
+      "ticks": 160,
+      "worlds": 6
+    },
+    {
+      "histories": 16,
+      "method": "anchor",
+      "parameters": 1127837,
+      "ticks": 224,
+      "worlds": 6
+    },
+    {
+      "histories": 16,
+      "method": "nodiff",
+      "parameters": 1163080,
+      "ticks": 160,
+      "worlds": 6
+    },
+    {
+      "histories": 16,
+      "method": "nodiff",
+      "parameters": 1163080,
+      "ticks": 224,
+      "worlds": 6
+    },
+    {
+      "histories": 16,
+      "method": "neural",
+      "parameters": 1255043,
+      "ticks": 160,
+      "worlds": 1
+    },
+    {
+      "histories": 16,
+      "method": "neural",
+      "parameters": 1255043,
+      "ticks": 224,
+      "worlds": 1
+    }
+  ],
+  "source": {
+    "tools/r38/latent38.cu": "89ae741189a5c8a5b7d640a7ff4be6aa0ccf50f9c598533a619e60df9771a9c9",
+    "tools/r38/latent_observer38.py": "c7f3c49495779d99c0f8d5bc2e8fb1754477f22d15979b811d2909176963938e",
+    "tools/r38/memory_interface38.py": "da2d9b205b523ed5cababcd237dacd0447fd6a746634fd55e8140fc28de7f2ff",
+    "tools/r38/memory_observer38.py": "d5415f520b27b8b8f62955e4ac8f2df6d087b09cdf33f0d07d43a25fd6d6e404",
+    "tools/r38/memory_physics38.py": "3446e81697c461a9a01809a624699e203e69444b7930d25ff232ef6ad6edd875",
+    "tools/r38/program_data38.py": "f9842a60e3eb0dc57c2d01caf576ada1d3613d85d0cda2413560cc811df15b66",
+    "tools/r38/program_mechanics38.py": "c04126c3dd3a544c81742996507fe86fe3b8f965c68b7a3f23d85d070616d80c",
+    "tools/r38/program_observer38.py": "cc1c797d3aa19a75fc21d7923b2931d7e661120ad6963b8fff783a9b39de2a7c",
+    "tools/r38/program_train38.py": "9751394ecaf61ff804043363a99e96057d31095ee33f2cd0c4b20fa4b5afe1cd"
+  }
+}
