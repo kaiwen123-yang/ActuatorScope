@@ -1,6 +1,6 @@
 # ActuatorScope
 
-**AS-R38N4 · D57 合成开发**　新观察器的六个版本通过分段、候选和时钟检查，已锁定 18 份从头训练的预算。 [本项依据](experiments/r38/latent_train.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
+**AS-R38N5 · D57 合成开发**　主训练已开始。八个独立新根的 23 法预测、无外矩误报及同状态消融已登记。 [本项依据](experiments/r38/latent_forecast_plan.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
 
 ## R37 及更早记录，按原日期理解
 
