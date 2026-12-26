@@ -1,0 +1,22 @@
+{
+  "equivalent": 1024,
+  "models": [
+    "belief",
+    "point",
+    "nodiff",
+    "history",
+    "signals",
+    "blind4",
+    "zeroext",
+    "collapse",
+    "map",
+    "joint",
+    "gru",
+    "equal",
+    "full",
+    "hot",
+    "weighted"
+  ],
+  "paired_arms": 8,
+  "version": "945b0fc7044fcc3b4ab8f251952d7ead42ce68c3cccf6dd759b76c00738a300a"
+}

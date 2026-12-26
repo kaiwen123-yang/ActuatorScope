@@ -1,6 +1,6 @@
 # ActuatorScope 协作约定
 
-**AS-R38J8 · D57 合成开发**　固定一拍生效、已锁风险权重和动作生成方法，在相同四根两套程序检查估计器的增量。 [本项依据](experiments/r38/swap_plan.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
+**AS-R38J9 · D57 合成开发**　主法原执行逐值对齐，15 个估计器均通过同历史检查。相同判别器的控制替换按确认结果推进。 [本项依据](experiments/r38/swap_plan.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
 
 只用现有受控 RUN 的 r38 目录和 tools/r38、experiments/r38。R37 历史只读，1 项签收报错、3 项受阻，已做[跨波次核验](experiments/r38/r37_ledger.json)。不要重启旧队列。每项工作同步现行入口和当日日志。
 
