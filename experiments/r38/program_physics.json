@@ -1,0 +1,40 @@
+{
+  "conditions": [
+    {
+      "arms": 128,
+      "cpp": "5a0a9e1e759e703bce9d0d109e137e5a4c43f24048ec1a754a6a40c5e67005a5",
+      "profile": "standard",
+      "q_mrad": 0.0044804251449939905,
+      "shaft_Nm": 0.0006989765784797596
+    },
+    {
+      "arms": 128,
+      "cpp": "5a0a9e1e759e703bce9d0d109e137e5a4c43f24048ec1a754a6a40c5e67005a5",
+      "profile": "variable",
+      "q_mrad": 0.0042871954456569035,
+      "shaft_Nm": 0.00038440390395568056
+    },
+    {
+      "arms": 128,
+      "cpp": "f160c8b4aee8657b4400040c39123402bbb62df1490063d97a56f2d91c27e705",
+      "profile": "unknown",
+      "q_mrad": 0.005242948517534414,
+      "shaft_Nm": 0.0004035698300614072
+    },
+    {
+      "arms": 128,
+      "cpp": "f750877a032edab1530cbe703d1d1500b1f69ddcaa3a919aaa9dcf1e8ce6a254",
+      "profile": "jitter",
+      "q_mrad": 0.005583557597940636,
+      "shaft_Nm": 0.000626671009104311
+    }
+  ],
+  "source": {
+    "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+    "tools/r38/core38.py": "d88df37a04f95a3cdef33aea1b33aa1de3fb4579d4261b674e10af08b53da162",
+    "tools/r38/horizon_data38.py": "9b16bf0c2461f046c5c7fbfa3c4e71b39b790d70deac6bfdf34d2371ea9027b7",
+    "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+    "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609",
+    "tools/r38/program_data38.py": "f9842a60e3eb0dc57c2d01caf576ada1d3613d85d0cda2413560cc811df15b66"
+  }
+}

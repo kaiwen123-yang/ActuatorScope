@@ -1,0 +1,2311 @@
+{
+  "up_gen_up_00": {
+    "after": [
+      "up_validate"
+    ],
+    "args": [
+      "program_data38.py",
+      "generate",
+      "up_00"
+    ],
+    "cpu": 2,
+    "disk": 110,
+    "gpu": 4300,
+    "out": [
+      "program/input/up_00.visible.npz",
+      "program/input/up_00.gold.npz",
+      "program/input/up_00.json"
+    ],
+    "ram": 3600,
+    "sources": [
+      "adapt_data38.py",
+      "core38.py",
+      "horizon_data38.py",
+      "initial_data38.py",
+      "latent_teacher38.py",
+      "plant38.py",
+      "program_data38.py"
+    ]
+  },
+  "up_gen_up_01": {
+    "after": [
+      "up_validate"
+    ],
+    "args": [
+      "program_data38.py",
+      "generate",
+      "up_01"
+    ],
+    "cpu": 2,
+    "disk": 110,
+    "gpu": 4300,
+    "out": [
+      "program/input/up_01.visible.npz",
+      "program/input/up_01.gold.npz",
+      "program/input/up_01.json"
+    ],
+    "ram": 3600,
+    "sources": [
+      "adapt_data38.py",
+      "core38.py",
+      "horizon_data38.py",
+      "initial_data38.py",
+      "latent_teacher38.py",
+      "plant38.py",
+      "program_data38.py"
+    ]
+  },
+  "up_gen_up_02": {
+    "after": [
+      "up_validate"
+    ],
+    "args": [
+      "program_data38.py",
+      "generate",
+      "up_02"
+    ],
+    "cpu": 2,
+    "disk": 110,
+    "gpu": 4300,
+    "out": [
+      "program/input/up_02.visible.npz",
+      "program/input/up_02.gold.npz",
+      "program/input/up_02.json"
+    ],
+    "ram": 3600,
+    "sources": [
+      "adapt_data38.py",
+      "core38.py",
+      "horizon_data38.py",
+      "initial_data38.py",
+      "latent_teacher38.py",
+      "plant38.py",
+      "program_data38.py"
+    ]
+  },
+  "up_gen_up_03": {
+    "after": [
+      "up_validate"
+    ],
+    "args": [
+      "program_data38.py",
+      "generate",
+      "up_03"
+    ],
+    "cpu": 2,
+    "disk": 110,
+    "gpu": 4300,
+    "out": [
+      "program/input/up_03.visible.npz",
+      "program/input/up_03.gold.npz",
+      "program/input/up_03.json"
+    ],
+    "ram": 3600,
+    "sources": [
+      "adapt_data38.py",
+      "core38.py",
+      "horizon_data38.py",
+      "initial_data38.py",
+      "latent_teacher38.py",
+      "plant38.py",
+      "program_data38.py"
+    ]
+  },
+  "up_gen_up_04": {
+    "after": [
+      "up_validate"
+    ],
+    "args": [
+      "program_data38.py",
+      "generate",
+      "up_04"
+    ],
+    "cpu": 2,
+    "disk": 110,
+    "gpu": 4300,
+    "out": [
+      "program/input/up_04.visible.npz",
+      "program/input/up_04.gold.npz",
+      "program/input/up_04.json"
+    ],
+    "ram": 3600,
+    "sources": [
+      "adapt_data38.py",
+      "core38.py",
+      "horizon_data38.py",
+      "initial_data38.py",
+      "latent_teacher38.py",
+      "plant38.py",
+      "program_data38.py"
+    ]
+  },
+  "up_gen_up_05": {
+    "after": [
+      "up_validate"
+    ],
+    "args": [
+      "program_data38.py",
+      "generate",
+      "up_05"
+    ],
+    "cpu": 2,
+    "disk": 110,
+    "gpu": 4300,
+    "out": [
+      "program/input/up_05.visible.npz",
+      "program/input/up_05.gold.npz",
+      "program/input/up_05.json"
+    ],
+    "ram": 3600,
+    "sources": [
+      "adapt_data38.py",
+      "core38.py",
+      "horizon_data38.py",
+      "initial_data38.py",
+      "latent_teacher38.py",
+      "plant38.py",
+      "program_data38.py"
+    ]
+  },
+  "up_gen_up_06": {
+    "after": [
+      "up_validate"
+    ],
+    "args": [
+      "program_data38.py",
+      "generate",
+      "up_06"
+    ],
+    "cpu": 2,
+    "disk": 110,
+    "gpu": 4300,
+    "out": [
+      "program/input/up_06.visible.npz",
+      "program/input/up_06.gold.npz",
+      "program/input/up_06.json"
+    ],
+    "ram": 3600,
+    "sources": [
+      "adapt_data38.py",
+      "core38.py",
+      "horizon_data38.py",
+      "initial_data38.py",
+      "latent_teacher38.py",
+      "plant38.py",
+      "program_data38.py"
+    ]
+  },
+  "up_gen_up_07": {
+    "after": [
+      "up_validate"
+    ],
+    "args": [
+      "program_data38.py",
+      "generate",
+      "up_07"
+    ],
+    "cpu": 2,
+    "disk": 110,
+    "gpu": 4300,
+    "out": [
+      "program/input/up_07.visible.npz",
+      "program/input/up_07.gold.npz",
+      "program/input/up_07.json"
+    ],
+    "ram": 3600,
+    "sources": [
+      "adapt_data38.py",
+      "core38.py",
+      "horizon_data38.py",
+      "initial_data38.py",
+      "latent_teacher38.py",
+      "plant38.py",
+      "program_data38.py"
+    ]
+  },
+  "up_gen_up_08": {
+    "after": [
+      "up_validate"
+    ],
+    "args": [
+      "program_data38.py",
+      "generate",
+      "up_08"
+    ],
+    "cpu": 2,
+    "disk": 110,
+    "gpu": 4300,
+    "out": [
+      "program/input/up_08.visible.npz",
+      "program/input/up_08.gold.npz",
+      "program/input/up_08.json"
+    ],
+    "ram": 3600,
+    "sources": [
+      "adapt_data38.py",
+      "core38.py",
+      "horizon_data38.py",
+      "initial_data38.py",
+      "latent_teacher38.py",
+      "plant38.py",
+      "program_data38.py"
+    ]
+  },
+  "up_gen_up_09": {
+    "after": [
+      "up_validate"
+    ],
+    "args": [
+      "program_data38.py",
+      "generate",
+      "up_09"
+    ],
+    "cpu": 2,
+    "disk": 110,
+    "gpu": 4300,
+    "out": [
+      "program/input/up_09.visible.npz",
+      "program/input/up_09.gold.npz",
+      "program/input/up_09.json"
+    ],
+    "ram": 3600,
+    "sources": [
+      "adapt_data38.py",
+      "core38.py",
+      "horizon_data38.py",
+      "initial_data38.py",
+      "latent_teacher38.py",
+      "plant38.py",
+      "program_data38.py"
+    ]
+  },
+  "up_gen_up_10": {
+    "after": [
+      "up_validate"
+    ],
+    "args": [
+      "program_data38.py",
+      "generate",
+      "up_10"
+    ],
+    "cpu": 2,
+    "disk": 110,
+    "gpu": 4300,
+    "out": [
+      "program/input/up_10.visible.npz",
+      "program/input/up_10.gold.npz",
+      "program/input/up_10.json"
+    ],
+    "ram": 3600,
+    "sources": [
+      "adapt_data38.py",
+      "core38.py",
+      "horizon_data38.py",
+      "initial_data38.py",
+      "latent_teacher38.py",
+      "plant38.py",
+      "program_data38.py"
+    ]
+  },
+  "up_gen_up_11": {
+    "after": [
+      "up_validate"
+    ],
+    "args": [
+      "program_data38.py",
+      "generate",
+      "up_11"
+    ],
+    "cpu": 2,
+    "disk": 110,
+    "gpu": 4300,
+    "out": [
+      "program/input/up_11.visible.npz",
+      "program/input/up_11.gold.npz",
+      "program/input/up_11.json"
+    ],
+    "ram": 3600,
+    "sources": [
+      "adapt_data38.py",
+      "core38.py",
+      "horizon_data38.py",
+      "initial_data38.py",
+      "latent_teacher38.py",
+      "plant38.py",
+      "program_data38.py"
+    ]
+  },
+  "up_gen_up_12": {
+    "after": [
+      "up_validate"
+    ],
+    "args": [
+      "program_data38.py",
+      "generate",
+      "up_12"
+    ],
+    "cpu": 2,
+    "disk": 110,
+    "gpu": 4300,
+    "out": [
+      "program/input/up_12.visible.npz",
+      "program/input/up_12.gold.npz",
+      "program/input/up_12.json"
+    ],
+    "ram": 3600,
+    "sources": [
+      "adapt_data38.py",
+      "core38.py",
+      "horizon_data38.py",
+      "initial_data38.py",
+      "latent_teacher38.py",
+      "plant38.py",
+      "program_data38.py"
+    ]
+  },
+  "up_gen_up_13": {
+    "after": [
+      "up_validate"
+    ],
+    "args": [
+      "program_data38.py",
+      "generate",
+      "up_13"
+    ],
+    "cpu": 2,
+    "disk": 110,
+    "gpu": 4300,
+    "out": [
+      "program/input/up_13.visible.npz",
+      "program/input/up_13.gold.npz",
+      "program/input/up_13.json"
+    ],
+    "ram": 3600,
+    "sources": [
+      "adapt_data38.py",
+      "core38.py",
+      "horizon_data38.py",
+      "initial_data38.py",
+      "latent_teacher38.py",
+      "plant38.py",
+      "program_data38.py"
+    ]
+  },
+  "up_gen_up_14": {
+    "after": [
+      "up_validate"
+    ],
+    "args": [
+      "program_data38.py",
+      "generate",
+      "up_14"
+    ],
+    "cpu": 2,
+    "disk": 110,
+    "gpu": 4300,
+    "out": [
+      "program/input/up_14.visible.npz",
+      "program/input/up_14.gold.npz",
+      "program/input/up_14.json"
+    ],
+    "ram": 3600,
+    "sources": [
+      "adapt_data38.py",
+      "core38.py",
+      "horizon_data38.py",
+      "initial_data38.py",
+      "latent_teacher38.py",
+      "plant38.py",
+      "program_data38.py"
+    ]
+  },
+  "up_gen_up_15": {
+    "after": [
+      "up_validate"
+    ],
+    "args": [
+      "program_data38.py",
+      "generate",
+      "up_15"
+    ],
+    "cpu": 2,
+    "disk": 110,
+    "gpu": 4300,
+    "out": [
+      "program/input/up_15.visible.npz",
+      "program/input/up_15.gold.npz",
+      "program/input/up_15.json"
+    ],
+    "ram": 3600,
+    "sources": [
+      "adapt_data38.py",
+      "core38.py",
+      "horizon_data38.py",
+      "initial_data38.py",
+      "latent_teacher38.py",
+      "plant38.py",
+      "program_data38.py"
+    ]
+  },
+  "up_gen_up_16": {
+    "after": [
+      "up_validate"
+    ],
+    "args": [
+      "program_data38.py",
+      "generate",
+      "up_16"
+    ],
+    "cpu": 2,
+    "disk": 110,
+    "gpu": 4300,
+    "out": [
+      "program/input/up_16.visible.npz",
+      "program/input/up_16.gold.npz",
+      "program/input/up_16.json"
+    ],
+    "ram": 3600,
+    "sources": [
+      "adapt_data38.py",
+      "core38.py",
+      "horizon_data38.py",
+      "initial_data38.py",
+      "latent_teacher38.py",
+      "plant38.py",
+      "program_data38.py"
+    ]
+  },
+  "up_gen_up_17": {
+    "after": [
+      "up_validate"
+    ],
+    "args": [
+      "program_data38.py",
+      "generate",
+      "up_17"
+    ],
+    "cpu": 2,
+    "disk": 110,
+    "gpu": 4300,
+    "out": [
+      "program/input/up_17.visible.npz",
+      "program/input/up_17.gold.npz",
+      "program/input/up_17.json"
+    ],
+    "ram": 3600,
+    "sources": [
+      "adapt_data38.py",
+      "core38.py",
+      "horizon_data38.py",
+      "initial_data38.py",
+      "latent_teacher38.py",
+      "plant38.py",
+      "program_data38.py"
+    ]
+  },
+  "up_gen_up_18": {
+    "after": [
+      "up_validate"
+    ],
+    "args": [
+      "program_data38.py",
+      "generate",
+      "up_18"
+    ],
+    "cpu": 2,
+    "disk": 110,
+    "gpu": 4300,
+    "out": [
+      "program/input/up_18.visible.npz",
+      "program/input/up_18.gold.npz",
+      "program/input/up_18.json"
+    ],
+    "ram": 3600,
+    "sources": [
+      "adapt_data38.py",
+      "core38.py",
+      "horizon_data38.py",
+      "initial_data38.py",
+      "latent_teacher38.py",
+      "plant38.py",
+      "program_data38.py"
+    ]
+  },
+  "up_gen_up_19": {
+    "after": [
+      "up_validate"
+    ],
+    "args": [
+      "program_data38.py",
+      "generate",
+      "up_19"
+    ],
+    "cpu": 2,
+    "disk": 110,
+    "gpu": 4300,
+    "out": [
+      "program/input/up_19.visible.npz",
+      "program/input/up_19.gold.npz",
+      "program/input/up_19.json"
+    ],
+    "ram": 3600,
+    "sources": [
+      "adapt_data38.py",
+      "core38.py",
+      "horizon_data38.py",
+      "initial_data38.py",
+      "latent_teacher38.py",
+      "plant38.py",
+      "program_data38.py"
+    ]
+  },
+  "up_gen_up_20": {
+    "after": [
+      "up_validate"
+    ],
+    "args": [
+      "program_data38.py",
+      "generate",
+      "up_20"
+    ],
+    "cpu": 2,
+    "disk": 110,
+    "gpu": 4300,
+    "out": [
+      "program/input/up_20.visible.npz",
+      "program/input/up_20.gold.npz",
+      "program/input/up_20.json"
+    ],
+    "ram": 3600,
+    "sources": [
+      "adapt_data38.py",
+      "core38.py",
+      "horizon_data38.py",
+      "initial_data38.py",
+      "latent_teacher38.py",
+      "plant38.py",
+      "program_data38.py"
+    ]
+  },
+  "up_gen_up_21": {
+    "after": [
+      "up_validate"
+    ],
+    "args": [
+      "program_data38.py",
+      "generate",
+      "up_21"
+    ],
+    "cpu": 2,
+    "disk": 110,
+    "gpu": 4300,
+    "out": [
+      "program/input/up_21.visible.npz",
+      "program/input/up_21.gold.npz",
+      "program/input/up_21.json"
+    ],
+    "ram": 3600,
+    "sources": [
+      "adapt_data38.py",
+      "core38.py",
+      "horizon_data38.py",
+      "initial_data38.py",
+      "latent_teacher38.py",
+      "plant38.py",
+      "program_data38.py"
+    ]
+  },
+  "up_gen_up_22": {
+    "after": [
+      "up_validate"
+    ],
+    "args": [
+      "program_data38.py",
+      "generate",
+      "up_22"
+    ],
+    "cpu": 2,
+    "disk": 110,
+    "gpu": 4300,
+    "out": [
+      "program/input/up_22.visible.npz",
+      "program/input/up_22.gold.npz",
+      "program/input/up_22.json"
+    ],
+    "ram": 3600,
+    "sources": [
+      "adapt_data38.py",
+      "core38.py",
+      "horizon_data38.py",
+      "initial_data38.py",
+      "latent_teacher38.py",
+      "plant38.py",
+      "program_data38.py"
+    ]
+  },
+  "up_gen_up_23": {
+    "after": [
+      "up_validate"
+    ],
+    "args": [
+      "program_data38.py",
+      "generate",
+      "up_23"
+    ],
+    "cpu": 2,
+    "disk": 110,
+    "gpu": 4300,
+    "out": [
+      "program/input/up_23.visible.npz",
+      "program/input/up_23.gold.npz",
+      "program/input/up_23.json"
+    ],
+    "ram": 3600,
+    "sources": [
+      "adapt_data38.py",
+      "core38.py",
+      "horizon_data38.py",
+      "initial_data38.py",
+      "latent_teacher38.py",
+      "plant38.py",
+      "program_data38.py"
+    ]
+  },
+  "up_gen_up_24": {
+    "after": [
+      "up_validate"
+    ],
+    "args": [
+      "program_data38.py",
+      "generate",
+      "up_24"
+    ],
+    "cpu": 2,
+    "disk": 110,
+    "gpu": 4300,
+    "out": [
+      "program/input/up_24.visible.npz",
+      "program/input/up_24.gold.npz",
+      "program/input/up_24.json"
+    ],
+    "ram": 3600,
+    "sources": [
+      "adapt_data38.py",
+      "core38.py",
+      "horizon_data38.py",
+      "initial_data38.py",
+      "latent_teacher38.py",
+      "plant38.py",
+      "program_data38.py"
+    ]
+  },
+  "up_gen_up_25": {
+    "after": [
+      "up_validate"
+    ],
+    "args": [
+      "program_data38.py",
+      "generate",
+      "up_25"
+    ],
+    "cpu": 2,
+    "disk": 110,
+    "gpu": 4300,
+    "out": [
+      "program/input/up_25.visible.npz",
+      "program/input/up_25.gold.npz",
+      "program/input/up_25.json"
+    ],
+    "ram": 3600,
+    "sources": [
+      "adapt_data38.py",
+      "core38.py",
+      "horizon_data38.py",
+      "initial_data38.py",
+      "latent_teacher38.py",
+      "plant38.py",
+      "program_data38.py"
+    ]
+  },
+  "up_gen_up_26": {
+    "after": [
+      "up_validate"
+    ],
+    "args": [
+      "program_data38.py",
+      "generate",
+      "up_26"
+    ],
+    "cpu": 2,
+    "disk": 110,
+    "gpu": 4300,
+    "out": [
+      "program/input/up_26.visible.npz",
+      "program/input/up_26.gold.npz",
+      "program/input/up_26.json"
+    ],
+    "ram": 3600,
+    "sources": [
+      "adapt_data38.py",
+      "core38.py",
+      "horizon_data38.py",
+      "initial_data38.py",
+      "latent_teacher38.py",
+      "plant38.py",
+      "program_data38.py"
+    ]
+  },
+  "up_gen_up_27": {
+    "after": [
+      "up_validate"
+    ],
+    "args": [
+      "program_data38.py",
+      "generate",
+      "up_27"
+    ],
+    "cpu": 2,
+    "disk": 110,
+    "gpu": 4300,
+    "out": [
+      "program/input/up_27.visible.npz",
+      "program/input/up_27.gold.npz",
+      "program/input/up_27.json"
+    ],
+    "ram": 3600,
+    "sources": [
+      "adapt_data38.py",
+      "core38.py",
+      "horizon_data38.py",
+      "initial_data38.py",
+      "latent_teacher38.py",
+      "plant38.py",
+      "program_data38.py"
+    ]
+  },
+  "up_gen_up_28": {
+    "after": [
+      "up_validate"
+    ],
+    "args": [
+      "program_data38.py",
+      "generate",
+      "up_28"
+    ],
+    "cpu": 2,
+    "disk": 110,
+    "gpu": 4300,
+    "out": [
+      "program/input/up_28.visible.npz",
+      "program/input/up_28.gold.npz",
+      "program/input/up_28.json"
+    ],
+    "ram": 3600,
+    "sources": [
+      "adapt_data38.py",
+      "core38.py",
+      "horizon_data38.py",
+      "initial_data38.py",
+      "latent_teacher38.py",
+      "plant38.py",
+      "program_data38.py"
+    ]
+  },
+  "up_gen_up_29": {
+    "after": [
+      "up_validate"
+    ],
+    "args": [
+      "program_data38.py",
+      "generate",
+      "up_29"
+    ],
+    "cpu": 2,
+    "disk": 110,
+    "gpu": 4300,
+    "out": [
+      "program/input/up_29.visible.npz",
+      "program/input/up_29.gold.npz",
+      "program/input/up_29.json"
+    ],
+    "ram": 3600,
+    "sources": [
+      "adapt_data38.py",
+      "core38.py",
+      "horizon_data38.py",
+      "initial_data38.py",
+      "latent_teacher38.py",
+      "plant38.py",
+      "program_data38.py"
+    ]
+  },
+  "up_gen_up_30": {
+    "after": [
+      "up_validate"
+    ],
+    "args": [
+      "program_data38.py",
+      "generate",
+      "up_30"
+    ],
+    "cpu": 2,
+    "disk": 110,
+    "gpu": 4300,
+    "out": [
+      "program/input/up_30.visible.npz",
+      "program/input/up_30.gold.npz",
+      "program/input/up_30.json"
+    ],
+    "ram": 3600,
+    "sources": [
+      "adapt_data38.py",
+      "core38.py",
+      "horizon_data38.py",
+      "initial_data38.py",
+      "latent_teacher38.py",
+      "plant38.py",
+      "program_data38.py"
+    ]
+  },
+  "up_gen_up_31": {
+    "after": [
+      "up_validate"
+    ],
+    "args": [
+      "program_data38.py",
+      "generate",
+      "up_31"
+    ],
+    "cpu": 2,
+    "disk": 110,
+    "gpu": 4300,
+    "out": [
+      "program/input/up_31.visible.npz",
+      "program/input/up_31.gold.npz",
+      "program/input/up_31.json"
+    ],
+    "ram": 3600,
+    "sources": [
+      "adapt_data38.py",
+      "core38.py",
+      "horizon_data38.py",
+      "initial_data38.py",
+      "latent_teacher38.py",
+      "plant38.py",
+      "program_data38.py"
+    ]
+  },
+  "up_gen_up_32": {
+    "after": [
+      "up_validate"
+    ],
+    "args": [
+      "program_data38.py",
+      "generate",
+      "up_32"
+    ],
+    "cpu": 2,
+    "disk": 110,
+    "gpu": 4300,
+    "out": [
+      "program/input/up_32.visible.npz",
+      "program/input/up_32.gold.npz",
+      "program/input/up_32.json"
+    ],
+    "ram": 3600,
+    "sources": [
+      "adapt_data38.py",
+      "core38.py",
+      "horizon_data38.py",
+      "initial_data38.py",
+      "latent_teacher38.py",
+      "plant38.py",
+      "program_data38.py"
+    ]
+  },
+  "up_gen_up_33": {
+    "after": [
+      "up_validate"
+    ],
+    "args": [
+      "program_data38.py",
+      "generate",
+      "up_33"
+    ],
+    "cpu": 2,
+    "disk": 110,
+    "gpu": 4300,
+    "out": [
+      "program/input/up_33.visible.npz",
+      "program/input/up_33.gold.npz",
+      "program/input/up_33.json"
+    ],
+    "ram": 3600,
+    "sources": [
+      "adapt_data38.py",
+      "core38.py",
+      "horizon_data38.py",
+      "initial_data38.py",
+      "latent_teacher38.py",
+      "plant38.py",
+      "program_data38.py"
+    ]
+  },
+  "up_gen_up_34": {
+    "after": [
+      "up_validate"
+    ],
+    "args": [
+      "program_data38.py",
+      "generate",
+      "up_34"
+    ],
+    "cpu": 2,
+    "disk": 110,
+    "gpu": 4300,
+    "out": [
+      "program/input/up_34.visible.npz",
+      "program/input/up_34.gold.npz",
+      "program/input/up_34.json"
+    ],
+    "ram": 3600,
+    "sources": [
+      "adapt_data38.py",
+      "core38.py",
+      "horizon_data38.py",
+      "initial_data38.py",
+      "latent_teacher38.py",
+      "plant38.py",
+      "program_data38.py"
+    ]
+  },
+  "up_gen_up_35": {
+    "after": [
+      "up_validate"
+    ],
+    "args": [
+      "program_data38.py",
+      "generate",
+      "up_35"
+    ],
+    "cpu": 2,
+    "disk": 110,
+    "gpu": 4300,
+    "out": [
+      "program/input/up_35.visible.npz",
+      "program/input/up_35.gold.npz",
+      "program/input/up_35.json"
+    ],
+    "ram": 3600,
+    "sources": [
+      "adapt_data38.py",
+      "core38.py",
+      "horizon_data38.py",
+      "initial_data38.py",
+      "latent_teacher38.py",
+      "plant38.py",
+      "program_data38.py"
+    ]
+  },
+  "up_gen_up_36": {
+    "after": [
+      "up_validate"
+    ],
+    "args": [
+      "program_data38.py",
+      "generate",
+      "up_36"
+    ],
+    "cpu": 2,
+    "disk": 110,
+    "gpu": 4300,
+    "out": [
+      "program/input/up_36.visible.npz",
+      "program/input/up_36.gold.npz",
+      "program/input/up_36.json"
+    ],
+    "ram": 3600,
+    "sources": [
+      "adapt_data38.py",
+      "core38.py",
+      "horizon_data38.py",
+      "initial_data38.py",
+      "latent_teacher38.py",
+      "plant38.py",
+      "program_data38.py"
+    ]
+  },
+  "up_gen_up_37": {
+    "after": [
+      "up_validate"
+    ],
+    "args": [
+      "program_data38.py",
+      "generate",
+      "up_37"
+    ],
+    "cpu": 2,
+    "disk": 110,
+    "gpu": 4300,
+    "out": [
+      "program/input/up_37.visible.npz",
+      "program/input/up_37.gold.npz",
+      "program/input/up_37.json"
+    ],
+    "ram": 3600,
+    "sources": [
+      "adapt_data38.py",
+      "core38.py",
+      "horizon_data38.py",
+      "initial_data38.py",
+      "latent_teacher38.py",
+      "plant38.py",
+      "program_data38.py"
+    ]
+  },
+  "up_gen_up_38": {
+    "after": [
+      "up_validate"
+    ],
+    "args": [
+      "program_data38.py",
+      "generate",
+      "up_38"
+    ],
+    "cpu": 2,
+    "disk": 110,
+    "gpu": 4300,
+    "out": [
+      "program/input/up_38.visible.npz",
+      "program/input/up_38.gold.npz",
+      "program/input/up_38.json"
+    ],
+    "ram": 3600,
+    "sources": [
+      "adapt_data38.py",
+      "core38.py",
+      "horizon_data38.py",
+      "initial_data38.py",
+      "latent_teacher38.py",
+      "plant38.py",
+      "program_data38.py"
+    ]
+  },
+  "up_gen_up_39": {
+    "after": [
+      "up_validate"
+    ],
+    "args": [
+      "program_data38.py",
+      "generate",
+      "up_39"
+    ],
+    "cpu": 2,
+    "disk": 110,
+    "gpu": 4300,
+    "out": [
+      "program/input/up_39.visible.npz",
+      "program/input/up_39.gold.npz",
+      "program/input/up_39.json"
+    ],
+    "ram": 3600,
+    "sources": [
+      "adapt_data38.py",
+      "core38.py",
+      "horizon_data38.py",
+      "initial_data38.py",
+      "latent_teacher38.py",
+      "plant38.py",
+      "program_data38.py"
+    ]
+  },
+  "up_gen_up_40": {
+    "after": [
+      "up_validate"
+    ],
+    "args": [
+      "program_data38.py",
+      "generate",
+      "up_40"
+    ],
+    "cpu": 2,
+    "disk": 110,
+    "gpu": 4300,
+    "out": [
+      "program/input/up_40.visible.npz",
+      "program/input/up_40.gold.npz",
+      "program/input/up_40.json"
+    ],
+    "ram": 3600,
+    "sources": [
+      "adapt_data38.py",
+      "core38.py",
+      "horizon_data38.py",
+      "initial_data38.py",
+      "latent_teacher38.py",
+      "plant38.py",
+      "program_data38.py"
+    ]
+  },
+  "up_gen_up_41": {
+    "after": [
+      "up_validate"
+    ],
+    "args": [
+      "program_data38.py",
+      "generate",
+      "up_41"
+    ],
+    "cpu": 2,
+    "disk": 110,
+    "gpu": 4300,
+    "out": [
+      "program/input/up_41.visible.npz",
+      "program/input/up_41.gold.npz",
+      "program/input/up_41.json"
+    ],
+    "ram": 3600,
+    "sources": [
+      "adapt_data38.py",
+      "core38.py",
+      "horizon_data38.py",
+      "initial_data38.py",
+      "latent_teacher38.py",
+      "plant38.py",
+      "program_data38.py"
+    ]
+  },
+  "up_gen_up_42": {
+    "after": [
+      "up_validate"
+    ],
+    "args": [
+      "program_data38.py",
+      "generate",
+      "up_42"
+    ],
+    "cpu": 2,
+    "disk": 110,
+    "gpu": 4300,
+    "out": [
+      "program/input/up_42.visible.npz",
+      "program/input/up_42.gold.npz",
+      "program/input/up_42.json"
+    ],
+    "ram": 3600,
+    "sources": [
+      "adapt_data38.py",
+      "core38.py",
+      "horizon_data38.py",
+      "initial_data38.py",
+      "latent_teacher38.py",
+      "plant38.py",
+      "program_data38.py"
+    ]
+  },
+  "up_gen_up_43": {
+    "after": [
+      "up_validate"
+    ],
+    "args": [
+      "program_data38.py",
+      "generate",
+      "up_43"
+    ],
+    "cpu": 2,
+    "disk": 110,
+    "gpu": 4300,
+    "out": [
+      "program/input/up_43.visible.npz",
+      "program/input/up_43.gold.npz",
+      "program/input/up_43.json"
+    ],
+    "ram": 3600,
+    "sources": [
+      "adapt_data38.py",
+      "core38.py",
+      "horizon_data38.py",
+      "initial_data38.py",
+      "latent_teacher38.py",
+      "plant38.py",
+      "program_data38.py"
+    ]
+  },
+  "up_gen_up_44": {
+    "after": [
+      "up_validate"
+    ],
+    "args": [
+      "program_data38.py",
+      "generate",
+      "up_44"
+    ],
+    "cpu": 2,
+    "disk": 110,
+    "gpu": 4300,
+    "out": [
+      "program/input/up_44.visible.npz",
+      "program/input/up_44.gold.npz",
+      "program/input/up_44.json"
+    ],
+    "ram": 3600,
+    "sources": [
+      "adapt_data38.py",
+      "core38.py",
+      "horizon_data38.py",
+      "initial_data38.py",
+      "latent_teacher38.py",
+      "plant38.py",
+      "program_data38.py"
+    ]
+  },
+  "up_gen_up_45": {
+    "after": [
+      "up_validate"
+    ],
+    "args": [
+      "program_data38.py",
+      "generate",
+      "up_45"
+    ],
+    "cpu": 2,
+    "disk": 110,
+    "gpu": 4300,
+    "out": [
+      "program/input/up_45.visible.npz",
+      "program/input/up_45.gold.npz",
+      "program/input/up_45.json"
+    ],
+    "ram": 3600,
+    "sources": [
+      "adapt_data38.py",
+      "core38.py",
+      "horizon_data38.py",
+      "initial_data38.py",
+      "latent_teacher38.py",
+      "plant38.py",
+      "program_data38.py"
+    ]
+  },
+  "up_gen_up_46": {
+    "after": [
+      "up_validate"
+    ],
+    "args": [
+      "program_data38.py",
+      "generate",
+      "up_46"
+    ],
+    "cpu": 2,
+    "disk": 110,
+    "gpu": 4300,
+    "out": [
+      "program/input/up_46.visible.npz",
+      "program/input/up_46.gold.npz",
+      "program/input/up_46.json"
+    ],
+    "ram": 3600,
+    "sources": [
+      "adapt_data38.py",
+      "core38.py",
+      "horizon_data38.py",
+      "initial_data38.py",
+      "latent_teacher38.py",
+      "plant38.py",
+      "program_data38.py"
+    ]
+  },
+  "up_gen_up_47": {
+    "after": [
+      "up_validate"
+    ],
+    "args": [
+      "program_data38.py",
+      "generate",
+      "up_47"
+    ],
+    "cpu": 2,
+    "disk": 110,
+    "gpu": 4300,
+    "out": [
+      "program/input/up_47.visible.npz",
+      "program/input/up_47.gold.npz",
+      "program/input/up_47.json"
+    ],
+    "ram": 3600,
+    "sources": [
+      "adapt_data38.py",
+      "core38.py",
+      "horizon_data38.py",
+      "initial_data38.py",
+      "latent_teacher38.py",
+      "plant38.py",
+      "program_data38.py"
+    ]
+  },
+  "up_gen_up_48": {
+    "after": [
+      "up_validate"
+    ],
+    "args": [
+      "program_data38.py",
+      "generate",
+      "up_48"
+    ],
+    "cpu": 2,
+    "disk": 110,
+    "gpu": 4300,
+    "out": [
+      "program/input/up_48.visible.npz",
+      "program/input/up_48.gold.npz",
+      "program/input/up_48.json"
+    ],
+    "ram": 3600,
+    "sources": [
+      "adapt_data38.py",
+      "core38.py",
+      "horizon_data38.py",
+      "initial_data38.py",
+      "latent_teacher38.py",
+      "plant38.py",
+      "program_data38.py"
+    ]
+  },
+  "up_gen_up_49": {
+    "after": [
+      "up_validate"
+    ],
+    "args": [
+      "program_data38.py",
+      "generate",
+      "up_49"
+    ],
+    "cpu": 2,
+    "disk": 110,
+    "gpu": 4300,
+    "out": [
+      "program/input/up_49.visible.npz",
+      "program/input/up_49.gold.npz",
+      "program/input/up_49.json"
+    ],
+    "ram": 3600,
+    "sources": [
+      "adapt_data38.py",
+      "core38.py",
+      "horizon_data38.py",
+      "initial_data38.py",
+      "latent_teacher38.py",
+      "plant38.py",
+      "program_data38.py"
+    ]
+  },
+  "up_gen_up_50": {
+    "after": [
+      "up_validate"
+    ],
+    "args": [
+      "program_data38.py",
+      "generate",
+      "up_50"
+    ],
+    "cpu": 2,
+    "disk": 110,
+    "gpu": 4300,
+    "out": [
+      "program/input/up_50.visible.npz",
+      "program/input/up_50.gold.npz",
+      "program/input/up_50.json"
+    ],
+    "ram": 3600,
+    "sources": [
+      "adapt_data38.py",
+      "core38.py",
+      "horizon_data38.py",
+      "initial_data38.py",
+      "latent_teacher38.py",
+      "plant38.py",
+      "program_data38.py"
+    ]
+  },
+  "up_gen_up_51": {
+    "after": [
+      "up_validate"
+    ],
+    "args": [
+      "program_data38.py",
+      "generate",
+      "up_51"
+    ],
+    "cpu": 2,
+    "disk": 110,
+    "gpu": 4300,
+    "out": [
+      "program/input/up_51.visible.npz",
+      "program/input/up_51.gold.npz",
+      "program/input/up_51.json"
+    ],
+    "ram": 3600,
+    "sources": [
+      "adapt_data38.py",
+      "core38.py",
+      "horizon_data38.py",
+      "initial_data38.py",
+      "latent_teacher38.py",
+      "plant38.py",
+      "program_data38.py"
+    ]
+  },
+  "up_gen_up_52": {
+    "after": [
+      "up_validate"
+    ],
+    "args": [
+      "program_data38.py",
+      "generate",
+      "up_52"
+    ],
+    "cpu": 2,
+    "disk": 110,
+    "gpu": 4300,
+    "out": [
+      "program/input/up_52.visible.npz",
+      "program/input/up_52.gold.npz",
+      "program/input/up_52.json"
+    ],
+    "ram": 3600,
+    "sources": [
+      "adapt_data38.py",
+      "core38.py",
+      "horizon_data38.py",
+      "initial_data38.py",
+      "latent_teacher38.py",
+      "plant38.py",
+      "program_data38.py"
+    ]
+  },
+  "up_gen_up_53": {
+    "after": [
+      "up_validate"
+    ],
+    "args": [
+      "program_data38.py",
+      "generate",
+      "up_53"
+    ],
+    "cpu": 2,
+    "disk": 110,
+    "gpu": 4300,
+    "out": [
+      "program/input/up_53.visible.npz",
+      "program/input/up_53.gold.npz",
+      "program/input/up_53.json"
+    ],
+    "ram": 3600,
+    "sources": [
+      "adapt_data38.py",
+      "core38.py",
+      "horizon_data38.py",
+      "initial_data38.py",
+      "latent_teacher38.py",
+      "plant38.py",
+      "program_data38.py"
+    ]
+  },
+  "up_gen_up_54": {
+    "after": [
+      "up_validate"
+    ],
+    "args": [
+      "program_data38.py",
+      "generate",
+      "up_54"
+    ],
+    "cpu": 2,
+    "disk": 110,
+    "gpu": 4300,
+    "out": [
+      "program/input/up_54.visible.npz",
+      "program/input/up_54.gold.npz",
+      "program/input/up_54.json"
+    ],
+    "ram": 3600,
+    "sources": [
+      "adapt_data38.py",
+      "core38.py",
+      "horizon_data38.py",
+      "initial_data38.py",
+      "latent_teacher38.py",
+      "plant38.py",
+      "program_data38.py"
+    ]
+  },
+  "up_gen_up_55": {
+    "after": [
+      "up_validate"
+    ],
+    "args": [
+      "program_data38.py",
+      "generate",
+      "up_55"
+    ],
+    "cpu": 2,
+    "disk": 110,
+    "gpu": 4300,
+    "out": [
+      "program/input/up_55.visible.npz",
+      "program/input/up_55.gold.npz",
+      "program/input/up_55.json"
+    ],
+    "ram": 3600,
+    "sources": [
+      "adapt_data38.py",
+      "core38.py",
+      "horizon_data38.py",
+      "initial_data38.py",
+      "latent_teacher38.py",
+      "plant38.py",
+      "program_data38.py"
+    ]
+  },
+  "up_gen_up_56": {
+    "after": [
+      "up_validate"
+    ],
+    "args": [
+      "program_data38.py",
+      "generate",
+      "up_56"
+    ],
+    "cpu": 2,
+    "disk": 110,
+    "gpu": 4300,
+    "out": [
+      "program/input/up_56.visible.npz",
+      "program/input/up_56.gold.npz",
+      "program/input/up_56.json"
+    ],
+    "ram": 3600,
+    "sources": [
+      "adapt_data38.py",
+      "core38.py",
+      "horizon_data38.py",
+      "initial_data38.py",
+      "latent_teacher38.py",
+      "plant38.py",
+      "program_data38.py"
+    ]
+  },
+  "up_gen_up_57": {
+    "after": [
+      "up_validate"
+    ],
+    "args": [
+      "program_data38.py",
+      "generate",
+      "up_57"
+    ],
+    "cpu": 2,
+    "disk": 110,
+    "gpu": 4300,
+    "out": [
+      "program/input/up_57.visible.npz",
+      "program/input/up_57.gold.npz",
+      "program/input/up_57.json"
+    ],
+    "ram": 3600,
+    "sources": [
+      "adapt_data38.py",
+      "core38.py",
+      "horizon_data38.py",
+      "initial_data38.py",
+      "latent_teacher38.py",
+      "plant38.py",
+      "program_data38.py"
+    ]
+  },
+  "up_gen_up_58": {
+    "after": [
+      "up_validate"
+    ],
+    "args": [
+      "program_data38.py",
+      "generate",
+      "up_58"
+    ],
+    "cpu": 2,
+    "disk": 110,
+    "gpu": 4300,
+    "out": [
+      "program/input/up_58.visible.npz",
+      "program/input/up_58.gold.npz",
+      "program/input/up_58.json"
+    ],
+    "ram": 3600,
+    "sources": [
+      "adapt_data38.py",
+      "core38.py",
+      "horizon_data38.py",
+      "initial_data38.py",
+      "latent_teacher38.py",
+      "plant38.py",
+      "program_data38.py"
+    ]
+  },
+  "up_gen_up_59": {
+    "after": [
+      "up_validate"
+    ],
+    "args": [
+      "program_data38.py",
+      "generate",
+      "up_59"
+    ],
+    "cpu": 2,
+    "disk": 110,
+    "gpu": 4300,
+    "out": [
+      "program/input/up_59.visible.npz",
+      "program/input/up_59.gold.npz",
+      "program/input/up_59.json"
+    ],
+    "ram": 3600,
+    "sources": [
+      "adapt_data38.py",
+      "core38.py",
+      "horizon_data38.py",
+      "initial_data38.py",
+      "latent_teacher38.py",
+      "plant38.py",
+      "program_data38.py"
+    ]
+  },
+  "up_gen_up_60": {
+    "after": [
+      "up_validate"
+    ],
+    "args": [
+      "program_data38.py",
+      "generate",
+      "up_60"
+    ],
+    "cpu": 2,
+    "disk": 110,
+    "gpu": 4300,
+    "out": [
+      "program/input/up_60.visible.npz",
+      "program/input/up_60.gold.npz",
+      "program/input/up_60.json"
+    ],
+    "ram": 3600,
+    "sources": [
+      "adapt_data38.py",
+      "core38.py",
+      "horizon_data38.py",
+      "initial_data38.py",
+      "latent_teacher38.py",
+      "plant38.py",
+      "program_data38.py"
+    ]
+  },
+  "up_gen_up_61": {
+    "after": [
+      "up_validate"
+    ],
+    "args": [
+      "program_data38.py",
+      "generate",
+      "up_61"
+    ],
+    "cpu": 2,
+    "disk": 110,
+    "gpu": 4300,
+    "out": [
+      "program/input/up_61.visible.npz",
+      "program/input/up_61.gold.npz",
+      "program/input/up_61.json"
+    ],
+    "ram": 3600,
+    "sources": [
+      "adapt_data38.py",
+      "core38.py",
+      "horizon_data38.py",
+      "initial_data38.py",
+      "latent_teacher38.py",
+      "plant38.py",
+      "program_data38.py"
+    ]
+  },
+  "up_gen_up_62": {
+    "after": [
+      "up_validate"
+    ],
+    "args": [
+      "program_data38.py",
+      "generate",
+      "up_62"
+    ],
+    "cpu": 2,
+    "disk": 110,
+    "gpu": 4300,
+    "out": [
+      "program/input/up_62.visible.npz",
+      "program/input/up_62.gold.npz",
+      "program/input/up_62.json"
+    ],
+    "ram": 3600,
+    "sources": [
+      "adapt_data38.py",
+      "core38.py",
+      "horizon_data38.py",
+      "initial_data38.py",
+      "latent_teacher38.py",
+      "plant38.py",
+      "program_data38.py"
+    ]
+  },
+  "up_gen_up_63": {
+    "after": [
+      "up_validate"
+    ],
+    "args": [
+      "program_data38.py",
+      "generate",
+      "up_63"
+    ],
+    "cpu": 2,
+    "disk": 110,
+    "gpu": 4300,
+    "out": [
+      "program/input/up_63.visible.npz",
+      "program/input/up_63.gold.npz",
+      "program/input/up_63.json"
+    ],
+    "ram": 3600,
+    "sources": [
+      "adapt_data38.py",
+      "core38.py",
+      "horizon_data38.py",
+      "initial_data38.py",
+      "latent_teacher38.py",
+      "plant38.py",
+      "program_data38.py"
+    ]
+  },
+  "up_gen_up_loop_late": {
+    "after": [
+      "up_validate"
+    ],
+    "args": [
+      "program_data38.py",
+      "generate",
+      "up_loop_late"
+    ],
+    "cpu": 2,
+    "disk": 110,
+    "gpu": 4300,
+    "out": [
+      "program/input/up_loop_late.visible.npz",
+      "program/input/up_loop_late.gold.npz",
+      "program/input/up_loop_late.json"
+    ],
+    "ram": 3600,
+    "sources": [
+      "adapt_data38.py",
+      "core38.py",
+      "horizon_data38.py",
+      "initial_data38.py",
+      "latent_teacher38.py",
+      "plant38.py",
+      "program_data38.py"
+    ]
+  },
+  "up_gen_up_loop_mix": {
+    "after": [
+      "up_validate"
+    ],
+    "args": [
+      "program_data38.py",
+      "generate",
+      "up_loop_mix"
+    ],
+    "cpu": 2,
+    "disk": 110,
+    "gpu": 4300,
+    "out": [
+      "program/input/up_loop_mix.visible.npz",
+      "program/input/up_loop_mix.gold.npz",
+      "program/input/up_loop_mix.json"
+    ],
+    "ram": 3600,
+    "sources": [
+      "adapt_data38.py",
+      "core38.py",
+      "horizon_data38.py",
+      "initial_data38.py",
+      "latent_teacher38.py",
+      "plant38.py",
+      "program_data38.py"
+    ]
+  },
+  "up_gen_up_loop_moment": {
+    "after": [
+      "up_validate"
+    ],
+    "args": [
+      "program_data38.py",
+      "generate",
+      "up_loop_moment"
+    ],
+    "cpu": 2,
+    "disk": 110,
+    "gpu": 4300,
+    "out": [
+      "program/input/up_loop_moment.visible.npz",
+      "program/input/up_loop_moment.gold.npz",
+      "program/input/up_loop_moment.json"
+    ],
+    "ram": 3600,
+    "sources": [
+      "adapt_data38.py",
+      "core38.py",
+      "horizon_data38.py",
+      "initial_data38.py",
+      "latent_teacher38.py",
+      "plant38.py",
+      "program_data38.py"
+    ]
+  },
+  "up_gen_up_loop_ordinary": {
+    "after": [
+      "up_validate"
+    ],
+    "args": [
+      "program_data38.py",
+      "generate",
+      "up_loop_ordinary"
+    ],
+    "cpu": 2,
+    "disk": 110,
+    "gpu": 4300,
+    "out": [
+      "program/input/up_loop_ordinary.visible.npz",
+      "program/input/up_loop_ordinary.gold.npz",
+      "program/input/up_loop_ordinary.json"
+    ],
+    "ram": 3600,
+    "sources": [
+      "adapt_data38.py",
+      "core38.py",
+      "horizon_data38.py",
+      "initial_data38.py",
+      "latent_teacher38.py",
+      "plant38.py",
+      "program_data38.py"
+    ]
+  },
+  "up_gen_up_pilot": {
+    "after": [
+      "up_validate"
+    ],
+    "args": [
+      "program_data38.py",
+      "generate",
+      "up_pilot"
+    ],
+    "cpu": 2,
+    "disk": 110,
+    "gpu": 4300,
+    "out": [
+      "program/input/up_pilot.visible.npz",
+      "program/input/up_pilot.gold.npz",
+      "program/input/up_pilot.json"
+    ],
+    "ram": 3600,
+    "sources": [
+      "adapt_data38.py",
+      "core38.py",
+      "horizon_data38.py",
+      "initial_data38.py",
+      "latent_teacher38.py",
+      "plant38.py",
+      "program_data38.py"
+    ]
+  },
+  "up_gen_up_pred_external": {
+    "after": [
+      "up_validate"
+    ],
+    "args": [
+      "program_data38.py",
+      "generate",
+      "up_pred_external"
+    ],
+    "cpu": 2,
+    "disk": 110,
+    "gpu": 4300,
+    "out": [
+      "program/input/up_pred_external.visible.npz",
+      "program/input/up_pred_external.gold.npz",
+      "program/input/up_pred_external.json"
+    ],
+    "ram": 3600,
+    "sources": [
+      "adapt_data38.py",
+      "core38.py",
+      "horizon_data38.py",
+      "initial_data38.py",
+      "latent_teacher38.py",
+      "plant38.py",
+      "program_data38.py"
+    ]
+  },
+  "up_gen_up_pred_external_mix": {
+    "after": [
+      "up_validate"
+    ],
+    "args": [
+      "program_data38.py",
+      "generate",
+      "up_pred_external_mix"
+    ],
+    "cpu": 2,
+    "disk": 110,
+    "gpu": 4300,
+    "out": [
+      "program/input/up_pred_external_mix.visible.npz",
+      "program/input/up_pred_external_mix.gold.npz",
+      "program/input/up_pred_external_mix.json"
+    ],
+    "ram": 3600,
+    "sources": [
+      "adapt_data38.py",
+      "core38.py",
+      "horizon_data38.py",
+      "initial_data38.py",
+      "latent_teacher38.py",
+      "plant38.py",
+      "program_data38.py"
+    ]
+  },
+  "up_gen_up_pred_heavy": {
+    "after": [
+      "up_validate"
+    ],
+    "args": [
+      "program_data38.py",
+      "generate",
+      "up_pred_heavy"
+    ],
+    "cpu": 2,
+    "disk": 110,
+    "gpu": 4300,
+    "out": [
+      "program/input/up_pred_heavy.visible.npz",
+      "program/input/up_pred_heavy.gold.npz",
+      "program/input/up_pred_heavy.json"
+    ],
+    "ram": 3600,
+    "sources": [
+      "adapt_data38.py",
+      "core38.py",
+      "horizon_data38.py",
+      "initial_data38.py",
+      "latent_teacher38.py",
+      "plant38.py",
+      "program_data38.py"
+    ]
+  },
+  "up_gen_up_pred_inertia": {
+    "after": [
+      "up_validate"
+    ],
+    "args": [
+      "program_data38.py",
+      "generate",
+      "up_pred_inertia"
+    ],
+    "cpu": 2,
+    "disk": 110,
+    "gpu": 4300,
+    "out": [
+      "program/input/up_pred_inertia.visible.npz",
+      "program/input/up_pred_inertia.gold.npz",
+      "program/input/up_pred_inertia.json"
+    ],
+    "ram": 3600,
+    "sources": [
+      "adapt_data38.py",
+      "core38.py",
+      "horizon_data38.py",
+      "initial_data38.py",
+      "latent_teacher38.py",
+      "plant38.py",
+      "program_data38.py"
+    ]
+  },
+  "up_gen_up_pred_long": {
+    "after": [
+      "up_validate"
+    ],
+    "args": [
+      "program_data38.py",
+      "generate",
+      "up_pred_long"
+    ],
+    "cpu": 2,
+    "disk": 110,
+    "gpu": 4300,
+    "out": [
+      "program/input/up_pred_long.visible.npz",
+      "program/input/up_pred_long.gold.npz",
+      "program/input/up_pred_long.json"
+    ],
+    "ram": 3600,
+    "sources": [
+      "adapt_data38.py",
+      "core38.py",
+      "horizon_data38.py",
+      "initial_data38.py",
+      "latent_teacher38.py",
+      "plant38.py",
+      "program_data38.py"
+    ]
+  },
+  "up_gen_up_pred_move": {
+    "after": [
+      "up_validate"
+    ],
+    "args": [
+      "program_data38.py",
+      "generate",
+      "up_pred_move"
+    ],
+    "cpu": 2,
+    "disk": 110,
+    "gpu": 4300,
+    "out": [
+      "program/input/up_pred_move.visible.npz",
+      "program/input/up_pred_move.gold.npz",
+      "program/input/up_pred_move.json"
+    ],
+    "ram": 3600,
+    "sources": [
+      "adapt_data38.py",
+      "core38.py",
+      "horizon_data38.py",
+      "initial_data38.py",
+      "latent_teacher38.py",
+      "plant38.py",
+      "program_data38.py"
+    ]
+  },
+  "up_gen_up_pred_ordinary": {
+    "after": [
+      "up_validate"
+    ],
+    "args": [
+      "program_data38.py",
+      "generate",
+      "up_pred_ordinary"
+    ],
+    "cpu": 2,
+    "disk": 110,
+    "gpu": 4300,
+    "out": [
+      "program/input/up_pred_ordinary.visible.npz",
+      "program/input/up_pred_ordinary.gold.npz",
+      "program/input/up_pred_ordinary.json"
+    ],
+    "ram": 3600,
+    "sources": [
+      "adapt_data38.py",
+      "core38.py",
+      "horizon_data38.py",
+      "initial_data38.py",
+      "latent_teacher38.py",
+      "plant38.py",
+      "program_data38.py"
+    ]
+  },
+  "up_gen_up_pred_rest": {
+    "after": [
+      "up_validate"
+    ],
+    "args": [
+      "program_data38.py",
+      "generate",
+      "up_pred_rest"
+    ],
+    "cpu": 2,
+    "disk": 110,
+    "gpu": 4300,
+    "out": [
+      "program/input/up_pred_rest.visible.npz",
+      "program/input/up_pred_rest.gold.npz",
+      "program/input/up_pred_rest.json"
+    ],
+    "ram": 3600,
+    "sources": [
+      "adapt_data38.py",
+      "core38.py",
+      "horizon_data38.py",
+      "initial_data38.py",
+      "latent_teacher38.py",
+      "plant38.py",
+      "program_data38.py"
+    ]
+  },
+  "up_gen_up_valid": {
+    "after": [
+      "up_validate"
+    ],
+    "args": [
+      "program_data38.py",
+      "generate",
+      "up_valid"
+    ],
+    "cpu": 2,
+    "disk": 110,
+    "gpu": 4300,
+    "out": [
+      "program/input/up_valid.visible.npz",
+      "program/input/up_valid.gold.npz",
+      "program/input/up_valid.json"
+    ],
+    "ram": 3600,
+    "sources": [
+      "adapt_data38.py",
+      "core38.py",
+      "horizon_data38.py",
+      "initial_data38.py",
+      "latent_teacher38.py",
+      "plant38.py",
+      "program_data38.py"
+    ]
+  },
+  "up_separate": {
+    "after": [
+      "up_gen_up_pilot",
+      "up_gen_up_00",
+      "up_gen_up_01",
+      "up_gen_up_02",
+      "up_gen_up_03",
+      "up_gen_up_04",
+      "up_gen_up_05",
+      "up_gen_up_06",
+      "up_gen_up_07",
+      "up_gen_up_08",
+      "up_gen_up_09",
+      "up_gen_up_10",
+      "up_gen_up_11",
+      "up_gen_up_12",
+      "up_gen_up_13",
+      "up_gen_up_14",
+      "up_gen_up_15",
+      "up_gen_up_16",
+      "up_gen_up_17",
+      "up_gen_up_18",
+      "up_gen_up_19",
+      "up_gen_up_20",
+      "up_gen_up_21",
+      "up_gen_up_22",
+      "up_gen_up_23",
+      "up_gen_up_24",
+      "up_gen_up_25",
+      "up_gen_up_26",
+      "up_gen_up_27",
+      "up_gen_up_28",
+      "up_gen_up_29",
+      "up_gen_up_30",
+      "up_gen_up_31",
+      "up_gen_up_32",
+      "up_gen_up_33",
+      "up_gen_up_34",
+      "up_gen_up_35",
+      "up_gen_up_36",
+      "up_gen_up_37",
+      "up_gen_up_38",
+      "up_gen_up_39",
+      "up_gen_up_40",
+      "up_gen_up_41",
+      "up_gen_up_42",
+      "up_gen_up_43",
+      "up_gen_up_44",
+      "up_gen_up_45",
+      "up_gen_up_46",
+      "up_gen_up_47",
+      "up_gen_up_48",
+      "up_gen_up_49",
+      "up_gen_up_50",
+      "up_gen_up_51",
+      "up_gen_up_52",
+      "up_gen_up_53",
+      "up_gen_up_54",
+      "up_gen_up_55",
+      "up_gen_up_56",
+      "up_gen_up_57",
+      "up_gen_up_58",
+      "up_gen_up_59",
+      "up_gen_up_60",
+      "up_gen_up_61",
+      "up_gen_up_62",
+      "up_gen_up_63",
+      "up_gen_up_valid",
+      "up_gen_up_pred_ordinary",
+      "up_gen_up_pred_heavy",
+      "up_gen_up_pred_rest",
+      "up_gen_up_pred_move",
+      "up_gen_up_pred_long",
+      "up_gen_up_pred_inertia",
+      "up_gen_up_pred_external",
+      "up_gen_up_pred_external_mix",
+      "up_gen_up_loop_ordinary",
+      "up_gen_up_loop_mix",
+      "up_gen_up_loop_late",
+      "up_gen_up_loop_moment"
+    ],
+    "args": [
+      "program_data38.py",
+      "distinct"
+    ],
+    "cpu": 2,
+    "disk": 16,
+    "gpu": 0,
+    "out": [
+      "program/results/split.json"
+    ],
+    "ram": 3900,
+    "sources": [
+      "adapt_data38.py",
+      "core38.py",
+      "horizon_data38.py",
+      "initial_data38.py",
+      "latent_teacher38.py",
+      "plant38.py",
+      "program_data38.py"
+    ]
+  },
+  "up_validate": {
+    "after": [],
+    "args": [
+      "program_data38.py",
+      "validate"
+    ],
+    "cpu": 2,
+    "disk": 16,
+    "gpu": 0,
+    "out": [
+      "program/results/physics.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "adapt_data38.py",
+      "core38.py",
+      "horizon_data38.py",
+      "initial_data38.py",
+      "latent_teacher38.py",
+      "plant38.py",
+      "program_data38.py"
+    ]
+  }
+}
