@@ -1,0 +1,86 @@
+{
+  "full": {
+    "method": "full",
+    "queries": 192,
+    "rows": 48,
+    "seed": 6101,
+    "sha": "fd6b85e5997746049209737fed27969bb53591aa0d2271d62da7e51bf4cedb76",
+    "signatures": {
+      "tools/r37/actuator37.py": "0f55dcbeeeff22168a947a25236fa59a3e5267a313e21678f30ecdadea380086",
+      "tools/r37/online37.py": "c757dcebcdcf85cbfaa226ae4fdc79dda8e95f40e138855f6f53e76ee4bf36be",
+      "tools/r38/planner38.py": "477a6b749c41edd545b67bb41c4fbaa138ec37d73479a3d6478cc1a172d09ba4",
+      "tools/r38/service38.py": "82b6cb643859fcc2d230dd719be640dba985e542d50ee44012ef5b700cd59c4a",
+      "tools/r38/stream38.py": "ece7868838f3912af89f8d79ac81c9bed1e9ee07b1024c57d1bf127586978e2c"
+    }
+  },
+  "gru": {
+    "method": "gru",
+    "queries": 192,
+    "rows": 48,
+    "seed": 6101,
+    "sha": "971b090334870a4926ed9a2a29189a0d4fc08a566eae8f1fc3e51d64d4842fcc",
+    "signatures": {
+      "tools/r37/actuator37.py": "0f55dcbeeeff22168a947a25236fa59a3e5267a313e21678f30ecdadea380086",
+      "tools/r37/online37.py": "c757dcebcdcf85cbfaa226ae4fdc79dda8e95f40e138855f6f53e76ee4bf36be",
+      "tools/r38/planner38.py": "477a6b749c41edd545b67bb41c4fbaa138ec37d73479a3d6478cc1a172d09ba4",
+      "tools/r38/service38.py": "82b6cb643859fcc2d230dd719be640dba985e542d50ee44012ef5b700cd59c4a",
+      "tools/r38/stream38.py": "ece7868838f3912af89f8d79ac81c9bed1e9ee07b1024c57d1bf127586978e2c"
+    }
+  },
+  "hot": {
+    "method": "hot",
+    "queries": 192,
+    "rows": 48,
+    "seed": 6101,
+    "sha": "fb991dc3a41cd10ef11b18dde23b7c5b007e47cc24c56c3526ae93ad9b1e0715",
+    "signatures": {
+      "tools/r37/actuator37.py": "0f55dcbeeeff22168a947a25236fa59a3e5267a313e21678f30ecdadea380086",
+      "tools/r37/online37.py": "c757dcebcdcf85cbfaa226ae4fdc79dda8e95f40e138855f6f53e76ee4bf36be",
+      "tools/r38/planner38.py": "477a6b749c41edd545b67bb41c4fbaa138ec37d73479a3d6478cc1a172d09ba4",
+      "tools/r38/service38.py": "82b6cb643859fcc2d230dd719be640dba985e542d50ee44012ef5b700cd59c4a",
+      "tools/r38/stream38.py": "ece7868838f3912af89f8d79ac81c9bed1e9ee07b1024c57d1bf127586978e2c"
+    }
+  },
+  "joint": {
+    "method": "joint",
+    "queries": 192,
+    "rows": 48,
+    "seed": 6101,
+    "sha": "e83f2e8910e5d92793b0a8d7a55c48b4490bbf12be0d99a026ec9ebd704f4da0",
+    "signatures": {
+      "tools/r37/actuator37.py": "0f55dcbeeeff22168a947a25236fa59a3e5267a313e21678f30ecdadea380086",
+      "tools/r37/online37.py": "c757dcebcdcf85cbfaa226ae4fdc79dda8e95f40e138855f6f53e76ee4bf36be",
+      "tools/r38/planner38.py": "477a6b749c41edd545b67bb41c4fbaa138ec37d73479a3d6478cc1a172d09ba4",
+      "tools/r38/service38.py": "82b6cb643859fcc2d230dd719be640dba985e542d50ee44012ef5b700cd59c4a",
+      "tools/r38/stream38.py": "ece7868838f3912af89f8d79ac81c9bed1e9ee07b1024c57d1bf127586978e2c"
+    }
+  },
+  "plain": {
+    "method": "plain",
+    "queries": 192,
+    "rows": 48,
+    "seed": 6101,
+    "sha": "ad4942525e7124967101c2ed460212b70f0c62ecb14575e478427d7bb816a87e",
+    "signatures": {
+      "tools/r37/actuator37.py": "0f55dcbeeeff22168a947a25236fa59a3e5267a313e21678f30ecdadea380086",
+      "tools/r37/online37.py": "c757dcebcdcf85cbfaa226ae4fdc79dda8e95f40e138855f6f53e76ee4bf36be",
+      "tools/r38/planner38.py": "477a6b749c41edd545b67bb41c4fbaa138ec37d73479a3d6478cc1a172d09ba4",
+      "tools/r38/service38.py": "82b6cb643859fcc2d230dd719be640dba985e542d50ee44012ef5b700cd59c4a",
+      "tools/r38/stream38.py": "ece7868838f3912af89f8d79ac81c9bed1e9ee07b1024c57d1bf127586978e2c"
+    }
+  },
+  "weighted": {
+    "method": "weighted",
+    "queries": 192,
+    "rows": 48,
+    "seed": 6101,
+    "sha": "da25e0efa5e61ee8fe0f91ad78a6773d5344bd093815de7436fcd16ba68dea73",
+    "signatures": {
+      "tools/r37/actuator37.py": "0f55dcbeeeff22168a947a25236fa59a3e5267a313e21678f30ecdadea380086",
+      "tools/r37/online37.py": "c757dcebcdcf85cbfaa226ae4fdc79dda8e95f40e138855f6f53e76ee4bf36be",
+      "tools/r38/planner38.py": "477a6b749c41edd545b67bb41c4fbaa138ec37d73479a3d6478cc1a172d09ba4",
+      "tools/r38/service38.py": "82b6cb643859fcc2d230dd719be640dba985e542d50ee44012ef5b700cd59c4a",
+      "tools/r38/stream38.py": "ece7868838f3912af89f8d79ac81c9bed1e9ee07b1024c57d1bf127586978e2c"
+    }
+  }
+}
