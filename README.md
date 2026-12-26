@@ -1,6 +1,6 @@
 # ActuatorScope
 
-**AS-R38X4 · D57 合成开发**　跨程序预报首轮 33 项在导出前失败，后续正确受阻。已恢复推理模式，11 法先导可导出。 [本项依据](experiments/r38/firmware_plan.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
+**AS-R38X5 · D57 合成开发**　11 种跨程序预报已恢复。新模型的 CPU 与 GPU 先导 96 次选案一致，实际用时回放将在预报锁后执行。 [本项依据](experiments/r38/online_plan.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
 
 ## R37 及更早记录，按原日期理解
 
