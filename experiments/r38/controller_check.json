@@ -1,0 +1,136 @@
+{
+  "code": {
+    "tools/r38/episode38.py": "30db6513fe80f2abf6ef7724e895cbcca879e1d616c0589c4e101178f6914f14",
+    "tools/r38/planner38.py": "477a6b749c41edd545b67bb41c4fbaa138ec37d73479a3d6478cc1a172d09ba4"
+  },
+  "tests": [
+    {
+      "lag": 4,
+      "ledger_max": 0.0,
+      "method": "joint",
+      "parents": 4,
+      "rule": "reserve",
+      "segments": 4
+    },
+    {
+      "lag": 0,
+      "ledger_max": 0.0,
+      "method": "joint",
+      "parents": 4,
+      "rule": "mean",
+      "segments": 4
+    },
+    {
+      "lag": 4,
+      "ledger_max": 0.0,
+      "method": "gru",
+      "parents": 4,
+      "rule": "reserve",
+      "segments": 4
+    },
+    {
+      "lag": 0,
+      "ledger_max": 0.0,
+      "method": "gru",
+      "parents": 4,
+      "rule": "mean",
+      "segments": 4
+    },
+    {
+      "lag": 4,
+      "ledger_max": 0.0,
+      "method": "hot",
+      "parents": 4,
+      "rule": "reserve",
+      "segments": 4
+    },
+    {
+      "lag": 0,
+      "ledger_max": 0.0,
+      "method": "hot",
+      "parents": 4,
+      "rule": "mean",
+      "segments": 4
+    },
+    {
+      "lag": 4,
+      "ledger_max": 0.0,
+      "method": "full",
+      "parents": 4,
+      "rule": "reserve",
+      "segments": 4
+    },
+    {
+      "lag": 0,
+      "ledger_max": 0.0,
+      "method": "full",
+      "parents": 4,
+      "rule": "mean",
+      "segments": 4
+    },
+    {
+      "lag": 4,
+      "ledger_max": 0.0,
+      "method": "weighted",
+      "parents": 4,
+      "rule": "reserve",
+      "segments": 4
+    },
+    {
+      "lag": 0,
+      "ledger_max": 0.0,
+      "method": "weighted",
+      "parents": 4,
+      "rule": "mean",
+      "segments": 4
+    },
+    {
+      "lag": 4,
+      "ledger_max": 0.0,
+      "method": "equal",
+      "parents": 4,
+      "rule": "reserve",
+      "segments": 4
+    },
+    {
+      "lag": 0,
+      "ledger_max": 0.0,
+      "method": "equal",
+      "parents": 4,
+      "rule": "mean",
+      "segments": 4
+    },
+    {
+      "lag": 4,
+      "ledger_max": 0.0,
+      "method": "blind",
+      "parents": 4,
+      "rule": "reserve",
+      "segments": 4
+    },
+    {
+      "lag": 0,
+      "ledger_max": 0.0,
+      "method": "blind",
+      "parents": 4,
+      "rule": "mean",
+      "segments": 4
+    },
+    {
+      "lag": 4,
+      "ledger_max": 0.0,
+      "method": "cloud",
+      "parents": 4,
+      "rule": "reserve",
+      "segments": 4
+    },
+    {
+      "lag": 0,
+      "ledger_max": 0.0,
+      "method": "cloud",
+      "parents": 4,
+      "rule": "mean",
+      "segments": 4
+    }
+  ]
+}
