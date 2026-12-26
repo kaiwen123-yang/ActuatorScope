@@ -1,6 +1,6 @@
 # ActuatorScope 协作约定
 
-**AS-R38U15 · D57 合成开发**　相同前缀复算后，U 对同训递归方向控制由 8 项明确改善改为 0/80。两法平均跟踪改善同为约 4.978 mrad。原表和更正表并列。 [本项依据](experiments/r38/prefix_u.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
+**AS-R38H5 · D57 合成开发**　19 张图共登记 987 个任务。新增只读依赖检查，保留早期 114 份未载调度摘要的收据、原失败和后续修正。 [本项依据](experiments/r38/reproduction.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
 
 **本轮收口。** 只完成[已登记三项](experiments/r38/close_scope.md)与同会话科学自审。结束即暂停，等用户单独检查。历史计划不构成追加实验权限。
 
