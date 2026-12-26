@@ -1,6 +1,6 @@
 # ActuatorScope
 
-**AS-R38J7 · D57 合成开发**　独立仿真复核两种时钟均过条件风险和覆盖门槛。20 ms 两组平均降低 1.919 和 1.926 mrad，仍有受损父。 [本项依据](experiments/r38/policy_result.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
+**AS-R38X1 · D57 合成开发**　J7 复核过线的两条策略与估计器全部冻结，新增内环和时钟偏移，检验能否外推。 [本项依据](experiments/r38/firmware_plan.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
 
 ## R37 及更早记录，按原日期理解
 
