@@ -1,6 +1,6 @@
 # ActuatorScope 协作约定
 
-**AS-R38X5 · D57 合成开发**　11 种跨程序预报已恢复。新模型的 CPU 与 GPU 先导 96 次选案一致，实际用时回放将在预报锁后执行。 [本项依据](experiments/r38/online_plan.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
+**AS-R38N8 · D57 合成开发**　同监督下机电推进的 24 项反馈预报胜神经递归，但未证明优于同训练的单解推进。混合外矩误差减半。 [本项依据](experiments/r38/latent_prediction.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
 
 只用现有受控 RUN 的 r38 目录和 tools/r38、experiments/r38。R37 历史只读，1 项签收报错、3 项受阻，已做[跨波次核验](experiments/r38/r37_ledger.json)。不要重启旧队列。每项工作同步现行入口和当日日志。
 

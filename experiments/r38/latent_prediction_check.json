@@ -1,0 +1,17 @@
+{
+  "checked": 502,
+  "files": {
+    "age": "a7f39e2aea74ec9d77dc4702651113535468c8a85dbb5d7081c34d5699b4b1d7",
+    "force": "37f7807e430df8a11c526f7a8e637a865052bf1b4d4f96f5030ac1003a3a982b",
+    "more": "82dab23a1e689d62b63450473839ed93be011ffcdcccb66a5b737f74bd351867",
+    "prediction": "bf91a154fa8536ae198bd3bd8e0b669650bf62fb966ea895d2d66557aef81120",
+    "primary": "ef5d27b8faa14e32c0339951b2ef0894fe527227a5f9cb46c8c1da36fb197429",
+    "reliability": "b302fe7f36753f2f144aff71e19acc93567149c23145c000b69d7c2818f2abca",
+    "seeds": "49e9f1b72e09c90afe94308a2ef032bbcb3ab50e70d6e1525da2eab2aabe366d",
+    "zero": "7e06d3356638c57998287e7c6322c4bf2c8816ba7dbd3c67e2a8fdd971d4d89e"
+  },
+  "largest_difference": 1.7763568394002505e-15,
+  "lock": "ce94e0f98d6780eb7dca47e6f5b245b18948afea62b0fd41f24e671b3cd39fa9",
+  "seeds": 536,
+  "source": "e03a947cb9e407dc38aa60ab027193fe7f2d544dc45337ce27db5b1b72bf17d1"
+}
