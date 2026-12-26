@@ -1,0 +1,2370 @@
+{
+  "n_unique": {
+    "after": [
+      "nref_ntrain00",
+      "nref_ntrain01",
+      "nref_ntrain02",
+      "nref_ntrain03",
+      "nref_ntrain04",
+      "nref_ntrain05",
+      "nref_ntrain06",
+      "nref_ntrain07",
+      "nref_ntrain08",
+      "nref_ntrain09",
+      "nref_ntrain10",
+      "nref_ntrain11",
+      "nref_ntrain12",
+      "nref_ntrain13",
+      "nref_ntrain14",
+      "nref_ntrain15",
+      "nref_ntrain16",
+      "nref_ntrain17",
+      "nref_ntrain18",
+      "nref_ntrain19",
+      "nref_ntrain20",
+      "nref_ntrain21",
+      "nref_ntrain22",
+      "nref_ntrain23",
+      "nref_ntrain24",
+      "nref_ntrain25",
+      "nref_ntrain26",
+      "nref_ntrain27",
+      "nref_ntrain28",
+      "nref_ntrain29",
+      "nref_ntrain30",
+      "nref_ntrain31",
+      "nref_nvalid",
+      "nref_nprice",
+      "nref_nmargin",
+      "nref_np_ordinary",
+      "nref_np_heavy",
+      "nref_np_rest",
+      "nref_np_move",
+      "nref_np_long",
+      "nref_np_inertia",
+      "nref_np_external",
+      "nref_np_external_mix",
+      "nref_nc_track",
+      "nref_nc_loaded",
+      "nref_nc_restart",
+      "nref_nc_surprise",
+      "nref_nc_push",
+      "nref_nc_moment",
+      "nref_ncheck",
+      "nref_nstress",
+      "separation"
+    ],
+    "args": [
+      "latent_data38.py",
+      "distinct"
+    ],
+    "cpu": 1,
+    "disk": 20,
+    "gpu": 0,
+    "out": [
+      "latent/results/split.json"
+    ],
+    "ram": 3400,
+    "sources": [
+      "core38.py",
+      "latent_data38.py"
+    ]
+  },
+  "nraw_nc_loaded": {
+    "after": [],
+    "args": [
+      "latent_data38.py",
+      "draw",
+      "nc_loaded"
+    ],
+    "cpu": 3,
+    "disk": 70,
+    "gpu": 0,
+    "out": [
+      "raw/nc_loaded.visible.npz",
+      "raw/nc_loaded.teacher.npz",
+      "raw/nc_loaded.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "plant38.py"
+    ]
+  },
+  "nraw_nc_moment": {
+    "after": [],
+    "args": [
+      "latent_data38.py",
+      "draw",
+      "nc_moment"
+    ],
+    "cpu": 3,
+    "disk": 70,
+    "gpu": 0,
+    "out": [
+      "raw/nc_moment.visible.npz",
+      "raw/nc_moment.teacher.npz",
+      "raw/nc_moment.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "plant38.py"
+    ]
+  },
+  "nraw_nc_push": {
+    "after": [],
+    "args": [
+      "latent_data38.py",
+      "draw",
+      "nc_push"
+    ],
+    "cpu": 3,
+    "disk": 70,
+    "gpu": 0,
+    "out": [
+      "raw/nc_push.visible.npz",
+      "raw/nc_push.teacher.npz",
+      "raw/nc_push.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "plant38.py"
+    ]
+  },
+  "nraw_nc_restart": {
+    "after": [],
+    "args": [
+      "latent_data38.py",
+      "draw",
+      "nc_restart"
+    ],
+    "cpu": 3,
+    "disk": 70,
+    "gpu": 0,
+    "out": [
+      "raw/nc_restart.visible.npz",
+      "raw/nc_restart.teacher.npz",
+      "raw/nc_restart.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "plant38.py"
+    ]
+  },
+  "nraw_nc_surprise": {
+    "after": [],
+    "args": [
+      "latent_data38.py",
+      "draw",
+      "nc_surprise"
+    ],
+    "cpu": 3,
+    "disk": 70,
+    "gpu": 0,
+    "out": [
+      "raw/nc_surprise.visible.npz",
+      "raw/nc_surprise.teacher.npz",
+      "raw/nc_surprise.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "plant38.py"
+    ]
+  },
+  "nraw_nc_track": {
+    "after": [],
+    "args": [
+      "latent_data38.py",
+      "draw",
+      "nc_track"
+    ],
+    "cpu": 3,
+    "disk": 70,
+    "gpu": 0,
+    "out": [
+      "raw/nc_track.visible.npz",
+      "raw/nc_track.teacher.npz",
+      "raw/nc_track.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "plant38.py"
+    ]
+  },
+  "nraw_ncheck": {
+    "after": [],
+    "args": [
+      "latent_data38.py",
+      "draw",
+      "ncheck"
+    ],
+    "cpu": 3,
+    "disk": 70,
+    "gpu": 0,
+    "out": [
+      "raw/ncheck.visible.npz",
+      "raw/ncheck.teacher.npz",
+      "raw/ncheck.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "plant38.py"
+    ]
+  },
+  "nraw_nmargin": {
+    "after": [],
+    "args": [
+      "latent_data38.py",
+      "draw",
+      "nmargin"
+    ],
+    "cpu": 3,
+    "disk": 70,
+    "gpu": 0,
+    "out": [
+      "raw/nmargin.visible.npz",
+      "raw/nmargin.teacher.npz",
+      "raw/nmargin.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "plant38.py"
+    ]
+  },
+  "nraw_np_external": {
+    "after": [],
+    "args": [
+      "latent_data38.py",
+      "draw",
+      "np_external"
+    ],
+    "cpu": 3,
+    "disk": 70,
+    "gpu": 0,
+    "out": [
+      "raw/np_external.visible.npz",
+      "raw/np_external.teacher.npz",
+      "raw/np_external.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "plant38.py"
+    ]
+  },
+  "nraw_np_external_mix": {
+    "after": [],
+    "args": [
+      "latent_data38.py",
+      "draw",
+      "np_external_mix"
+    ],
+    "cpu": 3,
+    "disk": 70,
+    "gpu": 0,
+    "out": [
+      "raw/np_external_mix.visible.npz",
+      "raw/np_external_mix.teacher.npz",
+      "raw/np_external_mix.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "plant38.py"
+    ]
+  },
+  "nraw_np_heavy": {
+    "after": [],
+    "args": [
+      "latent_data38.py",
+      "draw",
+      "np_heavy"
+    ],
+    "cpu": 3,
+    "disk": 70,
+    "gpu": 0,
+    "out": [
+      "raw/np_heavy.visible.npz",
+      "raw/np_heavy.teacher.npz",
+      "raw/np_heavy.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "plant38.py"
+    ]
+  },
+  "nraw_np_inertia": {
+    "after": [],
+    "args": [
+      "latent_data38.py",
+      "draw",
+      "np_inertia"
+    ],
+    "cpu": 3,
+    "disk": 70,
+    "gpu": 0,
+    "out": [
+      "raw/np_inertia.visible.npz",
+      "raw/np_inertia.teacher.npz",
+      "raw/np_inertia.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "plant38.py"
+    ]
+  },
+  "nraw_np_long": {
+    "after": [],
+    "args": [
+      "latent_data38.py",
+      "draw",
+      "np_long"
+    ],
+    "cpu": 3,
+    "disk": 70,
+    "gpu": 0,
+    "out": [
+      "raw/np_long.visible.npz",
+      "raw/np_long.teacher.npz",
+      "raw/np_long.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "plant38.py"
+    ]
+  },
+  "nraw_np_move": {
+    "after": [],
+    "args": [
+      "latent_data38.py",
+      "draw",
+      "np_move"
+    ],
+    "cpu": 3,
+    "disk": 70,
+    "gpu": 0,
+    "out": [
+      "raw/np_move.visible.npz",
+      "raw/np_move.teacher.npz",
+      "raw/np_move.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "plant38.py"
+    ]
+  },
+  "nraw_np_ordinary": {
+    "after": [],
+    "args": [
+      "latent_data38.py",
+      "draw",
+      "np_ordinary"
+    ],
+    "cpu": 3,
+    "disk": 70,
+    "gpu": 0,
+    "out": [
+      "raw/np_ordinary.visible.npz",
+      "raw/np_ordinary.teacher.npz",
+      "raw/np_ordinary.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "plant38.py"
+    ]
+  },
+  "nraw_np_rest": {
+    "after": [],
+    "args": [
+      "latent_data38.py",
+      "draw",
+      "np_rest"
+    ],
+    "cpu": 3,
+    "disk": 70,
+    "gpu": 0,
+    "out": [
+      "raw/np_rest.visible.npz",
+      "raw/np_rest.teacher.npz",
+      "raw/np_rest.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "plant38.py"
+    ]
+  },
+  "nraw_nprice": {
+    "after": [],
+    "args": [
+      "latent_data38.py",
+      "draw",
+      "nprice"
+    ],
+    "cpu": 3,
+    "disk": 70,
+    "gpu": 0,
+    "out": [
+      "raw/nprice.visible.npz",
+      "raw/nprice.teacher.npz",
+      "raw/nprice.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "plant38.py"
+    ]
+  },
+  "nraw_nstress": {
+    "after": [],
+    "args": [
+      "latent_data38.py",
+      "draw",
+      "nstress"
+    ],
+    "cpu": 3,
+    "disk": 70,
+    "gpu": 0,
+    "out": [
+      "raw/nstress.visible.npz",
+      "raw/nstress.teacher.npz",
+      "raw/nstress.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "plant38.py"
+    ]
+  },
+  "nraw_ntrain00": {
+    "after": [
+      "score_predictions"
+    ],
+    "args": [
+      "latent_data38.py",
+      "draw",
+      "ntrain00"
+    ],
+    "cpu": 3,
+    "disk": 70,
+    "gpu": 0,
+    "out": [
+      "raw/ntrain00.visible.npz",
+      "raw/ntrain00.teacher.npz",
+      "raw/ntrain00.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "plant38.py"
+    ]
+  },
+  "nraw_ntrain01": {
+    "after": [],
+    "args": [
+      "latent_data38.py",
+      "draw",
+      "ntrain01"
+    ],
+    "cpu": 3,
+    "disk": 70,
+    "gpu": 0,
+    "out": [
+      "raw/ntrain01.visible.npz",
+      "raw/ntrain01.teacher.npz",
+      "raw/ntrain01.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "plant38.py"
+    ]
+  },
+  "nraw_ntrain02": {
+    "after": [],
+    "args": [
+      "latent_data38.py",
+      "draw",
+      "ntrain02"
+    ],
+    "cpu": 3,
+    "disk": 70,
+    "gpu": 0,
+    "out": [
+      "raw/ntrain02.visible.npz",
+      "raw/ntrain02.teacher.npz",
+      "raw/ntrain02.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "plant38.py"
+    ]
+  },
+  "nraw_ntrain03": {
+    "after": [],
+    "args": [
+      "latent_data38.py",
+      "draw",
+      "ntrain03"
+    ],
+    "cpu": 3,
+    "disk": 70,
+    "gpu": 0,
+    "out": [
+      "raw/ntrain03.visible.npz",
+      "raw/ntrain03.teacher.npz",
+      "raw/ntrain03.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "plant38.py"
+    ]
+  },
+  "nraw_ntrain04": {
+    "after": [],
+    "args": [
+      "latent_data38.py",
+      "draw",
+      "ntrain04"
+    ],
+    "cpu": 3,
+    "disk": 70,
+    "gpu": 0,
+    "out": [
+      "raw/ntrain04.visible.npz",
+      "raw/ntrain04.teacher.npz",
+      "raw/ntrain04.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "plant38.py"
+    ]
+  },
+  "nraw_ntrain05": {
+    "after": [],
+    "args": [
+      "latent_data38.py",
+      "draw",
+      "ntrain05"
+    ],
+    "cpu": 3,
+    "disk": 70,
+    "gpu": 0,
+    "out": [
+      "raw/ntrain05.visible.npz",
+      "raw/ntrain05.teacher.npz",
+      "raw/ntrain05.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "plant38.py"
+    ]
+  },
+  "nraw_ntrain06": {
+    "after": [],
+    "args": [
+      "latent_data38.py",
+      "draw",
+      "ntrain06"
+    ],
+    "cpu": 3,
+    "disk": 70,
+    "gpu": 0,
+    "out": [
+      "raw/ntrain06.visible.npz",
+      "raw/ntrain06.teacher.npz",
+      "raw/ntrain06.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "plant38.py"
+    ]
+  },
+  "nraw_ntrain07": {
+    "after": [],
+    "args": [
+      "latent_data38.py",
+      "draw",
+      "ntrain07"
+    ],
+    "cpu": 3,
+    "disk": 70,
+    "gpu": 0,
+    "out": [
+      "raw/ntrain07.visible.npz",
+      "raw/ntrain07.teacher.npz",
+      "raw/ntrain07.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "plant38.py"
+    ]
+  },
+  "nraw_ntrain08": {
+    "after": [],
+    "args": [
+      "latent_data38.py",
+      "draw",
+      "ntrain08"
+    ],
+    "cpu": 3,
+    "disk": 70,
+    "gpu": 0,
+    "out": [
+      "raw/ntrain08.visible.npz",
+      "raw/ntrain08.teacher.npz",
+      "raw/ntrain08.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "plant38.py"
+    ]
+  },
+  "nraw_ntrain09": {
+    "after": [],
+    "args": [
+      "latent_data38.py",
+      "draw",
+      "ntrain09"
+    ],
+    "cpu": 3,
+    "disk": 70,
+    "gpu": 0,
+    "out": [
+      "raw/ntrain09.visible.npz",
+      "raw/ntrain09.teacher.npz",
+      "raw/ntrain09.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "plant38.py"
+    ]
+  },
+  "nraw_ntrain10": {
+    "after": [],
+    "args": [
+      "latent_data38.py",
+      "draw",
+      "ntrain10"
+    ],
+    "cpu": 3,
+    "disk": 70,
+    "gpu": 0,
+    "out": [
+      "raw/ntrain10.visible.npz",
+      "raw/ntrain10.teacher.npz",
+      "raw/ntrain10.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "plant38.py"
+    ]
+  },
+  "nraw_ntrain11": {
+    "after": [],
+    "args": [
+      "latent_data38.py",
+      "draw",
+      "ntrain11"
+    ],
+    "cpu": 3,
+    "disk": 70,
+    "gpu": 0,
+    "out": [
+      "raw/ntrain11.visible.npz",
+      "raw/ntrain11.teacher.npz",
+      "raw/ntrain11.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "plant38.py"
+    ]
+  },
+  "nraw_ntrain12": {
+    "after": [],
+    "args": [
+      "latent_data38.py",
+      "draw",
+      "ntrain12"
+    ],
+    "cpu": 3,
+    "disk": 70,
+    "gpu": 0,
+    "out": [
+      "raw/ntrain12.visible.npz",
+      "raw/ntrain12.teacher.npz",
+      "raw/ntrain12.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "plant38.py"
+    ]
+  },
+  "nraw_ntrain13": {
+    "after": [],
+    "args": [
+      "latent_data38.py",
+      "draw",
+      "ntrain13"
+    ],
+    "cpu": 3,
+    "disk": 70,
+    "gpu": 0,
+    "out": [
+      "raw/ntrain13.visible.npz",
+      "raw/ntrain13.teacher.npz",
+      "raw/ntrain13.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "plant38.py"
+    ]
+  },
+  "nraw_ntrain14": {
+    "after": [],
+    "args": [
+      "latent_data38.py",
+      "draw",
+      "ntrain14"
+    ],
+    "cpu": 3,
+    "disk": 70,
+    "gpu": 0,
+    "out": [
+      "raw/ntrain14.visible.npz",
+      "raw/ntrain14.teacher.npz",
+      "raw/ntrain14.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "plant38.py"
+    ]
+  },
+  "nraw_ntrain15": {
+    "after": [],
+    "args": [
+      "latent_data38.py",
+      "draw",
+      "ntrain15"
+    ],
+    "cpu": 3,
+    "disk": 70,
+    "gpu": 0,
+    "out": [
+      "raw/ntrain15.visible.npz",
+      "raw/ntrain15.teacher.npz",
+      "raw/ntrain15.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "plant38.py"
+    ]
+  },
+  "nraw_ntrain16": {
+    "after": [],
+    "args": [
+      "latent_data38.py",
+      "draw",
+      "ntrain16"
+    ],
+    "cpu": 3,
+    "disk": 70,
+    "gpu": 0,
+    "out": [
+      "raw/ntrain16.visible.npz",
+      "raw/ntrain16.teacher.npz",
+      "raw/ntrain16.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "plant38.py"
+    ]
+  },
+  "nraw_ntrain17": {
+    "after": [],
+    "args": [
+      "latent_data38.py",
+      "draw",
+      "ntrain17"
+    ],
+    "cpu": 3,
+    "disk": 70,
+    "gpu": 0,
+    "out": [
+      "raw/ntrain17.visible.npz",
+      "raw/ntrain17.teacher.npz",
+      "raw/ntrain17.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "plant38.py"
+    ]
+  },
+  "nraw_ntrain18": {
+    "after": [],
+    "args": [
+      "latent_data38.py",
+      "draw",
+      "ntrain18"
+    ],
+    "cpu": 3,
+    "disk": 70,
+    "gpu": 0,
+    "out": [
+      "raw/ntrain18.visible.npz",
+      "raw/ntrain18.teacher.npz",
+      "raw/ntrain18.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "plant38.py"
+    ]
+  },
+  "nraw_ntrain19": {
+    "after": [],
+    "args": [
+      "latent_data38.py",
+      "draw",
+      "ntrain19"
+    ],
+    "cpu": 3,
+    "disk": 70,
+    "gpu": 0,
+    "out": [
+      "raw/ntrain19.visible.npz",
+      "raw/ntrain19.teacher.npz",
+      "raw/ntrain19.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "plant38.py"
+    ]
+  },
+  "nraw_ntrain20": {
+    "after": [],
+    "args": [
+      "latent_data38.py",
+      "draw",
+      "ntrain20"
+    ],
+    "cpu": 3,
+    "disk": 70,
+    "gpu": 0,
+    "out": [
+      "raw/ntrain20.visible.npz",
+      "raw/ntrain20.teacher.npz",
+      "raw/ntrain20.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "plant38.py"
+    ]
+  },
+  "nraw_ntrain21": {
+    "after": [],
+    "args": [
+      "latent_data38.py",
+      "draw",
+      "ntrain21"
+    ],
+    "cpu": 3,
+    "disk": 70,
+    "gpu": 0,
+    "out": [
+      "raw/ntrain21.visible.npz",
+      "raw/ntrain21.teacher.npz",
+      "raw/ntrain21.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "plant38.py"
+    ]
+  },
+  "nraw_ntrain22": {
+    "after": [],
+    "args": [
+      "latent_data38.py",
+      "draw",
+      "ntrain22"
+    ],
+    "cpu": 3,
+    "disk": 70,
+    "gpu": 0,
+    "out": [
+      "raw/ntrain22.visible.npz",
+      "raw/ntrain22.teacher.npz",
+      "raw/ntrain22.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "plant38.py"
+    ]
+  },
+  "nraw_ntrain23": {
+    "after": [],
+    "args": [
+      "latent_data38.py",
+      "draw",
+      "ntrain23"
+    ],
+    "cpu": 3,
+    "disk": 70,
+    "gpu": 0,
+    "out": [
+      "raw/ntrain23.visible.npz",
+      "raw/ntrain23.teacher.npz",
+      "raw/ntrain23.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "plant38.py"
+    ]
+  },
+  "nraw_ntrain24": {
+    "after": [],
+    "args": [
+      "latent_data38.py",
+      "draw",
+      "ntrain24"
+    ],
+    "cpu": 3,
+    "disk": 70,
+    "gpu": 0,
+    "out": [
+      "raw/ntrain24.visible.npz",
+      "raw/ntrain24.teacher.npz",
+      "raw/ntrain24.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "plant38.py"
+    ]
+  },
+  "nraw_ntrain25": {
+    "after": [],
+    "args": [
+      "latent_data38.py",
+      "draw",
+      "ntrain25"
+    ],
+    "cpu": 3,
+    "disk": 70,
+    "gpu": 0,
+    "out": [
+      "raw/ntrain25.visible.npz",
+      "raw/ntrain25.teacher.npz",
+      "raw/ntrain25.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "plant38.py"
+    ]
+  },
+  "nraw_ntrain26": {
+    "after": [],
+    "args": [
+      "latent_data38.py",
+      "draw",
+      "ntrain26"
+    ],
+    "cpu": 3,
+    "disk": 70,
+    "gpu": 0,
+    "out": [
+      "raw/ntrain26.visible.npz",
+      "raw/ntrain26.teacher.npz",
+      "raw/ntrain26.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "plant38.py"
+    ]
+  },
+  "nraw_ntrain27": {
+    "after": [],
+    "args": [
+      "latent_data38.py",
+      "draw",
+      "ntrain27"
+    ],
+    "cpu": 3,
+    "disk": 70,
+    "gpu": 0,
+    "out": [
+      "raw/ntrain27.visible.npz",
+      "raw/ntrain27.teacher.npz",
+      "raw/ntrain27.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "plant38.py"
+    ]
+  },
+  "nraw_ntrain28": {
+    "after": [],
+    "args": [
+      "latent_data38.py",
+      "draw",
+      "ntrain28"
+    ],
+    "cpu": 3,
+    "disk": 70,
+    "gpu": 0,
+    "out": [
+      "raw/ntrain28.visible.npz",
+      "raw/ntrain28.teacher.npz",
+      "raw/ntrain28.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "plant38.py"
+    ]
+  },
+  "nraw_ntrain29": {
+    "after": [],
+    "args": [
+      "latent_data38.py",
+      "draw",
+      "ntrain29"
+    ],
+    "cpu": 3,
+    "disk": 70,
+    "gpu": 0,
+    "out": [
+      "raw/ntrain29.visible.npz",
+      "raw/ntrain29.teacher.npz",
+      "raw/ntrain29.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "plant38.py"
+    ]
+  },
+  "nraw_ntrain30": {
+    "after": [],
+    "args": [
+      "latent_data38.py",
+      "draw",
+      "ntrain30"
+    ],
+    "cpu": 3,
+    "disk": 70,
+    "gpu": 0,
+    "out": [
+      "raw/ntrain30.visible.npz",
+      "raw/ntrain30.teacher.npz",
+      "raw/ntrain30.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "plant38.py"
+    ]
+  },
+  "nraw_ntrain31": {
+    "after": [],
+    "args": [
+      "latent_data38.py",
+      "draw",
+      "ntrain31"
+    ],
+    "cpu": 3,
+    "disk": 70,
+    "gpu": 0,
+    "out": [
+      "raw/ntrain31.visible.npz",
+      "raw/ntrain31.teacher.npz",
+      "raw/ntrain31.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "plant38.py"
+    ]
+  },
+  "nraw_nvalid": {
+    "after": [],
+    "args": [
+      "latent_data38.py",
+      "draw",
+      "nvalid"
+    ],
+    "cpu": 3,
+    "disk": 70,
+    "gpu": 0,
+    "out": [
+      "raw/nvalid.visible.npz",
+      "raw/nvalid.teacher.npz",
+      "raw/nvalid.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "plant38.py"
+    ]
+  },
+  "nref_nc_loaded": {
+    "after": [
+      "nraw_nc_loaded"
+    ],
+    "args": [
+      "latent_data38.py",
+      "estimate",
+      "nc_loaded"
+    ],
+    "cpu": 1,
+    "disk": 240,
+    "gpu": 3300,
+    "out": [
+      "physics/nc_loaded.npz",
+      "physics/nc_loaded.json"
+    ],
+    "ram": 4300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "prepare38.py"
+    ]
+  },
+  "nref_nc_moment": {
+    "after": [
+      "nraw_nc_moment"
+    ],
+    "args": [
+      "latent_data38.py",
+      "estimate",
+      "nc_moment"
+    ],
+    "cpu": 1,
+    "disk": 240,
+    "gpu": 3300,
+    "out": [
+      "physics/nc_moment.npz",
+      "physics/nc_moment.json"
+    ],
+    "ram": 4300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "prepare38.py"
+    ]
+  },
+  "nref_nc_push": {
+    "after": [
+      "nraw_nc_push"
+    ],
+    "args": [
+      "latent_data38.py",
+      "estimate",
+      "nc_push"
+    ],
+    "cpu": 1,
+    "disk": 240,
+    "gpu": 3300,
+    "out": [
+      "physics/nc_push.npz",
+      "physics/nc_push.json"
+    ],
+    "ram": 4300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "prepare38.py"
+    ]
+  },
+  "nref_nc_restart": {
+    "after": [
+      "nraw_nc_restart"
+    ],
+    "args": [
+      "latent_data38.py",
+      "estimate",
+      "nc_restart"
+    ],
+    "cpu": 1,
+    "disk": 240,
+    "gpu": 3300,
+    "out": [
+      "physics/nc_restart.npz",
+      "physics/nc_restart.json"
+    ],
+    "ram": 4300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "prepare38.py"
+    ]
+  },
+  "nref_nc_surprise": {
+    "after": [
+      "nraw_nc_surprise"
+    ],
+    "args": [
+      "latent_data38.py",
+      "estimate",
+      "nc_surprise"
+    ],
+    "cpu": 1,
+    "disk": 240,
+    "gpu": 3300,
+    "out": [
+      "physics/nc_surprise.npz",
+      "physics/nc_surprise.json"
+    ],
+    "ram": 4300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "prepare38.py"
+    ]
+  },
+  "nref_nc_track": {
+    "after": [
+      "nraw_nc_track"
+    ],
+    "args": [
+      "latent_data38.py",
+      "estimate",
+      "nc_track"
+    ],
+    "cpu": 1,
+    "disk": 240,
+    "gpu": 3300,
+    "out": [
+      "physics/nc_track.npz",
+      "physics/nc_track.json"
+    ],
+    "ram": 4300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "prepare38.py"
+    ]
+  },
+  "nref_ncheck": {
+    "after": [
+      "nraw_ncheck"
+    ],
+    "args": [
+      "latent_data38.py",
+      "estimate",
+      "ncheck"
+    ],
+    "cpu": 1,
+    "disk": 240,
+    "gpu": 3300,
+    "out": [
+      "physics/ncheck.npz",
+      "physics/ncheck.json"
+    ],
+    "ram": 4300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "prepare38.py"
+    ]
+  },
+  "nref_nmargin": {
+    "after": [
+      "nraw_nmargin"
+    ],
+    "args": [
+      "latent_data38.py",
+      "estimate",
+      "nmargin"
+    ],
+    "cpu": 1,
+    "disk": 240,
+    "gpu": 3300,
+    "out": [
+      "physics/nmargin.npz",
+      "physics/nmargin.json"
+    ],
+    "ram": 4300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "prepare38.py"
+    ]
+  },
+  "nref_np_external": {
+    "after": [
+      "nraw_np_external"
+    ],
+    "args": [
+      "latent_data38.py",
+      "estimate",
+      "np_external"
+    ],
+    "cpu": 1,
+    "disk": 240,
+    "gpu": 3300,
+    "out": [
+      "physics/np_external.npz",
+      "physics/np_external.json"
+    ],
+    "ram": 4300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "prepare38.py"
+    ]
+  },
+  "nref_np_external_mix": {
+    "after": [
+      "nraw_np_external_mix"
+    ],
+    "args": [
+      "latent_data38.py",
+      "estimate",
+      "np_external_mix"
+    ],
+    "cpu": 1,
+    "disk": 240,
+    "gpu": 3300,
+    "out": [
+      "physics/np_external_mix.npz",
+      "physics/np_external_mix.json"
+    ],
+    "ram": 4300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "prepare38.py"
+    ]
+  },
+  "nref_np_heavy": {
+    "after": [
+      "nraw_np_heavy"
+    ],
+    "args": [
+      "latent_data38.py",
+      "estimate",
+      "np_heavy"
+    ],
+    "cpu": 1,
+    "disk": 240,
+    "gpu": 3300,
+    "out": [
+      "physics/np_heavy.npz",
+      "physics/np_heavy.json"
+    ],
+    "ram": 4300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "prepare38.py"
+    ]
+  },
+  "nref_np_inertia": {
+    "after": [
+      "nraw_np_inertia"
+    ],
+    "args": [
+      "latent_data38.py",
+      "estimate",
+      "np_inertia"
+    ],
+    "cpu": 1,
+    "disk": 240,
+    "gpu": 3300,
+    "out": [
+      "physics/np_inertia.npz",
+      "physics/np_inertia.json"
+    ],
+    "ram": 4300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "prepare38.py"
+    ]
+  },
+  "nref_np_long": {
+    "after": [
+      "nraw_np_long"
+    ],
+    "args": [
+      "latent_data38.py",
+      "estimate",
+      "np_long"
+    ],
+    "cpu": 1,
+    "disk": 240,
+    "gpu": 3300,
+    "out": [
+      "physics/np_long.npz",
+      "physics/np_long.json"
+    ],
+    "ram": 4300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "prepare38.py"
+    ]
+  },
+  "nref_np_move": {
+    "after": [
+      "nraw_np_move"
+    ],
+    "args": [
+      "latent_data38.py",
+      "estimate",
+      "np_move"
+    ],
+    "cpu": 1,
+    "disk": 240,
+    "gpu": 3300,
+    "out": [
+      "physics/np_move.npz",
+      "physics/np_move.json"
+    ],
+    "ram": 4300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "prepare38.py"
+    ]
+  },
+  "nref_np_ordinary": {
+    "after": [
+      "nraw_np_ordinary"
+    ],
+    "args": [
+      "latent_data38.py",
+      "estimate",
+      "np_ordinary"
+    ],
+    "cpu": 1,
+    "disk": 240,
+    "gpu": 3300,
+    "out": [
+      "physics/np_ordinary.npz",
+      "physics/np_ordinary.json"
+    ],
+    "ram": 4300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "prepare38.py"
+    ]
+  },
+  "nref_np_rest": {
+    "after": [
+      "nraw_np_rest"
+    ],
+    "args": [
+      "latent_data38.py",
+      "estimate",
+      "np_rest"
+    ],
+    "cpu": 1,
+    "disk": 240,
+    "gpu": 3300,
+    "out": [
+      "physics/np_rest.npz",
+      "physics/np_rest.json"
+    ],
+    "ram": 4300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "prepare38.py"
+    ]
+  },
+  "nref_nprice": {
+    "after": [
+      "nraw_nprice"
+    ],
+    "args": [
+      "latent_data38.py",
+      "estimate",
+      "nprice"
+    ],
+    "cpu": 1,
+    "disk": 240,
+    "gpu": 3300,
+    "out": [
+      "physics/nprice.npz",
+      "physics/nprice.json"
+    ],
+    "ram": 4300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "prepare38.py"
+    ]
+  },
+  "nref_nstress": {
+    "after": [
+      "nraw_nstress"
+    ],
+    "args": [
+      "latent_data38.py",
+      "estimate",
+      "nstress"
+    ],
+    "cpu": 1,
+    "disk": 240,
+    "gpu": 3300,
+    "out": [
+      "physics/nstress.npz",
+      "physics/nstress.json"
+    ],
+    "ram": 4300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "prepare38.py"
+    ]
+  },
+  "nref_ntrain00": {
+    "after": [
+      "nraw_ntrain00"
+    ],
+    "args": [
+      "latent_data38.py",
+      "estimate",
+      "ntrain00"
+    ],
+    "cpu": 1,
+    "disk": 240,
+    "gpu": 3300,
+    "out": [
+      "physics/ntrain00.npz",
+      "physics/ntrain00.json"
+    ],
+    "ram": 4300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "prepare38.py"
+    ]
+  },
+  "nref_ntrain01": {
+    "after": [
+      "nraw_ntrain01"
+    ],
+    "args": [
+      "latent_data38.py",
+      "estimate",
+      "ntrain01"
+    ],
+    "cpu": 1,
+    "disk": 240,
+    "gpu": 3300,
+    "out": [
+      "physics/ntrain01.npz",
+      "physics/ntrain01.json"
+    ],
+    "ram": 4300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "prepare38.py"
+    ]
+  },
+  "nref_ntrain02": {
+    "after": [
+      "nraw_ntrain02"
+    ],
+    "args": [
+      "latent_data38.py",
+      "estimate",
+      "ntrain02"
+    ],
+    "cpu": 1,
+    "disk": 240,
+    "gpu": 3300,
+    "out": [
+      "physics/ntrain02.npz",
+      "physics/ntrain02.json"
+    ],
+    "ram": 4300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "prepare38.py"
+    ]
+  },
+  "nref_ntrain03": {
+    "after": [
+      "nraw_ntrain03"
+    ],
+    "args": [
+      "latent_data38.py",
+      "estimate",
+      "ntrain03"
+    ],
+    "cpu": 1,
+    "disk": 240,
+    "gpu": 3300,
+    "out": [
+      "physics/ntrain03.npz",
+      "physics/ntrain03.json"
+    ],
+    "ram": 4300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "prepare38.py"
+    ]
+  },
+  "nref_ntrain04": {
+    "after": [
+      "nraw_ntrain04"
+    ],
+    "args": [
+      "latent_data38.py",
+      "estimate",
+      "ntrain04"
+    ],
+    "cpu": 1,
+    "disk": 240,
+    "gpu": 3300,
+    "out": [
+      "physics/ntrain04.npz",
+      "physics/ntrain04.json"
+    ],
+    "ram": 4300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "prepare38.py"
+    ]
+  },
+  "nref_ntrain05": {
+    "after": [
+      "nraw_ntrain05"
+    ],
+    "args": [
+      "latent_data38.py",
+      "estimate",
+      "ntrain05"
+    ],
+    "cpu": 1,
+    "disk": 240,
+    "gpu": 3300,
+    "out": [
+      "physics/ntrain05.npz",
+      "physics/ntrain05.json"
+    ],
+    "ram": 4300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "prepare38.py"
+    ]
+  },
+  "nref_ntrain06": {
+    "after": [
+      "nraw_ntrain06"
+    ],
+    "args": [
+      "latent_data38.py",
+      "estimate",
+      "ntrain06"
+    ],
+    "cpu": 1,
+    "disk": 240,
+    "gpu": 3300,
+    "out": [
+      "physics/ntrain06.npz",
+      "physics/ntrain06.json"
+    ],
+    "ram": 4300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "prepare38.py"
+    ]
+  },
+  "nref_ntrain07": {
+    "after": [
+      "nraw_ntrain07"
+    ],
+    "args": [
+      "latent_data38.py",
+      "estimate",
+      "ntrain07"
+    ],
+    "cpu": 1,
+    "disk": 240,
+    "gpu": 3300,
+    "out": [
+      "physics/ntrain07.npz",
+      "physics/ntrain07.json"
+    ],
+    "ram": 4300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "prepare38.py"
+    ]
+  },
+  "nref_ntrain08": {
+    "after": [
+      "nraw_ntrain08"
+    ],
+    "args": [
+      "latent_data38.py",
+      "estimate",
+      "ntrain08"
+    ],
+    "cpu": 1,
+    "disk": 240,
+    "gpu": 3300,
+    "out": [
+      "physics/ntrain08.npz",
+      "physics/ntrain08.json"
+    ],
+    "ram": 4300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "prepare38.py"
+    ]
+  },
+  "nref_ntrain09": {
+    "after": [
+      "nraw_ntrain09"
+    ],
+    "args": [
+      "latent_data38.py",
+      "estimate",
+      "ntrain09"
+    ],
+    "cpu": 1,
+    "disk": 240,
+    "gpu": 3300,
+    "out": [
+      "physics/ntrain09.npz",
+      "physics/ntrain09.json"
+    ],
+    "ram": 4300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "prepare38.py"
+    ]
+  },
+  "nref_ntrain10": {
+    "after": [
+      "nraw_ntrain10"
+    ],
+    "args": [
+      "latent_data38.py",
+      "estimate",
+      "ntrain10"
+    ],
+    "cpu": 1,
+    "disk": 240,
+    "gpu": 3300,
+    "out": [
+      "physics/ntrain10.npz",
+      "physics/ntrain10.json"
+    ],
+    "ram": 4300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "prepare38.py"
+    ]
+  },
+  "nref_ntrain11": {
+    "after": [
+      "nraw_ntrain11"
+    ],
+    "args": [
+      "latent_data38.py",
+      "estimate",
+      "ntrain11"
+    ],
+    "cpu": 1,
+    "disk": 240,
+    "gpu": 3300,
+    "out": [
+      "physics/ntrain11.npz",
+      "physics/ntrain11.json"
+    ],
+    "ram": 4300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "prepare38.py"
+    ]
+  },
+  "nref_ntrain12": {
+    "after": [
+      "nraw_ntrain12"
+    ],
+    "args": [
+      "latent_data38.py",
+      "estimate",
+      "ntrain12"
+    ],
+    "cpu": 1,
+    "disk": 240,
+    "gpu": 3300,
+    "out": [
+      "physics/ntrain12.npz",
+      "physics/ntrain12.json"
+    ],
+    "ram": 4300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "prepare38.py"
+    ]
+  },
+  "nref_ntrain13": {
+    "after": [
+      "nraw_ntrain13"
+    ],
+    "args": [
+      "latent_data38.py",
+      "estimate",
+      "ntrain13"
+    ],
+    "cpu": 1,
+    "disk": 240,
+    "gpu": 3300,
+    "out": [
+      "physics/ntrain13.npz",
+      "physics/ntrain13.json"
+    ],
+    "ram": 4300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "prepare38.py"
+    ]
+  },
+  "nref_ntrain14": {
+    "after": [
+      "nraw_ntrain14"
+    ],
+    "args": [
+      "latent_data38.py",
+      "estimate",
+      "ntrain14"
+    ],
+    "cpu": 1,
+    "disk": 240,
+    "gpu": 3300,
+    "out": [
+      "physics/ntrain14.npz",
+      "physics/ntrain14.json"
+    ],
+    "ram": 4300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "prepare38.py"
+    ]
+  },
+  "nref_ntrain15": {
+    "after": [
+      "nraw_ntrain15"
+    ],
+    "args": [
+      "latent_data38.py",
+      "estimate",
+      "ntrain15"
+    ],
+    "cpu": 1,
+    "disk": 240,
+    "gpu": 3300,
+    "out": [
+      "physics/ntrain15.npz",
+      "physics/ntrain15.json"
+    ],
+    "ram": 4300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "prepare38.py"
+    ]
+  },
+  "nref_ntrain16": {
+    "after": [
+      "nraw_ntrain16"
+    ],
+    "args": [
+      "latent_data38.py",
+      "estimate",
+      "ntrain16"
+    ],
+    "cpu": 1,
+    "disk": 240,
+    "gpu": 3300,
+    "out": [
+      "physics/ntrain16.npz",
+      "physics/ntrain16.json"
+    ],
+    "ram": 4300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "prepare38.py"
+    ]
+  },
+  "nref_ntrain17": {
+    "after": [
+      "nraw_ntrain17"
+    ],
+    "args": [
+      "latent_data38.py",
+      "estimate",
+      "ntrain17"
+    ],
+    "cpu": 1,
+    "disk": 240,
+    "gpu": 3300,
+    "out": [
+      "physics/ntrain17.npz",
+      "physics/ntrain17.json"
+    ],
+    "ram": 4300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "prepare38.py"
+    ]
+  },
+  "nref_ntrain18": {
+    "after": [
+      "nraw_ntrain18"
+    ],
+    "args": [
+      "latent_data38.py",
+      "estimate",
+      "ntrain18"
+    ],
+    "cpu": 1,
+    "disk": 240,
+    "gpu": 3300,
+    "out": [
+      "physics/ntrain18.npz",
+      "physics/ntrain18.json"
+    ],
+    "ram": 4300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "prepare38.py"
+    ]
+  },
+  "nref_ntrain19": {
+    "after": [
+      "nraw_ntrain19"
+    ],
+    "args": [
+      "latent_data38.py",
+      "estimate",
+      "ntrain19"
+    ],
+    "cpu": 1,
+    "disk": 240,
+    "gpu": 3300,
+    "out": [
+      "physics/ntrain19.npz",
+      "physics/ntrain19.json"
+    ],
+    "ram": 4300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "prepare38.py"
+    ]
+  },
+  "nref_ntrain20": {
+    "after": [
+      "nraw_ntrain20"
+    ],
+    "args": [
+      "latent_data38.py",
+      "estimate",
+      "ntrain20"
+    ],
+    "cpu": 1,
+    "disk": 240,
+    "gpu": 3300,
+    "out": [
+      "physics/ntrain20.npz",
+      "physics/ntrain20.json"
+    ],
+    "ram": 4300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "prepare38.py"
+    ]
+  },
+  "nref_ntrain21": {
+    "after": [
+      "nraw_ntrain21"
+    ],
+    "args": [
+      "latent_data38.py",
+      "estimate",
+      "ntrain21"
+    ],
+    "cpu": 1,
+    "disk": 240,
+    "gpu": 3300,
+    "out": [
+      "physics/ntrain21.npz",
+      "physics/ntrain21.json"
+    ],
+    "ram": 4300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "prepare38.py"
+    ]
+  },
+  "nref_ntrain22": {
+    "after": [
+      "nraw_ntrain22"
+    ],
+    "args": [
+      "latent_data38.py",
+      "estimate",
+      "ntrain22"
+    ],
+    "cpu": 1,
+    "disk": 240,
+    "gpu": 3300,
+    "out": [
+      "physics/ntrain22.npz",
+      "physics/ntrain22.json"
+    ],
+    "ram": 4300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "prepare38.py"
+    ]
+  },
+  "nref_ntrain23": {
+    "after": [
+      "nraw_ntrain23"
+    ],
+    "args": [
+      "latent_data38.py",
+      "estimate",
+      "ntrain23"
+    ],
+    "cpu": 1,
+    "disk": 240,
+    "gpu": 3300,
+    "out": [
+      "physics/ntrain23.npz",
+      "physics/ntrain23.json"
+    ],
+    "ram": 4300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "prepare38.py"
+    ]
+  },
+  "nref_ntrain24": {
+    "after": [
+      "nraw_ntrain24"
+    ],
+    "args": [
+      "latent_data38.py",
+      "estimate",
+      "ntrain24"
+    ],
+    "cpu": 1,
+    "disk": 240,
+    "gpu": 3300,
+    "out": [
+      "physics/ntrain24.npz",
+      "physics/ntrain24.json"
+    ],
+    "ram": 4300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "prepare38.py"
+    ]
+  },
+  "nref_ntrain25": {
+    "after": [
+      "nraw_ntrain25"
+    ],
+    "args": [
+      "latent_data38.py",
+      "estimate",
+      "ntrain25"
+    ],
+    "cpu": 1,
+    "disk": 240,
+    "gpu": 3300,
+    "out": [
+      "physics/ntrain25.npz",
+      "physics/ntrain25.json"
+    ],
+    "ram": 4300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "prepare38.py"
+    ]
+  },
+  "nref_ntrain26": {
+    "after": [
+      "nraw_ntrain26"
+    ],
+    "args": [
+      "latent_data38.py",
+      "estimate",
+      "ntrain26"
+    ],
+    "cpu": 1,
+    "disk": 240,
+    "gpu": 3300,
+    "out": [
+      "physics/ntrain26.npz",
+      "physics/ntrain26.json"
+    ],
+    "ram": 4300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "prepare38.py"
+    ]
+  },
+  "nref_ntrain27": {
+    "after": [
+      "nraw_ntrain27"
+    ],
+    "args": [
+      "latent_data38.py",
+      "estimate",
+      "ntrain27"
+    ],
+    "cpu": 1,
+    "disk": 240,
+    "gpu": 3300,
+    "out": [
+      "physics/ntrain27.npz",
+      "physics/ntrain27.json"
+    ],
+    "ram": 4300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "prepare38.py"
+    ]
+  },
+  "nref_ntrain28": {
+    "after": [
+      "nraw_ntrain28"
+    ],
+    "args": [
+      "latent_data38.py",
+      "estimate",
+      "ntrain28"
+    ],
+    "cpu": 1,
+    "disk": 240,
+    "gpu": 3300,
+    "out": [
+      "physics/ntrain28.npz",
+      "physics/ntrain28.json"
+    ],
+    "ram": 4300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "prepare38.py"
+    ]
+  },
+  "nref_ntrain29": {
+    "after": [
+      "nraw_ntrain29"
+    ],
+    "args": [
+      "latent_data38.py",
+      "estimate",
+      "ntrain29"
+    ],
+    "cpu": 1,
+    "disk": 240,
+    "gpu": 3300,
+    "out": [
+      "physics/ntrain29.npz",
+      "physics/ntrain29.json"
+    ],
+    "ram": 4300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "prepare38.py"
+    ]
+  },
+  "nref_ntrain30": {
+    "after": [
+      "nraw_ntrain30"
+    ],
+    "args": [
+      "latent_data38.py",
+      "estimate",
+      "ntrain30"
+    ],
+    "cpu": 1,
+    "disk": 240,
+    "gpu": 3300,
+    "out": [
+      "physics/ntrain30.npz",
+      "physics/ntrain30.json"
+    ],
+    "ram": 4300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "prepare38.py"
+    ]
+  },
+  "nref_ntrain31": {
+    "after": [
+      "nraw_ntrain31"
+    ],
+    "args": [
+      "latent_data38.py",
+      "estimate",
+      "ntrain31"
+    ],
+    "cpu": 1,
+    "disk": 240,
+    "gpu": 3300,
+    "out": [
+      "physics/ntrain31.npz",
+      "physics/ntrain31.json"
+    ],
+    "ram": 4300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "prepare38.py"
+    ]
+  },
+  "nref_nvalid": {
+    "after": [
+      "nraw_nvalid"
+    ],
+    "args": [
+      "latent_data38.py",
+      "estimate",
+      "nvalid"
+    ],
+    "cpu": 1,
+    "disk": 240,
+    "gpu": 3300,
+    "out": [
+      "physics/nvalid.npz",
+      "physics/nvalid.json"
+    ],
+    "ram": 4300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "prepare38.py"
+    ]
+  }
+}

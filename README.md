@@ -1,6 +1,6 @@
 # ActuatorScope
 
-**AS-R38C11 · D57 合成开发**　三轮单例共 2304 次选案一致。训练后两轮加最近报文，joint 各有 4/192、0/192 超过 20 ms。 [本项依据](experiments/r38/gpu_result.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
+**AS-R38N1 · D57 合成开发**　基于原主判的负结果，新增 49152 个仿真父，专门检验部分可观测下的多解与动作后果。 [本项依据](experiments/r38/latent_plan.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
 
 ## R37 及更早记录，按原日期理解
 
