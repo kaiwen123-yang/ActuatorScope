@@ -1,0 +1,192 @@
+{
+  "n": 56032,
+  "sources": {
+    "disturbance_pilot": {
+      "physics": "191c654d5959cb9c4cbdbe059a1d09e2c909fe13b809d44c7de53bdb2b36b5ee",
+      "spec": [
+        3801619,
+        64,
+        160,
+        "train"
+      ],
+      "teacher": "b831e040ccd2c674328f795430caa21ecaa711be5f61c9fc0ab8a9f26e409cc3",
+      "visible": "3ae776ea2aaffcc61e6e8dd363f3452578f383e61157f5827c2d0df2f918cdf5"
+    },
+    "sep_combined": {
+      "physics": "91cf925c941167ad5e71ea9ca0b94a1e864f38b062d9ae599406f55e84d5c127",
+      "spec": [
+        3801625,
+        512,
+        160,
+        "external_mix"
+      ],
+      "teacher": "37534ddc692cafe270479336047f4eeb282a22042f2afebc79b08eb71e7b85e8",
+      "visible": "29707ad22da9a15ccfa125ecf16935f0948190ba2c184135e4d94a995cff8b2f"
+    },
+    "sep_dry": {
+      "physics": "bbb793563fbc05275874ee717f0dc2790ab26438f80c9d9cde91fe4fcf57814a",
+      "spec": [
+        3801622,
+        512,
+        160,
+        "dry"
+      ],
+      "teacher": "334863221ff8a66a97dd96c5d3f7401507b5d7785f3d48690f0db15d2b86809a",
+      "visible": "23adfcd8e30fe9f2b594dcdf95511ed7e38118c129433c6347050d5d23369c97"
+    },
+    "sep_exchange": {
+      "physics": "52bafba653d486377d5caeac60afee897d072c653f05fdb85f307155cc467d14",
+      "spec": [
+        3801627,
+        512,
+        160,
+        "inertia"
+      ],
+      "teacher": "311e877fa21a8ced14622c8c5979109484cf91b1356c8d0a9e34e747014c55a2",
+      "visible": "68c88af94039f01107d74a364b3fce550afcd414e5cf487758f5263d6d20a25e"
+    },
+    "sep_mass": {
+      "physics": "fe03aa3f5192f555ef1c30f7d95bafa9bfd04c6a64c4b3e910335a7afdb65cb8",
+      "spec": [
+        3801621,
+        512,
+        160,
+        "load"
+      ],
+      "teacher": "c108ed835552f734e2bb84dcfda201534bf48e6df45d03758adec9513c2a9ebe",
+      "visible": "53f731e7a55e05f3f9e6dd371101e2d074bd366b071db5a519694aedcd2fd55a"
+    },
+    "sep_moment": {
+      "physics": "65ff60243f64d708c56e199e45addb6524a4c196a471f4214c7d754ad53665b5",
+      "spec": [
+        3801624,
+        512,
+        160,
+        "external"
+      ],
+      "teacher": "1c3e2936ad64957d2914e5acc9b1d41864126173ed8940eddc1369580440fa3a",
+      "visible": "9a672aab2ce74be0cd19690204cf4615ca9adb1c3593fb35cc06238ed7812183"
+    },
+    "sep_multi": {
+      "physics": "31d0e405186022c5c105c18c093aff3693fc15200bc5dc933745ce9ecf07a509",
+      "spec": [
+        3801623,
+        512,
+        160,
+        "mix"
+      ],
+      "teacher": "c13e6cf48bb1b8ecfaa7127b65b528e5cccb4d01e06d68b96fa06469679fb17e",
+      "visible": "22b636f62e9ee84eb4d5ad2db80d3afeb1249cbac0f43cdbdfea29439086584b"
+    },
+    "sep_release": {
+      "physics": "9d1c6f8a61835c1d94675ae5a7f45f45d77d385f74f85c2509804d0bb425222d",
+      "spec": [
+        3801626,
+        512,
+        160,
+        "move"
+      ],
+      "teacher": "9746c2cb56eebf70dd0d976caa854147f87ed9f86015c058d18fe0f81c8e8a37",
+      "visible": "320affcf9d714f8187d6b7d61cf15bd1c965fa60aa86110c1925001726bfa550"
+    },
+    "sep_same": {
+      "physics": "d49c0a7f303cfd95afca768d607e25160feff52ee2f7182363fa0f61c07fc2e0",
+      "spec": [
+        3801620,
+        512,
+        160,
+        "stationary"
+      ],
+      "teacher": "3b92919f8571bdf1140ce195bc6cf500142554f026de1f36df0267607636ec3a",
+      "visible": "4f56dcb15632ce1babcadfe626c5e4bde30bd9cf16a1b186e3f83fc61edd5d17"
+    },
+    "t01": {
+      "physics": "486b7bfc2a36f9ccd864f9abe674a1466f3d6ea507f2e34951d999d3e98b5910",
+      "spec": [
+        3800101,
+        1024,
+        160,
+        "train"
+      ],
+      "teacher": "422658c621ae9b2a21b8f523f9868b5647683513eb8162ce88a7a00f8822ecea",
+      "visible": "5873bad0538f6283e11ea86c68ce8a9e503a9b4313f72bd0680ab57af168ed54"
+    },
+    "t03": {
+      "physics": "99e4fa0529c725c95ae70367ba406702689e45aa4dd659a41bfdff118169346d",
+      "spec": [
+        3800103,
+        1024,
+        160,
+        "train"
+      ],
+      "teacher": "8e20308d17a0fb794a0e05d58e35c9c7f0e082895a7be3cf4c2ed13e979171fe",
+      "visible": "4977a36227e91c4b7a22b998c4be7255a75d340145c83b17c60091169643b401"
+    },
+    "t05": {
+      "physics": "507871dd39b93e7ef9dbd4da12c9d0e1ff570184c0d6909af911bcfca007bcbc",
+      "spec": [
+        3800105,
+        1024,
+        160,
+        "train"
+      ],
+      "teacher": "479e088443523884ac082b9c87b0463bd86b5c87806fe6a29b0debac0be30d49",
+      "visible": "882cc154764e3212734bdd3446e12b875a914df5cdbe810ff4327fcbaeb1c0cf"
+    },
+    "t07": {
+      "physics": "5bd3501a0982303cc36c98ff49e680fdb6967ce74e21989cceb4874eb08b0d27",
+      "spec": [
+        3800107,
+        1024,
+        160,
+        "train"
+      ],
+      "teacher": "8497f0ff37ce7a8108ff6db1d6f636042f52d95f3db7d8ff88c04ada35c7daed",
+      "visible": "9cf7975ca25d407cee44b4622e3269d49c4b489cbcfb1a70ada48c94619dd5df"
+    },
+    "t09": {
+      "physics": "81f7a561e6443edcd1ff7aaa7a2f9f6b7db7144c36701854f63802da54d2d9e0",
+      "spec": [
+        3800109,
+        1024,
+        160,
+        "train"
+      ],
+      "teacher": "1084775506294a4d3b013f41093fcaa686f08865ea04ec8ac7bdb03504397e74",
+      "visible": "0cef4c339f4563bb8c8be910db6f15f8e87abe3d6833c25cde3a13c5d113cdd0"
+    },
+    "t11": {
+      "physics": "6d7b1df546a009e17507d5190028d6bc18f0c761a3a35c2ebd26ba09fb700282",
+      "spec": [
+        3800111,
+        1024,
+        160,
+        "train"
+      ],
+      "teacher": "f9a3e452fed82556f09e6ca8ea130a86c99dfde89aa5280c4839fdb35a478d54",
+      "visible": "117eea05bc1a5b095154db7746e4bf079c10794f16f49b12d8cff12b2d2c5014"
+    },
+    "t13": {
+      "physics": "3ba1eef35c9f9634c36088ff9564a626fef7c078c934664115657e29c6ab2a4d",
+      "spec": [
+        3800113,
+        1024,
+        160,
+        "train"
+      ],
+      "teacher": "2c2f13d0a63e2bdfb85e3b63561e0f7ae61636308d7a46b8015d2cf34eee9d7b",
+      "visible": "eb6baa0e1f573ebccc7ebd657f3041ccd03a11bfd3721af2cddbccd5af3f90c6"
+    },
+    "t15": {
+      "physics": "8e2cf90ccc195b04770bb2aabbbb4e61e82f1a6d5fb9e692d8a7821a164489c2",
+      "spec": [
+        3800115,
+        1024,
+        160,
+        "train"
+      ],
+      "teacher": "b45e23fa9453e8ac128e9a37e781727548865180ff8c68c0e0ca2a45f8ca4c9c",
+      "visible": "e2536a70743c6e3b18dd35977dd4b45b3e3f4e1f29713f4588402cb8c143fdeb"
+    }
+  }
+}
