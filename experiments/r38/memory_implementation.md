@@ -50,3 +50,13 @@ U2 数据准备后，在 D57 的 RUN 执行 `python -B tools/r38/memory_check38.
 M 六法和未续训 U drive、U worlds 分别取 6101–6103。先锁 24 种模型与种子在八个根四个程序下的预报，计 768 组，另锁两种自采波形共 48 份。全组完成后再生成真实模拟外环、核对传动轴矩、外矩、动作交互和跟踪预报。通过两个不同的实现，一个先差误差，一个分别差预测和目标，按父复核主量和 1,952 项校正区间。六个物理坐标的轨迹与三通道测量分开。程序交互比较同一机械历史，机械交互比较同一驱动。实测用此前同一批 1,164 窗和同等跨波形读出，不改命令切点。360 行属于 U，M 按八种方法得到 288 行，两者均只有六条已采记录。
 
 先导用 U 的八条先导历史分别复制，按 16 条检查独立分支和自采接口，U 两版与原路径逐值相同。训练与输入准备完成后运行 `python -B tools/r38/memory_predict38.py test`、`python -B tools/r38/memory_forecast38.py graph` 和 `python -Bu tools/r38/memory_forecast38.py run`。若两个上游仍在运行，以 after mtrain mdata 替换 run，等真实退出后复核。同组签收 36 任务 296 产物，不使用未来实测反馈作预测输入。
+
+## AS-R38M7　按到达时刻持续执行，重演换案收益
+
+[逐块控制](../../tools/r38/memory_control38.py) · [独立执行对账](../../tools/r38/memory_replay38.py) · [16 条路径先导](memory_control_pilot.json) · [作业图](memory_control.json)
+
+每次实际请求带着已用的命令序列和上一段末态。M 初次消耗 160 拍。其后收到四次新报文才在当前隐状态上再推进四拍。为构造相邻报文的增量，可以读上一拍作为差分参考；旧报文不再次写入递归状态。按原定义，reset 每次只从上一块的神经提议接续。先导另按全历史从头恢复，比较六法的状态和已到时刻。旧 U 及即时机理重估仍各自沿原始路径，不把它们的计算说成逐拍常数开销。
+
+16 个组合的每条先导均使用四条历史复制为八条，各四次请求。验证可行动作前缀、掩码、同样历史、相同权重 U 的原路径、剩余候选及重放的四段相加。旧方法和当前法都沿同一 17 槽方向搜索，direction 用采样负担，guard 另用 1 ms 网格和 J7 平均作用判据。热重估只在采样层比较。用新的真值模拟器独立执行所有后缀，实际评判一律保留 12 个负担。先导 512 次请求通过。完整效果严格按 [M3](close_scope.md) 核对。
+
+U 权重完成后执行 `python -B tools/r38/memory_control38.py pilot` 和 `python -B tools/r38/memory_replay38.py graph`。M 的预报还在运行时可在独立 tmux 执行 `python -Bu tools/r38/memory_queue38.py after mforecast memory_forecast memory_control`，等待预报成功并复核。已完成则使用 verify memory_forecast、run memory_control 6 和 verify memory_control。35 个作业，569 件输出，保留全部已承诺的原始方案以便重演。单例 CPU 的登记只适用于 U。

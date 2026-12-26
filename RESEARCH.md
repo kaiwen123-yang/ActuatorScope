@@ -1,6 +1,6 @@
 # 在发指令以前，预报电机会怎样带动负载
 
-**AS-R38M6 · D57 合成开发**　M 八种预报路径的等输入先导通过，U 原模型逐值一致。训练和数据签收后自动核对 1,952 项比较及六条自采记录。 [本项依据](experiments/r38/memory_implementation.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
+**AS-R38M7 · D57 合成开发**　M 的 16 个组合、512 次先导请求通过。U 的 50 项预报已结束，正在复算和执行控制。 [本项依据](experiments/r38/memory_implementation.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
 
 **本轮收口。** 只完成[已登记三项](experiments/r38/close_scope.md)与同会话科学自审。结束即暂停，等用户单独检查。历史计划不构成追加实验权限。
 
