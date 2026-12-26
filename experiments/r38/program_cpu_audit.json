@@ -1,0 +1,14 @@
+{
+  "clock_models": 5,
+  "examples": 5,
+  "hashes": {
+    "program_cpu_examples.csv": "9d4fab7f34c09dccd84aeff3961e5db581ff6227a0ac6b80ca202124a6dba86f",
+    "program_cpu_pooled.csv": "14eef24d6e5d09b73758628d3920b8b045a6d528b9845e2103fd795d4ebc5d34"
+  },
+  "input": "ac0b51f52d9bb2819e9ddf942c5766cc9659f6951d72082bfd03c192037f4709",
+  "sources": {
+    "tools/r38/program_cpu38.py": "e3ac0ed0532ab9ce54636654ad1ddcfaea46983666e03e7e08e848da540c515b",
+    "tools/r38/program_cpu_audit38.py": "63ea6533fa44e2a7253068b48598dc5e324d96a939753fec27b44e1fb6c980ef",
+    "tools/r38/program_service38.py": "37c27e54f63a2411d04223c59e09fa3fe1855e1d74172d3033ffb725fc41cf0e"
+  }
+}
