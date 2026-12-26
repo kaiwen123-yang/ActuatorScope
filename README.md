@@ -1,6 +1,6 @@
 # ActuatorScope
 
-**AS-R38N1 · D57 合成开发**　基于原主判的负结果，新增 49152 个仿真父，专门检验部分可观测下的多解与动作后果。 [本项依据](experiments/r38/latent_plan.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
+**AS-R38N2 · D57 合成开发**　训练标签包含八维机电状态与十六个有效量，真实推理入口保持低频可见信息。先导重放一致。 [本项依据](experiments/r38/latent_teacher.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
 
 ## R37 及更早记录，按原日期理解
 

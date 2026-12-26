@@ -1,0 +1,1631 @@
+{
+  "n_targets": {
+    "after": [
+      "ntarget_t00",
+      "ntarget_t01",
+      "ntarget_t02",
+      "ntarget_t03",
+      "ntarget_t04",
+      "ntarget_t05",
+      "ntarget_t06",
+      "ntarget_t07",
+      "ntarget_t08",
+      "ntarget_t09",
+      "ntarget_t10",
+      "ntarget_t11",
+      "ntarget_t12",
+      "ntarget_t13",
+      "ntarget_t14",
+      "ntarget_t15",
+      "ntarget_t16",
+      "ntarget_t17",
+      "ntarget_t18",
+      "ntarget_t19",
+      "ntarget_t20",
+      "ntarget_t21",
+      "ntarget_t22",
+      "ntarget_t23",
+      "ntarget_t24",
+      "ntarget_t25",
+      "ntarget_t26",
+      "ntarget_t27",
+      "ntarget_t28",
+      "ntarget_t29",
+      "ntarget_t30",
+      "ntarget_t31",
+      "ntarget_ntrain00",
+      "ntarget_ntrain01",
+      "ntarget_ntrain02",
+      "ntarget_ntrain03",
+      "ntarget_ntrain04",
+      "ntarget_ntrain05",
+      "ntarget_ntrain06",
+      "ntarget_ntrain07",
+      "ntarget_ntrain08",
+      "ntarget_ntrain09",
+      "ntarget_ntrain10",
+      "ntarget_ntrain11",
+      "ntarget_ntrain12",
+      "ntarget_ntrain13",
+      "ntarget_ntrain14",
+      "ntarget_ntrain15",
+      "ntarget_ntrain16",
+      "ntarget_ntrain17",
+      "ntarget_ntrain18",
+      "ntarget_ntrain19",
+      "ntarget_ntrain20",
+      "ntarget_ntrain21",
+      "ntarget_ntrain22",
+      "ntarget_ntrain23",
+      "ntarget_ntrain24",
+      "ntarget_ntrain25",
+      "ntarget_ntrain26",
+      "ntarget_ntrain27",
+      "ntarget_ntrain28",
+      "ntarget_ntrain29",
+      "ntarget_ntrain30",
+      "ntarget_ntrain31",
+      "ntarget_nvalid",
+      "ntarget_pilot",
+      "ntarget_pilot_shift"
+    ],
+    "args": [
+      "latent_teacher38.py",
+      "verify"
+    ],
+    "cpu": 1,
+    "disk": 16,
+    "gpu": 0,
+    "out": [
+      "latent/results/targets.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "latent_teacher38.py",
+      "plant38.py"
+    ]
+  },
+  "ntarget_ntrain00": {
+    "after": [
+      "n_unique"
+    ],
+    "args": [
+      "latent_teacher38.py",
+      "ntrain00"
+    ],
+    "cpu": 3,
+    "disk": 24,
+    "gpu": 0,
+    "out": [
+      "latent/blocks/ntrain00.npz",
+      "latent/blocks/ntrain00.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "latent_teacher38.py",
+      "plant38.py"
+    ]
+  },
+  "ntarget_ntrain01": {
+    "after": [
+      "n_unique"
+    ],
+    "args": [
+      "latent_teacher38.py",
+      "ntrain01"
+    ],
+    "cpu": 3,
+    "disk": 24,
+    "gpu": 0,
+    "out": [
+      "latent/blocks/ntrain01.npz",
+      "latent/blocks/ntrain01.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "latent_teacher38.py",
+      "plant38.py"
+    ]
+  },
+  "ntarget_ntrain02": {
+    "after": [
+      "n_unique"
+    ],
+    "args": [
+      "latent_teacher38.py",
+      "ntrain02"
+    ],
+    "cpu": 3,
+    "disk": 24,
+    "gpu": 0,
+    "out": [
+      "latent/blocks/ntrain02.npz",
+      "latent/blocks/ntrain02.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "latent_teacher38.py",
+      "plant38.py"
+    ]
+  },
+  "ntarget_ntrain03": {
+    "after": [
+      "n_unique"
+    ],
+    "args": [
+      "latent_teacher38.py",
+      "ntrain03"
+    ],
+    "cpu": 3,
+    "disk": 24,
+    "gpu": 0,
+    "out": [
+      "latent/blocks/ntrain03.npz",
+      "latent/blocks/ntrain03.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "latent_teacher38.py",
+      "plant38.py"
+    ]
+  },
+  "ntarget_ntrain04": {
+    "after": [
+      "n_unique"
+    ],
+    "args": [
+      "latent_teacher38.py",
+      "ntrain04"
+    ],
+    "cpu": 3,
+    "disk": 24,
+    "gpu": 0,
+    "out": [
+      "latent/blocks/ntrain04.npz",
+      "latent/blocks/ntrain04.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "latent_teacher38.py",
+      "plant38.py"
+    ]
+  },
+  "ntarget_ntrain05": {
+    "after": [
+      "n_unique"
+    ],
+    "args": [
+      "latent_teacher38.py",
+      "ntrain05"
+    ],
+    "cpu": 3,
+    "disk": 24,
+    "gpu": 0,
+    "out": [
+      "latent/blocks/ntrain05.npz",
+      "latent/blocks/ntrain05.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "latent_teacher38.py",
+      "plant38.py"
+    ]
+  },
+  "ntarget_ntrain06": {
+    "after": [
+      "n_unique"
+    ],
+    "args": [
+      "latent_teacher38.py",
+      "ntrain06"
+    ],
+    "cpu": 3,
+    "disk": 24,
+    "gpu": 0,
+    "out": [
+      "latent/blocks/ntrain06.npz",
+      "latent/blocks/ntrain06.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "latent_teacher38.py",
+      "plant38.py"
+    ]
+  },
+  "ntarget_ntrain07": {
+    "after": [
+      "n_unique"
+    ],
+    "args": [
+      "latent_teacher38.py",
+      "ntrain07"
+    ],
+    "cpu": 3,
+    "disk": 24,
+    "gpu": 0,
+    "out": [
+      "latent/blocks/ntrain07.npz",
+      "latent/blocks/ntrain07.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "latent_teacher38.py",
+      "plant38.py"
+    ]
+  },
+  "ntarget_ntrain08": {
+    "after": [
+      "n_unique"
+    ],
+    "args": [
+      "latent_teacher38.py",
+      "ntrain08"
+    ],
+    "cpu": 3,
+    "disk": 24,
+    "gpu": 0,
+    "out": [
+      "latent/blocks/ntrain08.npz",
+      "latent/blocks/ntrain08.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "latent_teacher38.py",
+      "plant38.py"
+    ]
+  },
+  "ntarget_ntrain09": {
+    "after": [
+      "n_unique"
+    ],
+    "args": [
+      "latent_teacher38.py",
+      "ntrain09"
+    ],
+    "cpu": 3,
+    "disk": 24,
+    "gpu": 0,
+    "out": [
+      "latent/blocks/ntrain09.npz",
+      "latent/blocks/ntrain09.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "latent_teacher38.py",
+      "plant38.py"
+    ]
+  },
+  "ntarget_ntrain10": {
+    "after": [
+      "n_unique"
+    ],
+    "args": [
+      "latent_teacher38.py",
+      "ntrain10"
+    ],
+    "cpu": 3,
+    "disk": 24,
+    "gpu": 0,
+    "out": [
+      "latent/blocks/ntrain10.npz",
+      "latent/blocks/ntrain10.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "latent_teacher38.py",
+      "plant38.py"
+    ]
+  },
+  "ntarget_ntrain11": {
+    "after": [
+      "n_unique"
+    ],
+    "args": [
+      "latent_teacher38.py",
+      "ntrain11"
+    ],
+    "cpu": 3,
+    "disk": 24,
+    "gpu": 0,
+    "out": [
+      "latent/blocks/ntrain11.npz",
+      "latent/blocks/ntrain11.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "latent_teacher38.py",
+      "plant38.py"
+    ]
+  },
+  "ntarget_ntrain12": {
+    "after": [
+      "n_unique"
+    ],
+    "args": [
+      "latent_teacher38.py",
+      "ntrain12"
+    ],
+    "cpu": 3,
+    "disk": 24,
+    "gpu": 0,
+    "out": [
+      "latent/blocks/ntrain12.npz",
+      "latent/blocks/ntrain12.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "latent_teacher38.py",
+      "plant38.py"
+    ]
+  },
+  "ntarget_ntrain13": {
+    "after": [
+      "n_unique"
+    ],
+    "args": [
+      "latent_teacher38.py",
+      "ntrain13"
+    ],
+    "cpu": 3,
+    "disk": 24,
+    "gpu": 0,
+    "out": [
+      "latent/blocks/ntrain13.npz",
+      "latent/blocks/ntrain13.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "latent_teacher38.py",
+      "plant38.py"
+    ]
+  },
+  "ntarget_ntrain14": {
+    "after": [
+      "n_unique"
+    ],
+    "args": [
+      "latent_teacher38.py",
+      "ntrain14"
+    ],
+    "cpu": 3,
+    "disk": 24,
+    "gpu": 0,
+    "out": [
+      "latent/blocks/ntrain14.npz",
+      "latent/blocks/ntrain14.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "latent_teacher38.py",
+      "plant38.py"
+    ]
+  },
+  "ntarget_ntrain15": {
+    "after": [
+      "n_unique"
+    ],
+    "args": [
+      "latent_teacher38.py",
+      "ntrain15"
+    ],
+    "cpu": 3,
+    "disk": 24,
+    "gpu": 0,
+    "out": [
+      "latent/blocks/ntrain15.npz",
+      "latent/blocks/ntrain15.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "latent_teacher38.py",
+      "plant38.py"
+    ]
+  },
+  "ntarget_ntrain16": {
+    "after": [
+      "n_unique"
+    ],
+    "args": [
+      "latent_teacher38.py",
+      "ntrain16"
+    ],
+    "cpu": 3,
+    "disk": 24,
+    "gpu": 0,
+    "out": [
+      "latent/blocks/ntrain16.npz",
+      "latent/blocks/ntrain16.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "latent_teacher38.py",
+      "plant38.py"
+    ]
+  },
+  "ntarget_ntrain17": {
+    "after": [
+      "n_unique"
+    ],
+    "args": [
+      "latent_teacher38.py",
+      "ntrain17"
+    ],
+    "cpu": 3,
+    "disk": 24,
+    "gpu": 0,
+    "out": [
+      "latent/blocks/ntrain17.npz",
+      "latent/blocks/ntrain17.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "latent_teacher38.py",
+      "plant38.py"
+    ]
+  },
+  "ntarget_ntrain18": {
+    "after": [
+      "n_unique"
+    ],
+    "args": [
+      "latent_teacher38.py",
+      "ntrain18"
+    ],
+    "cpu": 3,
+    "disk": 24,
+    "gpu": 0,
+    "out": [
+      "latent/blocks/ntrain18.npz",
+      "latent/blocks/ntrain18.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "latent_teacher38.py",
+      "plant38.py"
+    ]
+  },
+  "ntarget_ntrain19": {
+    "after": [
+      "n_unique"
+    ],
+    "args": [
+      "latent_teacher38.py",
+      "ntrain19"
+    ],
+    "cpu": 3,
+    "disk": 24,
+    "gpu": 0,
+    "out": [
+      "latent/blocks/ntrain19.npz",
+      "latent/blocks/ntrain19.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "latent_teacher38.py",
+      "plant38.py"
+    ]
+  },
+  "ntarget_ntrain20": {
+    "after": [
+      "n_unique"
+    ],
+    "args": [
+      "latent_teacher38.py",
+      "ntrain20"
+    ],
+    "cpu": 3,
+    "disk": 24,
+    "gpu": 0,
+    "out": [
+      "latent/blocks/ntrain20.npz",
+      "latent/blocks/ntrain20.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "latent_teacher38.py",
+      "plant38.py"
+    ]
+  },
+  "ntarget_ntrain21": {
+    "after": [
+      "n_unique"
+    ],
+    "args": [
+      "latent_teacher38.py",
+      "ntrain21"
+    ],
+    "cpu": 3,
+    "disk": 24,
+    "gpu": 0,
+    "out": [
+      "latent/blocks/ntrain21.npz",
+      "latent/blocks/ntrain21.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "latent_teacher38.py",
+      "plant38.py"
+    ]
+  },
+  "ntarget_ntrain22": {
+    "after": [
+      "n_unique"
+    ],
+    "args": [
+      "latent_teacher38.py",
+      "ntrain22"
+    ],
+    "cpu": 3,
+    "disk": 24,
+    "gpu": 0,
+    "out": [
+      "latent/blocks/ntrain22.npz",
+      "latent/blocks/ntrain22.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "latent_teacher38.py",
+      "plant38.py"
+    ]
+  },
+  "ntarget_ntrain23": {
+    "after": [
+      "n_unique"
+    ],
+    "args": [
+      "latent_teacher38.py",
+      "ntrain23"
+    ],
+    "cpu": 3,
+    "disk": 24,
+    "gpu": 0,
+    "out": [
+      "latent/blocks/ntrain23.npz",
+      "latent/blocks/ntrain23.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "latent_teacher38.py",
+      "plant38.py"
+    ]
+  },
+  "ntarget_ntrain24": {
+    "after": [
+      "n_unique"
+    ],
+    "args": [
+      "latent_teacher38.py",
+      "ntrain24"
+    ],
+    "cpu": 3,
+    "disk": 24,
+    "gpu": 0,
+    "out": [
+      "latent/blocks/ntrain24.npz",
+      "latent/blocks/ntrain24.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "latent_teacher38.py",
+      "plant38.py"
+    ]
+  },
+  "ntarget_ntrain25": {
+    "after": [
+      "n_unique"
+    ],
+    "args": [
+      "latent_teacher38.py",
+      "ntrain25"
+    ],
+    "cpu": 3,
+    "disk": 24,
+    "gpu": 0,
+    "out": [
+      "latent/blocks/ntrain25.npz",
+      "latent/blocks/ntrain25.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "latent_teacher38.py",
+      "plant38.py"
+    ]
+  },
+  "ntarget_ntrain26": {
+    "after": [
+      "n_unique"
+    ],
+    "args": [
+      "latent_teacher38.py",
+      "ntrain26"
+    ],
+    "cpu": 3,
+    "disk": 24,
+    "gpu": 0,
+    "out": [
+      "latent/blocks/ntrain26.npz",
+      "latent/blocks/ntrain26.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "latent_teacher38.py",
+      "plant38.py"
+    ]
+  },
+  "ntarget_ntrain27": {
+    "after": [
+      "n_unique"
+    ],
+    "args": [
+      "latent_teacher38.py",
+      "ntrain27"
+    ],
+    "cpu": 3,
+    "disk": 24,
+    "gpu": 0,
+    "out": [
+      "latent/blocks/ntrain27.npz",
+      "latent/blocks/ntrain27.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "latent_teacher38.py",
+      "plant38.py"
+    ]
+  },
+  "ntarget_ntrain28": {
+    "after": [
+      "n_unique"
+    ],
+    "args": [
+      "latent_teacher38.py",
+      "ntrain28"
+    ],
+    "cpu": 3,
+    "disk": 24,
+    "gpu": 0,
+    "out": [
+      "latent/blocks/ntrain28.npz",
+      "latent/blocks/ntrain28.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "latent_teacher38.py",
+      "plant38.py"
+    ]
+  },
+  "ntarget_ntrain29": {
+    "after": [
+      "n_unique"
+    ],
+    "args": [
+      "latent_teacher38.py",
+      "ntrain29"
+    ],
+    "cpu": 3,
+    "disk": 24,
+    "gpu": 0,
+    "out": [
+      "latent/blocks/ntrain29.npz",
+      "latent/blocks/ntrain29.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "latent_teacher38.py",
+      "plant38.py"
+    ]
+  },
+  "ntarget_ntrain30": {
+    "after": [
+      "n_unique"
+    ],
+    "args": [
+      "latent_teacher38.py",
+      "ntrain30"
+    ],
+    "cpu": 3,
+    "disk": 24,
+    "gpu": 0,
+    "out": [
+      "latent/blocks/ntrain30.npz",
+      "latent/blocks/ntrain30.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "latent_teacher38.py",
+      "plant38.py"
+    ]
+  },
+  "ntarget_ntrain31": {
+    "after": [
+      "n_unique"
+    ],
+    "args": [
+      "latent_teacher38.py",
+      "ntrain31"
+    ],
+    "cpu": 3,
+    "disk": 24,
+    "gpu": 0,
+    "out": [
+      "latent/blocks/ntrain31.npz",
+      "latent/blocks/ntrain31.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "latent_teacher38.py",
+      "plant38.py"
+    ]
+  },
+  "ntarget_nvalid": {
+    "after": [
+      "n_unique"
+    ],
+    "args": [
+      "latent_teacher38.py",
+      "nvalid"
+    ],
+    "cpu": 3,
+    "disk": 24,
+    "gpu": 0,
+    "out": [
+      "latent/blocks/nvalid.npz",
+      "latent/blocks/nvalid.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "latent_teacher38.py",
+      "plant38.py"
+    ]
+  },
+  "ntarget_pilot": {
+    "after": [
+      "n_unique"
+    ],
+    "args": [
+      "latent_teacher38.py",
+      "pilot"
+    ],
+    "cpu": 3,
+    "disk": 24,
+    "gpu": 0,
+    "out": [
+      "latent/blocks/pilot.npz",
+      "latent/blocks/pilot.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "latent_teacher38.py",
+      "plant38.py"
+    ]
+  },
+  "ntarget_pilot_shift": {
+    "after": [
+      "n_unique"
+    ],
+    "args": [
+      "latent_teacher38.py",
+      "pilot_shift"
+    ],
+    "cpu": 3,
+    "disk": 24,
+    "gpu": 0,
+    "out": [
+      "latent/blocks/pilot_shift.npz",
+      "latent/blocks/pilot_shift.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "latent_teacher38.py",
+      "plant38.py"
+    ]
+  },
+  "ntarget_t00": {
+    "after": [
+      "n_unique"
+    ],
+    "args": [
+      "latent_teacher38.py",
+      "t00"
+    ],
+    "cpu": 3,
+    "disk": 24,
+    "gpu": 0,
+    "out": [
+      "latent/blocks/t00.npz",
+      "latent/blocks/t00.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "latent_teacher38.py",
+      "plant38.py"
+    ]
+  },
+  "ntarget_t01": {
+    "after": [
+      "n_unique"
+    ],
+    "args": [
+      "latent_teacher38.py",
+      "t01"
+    ],
+    "cpu": 3,
+    "disk": 24,
+    "gpu": 0,
+    "out": [
+      "latent/blocks/t01.npz",
+      "latent/blocks/t01.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "latent_teacher38.py",
+      "plant38.py"
+    ]
+  },
+  "ntarget_t02": {
+    "after": [
+      "n_unique"
+    ],
+    "args": [
+      "latent_teacher38.py",
+      "t02"
+    ],
+    "cpu": 3,
+    "disk": 24,
+    "gpu": 0,
+    "out": [
+      "latent/blocks/t02.npz",
+      "latent/blocks/t02.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "latent_teacher38.py",
+      "plant38.py"
+    ]
+  },
+  "ntarget_t03": {
+    "after": [
+      "n_unique"
+    ],
+    "args": [
+      "latent_teacher38.py",
+      "t03"
+    ],
+    "cpu": 3,
+    "disk": 24,
+    "gpu": 0,
+    "out": [
+      "latent/blocks/t03.npz",
+      "latent/blocks/t03.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "latent_teacher38.py",
+      "plant38.py"
+    ]
+  },
+  "ntarget_t04": {
+    "after": [
+      "n_unique"
+    ],
+    "args": [
+      "latent_teacher38.py",
+      "t04"
+    ],
+    "cpu": 3,
+    "disk": 24,
+    "gpu": 0,
+    "out": [
+      "latent/blocks/t04.npz",
+      "latent/blocks/t04.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "latent_teacher38.py",
+      "plant38.py"
+    ]
+  },
+  "ntarget_t05": {
+    "after": [
+      "n_unique"
+    ],
+    "args": [
+      "latent_teacher38.py",
+      "t05"
+    ],
+    "cpu": 3,
+    "disk": 24,
+    "gpu": 0,
+    "out": [
+      "latent/blocks/t05.npz",
+      "latent/blocks/t05.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "latent_teacher38.py",
+      "plant38.py"
+    ]
+  },
+  "ntarget_t06": {
+    "after": [
+      "n_unique"
+    ],
+    "args": [
+      "latent_teacher38.py",
+      "t06"
+    ],
+    "cpu": 3,
+    "disk": 24,
+    "gpu": 0,
+    "out": [
+      "latent/blocks/t06.npz",
+      "latent/blocks/t06.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "latent_teacher38.py",
+      "plant38.py"
+    ]
+  },
+  "ntarget_t07": {
+    "after": [
+      "n_unique"
+    ],
+    "args": [
+      "latent_teacher38.py",
+      "t07"
+    ],
+    "cpu": 3,
+    "disk": 24,
+    "gpu": 0,
+    "out": [
+      "latent/blocks/t07.npz",
+      "latent/blocks/t07.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "latent_teacher38.py",
+      "plant38.py"
+    ]
+  },
+  "ntarget_t08": {
+    "after": [
+      "n_unique"
+    ],
+    "args": [
+      "latent_teacher38.py",
+      "t08"
+    ],
+    "cpu": 3,
+    "disk": 24,
+    "gpu": 0,
+    "out": [
+      "latent/blocks/t08.npz",
+      "latent/blocks/t08.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "latent_teacher38.py",
+      "plant38.py"
+    ]
+  },
+  "ntarget_t09": {
+    "after": [
+      "n_unique"
+    ],
+    "args": [
+      "latent_teacher38.py",
+      "t09"
+    ],
+    "cpu": 3,
+    "disk": 24,
+    "gpu": 0,
+    "out": [
+      "latent/blocks/t09.npz",
+      "latent/blocks/t09.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "latent_teacher38.py",
+      "plant38.py"
+    ]
+  },
+  "ntarget_t10": {
+    "after": [
+      "n_unique"
+    ],
+    "args": [
+      "latent_teacher38.py",
+      "t10"
+    ],
+    "cpu": 3,
+    "disk": 24,
+    "gpu": 0,
+    "out": [
+      "latent/blocks/t10.npz",
+      "latent/blocks/t10.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "latent_teacher38.py",
+      "plant38.py"
+    ]
+  },
+  "ntarget_t11": {
+    "after": [
+      "n_unique"
+    ],
+    "args": [
+      "latent_teacher38.py",
+      "t11"
+    ],
+    "cpu": 3,
+    "disk": 24,
+    "gpu": 0,
+    "out": [
+      "latent/blocks/t11.npz",
+      "latent/blocks/t11.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "latent_teacher38.py",
+      "plant38.py"
+    ]
+  },
+  "ntarget_t12": {
+    "after": [
+      "n_unique"
+    ],
+    "args": [
+      "latent_teacher38.py",
+      "t12"
+    ],
+    "cpu": 3,
+    "disk": 24,
+    "gpu": 0,
+    "out": [
+      "latent/blocks/t12.npz",
+      "latent/blocks/t12.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "latent_teacher38.py",
+      "plant38.py"
+    ]
+  },
+  "ntarget_t13": {
+    "after": [
+      "n_unique"
+    ],
+    "args": [
+      "latent_teacher38.py",
+      "t13"
+    ],
+    "cpu": 3,
+    "disk": 24,
+    "gpu": 0,
+    "out": [
+      "latent/blocks/t13.npz",
+      "latent/blocks/t13.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "latent_teacher38.py",
+      "plant38.py"
+    ]
+  },
+  "ntarget_t14": {
+    "after": [
+      "n_unique"
+    ],
+    "args": [
+      "latent_teacher38.py",
+      "t14"
+    ],
+    "cpu": 3,
+    "disk": 24,
+    "gpu": 0,
+    "out": [
+      "latent/blocks/t14.npz",
+      "latent/blocks/t14.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "latent_teacher38.py",
+      "plant38.py"
+    ]
+  },
+  "ntarget_t15": {
+    "after": [
+      "n_unique"
+    ],
+    "args": [
+      "latent_teacher38.py",
+      "t15"
+    ],
+    "cpu": 3,
+    "disk": 24,
+    "gpu": 0,
+    "out": [
+      "latent/blocks/t15.npz",
+      "latent/blocks/t15.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "latent_teacher38.py",
+      "plant38.py"
+    ]
+  },
+  "ntarget_t16": {
+    "after": [
+      "n_unique"
+    ],
+    "args": [
+      "latent_teacher38.py",
+      "t16"
+    ],
+    "cpu": 3,
+    "disk": 24,
+    "gpu": 0,
+    "out": [
+      "latent/blocks/t16.npz",
+      "latent/blocks/t16.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "latent_teacher38.py",
+      "plant38.py"
+    ]
+  },
+  "ntarget_t17": {
+    "after": [
+      "n_unique"
+    ],
+    "args": [
+      "latent_teacher38.py",
+      "t17"
+    ],
+    "cpu": 3,
+    "disk": 24,
+    "gpu": 0,
+    "out": [
+      "latent/blocks/t17.npz",
+      "latent/blocks/t17.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "latent_teacher38.py",
+      "plant38.py"
+    ]
+  },
+  "ntarget_t18": {
+    "after": [
+      "n_unique"
+    ],
+    "args": [
+      "latent_teacher38.py",
+      "t18"
+    ],
+    "cpu": 3,
+    "disk": 24,
+    "gpu": 0,
+    "out": [
+      "latent/blocks/t18.npz",
+      "latent/blocks/t18.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "latent_teacher38.py",
+      "plant38.py"
+    ]
+  },
+  "ntarget_t19": {
+    "after": [
+      "n_unique"
+    ],
+    "args": [
+      "latent_teacher38.py",
+      "t19"
+    ],
+    "cpu": 3,
+    "disk": 24,
+    "gpu": 0,
+    "out": [
+      "latent/blocks/t19.npz",
+      "latent/blocks/t19.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "latent_teacher38.py",
+      "plant38.py"
+    ]
+  },
+  "ntarget_t20": {
+    "after": [
+      "n_unique"
+    ],
+    "args": [
+      "latent_teacher38.py",
+      "t20"
+    ],
+    "cpu": 3,
+    "disk": 24,
+    "gpu": 0,
+    "out": [
+      "latent/blocks/t20.npz",
+      "latent/blocks/t20.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "latent_teacher38.py",
+      "plant38.py"
+    ]
+  },
+  "ntarget_t21": {
+    "after": [
+      "n_unique"
+    ],
+    "args": [
+      "latent_teacher38.py",
+      "t21"
+    ],
+    "cpu": 3,
+    "disk": 24,
+    "gpu": 0,
+    "out": [
+      "latent/blocks/t21.npz",
+      "latent/blocks/t21.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "latent_teacher38.py",
+      "plant38.py"
+    ]
+  },
+  "ntarget_t22": {
+    "after": [
+      "n_unique"
+    ],
+    "args": [
+      "latent_teacher38.py",
+      "t22"
+    ],
+    "cpu": 3,
+    "disk": 24,
+    "gpu": 0,
+    "out": [
+      "latent/blocks/t22.npz",
+      "latent/blocks/t22.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "latent_teacher38.py",
+      "plant38.py"
+    ]
+  },
+  "ntarget_t23": {
+    "after": [
+      "n_unique"
+    ],
+    "args": [
+      "latent_teacher38.py",
+      "t23"
+    ],
+    "cpu": 3,
+    "disk": 24,
+    "gpu": 0,
+    "out": [
+      "latent/blocks/t23.npz",
+      "latent/blocks/t23.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "latent_teacher38.py",
+      "plant38.py"
+    ]
+  },
+  "ntarget_t24": {
+    "after": [
+      "n_unique"
+    ],
+    "args": [
+      "latent_teacher38.py",
+      "t24"
+    ],
+    "cpu": 3,
+    "disk": 24,
+    "gpu": 0,
+    "out": [
+      "latent/blocks/t24.npz",
+      "latent/blocks/t24.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "latent_teacher38.py",
+      "plant38.py"
+    ]
+  },
+  "ntarget_t25": {
+    "after": [
+      "n_unique"
+    ],
+    "args": [
+      "latent_teacher38.py",
+      "t25"
+    ],
+    "cpu": 3,
+    "disk": 24,
+    "gpu": 0,
+    "out": [
+      "latent/blocks/t25.npz",
+      "latent/blocks/t25.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "latent_teacher38.py",
+      "plant38.py"
+    ]
+  },
+  "ntarget_t26": {
+    "after": [
+      "n_unique"
+    ],
+    "args": [
+      "latent_teacher38.py",
+      "t26"
+    ],
+    "cpu": 3,
+    "disk": 24,
+    "gpu": 0,
+    "out": [
+      "latent/blocks/t26.npz",
+      "latent/blocks/t26.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "latent_teacher38.py",
+      "plant38.py"
+    ]
+  },
+  "ntarget_t27": {
+    "after": [
+      "n_unique"
+    ],
+    "args": [
+      "latent_teacher38.py",
+      "t27"
+    ],
+    "cpu": 3,
+    "disk": 24,
+    "gpu": 0,
+    "out": [
+      "latent/blocks/t27.npz",
+      "latent/blocks/t27.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "latent_teacher38.py",
+      "plant38.py"
+    ]
+  },
+  "ntarget_t28": {
+    "after": [
+      "n_unique"
+    ],
+    "args": [
+      "latent_teacher38.py",
+      "t28"
+    ],
+    "cpu": 3,
+    "disk": 24,
+    "gpu": 0,
+    "out": [
+      "latent/blocks/t28.npz",
+      "latent/blocks/t28.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "latent_teacher38.py",
+      "plant38.py"
+    ]
+  },
+  "ntarget_t29": {
+    "after": [
+      "n_unique"
+    ],
+    "args": [
+      "latent_teacher38.py",
+      "t29"
+    ],
+    "cpu": 3,
+    "disk": 24,
+    "gpu": 0,
+    "out": [
+      "latent/blocks/t29.npz",
+      "latent/blocks/t29.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "latent_teacher38.py",
+      "plant38.py"
+    ]
+  },
+  "ntarget_t30": {
+    "after": [
+      "n_unique"
+    ],
+    "args": [
+      "latent_teacher38.py",
+      "t30"
+    ],
+    "cpu": 3,
+    "disk": 24,
+    "gpu": 0,
+    "out": [
+      "latent/blocks/t30.npz",
+      "latent/blocks/t30.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "latent_teacher38.py",
+      "plant38.py"
+    ]
+  },
+  "ntarget_t31": {
+    "after": [
+      "n_unique"
+    ],
+    "args": [
+      "latent_teacher38.py",
+      "t31"
+    ],
+    "cpu": 3,
+    "disk": 24,
+    "gpu": 0,
+    "out": [
+      "latent/blocks/t31.npz",
+      "latent/blocks/t31.json"
+    ],
+    "ram": 2300,
+    "sources": [
+      "core38.py",
+      "latent_data38.py",
+      "latent_teacher38.py",
+      "plant38.py"
+    ]
+  }
+}
