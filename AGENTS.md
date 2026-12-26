@@ -1,6 +1,6 @@
 # ActuatorScope 协作约定
 
-**AS-R38R14 · D57 合成开发**　扩展验证继续使用自采 AK60、PiPER-H 和公开 OMX。已按文件摘要区分砝码、自由运动和独立测力。 [本项依据](experiments/r38/real_extension.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
+**AS-R38R15 · D57 合成开发**　六轴已按任务整族互留，AK60 的 11 个版本通过命令前缀核对。两项只验证实测可见输出。 [本项依据](experiments/r38/real_extension.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
 
 只用现有受控 RUN 的 r38 目录和 tools/r38、experiments/r38。R37 历史只读，1 项签收报错、3 项受阻，已做[跨波次核验](experiments/r38/r37_ledger.json)。不要重启旧队列。每项工作同步现行入口和当日日志。
 

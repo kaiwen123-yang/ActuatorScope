@@ -1,0 +1,27 @@
+{
+  "cuts": 32,
+  "identical": 4,
+  "methods": [
+    "belief",
+    "point",
+    "nodiff",
+    "neural",
+    "history",
+    "signals",
+    "map",
+    "collapse",
+    "uniform",
+    "zeroext",
+    "blind4"
+  ],
+  "source": {
+    "code": {
+      "tools/r38/latent_ak38.py": "e61ee219839be3a9d3cec6ffa2d6c74b40aa37719f86af289aacc0459fb92fda",
+      "tools/r38/latent_predict38.py": "62b11fef684a7d7c8f0f79c3af369aadc1e067c811e02bf7a5f3cc12050dcaa2",
+      "tools/r38/real_calibrate38.py": "eec15ef908d998fbd69859a77e244531a9065faad67f1c7dc4079c98d4b42bf5",
+      "tools/r38/transfer38.py": "878d14e5bb526ae10d02d06c047d773eb4ebaa0c0cdfcf01abc597d2f0384c52"
+    },
+    "readout": "9c446be424fef9ff2b4c4bf4b3d1a64c365b1e42d5795d175f8b1eabb5ae0d8a",
+    "version": "61b312ee05c08dc00b94a95b5eed018f9eb158f2325635f04daba695eb1272a1"
+  }
+}
