@@ -1,0 +1,65 @@
+{
+  "6101": {
+    "bank": "fb170d491707e05aad903cbc4a0760cf7eb5c93de9fe0cc7db9255acdb5be41b",
+    "files": {
+      "direct": "5464c544b4b52ce32ac6886be25c6c80c5c5eab31ed54684c123bcf071226d5d",
+      "drive": "3e09a197e2aedddb010b5956b3d8df1a57c8b6236c59ac3d8061634c884b7c94",
+      "fixedmass": "ac08d9f5b41cafce0420a1c45bf93631be1edb4f1267785df55acc42b8238bcb",
+      "friction": "0a3f482fc08e3b71784b4c4e3ab0b3b49cd332516ac55e452e7efbd19354712f",
+      "inertia": "6ed92cb9bee87709b4c210bf79ace5884dc31f321695b1de07688b7e92ed3d6f",
+      "joint": "7b70a2d138870c9e6cc5a0324faa453c902b5eaddf48973befd484e5fdd6081e",
+      "last4": "e8114c3e8e54a7776682b53773a1e513d9418f49672ea0df4887370cfdbfa29f",
+      "no_write": "eb79e8e34347c0b708fa00691828e92edce9e3d6368fc12df8eeb692dd4006c4",
+      "preview_torque": "2008962fe151d0bb3e94050c2685812bf3df45682db5b1b3adeebc161b5eb355",
+      "retain": "68a59eb5bdfe71beafef206f1d0be3809821ab0b9dcf24edc4e4205318c78994",
+      "torque": "268fe94c2fc454a97d2289f9b75d4b8e9a2b2840cf3d47030655a7f31bfea724"
+    },
+    "source": {
+      "tools/r38/model38.py": "3fd2ccc8b417fc04a32c1003a1daa16ac75409b1aa9030d633238c6e64254365",
+      "tools/r38/revision_audit38.py": "90208cbe95254e4314deb00e8744b2f7a015adf3074659928d7e1b2cf70a20cf"
+    },
+    "weight": "aeaf4597f0a6ecdae5f9696ff81e0a8c534d38ac2c4fef1daecdec6117d6aad1"
+  },
+  "6102": {
+    "bank": "fb170d491707e05aad903cbc4a0760cf7eb5c93de9fe0cc7db9255acdb5be41b",
+    "files": {
+      "direct": "51c37553ae608229d7bae72fd58dcd1547038e5d496009da33345950f7646501",
+      "drive": "05b39c2771de5c262780b23f653e904dc6b877cdf570240ad22f6d6770a7b3c3",
+      "fixedmass": "fde1bdae8efcd0070be9f63ef498ceeeffe86c92ae4f2ecb449141e04d6fa72a",
+      "friction": "10ddc2b6f377565e44c29df6a6ac58a7221fecb7384a15d23226bdddaea0753b",
+      "inertia": "be9fe07cadd1d3080b8968f2ff097d600ccdc6157afa893fa502f95c56f770fa",
+      "joint": "7139c3967b28c4c1f388013c2edf2f50d25d17387c4503d9440d2c4376b7aed8",
+      "last4": "8ec62763ab7256aa16ef25cd6658e871572f4c2dcb0ce5f58d1b547d7d0c716a",
+      "no_write": "12f54b3ed24949642fbad40dc6d2045f876c6ed68dc98db66109e6819a367565",
+      "preview_torque": "f4b1ce42646bf7870f66e1e50b90a232842077058a8469dcfcb257e032617191",
+      "retain": "03d500632f008f4a1f7d6d3424869193f358cd73a2069e216d86c16089bb9d30",
+      "torque": "55f692dc975471100ecff58a95c9d293c997540fc1941a1af7469e5b7ff38de8"
+    },
+    "source": {
+      "tools/r38/model38.py": "3fd2ccc8b417fc04a32c1003a1daa16ac75409b1aa9030d633238c6e64254365",
+      "tools/r38/revision_audit38.py": "90208cbe95254e4314deb00e8744b2f7a015adf3074659928d7e1b2cf70a20cf"
+    },
+    "weight": "94ca967b8dd466436e3bf2a5d14e8aed0200f9e6abeda4c611a2263da94c355c"
+  },
+  "6103": {
+    "bank": "fb170d491707e05aad903cbc4a0760cf7eb5c93de9fe0cc7db9255acdb5be41b",
+    "files": {
+      "direct": "59f0007ad941bb5cbcbba2e95c0c7a3ce7c62db436e23b985b75922ea2e14312",
+      "drive": "5cebef3de775f53597bd5b1b08c5b3d089f06dada0696c31bcbf7e541601c821",
+      "fixedmass": "84cfc9b52e2b2d8654ffd47d4e25db7ca639c97c4bdf2e2f2d27f5331b32efe0",
+      "friction": "09021188d136a67c195055d19ebab507cb0340f2cc78e9e14888956f8c38fe82",
+      "inertia": "dda83d1c5ac26aa6cd35341257f878f87e95cead203a70a640ea5f731e41c5e2",
+      "joint": "d2cf5299ac1f8ea2c1bd4eba77aca923945eff466129bc36b8e20ff3dee8354b",
+      "last4": "6b3045e6ce7435d3c804db5de09b668ce92da5d003b4d015a5ca83bceb51f280",
+      "no_write": "8fe9fddaf9f18222a11fc664520a7acf91f3ead6a7362d74df31d00069b564c0",
+      "preview_torque": "32968c94bd4c6eaddbfe4000c16d23de22894b60529fc53fb2c26a0d1854a8ad",
+      "retain": "8e1beab6aa167e217cb0999655b840e55f6b40771e198bd0d1763e65aa0be9cf",
+      "torque": "c57ca0199f031ad181b88ee81483606c02305f845c774ad3d1681b47ab49ab0b"
+    },
+    "source": {
+      "tools/r38/model38.py": "3fd2ccc8b417fc04a32c1003a1daa16ac75409b1aa9030d633238c6e64254365",
+      "tools/r38/revision_audit38.py": "90208cbe95254e4314deb00e8744b2f7a015adf3074659928d7e1b2cf70a20cf"
+    },
+    "weight": "991f7cd82d57152bd0880ffb6a00dcb58996ff6a8fd5ea353be36fe447dda62d"
+  }
+}
