@@ -1,6 +1,6 @@
 # 在发指令以前，预报电机会怎样带动负载
 
-**AS-R38A0 · D57 合成开发**　外力矩符号、分段续算与先导标定已核对，数据图待执行。 [本项依据](experiments/r38/data.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
+**AS-R38A1 · D57 合成开发**　数据图已通过 106/106 任务与 262/262 文件校验。 [本项依据](experiments/r38/data.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
 
 ## R37 及更早记录，按原日期理解
 
