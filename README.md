@@ -1,6 +1,6 @@
 # ActuatorScope
 
-**AS-R38C3 · D57 合成开发**　闭环分支逐份验收，逐父配对与失误分解等待全部执行。 [本项依据](experiments/r38/loop.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
+**AS-R38C4 · D57 合成开发**　单实例与批量重放在 96 次先导查询选案一致，实测时长重演独立进行。 [本项依据](experiments/r38/service.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
 
 ## R37 及更早记录，按原日期理解
 

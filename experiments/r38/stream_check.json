@@ -1,0 +1,56 @@
+[
+  {
+    "current_max_A": 4.76837158203125e-07,
+    "different": 0,
+    "first_max": 3.5762786865234375e-07,
+    "method": "joint",
+    "q_max_mrad": 2.2351741790771484e-05,
+    "queries": 16,
+    "shaft_max_Nm": 1.7881393432617188e-07
+  },
+  {
+    "current_max_A": 4.76837158203125e-07,
+    "different": 0,
+    "first_max": 2.384185791015625e-07,
+    "method": "plain",
+    "q_max_mrad": 2.2351741790771484e-05,
+    "queries": 16,
+    "shaft_max_Nm": 2.384185791015625e-07
+  },
+  {
+    "current_max_A": 2.384185791015625e-07,
+    "different": 0,
+    "first_max": 1.1920928955078125e-07,
+    "method": "gru",
+    "q_max_mrad": 2.2351741790771484e-05,
+    "queries": 16,
+    "shaft_max_Nm": 1.1920928955078125e-07
+  },
+  {
+    "current_max_A": 1.1920928955078125e-07,
+    "different": 0,
+    "first_max": 1.1920928955078125e-07,
+    "method": "hot",
+    "q_max_mrad": 1.4901161193847656e-05,
+    "queries": 16,
+    "shaft_max_Nm": 1.1920928955078125e-07
+  },
+  {
+    "current_max_A": 3.5762786865234375e-07,
+    "different": 0,
+    "first_max": 3.5762786865234375e-07,
+    "method": "full",
+    "q_max_mrad": 1.4901161193847656e-05,
+    "queries": 16,
+    "shaft_max_Nm": 1.7881393432617188e-07
+  },
+  {
+    "current_max_A": 2.384185791015625e-07,
+    "different": 0,
+    "first_max": 3.5762786865234375e-07,
+    "method": "weighted",
+    "q_max_mrad": 2.9802322387695312e-05,
+    "queries": 16,
+    "shaft_max_Nm": 1.1920928955078125e-07
+  }
+]
