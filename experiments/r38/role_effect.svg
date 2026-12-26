@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="789" viewBox="0 0 1200 789" role="img" aria-labelledby="title desc">
+<title id="title">逐世界计算改变了哪一步的控制收益</title>
+<desc id="desc">六组同时区间。80 ms 名义等待下，逐解释生成在五组改善跟踪，而逐解释负担筛选六组跟踪均退步，排序接近零。</desc>
+<style>text{font-family:Inter,"Noto Sans CJK SC","Microsoft YaHei","PingFang SC",sans-serif;font-variant-numeric:tabular-nums}</style>
+<rect x="0" y="0" width="1200" height="789" fill="#FFFFFF" rx="0"/>
+<rect x="0" y="0" width="1200" height="8" fill="#007660" rx="0"/>
+<text x="42.00" y="49.00" font-size="16" fill="#007660" font-weight="650" text-anchor="start">ActuatorScope   /   09    C   三处切换</text>
+<text x="1158.00" y="49.00" font-size="15" fill="#5A6F7D" font-weight="400" text-anchor="end">R38     ·     开发证据     /     2026.12.26</text>
+<text x="42.00" y="100.00" font-size="33" fill="#102F3E" font-weight="650" text-anchor="start">逐世界计算改变了哪一步的控制收益</text>
+<text x="42.00" y="137.00" font-size="18" fill="#3E5869" font-weight="400" text-anchor="start">同一组机电估计，在生成、排序和负担筛选中分别换用单状态或六份解释。横轴为跟踪改善的变化量。</text>
+<circle cx="54.00" cy="180" r="5" fill="#007660" stroke="#007660" stroke-width="2.6"/>
+<text x="70.00" y="186.00" font-size="17" fill="#3E5869" font-weight="400" text-anchor="start">生成方向</text>
+<rect x="224" y="175" width="10" height="10" fill="#1E5F9C" rx="0"/>
+<text x="245.00" y="186.00" font-size="17" fill="#3E5869" font-weight="400" text-anchor="start">跟踪排序</text>
+<circle cx="404.00" cy="180" r="5" fill="#AB431F" stroke="#AB431F" stroke-width="2.6"/>
+<text x="420.00" y="186.00" font-size="17" fill="#3E5869" font-weight="400" text-anchor="start">负担筛选</text>
+<text x="1150.00" y="186.00" font-size="17" fill="#3E5869" font-weight="400" text-anchor="end">80 ms 等待，未加额外判别器    /    mrad</text>
+<line x1="307.75" y1="251.00" x2="307.75" y2="628.00" stroke="#D9E5E8" stroke-width="1.0" stroke-linecap="round"/>
+<text x="307.75" y="235.00" font-size="15" fill="#3E5869" font-weight="400" text-anchor="middle">−0.7</text>
+<line x1="466.75" y1="251.00" x2="466.75" y2="628.00" stroke="#D9E5E8" stroke-width="1.0" stroke-linecap="round"/>
+<text x="466.75" y="235.00" font-size="15" fill="#3E5869" font-weight="400" text-anchor="middle">−0.5</text>
+<line x1="625.75" y1="251.00" x2="625.75" y2="628.00" stroke="#D9E5E8" stroke-width="1.0" stroke-linecap="round"/>
+<text x="625.75" y="235.00" font-size="15" fill="#3E5869" font-weight="400" text-anchor="middle">−0.3</text>
+<line x1="784.75" y1="251.00" x2="784.75" y2="628.00" stroke="#D9E5E8" stroke-width="1.0" stroke-linecap="round"/>
+<text x="784.75" y="235.00" font-size="15" fill="#3E5869" font-weight="400" text-anchor="middle">−0.1</text>
+<line x1="864.25" y1="251.00" x2="864.25" y2="628.00" stroke="#102F3E" stroke-width="1.5" stroke-linecap="round"/>
+<text x="864.25" y="235.00" font-size="15" fill="#3E5869" font-weight="400" text-anchor="middle">0</text>
+<line x1="943.75" y1="251.00" x2="943.75" y2="628.00" stroke="#D9E5E8" stroke-width="1.0" stroke-linecap="round"/>
+<text x="943.75" y="235.00" font-size="15" fill="#3E5869" font-weight="400" text-anchor="middle">0.1</text>
+<line x1="1102.75" y1="251.00" x2="1102.75" y2="628.00" stroke="#D9E5E8" stroke-width="1.0" stroke-linecap="round"/>
+<text x="1102.75" y="235.00" font-size="15" fill="#3E5869" font-weight="400" text-anchor="middle">0.3</text>
+<text x="49.00" y="286.00" font-size="18" fill="#102F3E" font-weight="550" text-anchor="start">普通</text>
+<line x1="871.54" y1="266.00" x2="987.42" y2="266.00" stroke="#007660" stroke-width="2.0" stroke-linecap="round"/>
+<circle cx="929.48" cy="266" r="4" fill="#007660" stroke="#007660" stroke-width="2.6"/>
+<line x1="860.12" y1="280.00" x2="871.11" y2="280.00" stroke="#1E5F9C" stroke-width="2.0" stroke-linecap="round"/>
+<rect x="861.62" y="276" width="8" height="8" fill="#1E5F9C" rx="0"/>
+<line x1="443.98" y1="294.00" x2="676.54" y2="294.00" stroke="#AB431F" stroke-width="2.0" stroke-linecap="round"/>
+<circle cx="560.26" cy="294" r="4" fill="#AB431F" stroke="#AB431F" stroke-width="2.6"/>
+<text x="49.00" y="349.00" font-size="18" fill="#102F3E" font-weight="550" text-anchor="start">重载</text>
+<line x1="873.17" y1="329.00" x2="1048.13" y2="329.00" stroke="#007660" stroke-width="2.0" stroke-linecap="round"/>
+<circle cx="960.65" cy="329" r="4" fill="#007660" stroke="#007660" stroke-width="2.6"/>
+<line x1="858.86" y1="343.00" x2="881.24" y2="343.00" stroke="#1E5F9C" stroke-width="2.0" stroke-linecap="round"/>
+<rect x="866.05" y="339" width="8" height="8" fill="#1E5F9C" rx="0"/>
+<line x1="295.43" y1="357.00" x2="603.06" y2="357.00" stroke="#AB431F" stroke-width="2.0" stroke-linecap="round"/>
+<circle cx="449.24" cy="357" r="4" fill="#AB431F" stroke="#AB431F" stroke-width="2.6"/>
+<text x="49.00" y="412.00" font-size="18" fill="#102F3E" font-weight="550" text-anchor="start">重启多变</text>
+<line x1="846.43" y1="392.00" x2="933.94" y2="392.00" stroke="#007660" stroke-width="2.0" stroke-linecap="round"/>
+<circle cx="890.18" cy="392" r="4" fill="#007660" stroke="#007660" stroke-width="2.6"/>
+<line x1="861.69" y1="406.00" x2="867.81" y2="406.00" stroke="#1E5F9C" stroke-width="2.0" stroke-linecap="round"/>
+<rect x="860.75" y="402" width="8" height="8" fill="#1E5F9C" rx="0"/>
+<line x1="615.04" y1="420.00" x2="756.88" y2="420.00" stroke="#AB431F" stroke-width="2.0" stroke-linecap="round"/>
+<circle cx="685.96" cy="420" r="4" fill="#AB431F" stroke="#AB431F" stroke-width="2.6"/>
+<text x="49.00" y="475.00" font-size="18" fill="#102F3E" font-weight="550" text-anchor="start">未来变化</text>
+<line x1="871.23" y1="455.00" x2="1009.23" y2="455.00" stroke="#007660" stroke-width="2.0" stroke-linecap="round"/>
+<circle cx="940.23" cy="455" r="4" fill="#007660" stroke="#007660" stroke-width="2.6"/>
+<line x1="862.21" y1="469.00" x2="868.94" y2="469.00" stroke="#1E5F9C" stroke-width="2.0" stroke-linecap="round"/>
+<rect x="861.58" y="465" width="8" height="8" fill="#1E5F9C" rx="0"/>
+<line x1="515.89" y1="483.00" x2="719.29" y2="483.00" stroke="#AB431F" stroke-width="2.0" stroke-linecap="round"/>
+<circle cx="617.59" cy="483" r="4" fill="#AB431F" stroke="#AB431F" stroke-width="2.6"/>
+<text x="49.00" y="538.00" font-size="18" fill="#102F3E" font-weight="550" text-anchor="start">混合外矩</text>
+<line x1="876.02" y1="518.00" x2="982.87" y2="518.00" stroke="#007660" stroke-width="2.0" stroke-linecap="round"/>
+<circle cx="929.44" cy="518" r="4" fill="#007660" stroke="#007660" stroke-width="2.6"/>
+<line x1="855.64" y1="532.00" x2="872.23" y2="532.00" stroke="#1E5F9C" stroke-width="2.0" stroke-linecap="round"/>
+<rect x="859.93" y="528" width="8" height="8" fill="#1E5F9C" rx="0"/>
+<line x1="471.63" y1="546.00" x2="663.97" y2="546.00" stroke="#AB431F" stroke-width="2.0" stroke-linecap="round"/>
+<circle cx="567.80" cy="546" r="4" fill="#AB431F" stroke="#AB431F" stroke-width="2.6"/>
+<text x="49.00" y="601.00" font-size="18" fill="#102F3E" font-weight="550" text-anchor="start">独立外矩</text>
+<line x1="870.24" y1="581.00" x2="998.32" y2="581.00" stroke="#007660" stroke-width="2.0" stroke-linecap="round"/>
+<circle cx="934.28" cy="581" r="4" fill="#007660" stroke="#007660" stroke-width="2.6"/>
+<line x1="857.58" y1="595.00" x2="872.31" y2="595.00" stroke="#1E5F9C" stroke-width="2.0" stroke-linecap="round"/>
+<rect x="860.95" y="591" width="8" height="8" fill="#1E5F9C" rx="0"/>
+<line x1="445.61" y1="609.00" x2="646.45" y2="609.00" stroke="#AB431F" stroke-width="2.0" stroke-linecap="round"/>
+<circle cx="546.03" cy="609" r="4" fill="#AB431F" stroke="#AB431F" stroke-width="2.6"/>
+<text x="265.00" y="671.00" font-size="17" fill="#AB431F" font-weight="400" text-anchor="start">←  跟踪变差</text>
+<text x="1100.00" y="671.00" font-size="17" fill="#007660" font-weight="400" text-anchor="end">跟踪变好  →</text>
+<line x1="42.00" y1="708.00" x2="1158.00" y2="708.00" stroke="#D9E5E8" stroke-width="1.7" stroke-linecap="round"/>
+<text x="42.00" y="741.00" font-size="16" fill="#3E5869" font-weight="400" text-anchor="start">点为保持其余两处等权时，改用六世界相对先平均状态的差。线为 630 项族校正区间，每组 512 父。</text>
+<text x="42.00" y="770.00" font-size="14" fill="#5A6F7D" font-weight="400" text-anchor="start">依据   AS-R38J17    /    factor_effects.csv    /    受损概率和条件风险另判</text>
+</svg>

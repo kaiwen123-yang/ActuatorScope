@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="718" viewBox="0 0 1200 718" role="img" aria-labelledby="title desc">
+<title id="title">一次收包，怎样改变还来得及发出的命令</title>
+<desc id="desc">按 A 证据、B 机电状态、C 约束动作三步展开。实测只在收到后写入一次。</desc>
+<style>text{font-family:Inter,"Noto Sans CJK SC","Microsoft YaHei","PingFang SC",sans-serif;font-variant-numeric:tabular-nums}</style>
+<rect x="0" y="0" width="1200" height="718" fill="#FFFFFF" rx="0"/>
+<rect x="0" y="0" width="1200" height="8" fill="#007660" rx="0"/>
+<text x="42.00" y="49.00" font-size="16" fill="#007660" font-weight="650" text-anchor="start">ActuatorScope   /   01    联合算法</text>
+<text x="1158.00" y="49.00" font-size="15" fill="#5A6F7D" font-weight="400" text-anchor="end">R38     ·     开发证据     /     2026.12.26</text>
+<text x="42.00" y="100.00" font-size="33" fill="#102F3E" font-weight="650" text-anchor="start">一次收包，怎样改变还来得及发出的命令</text>
+<text x="42.00" y="137.00" font-size="18" fill="#3E5869" font-weight="400" text-anchor="start">候选来自同一份历史。每个试算分支自己产生反馈，最终只有一条真实指令回到电机。</text>
+<rect x="42" y="177" width="1116" height="55" fill="#F1F6F7" rx="7"/>
+<text x="62.00" y="212.00" font-size="19" fill="#102F3E" font-weight="650" text-anchor="start">合法输入</text>
+<text x="199.00" y="212.00" font-size="18" fill="#3E5869" font-weight="400" text-anchor="start">已发命令序列   ·   已到驱动角、速度和电流   ·   48 拍初标   ·   当前参考及可选外环</text>
+<rect x="42" y="264" width="316" height="219" fill="#F1F6F7" rx="7"/>
+<rect x="42" y="264" width="316" height="5" fill="#007660" rx="2"/>
+<text x="62.00" y="307.00" font-size="25" fill="#007660" font-weight="700" text-anchor="start">A</text>
+<text x="104.00" y="307.00" font-size="23" fill="#102F3E" font-weight="650" text-anchor="start">判断证据</text>
+<text x="62.00" y="343.00" font-size="18" fill="#007660" font-weight="550" text-anchor="start">过去能约束什么</text>
+<text x="62.00" y="383.00" font-size="17" fill="#102F3E" font-weight="400" text-anchor="start">① 看已到报文的差异</text>
+<text x="62.00" y="417.00" font-size="17" fill="#102F3E" font-weight="400" text-anchor="start">② 区分外矩、摩擦与驱动</text>
+<text x="62.00" y="451.00" font-size="17" fill="#102F3E" font-weight="400" text-anchor="start">③ 检查下一次可改令时刻</text>
+<rect x="407" y="264" width="377" height="219" fill="#F1F6F7" rx="7"/>
+<rect x="407" y="264" width="377" height="5" fill="#1E5F9C" rx="2"/>
+<text x="427.00" y="307.00" font-size="25" fill="#1E5F9C" font-weight="700" text-anchor="start">B</text>
+<text x="469.00" y="307.00" font-size="23" fill="#102F3E" font-weight="650" text-anchor="start">恢复与推进</text>
+<text x="427.00" y="343.00" font-size="18" fill="#1E5F9C" font-weight="550" text-anchor="start">同一状态预报运动和力矩</text>
+<text x="427.00" y="383.00" font-size="17" fill="#102F3E" font-weight="400" text-anchor="start">① 恢复状态及多种相容解释</text>
+<text x="427.00" y="417.00" font-size="17" fill="#102F3E" font-weight="400" text-anchor="start">② 沿每个候选推进驱动和负载</text>
+<text x="427.00" y="451.00" font-size="17" fill="#102F3E" font-weight="400" text-anchor="start">③ 输出角度、传动轴矩和虚拟报文</text>
+<rect x="833" y="264" width="325" height="219" fill="#F1F6F7" rx="7"/>
+<rect x="833" y="264" width="325" height="5" fill="#AB431F" rx="2"/>
+<text x="853.00" y="307.00" font-size="25" fill="#AB431F" font-weight="700" text-anchor="start">C</text>
+<text x="895.00" y="307.00" font-size="23" fill="#102F3E" font-weight="650" text-anchor="start">比较并执行</text>
+<text x="853.00" y="343.00" font-size="18" fill="#AB431F" font-weight="550" text-anchor="start">哪条策略值得换</text>
+<text x="853.00" y="383.00" font-size="17" fill="#102F3E" font-weight="400" text-anchor="start">① 比较机理与动作的双差</text>
+<text x="853.00" y="417.00" font-size="17" fill="#102F3E" font-weight="400" text-anchor="start">② 检查跟踪、电流和轴矩</text>
+<text x="853.00" y="451.00" font-size="17" fill="#102F3E" font-weight="400" text-anchor="start">③ 无合格方案时沿用原策略</text>
+<line x1="367.00" y1="374.00" x2="398.00" y2="374.00" stroke="#5A6F7D" stroke-width="2" stroke-linecap="round"/>
+<line x1="390.00" y1="369.00" x2="398.00" y2="374.00" stroke="#5A6F7D" stroke-width="2" stroke-linecap="round"/>
+<line x1="390.00" y1="379.00" x2="398.00" y2="374.00" stroke="#5A6F7D" stroke-width="2" stroke-linecap="round"/>
+<line x1="793.00" y1="374.00" x2="824.00" y2="374.00" stroke="#5A6F7D" stroke-width="2" stroke-linecap="round"/>
+<line x1="816.00" y1="369.00" x2="824.00" y2="374.00" stroke="#5A6F7D" stroke-width="2" stroke-linecap="round"/>
+<line x1="816.00" y1="379.00" x2="824.00" y2="374.00" stroke="#5A6F7D" stroke-width="2" stroke-linecap="round"/>
+<line x1="1003.00" y1="486.00" x2="1003.00" y2="516.00" stroke="#007660" stroke-width="2" stroke-linecap="round"/>
+<line x1="1003.00" y1="516.00" x2="180.00" y2="516.00" stroke="#007660" stroke-width="2" stroke-linecap="round"/>
+<line x1="180.00" y1="516.00" x2="180.00" y2="488.00" stroke="#007660" stroke-width="2" stroke-linecap="round"/>
+<line x1="174.00" y1="496.00" x2="180.00" y2="488.00" stroke="#007660" stroke-width="2" stroke-linecap="round"/>
+<line x1="186.00" y1="496.00" x2="180.00" y2="488.00" stroke="#007660" stroke-width="2" stroke-linecap="round"/>
+<rect x="380" y="498" width="425" height="35" fill="#FFFFFF" rx="0"/>
+<text x="592.00" y="522.00" font-size="17" fill="#007660" font-weight="600" text-anchor="middle">实际发令 → 等待回包 → 仅用新证据更新</text>
+<rect x="42" y="560" width="1116" height="50" fill="#FDF1E9" rx="6"/>
+<text x="61.00" y="592.00" font-size="17" fill="#AB431F" font-weight="650" text-anchor="start">只供训练或评分</text>
+<text x="260.00" y="592.00" font-size="17" fill="#3E5869" font-weight="400" text-anchor="start">内部状态真值   ·   配对臂   ·   改变时刻   ·   未来实测电流与真实命令   ·   事后最佳动作</text>
+<line x1="42.00" y1="637.00" x2="1158.00" y2="637.00" stroke="#D9E5E8" stroke-width="1.7" stroke-linecap="round"/>
+<text x="42.00" y="670.00" font-size="16" fill="#3E5869" font-weight="400" text-anchor="start">核心是部分可观测的神经物理机电模型。当前状态修订、未来预报与实际控制必须在同一时间线上验证。</text>
+<text x="42.00" y="699.00" font-size="14" fill="#5A6F7D" font-weight="400" text-anchor="start">依据   研究定义 abc3_joint.md    /    latent_train.md    /    latent_control_plan.md</text>
+</svg>

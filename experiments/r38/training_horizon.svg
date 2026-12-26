@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="728" viewBox="0 0 1200 728" role="img" aria-labelledby="title desc">
+<title id="title">训练也延长至 50 拍以后，反馈预报的排名发生变化</title>
+<desc id="desc">两图用斜率展示 neural、belief 和 point 的反馈角度误差、传动轴矩误差随训练时域变化，延长训练后 neural 的角度更准。</desc>
+<style>text{font-family:Inter,"Noto Sans CJK SC","Microsoft YaHei","PingFang SC",sans-serif;font-variant-numeric:tabular-nums}</style>
+<rect x="0" y="0" width="1200" height="728" fill="#FFFFFF" rx="0"/>
+<rect x="0" y="0" width="1200" height="8" fill="#007660" rx="0"/>
+<text x="42.00" y="49.00" font-size="16" fill="#007660" font-weight="650" text-anchor="start">ActuatorScope   /   08    B   公平对照</text>
+<text x="1158.00" y="49.00" font-size="15" fill="#5A6F7D" font-weight="400" text-anchor="end">R38     ·     开发证据     /     2026.12.26</text>
+<text x="42.00" y="100.00" font-size="33" fill="#102F3E" font-weight="650" text-anchor="start">训练也延长至 50 拍以后，反馈预报的排名发生变化</text>
+<text x="42.00" y="137.00" font-size="18" fill="#3E5869" font-weight="400" text-anchor="start">测试始终是 50 拍自主反馈。原权重、额外 10 拍监督和额外 50 拍监督，在相同的 4,096 个新父上评分。</text>
+<circle cx="56.00" cy="183" r="5" fill="#AB431F" stroke="#AB431F" stroke-width="2.6"/>
+<text x="74.00" y="189.00" font-size="17" fill="#102F3E" font-weight="400" text-anchor="start">递归对照 neural</text>
+<rect x="337" y="178" width="10" height="10" fill="#1E5F9C" rx="0"/>
+<text x="360.00" y="189.00" font-size="17" fill="#102F3E" font-weight="400" text-anchor="start">多解推进 belief</text>
+<circle cx="628.00" cy="183" r="5" fill="#FFFFFF" stroke="#007660" stroke-width="2.6"/>
+<text x="646.00" y="189.00" font-size="17" fill="#102F3E" font-weight="400" text-anchor="start">先平均状态 point</text>
+<text x="56.00" y="249.00" font-size="21" fill="#102F3E" font-weight="600" text-anchor="start">负载角误差  /  mrad</text>
+<text x="571.00" y="249.00" font-size="15" fill="#5A6F7D" font-weight="400" text-anchor="end">越低越好</text>
+<line x1="83.00" y1="552.00" x2="462.00" y2="552.00" stroke="#D9E5E8" stroke-width="1" stroke-linecap="round"/>
+<text x="67.00" y="558.00" font-size="15" fill="#3E5869" font-weight="400" text-anchor="end">2</text>
+<line x1="83.00" y1="480.00" x2="462.00" y2="480.00" stroke="#D9E5E8" stroke-width="1" stroke-linecap="round"/>
+<text x="67.00" y="486.00" font-size="15" fill="#3E5869" font-weight="400" text-anchor="end">3</text>
+<line x1="83.00" y1="408.00" x2="462.00" y2="408.00" stroke="#D9E5E8" stroke-width="1" stroke-linecap="round"/>
+<text x="67.00" y="414.00" font-size="15" fill="#3E5869" font-weight="400" text-anchor="end">4</text>
+<line x1="83.00" y1="336.00" x2="462.00" y2="336.00" stroke="#D9E5E8" stroke-width="1" stroke-linecap="round"/>
+<text x="67.00" y="342.00" font-size="15" fill="#3E5869" font-weight="400" text-anchor="end">5</text>
+<text x="107.00" y="592.00" font-size="17" fill="#3E5869" font-weight="400" text-anchor="middle">原权重</text>
+<text x="258.00" y="592.00" font-size="17" fill="#3E5869" font-weight="400" text-anchor="middle">短监督</text>
+<text x="409.00" y="592.00" font-size="17" fill="#3E5869" font-weight="400" text-anchor="middle">长监督</text>
+<line x1="107.00" y1="339.26" x2="258.00" y2="357.24" stroke="#AB431F" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="258.00" y1="357.24" x2="409.00" y2="508.08" stroke="#AB431F" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="107.00" cy="339.25607410362954" r="5" fill="#AB431F" stroke="#AB431F" stroke-width="2.6"/>
+<circle cx="258.00" cy="357.23571223512295" r="5" fill="#AB431F" stroke="#AB431F" stroke-width="2.6"/>
+<circle cx="409.00" cy="508.0774873179006" r="5" fill="#AB431F" stroke="#AB431F" stroke-width="2.6"/>
+<line x1="417.00" y1="508.08" x2="492.00" y2="509.00" stroke="#AB431F" stroke-width="1.5" stroke-linecap="round"/>
+<text x="563.00" y="514.00" font-size="17" fill="#AB431F" font-weight="600" text-anchor="end">2.610</text>
+<text x="107.00" y="322.26" font-size="16" fill="#AB431F" font-weight="400" text-anchor="middle">4.95</text>
+<text x="258.00" y="340.24" font-size="16" fill="#AB431F" font-weight="400" text-anchor="middle">4.71</text>
+<line x1="107.00" y1="484.47" x2="258.00" y2="486.30" stroke="#1E5F9C" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="258.00" y1="486.30" x2="409.00" y2="496.98" stroke="#1E5F9C" stroke-width="2.2" stroke-linecap="round"/>
+<rect x="102" y="479.4662974522858" width="10" height="10" fill="#1E5F9C" rx="0"/>
+<rect x="253" y="481.29995948959385" width="10" height="10" fill="#1E5F9C" rx="0"/>
+<rect x="404" y="491.9788092519979" width="10" height="10" fill="#1E5F9C" rx="0"/>
+<line x1="417.00" y1="496.98" x2="492.00" y2="441.00" stroke="#1E5F9C" stroke-width="1.5" stroke-linecap="round"/>
+<text x="563.00" y="446.00" font-size="17" fill="#1E5F9C" font-weight="600" text-anchor="end">2.764</text>
+<line x1="107.00" y1="484.16" x2="258.00" y2="485.94" stroke="#007660" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="258.00" y1="485.94" x2="409.00" y2="497.57" stroke="#007660" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="107.00" cy="484.1607164158246" r="5" fill="#FFFFFF" stroke="#007660" stroke-width="2.6"/>
+<circle cx="258.00" cy="485.9418342805544" r="5" fill="#FFFFFF" stroke="#007660" stroke-width="2.6"/>
+<circle cx="409.00" cy="497.5693668891474" r="5" fill="#FFFFFF" stroke="#007660" stroke-width="2.6"/>
+<line x1="417.00" y1="497.57" x2="492.00" y2="475.00" stroke="#007660" stroke-width="1.5" stroke-linecap="round"/>
+<text x="563.00" y="480.00" font-size="17" fill="#007660" font-weight="600" text-anchor="end">2.756</text>
+<text x="626.00" y="249.00" font-size="21" fill="#102F3E" font-weight="600" text-anchor="start">传动轴矩误差  /  mN·m</text>
+<text x="1141.00" y="249.00" font-size="15" fill="#5A6F7D" font-weight="400" text-anchor="end">越低越好</text>
+<line x1="653.00" y1="533.10" x2="1032.00" y2="533.10" stroke="#D9E5E8" stroke-width="1" stroke-linecap="round"/>
+<text x="637.00" y="539.10" font-size="15" fill="#3E5869" font-weight="400" text-anchor="end">45</text>
+<line x1="653.00" y1="470.10" x2="1032.00" y2="470.10" stroke="#D9E5E8" stroke-width="1" stroke-linecap="round"/>
+<text x="637.00" y="476.10" font-size="15" fill="#3E5869" font-weight="400" text-anchor="end">55</text>
+<line x1="653.00" y1="407.10" x2="1032.00" y2="407.10" stroke="#D9E5E8" stroke-width="1" stroke-linecap="round"/>
+<text x="637.00" y="413.10" font-size="15" fill="#3E5869" font-weight="400" text-anchor="end">65</text>
+<line x1="653.00" y1="344.10" x2="1032.00" y2="344.10" stroke="#D9E5E8" stroke-width="1" stroke-linecap="round"/>
+<text x="637.00" y="350.10" font-size="15" fill="#3E5869" font-weight="400" text-anchor="end">75</text>
+<text x="677.00" y="592.00" font-size="17" fill="#3E5869" font-weight="400" text-anchor="middle">原权重</text>
+<text x="828.00" y="592.00" font-size="17" fill="#3E5869" font-weight="400" text-anchor="middle">短监督</text>
+<text x="979.00" y="592.00" font-size="17" fill="#3E5869" font-weight="400" text-anchor="middle">长监督</text>
+<line x1="677.00" y1="333.28" x2="828.00" y2="355.74" stroke="#AB431F" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="828.00" y1="355.74" x2="979.00" y2="502.24" stroke="#AB431F" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="677.00" cy="333.28187430908764" r="5" fill="#AB431F" stroke="#AB431F" stroke-width="2.6"/>
+<circle cx="828.00" cy="355.7396452076652" r="5" fill="#AB431F" stroke="#AB431F" stroke-width="2.6"/>
+<circle cx="979.00" cy="502.2395484240748" r="5" fill="#AB431F" stroke="#AB431F" stroke-width="2.6"/>
+<line x1="987.00" y1="502.24" x2="1062.00" y2="441.00" stroke="#AB431F" stroke-width="1.5" stroke-linecap="round"/>
+<text x="1133.00" y="446.00" font-size="17" fill="#AB431F" font-weight="600" text-anchor="end">49.90</text>
+<text x="677.00" y="316.28" font-size="16" fill="#AB431F" font-weight="400" text-anchor="middle">76.72</text>
+<text x="828.00" y="338.74" font-size="16" fill="#AB431F" font-weight="400" text-anchor="middle">73.15</text>
+<line x1="677.00" y1="492.29" x2="828.00" y2="494.73" stroke="#1E5F9C" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="828.00" y1="494.73" x2="979.00" y2="507.16" stroke="#1E5F9C" stroke-width="2.2" stroke-linecap="round"/>
+<rect x="672" y="487.29295062014677" width="10" height="10" fill="#1E5F9C" rx="0"/>
+<rect x="823" y="489.7303443258266" width="10" height="10" fill="#1E5F9C" rx="0"/>
+<rect x="974" y="502.16454260708406" width="10" height="10" fill="#1E5F9C" rx="0"/>
+<line x1="987.00" y1="507.16" x2="1062.00" y2="509.00" stroke="#1E5F9C" stroke-width="1.5" stroke-linecap="round"/>
+<text x="1133.00" y="514.00" font-size="17" fill="#1E5F9C" font-weight="600" text-anchor="end">49.12</text>
+<line x1="677.00" y1="490.77" x2="828.00" y2="492.91" stroke="#007660" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="828.00" y1="492.91" x2="979.00" y2="506.37" stroke="#007660" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="677.00" cy="490.7747471036109" r="5" fill="#FFFFFF" stroke="#007660" stroke-width="2.6"/>
+<circle cx="828.00" cy="492.9066000630831" r="5" fill="#FFFFFF" stroke="#007660" stroke-width="2.6"/>
+<circle cx="979.00" cy="506.37389729908915" r="5" fill="#FFFFFF" stroke="#007660" stroke-width="2.6"/>
+<line x1="987.00" y1="506.37" x2="1062.00" y2="475.00" stroke="#007660" stroke-width="1.5" stroke-linecap="round"/>
+<text x="1133.00" y="480.00" font-size="17" fill="#007660" font-weight="600" text-anchor="end">49.24</text>
+<text x="42.00" y="625.00" font-size="16" fill="#5A6F7D" font-weight="400" text-anchor="start">点位按原误差绘制。蓝绿两法在部分位置重叠，右侧数值保留差异。</text>
+<line x1="42.00" y1="647.00" x2="1158.00" y2="647.00" stroke="#D9E5E8" stroke-width="1.7" stroke-linecap="round"/>
+<text x="42.00" y="680.00" font-size="16" fill="#3E5869" font-weight="400" text-anchor="start">两种补训各 16 轮、4,096 次更新。比较的是给定外环的自主预报，不能从这里直接推出实际控制器的性能。</text>
+<text x="42.00" y="709.00" font-size="14" fill="#5A6F7D" font-weight="400" text-anchor="start">依据   AS-R38T5    /    duration.csv    /    等时域后，保留普通递归作为主对照</text>
+</svg>

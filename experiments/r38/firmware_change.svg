@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="731" viewBox="0 0 1200 731" role="img" aria-labelledby="title desc">
+<title id="title">运动预报明显变差，平均跟踪收益仍相近</title>
+<desc id="desc">内环偏移后模型的反馈预报误差变大，控制器实际平均跟踪改善相近，但发生跟踪退步的父比例变高。</desc>
+<style>text{font-family:Inter,"Noto Sans CJK SC","Microsoft YaHei","PingFang SC",sans-serif;font-variant-numeric:tabular-nums}</style>
+<rect x="0" y="0" width="1200" height="731" fill="#FFFFFF" rx="0"/>
+<rect x="0" y="0" width="1200" height="8" fill="#007660" rx="0"/>
+<text x="42.00" y="49.00" font-size="16" fill="#007660" font-weight="650" text-anchor="start">ActuatorScope   /   05    泛化   隐藏驱动程序</text>
+<text x="1158.00" y="49.00" font-size="15" fill="#5A6F7D" font-weight="400" text-anchor="end">R38     ·     开发证据     /     2026.12.26</text>
+<text x="42.00" y="100.00" font-size="33" fill="#102F3E" font-weight="650" text-anchor="start">运动预报明显变差，平均跟踪收益仍相近</text>
+<text x="42.00" y="137.00" font-size="18" fill="#3E5869" font-weight="400" text-anchor="start">四个工况、2,048 个独立模拟父。每个程序重做相同 48 拍初标，观察器和风险判别器的权重不变。</text>
+<text x="47.00" y="206.00" font-size="19" fill="#102F3E" font-weight="630" text-anchor="start">程序</text>
+<text x="317.00" y="206.00" font-size="19" fill="#102F3E" font-weight="630" text-anchor="middle">负载角预报误差</text>
+<text x="317.00" y="236.00" font-size="15" fill="#3E5869" font-weight="400" text-anchor="middle">RMS  /  mrad</text>
+<text x="687.00" y="206.00" font-size="19" fill="#102F3E" font-weight="630" text-anchor="middle">控制跟踪改善</text>
+<text x="687.00" y="236.00" font-size="15" fill="#3E5869" font-weight="400" text-anchor="middle">下降量  /  mrad</text>
+<text x="1054.00" y="206.00" font-size="19" fill="#102F3E" font-weight="630" text-anchor="middle">跟踪受损父</text>
+<text x="1054.00" y="236.00" font-size="15" fill="#3E5869" font-weight="400" text-anchor="middle">至少一臂退步</text>
+<line x1="188.00" y1="270.00" x2="188.00" y2="578.00" stroke="#D9E5E8" stroke-width="1" stroke-linecap="round"/>
+<text x="188.00" y="603.00" font-size="14" fill="#3E5869" font-weight="400" text-anchor="middle">0</text>
+<line x1="343.00" y1="270.00" x2="343.00" y2="578.00" stroke="#D9E5E8" stroke-width="1" stroke-linecap="round"/>
+<text x="343.00" y="603.00" font-size="14" fill="#3E5869" font-weight="400" text-anchor="middle">5</text>
+<line x1="498.00" y1="270.00" x2="498.00" y2="578.00" stroke="#D9E5E8" stroke-width="1" stroke-linecap="round"/>
+<text x="498.00" y="603.00" font-size="14" fill="#3E5869" font-weight="400" text-anchor="middle">10</text>
+<line x1="557.00" y1="270.00" x2="557.00" y2="578.00" stroke="#D9E5E8" stroke-width="1" stroke-linecap="round"/>
+<text x="557.00" y="603.00" font-size="14" fill="#3E5869" font-weight="400" text-anchor="middle">0</text>
+<line x1="699.50" y1="270.00" x2="699.50" y2="578.00" stroke="#D9E5E8" stroke-width="1" stroke-linecap="round"/>
+<text x="699.50" y="603.00" font-size="14" fill="#3E5869" font-weight="400" text-anchor="middle">1.25</text>
+<line x1="842.00" y1="270.00" x2="842.00" y2="578.00" stroke="#D9E5E8" stroke-width="1" stroke-linecap="round"/>
+<text x="842.00" y="603.00" font-size="14" fill="#3E5869" font-weight="400" text-anchor="middle">2.5</text>
+<line x1="920.00" y1="270.00" x2="920.00" y2="578.00" stroke="#D9E5E8" stroke-width="1" stroke-linecap="round"/>
+<text x="920.00" y="603.00" font-size="14" fill="#3E5869" font-weight="400" text-anchor="middle">0%</text>
+<line x1="1029.00" y1="270.00" x2="1029.00" y2="578.00" stroke="#D9E5E8" stroke-width="1" stroke-linecap="round"/>
+<text x="1029.00" y="603.00" font-size="14" fill="#3E5869" font-weight="400" text-anchor="middle">7.5%</text>
+<line x1="1138.00" y1="270.00" x2="1138.00" y2="578.00" stroke="#D9E5E8" stroke-width="1" stroke-linecap="round"/>
+<text x="1138.00" y="603.00" font-size="14" fill="#3E5869" font-weight="400" text-anchor="middle">15%</text>
+<text x="47.00" y="308.00" font-size="18" fill="#102F3E" font-weight="600" text-anchor="start">原程序</text>
+<rect x="188" y="290" width="141.4730947646839" height="24" fill="#AB431F" rx="2"/>
+<text x="338.47" y="308.00" font-size="16" fill="#102F3E" font-weight="400" text-anchor="start">4.56</text>
+<rect x="557" y="290" width="222.81307472403788" height="24" fill="#007660" rx="2"/>
+<text x="788.81" y="308.00" font-size="16" fill="#102F3E" font-weight="400" text-anchor="start">1.95</text>
+<rect x="920" y="290" width="83.02734375" height="24" fill="#694B92" rx="2"/>
+<text x="1012.03" y="308.00" font-size="16" fill="#102F3E" font-weight="400" text-anchor="start">5.71%</text>
+<text x="47.00" y="386.00" font-size="18" fill="#102F3E" font-weight="400" text-anchor="start">换内环</text>
+<rect x="188" y="368" width="248.88249915171627" height="24" fill="#AB431F" rx="2"/>
+<text x="445.88" y="386.00" font-size="16" fill="#102F3E" font-weight="400" text-anchor="start">8.03</text>
+<rect x="557" y="368" width="215.92894764732745" height="24" fill="#007660" rx="2"/>
+<text x="781.93" y="386.00" font-size="16" fill="#102F3E" font-weight="400" text-anchor="start">1.89</text>
+<rect x="920" y="368" width="168.89322916666666" height="24" fill="#694B92" rx="2"/>
+<text x="1097.89" y="386.00" font-size="16" fill="#102F3E" font-weight="400" text-anchor="start">11.62%</text>
+<text x="47.00" y="464.00" font-size="18" fill="#102F3E" font-weight="400" text-anchor="start">时移变化</text>
+<rect x="188" y="446" width="183.82113160686953" height="24" fill="#AB431F" rx="2"/>
+<text x="380.82" y="464.00" font-size="16" fill="#102F3E" font-weight="400" text-anchor="start">5.93</text>
+<rect x="557" y="446" width="223.07203980117" height="24" fill="#007660" rx="2"/>
+<text x="789.07" y="464.00" font-size="16" fill="#102F3E" font-weight="400" text-anchor="start">1.96</text>
+<rect x="920" y="446" width="90.83333333333333" height="24" fill="#694B92" rx="2"/>
+<text x="1019.83" y="464.00" font-size="16" fill="#102F3E" font-weight="400" text-anchor="start">6.25%</text>
+<text x="47.00" y="542.00" font-size="18" fill="#102F3E" font-weight="600" text-anchor="start">两者同时</text>
+<rect x="188" y="524" width="260.22127970809123" height="24" fill="#AB431F" rx="2"/>
+<text x="457.22" y="542.00" font-size="16" fill="#102F3E" font-weight="400" text-anchor="start">8.39</text>
+<rect x="557" y="524" width="217.99266972862273" height="24" fill="#007660" rx="2"/>
+<text x="783.99" y="542.00" font-size="16" fill="#102F3E" font-weight="400" text-anchor="start">1.91</text>
+<rect x="920" y="524" width="168.89322916666666" height="24" fill="#694B92" rx="2"/>
+<text x="1097.89" y="542.00" font-size="16" fill="#102F3E" font-weight="400" text-anchor="start">11.62%</text>
+<line x1="42.00" y1="650.00" x2="1158.00" y2="650.00" stroke="#D9E5E8" stroke-width="1.7" stroke-linecap="round"/>
+<text x="42.00" y="683.00" font-size="16" fill="#3E5869" font-weight="400" text-anchor="start">左列为给定外环的 50 拍轨迹预报。中右两列为一拍后生效的策略实际执行，不能用预报精度替代控制效果。</text>
+<text x="42.00" y="712.00" font-size="14" fill="#5A6F7D" font-weight="400" text-anchor="start">依据   AS-R38X6 / X7    ·    firmware_prediction.csv    /    firmware_policy.csv</text>
+</svg>

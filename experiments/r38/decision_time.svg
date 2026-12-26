@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+<title id="title">报文已经不同，上层校正还要等多久</title>
+<desc id="desc">两条有相反收益的中位样本展示从切换到命令生效的延迟。</desc>
+<style>text{font-family:Inter,"Noto Sans CJK SC","Microsoft YaHei","PingFang SC",sans-serif;font-variant-numeric:tabular-nums}</style>
+<rect x="0" y="0" width="1200" height="800" fill="#FFFFFF" rx="0"/>
+<rect x="0" y="0" width="1200" height="8" fill="#007660" rx="0"/>
+<text x="42.00" y="49.00" font-size="16" fill="#007660" font-weight="650" text-anchor="start">ActuatorScope   /   02    A   时间与作用</text>
+<text x="1158.00" y="49.00" font-size="15" fill="#5A6F7D" font-weight="400" text-anchor="end">R38     ·     开发证据     /     2026.12.26</text>
+<text x="42.00" y="100.00" font-size="33" fill="#102F3E" font-weight="650" text-anchor="start">报文已经不同，上层校正还要等多久</text>
+<text x="42.00" y="137.00" font-size="18" fill="#3E5869" font-weight="400" text-anchor="start">未通知变化组的 512 个模拟父，各三种子。以下只看发生变化的第二臂。每拍 20 ms。</text>
+<rect x="42" y="165" width="358" height="105" fill="#F1F6F7" rx="6"/>
+<text x="60.00" y="211.00" font-size="32" fill="#102F3E" font-weight="700" text-anchor="start">1,529</text>
+<text x="172.00" y="210.00" font-size="17" fill="#5A6F7D" font-weight="400" text-anchor="start">/  1,536</text>
+<text x="60.00" y="248.00" font-size="17" fill="#3E5869" font-weight="400" text-anchor="start">第一份回包出现差异</text>
+<rect x="421" y="165" width="358" height="105" fill="#F1F6F7" rx="6"/>
+<text x="439.00" y="211.00" font-size="32" fill="#102F3E" font-weight="700" text-anchor="start">608</text>
+<text x="551.00" y="210.00" font-size="17" fill="#5A6F7D" font-weight="400" text-anchor="start">/  1,536</text>
+<text x="439.00" y="248.00" font-size="17" fill="#3E5869" font-weight="400" text-anchor="start">首次可用请求即换方案</text>
+<rect x="800" y="165" width="358" height="105" fill="#E7F5F1" rx="6"/>
+<text x="818.00" y="211.00" font-size="32" fill="#007660" font-weight="700" text-anchor="start">939</text>
+<text x="930.00" y="210.00" font-size="17" fill="#5A6F7D" font-weight="400" text-anchor="start">/  1,536</text>
+<text x="818.00" y="248.00" font-size="17" fill="#3E5869" font-weight="400" text-anchor="start">到结束前实际改变发令</text>
+<text x="42.00" y="316.00" font-size="21" fill="#102F3E" font-weight="650" text-anchor="start">两条中位轨迹</text>
+<text x="1158.00" y="316.00" font-size="16" fill="#5A6F7D" font-weight="400" text-anchor="end">改善与退步分别取中位附近样本，种子 6101</text>
+<line x1="208.00" y1="369.00" x2="208.00" y2="633.00" stroke="#D9E5E8" stroke-width="1" stroke-linecap="round"/>
+<text x="208.00" y="356.00" font-size="15" fill="#3E5869" font-weight="400" text-anchor="middle">0</text>
+<line x1="300.00" y1="369.00" x2="300.00" y2="633.00" stroke="#D9E5E8" stroke-width="1" stroke-linecap="round"/>
+<text x="300.00" y="356.00" font-size="15" fill="#3E5869" font-weight="400" text-anchor="middle">2</text>
+<line x1="392.00" y1="369.00" x2="392.00" y2="633.00" stroke="#D9E5E8" stroke-width="1" stroke-linecap="round"/>
+<text x="392.00" y="356.00" font-size="15" fill="#3E5869" font-weight="400" text-anchor="middle">4</text>
+<line x1="484.00" y1="369.00" x2="484.00" y2="633.00" stroke="#D9E5E8" stroke-width="1" stroke-linecap="round"/>
+<text x="484.00" y="356.00" font-size="15" fill="#3E5869" font-weight="400" text-anchor="middle">6</text>
+<line x1="576.00" y1="369.00" x2="576.00" y2="633.00" stroke="#D9E5E8" stroke-width="1" stroke-linecap="round"/>
+<text x="576.00" y="356.00" font-size="15" fill="#3E5869" font-weight="400" text-anchor="middle">8</text>
+<line x1="668.00" y1="369.00" x2="668.00" y2="633.00" stroke="#D9E5E8" stroke-width="1" stroke-linecap="round"/>
+<text x="668.00" y="356.00" font-size="15" fill="#3E5869" font-weight="400" text-anchor="middle">10</text>
+<line x1="760.00" y1="369.00" x2="760.00" y2="633.00" stroke="#D9E5E8" stroke-width="1" stroke-linecap="round"/>
+<text x="760.00" y="356.00" font-size="15" fill="#3E5869" font-weight="400" text-anchor="middle">12</text>
+<line x1="852.00" y1="369.00" x2="852.00" y2="633.00" stroke="#D9E5E8" stroke-width="1" stroke-linecap="round"/>
+<text x="852.00" y="356.00" font-size="15" fill="#3E5869" font-weight="400" text-anchor="middle">14</text>
+<line x1="944.00" y1="369.00" x2="944.00" y2="633.00" stroke="#D9E5E8" stroke-width="1" stroke-linecap="round"/>
+<text x="944.00" y="356.00" font-size="15" fill="#3E5869" font-weight="400" text-anchor="middle">16</text>
+<line x1="1036.00" y1="369.00" x2="1036.00" y2="633.00" stroke="#D9E5E8" stroke-width="1" stroke-linecap="round"/>
+<text x="1036.00" y="356.00" font-size="15" fill="#3E5869" font-weight="400" text-anchor="middle">18</text>
+<line x1="1128.00" y1="369.00" x2="1128.00" y2="633.00" stroke="#D9E5E8" stroke-width="1" stroke-linecap="round"/>
+<text x="1128.00" y="356.00" font-size="15" fill="#3E5869" font-weight="400" text-anchor="middle">20</text>
+<text x="42.00" y="356.00" font-size="16" fill="#5A6F7D" font-weight="400" text-anchor="start">任务拍数</text>
+<text x="42.00" y="430.00" font-size="20" fill="#102F3E" font-weight="600" text-anchor="start">父 502</text>
+<text x="42.00" y="459.00" font-size="17" fill="#007660" font-weight="400" text-anchor="start">改善 0.343</text>
+<line x1="208.00" y1="431.00" x2="1128.00" y2="431.00" stroke="#D9E5E8" stroke-width="5" stroke-linecap="round"/>
+<line x1="530.00" y1="431.00" x2="944.00" y2="431.00" stroke="#102F3E" stroke-width="3" stroke-linecap="round"/>
+<line x1="530.00" y1="431.00" x2="530.00" y2="401.00" stroke="#AB431F" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="530.00" cy="431" r="5" fill="#AB431F" stroke="#AB431F" stroke-width="2.6"/>
+<text x="530.00" y="392.00" font-size="16" fill="#AB431F" font-weight="600" text-anchor="middle">突变 7</text>
+<line x1="576.00" y1="431.00" x2="576.00" y2="461.00" stroke="#1E5F9C" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="576.00" cy="431" r="5" fill="#1E5F9C" stroke="#1E5F9C" stroke-width="2.6"/>
+<text x="576.00" y="484.00" font-size="16" fill="#1E5F9C" font-weight="600" text-anchor="middle">已收到 8</text>
+<line x1="760.00" y1="431.00" x2="760.00" y2="401.00" stroke="#694B92" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="760.00" cy="431" r="5" fill="#694B92" stroke="#694B92" stroke-width="2.6"/>
+<text x="760.00" y="392.00" font-size="16" fill="#694B92" font-weight="600" text-anchor="middle">改计划 12</text>
+<line x1="944.00" y1="431.00" x2="944.00" y2="461.00" stroke="#007660" stroke-width="1.8" stroke-linecap="round"/>
+<rect x="939" y="426" width="10" height="10" fill="#007660" rx="0"/>
+<text x="944.00" y="484.00" font-size="16" fill="#007660" font-weight="600" text-anchor="middle">改命令 16</text>
+<line x1="990.00" y1="431.00" x2="990.00" y2="401.00" stroke="#5A6F7D" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="990.00" cy="431" r="5" fill="#5A6F7D" stroke="#5A6F7D" stroke-width="2.6"/>
+<text x="990.00" y="392.00" font-size="16" fill="#5A6F7D" font-weight="600" text-anchor="middle">首次受益 17</text>
+<text x="42.00" y="571.00" font-size="20" fill="#102F3E" font-weight="600" text-anchor="start">父 428</text>
+<text x="42.00" y="600.00" font-size="17" fill="#AB431F" font-weight="400" text-anchor="start">退步 0.374</text>
+<line x1="208.00" y1="572.00" x2="1128.00" y2="572.00" stroke="#D9E5E8" stroke-width="5" stroke-linecap="round"/>
+<line x1="438.00" y1="572.00" x2="760.00" y2="572.00" stroke="#102F3E" stroke-width="3" stroke-linecap="round"/>
+<line x1="438.00" y1="572.00" x2="438.00" y2="542.00" stroke="#AB431F" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="438.00" cy="572" r="5" fill="#AB431F" stroke="#AB431F" stroke-width="2.6"/>
+<text x="438.00" y="533.00" font-size="16" fill="#AB431F" font-weight="600" text-anchor="middle">突变 5</text>
+<line x1="484.00" y1="572.00" x2="484.00" y2="602.00" stroke="#1E5F9C" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="484.00" cy="572" r="5" fill="#1E5F9C" stroke="#1E5F9C" stroke-width="2.6"/>
+<text x="484.00" y="625.00" font-size="16" fill="#1E5F9C" font-weight="600" text-anchor="middle">已收到 6</text>
+<line x1="576.00" y1="572.00" x2="576.00" y2="542.00" stroke="#694B92" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="576.00" cy="572" r="5" fill="#694B92" stroke="#694B92" stroke-width="2.6"/>
+<text x="576.00" y="533.00" font-size="16" fill="#694B92" font-weight="600" text-anchor="middle">改计划 8</text>
+<line x1="760.00" y1="572.00" x2="760.00" y2="602.00" stroke="#007660" stroke-width="1.8" stroke-linecap="round"/>
+<rect x="755" y="567" width="10" height="10" fill="#007660" rx="0"/>
+<text x="760.00" y="625.00" font-size="16" fill="#007660" font-weight="600" text-anchor="middle">改命令 12</text>
+<line x1="806.00" y1="572.00" x2="806.00" y2="542.00" stroke="#5A6F7D" stroke-width="1.8" stroke-linecap="round"/>
+<circle cx="806.00" cy="572" r="5" fill="#5A6F7D" stroke="#5A6F7D" stroke-width="2.6"/>
+<text x="806.00" y="533.00" font-size="16" fill="#5A6F7D" font-weight="600" text-anchor="middle">首次受益 13</text>
+<rect x="42" y="653" width="1116" height="45" fill="#F1F6F7" rx="6"/>
+<text x="60.00" y="682.00" font-size="18" fill="#102F3E" font-weight="400" text-anchor="start">有改令的 939 条，平均间隔 167.7 ms。全体平均跟踪额外改善 0.0047 mrad，校正区间含零。</text>
+<line x1="42.00" y1="719.00" x2="1158.00" y2="719.00" stroke="#D9E5E8" stroke-width="1.7" stroke-linecap="round"/>
+<text x="42.00" y="752.00" font-size="16" fill="#3E5869" font-weight="400" text-anchor="start">相对另一臂的高层校正，用同一个变化对象作事后重演。单位为 mrad，首次受益一帧不保证全段改善。</text>
+<text x="42.00" y="781.00" font-size="14" fill="#5A6F7D" font-weight="400" text-anchor="start">依据   AS-R38I6    /    arrival.csv    /    arrival_examples.csv</text>
+</svg>

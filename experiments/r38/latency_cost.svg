@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="724" viewBox="0 0 1200 724" role="img" aria-labelledby="title desc">
+<title id="title">减少观察器计算，超时和机械负担怎么变</title>
+<desc id="desc">两种观察器的服务耗时、超时次数和负担反例。简化版在这些样本上没有迟到，负担增加的记录更多。</desc>
+<style>text{font-family:Inter,"Noto Sans CJK SC","Microsoft YaHei","PingFang SC",sans-serif;font-variant-numeric:tabular-nums}</style>
+<rect x="0" y="0" width="1200" height="724" fill="#FFFFFF" rx="0"/>
+<rect x="0" y="0" width="1200" height="8" fill="#007660" rx="0"/>
+<text x="42.00" y="49.00" font-size="16" fill="#007660" font-weight="650" text-anchor="start">ActuatorScope   /   06    实现   同一时钟</text>
+<text x="1158.00" y="49.00" font-size="15" fill="#5A6F7D" font-weight="400" text-anchor="end">R38     ·     开发证据     /     2026.12.26</text>
+<text x="42.00" y="100.00" font-size="33" fill="#102F3E" font-weight="650" text-anchor="start">减少观察器计算，超时和机械负担怎么变</text>
+<text x="42.00" y="137.00" font-size="18" fill="#3E5869" font-weight="400" text-anchor="start">单例 CPU 仿真   /   一拍 20 ms   /   128 个父、两套程序，模型顺序按父随机交叉。</text>
+<rect x="49" y="176" width="12" height="12" fill="#1E5F9C" rx="0"/>
+<text x="74.00" y="189.00" font-size="17" fill="#3E5869" font-weight="400" text-anchor="start">belief   每八拍重估</text>
+<circle cx="289.00" cy="182" r="6" fill="#007660" stroke="#007660" stroke-width="2.6"/>
+<text x="308.00" y="189.00" font-size="17" fill="#3E5869" font-weight="400" text-anchor="start">signals   初标及原始回包</text>
+<text x="1154.00" y="189.00" font-size="16" fill="#5A6F7D" font-weight="400" text-anchor="end">实测计算时间，不含现场通信</text>
+<line x1="243.00" y1="253.00" x2="243.00" y2="485.00" stroke="#D9E5E8" stroke-width="1" stroke-linecap="round"/>
+<text x="243.00" y="239.00" font-size="15" fill="#3E5869" font-weight="400" text-anchor="middle">0</text>
+<line x1="349.33" y1="253.00" x2="349.33" y2="485.00" stroke="#D9E5E8" stroke-width="1" stroke-linecap="round"/>
+<text x="349.33" y="239.00" font-size="15" fill="#3E5869" font-weight="400" text-anchor="middle">5</text>
+<line x1="455.67" y1="253.00" x2="455.67" y2="485.00" stroke="#D9E5E8" stroke-width="1" stroke-linecap="round"/>
+<text x="455.67" y="239.00" font-size="15" fill="#3E5869" font-weight="400" text-anchor="middle">10</text>
+<line x1="562.00" y1="253.00" x2="562.00" y2="485.00" stroke="#D9E5E8" stroke-width="1" stroke-linecap="round"/>
+<text x="562.00" y="239.00" font-size="15" fill="#3E5869" font-weight="400" text-anchor="middle">15</text>
+<line x1="668.33" y1="253.00" x2="668.33" y2="485.00" stroke="#AB431F" stroke-width="1.7" stroke-linecap="round"/>
+<text x="668.33" y="239.00" font-size="15" fill="#AB431F" font-weight="400" text-anchor="middle">20</text>
+<line x1="774.67" y1="253.00" x2="774.67" y2="485.00" stroke="#D9E5E8" stroke-width="1" stroke-linecap="round"/>
+<text x="774.67" y="239.00" font-size="15" fill="#3E5869" font-weight="400" text-anchor="middle">25</text>
+<line x1="881.00" y1="253.00" x2="881.00" y2="485.00" stroke="#D9E5E8" stroke-width="1" stroke-linecap="round"/>
+<text x="881.00" y="239.00" font-size="15" fill="#3E5869" font-weight="400" text-anchor="middle">30</text>
+<text x="50.00" y="239.00" font-size="16" fill="#102F3E" font-weight="600" text-anchor="start">服务时长  /  ms</text>
+<text x="1021.00" y="239.00" font-size="16" fill="#3E5869" font-weight="400" text-anchor="middle">P50   /   P95   /   P99</text>
+<text x="50.00" y="296.00" font-size="19" fill="#102F3E" font-weight="600" text-anchor="start">更新状态</text>
+<line x1="355.00" y1="277.00" x2="745.21" y2="277.00" stroke="#1E5F9C" stroke-width="2" stroke-linecap="round"/>
+<line x1="355.00" y1="277.00" x2="586.22" y2="277.00" stroke="#1E5F9C" stroke-width="7" stroke-linecap="round"/>
+<rect x="351.0" y="273" width="8" height="8" fill="#1E5F9C" rx="0"/>
+<line x1="745.21" y1="272.00" x2="745.21" y2="282.00" stroke="#1E5F9C" stroke-width="1.9" stroke-linecap="round"/>
+<text x="1021.00" y="282.00" font-size="16" fill="#1E5F9C" font-weight="600" text-anchor="middle">5.27   /   16.14   /   23.62</text>
+<line x1="258.72" y1="304.00" x2="263.56" y2="304.00" stroke="#007660" stroke-width="2" stroke-linecap="round"/>
+<line x1="258.72" y1="304.00" x2="260.44" y2="304.00" stroke="#007660" stroke-width="7" stroke-linecap="round"/>
+<circle cx="258.72" cy="304" r="4" fill="#007660" stroke="#007660" stroke-width="2.6"/>
+<line x1="263.56" y1="299.00" x2="263.56" y2="309.00" stroke="#007660" stroke-width="1.9" stroke-linecap="round"/>
+<text x="1021.00" y="309.00" font-size="16" fill="#007660" font-weight="600" text-anchor="middle">0.74   /   0.82   /   0.97</text>
+<text x="50.00" y="372.00" font-size="19" fill="#102F3E" font-weight="600" text-anchor="start">动作搜索</text>
+<line x1="325.34" y1="353.00" x2="355.69" y2="353.00" stroke="#1E5F9C" stroke-width="2" stroke-linecap="round"/>
+<line x1="325.34" y1="353.00" x2="342.93" y2="353.00" stroke="#1E5F9C" stroke-width="7" stroke-linecap="round"/>
+<rect x="321.34" y="349" width="8" height="8" fill="#1E5F9C" rx="0"/>
+<line x1="355.69" y1="348.00" x2="355.69" y2="358.00" stroke="#1E5F9C" stroke-width="1.9" stroke-linecap="round"/>
+<text x="1021.00" y="358.00" font-size="16" fill="#1E5F9C" font-weight="600" text-anchor="middle">3.87   /   4.70   /   5.30</text>
+<line x1="321.08" y1="380.00" x2="354.04" y2="380.00" stroke="#007660" stroke-width="2" stroke-linecap="round"/>
+<line x1="321.08" y1="380.00" x2="350.38" y2="380.00" stroke="#007660" stroke-width="7" stroke-linecap="round"/>
+<circle cx="321.08" cy="380" r="4" fill="#007660" stroke="#007660" stroke-width="2.6"/>
+<line x1="354.04" y1="375.00" x2="354.04" y2="385.00" stroke="#007660" stroke-width="1.9" stroke-linecap="round"/>
+<text x="1021.00" y="385.00" font-size="16" fill="#007660" font-weight="600" text-anchor="middle">3.67   /   5.05   /   5.22</text>
+<text x="50.00" y="448.00" font-size="19" fill="#102F3E" font-weight="600" text-anchor="start">请求全程</text>
+<line x1="391.58" y1="429.00" x2="821.99" y2="429.00" stroke="#1E5F9C" stroke-width="2" stroke-linecap="round"/>
+<line x1="391.58" y1="429.00" x2="668.31" y2="429.00" stroke="#1E5F9C" stroke-width="7" stroke-linecap="round"/>
+<rect x="387.58" y="425" width="8" height="8" fill="#1E5F9C" rx="0"/>
+<line x1="821.99" y1="424.00" x2="821.99" y2="434.00" stroke="#1E5F9C" stroke-width="1.9" stroke-linecap="round"/>
+<text x="1021.00" y="434.00" font-size="16" fill="#1E5F9C" font-weight="600" text-anchor="middle">6.99   /   20.00   /   27.23</text>
+<line x1="336.76" y1="456.00" x2="374.67" y2="456.00" stroke="#007660" stroke-width="2" stroke-linecap="round"/>
+<line x1="336.76" y1="456.00" x2="367.56" y2="456.00" stroke="#007660" stroke-width="7" stroke-linecap="round"/>
+<circle cx="336.76" cy="456" r="4" fill="#007660" stroke="#007660" stroke-width="2.6"/>
+<line x1="374.67" y1="451.00" x2="374.67" y2="461.00" stroke="#007660" stroke-width="1.9" stroke-linecap="round"/>
+<text x="1021.00" y="461.00" font-size="16" fill="#007660" font-weight="600" text-anchor="middle">4.41   /   5.86   /   6.19</text>
+<rect x="42" y="522" width="548" height="89" fill="#F1F6F7" rx="7"/>
+<text x="62.00" y="554.00" font-size="19" fill="#102F3E" font-weight="600" text-anchor="start">belief     迟到或跳过 109 / 2,048</text>
+<text x="62.00" y="587.00" font-size="18" fill="#3E5869" font-weight="400" text-anchor="start">负担增加 11 / 256     ·     跟踪改善 1.716 mrad</text>
+<rect x="608" y="522" width="548" height="89" fill="#E7F5F1" rx="7"/>
+<text x="628.00" y="554.00" font-size="19" fill="#102F3E" font-weight="600" text-anchor="start">signals     迟到或跳过 0 / 2,048</text>
+<text x="628.00" y="587.00" font-size="18" fill="#3E5869" font-weight="400" text-anchor="start">负担增加 25 / 256     ·     跟踪改善 1.910 mrad</text>
+<line x1="42.00" y1="643.00" x2="1158.00" y2="643.00" stroke="#D9E5E8" stroke-width="1.7" stroke-linecap="round"/>
+<text x="42.00" y="676.00" font-size="16" fill="#3E5869" font-weight="400" text-anchor="start">粗线至 P95，细线至 P99。红线标出 20 ms。256 为父和程序组合，改令后的条件事件率另算。</text>
+<text x="42.00" y="705.00" font-size="14" fill="#5A6F7D" font-weight="400" text-anchor="start">依据   AS-R38J16    /    light_latency.csv    /    light.csv    /    所有结果均为开发记录</text>
+</svg>

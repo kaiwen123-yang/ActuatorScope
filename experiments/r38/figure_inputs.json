@@ -1,0 +1,30 @@
+{
+  "code": {
+    "tools/r37/figures37.py": "85a0f7b39966e9819d5944e6267b1e9e6d8e1d6e238bee84369f7f80c4556415",
+    "tools/r38/evidence_figures38.py": "4fa5d06b3b4e26ba9a1968fc59fbc4097eb80abfd5d1c9a4911814c24dbfe744"
+  },
+  "figures": {
+    "actual_force.svg": "68a9480cdde304bad5afcff7315e929fd4cb6e286d4c6866f000be1217f2a139",
+    "decision_time.svg": "5a7a8077331d6034aa914bcebabe08071ab326963f5fe9c802610e835dec3c76",
+    "firmware_change.svg": "48770af3f1a96b6c29e881a1eb0e368586488e242a28f9ea3509988e8bf6d0cb",
+    "latency_cost.svg": "30a8928a8ff48cbe662e68bebc8225756dd775675e44efced67e7c050efb0e19",
+    "method.svg": "25dacf083a06584f1f761d8f48fcc44bc276d21c97192551f2544ee416c16b49",
+    "moment_age.svg": "b500447de6148783a77d641d9602838a2282305f62f705832e4471b259869124",
+    "policy_risk.svg": "452a61ad0aa96edf998ba9fda5aa3e37fdc0778aa195487c2647a223397bf78b",
+    "role_effect.svg": "d056a9fc80749d65ad8a73a670e8465accea96517b72f49112bbc8d30f7e6107",
+    "training_horizon.svg": "28656ab8abc105dfcb8cbeb73f31624fee90a040fef192e4f3cdc188810fc239"
+  },
+  "inputs": {
+    "arrival.csv": "7634f6f7628ac4d0c30b9925352cd75d237f9891f7a0f5e4f8952df3c8120dbf",
+    "arrival_examples.csv": "53f7eef54b5ac544c0a571afdf72653994433312fc2f0c05b0cda605c59488da",
+    "duration.csv": "9051eaae9d7c95917e721430d61751a5fc15b59fb0199572e2b1bdbbd613853c",
+    "factor_effects.csv": "eb7cfbb4840eeaa4073748dc07f2f1205b55898d690bd20ea4e21c5a1df0bb83",
+    "firmware_policy.csv": "97c63c14b7d821a224d9bffce9976f01c9acf40fb022abfa8263fa50ea62ccfc",
+    "firmware_prediction.csv": "1dd3103c5a7f5a4eb3b00f30cb4eb561107c3083df41fe7f1c4d2a880c855585",
+    "gravity.csv": "c730b1ddec1c05d7fb74bdabd15b2b6166eb377fdc96b67d449fa84bf9618b98",
+    "latent_age.csv": "a7f39e2aea74ec9d77dc4702651113535468c8a85dbb5d7081c34d5699b4b1d7",
+    "light.csv": "4b0102ffa3fd10b3f848e91052ff0a2fbe57dafe1893ce2ee0c9f9b2e81e7e71",
+    "light_latency.csv": "ec66ebdf4511962f6e0043c30f7ac44d0ef3015ca18e60b7ba14e9cd098e3906",
+    "policy_review.csv": "73e126f5e502bfcf4825b7391c4a49890bcdbbe04e8ebe443e7f39986b6a6319"
+  }
+}

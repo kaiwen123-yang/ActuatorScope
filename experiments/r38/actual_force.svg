@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="765" viewBox="0 0 1200 765" role="img" aria-labelledby="title desc">
+<title id="title">平均力误差降低，主要来自一个施力方向</title>
+<desc id="desc">对照砝码与自由运动标定、固定空载偏置在六个施力方向的误差。移除负 z 方向后两者顺序反转。</desc>
+<style>text{font-family:Inter,"Noto Sans CJK SC","Microsoft YaHei","PingFang SC",sans-serif;font-variant-numeric:tabular-nums}</style>
+<rect x="0" y="0" width="1200" height="765" fill="#FFFFFF" rx="0"/>
+<rect x="0" y="0" width="1200" height="8" fill="#007660" rx="0"/>
+<text x="42.00" y="49.00" font-size="16" fill="#007660" font-weight="650" text-anchor="start">ActuatorScope   /   07    实测   公开 OMX</text>
+<text x="1158.00" y="49.00" font-size="15" fill="#5A6F7D" font-weight="400" text-anchor="end">R38     ·     开发证据     /     2026.12.26</text>
+<text x="42.00" y="100.00" font-size="33" fill="#102F3E" font-weight="650" text-anchor="start">平均力误差降低，主要来自一个施力方向</text>
+<text x="42.00" y="137.00" font-size="18" fill="#3E5869" font-weight="400" text-anchor="start">每个方向一条开发验证轨迹。三维力误差按整条记录取向量 RMSE，单位 N，越低越好。</text>
+<circle cx="56.00" cy="185" r="5" fill="#FFFFFF" stroke="#1E5F9C" stroke-width="2.6"/>
+<text x="73.00" y="192.00" font-size="17" fill="#3E5869" font-weight="400" text-anchor="start">旧标定，使用另两轴的测力记录</text>
+<circle cx="468.00" cy="185" r="5" fill="#007660" stroke="#007660" stroke-width="2.6"/>
+<text x="485.00" y="192.00" font-size="17" fill="#3E5869" font-weight="400" text-anchor="start">自由运动和砝码，不用接触测力标签</text>
+<line x1="175.00" y1="258.00" x2="175.00" y2="598.00" stroke="#D9E5E8" stroke-width="1" stroke-linecap="round"/>
+<text x="175.00" y="244.00" font-size="15" fill="#3E5869" font-weight="400" text-anchor="middle">1.0</text>
+<line x1="350.50" y1="258.00" x2="350.50" y2="598.00" stroke="#D9E5E8" stroke-width="1" stroke-linecap="round"/>
+<text x="350.50" y="244.00" font-size="15" fill="#3E5869" font-weight="400" text-anchor="middle">1.4</text>
+<line x1="526.00" y1="258.00" x2="526.00" y2="598.00" stroke="#D9E5E8" stroke-width="1" stroke-linecap="round"/>
+<text x="526.00" y="244.00" font-size="15" fill="#3E5869" font-weight="400" text-anchor="middle">1.8</text>
+<line x1="701.50" y1="258.00" x2="701.50" y2="598.00" stroke="#D9E5E8" stroke-width="1" stroke-linecap="round"/>
+<text x="701.50" y="244.00" font-size="15" fill="#3E5869" font-weight="400" text-anchor="middle">2.2</text>
+<line x1="877.00" y1="258.00" x2="877.00" y2="598.00" stroke="#D9E5E8" stroke-width="1" stroke-linecap="round"/>
+<text x="877.00" y="244.00" font-size="15" fill="#3E5869" font-weight="400" text-anchor="middle">2.6</text>
+<text x="961.00" y="244.00" font-size="16" fill="#1E5F9C" font-weight="400" text-anchor="middle">旧标定</text>
+<text x="1100.00" y="244.00" font-size="16" fill="#007660" font-weight="400" text-anchor="middle">砝码标定</text>
+<text x="55.00" y="285.00" font-size="19" fill="#102F3E" font-weight="600" text-anchor="start">X 负</text>
+<line x1="399.08" y1="278.00" x2="339.29" y2="278.00" stroke="#5A6F7D" stroke-width="2.6" stroke-linecap="round"/>
+<circle cx="399.08" cy="278" r="6" fill="#FFFFFF" stroke="#1E5F9C" stroke-width="2.6"/>
+<circle cx="339.29" cy="278" r="5.5" fill="#007660" stroke="#007660" stroke-width="2.6"/>
+<text x="961.00" y="284.00" font-size="17" fill="#1E5F9C" font-weight="400" text-anchor="middle">1.511</text>
+<text x="1100.00" y="284.00" font-size="17" fill="#007660" font-weight="600" text-anchor="middle">1.374</text>
+<text x="55.00" y="344.00" font-size="19" fill="#102F3E" font-weight="600" text-anchor="start">X 正</text>
+<line x1="273.12" y1="337.00" x2="313.29" y2="337.00" stroke="#5A6F7D" stroke-width="2.6" stroke-linecap="round"/>
+<circle cx="273.12" cy="337" r="6" fill="#FFFFFF" stroke="#1E5F9C" stroke-width="2.6"/>
+<circle cx="313.29" cy="337" r="5.5" fill="#007660" stroke="#007660" stroke-width="2.6"/>
+<text x="961.00" y="343.00" font-size="17" fill="#1E5F9C" font-weight="400" text-anchor="middle">1.224</text>
+<text x="1100.00" y="343.00" font-size="17" fill="#007660" font-weight="600" text-anchor="middle">1.315</text>
+<text x="55.00" y="403.00" font-size="19" fill="#102F3E" font-weight="600" text-anchor="start">Y 负</text>
+<line x1="309.39" y1="396.00" x2="379.36" y2="396.00" stroke="#5A6F7D" stroke-width="2.6" stroke-linecap="round"/>
+<circle cx="309.39" cy="396" r="6" fill="#FFFFFF" stroke="#1E5F9C" stroke-width="2.6"/>
+<circle cx="379.36" cy="396" r="5.5" fill="#007660" stroke="#007660" stroke-width="2.6"/>
+<text x="961.00" y="402.00" font-size="17" fill="#1E5F9C" font-weight="400" text-anchor="middle">1.306</text>
+<text x="1100.00" y="402.00" font-size="17" fill="#007660" font-weight="600" text-anchor="middle">1.466</text>
+<text x="55.00" y="462.00" font-size="19" fill="#102F3E" font-weight="600" text-anchor="start">Y 正</text>
+<line x1="361.44" y1="455.00" x2="276.53" y2="455.00" stroke="#5A6F7D" stroke-width="2.6" stroke-linecap="round"/>
+<circle cx="361.44" cy="455" r="6" fill="#FFFFFF" stroke="#1E5F9C" stroke-width="2.6"/>
+<circle cx="276.53" cy="455" r="5.5" fill="#007660" stroke="#007660" stroke-width="2.6"/>
+<text x="961.00" y="461.00" font-size="17" fill="#1E5F9C" font-weight="400" text-anchor="middle">1.425</text>
+<text x="1100.00" y="461.00" font-size="17" fill="#007660" font-weight="600" text-anchor="middle">1.231</text>
+<rect x="40" y="488" width="1118" height="52" fill="#E7F5F1" rx="4"/>
+<text x="55.00" y="521.00" font-size="19" fill="#102F3E" font-weight="600" text-anchor="start">Z 负</text>
+<line x1="794.24" y1="514.00" x2="560.81" y2="514.00" stroke="#5A6F7D" stroke-width="2.6" stroke-linecap="round"/>
+<circle cx="794.24" cy="514" r="6" fill="#FFFFFF" stroke="#1E5F9C" stroke-width="2.6"/>
+<circle cx="560.81" cy="514" r="5.5" fill="#007660" stroke="#007660" stroke-width="2.6"/>
+<text x="961.00" y="520.00" font-size="17" fill="#1E5F9C" font-weight="400" text-anchor="middle">2.411</text>
+<text x="1100.00" y="520.00" font-size="17" fill="#007660" font-weight="600" text-anchor="middle">1.879</text>
+<text x="55.00" y="580.00" font-size="19" fill="#102F3E" font-weight="600" text-anchor="start">Z 正</text>
+<line x1="336.77" y1="573.00" x2="387.41" y2="573.00" stroke="#5A6F7D" stroke-width="2.6" stroke-linecap="round"/>
+<circle cx="336.77" cy="573" r="6" fill="#FFFFFF" stroke="#1E5F9C" stroke-width="2.6"/>
+<circle cx="387.41" cy="573" r="5.5" fill="#007660" stroke="#007660" stroke-width="2.6"/>
+<text x="961.00" y="579.00" font-size="17" fill="#1E5F9C" font-weight="400" text-anchor="middle">1.369</text>
+<text x="1100.00" y="579.00" font-size="17" fill="#007660" font-weight="600" text-anchor="middle">1.484</text>
+<text x="50.00" y="647.00" font-size="19" fill="#102F3E" font-weight="600" text-anchor="start">全部六条     1.541  →  1.458 N</text>
+<text x="608.00" y="647.00" font-size="19" fill="#AB431F" font-weight="600" text-anchor="start">去掉 Z 负方向     1.367  →  1.374 N</text>
+<line x1="42.00" y1="684.00" x2="1158.00" y2="684.00" stroke="#D9E5E8" stroke-width="1.7" stroke-linecap="round"/>
+<text x="42.00" y="717.00" font-size="16" fill="#3E5869" font-weight="400" text-anchor="start">去掉单方向只用于敏感性检查。分组轴是夹具施力标签。砝码给的是已知重量，查询误差用独立力传感器计算。</text>
+<text x="42.00" y="746.00" font-size="14" fill="#5A6F7D" font-weight="400" text-anchor="start">依据   AS-R38R17    /    gravity.csv    /    未开启官方测试</text>
+</svg>
