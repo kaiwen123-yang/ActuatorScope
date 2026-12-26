@@ -1,0 +1,164 @@
+{
+  "pilot": {
+    "max_gap": 0.0,
+    "signature": {
+      "batch": "d2f60684aa0dcdd39baa3a7cdcc604e0c40b2e9674b52e7a7598ca176d9f03f8",
+      "cpu": {
+        "algorithms": {
+          "tools/r37/laws37.py": "c9c8ed3001301d9b96eb7cf03bfe09621f7dd89da9fc91ec611eec29c82cf895",
+          "tools/r38/closed38.py": "6172d6d46574359043bff42ea7589aa7540c329d0a3c5db3d76ed56b88ca2ffc",
+          "tools/r38/core38.py": "d88df37a04f95a3cdef33aea1b33aa1de3fb4579d4261b674e10af08b53da162",
+          "tools/r38/direction38.py": "8ca80f8ca2aa63162b493ac13faa43f814193feb72852a8f9b5f871afbe6fc4a",
+          "tools/r38/episode38.py": "30db6513fe80f2abf6ef7724e895cbcca879e1d616c0589c4e101178f6914f14",
+          "tools/r38/latent38.cu": "89ae741189a5c8a5b7d640a7ff4be6aa0ccf50f9c598533a619e60df9771a9c9",
+          "tools/r38/latent_blind38.cu": "8bfb7f4e40591896109f43a24c76387e045899c837ba5e5b554b7901fa8568b3",
+          "tools/r38/latent_data38.py": "2afbc9960c44579b216a3a4a77a51e43160da3612b24ac8843fd8528615a0244",
+          "tools/r38/latent_mechanics38.py": "7f17db6effe5c738beb127855636e02c4669555d51d5a6608f7681c4369f404a",
+          "tools/r38/latent_observer38.py": "c7f3c49495779d99c0f8d5bc2e8fb1754477f22d15979b811d2909176963938e",
+          "tools/r38/latent_planner38.py": "47d39120e9d4d5f3a81e1e672aa7ccd463423c53c2d5e8b3db9a22f32c89e784",
+          "tools/r38/latent_predict38.py": "62b11fef684a7d7c8f0f79c3af369aadc1e067c811e02bf7a5f3cc12050dcaa2",
+          "tools/r38/planner38.py": "477a6b749c41edd545b67bb41c4fbaa138ec37d73479a3d6478cc1a172d09ba4",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "checkpoints": {
+          "6101": {
+            "code": {
+              "tools/r37/laws37.py": "c9c8ed3001301d9b96eb7cf03bfe09621f7dd89da9fc91ec611eec29c82cf895",
+              "tools/r38/latent38.cu": "89ae741189a5c8a5b7d640a7ff4be6aa0ccf50f9c598533a619e60df9771a9c9",
+              "tools/r38/latent_blind38.cu": "8bfb7f4e40591896109f43a24c76387e045899c837ba5e5b554b7901fa8568b3",
+              "tools/r38/latent_mechanics38.py": "7f17db6effe5c738beb127855636e02c4669555d51d5a6608f7681c4369f404a",
+              "tools/r38/latent_observer38.py": "c7f3c49495779d99c0f8d5bc2e8fb1754477f22d15979b811d2909176963938e",
+              "tools/r38/latent_predict38.py": "62b11fef684a7d7c8f0f79c3af369aadc1e067c811e02bf7a5f3cc12050dcaa2"
+            },
+            "model": "100efe158a60bb35523122878d730c09b4cb0c56f1070ea0c67264cd188ad65e"
+          },
+          "6102": {
+            "code": {
+              "tools/r37/laws37.py": "c9c8ed3001301d9b96eb7cf03bfe09621f7dd89da9fc91ec611eec29c82cf895",
+              "tools/r38/latent38.cu": "89ae741189a5c8a5b7d640a7ff4be6aa0ccf50f9c598533a619e60df9771a9c9",
+              "tools/r38/latent_blind38.cu": "8bfb7f4e40591896109f43a24c76387e045899c837ba5e5b554b7901fa8568b3",
+              "tools/r38/latent_mechanics38.py": "7f17db6effe5c738beb127855636e02c4669555d51d5a6608f7681c4369f404a",
+              "tools/r38/latent_observer38.py": "c7f3c49495779d99c0f8d5bc2e8fb1754477f22d15979b811d2909176963938e",
+              "tools/r38/latent_predict38.py": "62b11fef684a7d7c8f0f79c3af369aadc1e067c811e02bf7a5f3cc12050dcaa2"
+            },
+            "model": "61fa6c5ef0b77a921c1daa4cfafa52c8e0d71a6119e1b2d30baac1fc36be9a94"
+          },
+          "6103": {
+            "code": {
+              "tools/r37/laws37.py": "c9c8ed3001301d9b96eb7cf03bfe09621f7dd89da9fc91ec611eec29c82cf895",
+              "tools/r38/latent38.cu": "89ae741189a5c8a5b7d640a7ff4be6aa0ccf50f9c598533a619e60df9771a9c9",
+              "tools/r38/latent_blind38.cu": "8bfb7f4e40591896109f43a24c76387e045899c837ba5e5b554b7901fa8568b3",
+              "tools/r38/latent_mechanics38.py": "7f17db6effe5c738beb127855636e02c4669555d51d5a6608f7681c4369f404a",
+              "tools/r38/latent_observer38.py": "c7f3c49495779d99c0f8d5bc2e8fb1754477f22d15979b811d2909176963938e",
+              "tools/r38/latent_predict38.py": "62b11fef684a7d7c8f0f79c3af369aadc1e067c811e02bf7a5f3cc12050dcaa2"
+            },
+            "model": "8b60a54d3f1f22be949ecfc0b9b815e232b1e88f1af7075d70996bd6f2c40389"
+          }
+        },
+        "detectors": "e6b2b12885aff3e44192bc312ad8854f6c2db9e1c72f60608baaeb3dcf0e6ae9",
+        "policy": "38fdcc68bb43db5b01c6d521026df3403826b63a1b78c04082fefc043385b179",
+        "source": {
+          "tools/r36/p1t_stream.py": "74858b2d770c8e79f72a6a60230625e1772aa0731b665a21dbe36b0db31e3d42",
+          "tools/r37/actuator37.py": "0f55dcbeeeff22168a947a25236fa59a3e5267a313e21678f30ecdadea380086",
+          "tools/r38/latent38.cu": "89ae741189a5c8a5b7d640a7ff4be6aa0ccf50f9c598533a619e60df9771a9c9",
+          "tools/r38/latent_cpu38.py": "55946c4ec3db29f8e49d0099f023e7065cffc44132d0fc15d51f5a226e04bff4",
+          "tools/r38/latent_observer38.py": "c7f3c49495779d99c0f8d5bc2e8fb1754477f22d15979b811d2909176963938e"
+        }
+      },
+      "source": {
+        "tools/r38/latent_online38.py": "061152877b7e7e215037599fbc6aec2c5785f78b129ad2856f73ea909640817e",
+        "tools/r38/light38.py": "2202f27198802ea8454fe5567bf96b422f47f9a56896aac4a2bfdae4c554ba04"
+      },
+      "weights": {
+        "6101": "9bb2a4ff8f31b7cdf0f7cd436cfb23434ca8d83639e03cf952da9cd4bc43c816",
+        "6102": "039a03de6745d0ddb68616caa8ce5c24e811e44182789cf439a14d95ea8dd2a7",
+        "6103": "58629bdd9ddb442730aa41703394921d3d9981a0efd98c1f03b6c6036595ceb4"
+      }
+    },
+    "trials": 16
+  },
+  "results": {
+    "files": {
+      "light.csv": "4b0102ffa3fd10b3f848e91052ff0a2fbe57dafe1893ce2ee0c9f9b2e81e7e71",
+      "light_latency.csv": "ec66ebdf4511962f6e0043c30f7ac44d0ef3015ca18e60b7ba14e9cd098e3906",
+      "light_match.csv": "7f7c30fc6ce86d3c0e650d0a5008f611240126fb59623f8e3366c0411284f023"
+    },
+    "parents": 128,
+    "positions": 8192,
+    "runs": 2048,
+    "version": {
+      "batch": "d2f60684aa0dcdd39baa3a7cdcc604e0c40b2e9674b52e7a7598ca176d9f03f8",
+      "cpu": {
+        "algorithms": {
+          "tools/r37/laws37.py": "c9c8ed3001301d9b96eb7cf03bfe09621f7dd89da9fc91ec611eec29c82cf895",
+          "tools/r38/closed38.py": "6172d6d46574359043bff42ea7589aa7540c329d0a3c5db3d76ed56b88ca2ffc",
+          "tools/r38/core38.py": "d88df37a04f95a3cdef33aea1b33aa1de3fb4579d4261b674e10af08b53da162",
+          "tools/r38/direction38.py": "8ca80f8ca2aa63162b493ac13faa43f814193feb72852a8f9b5f871afbe6fc4a",
+          "tools/r38/episode38.py": "30db6513fe80f2abf6ef7724e895cbcca879e1d616c0589c4e101178f6914f14",
+          "tools/r38/latent38.cu": "89ae741189a5c8a5b7d640a7ff4be6aa0ccf50f9c598533a619e60df9771a9c9",
+          "tools/r38/latent_blind38.cu": "8bfb7f4e40591896109f43a24c76387e045899c837ba5e5b554b7901fa8568b3",
+          "tools/r38/latent_data38.py": "2afbc9960c44579b216a3a4a77a51e43160da3612b24ac8843fd8528615a0244",
+          "tools/r38/latent_mechanics38.py": "7f17db6effe5c738beb127855636e02c4669555d51d5a6608f7681c4369f404a",
+          "tools/r38/latent_observer38.py": "c7f3c49495779d99c0f8d5bc2e8fb1754477f22d15979b811d2909176963938e",
+          "tools/r38/latent_planner38.py": "47d39120e9d4d5f3a81e1e672aa7ccd463423c53c2d5e8b3db9a22f32c89e784",
+          "tools/r38/latent_predict38.py": "62b11fef684a7d7c8f0f79c3af369aadc1e067c811e02bf7a5f3cc12050dcaa2",
+          "tools/r38/planner38.py": "477a6b749c41edd545b67bb41c4fbaa138ec37d73479a3d6478cc1a172d09ba4",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "checkpoints": {
+          "6101": {
+            "code": {
+              "tools/r37/laws37.py": "c9c8ed3001301d9b96eb7cf03bfe09621f7dd89da9fc91ec611eec29c82cf895",
+              "tools/r38/latent38.cu": "89ae741189a5c8a5b7d640a7ff4be6aa0ccf50f9c598533a619e60df9771a9c9",
+              "tools/r38/latent_blind38.cu": "8bfb7f4e40591896109f43a24c76387e045899c837ba5e5b554b7901fa8568b3",
+              "tools/r38/latent_mechanics38.py": "7f17db6effe5c738beb127855636e02c4669555d51d5a6608f7681c4369f404a",
+              "tools/r38/latent_observer38.py": "c7f3c49495779d99c0f8d5bc2e8fb1754477f22d15979b811d2909176963938e",
+              "tools/r38/latent_predict38.py": "62b11fef684a7d7c8f0f79c3af369aadc1e067c811e02bf7a5f3cc12050dcaa2"
+            },
+            "model": "100efe158a60bb35523122878d730c09b4cb0c56f1070ea0c67264cd188ad65e"
+          },
+          "6102": {
+            "code": {
+              "tools/r37/laws37.py": "c9c8ed3001301d9b96eb7cf03bfe09621f7dd89da9fc91ec611eec29c82cf895",
+              "tools/r38/latent38.cu": "89ae741189a5c8a5b7d640a7ff4be6aa0ccf50f9c598533a619e60df9771a9c9",
+              "tools/r38/latent_blind38.cu": "8bfb7f4e40591896109f43a24c76387e045899c837ba5e5b554b7901fa8568b3",
+              "tools/r38/latent_mechanics38.py": "7f17db6effe5c738beb127855636e02c4669555d51d5a6608f7681c4369f404a",
+              "tools/r38/latent_observer38.py": "c7f3c49495779d99c0f8d5bc2e8fb1754477f22d15979b811d2909176963938e",
+              "tools/r38/latent_predict38.py": "62b11fef684a7d7c8f0f79c3af369aadc1e067c811e02bf7a5f3cc12050dcaa2"
+            },
+            "model": "61fa6c5ef0b77a921c1daa4cfafa52c8e0d71a6119e1b2d30baac1fc36be9a94"
+          },
+          "6103": {
+            "code": {
+              "tools/r37/laws37.py": "c9c8ed3001301d9b96eb7cf03bfe09621f7dd89da9fc91ec611eec29c82cf895",
+              "tools/r38/latent38.cu": "89ae741189a5c8a5b7d640a7ff4be6aa0ccf50f9c598533a619e60df9771a9c9",
+              "tools/r38/latent_blind38.cu": "8bfb7f4e40591896109f43a24c76387e045899c837ba5e5b554b7901fa8568b3",
+              "tools/r38/latent_mechanics38.py": "7f17db6effe5c738beb127855636e02c4669555d51d5a6608f7681c4369f404a",
+              "tools/r38/latent_observer38.py": "c7f3c49495779d99c0f8d5bc2e8fb1754477f22d15979b811d2909176963938e",
+              "tools/r38/latent_predict38.py": "62b11fef684a7d7c8f0f79c3af369aadc1e067c811e02bf7a5f3cc12050dcaa2"
+            },
+            "model": "8b60a54d3f1f22be949ecfc0b9b815e232b1e88f1af7075d70996bd6f2c40389"
+          }
+        },
+        "detectors": "e6b2b12885aff3e44192bc312ad8854f6c2db9e1c72f60608baaeb3dcf0e6ae9",
+        "policy": "38fdcc68bb43db5b01c6d521026df3403826b63a1b78c04082fefc043385b179",
+        "source": {
+          "tools/r36/p1t_stream.py": "74858b2d770c8e79f72a6a60230625e1772aa0731b665a21dbe36b0db31e3d42",
+          "tools/r37/actuator37.py": "0f55dcbeeeff22168a947a25236fa59a3e5267a313e21678f30ecdadea380086",
+          "tools/r38/latent38.cu": "89ae741189a5c8a5b7d640a7ff4be6aa0ccf50f9c598533a619e60df9771a9c9",
+          "tools/r38/latent_cpu38.py": "55946c4ec3db29f8e49d0099f023e7065cffc44132d0fc15d51f5a226e04bff4",
+          "tools/r38/latent_observer38.py": "c7f3c49495779d99c0f8d5bc2e8fb1754477f22d15979b811d2909176963938e"
+        }
+      },
+      "source": {
+        "tools/r38/latent_online38.py": "061152877b7e7e215037599fbc6aec2c5785f78b129ad2856f73ea909640817e",
+        "tools/r38/light38.py": "2202f27198802ea8454fe5567bf96b422f47f9a56896aac4a2bfdae4c554ba04"
+      },
+      "weights": {
+        "6101": "9bb2a4ff8f31b7cdf0f7cd436cfb23434ca8d83639e03cf952da9cd4bc43c816",
+        "6102": "039a03de6745d0ddb68616caa8ce5c24e811e44182789cf439a14d95ea8dd2a7",
+        "6103": "58629bdd9ddb442730aa41703394921d3d9981a0efd98c1f03b6c6036595ceb4"
+      }
+    }
+  }
+}

@@ -1,0 +1,9 @@
+group,profile,model,decisions,option_mismatch,max_command_diff,episodes_above_1urad,belief_first
+xf_regular,base,belief,512,0,4.5960769057273865e-06,1,37
+xf_regular,base,signals,512,0,2.752058207988739e-07,0,37
+xf_regular,both,belief,512,0,1.6707926988601685e-06,1,30
+xf_regular,both,signals,512,0,4.986655005698171e-05,1,30
+xf_future,base,belief,512,0,1.7881393432617188e-07,0,34
+xf_future,base,signals,512,0,5.062902346253395e-07,0,34
+xf_future,both,belief,512,0,1.6847625374794006e-06,3,31
+xf_future,both,signals,512,0,4.3408945202827454e-05,2,31
