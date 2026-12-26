@@ -1,5 +1,7 @@
 # U 真实反馈仿真，预报进步如何传到控制
 
+**AS-R38U15 更正生效。** [同前缀复算](prefix_u.md)撤回 U12 方向菜单对同训练递归的八项优势。涉及普通递归方向筛选请用[更正表](prefix_u_paired.csv)，下文保留原次记录。
+
 AS-R38U12 · [设计](program_eval.md) · [预报](program_prediction.md) · [448 行控制](program_control.csv) · [5,376 项负担](program_controls_changed.csv) · [四次承诺](program_requests.csv) · [核验](program_control_result.json)
 
 **驱动程序估计有预报价值，尚未成为明确的独立控制增益。** 在 50 拍预报上，固定驱动传播输掉了大量比较；这里的控制时域是 20 拍。给它同样的动作搜索和守卫后，合格收益却和 drive 极接近。强搜索、评判方案及控令时刻都能改变结果。不能把 1.81 mrad 直接当成神经物理结构相对传统控制的净创新增量。

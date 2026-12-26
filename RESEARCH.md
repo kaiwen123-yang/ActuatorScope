@@ -1,8 +1,10 @@
 # 在发指令以前，预报电机会怎样带动负载
 
-**AS-R38R24 · D57 合成开发**　公开接触训练日 17 包均已核验。关节消息到达间隔中位 1.88 ms，电流改变间隔约 20 ms。18 份拟合只用训练日。 [本项依据](experiments/r38/contact_fit.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
+**AS-R38U15 · D57 合成开发**　相同前缀复算后，U 对同训递归方向控制由 8 项明确改善改为 0/80。两法平均跟踪改善同为约 4.978 mrad。原表和更正表并列。 [本项依据](experiments/r38/prefix_u.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
 
 **本轮收口。** 只完成[已登记三项](experiments/r38/close_scope.md)与同会话科学自审。结束即暂停，等用户单独检查。历史计划不构成追加实验权限。
+
+**控制勘误。** [U15 同前缀复算](experiments/r38/prefix_u.md)撤回 U12 方向搜索对同训练递归的八项优势。同一电机同一起点、已发命令前缀逐值相同的候选，必须复用等价状态和输出。原始执行表只用于追溯。
 
 ## R37 及更早记录，按原日期理解
 

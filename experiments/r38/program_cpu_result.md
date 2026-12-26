@@ -1,5 +1,7 @@
 # U 单实例，记录内未迟到，跨实现仍会选不同动作
 
+**AS-R38U15 更正生效。** [同前缀复算](prefix_u.md)撤回 U12 方向菜单对同训练递归的八项优势。涉及普通递归方向筛选请用[更正表](prefix_u_paired.csv)，下文保留原次记录。
+
 AS-R38U13 · [登记](program_cpu.md) · [核验签名](program_cpu_result.json) · [时延重算](program_cpu_audit.json) · [逐实现比较](program_cpu_match.csv) · [五类差异样例](program_cpu_examples.csv) · [样例与计时代码](../../tools/r38/program_cpu_audit38.py)
 
 **更正 U12 的归因范围。** 已发现普通递归在方向搜索中把相同已发前缀算出微小的轴矩差，足以改变准入。先暂停使用 U12 中 direction 对 neural 和 T_neural 的优势作科学证据。同协议同输入复算时保留原始版本。所有原始代码、判据、负结果和真实轨迹继续留存。这个问题未影响 10 拍和 50 拍预测评分中的动作筛选，因为该部分直接评同一给定命令或反馈律的轨迹，不用 17 案准入。其他实现也不能据此宣称数值上完全等价。
