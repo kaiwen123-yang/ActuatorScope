@@ -1,6 +1,6 @@
 # 在发指令以前，预报电机会怎样带动负载
 
-**AS-R38C9 · D57 合成开发**　实测时长能翻转 joint 与 GRU 的跟踪顺序，同时间主判另验。 [本项依据](experiments/r38/service_result.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
+**AS-R38I3 · D57 合成开发**　已将主动信息判据推广到多种机电解释，明确模型错配时的边界。 [本项依据](experiments/r38/active_plan.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
 
 ## R37 及更早记录，按原日期理解
 

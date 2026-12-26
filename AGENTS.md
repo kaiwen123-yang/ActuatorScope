@@ -1,6 +1,6 @@
 # ActuatorScope 协作约定
 
-**AS-R38C9 · D57 合成开发**　实测时长能翻转 joint 与 GRU 的跟踪顺序，同时间主判另验。 [本项依据](experiments/r38/service_result.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
+**AS-R38I3 · D57 合成开发**　已将主动信息判据推广到多种机电解释，明确模型错配时的边界。 [本项依据](experiments/r38/active_plan.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
 
 只用现有受控 RUN 的 r38 目录和 tools/r38、experiments/r38。R37 历史只读，1 项签收报错、3 项受阻，已做[跨波次核验](experiments/r38/r37_ledger.json)。不要重启旧队列。每项工作同步现行入口和当日日志。
 
