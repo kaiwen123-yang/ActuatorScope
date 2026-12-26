@@ -1,0 +1,2441 @@
+{
+  "inputs": {
+    "additional_parents": 40000,
+    "earlier": 138976,
+    "profile_counts": {
+      "up_00": {
+        "calibration": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a",
+        "gold": "238cff6518c8c89e1a95842a78d73840058c103aade118c46be6ab9a08d02760",
+        "inputs": 2048,
+        "prefix_change_count": 321,
+        "profiles": [
+          "standard",
+          "variable"
+        ],
+        "source": {
+          "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+          "tools/r38/core38.py": "d88df37a04f95a3cdef33aea1b33aa1de3fb4579d4261b674e10af08b53da162",
+          "tools/r38/horizon_data38.py": "9b16bf0c2461f046c5c7fbfa3c4e71b39b790d70deac6bfdf34d2371ea9027b7",
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609",
+          "tools/r38/program_data38.py": "f9842a60e3eb0dc57c2d01caf576ada1d3613d85d0cda2413560cc811df15b66"
+        },
+        "spec": [
+          3804000,
+          512,
+          160,
+          "train"
+        ],
+        "visible": "0d0931f5d4a84d4e8c777fb42beaa3295c8ea9c62c1aa783d9b9a32df129149c"
+      },
+      "up_01": {
+        "calibration": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a",
+        "gold": "fc0d31ec915899ccffc955507ef63537a57282c91c8c80af2abc1c079e7c8998",
+        "inputs": 2048,
+        "prefix_change_count": 306,
+        "profiles": [
+          "standard",
+          "variable"
+        ],
+        "source": {
+          "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+          "tools/r38/core38.py": "d88df37a04f95a3cdef33aea1b33aa1de3fb4579d4261b674e10af08b53da162",
+          "tools/r38/horizon_data38.py": "9b16bf0c2461f046c5c7fbfa3c4e71b39b790d70deac6bfdf34d2371ea9027b7",
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609",
+          "tools/r38/program_data38.py": "f9842a60e3eb0dc57c2d01caf576ada1d3613d85d0cda2413560cc811df15b66"
+        },
+        "spec": [
+          3804001,
+          512,
+          160,
+          "external"
+        ],
+        "visible": "138850a141aabc2f32c84f45512d78cd12264099799fb0fc3f74324e7b967b47"
+      },
+      "up_02": {
+        "calibration": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a",
+        "gold": "389c9f46cc249ca60b9db2a89dec59a339961aa3e53ef232b2db928a2dd36038",
+        "inputs": 2048,
+        "prefix_change_count": 285,
+        "profiles": [
+          "standard",
+          "variable"
+        ],
+        "source": {
+          "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+          "tools/r38/core38.py": "d88df37a04f95a3cdef33aea1b33aa1de3fb4579d4261b674e10af08b53da162",
+          "tools/r38/horizon_data38.py": "9b16bf0c2461f046c5c7fbfa3c4e71b39b790d70deac6bfdf34d2371ea9027b7",
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609",
+          "tools/r38/program_data38.py": "f9842a60e3eb0dc57c2d01caf576ada1d3613d85d0cda2413560cc811df15b66"
+        },
+        "spec": [
+          3804002,
+          512,
+          160,
+          "heavy"
+        ],
+        "visible": "5c3680dbd199d3ff7b0bc83c07c25a312d9464496f9e8ff24b6a556e192d432f"
+      },
+      "up_03": {
+        "calibration": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a",
+        "gold": "f43673bcc11039f33a740f016903e2ecc04129189c5cced9520c8ebc7b8c274c",
+        "inputs": 2048,
+        "prefix_change_count": 318,
+        "profiles": [
+          "standard",
+          "variable"
+        ],
+        "source": {
+          "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+          "tools/r38/core38.py": "d88df37a04f95a3cdef33aea1b33aa1de3fb4579d4261b674e10af08b53da162",
+          "tools/r38/horizon_data38.py": "9b16bf0c2461f046c5c7fbfa3c4e71b39b790d70deac6bfdf34d2371ea9027b7",
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609",
+          "tools/r38/program_data38.py": "f9842a60e3eb0dc57c2d01caf576ada1d3613d85d0cda2413560cc811df15b66"
+        },
+        "spec": [
+          3804003,
+          512,
+          160,
+          "external_mix"
+        ],
+        "visible": "c6cdb9e5b30286a3810d6aef58951d06fe3429740a5001aa4fcfea8df4923dc9"
+      },
+      "up_04": {
+        "calibration": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a",
+        "gold": "a0d4f60d3f018b9e888cf91b8d40f663d6142eefd6c41fab0134eb79def75f32",
+        "inputs": 2048,
+        "prefix_change_count": 290,
+        "profiles": [
+          "standard",
+          "variable"
+        ],
+        "source": {
+          "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+          "tools/r38/core38.py": "d88df37a04f95a3cdef33aea1b33aa1de3fb4579d4261b674e10af08b53da162",
+          "tools/r38/horizon_data38.py": "9b16bf0c2461f046c5c7fbfa3c4e71b39b790d70deac6bfdf34d2371ea9027b7",
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609",
+          "tools/r38/program_data38.py": "f9842a60e3eb0dc57c2d01caf576ada1d3613d85d0cda2413560cc811df15b66"
+        },
+        "spec": [
+          3804004,
+          512,
+          160,
+          "train"
+        ],
+        "visible": "20503a08bef9e76c0485cbd0062e6db58ebef04cf19f0308b2d43f544f3a410e"
+      },
+      "up_05": {
+        "calibration": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a",
+        "gold": "fa7a3330733d7599c51f4ccb8fac541aaefde04c6f9ad95fa7e1f049bb31c0c0",
+        "inputs": 2048,
+        "prefix_change_count": 297,
+        "profiles": [
+          "standard",
+          "variable"
+        ],
+        "source": {
+          "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+          "tools/r38/core38.py": "d88df37a04f95a3cdef33aea1b33aa1de3fb4579d4261b674e10af08b53da162",
+          "tools/r38/horizon_data38.py": "9b16bf0c2461f046c5c7fbfa3c4e71b39b790d70deac6bfdf34d2371ea9027b7",
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609",
+          "tools/r38/program_data38.py": "f9842a60e3eb0dc57c2d01caf576ada1d3613d85d0cda2413560cc811df15b66"
+        },
+        "spec": [
+          3804005,
+          512,
+          160,
+          "move"
+        ],
+        "visible": "ba981e30694624161bfe1771e9ea951b05c5490363390091d541b64e30bf33f6"
+      },
+      "up_06": {
+        "calibration": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a",
+        "gold": "0312eebd03582f0db5b88ceb5cad8b71d9555c64440c65604e6f184ea4e6636a",
+        "inputs": 2048,
+        "prefix_change_count": 310,
+        "profiles": [
+          "standard",
+          "variable"
+        ],
+        "source": {
+          "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+          "tools/r38/core38.py": "d88df37a04f95a3cdef33aea1b33aa1de3fb4579d4261b674e10af08b53da162",
+          "tools/r38/horizon_data38.py": "9b16bf0c2461f046c5c7fbfa3c4e71b39b790d70deac6bfdf34d2371ea9027b7",
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609",
+          "tools/r38/program_data38.py": "f9842a60e3eb0dc57c2d01caf576ada1d3613d85d0cda2413560cc811df15b66"
+        },
+        "spec": [
+          3804006,
+          512,
+          160,
+          "rest"
+        ],
+        "visible": "7828a077519cfe3f2a9708009780180de8e0a22cb2daa92404b26ca22cb38e35"
+      },
+      "up_07": {
+        "calibration": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a",
+        "gold": "1ff7120978010e97deefd2257350a29532f3a88f990d2240ce51c1fa7e80f2b5",
+        "inputs": 2048,
+        "prefix_change_count": 298,
+        "profiles": [
+          "standard",
+          "variable"
+        ],
+        "source": {
+          "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+          "tools/r38/core38.py": "d88df37a04f95a3cdef33aea1b33aa1de3fb4579d4261b674e10af08b53da162",
+          "tools/r38/horizon_data38.py": "9b16bf0c2461f046c5c7fbfa3c4e71b39b790d70deac6bfdf34d2371ea9027b7",
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609",
+          "tools/r38/program_data38.py": "f9842a60e3eb0dc57c2d01caf576ada1d3613d85d0cda2413560cc811df15b66"
+        },
+        "spec": [
+          3804007,
+          512,
+          160,
+          "external_mix"
+        ],
+        "visible": "08d8ffdeac86f03502b45ad8819e7b653c8f3de7b7418c068301b82cb1ebec55"
+      },
+      "up_08": {
+        "calibration": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a",
+        "gold": "704aa56fcdf82c98009333e49bd47db04649b51db0b43a33f0457af74528fdc4",
+        "inputs": 2048,
+        "prefix_change_count": 319,
+        "profiles": [
+          "standard",
+          "variable"
+        ],
+        "source": {
+          "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+          "tools/r38/core38.py": "d88df37a04f95a3cdef33aea1b33aa1de3fb4579d4261b674e10af08b53da162",
+          "tools/r38/horizon_data38.py": "9b16bf0c2461f046c5c7fbfa3c4e71b39b790d70deac6bfdf34d2371ea9027b7",
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609",
+          "tools/r38/program_data38.py": "f9842a60e3eb0dc57c2d01caf576ada1d3613d85d0cda2413560cc811df15b66"
+        },
+        "spec": [
+          3804008,
+          512,
+          160,
+          "train"
+        ],
+        "visible": "15933fe1e5ece2021ba201411bc7660418b7bff060e4c5ddbafd56883addf7ec"
+      },
+      "up_09": {
+        "calibration": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a",
+        "gold": "4a1c08df40b9b112cf3d1c44fd51cd1d771e86f7f987487f23b1a7f269871006",
+        "inputs": 2048,
+        "prefix_change_count": 317,
+        "profiles": [
+          "standard",
+          "variable"
+        ],
+        "source": {
+          "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+          "tools/r38/core38.py": "d88df37a04f95a3cdef33aea1b33aa1de3fb4579d4261b674e10af08b53da162",
+          "tools/r38/horizon_data38.py": "9b16bf0c2461f046c5c7fbfa3c4e71b39b790d70deac6bfdf34d2371ea9027b7",
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609",
+          "tools/r38/program_data38.py": "f9842a60e3eb0dc57c2d01caf576ada1d3613d85d0cda2413560cc811df15b66"
+        },
+        "spec": [
+          3804009,
+          512,
+          160,
+          "inertia"
+        ],
+        "visible": "4f097586362513d575179b906e180294ee2f421aa8ddd7af63889548a07d0bc2"
+      },
+      "up_10": {
+        "calibration": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a",
+        "gold": "aa8d986672eefcd47f21d5fbd13ccc9314502233e270b3238a1756f39425d39f",
+        "inputs": 2048,
+        "prefix_change_count": 294,
+        "profiles": [
+          "standard",
+          "variable"
+        ],
+        "source": {
+          "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+          "tools/r38/core38.py": "d88df37a04f95a3cdef33aea1b33aa1de3fb4579d4261b674e10af08b53da162",
+          "tools/r38/horizon_data38.py": "9b16bf0c2461f046c5c7fbfa3c4e71b39b790d70deac6bfdf34d2371ea9027b7",
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609",
+          "tools/r38/program_data38.py": "f9842a60e3eb0dc57c2d01caf576ada1d3613d85d0cda2413560cc811df15b66"
+        },
+        "spec": [
+          3804010,
+          512,
+          160,
+          "external"
+        ],
+        "visible": "9a81c284eac6819c83ed67f9d372da1872d6b8ff63d1c1b691b52e0250fff26e"
+      },
+      "up_11": {
+        "calibration": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a",
+        "gold": "34a7c2143046fd07ab6f4ee81d4ba5b72ffe489bc2ed66473468a29339039c56",
+        "inputs": 2048,
+        "prefix_change_count": 317,
+        "profiles": [
+          "standard",
+          "variable"
+        ],
+        "source": {
+          "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+          "tools/r38/core38.py": "d88df37a04f95a3cdef33aea1b33aa1de3fb4579d4261b674e10af08b53da162",
+          "tools/r38/horizon_data38.py": "9b16bf0c2461f046c5c7fbfa3c4e71b39b790d70deac6bfdf34d2371ea9027b7",
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609",
+          "tools/r38/program_data38.py": "f9842a60e3eb0dc57c2d01caf576ada1d3613d85d0cda2413560cc811df15b66"
+        },
+        "spec": [
+          3804011,
+          512,
+          160,
+          "external_mix"
+        ],
+        "visible": "99aa9af5f5c6a3f9bb07842584bea3f364d3737609383eadbd80fcebe0f15b35"
+      },
+      "up_12": {
+        "calibration": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a",
+        "gold": "220675c15669d6db14cc4b0f2a4e6fd746b7687b2ded7975370cb7cec547b169",
+        "inputs": 2048,
+        "prefix_change_count": 314,
+        "profiles": [
+          "standard",
+          "variable"
+        ],
+        "source": {
+          "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+          "tools/r38/core38.py": "d88df37a04f95a3cdef33aea1b33aa1de3fb4579d4261b674e10af08b53da162",
+          "tools/r38/horizon_data38.py": "9b16bf0c2461f046c5c7fbfa3c4e71b39b790d70deac6bfdf34d2371ea9027b7",
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609",
+          "tools/r38/program_data38.py": "f9842a60e3eb0dc57c2d01caf576ada1d3613d85d0cda2413560cc811df15b66"
+        },
+        "spec": [
+          3804012,
+          512,
+          160,
+          "train"
+        ],
+        "visible": "ea42cee7d5aba19d01b7f640ed7d957984cdcc8f1f377e4635f83558bc0d9927"
+      },
+      "up_13": {
+        "calibration": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a",
+        "gold": "a0afcda0dfe4e5758828cb9548c02a414d81b9d39716e6cd90167bf999dd49dd",
+        "inputs": 2048,
+        "prefix_change_count": 312,
+        "profiles": [
+          "standard",
+          "variable"
+        ],
+        "source": {
+          "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+          "tools/r38/core38.py": "d88df37a04f95a3cdef33aea1b33aa1de3fb4579d4261b674e10af08b53da162",
+          "tools/r38/horizon_data38.py": "9b16bf0c2461f046c5c7fbfa3c4e71b39b790d70deac6bfdf34d2371ea9027b7",
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609",
+          "tools/r38/program_data38.py": "f9842a60e3eb0dc57c2d01caf576ada1d3613d85d0cda2413560cc811df15b66"
+        },
+        "spec": [
+          3804013,
+          512,
+          224,
+          "long"
+        ],
+        "visible": "93ebd9ca1765e275a73e815906dcefed9be852138b931ec6976f60342ef0599c"
+      },
+      "up_14": {
+        "calibration": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a",
+        "gold": "0263b1e50f232b8719edf55e66548f29af3fc814a318d9b2d3c39cc1ea1a4982",
+        "inputs": 2048,
+        "prefix_change_count": 311,
+        "profiles": [
+          "standard",
+          "variable"
+        ],
+        "source": {
+          "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+          "tools/r38/core38.py": "d88df37a04f95a3cdef33aea1b33aa1de3fb4579d4261b674e10af08b53da162",
+          "tools/r38/horizon_data38.py": "9b16bf0c2461f046c5c7fbfa3c4e71b39b790d70deac6bfdf34d2371ea9027b7",
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609",
+          "tools/r38/program_data38.py": "f9842a60e3eb0dc57c2d01caf576ada1d3613d85d0cda2413560cc811df15b66"
+        },
+        "spec": [
+          3804014,
+          512,
+          160,
+          "train"
+        ],
+        "visible": "14a8c36ffeeb0793b3b96eceb9bde34d03a84270eefa0a34d325dac76468517e"
+      },
+      "up_15": {
+        "calibration": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a",
+        "gold": "3ca3bbc2fce1a9e942d17542840ab8d7e4b66a5afa97ad6fc4cc9592ee73d426",
+        "inputs": 2048,
+        "prefix_change_count": 315,
+        "profiles": [
+          "standard",
+          "variable"
+        ],
+        "source": {
+          "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+          "tools/r38/core38.py": "d88df37a04f95a3cdef33aea1b33aa1de3fb4579d4261b674e10af08b53da162",
+          "tools/r38/horizon_data38.py": "9b16bf0c2461f046c5c7fbfa3c4e71b39b790d70deac6bfdf34d2371ea9027b7",
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609",
+          "tools/r38/program_data38.py": "f9842a60e3eb0dc57c2d01caf576ada1d3613d85d0cda2413560cc811df15b66"
+        },
+        "spec": [
+          3804015,
+          512,
+          160,
+          "ordinary"
+        ],
+        "visible": "2c9fdd6cdaeaf4065b95794cb1939cd6d575b399fc47045a668672afa486546c"
+      },
+      "up_16": {
+        "calibration": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a",
+        "gold": "69ecad6ae9d36715cb8aef0e3ae90a397c5a9a843d71dd00c667c5510c204bae",
+        "inputs": 2048,
+        "prefix_change_count": 317,
+        "profiles": [
+          "standard",
+          "variable"
+        ],
+        "source": {
+          "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+          "tools/r38/core38.py": "d88df37a04f95a3cdef33aea1b33aa1de3fb4579d4261b674e10af08b53da162",
+          "tools/r38/horizon_data38.py": "9b16bf0c2461f046c5c7fbfa3c4e71b39b790d70deac6bfdf34d2371ea9027b7",
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609",
+          "tools/r38/program_data38.py": "f9842a60e3eb0dc57c2d01caf576ada1d3613d85d0cda2413560cc811df15b66"
+        },
+        "spec": [
+          3804016,
+          512,
+          160,
+          "train"
+        ],
+        "visible": "77c9fac842e142b99cd363ed98e2a9bcb86b2140a3ddd58d78a47af9520c500e"
+      },
+      "up_17": {
+        "calibration": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a",
+        "gold": "08b3b79b9eea2f1262a7904076617f096d7ec9fb78c2afba207105fdb65ed57b",
+        "inputs": 2048,
+        "prefix_change_count": 306,
+        "profiles": [
+          "standard",
+          "variable"
+        ],
+        "source": {
+          "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+          "tools/r38/core38.py": "d88df37a04f95a3cdef33aea1b33aa1de3fb4579d4261b674e10af08b53da162",
+          "tools/r38/horizon_data38.py": "9b16bf0c2461f046c5c7fbfa3c4e71b39b790d70deac6bfdf34d2371ea9027b7",
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609",
+          "tools/r38/program_data38.py": "f9842a60e3eb0dc57c2d01caf576ada1d3613d85d0cda2413560cc811df15b66"
+        },
+        "spec": [
+          3804017,
+          512,
+          160,
+          "external"
+        ],
+        "visible": "a3ffcfa4e20fdcd39b69b26747091bdf2559da9a82890e4683bd79ef6ec594ef"
+      },
+      "up_18": {
+        "calibration": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a",
+        "gold": "d73fc3c836cd9dc7543b786ad0c28ac1f8a08fc8fc1a6c73f619fa333c2ee7c4",
+        "inputs": 2048,
+        "prefix_change_count": 299,
+        "profiles": [
+          "standard",
+          "variable"
+        ],
+        "source": {
+          "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+          "tools/r38/core38.py": "d88df37a04f95a3cdef33aea1b33aa1de3fb4579d4261b674e10af08b53da162",
+          "tools/r38/horizon_data38.py": "9b16bf0c2461f046c5c7fbfa3c4e71b39b790d70deac6bfdf34d2371ea9027b7",
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609",
+          "tools/r38/program_data38.py": "f9842a60e3eb0dc57c2d01caf576ada1d3613d85d0cda2413560cc811df15b66"
+        },
+        "spec": [
+          3804018,
+          512,
+          160,
+          "heavy"
+        ],
+        "visible": "41ec695c62ea168f507487729586cc0337014461b5cfc507790b1d203af6eb53"
+      },
+      "up_19": {
+        "calibration": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a",
+        "gold": "341db4ce10e420f962561e61d4014a0378c0e03408aefc4b80177c034f3f1560",
+        "inputs": 2048,
+        "prefix_change_count": 311,
+        "profiles": [
+          "standard",
+          "variable"
+        ],
+        "source": {
+          "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+          "tools/r38/core38.py": "d88df37a04f95a3cdef33aea1b33aa1de3fb4579d4261b674e10af08b53da162",
+          "tools/r38/horizon_data38.py": "9b16bf0c2461f046c5c7fbfa3c4e71b39b790d70deac6bfdf34d2371ea9027b7",
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609",
+          "tools/r38/program_data38.py": "f9842a60e3eb0dc57c2d01caf576ada1d3613d85d0cda2413560cc811df15b66"
+        },
+        "spec": [
+          3804019,
+          512,
+          160,
+          "external_mix"
+        ],
+        "visible": "b1db049fe625047f7431e7e82ffd052dbb877eae1685601c3c91e7c1496235a2"
+      },
+      "up_20": {
+        "calibration": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a",
+        "gold": "7a5201eaa34bf483263af1f6d624b67b001729b28dcc09dbdea11d5011c5a62c",
+        "inputs": 2048,
+        "prefix_change_count": 305,
+        "profiles": [
+          "standard",
+          "variable"
+        ],
+        "source": {
+          "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+          "tools/r38/core38.py": "d88df37a04f95a3cdef33aea1b33aa1de3fb4579d4261b674e10af08b53da162",
+          "tools/r38/horizon_data38.py": "9b16bf0c2461f046c5c7fbfa3c4e71b39b790d70deac6bfdf34d2371ea9027b7",
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609",
+          "tools/r38/program_data38.py": "f9842a60e3eb0dc57c2d01caf576ada1d3613d85d0cda2413560cc811df15b66"
+        },
+        "spec": [
+          3804020,
+          512,
+          160,
+          "train"
+        ],
+        "visible": "ef8c40c82b242300a3d5aeaea60a5dbf7618b3de3f9a8cc3cae8f94434519f69"
+      },
+      "up_21": {
+        "calibration": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a",
+        "gold": "8c1f01fbf31db7d3e31f6fe81421a6f9a0733502fb4a5a4eec23515ec3c5bcf4",
+        "inputs": 2048,
+        "prefix_change_count": 323,
+        "profiles": [
+          "standard",
+          "variable"
+        ],
+        "source": {
+          "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+          "tools/r38/core38.py": "d88df37a04f95a3cdef33aea1b33aa1de3fb4579d4261b674e10af08b53da162",
+          "tools/r38/horizon_data38.py": "9b16bf0c2461f046c5c7fbfa3c4e71b39b790d70deac6bfdf34d2371ea9027b7",
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609",
+          "tools/r38/program_data38.py": "f9842a60e3eb0dc57c2d01caf576ada1d3613d85d0cda2413560cc811df15b66"
+        },
+        "spec": [
+          3804021,
+          512,
+          160,
+          "move"
+        ],
+        "visible": "d04178e4f696c5101ecd4f730c90b760aa0b425099d33dab740d3f68ecb4fff8"
+      },
+      "up_22": {
+        "calibration": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a",
+        "gold": "48b0e5c5ffc80860d5af6dc449a6f9adf05132a6afe9e97c3153983683465c4f",
+        "inputs": 2048,
+        "prefix_change_count": 304,
+        "profiles": [
+          "standard",
+          "variable"
+        ],
+        "source": {
+          "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+          "tools/r38/core38.py": "d88df37a04f95a3cdef33aea1b33aa1de3fb4579d4261b674e10af08b53da162",
+          "tools/r38/horizon_data38.py": "9b16bf0c2461f046c5c7fbfa3c4e71b39b790d70deac6bfdf34d2371ea9027b7",
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609",
+          "tools/r38/program_data38.py": "f9842a60e3eb0dc57c2d01caf576ada1d3613d85d0cda2413560cc811df15b66"
+        },
+        "spec": [
+          3804022,
+          512,
+          160,
+          "rest"
+        ],
+        "visible": "932d919874b7bc72e77309d12be070c01e4a7edc1dd84a881f342da94e369910"
+      },
+      "up_23": {
+        "calibration": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a",
+        "gold": "e9ee846a2de7c8c9614bc0dc2dde25f23199ba28a63bcf2a4f8a784fd63c6f8e",
+        "inputs": 2048,
+        "prefix_change_count": 312,
+        "profiles": [
+          "standard",
+          "variable"
+        ],
+        "source": {
+          "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+          "tools/r38/core38.py": "d88df37a04f95a3cdef33aea1b33aa1de3fb4579d4261b674e10af08b53da162",
+          "tools/r38/horizon_data38.py": "9b16bf0c2461f046c5c7fbfa3c4e71b39b790d70deac6bfdf34d2371ea9027b7",
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609",
+          "tools/r38/program_data38.py": "f9842a60e3eb0dc57c2d01caf576ada1d3613d85d0cda2413560cc811df15b66"
+        },
+        "spec": [
+          3804023,
+          512,
+          160,
+          "external_mix"
+        ],
+        "visible": "d8345dcba7b2b1e0f58bfcb9a5b210cc85df6c47da173f39ccb5405417cbf5a9"
+      },
+      "up_24": {
+        "calibration": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a",
+        "gold": "eb281fc3258a4a402ca1c9dbd41c3c19d2170f6be98c89655eb8650bb7f486c6",
+        "inputs": 2048,
+        "prefix_change_count": 293,
+        "profiles": [
+          "standard",
+          "variable"
+        ],
+        "source": {
+          "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+          "tools/r38/core38.py": "d88df37a04f95a3cdef33aea1b33aa1de3fb4579d4261b674e10af08b53da162",
+          "tools/r38/horizon_data38.py": "9b16bf0c2461f046c5c7fbfa3c4e71b39b790d70deac6bfdf34d2371ea9027b7",
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609",
+          "tools/r38/program_data38.py": "f9842a60e3eb0dc57c2d01caf576ada1d3613d85d0cda2413560cc811df15b66"
+        },
+        "spec": [
+          3804024,
+          512,
+          160,
+          "train"
+        ],
+        "visible": "af0f4a1b0628c9939da90401504b5d012872295ead8666153bc1c71fbb3055f6"
+      },
+      "up_25": {
+        "calibration": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a",
+        "gold": "696a4f055d5fa09e9f651b3357a87d909f0dad7ee57e8e59cf74b38f9e73d2d3",
+        "inputs": 2048,
+        "prefix_change_count": 296,
+        "profiles": [
+          "standard",
+          "variable"
+        ],
+        "source": {
+          "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+          "tools/r38/core38.py": "d88df37a04f95a3cdef33aea1b33aa1de3fb4579d4261b674e10af08b53da162",
+          "tools/r38/horizon_data38.py": "9b16bf0c2461f046c5c7fbfa3c4e71b39b790d70deac6bfdf34d2371ea9027b7",
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609",
+          "tools/r38/program_data38.py": "f9842a60e3eb0dc57c2d01caf576ada1d3613d85d0cda2413560cc811df15b66"
+        },
+        "spec": [
+          3804025,
+          512,
+          160,
+          "inertia"
+        ],
+        "visible": "363dfd9348004bf6ff330dc0e422e57c0534ab56d022b3052999f243b6e66aa5"
+      },
+      "up_26": {
+        "calibration": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a",
+        "gold": "511ec6f2524bc0d0e9c44a53e51ed1946025561b20dd3c40281cd0ed8f96aa38",
+        "inputs": 2048,
+        "prefix_change_count": 323,
+        "profiles": [
+          "standard",
+          "variable"
+        ],
+        "source": {
+          "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+          "tools/r38/core38.py": "d88df37a04f95a3cdef33aea1b33aa1de3fb4579d4261b674e10af08b53da162",
+          "tools/r38/horizon_data38.py": "9b16bf0c2461f046c5c7fbfa3c4e71b39b790d70deac6bfdf34d2371ea9027b7",
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609",
+          "tools/r38/program_data38.py": "f9842a60e3eb0dc57c2d01caf576ada1d3613d85d0cda2413560cc811df15b66"
+        },
+        "spec": [
+          3804026,
+          512,
+          160,
+          "external"
+        ],
+        "visible": "e2c1f14d0ea4433e93d80978455fb5d1c3d493be9c32388a1f594edcca9c6b1b"
+      },
+      "up_27": {
+        "calibration": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a",
+        "gold": "28d61545d71263b9c8a91a6c7f2cea28afea5108dcd5313c1aa60be85c600e68",
+        "inputs": 2048,
+        "prefix_change_count": 300,
+        "profiles": [
+          "standard",
+          "variable"
+        ],
+        "source": {
+          "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+          "tools/r38/core38.py": "d88df37a04f95a3cdef33aea1b33aa1de3fb4579d4261b674e10af08b53da162",
+          "tools/r38/horizon_data38.py": "9b16bf0c2461f046c5c7fbfa3c4e71b39b790d70deac6bfdf34d2371ea9027b7",
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609",
+          "tools/r38/program_data38.py": "f9842a60e3eb0dc57c2d01caf576ada1d3613d85d0cda2413560cc811df15b66"
+        },
+        "spec": [
+          3804027,
+          512,
+          160,
+          "external_mix"
+        ],
+        "visible": "b1c5ca5fe64b01f3bbd3e50cc852dddf41dbb04f7b725401c2a5a0fb5dac60cf"
+      },
+      "up_28": {
+        "calibration": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a",
+        "gold": "43ba8a8779e8603ee6e008ad72d3add2844fb9ea0ffba2f77cf32c15aead3f5f",
+        "inputs": 2048,
+        "prefix_change_count": 313,
+        "profiles": [
+          "standard",
+          "variable"
+        ],
+        "source": {
+          "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+          "tools/r38/core38.py": "d88df37a04f95a3cdef33aea1b33aa1de3fb4579d4261b674e10af08b53da162",
+          "tools/r38/horizon_data38.py": "9b16bf0c2461f046c5c7fbfa3c4e71b39b790d70deac6bfdf34d2371ea9027b7",
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609",
+          "tools/r38/program_data38.py": "f9842a60e3eb0dc57c2d01caf576ada1d3613d85d0cda2413560cc811df15b66"
+        },
+        "spec": [
+          3804028,
+          512,
+          160,
+          "train"
+        ],
+        "visible": "576824d74c2aab4042d16e070bea6f93c1664924e82abe95560113efef670462"
+      },
+      "up_29": {
+        "calibration": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a",
+        "gold": "324d21f4c1e89ec5bb50e1c8289bebd4d23e13569a72fbe72dbadb38f9889460",
+        "inputs": 2048,
+        "prefix_change_count": 305,
+        "profiles": [
+          "standard",
+          "variable"
+        ],
+        "source": {
+          "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+          "tools/r38/core38.py": "d88df37a04f95a3cdef33aea1b33aa1de3fb4579d4261b674e10af08b53da162",
+          "tools/r38/horizon_data38.py": "9b16bf0c2461f046c5c7fbfa3c4e71b39b790d70deac6bfdf34d2371ea9027b7",
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609",
+          "tools/r38/program_data38.py": "f9842a60e3eb0dc57c2d01caf576ada1d3613d85d0cda2413560cc811df15b66"
+        },
+        "spec": [
+          3804029,
+          512,
+          224,
+          "long"
+        ],
+        "visible": "a12eeea449535762e0cd48bd68628088f55b71e119285ec6e1610e5139f8e80c"
+      },
+      "up_30": {
+        "calibration": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a",
+        "gold": "8f92c003beb6f7f13ad3262bdb0d4a40e785f12c9a683c15ab6290cf4dc4be3c",
+        "inputs": 2048,
+        "prefix_change_count": 315,
+        "profiles": [
+          "standard",
+          "variable"
+        ],
+        "source": {
+          "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+          "tools/r38/core38.py": "d88df37a04f95a3cdef33aea1b33aa1de3fb4579d4261b674e10af08b53da162",
+          "tools/r38/horizon_data38.py": "9b16bf0c2461f046c5c7fbfa3c4e71b39b790d70deac6bfdf34d2371ea9027b7",
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609",
+          "tools/r38/program_data38.py": "f9842a60e3eb0dc57c2d01caf576ada1d3613d85d0cda2413560cc811df15b66"
+        },
+        "spec": [
+          3804030,
+          512,
+          160,
+          "train"
+        ],
+        "visible": "28d83447cf48758065301059cff02aad78283d54ef2c9b370f6ae8851e4cc224"
+      },
+      "up_31": {
+        "calibration": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a",
+        "gold": "f98ef2547116fdc0c53fbf8f9cb28e929c1e54f935fcbd7c793a1f7291268661",
+        "inputs": 2048,
+        "prefix_change_count": 311,
+        "profiles": [
+          "standard",
+          "variable"
+        ],
+        "source": {
+          "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+          "tools/r38/core38.py": "d88df37a04f95a3cdef33aea1b33aa1de3fb4579d4261b674e10af08b53da162",
+          "tools/r38/horizon_data38.py": "9b16bf0c2461f046c5c7fbfa3c4e71b39b790d70deac6bfdf34d2371ea9027b7",
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609",
+          "tools/r38/program_data38.py": "f9842a60e3eb0dc57c2d01caf576ada1d3613d85d0cda2413560cc811df15b66"
+        },
+        "spec": [
+          3804031,
+          512,
+          160,
+          "ordinary"
+        ],
+        "visible": "7956d5bfb8c6184a00bc60b59bb5a85c2983849e5929bf6a2b5b5644fec3f975"
+      },
+      "up_32": {
+        "calibration": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a",
+        "gold": "2e4cbc52f2249939ebd0f98f73df761fd595b01549a10d35c2e3873fcd761be5",
+        "inputs": 2048,
+        "prefix_change_count": 299,
+        "profiles": [
+          "standard",
+          "variable"
+        ],
+        "source": {
+          "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+          "tools/r38/core38.py": "d88df37a04f95a3cdef33aea1b33aa1de3fb4579d4261b674e10af08b53da162",
+          "tools/r38/horizon_data38.py": "9b16bf0c2461f046c5c7fbfa3c4e71b39b790d70deac6bfdf34d2371ea9027b7",
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609",
+          "tools/r38/program_data38.py": "f9842a60e3eb0dc57c2d01caf576ada1d3613d85d0cda2413560cc811df15b66"
+        },
+        "spec": [
+          3804032,
+          512,
+          160,
+          "train"
+        ],
+        "visible": "2b1343b6df787b1233f93f419684568502c35fcfd1975aaf6407a52c63b2e89b"
+      },
+      "up_33": {
+        "calibration": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a",
+        "gold": "2ab1d7af9edbd8b09de6b5bda32a553a82573e6b4f1e31b3c753e0d66e185ee5",
+        "inputs": 2048,
+        "prefix_change_count": 325,
+        "profiles": [
+          "standard",
+          "variable"
+        ],
+        "source": {
+          "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+          "tools/r38/core38.py": "d88df37a04f95a3cdef33aea1b33aa1de3fb4579d4261b674e10af08b53da162",
+          "tools/r38/horizon_data38.py": "9b16bf0c2461f046c5c7fbfa3c4e71b39b790d70deac6bfdf34d2371ea9027b7",
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609",
+          "tools/r38/program_data38.py": "f9842a60e3eb0dc57c2d01caf576ada1d3613d85d0cda2413560cc811df15b66"
+        },
+        "spec": [
+          3804033,
+          512,
+          160,
+          "external"
+        ],
+        "visible": "83b9165a71d14dfeec58242773c9bb20b6f94ffc83848acced830baa9153f571"
+      },
+      "up_34": {
+        "calibration": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a",
+        "gold": "a8336e8d9329709ec8cadf756ab6d7ad5769648de0eb33a13b6d78f5fc8e8c02",
+        "inputs": 2048,
+        "prefix_change_count": 308,
+        "profiles": [
+          "standard",
+          "variable"
+        ],
+        "source": {
+          "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+          "tools/r38/core38.py": "d88df37a04f95a3cdef33aea1b33aa1de3fb4579d4261b674e10af08b53da162",
+          "tools/r38/horizon_data38.py": "9b16bf0c2461f046c5c7fbfa3c4e71b39b790d70deac6bfdf34d2371ea9027b7",
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609",
+          "tools/r38/program_data38.py": "f9842a60e3eb0dc57c2d01caf576ada1d3613d85d0cda2413560cc811df15b66"
+        },
+        "spec": [
+          3804034,
+          512,
+          160,
+          "heavy"
+        ],
+        "visible": "085033dc930500b32197358ac74dee879445d5d6c6daedc555c81e5d52ed68c9"
+      },
+      "up_35": {
+        "calibration": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a",
+        "gold": "39b73da29cdce9e84c9b859110b3f97661f86ca4a23d614b1cba179e3a92bc0b",
+        "inputs": 2048,
+        "prefix_change_count": 303,
+        "profiles": [
+          "standard",
+          "variable"
+        ],
+        "source": {
+          "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+          "tools/r38/core38.py": "d88df37a04f95a3cdef33aea1b33aa1de3fb4579d4261b674e10af08b53da162",
+          "tools/r38/horizon_data38.py": "9b16bf0c2461f046c5c7fbfa3c4e71b39b790d70deac6bfdf34d2371ea9027b7",
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609",
+          "tools/r38/program_data38.py": "f9842a60e3eb0dc57c2d01caf576ada1d3613d85d0cda2413560cc811df15b66"
+        },
+        "spec": [
+          3804035,
+          512,
+          160,
+          "external_mix"
+        ],
+        "visible": "f25ad52476de374f1a09f99b37286d01c1abbf84a5d965fa0c544db177725532"
+      },
+      "up_36": {
+        "calibration": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a",
+        "gold": "e4a2b7e0eb853a03b7535f63801c64e8e82763f4cded41f9e721e6ba0815e796",
+        "inputs": 2048,
+        "prefix_change_count": 288,
+        "profiles": [
+          "standard",
+          "variable"
+        ],
+        "source": {
+          "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+          "tools/r38/core38.py": "d88df37a04f95a3cdef33aea1b33aa1de3fb4579d4261b674e10af08b53da162",
+          "tools/r38/horizon_data38.py": "9b16bf0c2461f046c5c7fbfa3c4e71b39b790d70deac6bfdf34d2371ea9027b7",
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609",
+          "tools/r38/program_data38.py": "f9842a60e3eb0dc57c2d01caf576ada1d3613d85d0cda2413560cc811df15b66"
+        },
+        "spec": [
+          3804036,
+          512,
+          160,
+          "train"
+        ],
+        "visible": "f0c118d27234b19b76458b973a3a05c2988502ce61cef0ee7a53d292294c987d"
+      },
+      "up_37": {
+        "calibration": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a",
+        "gold": "aceecab1c82733e8ed96287501364c6cace613c35d61ae6a72e949f9808504d0",
+        "inputs": 2048,
+        "prefix_change_count": 312,
+        "profiles": [
+          "standard",
+          "variable"
+        ],
+        "source": {
+          "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+          "tools/r38/core38.py": "d88df37a04f95a3cdef33aea1b33aa1de3fb4579d4261b674e10af08b53da162",
+          "tools/r38/horizon_data38.py": "9b16bf0c2461f046c5c7fbfa3c4e71b39b790d70deac6bfdf34d2371ea9027b7",
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609",
+          "tools/r38/program_data38.py": "f9842a60e3eb0dc57c2d01caf576ada1d3613d85d0cda2413560cc811df15b66"
+        },
+        "spec": [
+          3804037,
+          512,
+          160,
+          "move"
+        ],
+        "visible": "0469dcc0cfed7f7275327f198e47877f73c88630fb8b070739c8538e7f09ec82"
+      },
+      "up_38": {
+        "calibration": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a",
+        "gold": "d7b7f4c669e4d06ffb7d0df5c99867221ce23dbcf508e805475f6b2e70862152",
+        "inputs": 2048,
+        "prefix_change_count": 314,
+        "profiles": [
+          "standard",
+          "variable"
+        ],
+        "source": {
+          "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+          "tools/r38/core38.py": "d88df37a04f95a3cdef33aea1b33aa1de3fb4579d4261b674e10af08b53da162",
+          "tools/r38/horizon_data38.py": "9b16bf0c2461f046c5c7fbfa3c4e71b39b790d70deac6bfdf34d2371ea9027b7",
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609",
+          "tools/r38/program_data38.py": "f9842a60e3eb0dc57c2d01caf576ada1d3613d85d0cda2413560cc811df15b66"
+        },
+        "spec": [
+          3804038,
+          512,
+          160,
+          "rest"
+        ],
+        "visible": "8fb40be2500d532829101851448651b2561d22035206c5c9e5ddc107f4e342a4"
+      },
+      "up_39": {
+        "calibration": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a",
+        "gold": "6f40a3511c8466bf58915c98c1b07e93a75c8796c1d5e743153c05c201707f68",
+        "inputs": 2048,
+        "prefix_change_count": 274,
+        "profiles": [
+          "standard",
+          "variable"
+        ],
+        "source": {
+          "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+          "tools/r38/core38.py": "d88df37a04f95a3cdef33aea1b33aa1de3fb4579d4261b674e10af08b53da162",
+          "tools/r38/horizon_data38.py": "9b16bf0c2461f046c5c7fbfa3c4e71b39b790d70deac6bfdf34d2371ea9027b7",
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609",
+          "tools/r38/program_data38.py": "f9842a60e3eb0dc57c2d01caf576ada1d3613d85d0cda2413560cc811df15b66"
+        },
+        "spec": [
+          3804039,
+          512,
+          160,
+          "external_mix"
+        ],
+        "visible": "bf4913a18611b5cd6a68ab18d3a91d6c74092986c6da93490ce6d7e5ed4bfa78"
+      },
+      "up_40": {
+        "calibration": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a",
+        "gold": "6976e0655c3dbf898a163a76c39854aae0089eec85a48d44adea334a11d9ef37",
+        "inputs": 2048,
+        "prefix_change_count": 296,
+        "profiles": [
+          "standard",
+          "variable"
+        ],
+        "source": {
+          "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+          "tools/r38/core38.py": "d88df37a04f95a3cdef33aea1b33aa1de3fb4579d4261b674e10af08b53da162",
+          "tools/r38/horizon_data38.py": "9b16bf0c2461f046c5c7fbfa3c4e71b39b790d70deac6bfdf34d2371ea9027b7",
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609",
+          "tools/r38/program_data38.py": "f9842a60e3eb0dc57c2d01caf576ada1d3613d85d0cda2413560cc811df15b66"
+        },
+        "spec": [
+          3804040,
+          512,
+          160,
+          "train"
+        ],
+        "visible": "084300bdf4a35468c2faf5a2eea30b122703300acd5a44a801ad11b8c1f19f98"
+      },
+      "up_41": {
+        "calibration": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a",
+        "gold": "03dccedf9c3c5e75400534a36524c75b9895d6fe51178fc3da07e51c4fa76fdd",
+        "inputs": 2048,
+        "prefix_change_count": 323,
+        "profiles": [
+          "standard",
+          "variable"
+        ],
+        "source": {
+          "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+          "tools/r38/core38.py": "d88df37a04f95a3cdef33aea1b33aa1de3fb4579d4261b674e10af08b53da162",
+          "tools/r38/horizon_data38.py": "9b16bf0c2461f046c5c7fbfa3c4e71b39b790d70deac6bfdf34d2371ea9027b7",
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609",
+          "tools/r38/program_data38.py": "f9842a60e3eb0dc57c2d01caf576ada1d3613d85d0cda2413560cc811df15b66"
+        },
+        "spec": [
+          3804041,
+          512,
+          160,
+          "inertia"
+        ],
+        "visible": "51f8c119a279671f8241d7cfa2483b815618da0f2ec4ec6924d854ba78b17b47"
+      },
+      "up_42": {
+        "calibration": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a",
+        "gold": "f1767eaf063f295b266225dbebd3cc2082d75f1f84476803bbe3f9131a2da473",
+        "inputs": 2048,
+        "prefix_change_count": 323,
+        "profiles": [
+          "standard",
+          "variable"
+        ],
+        "source": {
+          "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+          "tools/r38/core38.py": "d88df37a04f95a3cdef33aea1b33aa1de3fb4579d4261b674e10af08b53da162",
+          "tools/r38/horizon_data38.py": "9b16bf0c2461f046c5c7fbfa3c4e71b39b790d70deac6bfdf34d2371ea9027b7",
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609",
+          "tools/r38/program_data38.py": "f9842a60e3eb0dc57c2d01caf576ada1d3613d85d0cda2413560cc811df15b66"
+        },
+        "spec": [
+          3804042,
+          512,
+          160,
+          "external"
+        ],
+        "visible": "65765f978ef4bf155605ad4890e81e4d759420d235194ed9e1048b504601370f"
+      },
+      "up_43": {
+        "calibration": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a",
+        "gold": "4334e9884a391a174318c0b74f23c77ae9851f0fcde04cd089657eab1b7c94e2",
+        "inputs": 2048,
+        "prefix_change_count": 315,
+        "profiles": [
+          "standard",
+          "variable"
+        ],
+        "source": {
+          "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+          "tools/r38/core38.py": "d88df37a04f95a3cdef33aea1b33aa1de3fb4579d4261b674e10af08b53da162",
+          "tools/r38/horizon_data38.py": "9b16bf0c2461f046c5c7fbfa3c4e71b39b790d70deac6bfdf34d2371ea9027b7",
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609",
+          "tools/r38/program_data38.py": "f9842a60e3eb0dc57c2d01caf576ada1d3613d85d0cda2413560cc811df15b66"
+        },
+        "spec": [
+          3804043,
+          512,
+          160,
+          "external_mix"
+        ],
+        "visible": "a4448d635c4808a90cd2c74d03f41fc36c6da36d11aef1b8b523cae5bbf63e47"
+      },
+      "up_44": {
+        "calibration": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a",
+        "gold": "5dfffa39d2b478ae4b9c55790a4032db00b8aa3483338f36346dded43dc12ffb",
+        "inputs": 2048,
+        "prefix_change_count": 314,
+        "profiles": [
+          "standard",
+          "variable"
+        ],
+        "source": {
+          "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+          "tools/r38/core38.py": "d88df37a04f95a3cdef33aea1b33aa1de3fb4579d4261b674e10af08b53da162",
+          "tools/r38/horizon_data38.py": "9b16bf0c2461f046c5c7fbfa3c4e71b39b790d70deac6bfdf34d2371ea9027b7",
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609",
+          "tools/r38/program_data38.py": "f9842a60e3eb0dc57c2d01caf576ada1d3613d85d0cda2413560cc811df15b66"
+        },
+        "spec": [
+          3804044,
+          512,
+          160,
+          "train"
+        ],
+        "visible": "0d778efe96ab17e4e8d8aa66404880560a85e32af9a6ecbc1258c9c429526da2"
+      },
+      "up_45": {
+        "calibration": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a",
+        "gold": "dd51f8f24255200f86d612161687885639e7225e834d106311e5eb49711ae540",
+        "inputs": 2048,
+        "prefix_change_count": 297,
+        "profiles": [
+          "standard",
+          "variable"
+        ],
+        "source": {
+          "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+          "tools/r38/core38.py": "d88df37a04f95a3cdef33aea1b33aa1de3fb4579d4261b674e10af08b53da162",
+          "tools/r38/horizon_data38.py": "9b16bf0c2461f046c5c7fbfa3c4e71b39b790d70deac6bfdf34d2371ea9027b7",
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609",
+          "tools/r38/program_data38.py": "f9842a60e3eb0dc57c2d01caf576ada1d3613d85d0cda2413560cc811df15b66"
+        },
+        "spec": [
+          3804045,
+          512,
+          224,
+          "long"
+        ],
+        "visible": "67ccf46a8bdad3baddfbcd1c7152afbe72f92771d2571cd1e5304cd5f9e17b10"
+      },
+      "up_46": {
+        "calibration": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a",
+        "gold": "5f22c10cd2b24f8ebda6992cba68ffdefd313d8e164760248f69fb5ac9d14fc5",
+        "inputs": 2048,
+        "prefix_change_count": 328,
+        "profiles": [
+          "standard",
+          "variable"
+        ],
+        "source": {
+          "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+          "tools/r38/core38.py": "d88df37a04f95a3cdef33aea1b33aa1de3fb4579d4261b674e10af08b53da162",
+          "tools/r38/horizon_data38.py": "9b16bf0c2461f046c5c7fbfa3c4e71b39b790d70deac6bfdf34d2371ea9027b7",
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609",
+          "tools/r38/program_data38.py": "f9842a60e3eb0dc57c2d01caf576ada1d3613d85d0cda2413560cc811df15b66"
+        },
+        "spec": [
+          3804046,
+          512,
+          160,
+          "train"
+        ],
+        "visible": "aab6ba1339ee780175e51343dc0fc39c13c99c88519c93c9d5fc29a36a0fec2c"
+      },
+      "up_47": {
+        "calibration": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a",
+        "gold": "f3ab23c88f7be5a526e75ee2db082789559d0952026111f8056f2c7f31792360",
+        "inputs": 2048,
+        "prefix_change_count": 297,
+        "profiles": [
+          "standard",
+          "variable"
+        ],
+        "source": {
+          "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+          "tools/r38/core38.py": "d88df37a04f95a3cdef33aea1b33aa1de3fb4579d4261b674e10af08b53da162",
+          "tools/r38/horizon_data38.py": "9b16bf0c2461f046c5c7fbfa3c4e71b39b790d70deac6bfdf34d2371ea9027b7",
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609",
+          "tools/r38/program_data38.py": "f9842a60e3eb0dc57c2d01caf576ada1d3613d85d0cda2413560cc811df15b66"
+        },
+        "spec": [
+          3804047,
+          512,
+          160,
+          "ordinary"
+        ],
+        "visible": "192cc04e962e7e50bc5ee4514e813efa922da676ad20f72b131958d7ff7f3673"
+      },
+      "up_48": {
+        "calibration": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a",
+        "gold": "bf132ecea0544d271e1eefae1a69a63763e7ece021fab437095f4928d76f3f5e",
+        "inputs": 2048,
+        "prefix_change_count": 300,
+        "profiles": [
+          "standard",
+          "variable"
+        ],
+        "source": {
+          "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+          "tools/r38/core38.py": "d88df37a04f95a3cdef33aea1b33aa1de3fb4579d4261b674e10af08b53da162",
+          "tools/r38/horizon_data38.py": "9b16bf0c2461f046c5c7fbfa3c4e71b39b790d70deac6bfdf34d2371ea9027b7",
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609",
+          "tools/r38/program_data38.py": "f9842a60e3eb0dc57c2d01caf576ada1d3613d85d0cda2413560cc811df15b66"
+        },
+        "spec": [
+          3804048,
+          512,
+          160,
+          "train"
+        ],
+        "visible": "265b6dbe9f9eebb54e2307ee1fe651bc0bf53e39646e1cb624285a31b0aa0025"
+      },
+      "up_49": {
+        "calibration": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a",
+        "gold": "373b80450e6b09e9583da188bb3242d844db676dbb61fad94c7449894e99a6a4",
+        "inputs": 2048,
+        "prefix_change_count": 313,
+        "profiles": [
+          "standard",
+          "variable"
+        ],
+        "source": {
+          "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+          "tools/r38/core38.py": "d88df37a04f95a3cdef33aea1b33aa1de3fb4579d4261b674e10af08b53da162",
+          "tools/r38/horizon_data38.py": "9b16bf0c2461f046c5c7fbfa3c4e71b39b790d70deac6bfdf34d2371ea9027b7",
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609",
+          "tools/r38/program_data38.py": "f9842a60e3eb0dc57c2d01caf576ada1d3613d85d0cda2413560cc811df15b66"
+        },
+        "spec": [
+          3804049,
+          512,
+          160,
+          "external"
+        ],
+        "visible": "f4a9fadd740a2d1da2078af960619c460f44c4903fb7f8de341bd9dda11b2381"
+      },
+      "up_50": {
+        "calibration": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a",
+        "gold": "880ea7cb250396cc2ebe643457d631b84fe4ca33956a7c7b71afde025480b67b",
+        "inputs": 2048,
+        "prefix_change_count": 291,
+        "profiles": [
+          "standard",
+          "variable"
+        ],
+        "source": {
+          "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+          "tools/r38/core38.py": "d88df37a04f95a3cdef33aea1b33aa1de3fb4579d4261b674e10af08b53da162",
+          "tools/r38/horizon_data38.py": "9b16bf0c2461f046c5c7fbfa3c4e71b39b790d70deac6bfdf34d2371ea9027b7",
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609",
+          "tools/r38/program_data38.py": "f9842a60e3eb0dc57c2d01caf576ada1d3613d85d0cda2413560cc811df15b66"
+        },
+        "spec": [
+          3804050,
+          512,
+          160,
+          "heavy"
+        ],
+        "visible": "30334fe4f573e77e3af388be319ba4c257869ff970ca2e0160c1976f696ffdfb"
+      },
+      "up_51": {
+        "calibration": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a",
+        "gold": "94c40d03438e3bfd56178d9174801e5a7dc8f945e8a96d0fb639b03e9cfd592d",
+        "inputs": 2048,
+        "prefix_change_count": 305,
+        "profiles": [
+          "standard",
+          "variable"
+        ],
+        "source": {
+          "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+          "tools/r38/core38.py": "d88df37a04f95a3cdef33aea1b33aa1de3fb4579d4261b674e10af08b53da162",
+          "tools/r38/horizon_data38.py": "9b16bf0c2461f046c5c7fbfa3c4e71b39b790d70deac6bfdf34d2371ea9027b7",
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609",
+          "tools/r38/program_data38.py": "f9842a60e3eb0dc57c2d01caf576ada1d3613d85d0cda2413560cc811df15b66"
+        },
+        "spec": [
+          3804051,
+          512,
+          160,
+          "external_mix"
+        ],
+        "visible": "c8a739e02d639d692ba7993e7f3eda02a86bd8fd43c7a686fceb2a724833164b"
+      },
+      "up_52": {
+        "calibration": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a",
+        "gold": "f1b6aaba1c946271db7d99ddfbe7bdf36dc66234c2ea3b8ac26ecd903c316ab1",
+        "inputs": 2048,
+        "prefix_change_count": 313,
+        "profiles": [
+          "standard",
+          "variable"
+        ],
+        "source": {
+          "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+          "tools/r38/core38.py": "d88df37a04f95a3cdef33aea1b33aa1de3fb4579d4261b674e10af08b53da162",
+          "tools/r38/horizon_data38.py": "9b16bf0c2461f046c5c7fbfa3c4e71b39b790d70deac6bfdf34d2371ea9027b7",
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609",
+          "tools/r38/program_data38.py": "f9842a60e3eb0dc57c2d01caf576ada1d3613d85d0cda2413560cc811df15b66"
+        },
+        "spec": [
+          3804052,
+          512,
+          160,
+          "train"
+        ],
+        "visible": "575f17b626928c8aaf530e2ff6dea2f18fb460293ab9099f313db8969bfaf886"
+      },
+      "up_53": {
+        "calibration": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a",
+        "gold": "156dc972dab5e3dde5af37bfe418ebbde5c43c5dc789994bfbaa815662b98cd3",
+        "inputs": 2048,
+        "prefix_change_count": 314,
+        "profiles": [
+          "standard",
+          "variable"
+        ],
+        "source": {
+          "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+          "tools/r38/core38.py": "d88df37a04f95a3cdef33aea1b33aa1de3fb4579d4261b674e10af08b53da162",
+          "tools/r38/horizon_data38.py": "9b16bf0c2461f046c5c7fbfa3c4e71b39b790d70deac6bfdf34d2371ea9027b7",
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609",
+          "tools/r38/program_data38.py": "f9842a60e3eb0dc57c2d01caf576ada1d3613d85d0cda2413560cc811df15b66"
+        },
+        "spec": [
+          3804053,
+          512,
+          160,
+          "move"
+        ],
+        "visible": "71a483e307cdcedb9fd2d3555882e6fd98ac81d13e4ebf03f1806d19ba1c8a6a"
+      },
+      "up_54": {
+        "calibration": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a",
+        "gold": "9bb56fb3493e665d8412a03491973f821bfacc2ed3f23e9e0218f997a6d9e922",
+        "inputs": 2048,
+        "prefix_change_count": 307,
+        "profiles": [
+          "standard",
+          "variable"
+        ],
+        "source": {
+          "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+          "tools/r38/core38.py": "d88df37a04f95a3cdef33aea1b33aa1de3fb4579d4261b674e10af08b53da162",
+          "tools/r38/horizon_data38.py": "9b16bf0c2461f046c5c7fbfa3c4e71b39b790d70deac6bfdf34d2371ea9027b7",
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609",
+          "tools/r38/program_data38.py": "f9842a60e3eb0dc57c2d01caf576ada1d3613d85d0cda2413560cc811df15b66"
+        },
+        "spec": [
+          3804054,
+          512,
+          160,
+          "rest"
+        ],
+        "visible": "d2efbfdd75f8f733968cd02d59fe064a8ef1155e4a7acda7a738a120e8b5260f"
+      },
+      "up_55": {
+        "calibration": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a",
+        "gold": "1a5426db459edb70a740fc809cd40740205eba2ee8fca32f2b4c59371b69e14a",
+        "inputs": 2048,
+        "prefix_change_count": 300,
+        "profiles": [
+          "standard",
+          "variable"
+        ],
+        "source": {
+          "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+          "tools/r38/core38.py": "d88df37a04f95a3cdef33aea1b33aa1de3fb4579d4261b674e10af08b53da162",
+          "tools/r38/horizon_data38.py": "9b16bf0c2461f046c5c7fbfa3c4e71b39b790d70deac6bfdf34d2371ea9027b7",
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609",
+          "tools/r38/program_data38.py": "f9842a60e3eb0dc57c2d01caf576ada1d3613d85d0cda2413560cc811df15b66"
+        },
+        "spec": [
+          3804055,
+          512,
+          160,
+          "external_mix"
+        ],
+        "visible": "695a0043d614b1830d49d5cd14b661066fb89609d08daf47560b86f08bdacc4f"
+      },
+      "up_56": {
+        "calibration": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a",
+        "gold": "52863f61405ac757a21fa0011e53ce32aa30fb50c60b8882c33c46c9f5833bbd",
+        "inputs": 2048,
+        "prefix_change_count": 296,
+        "profiles": [
+          "standard",
+          "variable"
+        ],
+        "source": {
+          "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+          "tools/r38/core38.py": "d88df37a04f95a3cdef33aea1b33aa1de3fb4579d4261b674e10af08b53da162",
+          "tools/r38/horizon_data38.py": "9b16bf0c2461f046c5c7fbfa3c4e71b39b790d70deac6bfdf34d2371ea9027b7",
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609",
+          "tools/r38/program_data38.py": "f9842a60e3eb0dc57c2d01caf576ada1d3613d85d0cda2413560cc811df15b66"
+        },
+        "spec": [
+          3804056,
+          512,
+          160,
+          "train"
+        ],
+        "visible": "5eade945ed1a0d728eef9b804b65063d16196b0f98d8ed0b846464c5d0156c0e"
+      },
+      "up_57": {
+        "calibration": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a",
+        "gold": "f1666527ed8e8275394e89bb9d8274b67cbc42cf776829e50328cd37d5844036",
+        "inputs": 2048,
+        "prefix_change_count": 301,
+        "profiles": [
+          "standard",
+          "variable"
+        ],
+        "source": {
+          "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+          "tools/r38/core38.py": "d88df37a04f95a3cdef33aea1b33aa1de3fb4579d4261b674e10af08b53da162",
+          "tools/r38/horizon_data38.py": "9b16bf0c2461f046c5c7fbfa3c4e71b39b790d70deac6bfdf34d2371ea9027b7",
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609",
+          "tools/r38/program_data38.py": "f9842a60e3eb0dc57c2d01caf576ada1d3613d85d0cda2413560cc811df15b66"
+        },
+        "spec": [
+          3804057,
+          512,
+          160,
+          "inertia"
+        ],
+        "visible": "bfbeae68930f526fbb04844e1195850ef585f383f3340adb8bea08b08831330d"
+      },
+      "up_58": {
+        "calibration": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a",
+        "gold": "2d06b569e84ae87e03beb1f1972cbe6c43588dca22f65e556bcd20710e99cf27",
+        "inputs": 2048,
+        "prefix_change_count": 294,
+        "profiles": [
+          "standard",
+          "variable"
+        ],
+        "source": {
+          "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+          "tools/r38/core38.py": "d88df37a04f95a3cdef33aea1b33aa1de3fb4579d4261b674e10af08b53da162",
+          "tools/r38/horizon_data38.py": "9b16bf0c2461f046c5c7fbfa3c4e71b39b790d70deac6bfdf34d2371ea9027b7",
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609",
+          "tools/r38/program_data38.py": "f9842a60e3eb0dc57c2d01caf576ada1d3613d85d0cda2413560cc811df15b66"
+        },
+        "spec": [
+          3804058,
+          512,
+          160,
+          "external"
+        ],
+        "visible": "70fde13fb07634f30e6fb1603243c522de2ff51dc96417181e7bdc96ca4c546d"
+      },
+      "up_59": {
+        "calibration": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a",
+        "gold": "112c55169a7fa6e918590aa2dde9d101041f1f6e8aceaf5eef09f8786ee910c8",
+        "inputs": 2048,
+        "prefix_change_count": 315,
+        "profiles": [
+          "standard",
+          "variable"
+        ],
+        "source": {
+          "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+          "tools/r38/core38.py": "d88df37a04f95a3cdef33aea1b33aa1de3fb4579d4261b674e10af08b53da162",
+          "tools/r38/horizon_data38.py": "9b16bf0c2461f046c5c7fbfa3c4e71b39b790d70deac6bfdf34d2371ea9027b7",
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609",
+          "tools/r38/program_data38.py": "f9842a60e3eb0dc57c2d01caf576ada1d3613d85d0cda2413560cc811df15b66"
+        },
+        "spec": [
+          3804059,
+          512,
+          160,
+          "external_mix"
+        ],
+        "visible": "9c71981f9572b0499c134043d4d5bc154d2e01ef705da54a54e925870fb63cb1"
+      },
+      "up_60": {
+        "calibration": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a",
+        "gold": "d304aea2da03a66db6f280e8cd7828876ebbe3129ee15c07bce375e8f69a0b01",
+        "inputs": 2048,
+        "prefix_change_count": 307,
+        "profiles": [
+          "standard",
+          "variable"
+        ],
+        "source": {
+          "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+          "tools/r38/core38.py": "d88df37a04f95a3cdef33aea1b33aa1de3fb4579d4261b674e10af08b53da162",
+          "tools/r38/horizon_data38.py": "9b16bf0c2461f046c5c7fbfa3c4e71b39b790d70deac6bfdf34d2371ea9027b7",
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609",
+          "tools/r38/program_data38.py": "f9842a60e3eb0dc57c2d01caf576ada1d3613d85d0cda2413560cc811df15b66"
+        },
+        "spec": [
+          3804060,
+          512,
+          160,
+          "train"
+        ],
+        "visible": "e157f5a5564e2ead164ad40700846d30d27fbd86cadabb541ff9f3124699eadb"
+      },
+      "up_61": {
+        "calibration": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a",
+        "gold": "d9bc809b5bdf4969118f1417799d01bf92c0da0b0b4f1c4d25737c9a50c29c75",
+        "inputs": 2048,
+        "prefix_change_count": 301,
+        "profiles": [
+          "standard",
+          "variable"
+        ],
+        "source": {
+          "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+          "tools/r38/core38.py": "d88df37a04f95a3cdef33aea1b33aa1de3fb4579d4261b674e10af08b53da162",
+          "tools/r38/horizon_data38.py": "9b16bf0c2461f046c5c7fbfa3c4e71b39b790d70deac6bfdf34d2371ea9027b7",
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609",
+          "tools/r38/program_data38.py": "f9842a60e3eb0dc57c2d01caf576ada1d3613d85d0cda2413560cc811df15b66"
+        },
+        "spec": [
+          3804061,
+          512,
+          224,
+          "long"
+        ],
+        "visible": "a938c03ac77655095333389063b9c7afbbf274d871db7ebc276b72192f6ee4c5"
+      },
+      "up_62": {
+        "calibration": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a",
+        "gold": "8929762ba4916138b9830cb242a70e00fb577fd75983ce1c5c1b2bd0b0aa21d4",
+        "inputs": 2048,
+        "prefix_change_count": 293,
+        "profiles": [
+          "standard",
+          "variable"
+        ],
+        "source": {
+          "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+          "tools/r38/core38.py": "d88df37a04f95a3cdef33aea1b33aa1de3fb4579d4261b674e10af08b53da162",
+          "tools/r38/horizon_data38.py": "9b16bf0c2461f046c5c7fbfa3c4e71b39b790d70deac6bfdf34d2371ea9027b7",
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609",
+          "tools/r38/program_data38.py": "f9842a60e3eb0dc57c2d01caf576ada1d3613d85d0cda2413560cc811df15b66"
+        },
+        "spec": [
+          3804062,
+          512,
+          160,
+          "train"
+        ],
+        "visible": "a9385434a54def783c75e9fd6f16968f282e8a70e9659a8895e75c397fcf0460"
+      },
+      "up_63": {
+        "calibration": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a",
+        "gold": "f0d1d3f4907b97bb71e9983179287e83e4349eff3943a81870172b2dbe457dd2",
+        "inputs": 2048,
+        "prefix_change_count": 313,
+        "profiles": [
+          "standard",
+          "variable"
+        ],
+        "source": {
+          "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+          "tools/r38/core38.py": "d88df37a04f95a3cdef33aea1b33aa1de3fb4579d4261b674e10af08b53da162",
+          "tools/r38/horizon_data38.py": "9b16bf0c2461f046c5c7fbfa3c4e71b39b790d70deac6bfdf34d2371ea9027b7",
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609",
+          "tools/r38/program_data38.py": "f9842a60e3eb0dc57c2d01caf576ada1d3613d85d0cda2413560cc811df15b66"
+        },
+        "spec": [
+          3804063,
+          512,
+          160,
+          "ordinary"
+        ],
+        "visible": "507c798a271a4b247cc093d91b2b834aa9ae70353e1bb1b828417884db2707ac"
+      },
+      "up_loop_late": {
+        "calibration": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a",
+        "gold": "3571581c96c0c19caf7e4583fc63833004b841bbdcc3378dc7aeb029e97012cb",
+        "inputs": 4096,
+        "prefix_change_count": 301,
+        "profiles": [
+          "standard",
+          "variable",
+          "unknown",
+          "jitter"
+        ],
+        "source": {
+          "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+          "tools/r38/core38.py": "d88df37a04f95a3cdef33aea1b33aa1de3fb4579d4261b674e10af08b53da162",
+          "tools/r38/horizon_data38.py": "9b16bf0c2461f046c5c7fbfa3c4e71b39b790d70deac6bfdf34d2371ea9027b7",
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609",
+          "tools/r38/program_data38.py": "f9842a60e3eb0dc57c2d01caf576ada1d3613d85d0cda2413560cc811df15b66"
+        },
+        "spec": [
+          3804302,
+          512,
+          160,
+          "future"
+        ],
+        "visible": "1f05d3f15e6a41eb666de20a2962022c7aeb04662e859539c93773aa2e80f5c7"
+      },
+      "up_loop_mix": {
+        "calibration": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a",
+        "gold": "abfe8cd930537fdc40def9db5c702a61cd81bd10ca2396a2e5b4b9203c384695",
+        "inputs": 4096,
+        "prefix_change_count": 310,
+        "profiles": [
+          "standard",
+          "variable",
+          "unknown",
+          "jitter"
+        ],
+        "source": {
+          "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+          "tools/r38/core38.py": "d88df37a04f95a3cdef33aea1b33aa1de3fb4579d4261b674e10af08b53da162",
+          "tools/r38/horizon_data38.py": "9b16bf0c2461f046c5c7fbfa3c4e71b39b790d70deac6bfdf34d2371ea9027b7",
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609",
+          "tools/r38/program_data38.py": "f9842a60e3eb0dc57c2d01caf576ada1d3613d85d0cda2413560cc811df15b66"
+        },
+        "spec": [
+          3804301,
+          512,
+          160,
+          "external_mix"
+        ],
+        "visible": "15ac84fd6666950b313d04531a6a9a32a80129c620d62da464f1095d26b858bb"
+      },
+      "up_loop_moment": {
+        "calibration": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a",
+        "gold": "0a85bbbc01307d01ab013e3c05b54496fae006271a7032d123cc405e0b89cf86",
+        "inputs": 4096,
+        "prefix_change_count": 293,
+        "profiles": [
+          "standard",
+          "variable",
+          "unknown",
+          "jitter"
+        ],
+        "source": {
+          "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+          "tools/r38/core38.py": "d88df37a04f95a3cdef33aea1b33aa1de3fb4579d4261b674e10af08b53da162",
+          "tools/r38/horizon_data38.py": "9b16bf0c2461f046c5c7fbfa3c4e71b39b790d70deac6bfdf34d2371ea9027b7",
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609",
+          "tools/r38/program_data38.py": "f9842a60e3eb0dc57c2d01caf576ada1d3613d85d0cda2413560cc811df15b66"
+        },
+        "spec": [
+          3804303,
+          512,
+          160,
+          "external"
+        ],
+        "visible": "648deb1da03bc8d9b880263d0bab96a94a044a40daff3168ea2d03a03ef0102a"
+      },
+      "up_loop_ordinary": {
+        "calibration": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a",
+        "gold": "53de9b60fdff0301d8bc4535f9afa13f8c69670c516b34a793b018c2593dfe8a",
+        "inputs": 4096,
+        "prefix_change_count": 316,
+        "profiles": [
+          "standard",
+          "variable",
+          "unknown",
+          "jitter"
+        ],
+        "source": {
+          "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+          "tools/r38/core38.py": "d88df37a04f95a3cdef33aea1b33aa1de3fb4579d4261b674e10af08b53da162",
+          "tools/r38/horizon_data38.py": "9b16bf0c2461f046c5c7fbfa3c4e71b39b790d70deac6bfdf34d2371ea9027b7",
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609",
+          "tools/r38/program_data38.py": "f9842a60e3eb0dc57c2d01caf576ada1d3613d85d0cda2413560cc811df15b66"
+        },
+        "spec": [
+          3804300,
+          512,
+          160,
+          "train"
+        ],
+        "visible": "89ae5611dd111be707543db53bca9d92b54d73804591697768495196d45dfacb"
+      },
+      "up_pilot": {
+        "calibration": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a",
+        "gold": "760143cbca197f2be7f3ea1b852b9d98abb089c3593a4ab2f040615eb7183a28",
+        "inputs": 256,
+        "prefix_change_count": 34,
+        "profiles": [
+          "standard",
+          "variable"
+        ],
+        "source": {
+          "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+          "tools/r38/core38.py": "d88df37a04f95a3cdef33aea1b33aa1de3fb4579d4261b674e10af08b53da162",
+          "tools/r38/horizon_data38.py": "9b16bf0c2461f046c5c7fbfa3c4e71b39b790d70deac6bfdf34d2371ea9027b7",
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609",
+          "tools/r38/program_data38.py": "f9842a60e3eb0dc57c2d01caf576ada1d3613d85d0cda2413560cc811df15b66"
+        },
+        "spec": [
+          3803901,
+          64,
+          160,
+          "train"
+        ],
+        "visible": "0aeaa9f8a78dad6c07474e2a999d05315115318049ee3e093bca566d92d704ad"
+      },
+      "up_pred_external": {
+        "calibration": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a",
+        "gold": "e84b8dd99841bd5424521202a3bd7dec332a9200f507010372ed4d101306ce47",
+        "inputs": 4096,
+        "prefix_change_count": 326,
+        "profiles": [
+          "standard",
+          "variable",
+          "unknown",
+          "jitter"
+        ],
+        "source": {
+          "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+          "tools/r38/core38.py": "d88df37a04f95a3cdef33aea1b33aa1de3fb4579d4261b674e10af08b53da162",
+          "tools/r38/horizon_data38.py": "9b16bf0c2461f046c5c7fbfa3c4e71b39b790d70deac6bfdf34d2371ea9027b7",
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609",
+          "tools/r38/program_data38.py": "f9842a60e3eb0dc57c2d01caf576ada1d3613d85d0cda2413560cc811df15b66"
+        },
+        "spec": [
+          3804206,
+          512,
+          160,
+          "external"
+        ],
+        "visible": "2c67a926bc3ca7691c3a22976b4469814155ca59f9795a5a22d1cef1c48687e3"
+      },
+      "up_pred_external_mix": {
+        "calibration": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a",
+        "gold": "97954fdeb4c9a0312847b261482782afbfa3d59e37cb4279f021442f0dff88a7",
+        "inputs": 4096,
+        "prefix_change_count": 307,
+        "profiles": [
+          "standard",
+          "variable",
+          "unknown",
+          "jitter"
+        ],
+        "source": {
+          "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+          "tools/r38/core38.py": "d88df37a04f95a3cdef33aea1b33aa1de3fb4579d4261b674e10af08b53da162",
+          "tools/r38/horizon_data38.py": "9b16bf0c2461f046c5c7fbfa3c4e71b39b790d70deac6bfdf34d2371ea9027b7",
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609",
+          "tools/r38/program_data38.py": "f9842a60e3eb0dc57c2d01caf576ada1d3613d85d0cda2413560cc811df15b66"
+        },
+        "spec": [
+          3804207,
+          512,
+          160,
+          "external_mix"
+        ],
+        "visible": "2709167480090b3050849aff9a47b4ecdd10d13d3b613b97df248704bd94edd0"
+      },
+      "up_pred_heavy": {
+        "calibration": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a",
+        "gold": "42c4409a3dc39d713d3b59aca0e3e39baa702d28ceab5d101d8ee5bbcca579e8",
+        "inputs": 4096,
+        "prefix_change_count": 312,
+        "profiles": [
+          "standard",
+          "variable",
+          "unknown",
+          "jitter"
+        ],
+        "source": {
+          "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+          "tools/r38/core38.py": "d88df37a04f95a3cdef33aea1b33aa1de3fb4579d4261b674e10af08b53da162",
+          "tools/r38/horizon_data38.py": "9b16bf0c2461f046c5c7fbfa3c4e71b39b790d70deac6bfdf34d2371ea9027b7",
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609",
+          "tools/r38/program_data38.py": "f9842a60e3eb0dc57c2d01caf576ada1d3613d85d0cda2413560cc811df15b66"
+        },
+        "spec": [
+          3804201,
+          512,
+          160,
+          "heavy"
+        ],
+        "visible": "8d3e29a2f26c6b54bc9b5a5338844ee427458b6cbafb7f6f82fbfd6ee6c5a869"
+      },
+      "up_pred_inertia": {
+        "calibration": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a",
+        "gold": "aa9b1e6f6a72ad884fe78f5eda1ccaed3e1a0e99fe08c4da87ff90bacc999717",
+        "inputs": 4096,
+        "prefix_change_count": 306,
+        "profiles": [
+          "standard",
+          "variable",
+          "unknown",
+          "jitter"
+        ],
+        "source": {
+          "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+          "tools/r38/core38.py": "d88df37a04f95a3cdef33aea1b33aa1de3fb4579d4261b674e10af08b53da162",
+          "tools/r38/horizon_data38.py": "9b16bf0c2461f046c5c7fbfa3c4e71b39b790d70deac6bfdf34d2371ea9027b7",
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609",
+          "tools/r38/program_data38.py": "f9842a60e3eb0dc57c2d01caf576ada1d3613d85d0cda2413560cc811df15b66"
+        },
+        "spec": [
+          3804205,
+          512,
+          160,
+          "inertia"
+        ],
+        "visible": "ae790e01b18c9df7d2e27658efebb684c794ba82c7ed00521696457f34b75eeb"
+      },
+      "up_pred_long": {
+        "calibration": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a",
+        "gold": "72f117d91efd7fc1f2d46b4b3fd1759a0cc1dce7c16256c489de6f677376f801",
+        "inputs": 4096,
+        "prefix_change_count": 309,
+        "profiles": [
+          "standard",
+          "variable",
+          "unknown",
+          "jitter"
+        ],
+        "source": {
+          "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+          "tools/r38/core38.py": "d88df37a04f95a3cdef33aea1b33aa1de3fb4579d4261b674e10af08b53da162",
+          "tools/r38/horizon_data38.py": "9b16bf0c2461f046c5c7fbfa3c4e71b39b790d70deac6bfdf34d2371ea9027b7",
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609",
+          "tools/r38/program_data38.py": "f9842a60e3eb0dc57c2d01caf576ada1d3613d85d0cda2413560cc811df15b66"
+        },
+        "spec": [
+          3804204,
+          512,
+          224,
+          "long"
+        ],
+        "visible": "f097446aa0aa50b0763857f3d8476c563e6b6c4d127b167af3b87ad85efe370d"
+      },
+      "up_pred_move": {
+        "calibration": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a",
+        "gold": "9fab54b72dc17849dd94f58fa16617d05f1fa314bde48bfe795848a0024c4952",
+        "inputs": 4096,
+        "prefix_change_count": 293,
+        "profiles": [
+          "standard",
+          "variable",
+          "unknown",
+          "jitter"
+        ],
+        "source": {
+          "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+          "tools/r38/core38.py": "d88df37a04f95a3cdef33aea1b33aa1de3fb4579d4261b674e10af08b53da162",
+          "tools/r38/horizon_data38.py": "9b16bf0c2461f046c5c7fbfa3c4e71b39b790d70deac6bfdf34d2371ea9027b7",
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609",
+          "tools/r38/program_data38.py": "f9842a60e3eb0dc57c2d01caf576ada1d3613d85d0cda2413560cc811df15b66"
+        },
+        "spec": [
+          3804203,
+          512,
+          160,
+          "move"
+        ],
+        "visible": "2e885c7030c0e55f2a2c135610cd87040081df42feaf24e3d0919069d504d125"
+      },
+      "up_pred_ordinary": {
+        "calibration": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a",
+        "gold": "9bcbe2d583f3fa4c6da7e7947059fe6b4b67687d06de4270b554231181dde509",
+        "inputs": 4096,
+        "prefix_change_count": 291,
+        "profiles": [
+          "standard",
+          "variable",
+          "unknown",
+          "jitter"
+        ],
+        "source": {
+          "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+          "tools/r38/core38.py": "d88df37a04f95a3cdef33aea1b33aa1de3fb4579d4261b674e10af08b53da162",
+          "tools/r38/horizon_data38.py": "9b16bf0c2461f046c5c7fbfa3c4e71b39b790d70deac6bfdf34d2371ea9027b7",
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609",
+          "tools/r38/program_data38.py": "f9842a60e3eb0dc57c2d01caf576ada1d3613d85d0cda2413560cc811df15b66"
+        },
+        "spec": [
+          3804200,
+          512,
+          160,
+          "ordinary"
+        ],
+        "visible": "a1bb4a09387fc096e6efafadcf42ed72220736f65e8f424235fc84a266d6db5f"
+      },
+      "up_pred_rest": {
+        "calibration": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a",
+        "gold": "65de6b98e395a25471a2ac5d4fc037fa3db52af18af16f592aba88178ffa1555",
+        "inputs": 4096,
+        "prefix_change_count": 292,
+        "profiles": [
+          "standard",
+          "variable",
+          "unknown",
+          "jitter"
+        ],
+        "source": {
+          "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+          "tools/r38/core38.py": "d88df37a04f95a3cdef33aea1b33aa1de3fb4579d4261b674e10af08b53da162",
+          "tools/r38/horizon_data38.py": "9b16bf0c2461f046c5c7fbfa3c4e71b39b790d70deac6bfdf34d2371ea9027b7",
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609",
+          "tools/r38/program_data38.py": "f9842a60e3eb0dc57c2d01caf576ada1d3613d85d0cda2413560cc811df15b66"
+        },
+        "spec": [
+          3804202,
+          512,
+          160,
+          "rest"
+        ],
+        "visible": "c9154528ceece2f7758323ecb50bd13e2dfe54b8026387646d1235c3c441c49c"
+      },
+      "up_valid": {
+        "calibration": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a",
+        "gold": "0f99a16ca4229d8db07e688880820c377541e20a49174eb83e457120a2e7e2a0",
+        "inputs": 4096,
+        "prefix_change_count": 635,
+        "profiles": [
+          "standard",
+          "variable"
+        ],
+        "source": {
+          "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+          "tools/r38/core38.py": "d88df37a04f95a3cdef33aea1b33aa1de3fb4579d4261b674e10af08b53da162",
+          "tools/r38/horizon_data38.py": "9b16bf0c2461f046c5c7fbfa3c4e71b39b790d70deac6bfdf34d2371ea9027b7",
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609",
+          "tools/r38/program_data38.py": "f9842a60e3eb0dc57c2d01caf576ada1d3613d85d0cda2413560cc811df15b66"
+        },
+        "spec": [
+          3804100,
+          1024,
+          160,
+          "train"
+        ],
+        "visible": "f1c4e7cc56195a555093c3116eb9eca8a859d0624ef2088e23110678f6b505bd"
+      }
+    },
+    "version": {
+      "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+      "tools/r38/core38.py": "d88df37a04f95a3cdef33aea1b33aa1de3fb4579d4261b674e10af08b53da162",
+      "tools/r38/horizon_data38.py": "9b16bf0c2461f046c5c7fbfa3c4e71b39b790d70deac6bfdf34d2371ea9027b7",
+      "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+      "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609",
+      "tools/r38/program_data38.py": "f9842a60e3eb0dc57c2d01caf576ada1d3613d85d0cda2413560cc811df15b66"
+    }
+  },
+  "integrator": {
+    "code": {
+      "tools/r38/latent38.cu": "89ae741189a5c8a5b7d640a7ff4be6aa0ccf50f9c598533a619e60df9771a9c9",
+      "tools/r38/latent_observer38.py": "c7f3c49495779d99c0f8d5bc2e8fb1754477f22d15979b811d2909176963938e",
+      "tools/r38/program_check38.py": "c2eae2895f2f69a69978602eff646f56a30cc21172b8f6d748d0f95822af68c4",
+      "tools/r38/program_mechanics38.py": "c04126c3dd3a544c81742996507fe86fe3b8f965c68b7a3f23d85d070616d80c",
+      "tools/r38/program_observer38.py": "cc1c797d3aa19a75fc21d7923b2931d7e661120ad6963b8fff783a9b39de2a7c"
+    },
+    "gradients": {
+      "batch": 8,
+      "branches": 3,
+      "error": [
+        7.450580596923828e-09,
+        9.5367431640625e-07,
+        2.384185791015625e-07,
+        4.6566128730773926e-09,
+        1.7881393432617188e-07,
+        1.1920928955078125e-07
+      ],
+      "frames": 3,
+      "hypotheses": 6,
+      "nominal_identity": true,
+      "relative": [
+        4.725168025743187e-07,
+        4.5379050561678014e-07,
+        5.014327939534269e-07,
+        5.38829851848277e-07,
+        5.270003384794109e-07,
+        4.0914665078162216e-07,
+        6.246719408409263e-07,
+        4.6410727350121306e-07,
+        5.493381536325614e-07,
+        3.9615363789380353e-07,
+        3.1207267170429986e-07,
+        3.2037343089541537e-07,
+        4.968014195583237e-07,
+        4.805307298738626e-07,
+        4.233951074184006e-07,
+        4.96462746468751e-07,
+        3.6104157175032014e-07,
+        5.046273940934043e-07,
+        4.2268339939255384e-07,
+        3.985060459399392e-07,
+        2.731121639953926e-07,
+        5.215325131757709e-07,
+        2.427141794214549e-07,
+        4.206691244235117e-07,
+        5.652181016557734e-07,
+        3.595402233713685e-07,
+        2.8168591370558715e-07,
+        3.141077513646451e-07,
+        3.3323374282190343e-07,
+        3.2242212455457775e-07,
+        5.838697347826383e-07
+      ]
+    },
+    "interfaces": [
+      {
+        "forecast_branches": 1,
+        "identical": 30,
+        "params": 1127837,
+        "time": 20,
+        "version": "drive"
+      },
+      {
+        "forecast_branches": 1,
+        "identical": 30,
+        "params": 1127837,
+        "time": 20,
+        "version": "fixed"
+      },
+      {
+        "forecast_branches": 6,
+        "identical": 30,
+        "params": 1127837,
+        "time": 20,
+        "version": "worlds"
+      },
+      {
+        "forecast_branches": 1,
+        "identical": 30,
+        "params": 1127837,
+        "time": 20,
+        "version": "implicit"
+      },
+      {
+        "forecast_branches": 1,
+        "identical": 30,
+        "params": 1127837,
+        "time": 20,
+        "version": "nodiff"
+      },
+      {
+        "forecast_branches": 1,
+        "identical": 30,
+        "params": 1255043,
+        "time": 20,
+        "version": "neural"
+      }
+    ]
+  },
+  "preliminary": [
+    {
+      "parameters": 1127837,
+      "peak_mib": 3081,
+      "steps": [
+        {
+          "length": 160,
+          "loss": 11.015539169311523,
+          "norm": 3.3167858123779297,
+          "program_grad": 0.549329936504364,
+          "wall": 0.6333292778581381
+        },
+        {
+          "length": 160,
+          "loss": 10.824941635131836,
+          "norm": 2.779630422592163,
+          "program_grad": 0.5504434704780579,
+          "wall": 0.07045469805598259
+        },
+        {
+          "length": 160,
+          "loss": 10.655118942260742,
+          "norm": 3.1279044151306152,
+          "program_grad": 0.5415387749671936,
+          "wall": 0.08950018510222435
+        },
+        {
+          "length": 224,
+          "loss": 8.927176475524902,
+          "norm": 4.685888767242432,
+          "program_grad": 0.41637659072875977,
+          "wall": 0.03960738144814968
+        },
+        {
+          "length": 224,
+          "loss": 8.717496871948242,
+          "norm": 4.784468650817871,
+          "program_grad": 0.42745912075042725,
+          "wall": 0.057582031935453415
+        },
+        {
+          "length": 224,
+          "loss": 8.496644973754883,
+          "norm": 5.3010711669921875,
+          "program_grad": 0.3871207535266876,
+          "wall": 0.09750041924417019
+        }
+      ],
+      "version": {
+        "tools/r38/latent38.cu": "89ae741189a5c8a5b7d640a7ff4be6aa0ccf50f9c598533a619e60df9771a9c9",
+        "tools/r38/latent_observer38.py": "c7f3c49495779d99c0f8d5bc2e8fb1754477f22d15979b811d2909176963938e",
+        "tools/r38/latent_train38.py": "0b4677299aaadd33921b9e8fb266bdcaa54f8c45cdc8d36796fee08019c2d0f5",
+        "tools/r38/program_check38.py": "c2eae2895f2f69a69978602eff646f56a30cc21172b8f6d748d0f95822af68c4",
+        "tools/r38/program_data38.py": "f9842a60e3eb0dc57c2d01caf576ada1d3613d85d0cda2413560cc811df15b66",
+        "tools/r38/program_mechanics38.py": "c04126c3dd3a544c81742996507fe86fe3b8f965c68b7a3f23d85d070616d80c",
+        "tools/r38/program_observer38.py": "cc1c797d3aa19a75fc21d7923b2931d7e661120ad6963b8fff783a9b39de2a7c",
+        "tools/r38/program_train38.py": "9751394ecaf61ff804043363a99e96057d31095ee33f2cd0c4b20fa4b5afe1cd"
+      }
+    },
+    {
+      "parameters": 1127837,
+      "peak_mib": 3081,
+      "steps": [
+        {
+          "length": 160,
+          "loss": 11.417036056518555,
+          "norm": 3.4039676189422607,
+          "program_grad": 0.08426390588283539,
+          "wall": 0.6112029012292624
+        },
+        {
+          "length": 160,
+          "loss": 11.216676712036133,
+          "norm": 2.9726831912994385,
+          "program_grad": 0.0908312201499939,
+          "wall": 0.07252390682697296
+        },
+        {
+          "length": 160,
+          "loss": 11.036725044250488,
+          "norm": 3.4081993103027344,
+          "program_grad": 0.07985381782054901,
+          "wall": 0.09115825966000557
+        },
+        {
+          "length": 224,
+          "loss": 9.293194770812988,
+          "norm": 5.086663722991943,
+          "program_grad": 0.052520763128995895,
+          "wall": 0.045463891699910164
+        },
+        {
+          "length": 224,
+          "loss": 9.073884963989258,
+          "norm": 5.09112548828125,
+          "program_grad": 0.05395498871803284,
+          "wall": 0.09667069278657436
+        },
+        {
+          "length": 224,
+          "loss": 8.850885391235352,
+          "norm": 5.583239555358887,
+          "program_grad": 0.05008244886994362,
+          "wall": 0.06847934797406197
+        }
+      ],
+      "version": {
+        "tools/r38/latent38.cu": "89ae741189a5c8a5b7d640a7ff4be6aa0ccf50f9c598533a619e60df9771a9c9",
+        "tools/r38/latent_observer38.py": "c7f3c49495779d99c0f8d5bc2e8fb1754477f22d15979b811d2909176963938e",
+        "tools/r38/latent_train38.py": "0b4677299aaadd33921b9e8fb266bdcaa54f8c45cdc8d36796fee08019c2d0f5",
+        "tools/r38/program_check38.py": "c2eae2895f2f69a69978602eff646f56a30cc21172b8f6d748d0f95822af68c4",
+        "tools/r38/program_data38.py": "f9842a60e3eb0dc57c2d01caf576ada1d3613d85d0cda2413560cc811df15b66",
+        "tools/r38/program_mechanics38.py": "c04126c3dd3a544c81742996507fe86fe3b8f965c68b7a3f23d85d070616d80c",
+        "tools/r38/program_observer38.py": "cc1c797d3aa19a75fc21d7923b2931d7e661120ad6963b8fff783a9b39de2a7c",
+        "tools/r38/program_train38.py": "9751394ecaf61ff804043363a99e96057d31095ee33f2cd0c4b20fa4b5afe1cd"
+      }
+    },
+    {
+      "parameters": 1127837,
+      "peak_mib": 3081,
+      "steps": [
+        {
+          "length": 160,
+          "loss": 10.38656997680664,
+          "norm": 3.3234095573425293,
+          "program_grad": 0.5782239437103271,
+          "wall": 0.6137066725641489
+        },
+        {
+          "length": 160,
+          "loss": 10.195444107055664,
+          "norm": 2.78759503364563,
+          "program_grad": 0.586710512638092,
+          "wall": 0.060307009145617485
+        },
+        {
+          "length": 160,
+          "loss": 10.024778366088867,
+          "norm": 3.141770601272583,
+          "program_grad": 0.5796384811401367,
+          "wall": 0.04463484697043896
+        },
+        {
+          "length": 224,
+          "loss": 8.293719291687012,
+          "norm": 4.682229042053223,
+          "program_grad": 0.43645453453063965,
+          "wall": 0.068197475746274
+        },
+        {
+          "length": 224,
+          "loss": 8.083210945129395,
+          "norm": 4.768044471740723,
+          "program_grad": 0.4520357847213745,
+          "wall": 0.05210263468325138
+        },
+        {
+          "length": 224,
+          "loss": 7.861289024353027,
+          "norm": 5.267372131347656,
+          "program_grad": 0.4118414521217346,
+          "wall": 0.05510668456554413
+        }
+      ],
+      "version": {
+        "tools/r38/latent38.cu": "89ae741189a5c8a5b7d640a7ff4be6aa0ccf50f9c598533a619e60df9771a9c9",
+        "tools/r38/latent_observer38.py": "c7f3c49495779d99c0f8d5bc2e8fb1754477f22d15979b811d2909176963938e",
+        "tools/r38/latent_train38.py": "0b4677299aaadd33921b9e8fb266bdcaa54f8c45cdc8d36796fee08019c2d0f5",
+        "tools/r38/program_check38.py": "c2eae2895f2f69a69978602eff646f56a30cc21172b8f6d748d0f95822af68c4",
+        "tools/r38/program_data38.py": "f9842a60e3eb0dc57c2d01caf576ada1d3613d85d0cda2413560cc811df15b66",
+        "tools/r38/program_mechanics38.py": "c04126c3dd3a544c81742996507fe86fe3b8f965c68b7a3f23d85d070616d80c",
+        "tools/r38/program_observer38.py": "cc1c797d3aa19a75fc21d7923b2931d7e661120ad6963b8fff783a9b39de2a7c",
+        "tools/r38/program_train38.py": "9751394ecaf61ff804043363a99e96057d31095ee33f2cd0c4b20fa4b5afe1cd"
+      }
+    },
+    {
+      "parameters": 1255043,
+      "peak_mib": 3277,
+      "steps": [
+        {
+          "length": 160,
+          "loss": 18.8265438079834,
+          "norm": 4.564140319824219,
+          "program_grad": 0.06648096442222595,
+          "wall": 0.7561478950083256
+        },
+        {
+          "length": 160,
+          "loss": 18.587020874023438,
+          "norm": 4.201351165771484,
+          "program_grad": 0.06581896543502808,
+          "wall": 0.07274880446493626
+        },
+        {
+          "length": 160,
+          "loss": 18.374467849731445,
+          "norm": 4.28073787689209,
+          "program_grad": 0.06266884505748749,
+          "wall": 0.08489776961505413
+        },
+        {
+          "length": 224,
+          "loss": 16.563827514648438,
+          "norm": 5.075665473937988,
+          "program_grad": 0.05080529302358627,
+          "wall": 0.09506291151046753
+        },
+        {
+          "length": 224,
+          "loss": 16.307804107666016,
+          "norm": 5.0279107093811035,
+          "program_grad": 0.05202801525592804,
+          "wall": 0.07822026684880257
+        },
+        {
+          "length": 224,
+          "loss": 16.031923294067383,
+          "norm": 5.629103660583496,
+          "program_grad": 0.047272343188524246,
+          "wall": 0.07129587046802044
+        }
+      ],
+      "version": {
+        "tools/r38/latent38.cu": "89ae741189a5c8a5b7d640a7ff4be6aa0ccf50f9c598533a619e60df9771a9c9",
+        "tools/r38/latent_observer38.py": "c7f3c49495779d99c0f8d5bc2e8fb1754477f22d15979b811d2909176963938e",
+        "tools/r38/latent_train38.py": "0b4677299aaadd33921b9e8fb266bdcaa54f8c45cdc8d36796fee08019c2d0f5",
+        "tools/r38/program_check38.py": "c2eae2895f2f69a69978602eff646f56a30cc21172b8f6d748d0f95822af68c4",
+        "tools/r38/program_data38.py": "f9842a60e3eb0dc57c2d01caf576ada1d3613d85d0cda2413560cc811df15b66",
+        "tools/r38/program_mechanics38.py": "c04126c3dd3a544c81742996507fe86fe3b8f965c68b7a3f23d85d070616d80c",
+        "tools/r38/program_observer38.py": "cc1c797d3aa19a75fc21d7923b2931d7e661120ad6963b8fff783a9b39de2a7c",
+        "tools/r38/program_train38.py": "9751394ecaf61ff804043363a99e96057d31095ee33f2cd0c4b20fa4b5afe1cd"
+      }
+    },
+    {
+      "parameters": 1127837,
+      "peak_mib": 3081,
+      "steps": [
+        {
+          "length": 160,
+          "loss": 10.410602569580078,
+          "norm": 3.2982540130615234,
+          "program_grad": 0.543297529220581,
+          "wall": 0.5922013930976391
+        },
+        {
+          "length": 160,
+          "loss": 10.221429824829102,
+          "norm": 2.7710793018341064,
+          "program_grad": 0.5416612029075623,
+          "wall": 0.067344656214118
+        },
+        {
+          "length": 160,
+          "loss": 10.052787780761719,
+          "norm": 3.091696262359619,
+          "program_grad": 0.5316511988639832,
+          "wall": 0.0325446967035532
+        },
+        {
+          "length": 224,
+          "loss": 8.671690940856934,
+          "norm": 4.632331371307373,
+          "program_grad": 0.4150625467300415,
+          "wall": 0.06157730706036091
+        },
+        {
+          "length": 224,
+          "loss": 8.463604927062988,
+          "norm": 4.698092460632324,
+          "program_grad": 0.42266079783439636,
+          "wall": 0.05213957093656063
+        },
+        {
+          "length": 224,
+          "loss": 8.245877265930176,
+          "norm": 5.286490440368652,
+          "program_grad": 0.3759141266345978,
+          "wall": 0.05589494854211807
+        }
+      ],
+      "version": {
+        "tools/r38/latent38.cu": "89ae741189a5c8a5b7d640a7ff4be6aa0ccf50f9c598533a619e60df9771a9c9",
+        "tools/r38/latent_observer38.py": "c7f3c49495779d99c0f8d5bc2e8fb1754477f22d15979b811d2909176963938e",
+        "tools/r38/latent_train38.py": "0b4677299aaadd33921b9e8fb266bdcaa54f8c45cdc8d36796fee08019c2d0f5",
+        "tools/r38/program_check38.py": "c2eae2895f2f69a69978602eff646f56a30cc21172b8f6d748d0f95822af68c4",
+        "tools/r38/program_data38.py": "f9842a60e3eb0dc57c2d01caf576ada1d3613d85d0cda2413560cc811df15b66",
+        "tools/r38/program_mechanics38.py": "c04126c3dd3a544c81742996507fe86fe3b8f965c68b7a3f23d85d070616d80c",
+        "tools/r38/program_observer38.py": "cc1c797d3aa19a75fc21d7923b2931d7e661120ad6963b8fff783a9b39de2a7c",
+        "tools/r38/program_train38.py": "9751394ecaf61ff804043363a99e96057d31095ee33f2cd0c4b20fa4b5afe1cd"
+      }
+    },
+    {
+      "parameters": 1127837,
+      "peak_mib": 3081,
+      "steps": [
+        {
+          "length": 160,
+          "loss": 10.748291015625,
+          "norm": 3.391718864440918,
+          "program_grad": 0.22188153862953186,
+          "wall": 0.6067826431244612
+        },
+        {
+          "length": 160,
+          "loss": 10.556995391845703,
+          "norm": 2.829779624938965,
+          "program_grad": 0.22316691279411316,
+          "wall": 0.10956335812807083
+        },
+        {
+          "length": 160,
+          "loss": 10.388836860656738,
+          "norm": 3.181076765060425,
+          "program_grad": 0.2068326324224472,
+          "wall": 0.08441329747438431
+        },
+        {
+          "length": 224,
+          "loss": 8.675506591796875,
+          "norm": 4.69921350479126,
+          "program_grad": 0.18970678746700287,
+          "wall": 0.13727010414004326
+        },
+        {
+          "length": 224,
+          "loss": 8.47463607788086,
+          "norm": 4.707465648651123,
+          "program_grad": 0.18756446242332458,
+          "wall": 0.07599387876689434
+        },
+        {
+          "length": 224,
+          "loss": 8.264004707336426,
+          "norm": 5.183868885040283,
+          "program_grad": 0.17294658720493317,
+          "wall": 0.07055633328855038
+        }
+      ],
+      "version": {
+        "tools/r38/latent38.cu": "89ae741189a5c8a5b7d640a7ff4be6aa0ccf50f9c598533a619e60df9771a9c9",
+        "tools/r38/latent_observer38.py": "c7f3c49495779d99c0f8d5bc2e8fb1754477f22d15979b811d2909176963938e",
+        "tools/r38/latent_train38.py": "0b4677299aaadd33921b9e8fb266bdcaa54f8c45cdc8d36796fee08019c2d0f5",
+        "tools/r38/program_check38.py": "c2eae2895f2f69a69978602eff646f56a30cc21172b8f6d748d0f95822af68c4",
+        "tools/r38/program_data38.py": "f9842a60e3eb0dc57c2d01caf576ada1d3613d85d0cda2413560cc811df15b66",
+        "tools/r38/program_mechanics38.py": "c04126c3dd3a544c81742996507fe86fe3b8f965c68b7a3f23d85d070616d80c",
+        "tools/r38/program_observer38.py": "cc1c797d3aa19a75fc21d7923b2931d7e661120ad6963b8fff783a9b39de2a7c",
+        "tools/r38/program_train38.py": "9751394ecaf61ff804043363a99e96057d31095ee33f2cd0c4b20fa4b5afe1cd"
+      }
+    }
+  ]
+}

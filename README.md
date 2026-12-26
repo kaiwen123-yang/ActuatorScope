@@ -1,6 +1,6 @@
 # ActuatorScope
 
-**AS-R38U2 · D57 合成开发**　四种程序的分段复算和切换前缀通过，四臂共享候选动作。数据图按实际依赖运行。 [本项依据](experiments/r38/program_joint_plan.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
+**AS-R38U3 · D57 合成开发**　四臂输入已核验。31 个切向坐标、六种模型和两条干预轴通过先导，按相同时域从头训练。 [本项依据](experiments/r38/program_training.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
 
 ## R37 及更早记录，按原日期理解
 

@@ -1,0 +1,754 @@
+{
+  "up_check_drive": {
+    "after": [
+      "up_precision"
+    ],
+    "args": [
+      "program_train38.py",
+      "pilot",
+      "drive"
+    ],
+    "cpu": 1,
+    "disk": 16,
+    "gpu": 5200,
+    "out": [
+      "program/results/pilot_drive.json"
+    ],
+    "ram": 3500,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_observer38.py",
+      "latent_train38.py",
+      "program_check38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_train38.py"
+    ]
+  },
+  "up_check_fixed": {
+    "after": [
+      "up_precision"
+    ],
+    "args": [
+      "program_train38.py",
+      "pilot",
+      "fixed"
+    ],
+    "cpu": 1,
+    "disk": 16,
+    "gpu": 5200,
+    "out": [
+      "program/results/pilot_fixed.json"
+    ],
+    "ram": 3500,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_observer38.py",
+      "latent_train38.py",
+      "program_check38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_train38.py"
+    ]
+  },
+  "up_check_implicit": {
+    "after": [
+      "up_precision"
+    ],
+    "args": [
+      "program_train38.py",
+      "pilot",
+      "implicit"
+    ],
+    "cpu": 1,
+    "disk": 16,
+    "gpu": 5200,
+    "out": [
+      "program/results/pilot_implicit.json"
+    ],
+    "ram": 3500,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_observer38.py",
+      "latent_train38.py",
+      "program_check38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_train38.py"
+    ]
+  },
+  "up_check_neural": {
+    "after": [
+      "up_precision"
+    ],
+    "args": [
+      "program_train38.py",
+      "pilot",
+      "neural"
+    ],
+    "cpu": 1,
+    "disk": 16,
+    "gpu": 5200,
+    "out": [
+      "program/results/pilot_neural.json"
+    ],
+    "ram": 3500,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_observer38.py",
+      "latent_train38.py",
+      "program_check38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_train38.py"
+    ]
+  },
+  "up_check_nodiff": {
+    "after": [
+      "up_precision"
+    ],
+    "args": [
+      "program_train38.py",
+      "pilot",
+      "nodiff"
+    ],
+    "cpu": 1,
+    "disk": 16,
+    "gpu": 5200,
+    "out": [
+      "program/results/pilot_nodiff.json"
+    ],
+    "ram": 3500,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_observer38.py",
+      "latent_train38.py",
+      "program_check38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_train38.py"
+    ]
+  },
+  "up_check_worlds": {
+    "after": [
+      "up_precision"
+    ],
+    "args": [
+      "program_train38.py",
+      "pilot",
+      "worlds"
+    ],
+    "cpu": 1,
+    "disk": 16,
+    "gpu": 5200,
+    "out": [
+      "program/results/pilot_worlds.json"
+    ],
+    "ram": 3500,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_observer38.py",
+      "latent_train38.py",
+      "program_check38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_train38.py"
+    ]
+  },
+  "up_fit_drive_6101": {
+    "after": [
+      "up_check_drive"
+    ],
+    "args": [
+      "program_train38.py",
+      "train",
+      "drive",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 12800,
+    "out": [
+      "program/models/drive_6101.pt",
+      "program/models/drive_6101.resume",
+      "program/models/drive_6101.json"
+    ],
+    "ram": 4600,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_observer38.py",
+      "latent_train38.py",
+      "program_check38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_train38.py"
+    ]
+  },
+  "up_fit_drive_6102": {
+    "after": [
+      "up_check_drive"
+    ],
+    "args": [
+      "program_train38.py",
+      "train",
+      "drive",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 12800,
+    "out": [
+      "program/models/drive_6102.pt",
+      "program/models/drive_6102.resume",
+      "program/models/drive_6102.json"
+    ],
+    "ram": 4600,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_observer38.py",
+      "latent_train38.py",
+      "program_check38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_train38.py"
+    ]
+  },
+  "up_fit_drive_6103": {
+    "after": [
+      "up_check_drive"
+    ],
+    "args": [
+      "program_train38.py",
+      "train",
+      "drive",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 12800,
+    "out": [
+      "program/models/drive_6103.pt",
+      "program/models/drive_6103.resume",
+      "program/models/drive_6103.json"
+    ],
+    "ram": 4600,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_observer38.py",
+      "latent_train38.py",
+      "program_check38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_train38.py"
+    ]
+  },
+  "up_fit_fixed_6101": {
+    "after": [
+      "up_check_fixed"
+    ],
+    "args": [
+      "program_train38.py",
+      "train",
+      "fixed",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 12800,
+    "out": [
+      "program/models/fixed_6101.pt",
+      "program/models/fixed_6101.resume",
+      "program/models/fixed_6101.json"
+    ],
+    "ram": 4600,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_observer38.py",
+      "latent_train38.py",
+      "program_check38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_train38.py"
+    ]
+  },
+  "up_fit_fixed_6102": {
+    "after": [
+      "up_check_fixed"
+    ],
+    "args": [
+      "program_train38.py",
+      "train",
+      "fixed",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 12800,
+    "out": [
+      "program/models/fixed_6102.pt",
+      "program/models/fixed_6102.resume",
+      "program/models/fixed_6102.json"
+    ],
+    "ram": 4600,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_observer38.py",
+      "latent_train38.py",
+      "program_check38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_train38.py"
+    ]
+  },
+  "up_fit_fixed_6103": {
+    "after": [
+      "up_check_fixed"
+    ],
+    "args": [
+      "program_train38.py",
+      "train",
+      "fixed",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 12800,
+    "out": [
+      "program/models/fixed_6103.pt",
+      "program/models/fixed_6103.resume",
+      "program/models/fixed_6103.json"
+    ],
+    "ram": 4600,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_observer38.py",
+      "latent_train38.py",
+      "program_check38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_train38.py"
+    ]
+  },
+  "up_fit_implicit_6101": {
+    "after": [
+      "up_check_implicit"
+    ],
+    "args": [
+      "program_train38.py",
+      "train",
+      "implicit",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 12800,
+    "out": [
+      "program/models/implicit_6101.pt",
+      "program/models/implicit_6101.resume",
+      "program/models/implicit_6101.json"
+    ],
+    "ram": 4600,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_observer38.py",
+      "latent_train38.py",
+      "program_check38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_train38.py"
+    ]
+  },
+  "up_fit_implicit_6102": {
+    "after": [
+      "up_check_implicit"
+    ],
+    "args": [
+      "program_train38.py",
+      "train",
+      "implicit",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 12800,
+    "out": [
+      "program/models/implicit_6102.pt",
+      "program/models/implicit_6102.resume",
+      "program/models/implicit_6102.json"
+    ],
+    "ram": 4600,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_observer38.py",
+      "latent_train38.py",
+      "program_check38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_train38.py"
+    ]
+  },
+  "up_fit_implicit_6103": {
+    "after": [
+      "up_check_implicit"
+    ],
+    "args": [
+      "program_train38.py",
+      "train",
+      "implicit",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 12800,
+    "out": [
+      "program/models/implicit_6103.pt",
+      "program/models/implicit_6103.resume",
+      "program/models/implicit_6103.json"
+    ],
+    "ram": 4600,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_observer38.py",
+      "latent_train38.py",
+      "program_check38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_train38.py"
+    ]
+  },
+  "up_fit_neural_6101": {
+    "after": [
+      "up_check_neural"
+    ],
+    "args": [
+      "program_train38.py",
+      "train",
+      "neural",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 12800,
+    "out": [
+      "program/models/neural_6101.pt",
+      "program/models/neural_6101.resume",
+      "program/models/neural_6101.json"
+    ],
+    "ram": 4600,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_observer38.py",
+      "latent_train38.py",
+      "program_check38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_train38.py"
+    ]
+  },
+  "up_fit_neural_6102": {
+    "after": [
+      "up_check_neural"
+    ],
+    "args": [
+      "program_train38.py",
+      "train",
+      "neural",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 12800,
+    "out": [
+      "program/models/neural_6102.pt",
+      "program/models/neural_6102.resume",
+      "program/models/neural_6102.json"
+    ],
+    "ram": 4600,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_observer38.py",
+      "latent_train38.py",
+      "program_check38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_train38.py"
+    ]
+  },
+  "up_fit_neural_6103": {
+    "after": [
+      "up_check_neural"
+    ],
+    "args": [
+      "program_train38.py",
+      "train",
+      "neural",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 12800,
+    "out": [
+      "program/models/neural_6103.pt",
+      "program/models/neural_6103.resume",
+      "program/models/neural_6103.json"
+    ],
+    "ram": 4600,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_observer38.py",
+      "latent_train38.py",
+      "program_check38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_train38.py"
+    ]
+  },
+  "up_fit_nodiff_6101": {
+    "after": [
+      "up_check_nodiff"
+    ],
+    "args": [
+      "program_train38.py",
+      "train",
+      "nodiff",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 12800,
+    "out": [
+      "program/models/nodiff_6101.pt",
+      "program/models/nodiff_6101.resume",
+      "program/models/nodiff_6101.json"
+    ],
+    "ram": 4600,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_observer38.py",
+      "latent_train38.py",
+      "program_check38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_train38.py"
+    ]
+  },
+  "up_fit_nodiff_6102": {
+    "after": [
+      "up_check_nodiff"
+    ],
+    "args": [
+      "program_train38.py",
+      "train",
+      "nodiff",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 12800,
+    "out": [
+      "program/models/nodiff_6102.pt",
+      "program/models/nodiff_6102.resume",
+      "program/models/nodiff_6102.json"
+    ],
+    "ram": 4600,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_observer38.py",
+      "latent_train38.py",
+      "program_check38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_train38.py"
+    ]
+  },
+  "up_fit_nodiff_6103": {
+    "after": [
+      "up_check_nodiff"
+    ],
+    "args": [
+      "program_train38.py",
+      "train",
+      "nodiff",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 12800,
+    "out": [
+      "program/models/nodiff_6103.pt",
+      "program/models/nodiff_6103.resume",
+      "program/models/nodiff_6103.json"
+    ],
+    "ram": 4600,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_observer38.py",
+      "latent_train38.py",
+      "program_check38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_train38.py"
+    ]
+  },
+  "up_fit_worlds_6101": {
+    "after": [
+      "up_check_worlds"
+    ],
+    "args": [
+      "program_train38.py",
+      "train",
+      "worlds",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 12800,
+    "out": [
+      "program/models/worlds_6101.pt",
+      "program/models/worlds_6101.resume",
+      "program/models/worlds_6101.json"
+    ],
+    "ram": 4600,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_observer38.py",
+      "latent_train38.py",
+      "program_check38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_train38.py"
+    ]
+  },
+  "up_fit_worlds_6102": {
+    "after": [
+      "up_check_worlds"
+    ],
+    "args": [
+      "program_train38.py",
+      "train",
+      "worlds",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 12800,
+    "out": [
+      "program/models/worlds_6102.pt",
+      "program/models/worlds_6102.resume",
+      "program/models/worlds_6102.json"
+    ],
+    "ram": 4600,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_observer38.py",
+      "latent_train38.py",
+      "program_check38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_train38.py"
+    ]
+  },
+  "up_fit_worlds_6103": {
+    "after": [
+      "up_check_worlds"
+    ],
+    "args": [
+      "program_train38.py",
+      "train",
+      "worlds",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 12800,
+    "out": [
+      "program/models/worlds_6103.pt",
+      "program/models/worlds_6103.resume",
+      "program/models/worlds_6103.json"
+    ],
+    "ram": 4600,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_observer38.py",
+      "latent_train38.py",
+      "program_check38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_train38.py"
+    ]
+  },
+  "up_precision": {
+    "after": [
+      "up_separate"
+    ],
+    "args": [
+      "program_check38.py"
+    ],
+    "cpu": 1,
+    "disk": 16,
+    "gpu": 4000,
+    "out": [
+      "program/results/precision.json"
+    ],
+    "ram": 3500,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_observer38.py",
+      "latent_train38.py",
+      "program_check38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_train38.py"
+    ]
+  }
+}
