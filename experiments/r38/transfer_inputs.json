@@ -1,0 +1,32 @@
+{
+  "code": {
+    "tools/bench/p24_wave.py": "5651aab9d92f9a5fd2b5fe1f43ad2c873e89efc075a99ed1ae6561aaa7554aec",
+    "tools/r37/bank37.py": "cdb89c1b66d5d60c2bed1cb01c4f55867afbc6196333cee5a237ad883b4262bd",
+    "tools/r37/fit37.py": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a",
+    "tools/r38/transfer38.py": "878d14e5bb526ae10d02d06c047d773eb4ebaa0c0cdfcf01abc597d2f0384c52"
+  },
+  "length": 160,
+  "outputs": {
+    "chirp": {
+      "median_fit": 0.43070241808891296,
+      "source": "3b844589302e575633dcc88a05d82ca29eec81c29481e3311489bf35bf2f5a8c",
+      "truth": "f28c2f3db607faa4df4ded178dea14b502bd1f1b7448a6ba5d8b2ce1264c2022",
+      "windows": 732
+    },
+    "multisine": {
+      "median_fit": 0.49679669737815857,
+      "source": "e9bac3552e33b3b93b4936278ee96931fbd0dcad8fb0141da513781c50f5e1a9",
+      "truth": "cc7fb4a97108b1e6e4f534f4b64a190377101c876cf62b7093e504d1b89d8453",
+      "windows": 432
+    }
+  },
+  "raw": {
+    "P22": "1607177e53e02f484d7e74b8d955c1544b119a43734e1cb4b22eee859814d1cc",
+    "P23-band": "44eb4c6668810f22dc025b1e53f23923bc25492758afa5bc6443867658b7357f",
+    "P23-turn": "0575961a297aff20c8cd9a58b9407e711bc00d091e87b93c4c4b723f211e7196",
+    "band": "6fbebe14cc9c5322d8e3612f99d3cdaf12667bf604b10af2d94b5af5e79ba444",
+    "legs.csv": "efc77e0dab485951ac0b576fe17e061ae3d5b89e5305aadfb33ecdb0f27f4b0b",
+    "trials.csv": "00fd7639715218498ae5d0dc852757c0c70365515113ea8f725c5c45c6e66b34",
+    "turn": "5fdb592efd2fd549a96e4f3b6d1a4223f78bb45de867da163592233c26d89adb"
+  }
+}

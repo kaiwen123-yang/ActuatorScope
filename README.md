@@ -1,6 +1,6 @@
 # ActuatorScope
 
-**AS-R38R5 · D57 合成开发**　OMX 测力跨方向明显退步，保留简单电流对照和无接触参考。 [本项依据](experiments/r38/omx_result.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
+**AS-R38R6 · D57 合成开发**　AK60 冻结迁移的 1164 个切点已核对，旧预报已锁定。 [本项依据](experiments/r38/transfer.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
 
 ## R37 及更早记录，按原日期理解
 
