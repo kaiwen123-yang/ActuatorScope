@@ -1,0 +1,40 @@
+{
+  "code": {
+    "tools/r38/force_pair38.py": "0720670576b4da19b148f661940c33ab0b24ac4db25f12185b6edc243dd0364b"
+  },
+  "files": {
+    "seen": {
+      "command_error_rad": {
+        "train": 2.220446049250313e-16,
+        "validation": 2.220446049250313e-16
+      },
+      "n": 3538,
+      "sha": "346de82b186e11b38b1247ea9869143019d753af6d38e0cda7d826ddc6b3eac2"
+    },
+    "x": {
+      "command_error_rad": {
+        "train": 2.220446049250313e-16,
+        "validation": 2.220446049250313e-16
+      },
+      "n": 940,
+      "sha": "536eb35115131af75368981106f3a51feffa6dbe0b9a7984d5dc3340a168f18b"
+    },
+    "y": {
+      "command_error_rad": {
+        "train": 2.220446049250313e-16,
+        "validation": 2.220446049250313e-16
+      },
+      "n": 1459,
+      "sha": "4b7ce4b5d48ca384e2d2dd580ac1bc54961e91ec1391797b62b1c68a4f35e04e"
+    },
+    "z": {
+      "command_error_rad": {
+        "train": 2.220446049250313e-16,
+        "validation": 2.220446049250313e-16
+      },
+      "n": 1139,
+      "sha": "1f588d70f78725e8eadddf2e7f1ed3d44c5ff59f47f3b49fc992575d724fbcca"
+    }
+  },
+  "inputs": "b246013f44dc0628680e7395e7a3e86dce178279582d800836f432bb1aeeab84"
+}
