@@ -1,6 +1,6 @@
 # ActuatorScope
 
-**AS-R38I6 · D57 合成开发**　第二臂上层实际改令 939/1536。负担事件有净减少，整段跟踪增量区间跨零。 [本项依据](experiments/r38/arrival.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
+**AS-R38J1 · D57 合成开发**　新闭环的固定动作、方向搜索、区间负担和时钟对照已登记。单独留出未来变化的风险复查。 [本项依据](experiments/r38/latent_control_plan.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
 
 ## R37 及更早记录，按原日期理解
 
