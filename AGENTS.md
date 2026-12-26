@@ -1,6 +1,6 @@
 # ActuatorScope 协作约定
 
-**AS-R38J12 · D57 合成开发**　将比较一拍时钟下的全历史重估和只用原始回包的简化实现。按模拟父交叉执行两种顺序。 [本项依据](experiments/r38/light_plan.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
+**AS-R38J13 · D57 合成开发**　在看到先平均状态的优势后，登记新六组和完整二乘二乘二试验，判断应在哪一步保留多解。 [本项依据](experiments/r38/factor_plan.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
 
 只用现有受控 RUN 的 r38 目录和 tools/r38、experiments/r38。R37 历史只读，1 项签收报错、3 项受阻，已做[跨波次核验](experiments/r38/r37_ledger.json)。不要重启旧队列。每项工作同步现行入口和当日日志。
 
