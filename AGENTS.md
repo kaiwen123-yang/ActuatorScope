@@ -1,6 +1,6 @@
 # ActuatorScope 协作约定
 
-**AS-R38R17 · D57 合成开发**　不读接触标签的标定在六条上为 1.4584 N，均值优势由一方向主导。检出 200 g 持物时段重复。 [本项依据](experiments/r38/gravity.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
+**AS-R38J6 · D57 合成开发**　主闭环仍在运行。两种生效时钟的比较键与分母已核对，整段复算将等待全量签收。 [本项依据](experiments/r38/latent_control_plan.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
 
 只用现有受控 RUN 的 r38 目录和 tools/r38、experiments/r38。R37 历史只读，1 项签收报错、3 项受阻，已做[跨波次核验](experiments/r38/r37_ledger.json)。不要重启旧队列。每项工作同步现行入口和当日日志。
 
