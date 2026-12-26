@@ -162,7 +162,11 @@ def run(name,slots,retry):
             candidates = [k for k in pending if set(g[k]["after"])<=done]
             for key in candidates:
                 v = g[key]
-                if cpu<v["cpu"] or gpu<v["gpu"] or ram<v["ram"] or disk<v["disk"]:
+                # A shared cgroup may be CPU saturated with ample idle VRAM. Only GPU
+                # tasks with a single low-priority host thread can use these two lanes.
+                spare_lane = (v["gpu"] > 0 and v["cpu"] == 1 and len(active)<2 and
+                              ram>=v["ram"]+8192 and gpu>=v["gpu"]+8192)
+                if (cpu<v["cpu"] and not spare_lane) or gpu<v["gpu"] or ram<v["ram"] or disk<v["disk"]:
                     continue
                 if sum(g[k]["gpu"] for k in active)+v["gpu"]>80000:
                     continue
@@ -176,9 +180,10 @@ def run(name,slots,retry):
                 env = dict(os.environ,OMP_NUM_THREADS=str(v["cpu"]),MKL_NUM_THREADS="1",
                            OPENBLAS_NUM_THREADS="1",NUMEXPR_NUM_THREADS="1",CODEX_HOOK="0")
                 rec = dict(start=start,job=v,source=source(v),graph=digest,
+                           dispatcher=sha(__file__),cpu_busy=busy,low_priority_lane=bool(cpu<v["cpu"]),
                            inputs={n:sha(receipt(n)) for n in v["after"]},log=logfile.name,
                            revision=read_head(),status="running")
-                proc = sp.Popen(["nice","-n","8",sys.executable,"-Bu",str(SRC/v["args"][0]),*v["args"][1:]],
+                proc = sp.Popen(["nice","-n","18" if busy>21. else "8",sys.executable,"-Bu",str(SRC/v["args"][0]),*v["args"][1:]],
                                 cwd=ROOT,stdout=log,stderr=sp.STDOUT,env=env)
                 rec.update(pid=proc.pid)
                 write(receipt(key),rec)
