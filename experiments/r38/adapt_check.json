@@ -1,0 +1,23 @@
+{
+  "control": {
+    "lock": "c97b7102369e62605ef8ed407a6b49fe79cb8d7198c9b08d79c9688d4b679de5",
+    "tests": "ed77d1c75b132b116cf6b780a893934d2d101e9341f12cda41d5b3676eeb5fe1",
+    "trials": 24576,
+    "values": "df3252c93fb1424e0580736881deed7729d61b35d7851d5a83805aec89c2a837"
+  },
+  "original": {
+    "files": {
+      "adapt_acceptance.csv": "2f0b758009dcd056b2e52adddfe07c3c32b0ea790017566fcca3c44b55a4017b",
+      "adapt_ak.csv": "41bdb795204a8a40668c9da443564402549df387f14be3c20e54100d1089427f",
+      "adapt_paired.csv": "f8d46413ba1a5dafaf6477a734b904db82b5590c26df6c6ab36701b8a412f98f",
+      "adapt_prediction.csv": "f414cc7cd64796e171857048fd8d1b7d2c3438bc097ff3e19cefdfb630bc62a9"
+    },
+    "lock": "9e3873c5e8436c3bbe7c9cc533fecae8e7b00dfadfd788b2432ce8360eab4458",
+    "maximum_previous_AK_gap": [
+      1.7255666140414405e-07,
+      6.322928472468625e-09,
+      1.4765855961551555e-08
+    ],
+    "version": "fc79c575e70de473ff1063723c6d20e9d8c1587facb3f71ed94be5975ccc5dcb"
+  }
+}
