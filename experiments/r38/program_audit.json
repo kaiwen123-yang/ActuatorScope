@@ -1,0 +1,36 @@
+{
+  "comparisons": 2400,
+  "energy": "237a885d063e6bb92633ee98962f411c820b78b1c094b87ba8b572d65734e94a",
+  "energy_rows": 3360,
+  "families": [
+    "program_primary",
+    "program_old",
+    "program_override",
+    "program_interaction",
+    "program_force",
+    "program_zero"
+  ],
+  "groups": 320,
+  "max_gap": 4.440892098500626e-14,
+  "records": {
+    "rows": 360,
+    "runs": 6,
+    "table": "ea0b7f9b1783dc3cf8e1a7c08aacc3c5824890ffc98990224c6e2552fa74e534",
+    "windows": 1164,
+    "worst": 1.7763568394002505e-15
+  },
+  "seeds": 960,
+  "signature": "9b82147984d52a3a5dfd01da9827b8ce0a82e9ab209e0d5fa75cd1dac75982db",
+  "source": "4887dde41c88445aaa07507b85458ac7ac028a192ec0011cbb7438e3a18f7a8c",
+  "tables": {
+    "program_force.csv": "3e8fd8cf8a9a6d56a0b763b7ac1d90cf9b7fb8047f243d0152b1859030fbf91a",
+    "program_interaction.csv": "4ce7762956e9b2581b0a4c247d739da1b233204340f54d85fd1095393f4d886d",
+    "program_law.csv": "c5c87c891beed5bbff3e46c788508a00dea5a3deb932ae29b9d9b24e43cf9924",
+    "program_old.csv": "5a87e3f7a4513f3bb1512437c92d99dcac0403f73e0a1091cf62fe5b0412d461",
+    "program_override.csv": "3c38e3ebb7111a8c463a3b3cf05fdad018089e0fbeeb57d1284597a3f46245d5",
+    "program_prediction.csv": "1f36d8ffe3b48f9bcd18b6fd6b433dbc776bbf3d95b29b2965960d3809fe70e8",
+    "program_primary.csv": "557368f51e2c9b707a4bcbc235342a8e357c997f173bfff79133256f47adde9f",
+    "program_seeds.csv": "1e5b92a2a8ec53c5ea81de34c247ba4b8dd4164ad32b1b2b5a74205e818f9c31",
+    "program_zero.csv": "ebd0380ff3d96697ba3a841202a21b491b6748a083818b0234055c7f48081388"
+  }
+}
