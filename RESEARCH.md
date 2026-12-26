@@ -1,6 +1,6 @@
 # 在发指令以前，预报电机会怎样带动负载
 
-**AS-R38E6 · D57 合成开发**　误报校准 24 个阈值无一在四组同时通过，按登记不切程序。60 项控制差严格为零。 [本项依据](experiments/r38/gate_result.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
+**AS-R38E7 · D57 合成开发**　不再用运动中多机理叠加的误差为驱动定性，改以独立初标检验启动时失配，中途变化保留负对照。 [本项依据](experiments/r38/initial_gate.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
 
 ## R37 及更早记录，按原日期理解
 
