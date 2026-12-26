@@ -1,6 +1,6 @@
 # ActuatorScope
 
-**AS-R38R11 · D57 合成开发**　按关节固定空载均值接近逐行参考，不能把改善全部归给精确配对。 [本项依据](experiments/r38/offset.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
+**AS-R38L1 · D57 合成开发**　文献对照覆盖 24 篇研究，明确已有先例与三项仍需验证的关系。 [本项依据](experiments/r38/literature.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
 
 ## R37 及更早记录，按原日期理解
 

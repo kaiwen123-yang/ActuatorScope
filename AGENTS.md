@@ -1,6 +1,6 @@
 # ActuatorScope 协作约定
 
-**AS-R38R11 · D57 合成开发**　按关节固定空载均值接近逐行参考，不能把改善全部归给精确配对。 [本项依据](experiments/r38/offset.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
+**AS-R38L1 · D57 合成开发**　文献对照覆盖 24 篇研究，明确已有先例与三项仍需验证的关系。 [本项依据](experiments/r38/literature.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
 
 只用现有受控 RUN 的 r38 目录和 tools/r38、experiments/r38。R37 历史只读，1 项签收报错、3 项受阻，已做[跨波次核验](experiments/r38/r37_ledger.json)。不要重启旧队列。每项工作同步现行入口和当日日志。
 
