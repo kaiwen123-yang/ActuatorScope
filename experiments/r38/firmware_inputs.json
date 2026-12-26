@@ -1,0 +1,347 @@
+{
+  "index": {
+    "xf_future_base": {
+      "assignments": [
+        187,
+        173,
+        152
+      ],
+      "input": "3d0223d3634f0b8f4649f89b13f6a2a7f658d2cfcfd99234f19e159499968860",
+      "median_fit": 0.14002877473831177,
+      "profile": "base",
+      "seed": 3802502,
+      "source": {
+        "tools/r38/firmware38.py": "418fc2611a1c8c57b379a83b15c6d7933f8ebdfb206f5564ff67746e8595ed1c",
+        "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+      },
+      "target": "3e9613d064b917fcaee8d3a70c060c55a9e315bd2cf391fb6efcae7776b83ec8",
+      "version": {
+        "tools/r37/bank37.py": "cdb89c1b66d5d60c2bed1cb01c4f55867afbc6196333cee5a237ad883b4262bd",
+        "tools/r37/fit37.py": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a"
+      }
+    },
+    "xf_future_both": {
+      "assignments": [
+        187,
+        173,
+        152
+      ],
+      "input": "9a22223c5efdf55567c214a2dad38c48231da58249874c93ee0b0771ca770d34",
+      "median_fit": 1.2083044052124023,
+      "profile": "both",
+      "seed": 3802502,
+      "source": {
+        "tools/r38/firmware38.py": "418fc2611a1c8c57b379a83b15c6d7933f8ebdfb206f5564ff67746e8595ed1c",
+        "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+      },
+      "target": "3c1746f2788f4e2cb21532bf77c8501d5af5ef56377ca8a86a94e4ce51b98efc",
+      "version": {
+        "tools/r37/bank37.py": "cdb89c1b66d5d60c2bed1cb01c4f55867afbc6196333cee5a237ad883b4262bd",
+        "tools/r37/fit37.py": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a"
+      }
+    },
+    "xf_future_clock": {
+      "assignments": [
+        187,
+        173,
+        152
+      ],
+      "input": "7ea023e67617481174ee6f608ccbdb65fe1293021b2f689ba8d48b343989f0d4",
+      "median_fit": 0.797913670539856,
+      "profile": "clock",
+      "seed": 3802502,
+      "source": {
+        "tools/r38/firmware38.py": "418fc2611a1c8c57b379a83b15c6d7933f8ebdfb206f5564ff67746e8595ed1c",
+        "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+      },
+      "target": "5171acfdb7151ebf103eac0a1b7f43d5cb4bf5e8eeaabb55f76bad90bf53853e",
+      "version": {
+        "tools/r37/bank37.py": "cdb89c1b66d5d60c2bed1cb01c4f55867afbc6196333cee5a237ad883b4262bd",
+        "tools/r37/fit37.py": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a"
+      }
+    },
+    "xf_future_drive": {
+      "assignments": [
+        187,
+        173,
+        152
+      ],
+      "input": "bded529442c2b6a0464a5a57e4af12e5fc8c0c3c5cc4cfbfad2ecc6703c4cb0d",
+      "median_fit": 0.9823033809661865,
+      "profile": "drive",
+      "seed": 3802502,
+      "source": {
+        "tools/r38/firmware38.py": "418fc2611a1c8c57b379a83b15c6d7933f8ebdfb206f5564ff67746e8595ed1c",
+        "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+      },
+      "target": "5efd601699d89ba0b4a508d4f86cf1b4c3dd3bed89cfcd9871b6148580a3f118",
+      "version": {
+        "tools/r37/bank37.py": "cdb89c1b66d5d60c2bed1cb01c4f55867afbc6196333cee5a237ad883b4262bd",
+        "tools/r37/fit37.py": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a"
+      }
+    },
+    "xf_mix_base": {
+      "assignments": [
+        179,
+        174,
+        159
+      ],
+      "input": "c0ab9d6e338c975dd71e55feb9943f25fb444db1c169114cd49cd3a99b8bd15d",
+      "median_fit": 0.14048701524734497,
+      "profile": "base",
+      "seed": 3802501,
+      "source": {
+        "tools/r38/firmware38.py": "418fc2611a1c8c57b379a83b15c6d7933f8ebdfb206f5564ff67746e8595ed1c",
+        "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+      },
+      "target": "4ee2818a0e814d4c024b034d59082557615976977e69073408000413e079ada0",
+      "version": {
+        "tools/r37/bank37.py": "cdb89c1b66d5d60c2bed1cb01c4f55867afbc6196333cee5a237ad883b4262bd",
+        "tools/r37/fit37.py": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a"
+      }
+    },
+    "xf_mix_both": {
+      "assignments": [
+        179,
+        174,
+        159
+      ],
+      "input": "4ed8921f06ad007a87eb881f624286adaf2bc0439f352755adabb9c6e915c618",
+      "median_fit": 1.233583688735962,
+      "profile": "both",
+      "seed": 3802501,
+      "source": {
+        "tools/r38/firmware38.py": "418fc2611a1c8c57b379a83b15c6d7933f8ebdfb206f5564ff67746e8595ed1c",
+        "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+      },
+      "target": "e6be4fd0cf2d2b61af51ea7d675fc581433125301cff5a9301f22a32368f7a7f",
+      "version": {
+        "tools/r37/bank37.py": "cdb89c1b66d5d60c2bed1cb01c4f55867afbc6196333cee5a237ad883b4262bd",
+        "tools/r37/fit37.py": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a"
+      }
+    },
+    "xf_mix_clock": {
+      "assignments": [
+        179,
+        174,
+        159
+      ],
+      "input": "2be5225acee98bdb2b59a42280c9ad8de5c8a0e8d61640ca2115967482fa7722",
+      "median_fit": 0.8048355579376221,
+      "profile": "clock",
+      "seed": 3802501,
+      "source": {
+        "tools/r38/firmware38.py": "418fc2611a1c8c57b379a83b15c6d7933f8ebdfb206f5564ff67746e8595ed1c",
+        "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+      },
+      "target": "656d2d398a05097c7adbb8f0bfecbc6bf39b6b384c6f2a2b6fcb23b130a7fbda",
+      "version": {
+        "tools/r37/bank37.py": "cdb89c1b66d5d60c2bed1cb01c4f55867afbc6196333cee5a237ad883b4262bd",
+        "tools/r37/fit37.py": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a"
+      }
+    },
+    "xf_mix_drive": {
+      "assignments": [
+        179,
+        174,
+        159
+      ],
+      "input": "daceaf76f9cfa6237f0f16f99637194173187a2e13be3019f554b9cc3629f66a",
+      "median_fit": 0.991838276386261,
+      "profile": "drive",
+      "seed": 3802501,
+      "source": {
+        "tools/r38/firmware38.py": "418fc2611a1c8c57b379a83b15c6d7933f8ebdfb206f5564ff67746e8595ed1c",
+        "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+      },
+      "target": "934390496624d0a0d3dfaed1b6f4cac7e66a19e72bb8731517ceec44a38cbce0",
+      "version": {
+        "tools/r37/bank37.py": "cdb89c1b66d5d60c2bed1cb01c4f55867afbc6196333cee5a237ad883b4262bd",
+        "tools/r37/fit37.py": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a"
+      }
+    },
+    "xf_moment_base": {
+      "assignments": [
+        167,
+        171,
+        174
+      ],
+      "input": "feda606b37b5bc08c89956c69d7c683d8c41f3681e0676321ddb860f081117ce",
+      "median_fit": 0.13579848408699036,
+      "profile": "base",
+      "seed": 3802503,
+      "source": {
+        "tools/r38/firmware38.py": "418fc2611a1c8c57b379a83b15c6d7933f8ebdfb206f5564ff67746e8595ed1c",
+        "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+      },
+      "target": "761dd9d3adeb5569cd6ce1945bb83a7dd7f7f64972585266cf3ea481bf3fa1ba",
+      "version": {
+        "tools/r37/bank37.py": "cdb89c1b66d5d60c2bed1cb01c4f55867afbc6196333cee5a237ad883b4262bd",
+        "tools/r37/fit37.py": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a"
+      }
+    },
+    "xf_moment_both": {
+      "assignments": [
+        167,
+        171,
+        174
+      ],
+      "input": "1a5bd2611b36b3bcff301eb5e6acd8b3f44bbdd6d2e3653e910441c0d95c1086",
+      "median_fit": 1.2146327495574951,
+      "profile": "both",
+      "seed": 3802503,
+      "source": {
+        "tools/r38/firmware38.py": "418fc2611a1c8c57b379a83b15c6d7933f8ebdfb206f5564ff67746e8595ed1c",
+        "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+      },
+      "target": "65e2a01ee7a22549f3fe2d0b6c93d71a26ae3c89ed076d2936d6f9fa10ed5710",
+      "version": {
+        "tools/r37/bank37.py": "cdb89c1b66d5d60c2bed1cb01c4f55867afbc6196333cee5a237ad883b4262bd",
+        "tools/r37/fit37.py": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a"
+      }
+    },
+    "xf_moment_clock": {
+      "assignments": [
+        167,
+        171,
+        174
+      ],
+      "input": "c2122b96bf6a6753742e5e61c35042618cb62428e15916d07d0f12708e1eb2fc",
+      "median_fit": 0.7904715538024902,
+      "profile": "clock",
+      "seed": 3802503,
+      "source": {
+        "tools/r38/firmware38.py": "418fc2611a1c8c57b379a83b15c6d7933f8ebdfb206f5564ff67746e8595ed1c",
+        "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+      },
+      "target": "3835495ff57f3fa1794fb2be2291edf03d908b0f6d4b6e36e1d6f34ebed2e1b9",
+      "version": {
+        "tools/r37/bank37.py": "cdb89c1b66d5d60c2bed1cb01c4f55867afbc6196333cee5a237ad883b4262bd",
+        "tools/r37/fit37.py": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a"
+      }
+    },
+    "xf_moment_drive": {
+      "assignments": [
+        167,
+        171,
+        174
+      ],
+      "input": "f2f4ee67ebfb885c1cfe54d14bdb190734b259ebf1b635823ca027b15e0e3dd9",
+      "median_fit": 0.9999372959136963,
+      "profile": "drive",
+      "seed": 3802503,
+      "source": {
+        "tools/r38/firmware38.py": "418fc2611a1c8c57b379a83b15c6d7933f8ebdfb206f5564ff67746e8595ed1c",
+        "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+      },
+      "target": "39fc714238e7f7bd4309e6acb2cd9165c2bfd93b86f57d242ac2533c410bac9d",
+      "version": {
+        "tools/r37/bank37.py": "cdb89c1b66d5d60c2bed1cb01c4f55867afbc6196333cee5a237ad883b4262bd",
+        "tools/r37/fit37.py": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a"
+      }
+    },
+    "xf_regular_base": {
+      "assignments": [
+        169,
+        183,
+        160
+      ],
+      "input": "534d05358af3543ce362a001a494d62ca01686c378e9e57be74dd35aefcfe9da",
+      "median_fit": 0.13061879575252533,
+      "profile": "base",
+      "seed": 3802500,
+      "source": {
+        "tools/r38/firmware38.py": "418fc2611a1c8c57b379a83b15c6d7933f8ebdfb206f5564ff67746e8595ed1c",
+        "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+      },
+      "target": "f8e99aff60cf9e92db40329a0dc0e4a3b925d6d8ffdd4f668a613d8ea69894ab",
+      "version": {
+        "tools/r37/bank37.py": "cdb89c1b66d5d60c2bed1cb01c4f55867afbc6196333cee5a237ad883b4262bd",
+        "tools/r37/fit37.py": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a"
+      }
+    },
+    "xf_regular_both": {
+      "assignments": [
+        169,
+        183,
+        160
+      ],
+      "input": "e7bb78842162b8f8007cf28e8f0a9ed043eb983a476a67abb0dcbe6a8f0bdaf8",
+      "median_fit": 1.232877492904663,
+      "profile": "both",
+      "seed": 3802500,
+      "source": {
+        "tools/r38/firmware38.py": "418fc2611a1c8c57b379a83b15c6d7933f8ebdfb206f5564ff67746e8595ed1c",
+        "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+      },
+      "target": "0f26b36737b3b6648a4033c86f67a32d146b66fb1e7de5fd4c4919a5274c14ab",
+      "version": {
+        "tools/r37/bank37.py": "cdb89c1b66d5d60c2bed1cb01c4f55867afbc6196333cee5a237ad883b4262bd",
+        "tools/r37/fit37.py": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a"
+      }
+    },
+    "xf_regular_clock": {
+      "assignments": [
+        169,
+        183,
+        160
+      ],
+      "input": "e19e26cb33a72a704ce04abd06748ee7c7d0d61914568c12ebb7d6e57243bebc",
+      "median_fit": 0.7999354600906372,
+      "profile": "clock",
+      "seed": 3802500,
+      "source": {
+        "tools/r38/firmware38.py": "418fc2611a1c8c57b379a83b15c6d7933f8ebdfb206f5564ff67746e8595ed1c",
+        "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+      },
+      "target": "a21496ab491db3bccfb1570560513ee037dcc8d20d2233a92ce372b30e098e12",
+      "version": {
+        "tools/r37/bank37.py": "cdb89c1b66d5d60c2bed1cb01c4f55867afbc6196333cee5a237ad883b4262bd",
+        "tools/r37/fit37.py": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a"
+      }
+    },
+    "xf_regular_drive": {
+      "assignments": [
+        169,
+        183,
+        160
+      ],
+      "input": "df5445ccb3e7e3e58298ba2106a544f5d9bd387f74b332da216790e27a79f567",
+      "median_fit": 0.9859736561775208,
+      "profile": "drive",
+      "seed": 3802500,
+      "source": {
+        "tools/r38/firmware38.py": "418fc2611a1c8c57b379a83b15c6d7933f8ebdfb206f5564ff67746e8595ed1c",
+        "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+      },
+      "target": "87813b58f32e184ec836407b20e1e14c0318bd467d4556fcb5c4715c522b1477",
+      "version": {
+        "tools/r37/bank37.py": "cdb89c1b66d5d60c2bed1cb01c4f55867afbc6196333cee5a237ad883b4262bd",
+        "tools/r37/fit37.py": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a"
+      }
+    }
+  },
+  "summary": {
+    "cases": {
+      "xf_future_base": "f2e411e5c4a18759898d84dd170c214071975bc5a0246b9f4a59cbd4bc33edd7",
+      "xf_future_both": "1ae059b40e1b76f15c2c4db7c2c03606a8e9393edfadec931d6f9b3aff575d81",
+      "xf_future_clock": "e612ac60f4f54648337ea93594cb33469cf90b15c25eea2a2075431f9d870c8e",
+      "xf_future_drive": "997b78c99c4fd1164a0307dcb61905ab18040f3fe53f16b87f19ed2a664cddda",
+      "xf_mix_base": "8655f8b7ab90eb3baf929067fc3293a5eff38702516e9cc00fdc8b1e26d54a6a",
+      "xf_mix_both": "8684a5eee3a9488712589056cc5517d0efca95518b334e7d95063f9fa3529371",
+      "xf_mix_clock": "fb3cf6c3f7a4639868651fbbb0adbaffb8704a1487cada06b22ecfdaaa1bea6c",
+      "xf_mix_drive": "32cf21ed44bd6b17c9d705aa547688cb9a4ff544ea4a56b60eb3d8e37916c580",
+      "xf_moment_base": "e48780d7d08e20cd48b28f857a7a78c2d00e43bd7aecee4615ef143be339d7c5",
+      "xf_moment_both": "3821662a01fd8fea1decdd957eee7171dd0782ab1709d7537c05791bf3c18360",
+      "xf_moment_clock": "b09323e8a27fda52a3e7921f106018f58973755b12d7319ab5e8cd00819b9012",
+      "xf_moment_drive": "32e0d505eb7fb320cd973821eb762fda49454bf2b637b03baf5789e4243bbfbc",
+      "xf_regular_base": "893ddb6b40c5e0942b0d07e92095a335f0783378fb2e427c2f87aacfc98ff54e",
+      "xf_regular_both": "6ffd74ea9159985d28ea20c54402a5b7fe23348ee01dca38e94c3efa323b3aaa",
+      "xf_regular_clock": "13ea0c794be0f9f71dd53f502e3758adeca2d653e728d79416cdc1eec8a399ed",
+      "xf_regular_drive": "52b9a161d5a55882232f829a958db4ae9c82e2a6827ffd0a668918d8f74526eb"
+    },
+    "fingerprints": 115424,
+    "parents": 2048,
+    "previous": 107232
+  }
+}

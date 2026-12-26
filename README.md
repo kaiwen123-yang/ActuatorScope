@@ -1,6 +1,6 @@
 # ActuatorScope
 
-**AS-R38N7 · D57 合成开发**　18 份模型与 184320 次更新签收。自采 AK60 冻结输出未超过上一轮，撤外矩能改善角度却损伤电流。 [本项依据](experiments/r38/latent_training_result.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
+**AS-R38X2 · D57 合成开发**　四种程序共 2048 个模拟父的输入核验完成。11 法三种子同输入锁存后再比较变化。 [本项依据](experiments/r38/firmware_plan.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
 
 ## R37 及更早记录，按原日期理解
 

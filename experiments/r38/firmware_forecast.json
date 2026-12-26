@@ -1,0 +1,2211 @@
+{
+  "xf_law_xf_future_base": {
+    "after": [
+      "xf_lock"
+    ],
+    "args": [
+      "firmware_score38.py",
+      "xf_future",
+      "base"
+    ],
+    "cpu": 3,
+    "disk": 65,
+    "gpu": 0,
+    "out": [
+      "latent/shift/tables/xf_future_base.npz",
+      "latent/shift/tables/xf_future_base.json"
+    ],
+    "ram": 3500,
+    "sources": [
+      "core38.py",
+      "firmware38.py",
+      "firmware_predict38.py",
+      "firmware_score38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "plant38.py",
+      "predict38.py"
+    ]
+  },
+  "xf_law_xf_future_both": {
+    "after": [
+      "xf_lock"
+    ],
+    "args": [
+      "firmware_score38.py",
+      "xf_future",
+      "both"
+    ],
+    "cpu": 3,
+    "disk": 65,
+    "gpu": 0,
+    "out": [
+      "latent/shift/tables/xf_future_both.npz",
+      "latent/shift/tables/xf_future_both.json"
+    ],
+    "ram": 3500,
+    "sources": [
+      "core38.py",
+      "firmware38.py",
+      "firmware_predict38.py",
+      "firmware_score38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "plant38.py",
+      "predict38.py"
+    ]
+  },
+  "xf_law_xf_future_clock": {
+    "after": [
+      "xf_lock"
+    ],
+    "args": [
+      "firmware_score38.py",
+      "xf_future",
+      "clock"
+    ],
+    "cpu": 3,
+    "disk": 65,
+    "gpu": 0,
+    "out": [
+      "latent/shift/tables/xf_future_clock.npz",
+      "latent/shift/tables/xf_future_clock.json"
+    ],
+    "ram": 3500,
+    "sources": [
+      "core38.py",
+      "firmware38.py",
+      "firmware_predict38.py",
+      "firmware_score38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "plant38.py",
+      "predict38.py"
+    ]
+  },
+  "xf_law_xf_future_drive": {
+    "after": [
+      "xf_lock"
+    ],
+    "args": [
+      "firmware_score38.py",
+      "xf_future",
+      "drive"
+    ],
+    "cpu": 3,
+    "disk": 65,
+    "gpu": 0,
+    "out": [
+      "latent/shift/tables/xf_future_drive.npz",
+      "latent/shift/tables/xf_future_drive.json"
+    ],
+    "ram": 3500,
+    "sources": [
+      "core38.py",
+      "firmware38.py",
+      "firmware_predict38.py",
+      "firmware_score38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "plant38.py",
+      "predict38.py"
+    ]
+  },
+  "xf_law_xf_mix_base": {
+    "after": [
+      "xf_lock"
+    ],
+    "args": [
+      "firmware_score38.py",
+      "xf_mix",
+      "base"
+    ],
+    "cpu": 3,
+    "disk": 65,
+    "gpu": 0,
+    "out": [
+      "latent/shift/tables/xf_mix_base.npz",
+      "latent/shift/tables/xf_mix_base.json"
+    ],
+    "ram": 3500,
+    "sources": [
+      "core38.py",
+      "firmware38.py",
+      "firmware_predict38.py",
+      "firmware_score38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "plant38.py",
+      "predict38.py"
+    ]
+  },
+  "xf_law_xf_mix_both": {
+    "after": [
+      "xf_lock"
+    ],
+    "args": [
+      "firmware_score38.py",
+      "xf_mix",
+      "both"
+    ],
+    "cpu": 3,
+    "disk": 65,
+    "gpu": 0,
+    "out": [
+      "latent/shift/tables/xf_mix_both.npz",
+      "latent/shift/tables/xf_mix_both.json"
+    ],
+    "ram": 3500,
+    "sources": [
+      "core38.py",
+      "firmware38.py",
+      "firmware_predict38.py",
+      "firmware_score38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "plant38.py",
+      "predict38.py"
+    ]
+  },
+  "xf_law_xf_mix_clock": {
+    "after": [
+      "xf_lock"
+    ],
+    "args": [
+      "firmware_score38.py",
+      "xf_mix",
+      "clock"
+    ],
+    "cpu": 3,
+    "disk": 65,
+    "gpu": 0,
+    "out": [
+      "latent/shift/tables/xf_mix_clock.npz",
+      "latent/shift/tables/xf_mix_clock.json"
+    ],
+    "ram": 3500,
+    "sources": [
+      "core38.py",
+      "firmware38.py",
+      "firmware_predict38.py",
+      "firmware_score38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "plant38.py",
+      "predict38.py"
+    ]
+  },
+  "xf_law_xf_mix_drive": {
+    "after": [
+      "xf_lock"
+    ],
+    "args": [
+      "firmware_score38.py",
+      "xf_mix",
+      "drive"
+    ],
+    "cpu": 3,
+    "disk": 65,
+    "gpu": 0,
+    "out": [
+      "latent/shift/tables/xf_mix_drive.npz",
+      "latent/shift/tables/xf_mix_drive.json"
+    ],
+    "ram": 3500,
+    "sources": [
+      "core38.py",
+      "firmware38.py",
+      "firmware_predict38.py",
+      "firmware_score38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "plant38.py",
+      "predict38.py"
+    ]
+  },
+  "xf_law_xf_mix_release": {
+    "after": [
+      "xf_lock",
+      "xf_law_xf_mix_base"
+    ],
+    "args": [
+      "firmware_score38.py",
+      "xf_mix",
+      "release"
+    ],
+    "cpu": 3,
+    "disk": 65,
+    "gpu": 0,
+    "out": [
+      "latent/shift/tables/xf_mix_release.npz",
+      "latent/shift/tables/xf_mix_release.json"
+    ],
+    "ram": 3500,
+    "sources": [
+      "core38.py",
+      "firmware38.py",
+      "firmware_predict38.py",
+      "firmware_score38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "plant38.py",
+      "predict38.py"
+    ]
+  },
+  "xf_law_xf_moment_base": {
+    "after": [
+      "xf_lock"
+    ],
+    "args": [
+      "firmware_score38.py",
+      "xf_moment",
+      "base"
+    ],
+    "cpu": 3,
+    "disk": 65,
+    "gpu": 0,
+    "out": [
+      "latent/shift/tables/xf_moment_base.npz",
+      "latent/shift/tables/xf_moment_base.json"
+    ],
+    "ram": 3500,
+    "sources": [
+      "core38.py",
+      "firmware38.py",
+      "firmware_predict38.py",
+      "firmware_score38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "plant38.py",
+      "predict38.py"
+    ]
+  },
+  "xf_law_xf_moment_both": {
+    "after": [
+      "xf_lock"
+    ],
+    "args": [
+      "firmware_score38.py",
+      "xf_moment",
+      "both"
+    ],
+    "cpu": 3,
+    "disk": 65,
+    "gpu": 0,
+    "out": [
+      "latent/shift/tables/xf_moment_both.npz",
+      "latent/shift/tables/xf_moment_both.json"
+    ],
+    "ram": 3500,
+    "sources": [
+      "core38.py",
+      "firmware38.py",
+      "firmware_predict38.py",
+      "firmware_score38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "plant38.py",
+      "predict38.py"
+    ]
+  },
+  "xf_law_xf_moment_clock": {
+    "after": [
+      "xf_lock"
+    ],
+    "args": [
+      "firmware_score38.py",
+      "xf_moment",
+      "clock"
+    ],
+    "cpu": 3,
+    "disk": 65,
+    "gpu": 0,
+    "out": [
+      "latent/shift/tables/xf_moment_clock.npz",
+      "latent/shift/tables/xf_moment_clock.json"
+    ],
+    "ram": 3500,
+    "sources": [
+      "core38.py",
+      "firmware38.py",
+      "firmware_predict38.py",
+      "firmware_score38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "plant38.py",
+      "predict38.py"
+    ]
+  },
+  "xf_law_xf_moment_drive": {
+    "after": [
+      "xf_lock"
+    ],
+    "args": [
+      "firmware_score38.py",
+      "xf_moment",
+      "drive"
+    ],
+    "cpu": 3,
+    "disk": 65,
+    "gpu": 0,
+    "out": [
+      "latent/shift/tables/xf_moment_drive.npz",
+      "latent/shift/tables/xf_moment_drive.json"
+    ],
+    "ram": 3500,
+    "sources": [
+      "core38.py",
+      "firmware38.py",
+      "firmware_predict38.py",
+      "firmware_score38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "plant38.py",
+      "predict38.py"
+    ]
+  },
+  "xf_law_xf_moment_release": {
+    "after": [
+      "xf_lock",
+      "xf_law_xf_moment_base"
+    ],
+    "args": [
+      "firmware_score38.py",
+      "xf_moment",
+      "release"
+    ],
+    "cpu": 3,
+    "disk": 65,
+    "gpu": 0,
+    "out": [
+      "latent/shift/tables/xf_moment_release.npz",
+      "latent/shift/tables/xf_moment_release.json"
+    ],
+    "ram": 3500,
+    "sources": [
+      "core38.py",
+      "firmware38.py",
+      "firmware_predict38.py",
+      "firmware_score38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "plant38.py",
+      "predict38.py"
+    ]
+  },
+  "xf_law_xf_regular_base": {
+    "after": [
+      "xf_lock"
+    ],
+    "args": [
+      "firmware_score38.py",
+      "xf_regular",
+      "base"
+    ],
+    "cpu": 3,
+    "disk": 65,
+    "gpu": 0,
+    "out": [
+      "latent/shift/tables/xf_regular_base.npz",
+      "latent/shift/tables/xf_regular_base.json"
+    ],
+    "ram": 3500,
+    "sources": [
+      "core38.py",
+      "firmware38.py",
+      "firmware_predict38.py",
+      "firmware_score38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "plant38.py",
+      "predict38.py"
+    ]
+  },
+  "xf_law_xf_regular_both": {
+    "after": [
+      "xf_lock"
+    ],
+    "args": [
+      "firmware_score38.py",
+      "xf_regular",
+      "both"
+    ],
+    "cpu": 3,
+    "disk": 65,
+    "gpu": 0,
+    "out": [
+      "latent/shift/tables/xf_regular_both.npz",
+      "latent/shift/tables/xf_regular_both.json"
+    ],
+    "ram": 3500,
+    "sources": [
+      "core38.py",
+      "firmware38.py",
+      "firmware_predict38.py",
+      "firmware_score38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "plant38.py",
+      "predict38.py"
+    ]
+  },
+  "xf_law_xf_regular_clock": {
+    "after": [
+      "xf_lock"
+    ],
+    "args": [
+      "firmware_score38.py",
+      "xf_regular",
+      "clock"
+    ],
+    "cpu": 3,
+    "disk": 65,
+    "gpu": 0,
+    "out": [
+      "latent/shift/tables/xf_regular_clock.npz",
+      "latent/shift/tables/xf_regular_clock.json"
+    ],
+    "ram": 3500,
+    "sources": [
+      "core38.py",
+      "firmware38.py",
+      "firmware_predict38.py",
+      "firmware_score38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "plant38.py",
+      "predict38.py"
+    ]
+  },
+  "xf_law_xf_regular_drive": {
+    "after": [
+      "xf_lock"
+    ],
+    "args": [
+      "firmware_score38.py",
+      "xf_regular",
+      "drive"
+    ],
+    "cpu": 3,
+    "disk": 65,
+    "gpu": 0,
+    "out": [
+      "latent/shift/tables/xf_regular_drive.npz",
+      "latent/shift/tables/xf_regular_drive.json"
+    ],
+    "ram": 3500,
+    "sources": [
+      "core38.py",
+      "firmware38.py",
+      "firmware_predict38.py",
+      "firmware_score38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "plant38.py",
+      "predict38.py"
+    ]
+  },
+  "xf_lock": {
+    "after": [
+      "xfpred_belief_6101",
+      "xfpred_belief_6102",
+      "xfpred_belief_6103",
+      "xfpred_point_6101",
+      "xfpred_point_6102",
+      "xfpred_point_6103",
+      "xfpred_neural_6101",
+      "xfpred_neural_6102",
+      "xfpred_neural_6103",
+      "xfpred_nodiff_6101",
+      "xfpred_nodiff_6102",
+      "xfpred_nodiff_6103",
+      "xfpred_history_6101",
+      "xfpred_history_6102",
+      "xfpred_history_6103",
+      "xfpred_signals_6101",
+      "xfpred_signals_6102",
+      "xfpred_signals_6103",
+      "xfpred_blind4_6101",
+      "xfpred_blind4_6102",
+      "xfpred_blind4_6103",
+      "xfpred_joint_6101",
+      "xfpred_joint_6102",
+      "xfpred_joint_6103",
+      "xfpred_gru_6101",
+      "xfpred_gru_6102",
+      "xfpred_gru_6103",
+      "xfpred_equal_5011",
+      "xfpred_equal_5012",
+      "xfpred_equal_5013",
+      "xfpred_full_6101",
+      "xfpred_full_6102",
+      "xfpred_full_6103"
+    ],
+    "args": [
+      "firmware_predict38.py",
+      "lock"
+    ],
+    "cpu": 1,
+    "disk": 16,
+    "gpu": 0,
+    "out": [
+      "latent/shift/forecasts/locked.json"
+    ],
+    "ram": 3300,
+    "sources": [
+      "core38.py",
+      "firmware38.py",
+      "firmware_predict38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "plant38.py",
+      "predict38.py"
+    ]
+  },
+  "xf_score": {
+    "after": [
+      "xf_law_xf_regular_base",
+      "xf_law_xf_regular_drive",
+      "xf_law_xf_regular_clock",
+      "xf_law_xf_regular_both",
+      "xf_law_xf_mix_base",
+      "xf_law_xf_mix_drive",
+      "xf_law_xf_mix_clock",
+      "xf_law_xf_mix_both",
+      "xf_law_xf_future_base",
+      "xf_law_xf_future_drive",
+      "xf_law_xf_future_clock",
+      "xf_law_xf_future_both",
+      "xf_law_xf_moment_base",
+      "xf_law_xf_moment_drive",
+      "xf_law_xf_moment_clock",
+      "xf_law_xf_moment_both",
+      "xf_law_xf_mix_release",
+      "xf_law_xf_moment_release"
+    ],
+    "args": [
+      "firmware_score38.py",
+      "score"
+    ],
+    "cpu": 1,
+    "disk": 16,
+    "gpu": 0,
+    "out": [
+      "latent/shift/tables/firmware_prediction.csv",
+      "latent/shift/tables/firmware_comparisons.csv",
+      "latent/shift/tables/firmware_shift.csv",
+      "latent/shift/tables/firmware_seeds.csv"
+    ],
+    "ram": 4900,
+    "sources": [
+      "core38.py",
+      "firmware38.py",
+      "firmware_predict38.py",
+      "firmware_score38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "latent_score38.py",
+      "plant38.py",
+      "predict38.py",
+      "score38.py"
+    ]
+  },
+  "xfpred_belief_6101": {
+    "after": [
+      "nforecast_belief_6101"
+    ],
+    "args": [
+      "firmware_predict38.py",
+      "belief",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 150,
+    "gpu": 7400,
+    "out": [
+      "latent/shift/forecasts/belief_6101_xf_regular_base.npz",
+      "latent/shift/forecasts/belief_6101_xf_regular_drive.npz",
+      "latent/shift/forecasts/belief_6101_xf_regular_clock.npz",
+      "latent/shift/forecasts/belief_6101_xf_regular_both.npz",
+      "latent/shift/forecasts/belief_6101_xf_mix_base.npz",
+      "latent/shift/forecasts/belief_6101_xf_mix_drive.npz",
+      "latent/shift/forecasts/belief_6101_xf_mix_clock.npz",
+      "latent/shift/forecasts/belief_6101_xf_mix_both.npz",
+      "latent/shift/forecasts/belief_6101_xf_future_base.npz",
+      "latent/shift/forecasts/belief_6101_xf_future_drive.npz",
+      "latent/shift/forecasts/belief_6101_xf_future_clock.npz",
+      "latent/shift/forecasts/belief_6101_xf_future_both.npz",
+      "latent/shift/forecasts/belief_6101_xf_moment_base.npz",
+      "latent/shift/forecasts/belief_6101_xf_moment_drive.npz",
+      "latent/shift/forecasts/belief_6101_xf_moment_clock.npz",
+      "latent/shift/forecasts/belief_6101_xf_moment_both.npz",
+      "latent/shift/forecasts/belief_6101.json"
+    ],
+    "ram": 4400,
+    "sources": [
+      "core38.py",
+      "firmware38.py",
+      "firmware_predict38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "plant38.py",
+      "predict38.py"
+    ]
+  },
+  "xfpred_belief_6102": {
+    "after": [
+      "nforecast_belief_6102"
+    ],
+    "args": [
+      "firmware_predict38.py",
+      "belief",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 150,
+    "gpu": 7400,
+    "out": [
+      "latent/shift/forecasts/belief_6102_xf_regular_base.npz",
+      "latent/shift/forecasts/belief_6102_xf_regular_drive.npz",
+      "latent/shift/forecasts/belief_6102_xf_regular_clock.npz",
+      "latent/shift/forecasts/belief_6102_xf_regular_both.npz",
+      "latent/shift/forecasts/belief_6102_xf_mix_base.npz",
+      "latent/shift/forecasts/belief_6102_xf_mix_drive.npz",
+      "latent/shift/forecasts/belief_6102_xf_mix_clock.npz",
+      "latent/shift/forecasts/belief_6102_xf_mix_both.npz",
+      "latent/shift/forecasts/belief_6102_xf_future_base.npz",
+      "latent/shift/forecasts/belief_6102_xf_future_drive.npz",
+      "latent/shift/forecasts/belief_6102_xf_future_clock.npz",
+      "latent/shift/forecasts/belief_6102_xf_future_both.npz",
+      "latent/shift/forecasts/belief_6102_xf_moment_base.npz",
+      "latent/shift/forecasts/belief_6102_xf_moment_drive.npz",
+      "latent/shift/forecasts/belief_6102_xf_moment_clock.npz",
+      "latent/shift/forecasts/belief_6102_xf_moment_both.npz",
+      "latent/shift/forecasts/belief_6102.json"
+    ],
+    "ram": 4400,
+    "sources": [
+      "core38.py",
+      "firmware38.py",
+      "firmware_predict38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "plant38.py",
+      "predict38.py"
+    ]
+  },
+  "xfpred_belief_6103": {
+    "after": [
+      "nforecast_belief_6103"
+    ],
+    "args": [
+      "firmware_predict38.py",
+      "belief",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 150,
+    "gpu": 7400,
+    "out": [
+      "latent/shift/forecasts/belief_6103_xf_regular_base.npz",
+      "latent/shift/forecasts/belief_6103_xf_regular_drive.npz",
+      "latent/shift/forecasts/belief_6103_xf_regular_clock.npz",
+      "latent/shift/forecasts/belief_6103_xf_regular_both.npz",
+      "latent/shift/forecasts/belief_6103_xf_mix_base.npz",
+      "latent/shift/forecasts/belief_6103_xf_mix_drive.npz",
+      "latent/shift/forecasts/belief_6103_xf_mix_clock.npz",
+      "latent/shift/forecasts/belief_6103_xf_mix_both.npz",
+      "latent/shift/forecasts/belief_6103_xf_future_base.npz",
+      "latent/shift/forecasts/belief_6103_xf_future_drive.npz",
+      "latent/shift/forecasts/belief_6103_xf_future_clock.npz",
+      "latent/shift/forecasts/belief_6103_xf_future_both.npz",
+      "latent/shift/forecasts/belief_6103_xf_moment_base.npz",
+      "latent/shift/forecasts/belief_6103_xf_moment_drive.npz",
+      "latent/shift/forecasts/belief_6103_xf_moment_clock.npz",
+      "latent/shift/forecasts/belief_6103_xf_moment_both.npz",
+      "latent/shift/forecasts/belief_6103.json"
+    ],
+    "ram": 4400,
+    "sources": [
+      "core38.py",
+      "firmware38.py",
+      "firmware_predict38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "plant38.py",
+      "predict38.py"
+    ]
+  },
+  "xfpred_blind4_6101": {
+    "after": [
+      "nforecast_blind4_6101"
+    ],
+    "args": [
+      "firmware_predict38.py",
+      "blind4",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 150,
+    "gpu": 7400,
+    "out": [
+      "latent/shift/forecasts/blind4_6101_xf_regular_base.npz",
+      "latent/shift/forecasts/blind4_6101_xf_regular_drive.npz",
+      "latent/shift/forecasts/blind4_6101_xf_regular_clock.npz",
+      "latent/shift/forecasts/blind4_6101_xf_regular_both.npz",
+      "latent/shift/forecasts/blind4_6101_xf_mix_base.npz",
+      "latent/shift/forecasts/blind4_6101_xf_mix_drive.npz",
+      "latent/shift/forecasts/blind4_6101_xf_mix_clock.npz",
+      "latent/shift/forecasts/blind4_6101_xf_mix_both.npz",
+      "latent/shift/forecasts/blind4_6101_xf_future_base.npz",
+      "latent/shift/forecasts/blind4_6101_xf_future_drive.npz",
+      "latent/shift/forecasts/blind4_6101_xf_future_clock.npz",
+      "latent/shift/forecasts/blind4_6101_xf_future_both.npz",
+      "latent/shift/forecasts/blind4_6101_xf_moment_base.npz",
+      "latent/shift/forecasts/blind4_6101_xf_moment_drive.npz",
+      "latent/shift/forecasts/blind4_6101_xf_moment_clock.npz",
+      "latent/shift/forecasts/blind4_6101_xf_moment_both.npz",
+      "latent/shift/forecasts/blind4_6101.json"
+    ],
+    "ram": 4400,
+    "sources": [
+      "core38.py",
+      "firmware38.py",
+      "firmware_predict38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "plant38.py",
+      "predict38.py"
+    ]
+  },
+  "xfpred_blind4_6102": {
+    "after": [
+      "nforecast_blind4_6102"
+    ],
+    "args": [
+      "firmware_predict38.py",
+      "blind4",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 150,
+    "gpu": 7400,
+    "out": [
+      "latent/shift/forecasts/blind4_6102_xf_regular_base.npz",
+      "latent/shift/forecasts/blind4_6102_xf_regular_drive.npz",
+      "latent/shift/forecasts/blind4_6102_xf_regular_clock.npz",
+      "latent/shift/forecasts/blind4_6102_xf_regular_both.npz",
+      "latent/shift/forecasts/blind4_6102_xf_mix_base.npz",
+      "latent/shift/forecasts/blind4_6102_xf_mix_drive.npz",
+      "latent/shift/forecasts/blind4_6102_xf_mix_clock.npz",
+      "latent/shift/forecasts/blind4_6102_xf_mix_both.npz",
+      "latent/shift/forecasts/blind4_6102_xf_future_base.npz",
+      "latent/shift/forecasts/blind4_6102_xf_future_drive.npz",
+      "latent/shift/forecasts/blind4_6102_xf_future_clock.npz",
+      "latent/shift/forecasts/blind4_6102_xf_future_both.npz",
+      "latent/shift/forecasts/blind4_6102_xf_moment_base.npz",
+      "latent/shift/forecasts/blind4_6102_xf_moment_drive.npz",
+      "latent/shift/forecasts/blind4_6102_xf_moment_clock.npz",
+      "latent/shift/forecasts/blind4_6102_xf_moment_both.npz",
+      "latent/shift/forecasts/blind4_6102.json"
+    ],
+    "ram": 4400,
+    "sources": [
+      "core38.py",
+      "firmware38.py",
+      "firmware_predict38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "plant38.py",
+      "predict38.py"
+    ]
+  },
+  "xfpred_blind4_6103": {
+    "after": [
+      "nforecast_blind4_6103"
+    ],
+    "args": [
+      "firmware_predict38.py",
+      "blind4",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 150,
+    "gpu": 7400,
+    "out": [
+      "latent/shift/forecasts/blind4_6103_xf_regular_base.npz",
+      "latent/shift/forecasts/blind4_6103_xf_regular_drive.npz",
+      "latent/shift/forecasts/blind4_6103_xf_regular_clock.npz",
+      "latent/shift/forecasts/blind4_6103_xf_regular_both.npz",
+      "latent/shift/forecasts/blind4_6103_xf_mix_base.npz",
+      "latent/shift/forecasts/blind4_6103_xf_mix_drive.npz",
+      "latent/shift/forecasts/blind4_6103_xf_mix_clock.npz",
+      "latent/shift/forecasts/blind4_6103_xf_mix_both.npz",
+      "latent/shift/forecasts/blind4_6103_xf_future_base.npz",
+      "latent/shift/forecasts/blind4_6103_xf_future_drive.npz",
+      "latent/shift/forecasts/blind4_6103_xf_future_clock.npz",
+      "latent/shift/forecasts/blind4_6103_xf_future_both.npz",
+      "latent/shift/forecasts/blind4_6103_xf_moment_base.npz",
+      "latent/shift/forecasts/blind4_6103_xf_moment_drive.npz",
+      "latent/shift/forecasts/blind4_6103_xf_moment_clock.npz",
+      "latent/shift/forecasts/blind4_6103_xf_moment_both.npz",
+      "latent/shift/forecasts/blind4_6103.json"
+    ],
+    "ram": 4400,
+    "sources": [
+      "core38.py",
+      "firmware38.py",
+      "firmware_predict38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "plant38.py",
+      "predict38.py"
+    ]
+  },
+  "xfpred_equal_5011": {
+    "after": [
+      "nforecast_equal_5011"
+    ],
+    "args": [
+      "firmware_predict38.py",
+      "equal",
+      "5011"
+    ],
+    "cpu": 1,
+    "disk": 150,
+    "gpu": 7400,
+    "out": [
+      "latent/shift/forecasts/equal_5011_xf_regular_base.npz",
+      "latent/shift/forecasts/equal_5011_xf_regular_drive.npz",
+      "latent/shift/forecasts/equal_5011_xf_regular_clock.npz",
+      "latent/shift/forecasts/equal_5011_xf_regular_both.npz",
+      "latent/shift/forecasts/equal_5011_xf_mix_base.npz",
+      "latent/shift/forecasts/equal_5011_xf_mix_drive.npz",
+      "latent/shift/forecasts/equal_5011_xf_mix_clock.npz",
+      "latent/shift/forecasts/equal_5011_xf_mix_both.npz",
+      "latent/shift/forecasts/equal_5011_xf_future_base.npz",
+      "latent/shift/forecasts/equal_5011_xf_future_drive.npz",
+      "latent/shift/forecasts/equal_5011_xf_future_clock.npz",
+      "latent/shift/forecasts/equal_5011_xf_future_both.npz",
+      "latent/shift/forecasts/equal_5011_xf_moment_base.npz",
+      "latent/shift/forecasts/equal_5011_xf_moment_drive.npz",
+      "latent/shift/forecasts/equal_5011_xf_moment_clock.npz",
+      "latent/shift/forecasts/equal_5011_xf_moment_both.npz",
+      "latent/shift/forecasts/equal_5011.json"
+    ],
+    "ram": 4400,
+    "sources": [
+      "core38.py",
+      "firmware38.py",
+      "firmware_predict38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "plant38.py",
+      "predict38.py"
+    ]
+  },
+  "xfpred_equal_5012": {
+    "after": [
+      "nforecast_equal_5012"
+    ],
+    "args": [
+      "firmware_predict38.py",
+      "equal",
+      "5012"
+    ],
+    "cpu": 1,
+    "disk": 150,
+    "gpu": 7400,
+    "out": [
+      "latent/shift/forecasts/equal_5012_xf_regular_base.npz",
+      "latent/shift/forecasts/equal_5012_xf_regular_drive.npz",
+      "latent/shift/forecasts/equal_5012_xf_regular_clock.npz",
+      "latent/shift/forecasts/equal_5012_xf_regular_both.npz",
+      "latent/shift/forecasts/equal_5012_xf_mix_base.npz",
+      "latent/shift/forecasts/equal_5012_xf_mix_drive.npz",
+      "latent/shift/forecasts/equal_5012_xf_mix_clock.npz",
+      "latent/shift/forecasts/equal_5012_xf_mix_both.npz",
+      "latent/shift/forecasts/equal_5012_xf_future_base.npz",
+      "latent/shift/forecasts/equal_5012_xf_future_drive.npz",
+      "latent/shift/forecasts/equal_5012_xf_future_clock.npz",
+      "latent/shift/forecasts/equal_5012_xf_future_both.npz",
+      "latent/shift/forecasts/equal_5012_xf_moment_base.npz",
+      "latent/shift/forecasts/equal_5012_xf_moment_drive.npz",
+      "latent/shift/forecasts/equal_5012_xf_moment_clock.npz",
+      "latent/shift/forecasts/equal_5012_xf_moment_both.npz",
+      "latent/shift/forecasts/equal_5012.json"
+    ],
+    "ram": 4400,
+    "sources": [
+      "core38.py",
+      "firmware38.py",
+      "firmware_predict38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "plant38.py",
+      "predict38.py"
+    ]
+  },
+  "xfpred_equal_5013": {
+    "after": [
+      "nforecast_equal_5013"
+    ],
+    "args": [
+      "firmware_predict38.py",
+      "equal",
+      "5013"
+    ],
+    "cpu": 1,
+    "disk": 150,
+    "gpu": 7400,
+    "out": [
+      "latent/shift/forecasts/equal_5013_xf_regular_base.npz",
+      "latent/shift/forecasts/equal_5013_xf_regular_drive.npz",
+      "latent/shift/forecasts/equal_5013_xf_regular_clock.npz",
+      "latent/shift/forecasts/equal_5013_xf_regular_both.npz",
+      "latent/shift/forecasts/equal_5013_xf_mix_base.npz",
+      "latent/shift/forecasts/equal_5013_xf_mix_drive.npz",
+      "latent/shift/forecasts/equal_5013_xf_mix_clock.npz",
+      "latent/shift/forecasts/equal_5013_xf_mix_both.npz",
+      "latent/shift/forecasts/equal_5013_xf_future_base.npz",
+      "latent/shift/forecasts/equal_5013_xf_future_drive.npz",
+      "latent/shift/forecasts/equal_5013_xf_future_clock.npz",
+      "latent/shift/forecasts/equal_5013_xf_future_both.npz",
+      "latent/shift/forecasts/equal_5013_xf_moment_base.npz",
+      "latent/shift/forecasts/equal_5013_xf_moment_drive.npz",
+      "latent/shift/forecasts/equal_5013_xf_moment_clock.npz",
+      "latent/shift/forecasts/equal_5013_xf_moment_both.npz",
+      "latent/shift/forecasts/equal_5013.json"
+    ],
+    "ram": 4400,
+    "sources": [
+      "core38.py",
+      "firmware38.py",
+      "firmware_predict38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "plant38.py",
+      "predict38.py"
+    ]
+  },
+  "xfpred_full_6101": {
+    "after": [
+      "nforecast_full_6101"
+    ],
+    "args": [
+      "firmware_predict38.py",
+      "full",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 150,
+    "gpu": 7400,
+    "out": [
+      "latent/shift/forecasts/full_6101_xf_regular_base.npz",
+      "latent/shift/forecasts/full_6101_xf_regular_drive.npz",
+      "latent/shift/forecasts/full_6101_xf_regular_clock.npz",
+      "latent/shift/forecasts/full_6101_xf_regular_both.npz",
+      "latent/shift/forecasts/full_6101_xf_mix_base.npz",
+      "latent/shift/forecasts/full_6101_xf_mix_drive.npz",
+      "latent/shift/forecasts/full_6101_xf_mix_clock.npz",
+      "latent/shift/forecasts/full_6101_xf_mix_both.npz",
+      "latent/shift/forecasts/full_6101_xf_future_base.npz",
+      "latent/shift/forecasts/full_6101_xf_future_drive.npz",
+      "latent/shift/forecasts/full_6101_xf_future_clock.npz",
+      "latent/shift/forecasts/full_6101_xf_future_both.npz",
+      "latent/shift/forecasts/full_6101_xf_moment_base.npz",
+      "latent/shift/forecasts/full_6101_xf_moment_drive.npz",
+      "latent/shift/forecasts/full_6101_xf_moment_clock.npz",
+      "latent/shift/forecasts/full_6101_xf_moment_both.npz",
+      "latent/shift/forecasts/full_6101.json"
+    ],
+    "ram": 4400,
+    "sources": [
+      "core38.py",
+      "firmware38.py",
+      "firmware_predict38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "plant38.py",
+      "predict38.py"
+    ]
+  },
+  "xfpred_full_6102": {
+    "after": [
+      "nforecast_full_6102"
+    ],
+    "args": [
+      "firmware_predict38.py",
+      "full",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 150,
+    "gpu": 7400,
+    "out": [
+      "latent/shift/forecasts/full_6102_xf_regular_base.npz",
+      "latent/shift/forecasts/full_6102_xf_regular_drive.npz",
+      "latent/shift/forecasts/full_6102_xf_regular_clock.npz",
+      "latent/shift/forecasts/full_6102_xf_regular_both.npz",
+      "latent/shift/forecasts/full_6102_xf_mix_base.npz",
+      "latent/shift/forecasts/full_6102_xf_mix_drive.npz",
+      "latent/shift/forecasts/full_6102_xf_mix_clock.npz",
+      "latent/shift/forecasts/full_6102_xf_mix_both.npz",
+      "latent/shift/forecasts/full_6102_xf_future_base.npz",
+      "latent/shift/forecasts/full_6102_xf_future_drive.npz",
+      "latent/shift/forecasts/full_6102_xf_future_clock.npz",
+      "latent/shift/forecasts/full_6102_xf_future_both.npz",
+      "latent/shift/forecasts/full_6102_xf_moment_base.npz",
+      "latent/shift/forecasts/full_6102_xf_moment_drive.npz",
+      "latent/shift/forecasts/full_6102_xf_moment_clock.npz",
+      "latent/shift/forecasts/full_6102_xf_moment_both.npz",
+      "latent/shift/forecasts/full_6102.json"
+    ],
+    "ram": 4400,
+    "sources": [
+      "core38.py",
+      "firmware38.py",
+      "firmware_predict38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "plant38.py",
+      "predict38.py"
+    ]
+  },
+  "xfpred_full_6103": {
+    "after": [
+      "nforecast_full_6103"
+    ],
+    "args": [
+      "firmware_predict38.py",
+      "full",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 150,
+    "gpu": 7400,
+    "out": [
+      "latent/shift/forecasts/full_6103_xf_regular_base.npz",
+      "latent/shift/forecasts/full_6103_xf_regular_drive.npz",
+      "latent/shift/forecasts/full_6103_xf_regular_clock.npz",
+      "latent/shift/forecasts/full_6103_xf_regular_both.npz",
+      "latent/shift/forecasts/full_6103_xf_mix_base.npz",
+      "latent/shift/forecasts/full_6103_xf_mix_drive.npz",
+      "latent/shift/forecasts/full_6103_xf_mix_clock.npz",
+      "latent/shift/forecasts/full_6103_xf_mix_both.npz",
+      "latent/shift/forecasts/full_6103_xf_future_base.npz",
+      "latent/shift/forecasts/full_6103_xf_future_drive.npz",
+      "latent/shift/forecasts/full_6103_xf_future_clock.npz",
+      "latent/shift/forecasts/full_6103_xf_future_both.npz",
+      "latent/shift/forecasts/full_6103_xf_moment_base.npz",
+      "latent/shift/forecasts/full_6103_xf_moment_drive.npz",
+      "latent/shift/forecasts/full_6103_xf_moment_clock.npz",
+      "latent/shift/forecasts/full_6103_xf_moment_both.npz",
+      "latent/shift/forecasts/full_6103.json"
+    ],
+    "ram": 4400,
+    "sources": [
+      "core38.py",
+      "firmware38.py",
+      "firmware_predict38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "plant38.py",
+      "predict38.py"
+    ]
+  },
+  "xfpred_gru_6101": {
+    "after": [
+      "nforecast_gru_6101"
+    ],
+    "args": [
+      "firmware_predict38.py",
+      "gru",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 150,
+    "gpu": 7400,
+    "out": [
+      "latent/shift/forecasts/gru_6101_xf_regular_base.npz",
+      "latent/shift/forecasts/gru_6101_xf_regular_drive.npz",
+      "latent/shift/forecasts/gru_6101_xf_regular_clock.npz",
+      "latent/shift/forecasts/gru_6101_xf_regular_both.npz",
+      "latent/shift/forecasts/gru_6101_xf_mix_base.npz",
+      "latent/shift/forecasts/gru_6101_xf_mix_drive.npz",
+      "latent/shift/forecasts/gru_6101_xf_mix_clock.npz",
+      "latent/shift/forecasts/gru_6101_xf_mix_both.npz",
+      "latent/shift/forecasts/gru_6101_xf_future_base.npz",
+      "latent/shift/forecasts/gru_6101_xf_future_drive.npz",
+      "latent/shift/forecasts/gru_6101_xf_future_clock.npz",
+      "latent/shift/forecasts/gru_6101_xf_future_both.npz",
+      "latent/shift/forecasts/gru_6101_xf_moment_base.npz",
+      "latent/shift/forecasts/gru_6101_xf_moment_drive.npz",
+      "latent/shift/forecasts/gru_6101_xf_moment_clock.npz",
+      "latent/shift/forecasts/gru_6101_xf_moment_both.npz",
+      "latent/shift/forecasts/gru_6101.json"
+    ],
+    "ram": 4400,
+    "sources": [
+      "core38.py",
+      "firmware38.py",
+      "firmware_predict38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "plant38.py",
+      "predict38.py"
+    ]
+  },
+  "xfpred_gru_6102": {
+    "after": [
+      "nforecast_gru_6102"
+    ],
+    "args": [
+      "firmware_predict38.py",
+      "gru",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 150,
+    "gpu": 7400,
+    "out": [
+      "latent/shift/forecasts/gru_6102_xf_regular_base.npz",
+      "latent/shift/forecasts/gru_6102_xf_regular_drive.npz",
+      "latent/shift/forecasts/gru_6102_xf_regular_clock.npz",
+      "latent/shift/forecasts/gru_6102_xf_regular_both.npz",
+      "latent/shift/forecasts/gru_6102_xf_mix_base.npz",
+      "latent/shift/forecasts/gru_6102_xf_mix_drive.npz",
+      "latent/shift/forecasts/gru_6102_xf_mix_clock.npz",
+      "latent/shift/forecasts/gru_6102_xf_mix_both.npz",
+      "latent/shift/forecasts/gru_6102_xf_future_base.npz",
+      "latent/shift/forecasts/gru_6102_xf_future_drive.npz",
+      "latent/shift/forecasts/gru_6102_xf_future_clock.npz",
+      "latent/shift/forecasts/gru_6102_xf_future_both.npz",
+      "latent/shift/forecasts/gru_6102_xf_moment_base.npz",
+      "latent/shift/forecasts/gru_6102_xf_moment_drive.npz",
+      "latent/shift/forecasts/gru_6102_xf_moment_clock.npz",
+      "latent/shift/forecasts/gru_6102_xf_moment_both.npz",
+      "latent/shift/forecasts/gru_6102.json"
+    ],
+    "ram": 4400,
+    "sources": [
+      "core38.py",
+      "firmware38.py",
+      "firmware_predict38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "plant38.py",
+      "predict38.py"
+    ]
+  },
+  "xfpred_gru_6103": {
+    "after": [
+      "nforecast_gru_6103"
+    ],
+    "args": [
+      "firmware_predict38.py",
+      "gru",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 150,
+    "gpu": 7400,
+    "out": [
+      "latent/shift/forecasts/gru_6103_xf_regular_base.npz",
+      "latent/shift/forecasts/gru_6103_xf_regular_drive.npz",
+      "latent/shift/forecasts/gru_6103_xf_regular_clock.npz",
+      "latent/shift/forecasts/gru_6103_xf_regular_both.npz",
+      "latent/shift/forecasts/gru_6103_xf_mix_base.npz",
+      "latent/shift/forecasts/gru_6103_xf_mix_drive.npz",
+      "latent/shift/forecasts/gru_6103_xf_mix_clock.npz",
+      "latent/shift/forecasts/gru_6103_xf_mix_both.npz",
+      "latent/shift/forecasts/gru_6103_xf_future_base.npz",
+      "latent/shift/forecasts/gru_6103_xf_future_drive.npz",
+      "latent/shift/forecasts/gru_6103_xf_future_clock.npz",
+      "latent/shift/forecasts/gru_6103_xf_future_both.npz",
+      "latent/shift/forecasts/gru_6103_xf_moment_base.npz",
+      "latent/shift/forecasts/gru_6103_xf_moment_drive.npz",
+      "latent/shift/forecasts/gru_6103_xf_moment_clock.npz",
+      "latent/shift/forecasts/gru_6103_xf_moment_both.npz",
+      "latent/shift/forecasts/gru_6103.json"
+    ],
+    "ram": 4400,
+    "sources": [
+      "core38.py",
+      "firmware38.py",
+      "firmware_predict38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "plant38.py",
+      "predict38.py"
+    ]
+  },
+  "xfpred_history_6101": {
+    "after": [
+      "nforecast_history_6101"
+    ],
+    "args": [
+      "firmware_predict38.py",
+      "history",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 150,
+    "gpu": 7400,
+    "out": [
+      "latent/shift/forecasts/history_6101_xf_regular_base.npz",
+      "latent/shift/forecasts/history_6101_xf_regular_drive.npz",
+      "latent/shift/forecasts/history_6101_xf_regular_clock.npz",
+      "latent/shift/forecasts/history_6101_xf_regular_both.npz",
+      "latent/shift/forecasts/history_6101_xf_mix_base.npz",
+      "latent/shift/forecasts/history_6101_xf_mix_drive.npz",
+      "latent/shift/forecasts/history_6101_xf_mix_clock.npz",
+      "latent/shift/forecasts/history_6101_xf_mix_both.npz",
+      "latent/shift/forecasts/history_6101_xf_future_base.npz",
+      "latent/shift/forecasts/history_6101_xf_future_drive.npz",
+      "latent/shift/forecasts/history_6101_xf_future_clock.npz",
+      "latent/shift/forecasts/history_6101_xf_future_both.npz",
+      "latent/shift/forecasts/history_6101_xf_moment_base.npz",
+      "latent/shift/forecasts/history_6101_xf_moment_drive.npz",
+      "latent/shift/forecasts/history_6101_xf_moment_clock.npz",
+      "latent/shift/forecasts/history_6101_xf_moment_both.npz",
+      "latent/shift/forecasts/history_6101.json"
+    ],
+    "ram": 4400,
+    "sources": [
+      "core38.py",
+      "firmware38.py",
+      "firmware_predict38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "plant38.py",
+      "predict38.py"
+    ]
+  },
+  "xfpred_history_6102": {
+    "after": [
+      "nforecast_history_6102"
+    ],
+    "args": [
+      "firmware_predict38.py",
+      "history",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 150,
+    "gpu": 7400,
+    "out": [
+      "latent/shift/forecasts/history_6102_xf_regular_base.npz",
+      "latent/shift/forecasts/history_6102_xf_regular_drive.npz",
+      "latent/shift/forecasts/history_6102_xf_regular_clock.npz",
+      "latent/shift/forecasts/history_6102_xf_regular_both.npz",
+      "latent/shift/forecasts/history_6102_xf_mix_base.npz",
+      "latent/shift/forecasts/history_6102_xf_mix_drive.npz",
+      "latent/shift/forecasts/history_6102_xf_mix_clock.npz",
+      "latent/shift/forecasts/history_6102_xf_mix_both.npz",
+      "latent/shift/forecasts/history_6102_xf_future_base.npz",
+      "latent/shift/forecasts/history_6102_xf_future_drive.npz",
+      "latent/shift/forecasts/history_6102_xf_future_clock.npz",
+      "latent/shift/forecasts/history_6102_xf_future_both.npz",
+      "latent/shift/forecasts/history_6102_xf_moment_base.npz",
+      "latent/shift/forecasts/history_6102_xf_moment_drive.npz",
+      "latent/shift/forecasts/history_6102_xf_moment_clock.npz",
+      "latent/shift/forecasts/history_6102_xf_moment_both.npz",
+      "latent/shift/forecasts/history_6102.json"
+    ],
+    "ram": 4400,
+    "sources": [
+      "core38.py",
+      "firmware38.py",
+      "firmware_predict38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "plant38.py",
+      "predict38.py"
+    ]
+  },
+  "xfpred_history_6103": {
+    "after": [
+      "nforecast_history_6103"
+    ],
+    "args": [
+      "firmware_predict38.py",
+      "history",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 150,
+    "gpu": 7400,
+    "out": [
+      "latent/shift/forecasts/history_6103_xf_regular_base.npz",
+      "latent/shift/forecasts/history_6103_xf_regular_drive.npz",
+      "latent/shift/forecasts/history_6103_xf_regular_clock.npz",
+      "latent/shift/forecasts/history_6103_xf_regular_both.npz",
+      "latent/shift/forecasts/history_6103_xf_mix_base.npz",
+      "latent/shift/forecasts/history_6103_xf_mix_drive.npz",
+      "latent/shift/forecasts/history_6103_xf_mix_clock.npz",
+      "latent/shift/forecasts/history_6103_xf_mix_both.npz",
+      "latent/shift/forecasts/history_6103_xf_future_base.npz",
+      "latent/shift/forecasts/history_6103_xf_future_drive.npz",
+      "latent/shift/forecasts/history_6103_xf_future_clock.npz",
+      "latent/shift/forecasts/history_6103_xf_future_both.npz",
+      "latent/shift/forecasts/history_6103_xf_moment_base.npz",
+      "latent/shift/forecasts/history_6103_xf_moment_drive.npz",
+      "latent/shift/forecasts/history_6103_xf_moment_clock.npz",
+      "latent/shift/forecasts/history_6103_xf_moment_both.npz",
+      "latent/shift/forecasts/history_6103.json"
+    ],
+    "ram": 4400,
+    "sources": [
+      "core38.py",
+      "firmware38.py",
+      "firmware_predict38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "plant38.py",
+      "predict38.py"
+    ]
+  },
+  "xfpred_joint_6101": {
+    "after": [
+      "nforecast_joint_6101"
+    ],
+    "args": [
+      "firmware_predict38.py",
+      "joint",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 150,
+    "gpu": 7400,
+    "out": [
+      "latent/shift/forecasts/joint_6101_xf_regular_base.npz",
+      "latent/shift/forecasts/joint_6101_xf_regular_drive.npz",
+      "latent/shift/forecasts/joint_6101_xf_regular_clock.npz",
+      "latent/shift/forecasts/joint_6101_xf_regular_both.npz",
+      "latent/shift/forecasts/joint_6101_xf_mix_base.npz",
+      "latent/shift/forecasts/joint_6101_xf_mix_drive.npz",
+      "latent/shift/forecasts/joint_6101_xf_mix_clock.npz",
+      "latent/shift/forecasts/joint_6101_xf_mix_both.npz",
+      "latent/shift/forecasts/joint_6101_xf_future_base.npz",
+      "latent/shift/forecasts/joint_6101_xf_future_drive.npz",
+      "latent/shift/forecasts/joint_6101_xf_future_clock.npz",
+      "latent/shift/forecasts/joint_6101_xf_future_both.npz",
+      "latent/shift/forecasts/joint_6101_xf_moment_base.npz",
+      "latent/shift/forecasts/joint_6101_xf_moment_drive.npz",
+      "latent/shift/forecasts/joint_6101_xf_moment_clock.npz",
+      "latent/shift/forecasts/joint_6101_xf_moment_both.npz",
+      "latent/shift/forecasts/joint_6101.json"
+    ],
+    "ram": 4400,
+    "sources": [
+      "core38.py",
+      "firmware38.py",
+      "firmware_predict38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "plant38.py",
+      "predict38.py"
+    ]
+  },
+  "xfpred_joint_6102": {
+    "after": [
+      "nforecast_joint_6102"
+    ],
+    "args": [
+      "firmware_predict38.py",
+      "joint",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 150,
+    "gpu": 7400,
+    "out": [
+      "latent/shift/forecasts/joint_6102_xf_regular_base.npz",
+      "latent/shift/forecasts/joint_6102_xf_regular_drive.npz",
+      "latent/shift/forecasts/joint_6102_xf_regular_clock.npz",
+      "latent/shift/forecasts/joint_6102_xf_regular_both.npz",
+      "latent/shift/forecasts/joint_6102_xf_mix_base.npz",
+      "latent/shift/forecasts/joint_6102_xf_mix_drive.npz",
+      "latent/shift/forecasts/joint_6102_xf_mix_clock.npz",
+      "latent/shift/forecasts/joint_6102_xf_mix_both.npz",
+      "latent/shift/forecasts/joint_6102_xf_future_base.npz",
+      "latent/shift/forecasts/joint_6102_xf_future_drive.npz",
+      "latent/shift/forecasts/joint_6102_xf_future_clock.npz",
+      "latent/shift/forecasts/joint_6102_xf_future_both.npz",
+      "latent/shift/forecasts/joint_6102_xf_moment_base.npz",
+      "latent/shift/forecasts/joint_6102_xf_moment_drive.npz",
+      "latent/shift/forecasts/joint_6102_xf_moment_clock.npz",
+      "latent/shift/forecasts/joint_6102_xf_moment_both.npz",
+      "latent/shift/forecasts/joint_6102.json"
+    ],
+    "ram": 4400,
+    "sources": [
+      "core38.py",
+      "firmware38.py",
+      "firmware_predict38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "plant38.py",
+      "predict38.py"
+    ]
+  },
+  "xfpred_joint_6103": {
+    "after": [
+      "nforecast_joint_6103"
+    ],
+    "args": [
+      "firmware_predict38.py",
+      "joint",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 150,
+    "gpu": 7400,
+    "out": [
+      "latent/shift/forecasts/joint_6103_xf_regular_base.npz",
+      "latent/shift/forecasts/joint_6103_xf_regular_drive.npz",
+      "latent/shift/forecasts/joint_6103_xf_regular_clock.npz",
+      "latent/shift/forecasts/joint_6103_xf_regular_both.npz",
+      "latent/shift/forecasts/joint_6103_xf_mix_base.npz",
+      "latent/shift/forecasts/joint_6103_xf_mix_drive.npz",
+      "latent/shift/forecasts/joint_6103_xf_mix_clock.npz",
+      "latent/shift/forecasts/joint_6103_xf_mix_both.npz",
+      "latent/shift/forecasts/joint_6103_xf_future_base.npz",
+      "latent/shift/forecasts/joint_6103_xf_future_drive.npz",
+      "latent/shift/forecasts/joint_6103_xf_future_clock.npz",
+      "latent/shift/forecasts/joint_6103_xf_future_both.npz",
+      "latent/shift/forecasts/joint_6103_xf_moment_base.npz",
+      "latent/shift/forecasts/joint_6103_xf_moment_drive.npz",
+      "latent/shift/forecasts/joint_6103_xf_moment_clock.npz",
+      "latent/shift/forecasts/joint_6103_xf_moment_both.npz",
+      "latent/shift/forecasts/joint_6103.json"
+    ],
+    "ram": 4400,
+    "sources": [
+      "core38.py",
+      "firmware38.py",
+      "firmware_predict38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "plant38.py",
+      "predict38.py"
+    ]
+  },
+  "xfpred_neural_6101": {
+    "after": [
+      "nforecast_neural_6101"
+    ],
+    "args": [
+      "firmware_predict38.py",
+      "neural",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 150,
+    "gpu": 7400,
+    "out": [
+      "latent/shift/forecasts/neural_6101_xf_regular_base.npz",
+      "latent/shift/forecasts/neural_6101_xf_regular_drive.npz",
+      "latent/shift/forecasts/neural_6101_xf_regular_clock.npz",
+      "latent/shift/forecasts/neural_6101_xf_regular_both.npz",
+      "latent/shift/forecasts/neural_6101_xf_mix_base.npz",
+      "latent/shift/forecasts/neural_6101_xf_mix_drive.npz",
+      "latent/shift/forecasts/neural_6101_xf_mix_clock.npz",
+      "latent/shift/forecasts/neural_6101_xf_mix_both.npz",
+      "latent/shift/forecasts/neural_6101_xf_future_base.npz",
+      "latent/shift/forecasts/neural_6101_xf_future_drive.npz",
+      "latent/shift/forecasts/neural_6101_xf_future_clock.npz",
+      "latent/shift/forecasts/neural_6101_xf_future_both.npz",
+      "latent/shift/forecasts/neural_6101_xf_moment_base.npz",
+      "latent/shift/forecasts/neural_6101_xf_moment_drive.npz",
+      "latent/shift/forecasts/neural_6101_xf_moment_clock.npz",
+      "latent/shift/forecasts/neural_6101_xf_moment_both.npz",
+      "latent/shift/forecasts/neural_6101.json"
+    ],
+    "ram": 4400,
+    "sources": [
+      "core38.py",
+      "firmware38.py",
+      "firmware_predict38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "plant38.py",
+      "predict38.py"
+    ]
+  },
+  "xfpred_neural_6102": {
+    "after": [
+      "nforecast_neural_6102"
+    ],
+    "args": [
+      "firmware_predict38.py",
+      "neural",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 150,
+    "gpu": 7400,
+    "out": [
+      "latent/shift/forecasts/neural_6102_xf_regular_base.npz",
+      "latent/shift/forecasts/neural_6102_xf_regular_drive.npz",
+      "latent/shift/forecasts/neural_6102_xf_regular_clock.npz",
+      "latent/shift/forecasts/neural_6102_xf_regular_both.npz",
+      "latent/shift/forecasts/neural_6102_xf_mix_base.npz",
+      "latent/shift/forecasts/neural_6102_xf_mix_drive.npz",
+      "latent/shift/forecasts/neural_6102_xf_mix_clock.npz",
+      "latent/shift/forecasts/neural_6102_xf_mix_both.npz",
+      "latent/shift/forecasts/neural_6102_xf_future_base.npz",
+      "latent/shift/forecasts/neural_6102_xf_future_drive.npz",
+      "latent/shift/forecasts/neural_6102_xf_future_clock.npz",
+      "latent/shift/forecasts/neural_6102_xf_future_both.npz",
+      "latent/shift/forecasts/neural_6102_xf_moment_base.npz",
+      "latent/shift/forecasts/neural_6102_xf_moment_drive.npz",
+      "latent/shift/forecasts/neural_6102_xf_moment_clock.npz",
+      "latent/shift/forecasts/neural_6102_xf_moment_both.npz",
+      "latent/shift/forecasts/neural_6102.json"
+    ],
+    "ram": 4400,
+    "sources": [
+      "core38.py",
+      "firmware38.py",
+      "firmware_predict38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "plant38.py",
+      "predict38.py"
+    ]
+  },
+  "xfpred_neural_6103": {
+    "after": [
+      "nforecast_neural_6103"
+    ],
+    "args": [
+      "firmware_predict38.py",
+      "neural",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 150,
+    "gpu": 7400,
+    "out": [
+      "latent/shift/forecasts/neural_6103_xf_regular_base.npz",
+      "latent/shift/forecasts/neural_6103_xf_regular_drive.npz",
+      "latent/shift/forecasts/neural_6103_xf_regular_clock.npz",
+      "latent/shift/forecasts/neural_6103_xf_regular_both.npz",
+      "latent/shift/forecasts/neural_6103_xf_mix_base.npz",
+      "latent/shift/forecasts/neural_6103_xf_mix_drive.npz",
+      "latent/shift/forecasts/neural_6103_xf_mix_clock.npz",
+      "latent/shift/forecasts/neural_6103_xf_mix_both.npz",
+      "latent/shift/forecasts/neural_6103_xf_future_base.npz",
+      "latent/shift/forecasts/neural_6103_xf_future_drive.npz",
+      "latent/shift/forecasts/neural_6103_xf_future_clock.npz",
+      "latent/shift/forecasts/neural_6103_xf_future_both.npz",
+      "latent/shift/forecasts/neural_6103_xf_moment_base.npz",
+      "latent/shift/forecasts/neural_6103_xf_moment_drive.npz",
+      "latent/shift/forecasts/neural_6103_xf_moment_clock.npz",
+      "latent/shift/forecasts/neural_6103_xf_moment_both.npz",
+      "latent/shift/forecasts/neural_6103.json"
+    ],
+    "ram": 4400,
+    "sources": [
+      "core38.py",
+      "firmware38.py",
+      "firmware_predict38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "plant38.py",
+      "predict38.py"
+    ]
+  },
+  "xfpred_nodiff_6101": {
+    "after": [
+      "nforecast_nodiff_6101"
+    ],
+    "args": [
+      "firmware_predict38.py",
+      "nodiff",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 150,
+    "gpu": 7400,
+    "out": [
+      "latent/shift/forecasts/nodiff_6101_xf_regular_base.npz",
+      "latent/shift/forecasts/nodiff_6101_xf_regular_drive.npz",
+      "latent/shift/forecasts/nodiff_6101_xf_regular_clock.npz",
+      "latent/shift/forecasts/nodiff_6101_xf_regular_both.npz",
+      "latent/shift/forecasts/nodiff_6101_xf_mix_base.npz",
+      "latent/shift/forecasts/nodiff_6101_xf_mix_drive.npz",
+      "latent/shift/forecasts/nodiff_6101_xf_mix_clock.npz",
+      "latent/shift/forecasts/nodiff_6101_xf_mix_both.npz",
+      "latent/shift/forecasts/nodiff_6101_xf_future_base.npz",
+      "latent/shift/forecasts/nodiff_6101_xf_future_drive.npz",
+      "latent/shift/forecasts/nodiff_6101_xf_future_clock.npz",
+      "latent/shift/forecasts/nodiff_6101_xf_future_both.npz",
+      "latent/shift/forecasts/nodiff_6101_xf_moment_base.npz",
+      "latent/shift/forecasts/nodiff_6101_xf_moment_drive.npz",
+      "latent/shift/forecasts/nodiff_6101_xf_moment_clock.npz",
+      "latent/shift/forecasts/nodiff_6101_xf_moment_both.npz",
+      "latent/shift/forecasts/nodiff_6101.json"
+    ],
+    "ram": 4400,
+    "sources": [
+      "core38.py",
+      "firmware38.py",
+      "firmware_predict38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "plant38.py",
+      "predict38.py"
+    ]
+  },
+  "xfpred_nodiff_6102": {
+    "after": [
+      "nforecast_nodiff_6102"
+    ],
+    "args": [
+      "firmware_predict38.py",
+      "nodiff",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 150,
+    "gpu": 7400,
+    "out": [
+      "latent/shift/forecasts/nodiff_6102_xf_regular_base.npz",
+      "latent/shift/forecasts/nodiff_6102_xf_regular_drive.npz",
+      "latent/shift/forecasts/nodiff_6102_xf_regular_clock.npz",
+      "latent/shift/forecasts/nodiff_6102_xf_regular_both.npz",
+      "latent/shift/forecasts/nodiff_6102_xf_mix_base.npz",
+      "latent/shift/forecasts/nodiff_6102_xf_mix_drive.npz",
+      "latent/shift/forecasts/nodiff_6102_xf_mix_clock.npz",
+      "latent/shift/forecasts/nodiff_6102_xf_mix_both.npz",
+      "latent/shift/forecasts/nodiff_6102_xf_future_base.npz",
+      "latent/shift/forecasts/nodiff_6102_xf_future_drive.npz",
+      "latent/shift/forecasts/nodiff_6102_xf_future_clock.npz",
+      "latent/shift/forecasts/nodiff_6102_xf_future_both.npz",
+      "latent/shift/forecasts/nodiff_6102_xf_moment_base.npz",
+      "latent/shift/forecasts/nodiff_6102_xf_moment_drive.npz",
+      "latent/shift/forecasts/nodiff_6102_xf_moment_clock.npz",
+      "latent/shift/forecasts/nodiff_6102_xf_moment_both.npz",
+      "latent/shift/forecasts/nodiff_6102.json"
+    ],
+    "ram": 4400,
+    "sources": [
+      "core38.py",
+      "firmware38.py",
+      "firmware_predict38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "plant38.py",
+      "predict38.py"
+    ]
+  },
+  "xfpred_nodiff_6103": {
+    "after": [
+      "nforecast_nodiff_6103"
+    ],
+    "args": [
+      "firmware_predict38.py",
+      "nodiff",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 150,
+    "gpu": 7400,
+    "out": [
+      "latent/shift/forecasts/nodiff_6103_xf_regular_base.npz",
+      "latent/shift/forecasts/nodiff_6103_xf_regular_drive.npz",
+      "latent/shift/forecasts/nodiff_6103_xf_regular_clock.npz",
+      "latent/shift/forecasts/nodiff_6103_xf_regular_both.npz",
+      "latent/shift/forecasts/nodiff_6103_xf_mix_base.npz",
+      "latent/shift/forecasts/nodiff_6103_xf_mix_drive.npz",
+      "latent/shift/forecasts/nodiff_6103_xf_mix_clock.npz",
+      "latent/shift/forecasts/nodiff_6103_xf_mix_both.npz",
+      "latent/shift/forecasts/nodiff_6103_xf_future_base.npz",
+      "latent/shift/forecasts/nodiff_6103_xf_future_drive.npz",
+      "latent/shift/forecasts/nodiff_6103_xf_future_clock.npz",
+      "latent/shift/forecasts/nodiff_6103_xf_future_both.npz",
+      "latent/shift/forecasts/nodiff_6103_xf_moment_base.npz",
+      "latent/shift/forecasts/nodiff_6103_xf_moment_drive.npz",
+      "latent/shift/forecasts/nodiff_6103_xf_moment_clock.npz",
+      "latent/shift/forecasts/nodiff_6103_xf_moment_both.npz",
+      "latent/shift/forecasts/nodiff_6103.json"
+    ],
+    "ram": 4400,
+    "sources": [
+      "core38.py",
+      "firmware38.py",
+      "firmware_predict38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "plant38.py",
+      "predict38.py"
+    ]
+  },
+  "xfpred_point_6101": {
+    "after": [
+      "nforecast_point_6101"
+    ],
+    "args": [
+      "firmware_predict38.py",
+      "point",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 150,
+    "gpu": 7400,
+    "out": [
+      "latent/shift/forecasts/point_6101_xf_regular_base.npz",
+      "latent/shift/forecasts/point_6101_xf_regular_drive.npz",
+      "latent/shift/forecasts/point_6101_xf_regular_clock.npz",
+      "latent/shift/forecasts/point_6101_xf_regular_both.npz",
+      "latent/shift/forecasts/point_6101_xf_mix_base.npz",
+      "latent/shift/forecasts/point_6101_xf_mix_drive.npz",
+      "latent/shift/forecasts/point_6101_xf_mix_clock.npz",
+      "latent/shift/forecasts/point_6101_xf_mix_both.npz",
+      "latent/shift/forecasts/point_6101_xf_future_base.npz",
+      "latent/shift/forecasts/point_6101_xf_future_drive.npz",
+      "latent/shift/forecasts/point_6101_xf_future_clock.npz",
+      "latent/shift/forecasts/point_6101_xf_future_both.npz",
+      "latent/shift/forecasts/point_6101_xf_moment_base.npz",
+      "latent/shift/forecasts/point_6101_xf_moment_drive.npz",
+      "latent/shift/forecasts/point_6101_xf_moment_clock.npz",
+      "latent/shift/forecasts/point_6101_xf_moment_both.npz",
+      "latent/shift/forecasts/point_6101.json"
+    ],
+    "ram": 4400,
+    "sources": [
+      "core38.py",
+      "firmware38.py",
+      "firmware_predict38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "plant38.py",
+      "predict38.py"
+    ]
+  },
+  "xfpred_point_6102": {
+    "after": [
+      "nforecast_point_6102"
+    ],
+    "args": [
+      "firmware_predict38.py",
+      "point",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 150,
+    "gpu": 7400,
+    "out": [
+      "latent/shift/forecasts/point_6102_xf_regular_base.npz",
+      "latent/shift/forecasts/point_6102_xf_regular_drive.npz",
+      "latent/shift/forecasts/point_6102_xf_regular_clock.npz",
+      "latent/shift/forecasts/point_6102_xf_regular_both.npz",
+      "latent/shift/forecasts/point_6102_xf_mix_base.npz",
+      "latent/shift/forecasts/point_6102_xf_mix_drive.npz",
+      "latent/shift/forecasts/point_6102_xf_mix_clock.npz",
+      "latent/shift/forecasts/point_6102_xf_mix_both.npz",
+      "latent/shift/forecasts/point_6102_xf_future_base.npz",
+      "latent/shift/forecasts/point_6102_xf_future_drive.npz",
+      "latent/shift/forecasts/point_6102_xf_future_clock.npz",
+      "latent/shift/forecasts/point_6102_xf_future_both.npz",
+      "latent/shift/forecasts/point_6102_xf_moment_base.npz",
+      "latent/shift/forecasts/point_6102_xf_moment_drive.npz",
+      "latent/shift/forecasts/point_6102_xf_moment_clock.npz",
+      "latent/shift/forecasts/point_6102_xf_moment_both.npz",
+      "latent/shift/forecasts/point_6102.json"
+    ],
+    "ram": 4400,
+    "sources": [
+      "core38.py",
+      "firmware38.py",
+      "firmware_predict38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "plant38.py",
+      "predict38.py"
+    ]
+  },
+  "xfpred_point_6103": {
+    "after": [
+      "nforecast_point_6103"
+    ],
+    "args": [
+      "firmware_predict38.py",
+      "point",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 150,
+    "gpu": 7400,
+    "out": [
+      "latent/shift/forecasts/point_6103_xf_regular_base.npz",
+      "latent/shift/forecasts/point_6103_xf_regular_drive.npz",
+      "latent/shift/forecasts/point_6103_xf_regular_clock.npz",
+      "latent/shift/forecasts/point_6103_xf_regular_both.npz",
+      "latent/shift/forecasts/point_6103_xf_mix_base.npz",
+      "latent/shift/forecasts/point_6103_xf_mix_drive.npz",
+      "latent/shift/forecasts/point_6103_xf_mix_clock.npz",
+      "latent/shift/forecasts/point_6103_xf_mix_both.npz",
+      "latent/shift/forecasts/point_6103_xf_future_base.npz",
+      "latent/shift/forecasts/point_6103_xf_future_drive.npz",
+      "latent/shift/forecasts/point_6103_xf_future_clock.npz",
+      "latent/shift/forecasts/point_6103_xf_future_both.npz",
+      "latent/shift/forecasts/point_6103_xf_moment_base.npz",
+      "latent/shift/forecasts/point_6103_xf_moment_drive.npz",
+      "latent/shift/forecasts/point_6103_xf_moment_clock.npz",
+      "latent/shift/forecasts/point_6103_xf_moment_both.npz",
+      "latent/shift/forecasts/point_6103.json"
+    ],
+    "ram": 4400,
+    "sources": [
+      "core38.py",
+      "firmware38.py",
+      "firmware_predict38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "plant38.py",
+      "predict38.py"
+    ]
+  },
+  "xfpred_signals_6101": {
+    "after": [
+      "nforecast_signals_6101"
+    ],
+    "args": [
+      "firmware_predict38.py",
+      "signals",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 150,
+    "gpu": 7400,
+    "out": [
+      "latent/shift/forecasts/signals_6101_xf_regular_base.npz",
+      "latent/shift/forecasts/signals_6101_xf_regular_drive.npz",
+      "latent/shift/forecasts/signals_6101_xf_regular_clock.npz",
+      "latent/shift/forecasts/signals_6101_xf_regular_both.npz",
+      "latent/shift/forecasts/signals_6101_xf_mix_base.npz",
+      "latent/shift/forecasts/signals_6101_xf_mix_drive.npz",
+      "latent/shift/forecasts/signals_6101_xf_mix_clock.npz",
+      "latent/shift/forecasts/signals_6101_xf_mix_both.npz",
+      "latent/shift/forecasts/signals_6101_xf_future_base.npz",
+      "latent/shift/forecasts/signals_6101_xf_future_drive.npz",
+      "latent/shift/forecasts/signals_6101_xf_future_clock.npz",
+      "latent/shift/forecasts/signals_6101_xf_future_both.npz",
+      "latent/shift/forecasts/signals_6101_xf_moment_base.npz",
+      "latent/shift/forecasts/signals_6101_xf_moment_drive.npz",
+      "latent/shift/forecasts/signals_6101_xf_moment_clock.npz",
+      "latent/shift/forecasts/signals_6101_xf_moment_both.npz",
+      "latent/shift/forecasts/signals_6101.json"
+    ],
+    "ram": 4400,
+    "sources": [
+      "core38.py",
+      "firmware38.py",
+      "firmware_predict38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "plant38.py",
+      "predict38.py"
+    ]
+  },
+  "xfpred_signals_6102": {
+    "after": [
+      "nforecast_signals_6102"
+    ],
+    "args": [
+      "firmware_predict38.py",
+      "signals",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 150,
+    "gpu": 7400,
+    "out": [
+      "latent/shift/forecasts/signals_6102_xf_regular_base.npz",
+      "latent/shift/forecasts/signals_6102_xf_regular_drive.npz",
+      "latent/shift/forecasts/signals_6102_xf_regular_clock.npz",
+      "latent/shift/forecasts/signals_6102_xf_regular_both.npz",
+      "latent/shift/forecasts/signals_6102_xf_mix_base.npz",
+      "latent/shift/forecasts/signals_6102_xf_mix_drive.npz",
+      "latent/shift/forecasts/signals_6102_xf_mix_clock.npz",
+      "latent/shift/forecasts/signals_6102_xf_mix_both.npz",
+      "latent/shift/forecasts/signals_6102_xf_future_base.npz",
+      "latent/shift/forecasts/signals_6102_xf_future_drive.npz",
+      "latent/shift/forecasts/signals_6102_xf_future_clock.npz",
+      "latent/shift/forecasts/signals_6102_xf_future_both.npz",
+      "latent/shift/forecasts/signals_6102_xf_moment_base.npz",
+      "latent/shift/forecasts/signals_6102_xf_moment_drive.npz",
+      "latent/shift/forecasts/signals_6102_xf_moment_clock.npz",
+      "latent/shift/forecasts/signals_6102_xf_moment_both.npz",
+      "latent/shift/forecasts/signals_6102.json"
+    ],
+    "ram": 4400,
+    "sources": [
+      "core38.py",
+      "firmware38.py",
+      "firmware_predict38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "plant38.py",
+      "predict38.py"
+    ]
+  },
+  "xfpred_signals_6103": {
+    "after": [
+      "nforecast_signals_6103"
+    ],
+    "args": [
+      "firmware_predict38.py",
+      "signals",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 150,
+    "gpu": 7400,
+    "out": [
+      "latent/shift/forecasts/signals_6103_xf_regular_base.npz",
+      "latent/shift/forecasts/signals_6103_xf_regular_drive.npz",
+      "latent/shift/forecasts/signals_6103_xf_regular_clock.npz",
+      "latent/shift/forecasts/signals_6103_xf_regular_both.npz",
+      "latent/shift/forecasts/signals_6103_xf_mix_base.npz",
+      "latent/shift/forecasts/signals_6103_xf_mix_drive.npz",
+      "latent/shift/forecasts/signals_6103_xf_mix_clock.npz",
+      "latent/shift/forecasts/signals_6103_xf_mix_both.npz",
+      "latent/shift/forecasts/signals_6103_xf_future_base.npz",
+      "latent/shift/forecasts/signals_6103_xf_future_drive.npz",
+      "latent/shift/forecasts/signals_6103_xf_future_clock.npz",
+      "latent/shift/forecasts/signals_6103_xf_future_both.npz",
+      "latent/shift/forecasts/signals_6103_xf_moment_base.npz",
+      "latent/shift/forecasts/signals_6103_xf_moment_drive.npz",
+      "latent/shift/forecasts/signals_6103_xf_moment_clock.npz",
+      "latent/shift/forecasts/signals_6103_xf_moment_both.npz",
+      "latent/shift/forecasts/signals_6103.json"
+    ],
+    "ram": 4400,
+    "sources": [
+      "core38.py",
+      "firmware38.py",
+      "firmware_predict38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "plant38.py",
+      "predict38.py"
+    ]
+  }
+}

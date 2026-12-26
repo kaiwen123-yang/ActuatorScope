@@ -1,0 +1,48 @@
+{
+  "groups": [
+    {
+      "arm_count": 128,
+      "cases": 8,
+      "largest_q_mrad": 0.007211128136727731,
+      "largest_shaft_Nm": 0.0010181323013445836,
+      "profile": "base",
+      "program": "c7cb7b8ee605245cd78918b0bb6d5a093a65180ece7355977df35b9ce156a03e"
+    },
+    {
+      "arm_count": 128,
+      "cases": 8,
+      "largest_q_mrad": 0.004144672065900314,
+      "largest_shaft_Nm": 0.000763673798151405,
+      "profile": "drive",
+      "program": "872a01db1a72af7aa8481bf006aca960fc39c5c60d00215e95c1d2ac9d45d89c"
+    },
+    {
+      "arm_count": 128,
+      "cases": 8,
+      "largest_q_mrad": 0.006893862534214832,
+      "largest_shaft_Nm": 0.0019126445723532401,
+      "profile": "clock",
+      "program": "2e18da38f339101908c508291b12d4f9e68a30792ad50f7e45f9577f4d7d24cc"
+    },
+    {
+      "arm_count": 128,
+      "cases": 8,
+      "largest_q_mrad": 0.0032455833698687244,
+      "largest_shaft_Nm": 0.0005895810539236028,
+      "profile": "both",
+      "program": "ae2698cdad4024c18ed59f5986fe56275676032fa6a9c23349a68784c6b35ca1"
+    },
+    {
+      "arm_count": 128,
+      "cases": 8,
+      "largest_q_mrad": 0.007211128136727731,
+      "largest_shaft_Nm": 0.0010181323013445836,
+      "profile": "release",
+      "program": "7dbcf49349e456b429f454b7cf2ed889567f5c8fb5f5566b667278fd70bd3e36"
+    }
+  ],
+  "source": {
+    "tools/r38/firmware38.py": "418fc2611a1c8c57b379a83b15c6d7933f8ebdfb206f5564ff67746e8595ed1c",
+    "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+  }
+}
