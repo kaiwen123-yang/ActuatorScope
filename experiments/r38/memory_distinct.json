@@ -1,0 +1,316 @@
+{
+  "new": 6144,
+  "prior": 178976,
+  "rows": {
+    "mm_loop_late": {
+      "gold": "896ee68097d45a8482514acde9f310b2eaed5dc297fa0200c3f964fd1ec879e7",
+      "selected": {
+        "6101": 155,
+        "6102": 190,
+        "6103": 167
+      },
+      "source": {
+        "tools/r37/fit37.py": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a",
+        "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+        "tools/r38/core38.py": "d88df37a04f95a3cdef33aea1b33aa1de3fb4579d4261b674e10af08b53da162",
+        "tools/r38/horizon_data38.py": "9b16bf0c2461f046c5c7fbfa3c4e71b39b790d70deac6bfdf34d2371ea9027b7",
+        "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+        "tools/r38/memory_data38.py": "d262e8febc2b49f73771bea7c3a11af6afc8b0d3159b4be6bdd0ac608a07e390",
+        "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609",
+        "tools/r38/program_data38.py": "f9842a60e3eb0dc57c2d01caf576ada1d3613d85d0cda2413560cc811df15b66"
+      },
+      "spec": [
+        3806902,
+        512,
+        160,
+        "future"
+      ],
+      "visible": "e122a56b166c58bae1be4f604a0566108e06e58c27a787ad7d69a54388b603eb"
+    },
+    "mm_loop_mix": {
+      "gold": "b50f6a113f9612f23e4c5620f350d69c159b15c478fe9cfbd62fe2f30f0c8d99",
+      "selected": {
+        "6101": 164,
+        "6102": 158,
+        "6103": 190
+      },
+      "source": {
+        "tools/r37/fit37.py": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a",
+        "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+        "tools/r38/core38.py": "d88df37a04f95a3cdef33aea1b33aa1de3fb4579d4261b674e10af08b53da162",
+        "tools/r38/horizon_data38.py": "9b16bf0c2461f046c5c7fbfa3c4e71b39b790d70deac6bfdf34d2371ea9027b7",
+        "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+        "tools/r38/memory_data38.py": "d262e8febc2b49f73771bea7c3a11af6afc8b0d3159b4be6bdd0ac608a07e390",
+        "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609",
+        "tools/r38/program_data38.py": "f9842a60e3eb0dc57c2d01caf576ada1d3613d85d0cda2413560cc811df15b66"
+      },
+      "spec": [
+        3806901,
+        512,
+        160,
+        "external_mix"
+      ],
+      "visible": "787bf7a5f40d267e3196b64e0282a3c9cebccd231e39138ff731daad59bf90dc"
+    },
+    "mm_loop_moment": {
+      "gold": "1b0482823d4f9dbe94af5ad2de56e5e74a9facb017e0b9ce2396bd020d3f515e",
+      "selected": {
+        "6101": 165,
+        "6102": 172,
+        "6103": 175
+      },
+      "source": {
+        "tools/r37/fit37.py": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a",
+        "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+        "tools/r38/core38.py": "d88df37a04f95a3cdef33aea1b33aa1de3fb4579d4261b674e10af08b53da162",
+        "tools/r38/horizon_data38.py": "9b16bf0c2461f046c5c7fbfa3c4e71b39b790d70deac6bfdf34d2371ea9027b7",
+        "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+        "tools/r38/memory_data38.py": "d262e8febc2b49f73771bea7c3a11af6afc8b0d3159b4be6bdd0ac608a07e390",
+        "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609",
+        "tools/r38/program_data38.py": "f9842a60e3eb0dc57c2d01caf576ada1d3613d85d0cda2413560cc811df15b66"
+      },
+      "spec": [
+        3806903,
+        512,
+        160,
+        "external"
+      ],
+      "visible": "1941581a59f09d1510e66b8b7c0b86e90e1a20597fe8f9546f32afcab7ac3b4e"
+    },
+    "mm_loop_ordinary": {
+      "gold": "c3659275717936c4e49b375efc68ea5300407d410bd531449ec61565c8e906a3",
+      "selected": {
+        "6101": 164,
+        "6102": 184,
+        "6103": 164
+      },
+      "source": {
+        "tools/r37/fit37.py": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a",
+        "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+        "tools/r38/core38.py": "d88df37a04f95a3cdef33aea1b33aa1de3fb4579d4261b674e10af08b53da162",
+        "tools/r38/horizon_data38.py": "9b16bf0c2461f046c5c7fbfa3c4e71b39b790d70deac6bfdf34d2371ea9027b7",
+        "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+        "tools/r38/memory_data38.py": "d262e8febc2b49f73771bea7c3a11af6afc8b0d3159b4be6bdd0ac608a07e390",
+        "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609",
+        "tools/r38/program_data38.py": "f9842a60e3eb0dc57c2d01caf576ada1d3613d85d0cda2413560cc811df15b66"
+      },
+      "spec": [
+        3806900,
+        512,
+        160,
+        "train"
+      ],
+      "visible": "da1ea376a45e407ad249070e8db867a14a7c39b1402ff369820b8a959c5289ad"
+    },
+    "mm_pred_external": {
+      "gold": "a90b04445fae426571fa5dee4fc829d2cf62d2556c92b8844c7767e8554a0d9a",
+      "selected": {
+        "6101": 188,
+        "6102": 179,
+        "6103": 145
+      },
+      "source": {
+        "tools/r37/fit37.py": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a",
+        "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+        "tools/r38/core38.py": "d88df37a04f95a3cdef33aea1b33aa1de3fb4579d4261b674e10af08b53da162",
+        "tools/r38/horizon_data38.py": "9b16bf0c2461f046c5c7fbfa3c4e71b39b790d70deac6bfdf34d2371ea9027b7",
+        "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+        "tools/r38/memory_data38.py": "d262e8febc2b49f73771bea7c3a11af6afc8b0d3159b4be6bdd0ac608a07e390",
+        "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609",
+        "tools/r38/program_data38.py": "f9842a60e3eb0dc57c2d01caf576ada1d3613d85d0cda2413560cc811df15b66"
+      },
+      "spec": [
+        3806806,
+        512,
+        160,
+        "external"
+      ],
+      "visible": "b98dc1cb34d2e885d0dfc9c0faa11f9b473d5895fec4db6c4f3e5006b89b6145"
+    },
+    "mm_pred_external_mix": {
+      "gold": "37fcc9ce2c60354a513a33d9e2986eb8717b252bca0861ed46cd6b78e44350ee",
+      "selected": {
+        "6101": 174,
+        "6102": 178,
+        "6103": 160
+      },
+      "source": {
+        "tools/r37/fit37.py": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a",
+        "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+        "tools/r38/core38.py": "d88df37a04f95a3cdef33aea1b33aa1de3fb4579d4261b674e10af08b53da162",
+        "tools/r38/horizon_data38.py": "9b16bf0c2461f046c5c7fbfa3c4e71b39b790d70deac6bfdf34d2371ea9027b7",
+        "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+        "tools/r38/memory_data38.py": "d262e8febc2b49f73771bea7c3a11af6afc8b0d3159b4be6bdd0ac608a07e390",
+        "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609",
+        "tools/r38/program_data38.py": "f9842a60e3eb0dc57c2d01caf576ada1d3613d85d0cda2413560cc811df15b66"
+      },
+      "spec": [
+        3806807,
+        512,
+        160,
+        "external_mix"
+      ],
+      "visible": "e6bb1cacc94937c498724a7a1f2278e774cd1818720aebc64022419bc1f8bd78"
+    },
+    "mm_pred_heavy": {
+      "gold": "73650ac0704c1e1d96fd9a8e0a5dfa8baf0d471266f2cfa85833ced5a26f6b1c",
+      "selected": {
+        "6101": 167,
+        "6102": 173,
+        "6103": 172
+      },
+      "source": {
+        "tools/r37/fit37.py": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a",
+        "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+        "tools/r38/core38.py": "d88df37a04f95a3cdef33aea1b33aa1de3fb4579d4261b674e10af08b53da162",
+        "tools/r38/horizon_data38.py": "9b16bf0c2461f046c5c7fbfa3c4e71b39b790d70deac6bfdf34d2371ea9027b7",
+        "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+        "tools/r38/memory_data38.py": "d262e8febc2b49f73771bea7c3a11af6afc8b0d3159b4be6bdd0ac608a07e390",
+        "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609",
+        "tools/r38/program_data38.py": "f9842a60e3eb0dc57c2d01caf576ada1d3613d85d0cda2413560cc811df15b66"
+      },
+      "spec": [
+        3806801,
+        512,
+        160,
+        "heavy"
+      ],
+      "visible": "d9affa7e225f1d53823c001cde68b727607d4e9315b461bd606e8ea1096062a8"
+    },
+    "mm_pred_inertia": {
+      "gold": "76d559f0a7ad067b52fb23530479e932cd689bb745b5f411012f5718c296d302",
+      "selected": {
+        "6101": 178,
+        "6102": 178,
+        "6103": 156
+      },
+      "source": {
+        "tools/r37/fit37.py": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a",
+        "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+        "tools/r38/core38.py": "d88df37a04f95a3cdef33aea1b33aa1de3fb4579d4261b674e10af08b53da162",
+        "tools/r38/horizon_data38.py": "9b16bf0c2461f046c5c7fbfa3c4e71b39b790d70deac6bfdf34d2371ea9027b7",
+        "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+        "tools/r38/memory_data38.py": "d262e8febc2b49f73771bea7c3a11af6afc8b0d3159b4be6bdd0ac608a07e390",
+        "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609",
+        "tools/r38/program_data38.py": "f9842a60e3eb0dc57c2d01caf576ada1d3613d85d0cda2413560cc811df15b66"
+      },
+      "spec": [
+        3806805,
+        512,
+        160,
+        "inertia"
+      ],
+      "visible": "6fd49f275b5e7c825125952a375cc5b0b02f065045ea5b11a6490a594f1bafb8"
+    },
+    "mm_pred_long": {
+      "gold": "522fbe56b25642f8a915a37a299293b55f7a6080ddbffcd3f34ea528631d9da8",
+      "selected": {
+        "6101": 165,
+        "6102": 172,
+        "6103": 175
+      },
+      "source": {
+        "tools/r37/fit37.py": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a",
+        "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+        "tools/r38/core38.py": "d88df37a04f95a3cdef33aea1b33aa1de3fb4579d4261b674e10af08b53da162",
+        "tools/r38/horizon_data38.py": "9b16bf0c2461f046c5c7fbfa3c4e71b39b790d70deac6bfdf34d2371ea9027b7",
+        "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+        "tools/r38/memory_data38.py": "d262e8febc2b49f73771bea7c3a11af6afc8b0d3159b4be6bdd0ac608a07e390",
+        "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609",
+        "tools/r38/program_data38.py": "f9842a60e3eb0dc57c2d01caf576ada1d3613d85d0cda2413560cc811df15b66"
+      },
+      "spec": [
+        3806804,
+        512,
+        224,
+        "long"
+      ],
+      "visible": "7a37f9dbc68386d2060b4492daa15fa6041b734d28f6474bfdf0eda72c23bed1"
+    },
+    "mm_pred_move": {
+      "gold": "3a495083c5cd2a6e1f29388b03f7383d24b2ea493c8dd0cc432fe56970350dd4",
+      "selected": {
+        "6101": 173,
+        "6102": 176,
+        "6103": 163
+      },
+      "source": {
+        "tools/r37/fit37.py": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a",
+        "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+        "tools/r38/core38.py": "d88df37a04f95a3cdef33aea1b33aa1de3fb4579d4261b674e10af08b53da162",
+        "tools/r38/horizon_data38.py": "9b16bf0c2461f046c5c7fbfa3c4e71b39b790d70deac6bfdf34d2371ea9027b7",
+        "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+        "tools/r38/memory_data38.py": "d262e8febc2b49f73771bea7c3a11af6afc8b0d3159b4be6bdd0ac608a07e390",
+        "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609",
+        "tools/r38/program_data38.py": "f9842a60e3eb0dc57c2d01caf576ada1d3613d85d0cda2413560cc811df15b66"
+      },
+      "spec": [
+        3806803,
+        512,
+        160,
+        "move"
+      ],
+      "visible": "73eb2f077a97aa7fdfdc91512b08832618971b1381bf4bba0c23c41e9e246408"
+    },
+    "mm_pred_ordinary": {
+      "gold": "8160152238d301be97969abb48c9b47a52f4683a326a3fcf0bced391b51f6591",
+      "selected": {
+        "6101": 167,
+        "6102": 184,
+        "6103": 161
+      },
+      "source": {
+        "tools/r37/fit37.py": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a",
+        "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+        "tools/r38/core38.py": "d88df37a04f95a3cdef33aea1b33aa1de3fb4579d4261b674e10af08b53da162",
+        "tools/r38/horizon_data38.py": "9b16bf0c2461f046c5c7fbfa3c4e71b39b790d70deac6bfdf34d2371ea9027b7",
+        "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+        "tools/r38/memory_data38.py": "d262e8febc2b49f73771bea7c3a11af6afc8b0d3159b4be6bdd0ac608a07e390",
+        "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609",
+        "tools/r38/program_data38.py": "f9842a60e3eb0dc57c2d01caf576ada1d3613d85d0cda2413560cc811df15b66"
+      },
+      "spec": [
+        3806800,
+        512,
+        160,
+        "ordinary"
+      ],
+      "visible": "c3d3b3c82583dd3c63c82ca33ce2907be9b6c80d8481f32f56939e00fb2de2c0"
+    },
+    "mm_pred_rest": {
+      "gold": "8ec3376707c816429f8202da7049308bb8d25a26ecda2a91f7f775652a47b4b5",
+      "selected": {
+        "6101": 171,
+        "6102": 165,
+        "6103": 176
+      },
+      "source": {
+        "tools/r37/fit37.py": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a",
+        "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+        "tools/r38/core38.py": "d88df37a04f95a3cdef33aea1b33aa1de3fb4579d4261b674e10af08b53da162",
+        "tools/r38/horizon_data38.py": "9b16bf0c2461f046c5c7fbfa3c4e71b39b790d70deac6bfdf34d2371ea9027b7",
+        "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+        "tools/r38/memory_data38.py": "d262e8febc2b49f73771bea7c3a11af6afc8b0d3159b4be6bdd0ac608a07e390",
+        "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609",
+        "tools/r38/program_data38.py": "f9842a60e3eb0dc57c2d01caf576ada1d3613d85d0cda2413560cc811df15b66"
+      },
+      "spec": [
+        3806802,
+        512,
+        160,
+        "rest"
+      ],
+      "visible": "22681566922977cc98bd79b4732f0171e8eda3fda7354ab577ae3bc3f247341c"
+    }
+  },
+  "signature": {
+    "tools/r37/fit37.py": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a",
+    "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+    "tools/r38/core38.py": "d88df37a04f95a3cdef33aea1b33aa1de3fb4579d4261b674e10af08b53da162",
+    "tools/r38/horizon_data38.py": "9b16bf0c2461f046c5c7fbfa3c4e71b39b790d70deac6bfdf34d2371ea9027b7",
+    "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+    "tools/r38/memory_data38.py": "d262e8febc2b49f73771bea7c3a11af6afc8b0d3159b4be6bdd0ac608a07e390",
+    "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609",
+    "tools/r38/program_data38.py": "f9842a60e3eb0dc57c2d01caf576ada1d3613d85d0cda2413560cc811df15b66"
+  }
+}
