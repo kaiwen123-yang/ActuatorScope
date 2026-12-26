@@ -1,6 +1,6 @@
 # ActuatorScope 协作约定
 
-**AS-R38C10 · D57 合成开发**　80 ms 共同等待下 joint 未超过强对照。新方向改善五组跟踪，去分歧项也能复现，负担上升仍多。 [本项依据](experiments/r38/control_result.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
+**AS-R38C11 · D57 合成开发**　三轮单例共 2304 次选案一致。训练后两轮加最近报文，joint 各有 4/192、0/192 超过 20 ms。 [本项依据](experiments/r38/gpu_result.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
 
 只用现有受控 RUN 的 r38 目录和 tools/r38、experiments/r38。R37 历史只读，1 项签收报错、3 项受阻，已做[跨波次核验](experiments/r38/r37_ledger.json)。不要重启旧队列。每项工作同步现行入口和当日日志。
 

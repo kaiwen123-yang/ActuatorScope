@@ -1,0 +1,43 @@
+{
+  "aggregate_mib_utilization_pct": [
+    [
+      1.0,
+      0.0
+    ],
+    [
+      911.0,
+      14.0
+    ],
+    [
+      2106.5,
+      48.05
+    ],
+    [
+      2422.0,
+      60.0
+    ]
+  ],
+  "comparisons": 2304,
+  "mixed_clocks": "sum of separately timed operations, initial fit excluded",
+  "repeat_percentiles": [
+    0,
+    50,
+    95,
+    100
+  ],
+  "samples": 120,
+  "sha256": {
+    "gru_busy": "5aa43c00c84de1d080eabaf1094c44d60bf6114c991c9920bb784553c6515c61",
+    "gru_post": "f2e9934f7b463151bd548e1a3a26a596db7f657a38cac964dd15a6c36e3de08b",
+    "gru_repeat": "a9e470ffae167294bbd5f1d76808684b35f90b99f465dc080b4e55bfe80729bb",
+    "hot_busy": "8132ddfa63f721d8741fba1274aa6f587e4106b1b12ad570a98428ae8c77f8e9",
+    "hot_post": "9d2623f54e99fd9611609a334b94306c9e04cf20297c827e1426612c6cd38c6c",
+    "hot_repeat": "26edcc474905147bc08378792f6df5f4dc4d93fc6d752353adb1d029121865e4",
+    "joint_busy": "d3aa4f516bdc4e985761dfad2b2431ad13c63e0e686e5f92a7e53eba87b2a282",
+    "joint_post": "b7e17791b6bd91085c4797b531c1ca67baec727faaec6f5cd41167ddab3d8053",
+    "joint_repeat": "585858fb7dacb6765c2f63d51607441c6ef953ccc17bca3b5d1fba66a0c131df",
+    "plain_busy": "33600739667e2ce0667fdb638406de8d07a9adaa68013582091b28db2ff0276c",
+    "plain_post": "3ba4bd6cec2637e254ea64f950d664f5bc6b1ebaf7c3b299a59a96fa4cce1fa6",
+    "plain_repeat": "8f5f003a49b7eef8256470ec0a68b2d086b58bba6472561da6a936b5254d7367"
+  }
+}
