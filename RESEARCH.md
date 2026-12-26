@@ -1,6 +1,6 @@
 # 在发指令以前，预报电机会怎样带动负载
 
-**AS-R38R7 · D57 合成开发**　实测反馈有用，AK60 跨波形预报未超过同规模 GRU。 [本项依据](experiments/r38/response_result.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
+**AS-R38C0 · D57 合成开发**　闭环主判固定四拍等待，先检验 17 案中的真实可行机会。 [本项依据](experiments/r38/control_plan.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
 
 ## R37 及更早记录，按原日期理解
 

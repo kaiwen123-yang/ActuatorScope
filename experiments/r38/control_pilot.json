@@ -1,0 +1,37 @@
+{
+  "costs": [
+    "track_mrad",
+    "sample_peak_A",
+    "sample_rms_A",
+    "sample_peak_Nm",
+    "sample_rms_Nm",
+    "whole_peak_A",
+    "whole_rms_A",
+    "whole_peak_Nm",
+    "whole_rms_Nm",
+    "grid_peak_A",
+    "grid_rms_A",
+    "grid_peak_Nm",
+    "grid_rms_Nm"
+  ],
+  "max_substep_change": [
+    0.01394151013145617,
+    0.00015939729220360022,
+    8.660875910238008e-05,
+    0.0006563908035395194,
+    9.944524366423124e-05,
+    2.0600981089913262e-05,
+    9.764402580159093e-06,
+    8.983753849944875e-06,
+    8.278247914383918e-06,
+    0.00036513439829732874,
+    3.480694128621398e-05,
+    0.0006337271348479945,
+    3.390303883987755e-05
+  ],
+  "n": 16,
+  "options": 17,
+  "source": {
+    "tools/r38/closed38.py": "6172d6d46574359043bff42ea7589aa7540c329d0a3c5db3d76ed56b88ca2ffc"
+  }
+}
