@@ -1,6 +1,6 @@
 # 在发指令以前，预报电机会怎样带动负载
 
-**AS-R38R3 · D57 合成开发**　OMX 外力试验按整方向互留，独立于单轴合成训练。 [本项依据](experiments/r38/omx_plan.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
+**AS-R38R4 · D57 合成开发**　实测跨波形、跨负载及六轴反馈适配已完成接口核对。 [本项依据](experiments/r38/response_plan.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
 
 ## R37 及更早记录，按原日期理解
 
