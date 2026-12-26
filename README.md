@@ -1,6 +1,6 @@
 # ActuatorScope
 
-**AS-R38M8 · D57 合成开发**　M 的 18 份末轮和续点、55,296 次追加更新及 6,144 个新开发父已核对。末轮监测与预报结果分开。 [本项依据](experiments/r38/memory_fit_result.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
+**AS-R38M9 · D57 合成开发**　M 对同维度 direct 的 13 项明确改善均限标准和同族程序。静置后重启 16 项仍不如报零。单轴真实外力没有新真值。 [本项依据](experiments/r38/memory_prediction.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
 
 **本轮收口。** 只完成[已登记三项](experiments/r38/close_scope.md)与同会话科学自审。结束即暂停，等用户单独检查。历史计划不构成追加实验权限。
 

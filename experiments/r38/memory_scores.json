@@ -1,0 +1,30 @@
+{
+  "differences": 1952,
+  "files": {
+    "memory_energy.csv": "9e3fbc712aa397b80a88d904f4e89e98f61183bf9dc7f878f3c4e1f939264424",
+    "memory_force.csv": "1ba5969134771cf2a85bfa1353c4c03214201e2ebe14a63d24efd632d0c8d954",
+    "memory_interaction.csv": "f3ce4b364946fc20ffe68646a2a3141d06443dcf8698354f7d1a89481c84410c",
+    "memory_old.csv": "4c3d69efee5f5e07eec5408ad23a3f1c162e60b666430d4441f18b528a9acd7e",
+    "memory_prediction.csv": "63a45c48c15de169688f4049bd6f5381c1ae55357122bbfd4aa5bf4e70400661",
+    "memory_primary.csv": "9f14afd61ea52ef08c8dbad877e149aeb14dd6a9dfb4cf1ad6152d80f3962faf",
+    "memory_seeds.csv": "3b2755a96ff45e7fd35c0f60a8856ce3e1b35b68cede423aa84a7f3855be71fb",
+    "memory_zero.csv": "f6a8b425125345e0ab63625ce35632503fae7f70ef4a2b914ebfe5adcd415618"
+  },
+  "lock": "376ff15498e2618b694428f18f01ef6b2aa4427f6f21dc299687dbe87373a7ea",
+  "max_gap": 1.4210854715202004e-14,
+  "rows": {
+    "memory_energy": 2688,
+    "memory_force": 120,
+    "memory_interaction": 240,
+    "memory_old": 448,
+    "memory_prediction": 256,
+    "memory_primary": 1120,
+    "memory_seeds": 768,
+    "memory_zero": 24
+  },
+  "source": {
+    "tools/r38/memory_score38.py": "f3a5c08c29daadf266c95b4b18a206a12da646161bc6cb72e29d39a46cbf27ca",
+    "tools/r38/program_report38.py": "4887dde41c88445aaa07507b85458ac7ac028a192ec0011cbb7438e3a18f7a8c",
+    "tools/r38/program_score38.py": "6f4d743f5974322787797fdc9ff01d848535bde0dcd35137276c690154ca72bb"
+  }
+}
