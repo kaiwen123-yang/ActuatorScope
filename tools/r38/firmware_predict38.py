@@ -2,6 +2,7 @@
 from pathlib import Path
 import sys,time
 import numpy as np
+import torch as t
 from core38 import D,DOC,SRC,SEEDS,read,sha,signed,save,write
 from firmware38 import X,PAIRS,names,read_case
 import latent_predict38 as pred
@@ -25,6 +26,7 @@ def file(m,s,tag,profile):
     return STORE/f"{m}_{s}_{tag}_{token}.npz"
 
 
+@t.inference_mode()
 def predict(m,s):
     assert (m,s) in ACTORS
     pred.setup()

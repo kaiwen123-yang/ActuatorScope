@@ -1,0 +1,20 @@
+{
+  "models": [
+    "belief",
+    "point",
+    "neural",
+    "nodiff",
+    "history",
+    "signals",
+    "blind4",
+    "joint",
+    "gru",
+    "equal",
+    "full"
+  ],
+  "rows": 8,
+  "source": {
+    "tools/r38/firmware_predict38.py": "ba755221e7ecb757796f0d6a98d8a3c4f8229ca4b1d5e0105ab72d180a2fb0c5",
+    "tools/r38/firmware_retry38.py": "83168ef9cc455ecab2cb06f1249316ae4e3fe9370c222814aafc7bdb883662fa"
+  }
+}
