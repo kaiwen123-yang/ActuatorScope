@@ -1,0 +1,66 @@
+{
+  "models": [
+    {
+      "batch": 16,
+      "compared_old": false,
+      "method": "drive"
+    },
+    {
+      "batch": 16,
+      "compared_old": false,
+      "method": "fixed"
+    },
+    {
+      "batch": 16,
+      "compared_old": false,
+      "method": "worlds"
+    },
+    {
+      "batch": 16,
+      "compared_old": false,
+      "method": "implicit"
+    },
+    {
+      "batch": 16,
+      "compared_old": false,
+      "method": "nodiff"
+    },
+    {
+      "batch": 16,
+      "compared_old": false,
+      "method": "neural"
+    },
+    {
+      "batch": 16,
+      "compared_old": true,
+      "method": "T_neural"
+    },
+    {
+      "batch": 16,
+      "compared_old": true,
+      "method": "T_point"
+    },
+    {
+      "batch": 16,
+      "compared_old": false,
+      "method": "original"
+    },
+    {
+      "batch": 16,
+      "compared_old": false,
+      "method": "all"
+    }
+  ],
+  "source": {
+    "tools/r37/bank37.py": "cdb89c1b66d5d60c2bed1cb01c4f55867afbc6196333cee5a237ad883b4262bd",
+    "tools/r37/laws37.py": "c9c8ed3001301d9b96eb7cf03bfe09621f7dd89da9fc91ec611eec29c82cf895",
+    "tools/r38/horizon_predict38.py": "8da4d1197bc253d2f9ab1599791448b8210658eccfee114a7de5eaa5eebeb495",
+    "tools/r38/horizon_train38.py": "9856775f66c4741c1fb192b1b51b36d5f99d7c4e5065eb8773ea3c1035b2d461",
+    "tools/r38/latent38.cu": "89ae741189a5c8a5b7d640a7ff4be6aa0ccf50f9c598533a619e60df9771a9c9",
+    "tools/r38/latent_observer38.py": "c7f3c49495779d99c0f8d5bc2e8fb1754477f22d15979b811d2909176963938e",
+    "tools/r38/program_data38.py": "f9842a60e3eb0dc57c2d01caf576ada1d3613d85d0cda2413560cc811df15b66",
+    "tools/r38/program_mechanics38.py": "c04126c3dd3a544c81742996507fe86fe3b8f965c68b7a3f23d85d070616d80c",
+    "tools/r38/program_observer38.py": "cc1c797d3aa19a75fc21d7923b2931d7e661120ad6963b8fff783a9b39de2a7c",
+    "tools/r38/program_predict38.py": "7ef6be8dad5851308850910c2493ff67e079e689874916caebaa063cf5b74b80"
+  }
+}

@@ -1,0 +1,1973 @@
+{
+  "up_cache_up_pred_external": {
+    "after": [
+      "up_predcheck"
+    ],
+    "args": [
+      "program_predict38.py",
+      "prep",
+      "up_pred_external"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 4000,
+    "out": [
+      "program/pred/up_pred_external.prior.npz",
+      "program/pred/up_pred_external.prior.json"
+    ],
+    "ram": 4500,
+    "sources": [
+      "core38.py",
+      "horizon_feedback38.py",
+      "horizon_predict38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_predict38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_predict38.py",
+      "program_train38.py"
+    ]
+  },
+  "up_cache_up_pred_external_mix": {
+    "after": [
+      "up_predcheck"
+    ],
+    "args": [
+      "program_predict38.py",
+      "prep",
+      "up_pred_external_mix"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 4000,
+    "out": [
+      "program/pred/up_pred_external_mix.prior.npz",
+      "program/pred/up_pred_external_mix.prior.json"
+    ],
+    "ram": 4500,
+    "sources": [
+      "core38.py",
+      "horizon_feedback38.py",
+      "horizon_predict38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_predict38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_predict38.py",
+      "program_train38.py"
+    ]
+  },
+  "up_cache_up_pred_heavy": {
+    "after": [
+      "up_predcheck"
+    ],
+    "args": [
+      "program_predict38.py",
+      "prep",
+      "up_pred_heavy"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 4000,
+    "out": [
+      "program/pred/up_pred_heavy.prior.npz",
+      "program/pred/up_pred_heavy.prior.json"
+    ],
+    "ram": 4500,
+    "sources": [
+      "core38.py",
+      "horizon_feedback38.py",
+      "horizon_predict38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_predict38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_predict38.py",
+      "program_train38.py"
+    ]
+  },
+  "up_cache_up_pred_inertia": {
+    "after": [
+      "up_predcheck"
+    ],
+    "args": [
+      "program_predict38.py",
+      "prep",
+      "up_pred_inertia"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 4000,
+    "out": [
+      "program/pred/up_pred_inertia.prior.npz",
+      "program/pred/up_pred_inertia.prior.json"
+    ],
+    "ram": 4500,
+    "sources": [
+      "core38.py",
+      "horizon_feedback38.py",
+      "horizon_predict38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_predict38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_predict38.py",
+      "program_train38.py"
+    ]
+  },
+  "up_cache_up_pred_long": {
+    "after": [
+      "up_predcheck"
+    ],
+    "args": [
+      "program_predict38.py",
+      "prep",
+      "up_pred_long"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 4000,
+    "out": [
+      "program/pred/up_pred_long.prior.npz",
+      "program/pred/up_pred_long.prior.json"
+    ],
+    "ram": 4500,
+    "sources": [
+      "core38.py",
+      "horizon_feedback38.py",
+      "horizon_predict38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_predict38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_predict38.py",
+      "program_train38.py"
+    ]
+  },
+  "up_cache_up_pred_move": {
+    "after": [
+      "up_predcheck"
+    ],
+    "args": [
+      "program_predict38.py",
+      "prep",
+      "up_pred_move"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 4000,
+    "out": [
+      "program/pred/up_pred_move.prior.npz",
+      "program/pred/up_pred_move.prior.json"
+    ],
+    "ram": 4500,
+    "sources": [
+      "core38.py",
+      "horizon_feedback38.py",
+      "horizon_predict38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_predict38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_predict38.py",
+      "program_train38.py"
+    ]
+  },
+  "up_cache_up_pred_ordinary": {
+    "after": [
+      "up_predcheck"
+    ],
+    "args": [
+      "program_predict38.py",
+      "prep",
+      "up_pred_ordinary"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 4000,
+    "out": [
+      "program/pred/up_pred_ordinary.prior.npz",
+      "program/pred/up_pred_ordinary.prior.json"
+    ],
+    "ram": 4500,
+    "sources": [
+      "core38.py",
+      "horizon_feedback38.py",
+      "horizon_predict38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_predict38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_predict38.py",
+      "program_train38.py"
+    ]
+  },
+  "up_cache_up_pred_rest": {
+    "after": [
+      "up_predcheck"
+    ],
+    "args": [
+      "program_predict38.py",
+      "prep",
+      "up_pred_rest"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 4000,
+    "out": [
+      "program/pred/up_pred_rest.prior.npz",
+      "program/pred/up_pred_rest.prior.json"
+    ],
+    "ram": 4500,
+    "sources": [
+      "core38.py",
+      "horizon_feedback38.py",
+      "horizon_predict38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_predict38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_predict38.py",
+      "program_train38.py"
+    ]
+  },
+  "up_forecast_T_neural_6101": {
+    "after": [
+      "up_predcheck",
+      "up_cache_up_pred_ordinary",
+      "up_cache_up_pred_heavy",
+      "up_cache_up_pred_rest",
+      "up_cache_up_pred_move",
+      "up_cache_up_pred_long",
+      "up_cache_up_pred_inertia",
+      "up_cache_up_pred_external",
+      "up_cache_up_pred_external_mix",
+      "durfit_neural_long_6101"
+    ],
+    "args": [
+      "program_predict38.py",
+      "T_neural",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 230,
+    "gpu": 5600,
+    "out": [
+      "program/pred/T_neural_6101_up_pred_ordinary.npz",
+      "program/pred/T_neural_6101_up_pred_heavy.npz",
+      "program/pred/T_neural_6101_up_pred_rest.npz",
+      "program/pred/T_neural_6101_up_pred_move.npz",
+      "program/pred/T_neural_6101_up_pred_long.npz",
+      "program/pred/T_neural_6101_up_pred_inertia.npz",
+      "program/pred/T_neural_6101_up_pred_external.npz",
+      "program/pred/T_neural_6101_up_pred_external_mix.npz",
+      "program/pred/T_neural_6101.json",
+      "program/records/T_neural_6101_chirp.npz",
+      "program/records/T_neural_6101_multisine.npz"
+    ],
+    "ram": 4300,
+    "sources": [
+      "core38.py",
+      "horizon_feedback38.py",
+      "horizon_predict38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_predict38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_predict38.py",
+      "program_train38.py"
+    ]
+  },
+  "up_forecast_T_neural_6102": {
+    "after": [
+      "up_predcheck",
+      "up_cache_up_pred_ordinary",
+      "up_cache_up_pred_heavy",
+      "up_cache_up_pred_rest",
+      "up_cache_up_pred_move",
+      "up_cache_up_pred_long",
+      "up_cache_up_pred_inertia",
+      "up_cache_up_pred_external",
+      "up_cache_up_pred_external_mix",
+      "durfit_neural_long_6102"
+    ],
+    "args": [
+      "program_predict38.py",
+      "T_neural",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 230,
+    "gpu": 5600,
+    "out": [
+      "program/pred/T_neural_6102_up_pred_ordinary.npz",
+      "program/pred/T_neural_6102_up_pred_heavy.npz",
+      "program/pred/T_neural_6102_up_pred_rest.npz",
+      "program/pred/T_neural_6102_up_pred_move.npz",
+      "program/pred/T_neural_6102_up_pred_long.npz",
+      "program/pred/T_neural_6102_up_pred_inertia.npz",
+      "program/pred/T_neural_6102_up_pred_external.npz",
+      "program/pred/T_neural_6102_up_pred_external_mix.npz",
+      "program/pred/T_neural_6102.json",
+      "program/records/T_neural_6102_chirp.npz",
+      "program/records/T_neural_6102_multisine.npz"
+    ],
+    "ram": 4300,
+    "sources": [
+      "core38.py",
+      "horizon_feedback38.py",
+      "horizon_predict38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_predict38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_predict38.py",
+      "program_train38.py"
+    ]
+  },
+  "up_forecast_T_neural_6103": {
+    "after": [
+      "up_predcheck",
+      "up_cache_up_pred_ordinary",
+      "up_cache_up_pred_heavy",
+      "up_cache_up_pred_rest",
+      "up_cache_up_pred_move",
+      "up_cache_up_pred_long",
+      "up_cache_up_pred_inertia",
+      "up_cache_up_pred_external",
+      "up_cache_up_pred_external_mix",
+      "durfit_neural_long_6103"
+    ],
+    "args": [
+      "program_predict38.py",
+      "T_neural",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 230,
+    "gpu": 5600,
+    "out": [
+      "program/pred/T_neural_6103_up_pred_ordinary.npz",
+      "program/pred/T_neural_6103_up_pred_heavy.npz",
+      "program/pred/T_neural_6103_up_pred_rest.npz",
+      "program/pred/T_neural_6103_up_pred_move.npz",
+      "program/pred/T_neural_6103_up_pred_long.npz",
+      "program/pred/T_neural_6103_up_pred_inertia.npz",
+      "program/pred/T_neural_6103_up_pred_external.npz",
+      "program/pred/T_neural_6103_up_pred_external_mix.npz",
+      "program/pred/T_neural_6103.json",
+      "program/records/T_neural_6103_chirp.npz",
+      "program/records/T_neural_6103_multisine.npz"
+    ],
+    "ram": 4300,
+    "sources": [
+      "core38.py",
+      "horizon_feedback38.py",
+      "horizon_predict38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_predict38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_predict38.py",
+      "program_train38.py"
+    ]
+  },
+  "up_forecast_T_point_6101": {
+    "after": [
+      "up_predcheck",
+      "up_cache_up_pred_ordinary",
+      "up_cache_up_pred_heavy",
+      "up_cache_up_pred_rest",
+      "up_cache_up_pred_move",
+      "up_cache_up_pred_long",
+      "up_cache_up_pred_inertia",
+      "up_cache_up_pred_external",
+      "up_cache_up_pred_external_mix",
+      "durfit_point_long_6101"
+    ],
+    "args": [
+      "program_predict38.py",
+      "T_point",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 230,
+    "gpu": 5600,
+    "out": [
+      "program/pred/T_point_6101_up_pred_ordinary.npz",
+      "program/pred/T_point_6101_up_pred_heavy.npz",
+      "program/pred/T_point_6101_up_pred_rest.npz",
+      "program/pred/T_point_6101_up_pred_move.npz",
+      "program/pred/T_point_6101_up_pred_long.npz",
+      "program/pred/T_point_6101_up_pred_inertia.npz",
+      "program/pred/T_point_6101_up_pred_external.npz",
+      "program/pred/T_point_6101_up_pred_external_mix.npz",
+      "program/pred/T_point_6101.json",
+      "program/records/T_point_6101_chirp.npz",
+      "program/records/T_point_6101_multisine.npz"
+    ],
+    "ram": 4300,
+    "sources": [
+      "core38.py",
+      "horizon_feedback38.py",
+      "horizon_predict38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_predict38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_predict38.py",
+      "program_train38.py"
+    ]
+  },
+  "up_forecast_T_point_6102": {
+    "after": [
+      "up_predcheck",
+      "up_cache_up_pred_ordinary",
+      "up_cache_up_pred_heavy",
+      "up_cache_up_pred_rest",
+      "up_cache_up_pred_move",
+      "up_cache_up_pred_long",
+      "up_cache_up_pred_inertia",
+      "up_cache_up_pred_external",
+      "up_cache_up_pred_external_mix",
+      "durfit_point_long_6102"
+    ],
+    "args": [
+      "program_predict38.py",
+      "T_point",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 230,
+    "gpu": 5600,
+    "out": [
+      "program/pred/T_point_6102_up_pred_ordinary.npz",
+      "program/pred/T_point_6102_up_pred_heavy.npz",
+      "program/pred/T_point_6102_up_pred_rest.npz",
+      "program/pred/T_point_6102_up_pred_move.npz",
+      "program/pred/T_point_6102_up_pred_long.npz",
+      "program/pred/T_point_6102_up_pred_inertia.npz",
+      "program/pred/T_point_6102_up_pred_external.npz",
+      "program/pred/T_point_6102_up_pred_external_mix.npz",
+      "program/pred/T_point_6102.json",
+      "program/records/T_point_6102_chirp.npz",
+      "program/records/T_point_6102_multisine.npz"
+    ],
+    "ram": 4300,
+    "sources": [
+      "core38.py",
+      "horizon_feedback38.py",
+      "horizon_predict38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_predict38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_predict38.py",
+      "program_train38.py"
+    ]
+  },
+  "up_forecast_T_point_6103": {
+    "after": [
+      "up_predcheck",
+      "up_cache_up_pred_ordinary",
+      "up_cache_up_pred_heavy",
+      "up_cache_up_pred_rest",
+      "up_cache_up_pred_move",
+      "up_cache_up_pred_long",
+      "up_cache_up_pred_inertia",
+      "up_cache_up_pred_external",
+      "up_cache_up_pred_external_mix",
+      "durfit_point_long_6103"
+    ],
+    "args": [
+      "program_predict38.py",
+      "T_point",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 230,
+    "gpu": 5600,
+    "out": [
+      "program/pred/T_point_6103_up_pred_ordinary.npz",
+      "program/pred/T_point_6103_up_pred_heavy.npz",
+      "program/pred/T_point_6103_up_pred_rest.npz",
+      "program/pred/T_point_6103_up_pred_move.npz",
+      "program/pred/T_point_6103_up_pred_long.npz",
+      "program/pred/T_point_6103_up_pred_inertia.npz",
+      "program/pred/T_point_6103_up_pred_external.npz",
+      "program/pred/T_point_6103_up_pred_external_mix.npz",
+      "program/pred/T_point_6103.json",
+      "program/records/T_point_6103_chirp.npz",
+      "program/records/T_point_6103_multisine.npz"
+    ],
+    "ram": 4300,
+    "sources": [
+      "core38.py",
+      "horizon_feedback38.py",
+      "horizon_predict38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_predict38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_predict38.py",
+      "program_train38.py"
+    ]
+  },
+  "up_forecast_all_6101": {
+    "after": [
+      "up_predcheck",
+      "up_fit_drive_6101"
+    ],
+    "args": [
+      "program_predict38.py",
+      "all",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 230,
+    "gpu": 5600,
+    "out": [
+      "program/pred/all_6101_up_pred_ordinary.npz",
+      "program/pred/all_6101_up_pred_heavy.npz",
+      "program/pred/all_6101_up_pred_rest.npz",
+      "program/pred/all_6101_up_pred_move.npz",
+      "program/pred/all_6101_up_pred_long.npz",
+      "program/pred/all_6101_up_pred_inertia.npz",
+      "program/pred/all_6101_up_pred_external.npz",
+      "program/pred/all_6101_up_pred_external_mix.npz",
+      "program/pred/all_6101.json",
+      "program/records/all_6101_chirp.npz",
+      "program/records/all_6101_multisine.npz"
+    ],
+    "ram": 4300,
+    "sources": [
+      "core38.py",
+      "horizon_feedback38.py",
+      "horizon_predict38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_predict38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_predict38.py",
+      "program_train38.py"
+    ]
+  },
+  "up_forecast_all_6102": {
+    "after": [
+      "up_predcheck",
+      "up_fit_drive_6102"
+    ],
+    "args": [
+      "program_predict38.py",
+      "all",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 230,
+    "gpu": 5600,
+    "out": [
+      "program/pred/all_6102_up_pred_ordinary.npz",
+      "program/pred/all_6102_up_pred_heavy.npz",
+      "program/pred/all_6102_up_pred_rest.npz",
+      "program/pred/all_6102_up_pred_move.npz",
+      "program/pred/all_6102_up_pred_long.npz",
+      "program/pred/all_6102_up_pred_inertia.npz",
+      "program/pred/all_6102_up_pred_external.npz",
+      "program/pred/all_6102_up_pred_external_mix.npz",
+      "program/pred/all_6102.json",
+      "program/records/all_6102_chirp.npz",
+      "program/records/all_6102_multisine.npz"
+    ],
+    "ram": 4300,
+    "sources": [
+      "core38.py",
+      "horizon_feedback38.py",
+      "horizon_predict38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_predict38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_predict38.py",
+      "program_train38.py"
+    ]
+  },
+  "up_forecast_all_6103": {
+    "after": [
+      "up_predcheck",
+      "up_fit_drive_6103"
+    ],
+    "args": [
+      "program_predict38.py",
+      "all",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 230,
+    "gpu": 5600,
+    "out": [
+      "program/pred/all_6103_up_pred_ordinary.npz",
+      "program/pred/all_6103_up_pred_heavy.npz",
+      "program/pred/all_6103_up_pred_rest.npz",
+      "program/pred/all_6103_up_pred_move.npz",
+      "program/pred/all_6103_up_pred_long.npz",
+      "program/pred/all_6103_up_pred_inertia.npz",
+      "program/pred/all_6103_up_pred_external.npz",
+      "program/pred/all_6103_up_pred_external_mix.npz",
+      "program/pred/all_6103.json",
+      "program/records/all_6103_chirp.npz",
+      "program/records/all_6103_multisine.npz"
+    ],
+    "ram": 4300,
+    "sources": [
+      "core38.py",
+      "horizon_feedback38.py",
+      "horizon_predict38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_predict38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_predict38.py",
+      "program_train38.py"
+    ]
+  },
+  "up_forecast_drive_6101": {
+    "after": [
+      "up_predcheck",
+      "up_fit_drive_6101"
+    ],
+    "args": [
+      "program_predict38.py",
+      "drive",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 230,
+    "gpu": 5600,
+    "out": [
+      "program/pred/drive_6101_up_pred_ordinary.npz",
+      "program/pred/drive_6101_up_pred_heavy.npz",
+      "program/pred/drive_6101_up_pred_rest.npz",
+      "program/pred/drive_6101_up_pred_move.npz",
+      "program/pred/drive_6101_up_pred_long.npz",
+      "program/pred/drive_6101_up_pred_inertia.npz",
+      "program/pred/drive_6101_up_pred_external.npz",
+      "program/pred/drive_6101_up_pred_external_mix.npz",
+      "program/pred/drive_6101.json",
+      "program/records/drive_6101_chirp.npz",
+      "program/records/drive_6101_multisine.npz"
+    ],
+    "ram": 4300,
+    "sources": [
+      "core38.py",
+      "horizon_feedback38.py",
+      "horizon_predict38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_predict38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_predict38.py",
+      "program_train38.py"
+    ]
+  },
+  "up_forecast_drive_6102": {
+    "after": [
+      "up_predcheck",
+      "up_fit_drive_6102"
+    ],
+    "args": [
+      "program_predict38.py",
+      "drive",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 230,
+    "gpu": 5600,
+    "out": [
+      "program/pred/drive_6102_up_pred_ordinary.npz",
+      "program/pred/drive_6102_up_pred_heavy.npz",
+      "program/pred/drive_6102_up_pred_rest.npz",
+      "program/pred/drive_6102_up_pred_move.npz",
+      "program/pred/drive_6102_up_pred_long.npz",
+      "program/pred/drive_6102_up_pred_inertia.npz",
+      "program/pred/drive_6102_up_pred_external.npz",
+      "program/pred/drive_6102_up_pred_external_mix.npz",
+      "program/pred/drive_6102.json",
+      "program/records/drive_6102_chirp.npz",
+      "program/records/drive_6102_multisine.npz"
+    ],
+    "ram": 4300,
+    "sources": [
+      "core38.py",
+      "horizon_feedback38.py",
+      "horizon_predict38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_predict38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_predict38.py",
+      "program_train38.py"
+    ]
+  },
+  "up_forecast_drive_6103": {
+    "after": [
+      "up_predcheck",
+      "up_fit_drive_6103"
+    ],
+    "args": [
+      "program_predict38.py",
+      "drive",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 230,
+    "gpu": 5600,
+    "out": [
+      "program/pred/drive_6103_up_pred_ordinary.npz",
+      "program/pred/drive_6103_up_pred_heavy.npz",
+      "program/pred/drive_6103_up_pred_rest.npz",
+      "program/pred/drive_6103_up_pred_move.npz",
+      "program/pred/drive_6103_up_pred_long.npz",
+      "program/pred/drive_6103_up_pred_inertia.npz",
+      "program/pred/drive_6103_up_pred_external.npz",
+      "program/pred/drive_6103_up_pred_external_mix.npz",
+      "program/pred/drive_6103.json",
+      "program/records/drive_6103_chirp.npz",
+      "program/records/drive_6103_multisine.npz"
+    ],
+    "ram": 4300,
+    "sources": [
+      "core38.py",
+      "horizon_feedback38.py",
+      "horizon_predict38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_predict38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_predict38.py",
+      "program_train38.py"
+    ]
+  },
+  "up_forecast_fixed_6101": {
+    "after": [
+      "up_predcheck",
+      "up_fit_fixed_6101"
+    ],
+    "args": [
+      "program_predict38.py",
+      "fixed",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 230,
+    "gpu": 5600,
+    "out": [
+      "program/pred/fixed_6101_up_pred_ordinary.npz",
+      "program/pred/fixed_6101_up_pred_heavy.npz",
+      "program/pred/fixed_6101_up_pred_rest.npz",
+      "program/pred/fixed_6101_up_pred_move.npz",
+      "program/pred/fixed_6101_up_pred_long.npz",
+      "program/pred/fixed_6101_up_pred_inertia.npz",
+      "program/pred/fixed_6101_up_pred_external.npz",
+      "program/pred/fixed_6101_up_pred_external_mix.npz",
+      "program/pred/fixed_6101.json",
+      "program/records/fixed_6101_chirp.npz",
+      "program/records/fixed_6101_multisine.npz"
+    ],
+    "ram": 4300,
+    "sources": [
+      "core38.py",
+      "horizon_feedback38.py",
+      "horizon_predict38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_predict38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_predict38.py",
+      "program_train38.py"
+    ]
+  },
+  "up_forecast_fixed_6102": {
+    "after": [
+      "up_predcheck",
+      "up_fit_fixed_6102"
+    ],
+    "args": [
+      "program_predict38.py",
+      "fixed",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 230,
+    "gpu": 5600,
+    "out": [
+      "program/pred/fixed_6102_up_pred_ordinary.npz",
+      "program/pred/fixed_6102_up_pred_heavy.npz",
+      "program/pred/fixed_6102_up_pred_rest.npz",
+      "program/pred/fixed_6102_up_pred_move.npz",
+      "program/pred/fixed_6102_up_pred_long.npz",
+      "program/pred/fixed_6102_up_pred_inertia.npz",
+      "program/pred/fixed_6102_up_pred_external.npz",
+      "program/pred/fixed_6102_up_pred_external_mix.npz",
+      "program/pred/fixed_6102.json",
+      "program/records/fixed_6102_chirp.npz",
+      "program/records/fixed_6102_multisine.npz"
+    ],
+    "ram": 4300,
+    "sources": [
+      "core38.py",
+      "horizon_feedback38.py",
+      "horizon_predict38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_predict38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_predict38.py",
+      "program_train38.py"
+    ]
+  },
+  "up_forecast_fixed_6103": {
+    "after": [
+      "up_predcheck",
+      "up_fit_fixed_6103"
+    ],
+    "args": [
+      "program_predict38.py",
+      "fixed",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 230,
+    "gpu": 5600,
+    "out": [
+      "program/pred/fixed_6103_up_pred_ordinary.npz",
+      "program/pred/fixed_6103_up_pred_heavy.npz",
+      "program/pred/fixed_6103_up_pred_rest.npz",
+      "program/pred/fixed_6103_up_pred_move.npz",
+      "program/pred/fixed_6103_up_pred_long.npz",
+      "program/pred/fixed_6103_up_pred_inertia.npz",
+      "program/pred/fixed_6103_up_pred_external.npz",
+      "program/pred/fixed_6103_up_pred_external_mix.npz",
+      "program/pred/fixed_6103.json",
+      "program/records/fixed_6103_chirp.npz",
+      "program/records/fixed_6103_multisine.npz"
+    ],
+    "ram": 4300,
+    "sources": [
+      "core38.py",
+      "horizon_feedback38.py",
+      "horizon_predict38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_predict38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_predict38.py",
+      "program_train38.py"
+    ]
+  },
+  "up_forecast_implicit_6101": {
+    "after": [
+      "up_predcheck",
+      "up_fit_implicit_6101"
+    ],
+    "args": [
+      "program_predict38.py",
+      "implicit",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 230,
+    "gpu": 5600,
+    "out": [
+      "program/pred/implicit_6101_up_pred_ordinary.npz",
+      "program/pred/implicit_6101_up_pred_heavy.npz",
+      "program/pred/implicit_6101_up_pred_rest.npz",
+      "program/pred/implicit_6101_up_pred_move.npz",
+      "program/pred/implicit_6101_up_pred_long.npz",
+      "program/pred/implicit_6101_up_pred_inertia.npz",
+      "program/pred/implicit_6101_up_pred_external.npz",
+      "program/pred/implicit_6101_up_pred_external_mix.npz",
+      "program/pred/implicit_6101.json",
+      "program/records/implicit_6101_chirp.npz",
+      "program/records/implicit_6101_multisine.npz"
+    ],
+    "ram": 4300,
+    "sources": [
+      "core38.py",
+      "horizon_feedback38.py",
+      "horizon_predict38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_predict38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_predict38.py",
+      "program_train38.py"
+    ]
+  },
+  "up_forecast_implicit_6102": {
+    "after": [
+      "up_predcheck",
+      "up_fit_implicit_6102"
+    ],
+    "args": [
+      "program_predict38.py",
+      "implicit",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 230,
+    "gpu": 5600,
+    "out": [
+      "program/pred/implicit_6102_up_pred_ordinary.npz",
+      "program/pred/implicit_6102_up_pred_heavy.npz",
+      "program/pred/implicit_6102_up_pred_rest.npz",
+      "program/pred/implicit_6102_up_pred_move.npz",
+      "program/pred/implicit_6102_up_pred_long.npz",
+      "program/pred/implicit_6102_up_pred_inertia.npz",
+      "program/pred/implicit_6102_up_pred_external.npz",
+      "program/pred/implicit_6102_up_pred_external_mix.npz",
+      "program/pred/implicit_6102.json",
+      "program/records/implicit_6102_chirp.npz",
+      "program/records/implicit_6102_multisine.npz"
+    ],
+    "ram": 4300,
+    "sources": [
+      "core38.py",
+      "horizon_feedback38.py",
+      "horizon_predict38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_predict38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_predict38.py",
+      "program_train38.py"
+    ]
+  },
+  "up_forecast_implicit_6103": {
+    "after": [
+      "up_predcheck",
+      "up_fit_implicit_6103"
+    ],
+    "args": [
+      "program_predict38.py",
+      "implicit",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 230,
+    "gpu": 5600,
+    "out": [
+      "program/pred/implicit_6103_up_pred_ordinary.npz",
+      "program/pred/implicit_6103_up_pred_heavy.npz",
+      "program/pred/implicit_6103_up_pred_rest.npz",
+      "program/pred/implicit_6103_up_pred_move.npz",
+      "program/pred/implicit_6103_up_pred_long.npz",
+      "program/pred/implicit_6103_up_pred_inertia.npz",
+      "program/pred/implicit_6103_up_pred_external.npz",
+      "program/pred/implicit_6103_up_pred_external_mix.npz",
+      "program/pred/implicit_6103.json",
+      "program/records/implicit_6103_chirp.npz",
+      "program/records/implicit_6103_multisine.npz"
+    ],
+    "ram": 4300,
+    "sources": [
+      "core38.py",
+      "horizon_feedback38.py",
+      "horizon_predict38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_predict38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_predict38.py",
+      "program_train38.py"
+    ]
+  },
+  "up_forecast_neural_6101": {
+    "after": [
+      "up_predcheck",
+      "up_fit_neural_6101"
+    ],
+    "args": [
+      "program_predict38.py",
+      "neural",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 230,
+    "gpu": 5600,
+    "out": [
+      "program/pred/neural_6101_up_pred_ordinary.npz",
+      "program/pred/neural_6101_up_pred_heavy.npz",
+      "program/pred/neural_6101_up_pred_rest.npz",
+      "program/pred/neural_6101_up_pred_move.npz",
+      "program/pred/neural_6101_up_pred_long.npz",
+      "program/pred/neural_6101_up_pred_inertia.npz",
+      "program/pred/neural_6101_up_pred_external.npz",
+      "program/pred/neural_6101_up_pred_external_mix.npz",
+      "program/pred/neural_6101.json",
+      "program/records/neural_6101_chirp.npz",
+      "program/records/neural_6101_multisine.npz"
+    ],
+    "ram": 4300,
+    "sources": [
+      "core38.py",
+      "horizon_feedback38.py",
+      "horizon_predict38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_predict38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_predict38.py",
+      "program_train38.py"
+    ]
+  },
+  "up_forecast_neural_6102": {
+    "after": [
+      "up_predcheck",
+      "up_fit_neural_6102"
+    ],
+    "args": [
+      "program_predict38.py",
+      "neural",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 230,
+    "gpu": 5600,
+    "out": [
+      "program/pred/neural_6102_up_pred_ordinary.npz",
+      "program/pred/neural_6102_up_pred_heavy.npz",
+      "program/pred/neural_6102_up_pred_rest.npz",
+      "program/pred/neural_6102_up_pred_move.npz",
+      "program/pred/neural_6102_up_pred_long.npz",
+      "program/pred/neural_6102_up_pred_inertia.npz",
+      "program/pred/neural_6102_up_pred_external.npz",
+      "program/pred/neural_6102_up_pred_external_mix.npz",
+      "program/pred/neural_6102.json",
+      "program/records/neural_6102_chirp.npz",
+      "program/records/neural_6102_multisine.npz"
+    ],
+    "ram": 4300,
+    "sources": [
+      "core38.py",
+      "horizon_feedback38.py",
+      "horizon_predict38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_predict38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_predict38.py",
+      "program_train38.py"
+    ]
+  },
+  "up_forecast_neural_6103": {
+    "after": [
+      "up_predcheck",
+      "up_fit_neural_6103"
+    ],
+    "args": [
+      "program_predict38.py",
+      "neural",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 230,
+    "gpu": 5600,
+    "out": [
+      "program/pred/neural_6103_up_pred_ordinary.npz",
+      "program/pred/neural_6103_up_pred_heavy.npz",
+      "program/pred/neural_6103_up_pred_rest.npz",
+      "program/pred/neural_6103_up_pred_move.npz",
+      "program/pred/neural_6103_up_pred_long.npz",
+      "program/pred/neural_6103_up_pred_inertia.npz",
+      "program/pred/neural_6103_up_pred_external.npz",
+      "program/pred/neural_6103_up_pred_external_mix.npz",
+      "program/pred/neural_6103.json",
+      "program/records/neural_6103_chirp.npz",
+      "program/records/neural_6103_multisine.npz"
+    ],
+    "ram": 4300,
+    "sources": [
+      "core38.py",
+      "horizon_feedback38.py",
+      "horizon_predict38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_predict38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_predict38.py",
+      "program_train38.py"
+    ]
+  },
+  "up_forecast_nodiff_6101": {
+    "after": [
+      "up_predcheck",
+      "up_fit_nodiff_6101"
+    ],
+    "args": [
+      "program_predict38.py",
+      "nodiff",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 230,
+    "gpu": 5600,
+    "out": [
+      "program/pred/nodiff_6101_up_pred_ordinary.npz",
+      "program/pred/nodiff_6101_up_pred_heavy.npz",
+      "program/pred/nodiff_6101_up_pred_rest.npz",
+      "program/pred/nodiff_6101_up_pred_move.npz",
+      "program/pred/nodiff_6101_up_pred_long.npz",
+      "program/pred/nodiff_6101_up_pred_inertia.npz",
+      "program/pred/nodiff_6101_up_pred_external.npz",
+      "program/pred/nodiff_6101_up_pred_external_mix.npz",
+      "program/pred/nodiff_6101.json",
+      "program/records/nodiff_6101_chirp.npz",
+      "program/records/nodiff_6101_multisine.npz"
+    ],
+    "ram": 4300,
+    "sources": [
+      "core38.py",
+      "horizon_feedback38.py",
+      "horizon_predict38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_predict38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_predict38.py",
+      "program_train38.py"
+    ]
+  },
+  "up_forecast_nodiff_6102": {
+    "after": [
+      "up_predcheck",
+      "up_fit_nodiff_6102"
+    ],
+    "args": [
+      "program_predict38.py",
+      "nodiff",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 230,
+    "gpu": 5600,
+    "out": [
+      "program/pred/nodiff_6102_up_pred_ordinary.npz",
+      "program/pred/nodiff_6102_up_pred_heavy.npz",
+      "program/pred/nodiff_6102_up_pred_rest.npz",
+      "program/pred/nodiff_6102_up_pred_move.npz",
+      "program/pred/nodiff_6102_up_pred_long.npz",
+      "program/pred/nodiff_6102_up_pred_inertia.npz",
+      "program/pred/nodiff_6102_up_pred_external.npz",
+      "program/pred/nodiff_6102_up_pred_external_mix.npz",
+      "program/pred/nodiff_6102.json",
+      "program/records/nodiff_6102_chirp.npz",
+      "program/records/nodiff_6102_multisine.npz"
+    ],
+    "ram": 4300,
+    "sources": [
+      "core38.py",
+      "horizon_feedback38.py",
+      "horizon_predict38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_predict38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_predict38.py",
+      "program_train38.py"
+    ]
+  },
+  "up_forecast_nodiff_6103": {
+    "after": [
+      "up_predcheck",
+      "up_fit_nodiff_6103"
+    ],
+    "args": [
+      "program_predict38.py",
+      "nodiff",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 230,
+    "gpu": 5600,
+    "out": [
+      "program/pred/nodiff_6103_up_pred_ordinary.npz",
+      "program/pred/nodiff_6103_up_pred_heavy.npz",
+      "program/pred/nodiff_6103_up_pred_rest.npz",
+      "program/pred/nodiff_6103_up_pred_move.npz",
+      "program/pred/nodiff_6103_up_pred_long.npz",
+      "program/pred/nodiff_6103_up_pred_inertia.npz",
+      "program/pred/nodiff_6103_up_pred_external.npz",
+      "program/pred/nodiff_6103_up_pred_external_mix.npz",
+      "program/pred/nodiff_6103.json",
+      "program/records/nodiff_6103_chirp.npz",
+      "program/records/nodiff_6103_multisine.npz"
+    ],
+    "ram": 4300,
+    "sources": [
+      "core38.py",
+      "horizon_feedback38.py",
+      "horizon_predict38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_predict38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_predict38.py",
+      "program_train38.py"
+    ]
+  },
+  "up_forecast_original_6101": {
+    "after": [
+      "up_predcheck",
+      "up_fit_drive_6101"
+    ],
+    "args": [
+      "program_predict38.py",
+      "original",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 230,
+    "gpu": 5600,
+    "out": [
+      "program/pred/original_6101_up_pred_ordinary.npz",
+      "program/pred/original_6101_up_pred_heavy.npz",
+      "program/pred/original_6101_up_pred_rest.npz",
+      "program/pred/original_6101_up_pred_move.npz",
+      "program/pred/original_6101_up_pred_long.npz",
+      "program/pred/original_6101_up_pred_inertia.npz",
+      "program/pred/original_6101_up_pred_external.npz",
+      "program/pred/original_6101_up_pred_external_mix.npz",
+      "program/pred/original_6101.json",
+      "program/records/original_6101_chirp.npz",
+      "program/records/original_6101_multisine.npz"
+    ],
+    "ram": 4300,
+    "sources": [
+      "core38.py",
+      "horizon_feedback38.py",
+      "horizon_predict38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_predict38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_predict38.py",
+      "program_train38.py"
+    ]
+  },
+  "up_forecast_original_6102": {
+    "after": [
+      "up_predcheck",
+      "up_fit_drive_6102"
+    ],
+    "args": [
+      "program_predict38.py",
+      "original",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 230,
+    "gpu": 5600,
+    "out": [
+      "program/pred/original_6102_up_pred_ordinary.npz",
+      "program/pred/original_6102_up_pred_heavy.npz",
+      "program/pred/original_6102_up_pred_rest.npz",
+      "program/pred/original_6102_up_pred_move.npz",
+      "program/pred/original_6102_up_pred_long.npz",
+      "program/pred/original_6102_up_pred_inertia.npz",
+      "program/pred/original_6102_up_pred_external.npz",
+      "program/pred/original_6102_up_pred_external_mix.npz",
+      "program/pred/original_6102.json",
+      "program/records/original_6102_chirp.npz",
+      "program/records/original_6102_multisine.npz"
+    ],
+    "ram": 4300,
+    "sources": [
+      "core38.py",
+      "horizon_feedback38.py",
+      "horizon_predict38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_predict38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_predict38.py",
+      "program_train38.py"
+    ]
+  },
+  "up_forecast_original_6103": {
+    "after": [
+      "up_predcheck",
+      "up_fit_drive_6103"
+    ],
+    "args": [
+      "program_predict38.py",
+      "original",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 230,
+    "gpu": 5600,
+    "out": [
+      "program/pred/original_6103_up_pred_ordinary.npz",
+      "program/pred/original_6103_up_pred_heavy.npz",
+      "program/pred/original_6103_up_pred_rest.npz",
+      "program/pred/original_6103_up_pred_move.npz",
+      "program/pred/original_6103_up_pred_long.npz",
+      "program/pred/original_6103_up_pred_inertia.npz",
+      "program/pred/original_6103_up_pred_external.npz",
+      "program/pred/original_6103_up_pred_external_mix.npz",
+      "program/pred/original_6103.json",
+      "program/records/original_6103_chirp.npz",
+      "program/records/original_6103_multisine.npz"
+    ],
+    "ram": 4300,
+    "sources": [
+      "core38.py",
+      "horizon_feedback38.py",
+      "horizon_predict38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_predict38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_predict38.py",
+      "program_train38.py"
+    ]
+  },
+  "up_forecast_worlds_6101": {
+    "after": [
+      "up_predcheck",
+      "up_fit_worlds_6101"
+    ],
+    "args": [
+      "program_predict38.py",
+      "worlds",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 230,
+    "gpu": 5600,
+    "out": [
+      "program/pred/worlds_6101_up_pred_ordinary.npz",
+      "program/pred/worlds_6101_up_pred_heavy.npz",
+      "program/pred/worlds_6101_up_pred_rest.npz",
+      "program/pred/worlds_6101_up_pred_move.npz",
+      "program/pred/worlds_6101_up_pred_long.npz",
+      "program/pred/worlds_6101_up_pred_inertia.npz",
+      "program/pred/worlds_6101_up_pred_external.npz",
+      "program/pred/worlds_6101_up_pred_external_mix.npz",
+      "program/pred/worlds_6101.json",
+      "program/records/worlds_6101_chirp.npz",
+      "program/records/worlds_6101_multisine.npz"
+    ],
+    "ram": 4300,
+    "sources": [
+      "core38.py",
+      "horizon_feedback38.py",
+      "horizon_predict38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_predict38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_predict38.py",
+      "program_train38.py"
+    ]
+  },
+  "up_forecast_worlds_6102": {
+    "after": [
+      "up_predcheck",
+      "up_fit_worlds_6102"
+    ],
+    "args": [
+      "program_predict38.py",
+      "worlds",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 230,
+    "gpu": 5600,
+    "out": [
+      "program/pred/worlds_6102_up_pred_ordinary.npz",
+      "program/pred/worlds_6102_up_pred_heavy.npz",
+      "program/pred/worlds_6102_up_pred_rest.npz",
+      "program/pred/worlds_6102_up_pred_move.npz",
+      "program/pred/worlds_6102_up_pred_long.npz",
+      "program/pred/worlds_6102_up_pred_inertia.npz",
+      "program/pred/worlds_6102_up_pred_external.npz",
+      "program/pred/worlds_6102_up_pred_external_mix.npz",
+      "program/pred/worlds_6102.json",
+      "program/records/worlds_6102_chirp.npz",
+      "program/records/worlds_6102_multisine.npz"
+    ],
+    "ram": 4300,
+    "sources": [
+      "core38.py",
+      "horizon_feedback38.py",
+      "horizon_predict38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_predict38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_predict38.py",
+      "program_train38.py"
+    ]
+  },
+  "up_forecast_worlds_6103": {
+    "after": [
+      "up_predcheck",
+      "up_fit_worlds_6103"
+    ],
+    "args": [
+      "program_predict38.py",
+      "worlds",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 230,
+    "gpu": 5600,
+    "out": [
+      "program/pred/worlds_6103_up_pred_ordinary.npz",
+      "program/pred/worlds_6103_up_pred_heavy.npz",
+      "program/pred/worlds_6103_up_pred_rest.npz",
+      "program/pred/worlds_6103_up_pred_move.npz",
+      "program/pred/worlds_6103_up_pred_long.npz",
+      "program/pred/worlds_6103_up_pred_inertia.npz",
+      "program/pred/worlds_6103_up_pred_external.npz",
+      "program/pred/worlds_6103_up_pred_external_mix.npz",
+      "program/pred/worlds_6103.json",
+      "program/records/worlds_6103_chirp.npz",
+      "program/records/worlds_6103_multisine.npz"
+    ],
+    "ram": 4300,
+    "sources": [
+      "core38.py",
+      "horizon_feedback38.py",
+      "horizon_predict38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_predict38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_predict38.py",
+      "program_train38.py"
+    ]
+  },
+  "up_lock": {
+    "after": [
+      "up_forecast_drive_6101",
+      "up_forecast_drive_6102",
+      "up_forecast_drive_6103",
+      "up_forecast_fixed_6101",
+      "up_forecast_fixed_6102",
+      "up_forecast_fixed_6103",
+      "up_forecast_worlds_6101",
+      "up_forecast_worlds_6102",
+      "up_forecast_worlds_6103",
+      "up_forecast_implicit_6101",
+      "up_forecast_implicit_6102",
+      "up_forecast_implicit_6103",
+      "up_forecast_nodiff_6101",
+      "up_forecast_nodiff_6102",
+      "up_forecast_nodiff_6103",
+      "up_forecast_neural_6101",
+      "up_forecast_neural_6102",
+      "up_forecast_neural_6103",
+      "up_forecast_T_neural_6101",
+      "up_forecast_T_neural_6102",
+      "up_forecast_T_neural_6103",
+      "up_forecast_T_point_6101",
+      "up_forecast_T_point_6102",
+      "up_forecast_T_point_6103",
+      "up_forecast_original_6101",
+      "up_forecast_original_6102",
+      "up_forecast_original_6103",
+      "up_forecast_all_6101",
+      "up_forecast_all_6102",
+      "up_forecast_all_6103"
+    ],
+    "args": [
+      "program_predict38.py",
+      "lock"
+    ],
+    "cpu": 1,
+    "disk": 16,
+    "gpu": 0,
+    "out": [
+      "program/pred/locked.json"
+    ],
+    "ram": 3600,
+    "sources": [
+      "core38.py",
+      "horizon_feedback38.py",
+      "horizon_predict38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_predict38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_predict38.py",
+      "program_train38.py"
+    ]
+  },
+  "up_predcheck": {
+    "after": [
+      "up_precision",
+      "durscore"
+    ],
+    "args": [
+      "program_predict38.py",
+      "pilot"
+    ],
+    "cpu": 1,
+    "disk": 16,
+    "gpu": 5300,
+    "out": [
+      "program/results/prediction_pilot.json"
+    ],
+    "ram": 4600,
+    "sources": [
+      "core38.py",
+      "horizon_feedback38.py",
+      "horizon_predict38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_predict38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_predict38.py",
+      "program_train38.py"
+    ]
+  },
+  "up_recorded": {
+    "after": [
+      "up_lock"
+    ],
+    "args": [
+      "program_score38.py",
+      "recorded"
+    ],
+    "cpu": 1,
+    "disk": 24,
+    "gpu": 0,
+    "out": [
+      "program/records/calibrated_chirp.npz",
+      "program/records/calibrated_multisine.npz",
+      "program/results/recorded.json",
+      "program/results/program_ak.csv"
+    ],
+    "ram": 4000,
+    "sources": [
+      "core38.py",
+      "horizon_feedback38.py",
+      "horizon_predict38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_predict38.py",
+      "latent_score38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_predict38.py",
+      "program_score38.py",
+      "program_train38.py",
+      "real_calibrate38.py",
+      "score38.py"
+    ]
+  },
+  "up_ref_up_pred_external": {
+    "after": [
+      "up_lock"
+    ],
+    "args": [
+      "program_score38.py",
+      "up_pred_external"
+    ],
+    "cpu": 3,
+    "disk": 120,
+    "gpu": 0,
+    "out": [
+      "program/results/actual_up_pred_external.npz",
+      "program/results/actual_up_pred_external.json"
+    ],
+    "ram": 4900,
+    "sources": [
+      "core38.py",
+      "horizon_feedback38.py",
+      "horizon_predict38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_predict38.py",
+      "latent_score38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_predict38.py",
+      "program_score38.py",
+      "program_train38.py",
+      "real_calibrate38.py",
+      "score38.py"
+    ]
+  },
+  "up_ref_up_pred_external_mix": {
+    "after": [
+      "up_lock"
+    ],
+    "args": [
+      "program_score38.py",
+      "up_pred_external_mix"
+    ],
+    "cpu": 3,
+    "disk": 120,
+    "gpu": 0,
+    "out": [
+      "program/results/actual_up_pred_external_mix.npz",
+      "program/results/actual_up_pred_external_mix.json"
+    ],
+    "ram": 4900,
+    "sources": [
+      "core38.py",
+      "horizon_feedback38.py",
+      "horizon_predict38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_predict38.py",
+      "latent_score38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_predict38.py",
+      "program_score38.py",
+      "program_train38.py",
+      "real_calibrate38.py",
+      "score38.py"
+    ]
+  },
+  "up_ref_up_pred_heavy": {
+    "after": [
+      "up_lock"
+    ],
+    "args": [
+      "program_score38.py",
+      "up_pred_heavy"
+    ],
+    "cpu": 3,
+    "disk": 120,
+    "gpu": 0,
+    "out": [
+      "program/results/actual_up_pred_heavy.npz",
+      "program/results/actual_up_pred_heavy.json"
+    ],
+    "ram": 4900,
+    "sources": [
+      "core38.py",
+      "horizon_feedback38.py",
+      "horizon_predict38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_predict38.py",
+      "latent_score38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_predict38.py",
+      "program_score38.py",
+      "program_train38.py",
+      "real_calibrate38.py",
+      "score38.py"
+    ]
+  },
+  "up_ref_up_pred_inertia": {
+    "after": [
+      "up_lock"
+    ],
+    "args": [
+      "program_score38.py",
+      "up_pred_inertia"
+    ],
+    "cpu": 3,
+    "disk": 120,
+    "gpu": 0,
+    "out": [
+      "program/results/actual_up_pred_inertia.npz",
+      "program/results/actual_up_pred_inertia.json"
+    ],
+    "ram": 4900,
+    "sources": [
+      "core38.py",
+      "horizon_feedback38.py",
+      "horizon_predict38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_predict38.py",
+      "latent_score38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_predict38.py",
+      "program_score38.py",
+      "program_train38.py",
+      "real_calibrate38.py",
+      "score38.py"
+    ]
+  },
+  "up_ref_up_pred_long": {
+    "after": [
+      "up_lock"
+    ],
+    "args": [
+      "program_score38.py",
+      "up_pred_long"
+    ],
+    "cpu": 3,
+    "disk": 120,
+    "gpu": 0,
+    "out": [
+      "program/results/actual_up_pred_long.npz",
+      "program/results/actual_up_pred_long.json"
+    ],
+    "ram": 4900,
+    "sources": [
+      "core38.py",
+      "horizon_feedback38.py",
+      "horizon_predict38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_predict38.py",
+      "latent_score38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_predict38.py",
+      "program_score38.py",
+      "program_train38.py",
+      "real_calibrate38.py",
+      "score38.py"
+    ]
+  },
+  "up_ref_up_pred_move": {
+    "after": [
+      "up_lock"
+    ],
+    "args": [
+      "program_score38.py",
+      "up_pred_move"
+    ],
+    "cpu": 3,
+    "disk": 120,
+    "gpu": 0,
+    "out": [
+      "program/results/actual_up_pred_move.npz",
+      "program/results/actual_up_pred_move.json"
+    ],
+    "ram": 4900,
+    "sources": [
+      "core38.py",
+      "horizon_feedback38.py",
+      "horizon_predict38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_predict38.py",
+      "latent_score38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_predict38.py",
+      "program_score38.py",
+      "program_train38.py",
+      "real_calibrate38.py",
+      "score38.py"
+    ]
+  },
+  "up_ref_up_pred_ordinary": {
+    "after": [
+      "up_lock"
+    ],
+    "args": [
+      "program_score38.py",
+      "up_pred_ordinary"
+    ],
+    "cpu": 3,
+    "disk": 120,
+    "gpu": 0,
+    "out": [
+      "program/results/actual_up_pred_ordinary.npz",
+      "program/results/actual_up_pred_ordinary.json"
+    ],
+    "ram": 4900,
+    "sources": [
+      "core38.py",
+      "horizon_feedback38.py",
+      "horizon_predict38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_predict38.py",
+      "latent_score38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_predict38.py",
+      "program_score38.py",
+      "program_train38.py",
+      "real_calibrate38.py",
+      "score38.py"
+    ]
+  },
+  "up_ref_up_pred_rest": {
+    "after": [
+      "up_lock"
+    ],
+    "args": [
+      "program_score38.py",
+      "up_pred_rest"
+    ],
+    "cpu": 3,
+    "disk": 120,
+    "gpu": 0,
+    "out": [
+      "program/results/actual_up_pred_rest.npz",
+      "program/results/actual_up_pred_rest.json"
+    ],
+    "ram": 4900,
+    "sources": [
+      "core38.py",
+      "horizon_feedback38.py",
+      "horizon_predict38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_predict38.py",
+      "latent_score38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_predict38.py",
+      "program_score38.py",
+      "program_train38.py",
+      "real_calibrate38.py",
+      "score38.py"
+    ]
+  },
+  "up_report": {
+    "after": [
+      "up_ref_up_pred_ordinary",
+      "up_ref_up_pred_heavy",
+      "up_ref_up_pred_rest",
+      "up_ref_up_pred_move",
+      "up_ref_up_pred_long",
+      "up_ref_up_pred_inertia",
+      "up_ref_up_pred_external",
+      "up_ref_up_pred_external_mix"
+    ],
+    "args": [
+      "program_score38.py",
+      "score"
+    ],
+    "cpu": 1,
+    "disk": 60,
+    "gpu": 0,
+    "out": [
+      "program/results/program_prediction.csv",
+      "program/results/program_primary.csv",
+      "program/results/program_old.csv",
+      "program/results/program_override.csv",
+      "program/results/program_interaction.csv",
+      "program/results/program_force.csv",
+      "program/results/program_zero.csv",
+      "program/results/program_seeds.csv",
+      "program/results/program_law.csv",
+      "program/results/scores.json"
+    ],
+    "ram": 7100,
+    "sources": [
+      "core38.py",
+      "horizon_feedback38.py",
+      "horizon_predict38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_predict38.py",
+      "latent_score38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_predict38.py",
+      "program_score38.py",
+      "program_train38.py",
+      "real_calibrate38.py",
+      "score38.py"
+    ]
+  }
+}
