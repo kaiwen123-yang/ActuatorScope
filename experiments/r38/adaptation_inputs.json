@@ -1,0 +1,288 @@
+{
+  "cases": {
+    "distinct": 123616,
+    "independent": 2048,
+    "prior": 119520,
+    "sources": {
+      "ad_future_late": {
+        "assignment": [
+          160,
+          163,
+          189
+        ],
+        "bank": {
+          "tools/r37/bank37.py": "cdb89c1b66d5d60c2bed1cb01c4f55867afbc6196333cee5a237ad883b4262bd",
+          "tools/r37/fit37.py": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a"
+        },
+        "input": "c222fe42865d8e1b31f4abf4214c54817d85f6dcba10483f851112467d8148ee",
+        "kind": "late",
+        "program": {
+          "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "tag": "ad_future",
+        "truth": "5af3796d07c57e4d217da970649b0839dc0b714fd4b86b94a4fd9d4073a174e8"
+      },
+      "ad_future_standard": {
+        "assignment": [
+          160,
+          163,
+          189
+        ],
+        "bank": {
+          "tools/r37/bank37.py": "cdb89c1b66d5d60c2bed1cb01c4f55867afbc6196333cee5a237ad883b4262bd",
+          "tools/r37/fit37.py": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a"
+        },
+        "input": "f5f5719f06fbfa8c933e6484e45e23fc282051eca28ab44436d89b30ff4e198d",
+        "kind": "standard",
+        "program": {
+          "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "tag": "ad_future",
+        "truth": "a893f7ef8ec7b50cfb08b828491dc852c84a15b15b74a6fb4b8e73dbcb82e65d"
+      },
+      "ad_future_vary": {
+        "assignment": [
+          160,
+          163,
+          189
+        ],
+        "bank": {
+          "tools/r37/bank37.py": "cdb89c1b66d5d60c2bed1cb01c4f55867afbc6196333cee5a237ad883b4262bd",
+          "tools/r37/fit37.py": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a"
+        },
+        "input": "c33ef25dbada8f477981f203a4a2f1c4e70320490aee98824b84613a2714d7f2",
+        "kind": "vary",
+        "program": {
+          "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "tag": "ad_future",
+        "truth": "1d708edab5a9714106663b82ff499adc4945e9e337ee8a4803c05d860238b98b"
+      },
+      "ad_mix_late": {
+        "assignment": [
+          161,
+          174,
+          177
+        ],
+        "bank": {
+          "tools/r37/bank37.py": "cdb89c1b66d5d60c2bed1cb01c4f55867afbc6196333cee5a237ad883b4262bd",
+          "tools/r37/fit37.py": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a"
+        },
+        "input": "7f4aef234e1667b9c653155d69c09802ed68072e5697f11152a571bc8ddf5578",
+        "kind": "late",
+        "program": {
+          "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "tag": "ad_mix",
+        "truth": "8c55639994119ffde5ddc1173913e098fd97b561472ad94cbcf6d6e17a260c3e"
+      },
+      "ad_mix_standard": {
+        "assignment": [
+          161,
+          174,
+          177
+        ],
+        "bank": {
+          "tools/r37/bank37.py": "cdb89c1b66d5d60c2bed1cb01c4f55867afbc6196333cee5a237ad883b4262bd",
+          "tools/r37/fit37.py": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a"
+        },
+        "input": "d514a47734ec145ccd8a136eb7af8b166967cbd213ba6d18cec028a69ce852f8",
+        "kind": "standard",
+        "program": {
+          "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "tag": "ad_mix",
+        "truth": "ea0222ce40cb85f0fbb9120aeda513f5fcff4a8f399468a10e579fd92b2cf0df"
+      },
+      "ad_mix_vary": {
+        "assignment": [
+          161,
+          174,
+          177
+        ],
+        "bank": {
+          "tools/r37/bank37.py": "cdb89c1b66d5d60c2bed1cb01c4f55867afbc6196333cee5a237ad883b4262bd",
+          "tools/r37/fit37.py": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a"
+        },
+        "input": "3d3a11500ae8903a21f2c44d0317c8e897a32732ddc632f8430f43948eb69fe2",
+        "kind": "vary",
+        "program": {
+          "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "tag": "ad_mix",
+        "truth": "d410c594b0f03d8ace56260d00b93bf1255ad9c571e88ad73ce094d6d40c839d"
+      },
+      "ad_moment_late": {
+        "assignment": [
+          163,
+          165,
+          184
+        ],
+        "bank": {
+          "tools/r37/bank37.py": "cdb89c1b66d5d60c2bed1cb01c4f55867afbc6196333cee5a237ad883b4262bd",
+          "tools/r37/fit37.py": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a"
+        },
+        "input": "353d67e37e699299bb79d688d573ccc1c3ac2ad46192907fc0a09640eedacbcd",
+        "kind": "late",
+        "program": {
+          "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "tag": "ad_moment",
+        "truth": "143c9bb5b69a65078f3394cc8d28c998802eb1097a3dee90f736698c2100ea65"
+      },
+      "ad_moment_standard": {
+        "assignment": [
+          163,
+          165,
+          184
+        ],
+        "bank": {
+          "tools/r37/bank37.py": "cdb89c1b66d5d60c2bed1cb01c4f55867afbc6196333cee5a237ad883b4262bd",
+          "tools/r37/fit37.py": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a"
+        },
+        "input": "df485cca93acae58a674d8738ef30710c1ff5329e87caeb1db7f0a0940db592e",
+        "kind": "standard",
+        "program": {
+          "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "tag": "ad_moment",
+        "truth": "85884df1139ea9170d891bbf4dbaf4182962930dad37f7d218eb1dddd9618580"
+      },
+      "ad_moment_vary": {
+        "assignment": [
+          163,
+          165,
+          184
+        ],
+        "bank": {
+          "tools/r37/bank37.py": "cdb89c1b66d5d60c2bed1cb01c4f55867afbc6196333cee5a237ad883b4262bd",
+          "tools/r37/fit37.py": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a"
+        },
+        "input": "edc2b82627f2d97ef39f60b316dff72a4039e7b885ceb8050e082bf348073645",
+        "kind": "vary",
+        "program": {
+          "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "tag": "ad_moment",
+        "truth": "5caa09e03f6c1ba25088bfa4d869faa5e643cd105aa2a2f75c1b5f2317e250dc"
+      },
+      "ad_regular_late": {
+        "assignment": [
+          154,
+          183,
+          175
+        ],
+        "bank": {
+          "tools/r37/bank37.py": "cdb89c1b66d5d60c2bed1cb01c4f55867afbc6196333cee5a237ad883b4262bd",
+          "tools/r37/fit37.py": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a"
+        },
+        "input": "0a03d99d1da81e7d8efcba2bba08e3ccf4f1664b754df9ed61916d5eeb6023f1",
+        "kind": "late",
+        "program": {
+          "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "tag": "ad_regular",
+        "truth": "c257405999428996214212326c20ed4de3f32e46827ee390ae5115db7c28cddf"
+      },
+      "ad_regular_standard": {
+        "assignment": [
+          154,
+          183,
+          175
+        ],
+        "bank": {
+          "tools/r37/bank37.py": "cdb89c1b66d5d60c2bed1cb01c4f55867afbc6196333cee5a237ad883b4262bd",
+          "tools/r37/fit37.py": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a"
+        },
+        "input": "c4554262cbd7c1f2bbc3be157ebbbd799596d4e5e6f7f6384240a6370d4546b1",
+        "kind": "standard",
+        "program": {
+          "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "tag": "ad_regular",
+        "truth": "ed745a8e6e1d3d14e2ec8e85c2300827d8ea559d88419c49e43d64dae8133550"
+      },
+      "ad_regular_vary": {
+        "assignment": [
+          154,
+          183,
+          175
+        ],
+        "bank": {
+          "tools/r37/bank37.py": "cdb89c1b66d5d60c2bed1cb01c4f55867afbc6196333cee5a237ad883b4262bd",
+          "tools/r37/fit37.py": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a"
+        },
+        "input": "bb23b92ba86a3e4c271656bfa2635f07db373febab4f0c5081b4876075b93a60",
+        "kind": "vary",
+        "program": {
+          "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "tag": "ad_regular",
+        "truth": "bab1fb62a4944408a27db6e187a6c8a541ae9ecdff4797d064c1ecb261d9bb89"
+      }
+    }
+  },
+  "identical": {
+    "bank_size": 157,
+    "checks": [
+      {
+        "rows": 24,
+        "selected": 2,
+        "tag": "pilot",
+        "unchanged": true
+      },
+      {
+        "rows": 24,
+        "selected": 6,
+        "tag": "pilot_shift",
+        "unchanged": true
+      }
+    ],
+    "hash": "ac5406b7833cfd548a279b89750bea94b5bdd41cb290894ad52d6015870e09da",
+    "order": [
+      "position",
+      "velocity",
+      "electric",
+      "back_emf",
+      "pole_ratio",
+      "deadband",
+      "softness",
+      "tx_shift",
+      "rx_shift"
+    ],
+    "program": "d506f520831c099ad9c27207bafd71a672b348e5db918c9eb5c2f5003950b1dd"
+  },
+  "trial": {
+    "checks": [
+      {
+        "mode": "standard",
+        "q_mrad": 0.00808251195610888,
+        "shaft_Nm": 0.0007318530003826294
+      },
+      {
+        "mode": "vary",
+        "q_mrad": 0.005915747599570542,
+        "shaft_Nm": 0.0006056176637127977
+      },
+      {
+        "mode": "late",
+        "q_mrad": 0.007106572325224076,
+        "shaft_Nm": 0.0004871673796951742
+      }
+    ],
+    "plant": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609",
+    "version": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919"
+  }
+}

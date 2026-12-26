@@ -1,6 +1,6 @@
 # ActuatorScope 协作约定
 
-**AS-R38E1 · D57 合成开发**　将未知驱动误差和外矩误差分开。新估计仅用过去命令和回包拟合，指派程序与中途改变分别检查。 [本项依据](experiments/r38/adaptation_plan.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
+**AS-R38E2 · D57 合成开发**　157 种候选只在历史中比较。独立随机驱动、后切换与标称的 12 组输入通过核验。 [本项依据](experiments/r38/adaptation_plan.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
 
 只用现有受控 RUN 的 r38 目录和 tools/r38、experiments/r38。R37 历史只读，1 项签收报错、3 项受阻，已做[跨波次核验](experiments/r38/r37_ledger.json)。不要重启旧队列。每项工作同步现行入口和当日日志。
 
