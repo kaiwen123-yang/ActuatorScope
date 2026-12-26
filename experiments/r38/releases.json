@@ -1,0 +1,95 @@
+[
+  {
+    "arrays": 409,
+    "bytes": 45218637,
+    "checks": 136,
+    "contents": {
+      ".md": 1,
+      ".npz": 136
+    },
+    "extra": {
+      "README.md": "7d62959826f4c0a460961832d110e8ea5c7e46f139b6c0ab50297d0ebc94bab6"
+    },
+    "manifest": "23c63ff070d296db22362dab05d66cd82297d0ebaa476b06ecfc00e6d92ef27b",
+    "name": "p15-simulation-dev.zip",
+    "sha256": "68ded0a12feb1dbbb4b7be1d433480e81d7cd1674cf3709f5ee0c36114257453",
+    "tag": "d57-history-20261221"
+  },
+  {
+    "arrays": 621,
+    "bytes": 94292197,
+    "checks": 242,
+    "contents": {
+      ".md": 1,
+      ".npz": 242
+    },
+    "extra": {
+      "README.md": "5cd21c0dd92f2eaa9b90e05031e1a5216adeb62c482af8c2a559fc1ebec43f96"
+    },
+    "manifest": "e2dfb0f8d19daa469aad0ab99875652daa6ff4225c87e4b231d9bc01aa165429",
+    "name": "p15-simulation-repeat.zip",
+    "sha256": "cd218ee3f0f935c096799b829d827561d828f2b9dda42d187de2bd174b2f8cc0",
+    "tag": "d57-history-20261221"
+  },
+  {
+    "arrays": 621,
+    "bytes": 47023627,
+    "checks": 242,
+    "contents": {
+      ".md": 1,
+      ".npz": 242
+    },
+    "extra": {
+      "README.md": "05e662063d409ecbb7ca2fec5739bc4dad1c264e765bc1087166d26cbd61a3c5"
+    },
+    "manifest": "8c079280656a7ea3c60954ccd6fc8029053f068c6b1fa559c23af4cd7009bf0b",
+    "name": "p15-simulation-shift.zip",
+    "sha256": "361cf732d2fcca03406a53a022d20a1758c839f605bb75fe3e07eb9d8228b670",
+    "tag": "d57-history-20261221"
+  },
+  {
+    "arrays": 0,
+    "bytes": 1356852,
+    "checks": 19,
+    "contents": {
+      ".json": 19,
+      ".md": 1
+    },
+    "extra": {
+      "README.md": "0d793c1373fc6d77980924358e390634a99a87211d2948b2af36d1dbd0d30b9c"
+    },
+    "manifest": "654e00bf5e7cdbbf3db38f70b0523d63a01774fbb309843132fb1de26a61d745",
+    "name": "r36-p1s-score-receipts.zip",
+    "sha256": "0ad0bf89c3a43d040e74c1625bef1e5b85453da18790307cee8c18930993a9d1",
+    "tag": "d57-archive-20261224"
+  },
+  {
+    "arrays": 0,
+    "bytes": 2657465,
+    "checks": 19,
+    "contents": {
+      ".json": 19,
+      ".md": 1
+    },
+    "extra": {
+      "README.md": "08509f710ec049e5db20604a0b893095ad491ffdd32669cd1c857c28d8332453"
+    },
+    "manifest": "4240e9216ae70491bea1cdc9e2c966db35a3e8062e8e492c2ed3885852f5bf02",
+    "name": "r36-p1t-score-receipts.zip",
+    "sha256": "fbf521563f8bba67632ab1321200a387e2b3e5be3e8c3e4a84191770084fc21b",
+    "tag": "d57-archive-20261224"
+  },
+  {
+    "arrays": 2496,
+    "bytes": 2456778,
+    "checks": 192,
+    "contents": {
+      ".npz": 192
+    },
+    "extra": {},
+    "manifest": "6e627d69cda89216ba6213317552aa3ef884a01de9fb32ada224bd5fba8d855d",
+    "name": "ActuatorScope-d54-20261224.zip",
+    "sha256": "55995b99db15bbe59010f5e7204afb79544c4e7e893e1dd6e94f4c2385da173e",
+    "tag": "d54-archive-20261224"
+  }
+]

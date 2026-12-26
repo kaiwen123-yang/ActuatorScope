@@ -1,5 +1,7 @@
 # ActuatorScope 开发入口 · AS-R36B
 
+**现行入口**　[R38 联合研究与权限](experiments/r38/README.md) · [AS-001 至 R37 证据及附件](experiments/r38/history.md)。下文中的暂停、运行和计划按原日期理解，不据此启动旧任务。
+
 **研究基线固定在 [7b4c4ce](https://github.com/kaiwen123-yang/ActuatorScope/tree/7b4c4ce6d8f2cefbaf1663ae03be8f78a4c4e345)。2026-12-21 起进入离线开发。** [机器可读约定](config/r36.json) · [当前阶段与复算](experiments/r36/README.md) · [每日记录](logs/daily/)
 
 跨对话先核对 GitHub main、工作区、最近日志和 D57 现有 tmux 作业。以本页的阶段和版本接续，禁止从旧 P 编号重新选主基线。设计冻结与某个实现通过实验是两件事。已见数据只作开发。修改路线须单列事件、依据和差异，保留旧协议、反例及原判决。

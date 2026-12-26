@@ -1,0 +1,601 @@
+commit,date,main,title
+a3f00d87664abace16f4f4a98ebd1d3af8f0f6ba,2026-12-15,1,AS-001 Establish ActuatorScope research stages and daily verification workflow
+a165dd4f0cc0e9e6e0bc098eb331922816af84fa,2026-12-15,1,"AS-002 Publish evidence review, first-tier targets and reproducible closed-loop example"
+99d9d73c8e22799d780032eceb8b27eda89138d8,2026-12-15,1,AS-003 Run paired Simulink saturation histories with a cancellation control
+5f10e218bdc1ecff07eca76612ae9d58b2977cb9,2026-12-15,1,AS-004 Identify PI and lag parameters on one history and predict the other
+6b14cf03171d865bd2a4037653a191eaabac2189,2026-12-15,1,AS-005A Quantify noise sensitivity of the short PI calibration window
+5f88442ca79e326a475b0721bd4a09d7e2834f40,2026-12-15,1,AS-P01 Plan staged single-axis identification and reserve 19 high-level conditions for testing
+54f9a874b5c23431ba8893896c896eacefc15995,2026-12-15,1,AS-005B Verify a position-driven virtual motor across two inertial loads and three integration steps
+404f692c20e4cd8a8c02b5c59b2fad06c606568a,2026-12-15,1,AS-H01 Compare five domestic single-axis options and document measurement prerequisites
+91a6bcf089473c6177f1e57e6cbcb57601cd9ea0,2026-12-15,1,AS-006R Validate causal sensor timing and isolate simulated measurement noise
+184d182b4921c6fc334b9578ea25f011952ede77,2026-12-15,1,AS-007D Construct and audit 118 paired histories for the locked 27-condition grid
+13bae50842e0657db330a9d33b8e33cf2cdfb67d,2026-12-15,1,AS-006K Reconcile AK60-6 V3 KV80 product and drive conventions before simulation
+48d46d9669fbff1eca42da9dc268ba49bb5149e7,2026-12-15,1,AS-006 Validate a two-inertia nonlinear actuator in MATLAB and independent Simulink blocks
+3dd1b8690744fc030907a6a32920c7eaf0bd2209,2026-12-15,1,AS-007X Add 12 reproducible development probes across six excitation families
+d2df07ffb7107bcebca05cd11c4a5a67f8ee334e,2026-12-15,1,AS-007 Generate and audit 236 complete virtual actuator traces with independent targets
+738f609dc6d9de334179e4fdad357214c36b866f,2026-12-15,1,AS-007C Isolate controller memory across all 48 training pairs without test scoring
+d0e55f0bd57c7bc599ae5f7952f637f3e2e4f82e,2026-12-15,1,AS-007V Deliver self-contained AK60 Simulink model and verify reproducible v1 pipeline
+dfdc836d845648c784f9050712abff7d0b9622e5,2026-12-15,1,"AS-008P Register timing, current-loop and development-only baseline contrasts"
+089344b80f505dc27db00a6b254b8114b98f606c,2026-12-15,1,AS-006E Replace ideal cancellation with a separate sampled current-loop simulator
+a3c05f2fb8285882a403134909ad0642fdc1f822,2026-12-15,1,AS-007J Balance variable event lengths and equal-mean order controls across development folds
+6708850eaaf9e2c291109102a94fe8c018f1e34e,2026-12-15,1,AS-008G Fit actuator delay and anti-windup on v1 train with held-parameter validation
+95780ecd0c3cca8b27ba3a1c2c1531eca3e83247,2026-12-15,1,AS-007J2 Generate paired ideal and sampled-loop responses for 384 randomized commands
+0f8679a48c75651254f05be3e65e8ba05a21ae6c,2026-12-15,1,AS-008T Test frozen gray-box fits on paired responses from both virtual drives
+f54f2ad6a7529ae2f97ba0672b79117a45ff2b88,2026-12-15,1,AS-007Q Check short-history collisions and order-only effects without discarding unmatched trials
+d27fea72a45e2b7eb7795edda37681228cb9e938,2026-12-15,1,AS-006N Separate integration-step error from current-loop structure under matched inputs
+52cebc7aa02220575716298ba8aef3a4d11d2b67,2026-12-15,1,AS-008U Select the virtual dynamics and inertia from past feedback without trial metadata
+a49e2420a2c165359ff7efe80cd132f084d03dbb,2026-12-15,1,AS-008O Distinguish catalogue coverage from model selection error outside nominal parameters
+980181f27663a97222e39c0408507b6f7e02846f,2026-12-15,1,AS-008B Compare short and long actuator histories across 48 neural and 16 reference runs
+2a664f7d98fe1f070d12b511253138e72ce35868,2026-12-15,1,AS-008R Diagnose kernel tail errors using a linear mean and lock a fresh simulation check
+84677f782d3dec3b30e9eef0ab7c87412efa7322,2026-12-15,1,"AS-008F Check locked predictors on new reversals, unseen actuator settings and sensor stress"
+3589428fe218de6fcea8aa59fbff6a768cf70d2d,2026-12-15,1,AS-008V Integrate reproducible simulation and development checks with explicit holdout boundaries
+5ac15ac041c52683ad5f07a515eceddb5bfe7196,2026-12-15,1,AS-009D Generate continuous drive and load windows with paired moving and rest starts
+70a304ee90434967602376c95ecedb1d1d43336a,2026-12-15,1,"AS-009I Compare true-history availability, delayed current and recent-only features in simulation"
+f996f7e4ef7d25fba07f37c051ca34420e4b98c8,2026-12-15,1,AS-009C Fit continuous inertia and current dynamics from arrived samples and test reset assumptions
+a39f5de072ce684aa56c084f35e95a473ee6a9f6,2026-12-15,1,AS-009R Compare equal-weight telemetry augmentation with age-aware fusion
+2002ce65ed46d90e437d702cd2c8e7447dc29f95,2026-12-15,1,AS-009W Separate state initialization from command history for moving entries
+f6c250bfe404a9e522c6ea1d5d6fca60cd3234ca,2026-12-15,1,"AS-009G Measure actual GPU parity, memory and training-step cost on six attention shapes"
+7d6f0a9b0c43bec67bd0a2ac1376886d02c1823b,2026-12-15,1,AS-009M Train 12 matched-budget attention models and compare current and history across parent trials
+443910ec5a68aa52265cdb5f8fe0e2b99719e8f3,2026-12-15,1,AS-009J Test motion-aware initialization with estimated inertia and current-loop dynamics
+2f59582b03621e8d5ffea1cf27632b326e7a265f,2026-12-15,1,"AS-009V Integrate v3 development replay, comparison figure and GPU decision guide"
+2a53f04321bf97b347102d44e01e0fbd1204ce8f,2026-12-15,1,AS-009E Audit power balance across the current-loop and telemetry clocks
+1d803a3e2f46b05c2e8c20df3647756c7ebdadcb,2026-12-15,1,AS-009P Audit action-prefix consistency in the frozen multiscale predictors
+60cd66e0c04de55129b4bbbd84d8520e21cf6caa,2026-12-15,1,AS-009Q Test whether ambiguous recent histories require different tracked commands
+b6ace814d321c7d6beb8a0ad39d19b2495cf4efe,2026-12-15,1,AS-009N Restore NeuralActuator as the primary baseline and distinguish hypotheses from demonstrated results
+0528fdd6a4dd3fe5bd325017deac192c4739b94d,2026-12-15,1,"AS-P02 Define the decision question, three falsifiable contributions and primary branch experiment"
+85c19bda0d4cf3caabec29fa14cbc28ed45454e1,2026-12-15,1,AS-009B Rebuild shared-history branch responses and verify the full delay interval
+004cb85fcafa51ce6683d9a480abea64b0b3d72f,2026-12-15,1,AS-008NA Verify the nine-task NeuralActuator release and separate checkpoint fields from paper results
+ea979872c0b312be4e0a5076b17a76204caed9af,2026-12-15,1,AS-R01 Link all 43 original events to 187 files and audit observation clocks and denominators
+a6eb3b5522c1246abdc89935a6eb13e41ff057a1,2026-12-15,1,AS-009K Test a causal impulse-response model against the original kernel and lock shifted probes
+a49eea06c04d45dbc9e3035aaef04b11aa4837eb,2026-12-15,1,"AS-009S Verify shifted, shorter and larger commands on the same 384 development histories"
+1f3d82c1ad7ccf055fc3958f50c28d43a36f4c3c,2026-12-15,1,AS-009A Train 30 causal axis models and quantify the ranking reversal under shifted commands
+154f92c4df0981b0867198ff24d1e8c09ce6da0d,2026-12-15,1,AS-009H Cross baseline trajectories and action effects and set the next validation priorities
+75dfc535027dfc9cbbbf7e4239c3ae583d86d72d,2026-12-16,1,"AS-P03 Register the common drive, new condition splits and decision criteria before scoring"
+a33b43c1b04183028db6254ce44dcd15f7b911c9,2026-12-16,1,AS-010D Generate 144 independent simulation parents for calibration and confirmation
+fc827ba295f47cbae54bccebbc3c72385ffe0b0f,2026-12-16,1,AS-010Z Match the simulator command hold to the shared 17 ms model clock
+ffae5c9e525304b1d1cf52fad8b843d1ec6a1602,2026-12-16,1,AS-008NB Audit all released NeuralActuator backbones and replay the three-platform benchmarks
+5e82617464305aaae69ae449bb28c9afe602db81,2026-12-16,1,AS-008NC Train the full official Transformer on a shared drive and freeze the two prediction panels
+2449d2d2d63112bb54bba1164815e123e364ee55,2026-12-16,1,AS-010V Report the failed joint criterion on independent parents and matched execution clocks
+91f3c4ee2099d586492860a605f67451a038202b,2026-12-16,1,AS-008NR Exercise the remaining SO-101 weights and separate missing configuration from backend drift
+96da75771b77ff51732240bae53ded1dd4ed800f,2026-12-16,1,AS-H02 Check the AK60 board and telemetry requirements before procurement
+0928b5d1a389cd4d3f5c80e32b6e3569132704ff,2026-12-16,1,AS-010T Align training labels with the 17 ms clock and freeze both fits on 96 further parents
+d537e1675ec919a7fcd5f7334bf375a8bb3ba655,2026-12-16,1,AS-010W Compare training clocks on matched parents and retain the negative fusion result
+291a2d2deea26c67d3011952d14eabd7604eefbe,2026-12-16,1,AS-P04 Predefine matched factorial interventions and joint identification tests
+6995b0d9aeb171ca4cd8d7f32e130088c372f8bd,2026-12-16,1,AS-010JD Isolate four factors over 48 new simulated parents and 20736 branch responses
+b55774a217219ce08e883b3b0b34ee0c3e4c853f,2026-12-16,1,AS-010JI Replay 48 identical cut states and isolate 15 individual and coupled perturbations
+35dd234e2a21efa6d27d0483d75f43182c33fdea,2026-12-16,1,AS-009JN Refit full NeuralActuator and causal kernel controls with all 120 received samples
+7f90d2518b66647c65ce0b58cc63678650342ce0,2026-12-16,1,AS-009JG Implement differentiable two-inertia identification and verify gradients through both optimization steps
+bfb8caa282a82e256ed22a4a384520e6b8f2b1bb,2026-12-16,1,AS-010JP Quantify local parameter sensitivity after projecting out eight hidden-state directions
+2364fbb0801373dacd6c6643584fc4472497237a,2026-12-16,1,AS-009JT Train grouped physical queries with differentiable refinement and freeze all factorial predictions
+ac39cd3a4a17166bcb03b934c1fc0f85059f164c,2026-12-16,1,AS-010JL Check recovery of hidden states and distinguish parameter direction from magnitude
+d6db9524f0da448264377422add23dfea55bd62e,2026-12-16,1,"AS-010JV Report paired factorial, shared-decoder and optimization-budget results with measured latency"
+4fa3c724cb76f1ab67a8f88ba1aeca19340f1fb8,2026-12-16,1,"AS-010MF Isolate friction shrinkage, damping and nuisance parameter confounding"
+2b0b9b4aaf2e111be2390f5708c3210a6b50978b,2026-12-16,1,"AS-P05 Lock mismatch sources, shared solver baselines and held-friction criteria before scoring"
+e28e76d95384201c8478a887ad2bf184fe26835b,2026-12-16,1,AS-010MA Localize initialization failures with paired resets of the frozen Transformer prior
+9720a1e37fbec9ccce56a60316513603a321bbe5,2026-12-16,1,AS-010MD Generate independent matched transmission shifts and withhold the friction law
+ef6b21c46e1d58ac971fa775d520e843653abcae,2026-12-16,1,AS-010MX Separate the inertia initialization effect from the regularization center
+d5633fd1fcb604c759cbc6160c8ca068e3cafbe9,2026-12-16,1,AS-009MN Refit the official single-axis network and a causal kernel on paired mismatch sources
+6a0adda0849ac95436bb362242b76e8265c49ee5,2026-12-16,1,"AS-009MG Add conditional information, torque residuals and a differentiable adaptive history solve"
+75e20b7a8f4441de6b6c6f3d24e2fafff949a2ed,2026-12-16,1,AS-009ML Freeze 32 mismatch prediction runs and lock both preflight digests
+a92998e2dace79bbb06d0ddc1298f344b9941e31,2026-12-16,1,AS-010MV Verify the held-friction panel and isolate the gain on compound mismatch
+1d548ca0b371546fe198baa39a780837cf127cac,2026-12-16,1,AS-010MR Quantify friction compensation by switchable residual directions on the old matched data
+c3bcda538e30c0adbca6a9f8a5d661e3f8ceda24,2026-12-16,1,AS-010MS Extend the learned solvers to six steps and update the evidence and research priorities
+40bf1d853798457ac77b59d1a803516460e4e694,2026-12-16,1,"AS-P06 Register paired sensor and transmission shifts, orthogonal estimation, probes and feedback decisions"
+a2d3ae6fdc5393f8b596d28455623bf0ddf06697,2026-12-16,1,AS-010OD Isolate transmission and current sensing effects across eight paired plants
+ed50893d5b20fb4be4e7e937df43b52b98c0362f,2026-12-16,1,AS-010OP Generate reset-matched probe menus and verify prefix-only information selection
+24df514b98b86b4351919bb44779293336c058f5,2026-12-16,1,AS-009ON Train a matched decision target and verify the reused control baselines
+587bddb15a22cf48c39084ac30a983c8b911a17d,2026-12-16,1,AS-011OF Generate independent feedback rollouts and fix the reference gain on training only
+f968bd4798ac0d5c22eed7de8cad9af7ec6dd984,2026-12-16,1,"AS-009OT Freeze projected decision models, matched probes and five-gain closed-loop predictions"
+9d87c307a1ce425ae9159fa56a0dcdb79ea0883d,2026-12-16,1,"AS-010OV Score sealed nine-plan choices, probe effects and friction range compression"
+7387ec2f224436aabdd779d8618d64cb18ebc2a4,2026-12-16,1,"AS-010OX Separate stiffness, damping and gap responses with fixed current sensing"
+ddfcd2100af8ce861d209a7c8866d14a8aa2f28b,2026-12-16,1,AS-011OV Evaluate five feedback controllers and attribute missed gain decisions
+1822aa1048a79ac1c139988bd16ad34e7ff2b9e0,2026-12-16,1,AS-010OC Isolate three calibration channels across nine plans and five feedback gains
+37b7970f3a07d6fc0c4eb5b938348cde18d9ed28,2026-12-16,1,AS-011OD Decompose shared cost offsets and ordering errors across both decisions
+7a7ab1af3b36729d38dbea81cfb227f683bdb9ea,2026-12-16,1,AS-010OL Time synchronized nine-plan inference with distinct solver budgets
+181cff1dfffd6d485ab2977cf03798e92b7c0e8e,2026-12-16,1,"AS-P06R Record decision evidence, failed hypotheses and the next independent test"
+3a4dd1d198b0292e3e15081be3bef6e391137f11,2026-12-16,1,AS-P07 Register the held-out feedback test and matched calibration budgets
+000a53852329b0e806fd7f73b2f262fb1ddbfa06,2026-12-16,1,AS-P07D Generate new reversal histories and two held-out feedback controller families
+3013e956d228df7b280bcf17588431d9f18f702b,2026-12-16,1,AS-P07A Select calibration from predicted feedback decision value and audit frozen probes
+2d2ef49abc5ba14616af513a073b80ee2bdd413e,2026-12-16,1,AS-P07G Implement differentiable soft protection and closed-loop cost gaps with numerical checks
+7f0a94a2b801823e126527c85d37689e407f750a,2026-12-16,1,"AS-P07F Freeze 58 observer forecasts, three torque adaptations and control verdict criteria"
+b7e3b393c29e04766c2c906886e3b80c54a10c2a,2026-12-16,1,AS-P07L Measure single-history feedback latency and deadline misses
+5fad93db889b41ba5958bd593a5fa2fe92a87690,2026-12-16,1,AS-P07V Score both held-out controllers and verify all paired comparisons in MATLAB
+26a68db93163ce45b77db44e1c4ab2603038945f,2026-12-16,1,AS-P07I Attribute feedback losses to individual trials and gain errors
+69d8bec3c9981f1b4c31c484b08f5fad7f6ea083,2026-12-16,1,AS-P07M Bound the remaining control benefit of choosing among four calibration probes
+a643330d863ca0a3c414a800072af475ad90b091,2026-12-16,1,AS-P07B Freeze a standalone two-step gray-box observer and verify CPU and GPU decisions
+19ae9661868899da46a2d9419d7d0124eeddb465,2026-12-16,1,AS-P07R Close independent simulation and retain the extended gray-box bench reference
+11727b33fa15a4a4472cdbba6bea017f6a98f9b8,2026-12-16,1,AS-P08 Audit actuator assumptions and define a new firmware sensitivity experiment
+e542f8c1c62e24ee5c1eefe889b329d37b48fb86,2026-12-16,1,AS-P08T Separate first dispatch timing from subsequent feedback updates
+8f5aa53d4c8c10dcb7658ea0aec1beb8eece5fe9,2026-12-16,1,AS-P08I Audit matched histories and their interaction with command effects
+fbe2af88cb73ce75ab405617cfabb7dbbde3e36d,2026-12-16,1,AS-P08M Define one primary question and freeze a multi-model action-response test
+482e07a4f2b2a85817abd5271147dcc1920a3ee0,2026-12-16,1,AS-P08S Generate paired firmware interventions and continuous feedback for two prediction times
+5f9a3790ff865e553335b72a4fc4ebcc4bde8fac,2026-12-16,1,AS-P08W Freeze action-conditioned rollouts before and after new observations
+3030fb1fe7c6c34000e2b7f5168f923d37ee018b,2026-12-16,1,AS-P08E Lock frozen neural and gray-box observers for the same five action plans
+3e406da958118dce5af697540849f994fd002222,2026-12-16,1,"AS-P08V Measure action response, rolling correction and uncertainty under servo mismatch"
+3c093258dea602a23dc4b2c5be18985d0aecfbe4,2026-12-16,1,AS-P08EV Compare frozen encoders under the same actuator rollout
+0c8f8d72a89612d206fae788361b3407b7f6e6e7,2026-12-16,1,AS-P08B Check simultaneous cost-gap coverage and fallback losses
+95c4acf1e7930fe940811fe65f66db2c00d00618,2026-12-16,1,AS-P08D Audit public teleoperation records across held-out motions
+c39bb893557cd1f60b32556a4329337d6cd2dea4,2026-12-16,1,AS-P08X Define matched-budget compositional tests on three new servo combinations
+e401b88785c91c00962c960073a9b94a23b91a23,2026-12-16,1,AS-P08XF Freeze equally sized single-factor and combined servo models
+20d2175f313b1034e70f06793dba934642d533cd,2026-12-16,1,AS-P08XV Evaluate compositional prediction and retain high-gain counterexamples
+0ac12bbf6f08113d04e1348080af1b1f1487b363,2026-12-16,1,AS-P08H Freeze matched histories and seven command interventions for hidden saturation
+64a4dbd69c546fe80bc1d0d78ee412acb1f8a2a9,2026-12-16,1,AS-P08HV Bound action-dependent ambiguity for identical measurement histories
+f9bf6ff8cbac6fa7c727105a96737c76fd03d2a7,2026-12-16,1,AS-P08O Freeze independent-noise calibration using the other preload member
+0163e4be467b00696511c484fe8f6717d6851d30,2026-12-16,1,AS-P08OV Correct observation mapping and test calibration across reset trials
+37a07c35e1ae3bb90febd9b9ad8770c23cd536a7,2026-12-16,1,AS-P08N Freeze a fresh two-limit replication after the telemetry correction
+7abd81c01fd3ec8c47d1edd272f7a2c5bbd72529,2026-12-16,1,AS-P08NV Verify calibration transfer on unseen pairs and report the failed joint criterion
+1e299ca48311862f690cb78d982d0fb9924074e1,2026-12-16,1,AS-P08G Illustrate action-dependent ambiguity with an offline interactive figure
+8f79059feadea80092ec1207e576253dfb864cd0,2026-12-16,1,"AS-P08R Consolidate the actuator world model question, evidence and falsification plan"
+89edf190e56275e095cb1c149bd19188530e4850,2026-12-16,1,AS-P09 Separate hidden limits from recovery memory and audit action choices
+7e974b1d708bded74a6cf2fde3788e8c3c40c287,2026-12-16,1,AS-P09V Verify public motor and arm histories and correct the video evidence
+d7eb47901096770794712ea240a1a9a54c5e9e6c,2026-12-16,1,AS-P09A Test current-loop state observers and lock an independent simulation screen
+dd0f970b0455d3b4b05d291fbae3337f6d8b6d0c,2026-12-16,1,AS-P09N Test frozen estimators on 128 new simulated reversals and report failed criterion
+2af2bda7bb3ff929e2ac63d3e655ec22be77521e,2026-12-16,1,"AS-P09B Compare history matching, branch error and decisions across 27 physical hypotheses"
+51b8ea8f205f61fe942c7f6682648650700ed659,2026-12-16,1,"AS-P10 Integrate actuator identification, Transformer dynamics and NX control in one study"
+faeae433ea92e2450d1fcec47786dd844ad5a6fd,2026-12-16,1,AS-P11A Audit controller headroom and test causal fork identities and decision coverage
+7e9d13e409d96a06a99956a34a2bc8da289a7fe4,2026-12-16,1,AS-P11B Unify the six research workstreams and add resumable offline checks
+8021936ad411b7633e3114687e8ba28176e9b2a0,2026-12-16,1,"AS-P11C Register disjoint parent splits, gates and six offline workstreams"
+0624a41643daf3d53595750fc83db93bf34e74a0,2026-12-16,1,AS-P11D Generate 43008 causal rollouts and retain the four failed task screens
+c98738cf201f7c0b9876ed8e33e724e21096f04d,2026-12-16,1,AS-P11E Train the sensitivity-aware multi-world fork and lock staged comparisons
+4e3f7e41fef16a9d842283d4cdb9c83ab205113d,2026-12-16,1,AS-P11I Rehearse read-only bench metrology and simulate 8064 PiPER-H branches
+0983e1af54cbd63f0dec386e8d4396f643290a34,2026-12-16,1,AS-P11X Cross-check the servo in MATLAB and JAX and diagnose the clipping derivative
+c1b13659a919a194f1e2382b5b27b088de3675e6,2026-12-16,1,"AS-P11K Benchmark causal feedback, CEM selection, host deadlines and ONNX replay"
+49f5a0dde56cb04809880285d56618e3b9c93bed,2026-12-16,1,"AS-P11F Rebranch after an executed prefix and isolate state, weights and RLS updates"
+bdd781859aa8004c3e0c9ade23b653b579265026,2026-12-16,1,"AS-P11IG Compare joint attention, topology and inertia bias in six PiPER-H splits"
+3180fd89587645784fd9fa7c881f4ca5b1770817,2026-12-16,1,AS-P11M Score 75 interim checkpoints and audit joint coverage and actual fallback
+78773288a606d8731e4361d9b791924ac924196c,2026-12-16,1,"AS-P11P Validate 24 public-data splits, physical estimates and recorded-input limits"
+617b36214b2c001f75c53cc9c8b60fd31f599322,2026-12-16,1,"AS-P11IT Compare zero-label, short-calibration and retrained arm transfer"
+2775c95bf17e1ce15afe61db882161020d0ca62d,2026-12-16,1,AS-P11H Separate hidden integral memory from changes in the optimal action
+bc951ceefee1d22edcd22306b817662e6974c3fa,2026-12-16,1,"AS-P11IB Connect read-only reference, clock and reset files to paired scoring"
+fd074892c850d467fc4be362019d2c469bdd1365,2026-12-16,1,AS-P11R Replay 12 rolling controllers and time the complete host prediction path
+cd0d865da95c2f0a8a67ce8bfb4f72bd5403d05b,2026-12-16,1,AS-P11IT2 Compare selected and final source weights under matched arm calibration
+4b9d043efbcda1b99b27a6015e1990542ca6eb20,2026-12-16,1,AS-P11IS Test calibration subset sensitivity and matched-label ARX baselines
+467de7e0cda9ec1d7b6eb2604ac672cb6a531f21,2026-12-16,1,AS-P11S Account for early cutoffs and deadline fallback on the four-thread host
+599de9f352d3dc04ce4c95d20b537711879c3c49,2026-12-16,1,"AS-P11U Compare all 96 worlds, analytic retrieval and action-value reductions"
+80071c738b9613f3a65739e7caceb3af03dea733,2026-12-16,1,"AS-P11V Audit scheduled inputs, numerical restart precision and local error propagation"
+355a16a5b5cebc139e21bd84c1c83848f3575cc9,2026-12-16,1,AS-P11L Replay the nine frozen P07 weights with the official encoder adapter
+1afa6ed229ad52945a3393d7c5b283133717659a,2026-12-16,1,AS-P11PT Evaluate frozen simulation encoders on eight real-record panels
+f98a141e05acc607ffabe3daf2f5b74a462a27b3,2026-12-16,1,AS-P11T Compare 25 CPU readouts and fallback at common latency budgets
+4dc7233a691f807309a600f0148bf54980ad4b3b,2026-12-16,1,"AS-P11Y Isolate checkpoint, innovation and sensitivity effects within the fitted network"
+7d5a96c0e229f7fb024e2b70bc2e19696c2b133b,2026-12-16,1,AS-P11W Verify 1.5 million updates and the final selection and coverage outcomes
+39e7028c57f48cca8d4d115d238b1f8b57425cd0,2026-12-16,1,AS-P11Z Publish the six-line evidence review and offline results browser
+39ee238317aea8bc226a34ad5cbf402a636d70e2,2026-12-16,1,"AS-P12A Register paired decision tasks, inference changes and timed control comparisons"
+32f7741d6f919410581e0397d1e88ec657bf2171,2026-12-16,1,AS-P12B Isolate sensor age and paired decision ambiguity on 1024 development parents
+a2ba33efa1c3583ee9e91005b58a727fa668bb54,2026-12-16,1,AS-P12H Test matched integral memory under constrained and free release
+af9f7880ceb33f308deb2f3e187ea98a4281d01c,2026-12-16,1,AS-P12Q Replay frozen relative-risk policies on 256 new development parents
+0e78a24d822906fe9668a2d96a81683097c5d13a,2026-12-16,1,AS-P12D Fit four plausible firmware explanations and freeze the new development replay
+b2583d730c3c49183dbe8ac20e8cdbd56cb7ce26,2026-12-16,1,AS-P12C Replan over two-stage actions and account for delayed feedback and missed deadlines
+bdaae771aa395d406719809a07233988e7beaa37,2026-12-16,1,AS-P12HF Decompose latent reference state and conflicting matched actions under fresh feedback
+0ee2fcc6c316c52e97b4eae8f27faf0d384b60e5,2026-12-16,1,AS-P12R Replicate delayed decision gates and separate controller mismatch from history value
+a5d307046bb96931d2793d52a315c4e9fd4d5d25,2026-12-16,1,AS-P12CE Reproduce two-stage gains and share exactly equivalent rollouts
+403f7819977c7f5b0867191b6bc2ad67d7607865,2026-12-16,1,AS-P12N Separate signed physical corrections from attention and action cost aggregation
+7749237449d871761cf12e7f603ad66a05b12082,2026-12-16,1,AS-P12CEL Contrast matched trajectories under two host load windows
+2c71077d2dd8ed8ce58868698c05257aa3006a03,2026-12-16,1,AS-P12J Measure the value of command memory with a one-bit direction control
+2fa3f5e986032dac137027d62deaadb0f83cbb1b,2026-12-16,1,AS-P12S Test signed response under matched encoders and a one-coefficient physical control
+27cefd0b76991ff2d79bca5de64c15ff5ebcbac9,2026-12-16,1,"AS-P12Z Integrate gate replication, signed-response diagnostics and paired timing evidence"
+f0618f00ba40832f41cfabfce220a43a4a83e0a6,2026-12-16,1,"AS-P13A Register fresh-packet gates, integrated closed-loop budgets and shared model failures"
+103333556e4dfd5c7001b994df0784a551450bd0,2026-12-16,1,AS-P13H Lock pressure-order pairs with fresh feedback and a fixed precision replication
+982c00137c6827f41c86a4de6b8b22c568e779a2,2026-12-16,1,AS-P13B Test slow actuator memory without resetting the continuous history
+286ec19e940addfb08a498cc72664e0f55d6025f,2026-12-16,1,AS-P13HR Replicate fresh pressure-order comparisons and retain small matched strata
+e9979e11236e67dd3425c71c15c0394bdcab24f4,2026-12-16,1,AS-P13BR Replicate slow memory and register a held-out bounded-gain menu study
+d67b3eb0bdda356e72835a01ddd4d7ea9e3f0f16,2026-12-16,1,AS-P13HP Verify fresh paired mechanisms and expose clock dependence across 2048 parents
+aac0e7caf58e9247f0c0c9eda7b2fcaeda6f3419,2026-12-16,1,AS-P13E Integrate continuous fits and signed branch effects into one causal planner
+52c2c6f6134573eda6438d337d16afa5f12ab1dd,2026-12-16,1,AS-P13HM Test bounded reference relaxation and lock an independent 4096-parent repetition
+95f4d3ab252e40232f7d0aac1628efa47a1efaf7,2026-12-16,1,AS-P13Q Verify calibrated regret and account for missed actions and fallback risk
+d05ece029aad6a9e93cbae76f099253f1701e87c,2026-12-16,1,AS-P13QD Test unsupported actions from independent delayed dynamics against GN4
+aa11a20d800fe29f001810adef333f186fa86b15,2026-12-16,1,AS-P13HMR Replicate all four tasks under fresh shared clocks and retain unmatched timing cases
+8a1796fa346d1d564f8799209f9b284b42c0ace7,2026-12-16,1,AS-P13C Compare complete feedback paths under two fitting cutoffs and three timing budgets
+c2acdbea2450feef153370781606fdfb8034ed9e,2026-12-16,1,AS-P13CS Measure a phase-specific reserve and directional correction under overload
+66dee40eb7ffffae781cf262f56084d789d97065,2026-12-16,1,AS-P13N Test learned signed sensitivity routing and freeze a new shared-error comparison
+726758c2c8a2ca70e2510498d3eca4ed23fa78d9,2026-12-16,1,AS-P13CM Connect the fresh-menu task to matched feedback and remove negative gains in a separate trial
+1b4252e2a47b38caaff957bf0bdc9082eb73310a,2026-12-16,1,AS-P13QF Recalibrate regret for 49 alternatives and measure actual switch failures
+4dfb47d67d027a6d253cc70e6fc8b42a479936c9,2026-12-16,1,AS-P13NX Test posterior evidence routing against matched temporal pooling and GRU heads
+1751e1cbe65ebd6fa3ba59a879afb6cbf75718a7,2026-12-16,1,AS-P13NM Train and ablate shared trajectory corrections on the fresh seven-gain distribution
+4f37f15123a1f0d8eaabd24142a7b588eaf5ef57,2026-12-16,1,AS-P13NR Evaluate fixed 49-plan corrections and switch calibration on 1024 new parents
+0a9a690fa05debbda58798a0194ea228dbf54750,2026-12-16,1,AS-P13NRL Roll neural policies on their own feedback and audit near-ties across devices
+fa0586cdbefd0c930f7b52bd56cf447df401cac4,2026-12-16,1,AS-P13RT Measure secant approximations and reject late neural work on live host clocks
+b376ebd468e737c6a21a8820e3534dfddda9ed0f,2026-12-16,1,AS-P13QS Test learned switch ranking with parent-level thresholds on two further roots
+9b453e1961e0ad23ac488bb02889295ec4a1e583,2026-12-16,1,AS-P13V Verify public scores and add an offline decision and timing explorer
+4062df1103bbf7ebf0605b73e50c30edeefdd2bd,2026-12-16,1,"AS-P13Z Summarize conditional gate recovery and separate planning, network and deadline effects"
+60e65b751f67415a07f729266f401487241bbb7b,2026-12-16,1,AS-P14A Register causal feedback interventions and budget-matched lightweight controllers
+e6102b74705a232456dfbb26381dfca8b56b076f,2026-12-16,1,AS-P14C Isolate first-stage and feedback effects with replanned one-action interventions
+f4ab20fb3065a5d1f9885bb5a10b56edac41ad1b,2026-12-16,1,AS-P14N Train compact action heads and verify native posterior sensitivities and numerical ties
+d4f6e585542f3332176f7fd37990f0e049945ada,2026-12-16,1,AS-P14Q Measure costly switch suppression and observed tail losses with feedback
+3932edbeee37f7df07cde21bb2f3fc9102f276f8,2026-12-16,1,"AS-P14I Test independent-clock matching, causal buffering and command support under strict access"
+26643d30fbf40212335145e1a7f37ca596fad060,2026-12-16,1,AS-P14R Compare fresh-feedback native policies with matched GN4 plans and real queue deadlines
+4ec6d855c0e81b78fb8ef7be4a05c7d0b27f65de,2026-12-16,1,AS-P14E Refit matched readers with 344064 feedback interventions and compare deployed actions
+c7d290248acd9ebf2ac2169bdc365ede61c07a85,2026-12-16,1,AS-P14S Check eight-lane dynamics and exchange measured fallback schedules causally
+ecd290e4c3825596569396caa1d5222938164096,2026-12-16,1,AS-P14W Pair CPU implementations and replicate early identification on a separate development root
+300c6d69378968b43ad87df7877d66340eeeea01,2026-12-16,1,AS-P14B Precompute only command-conditioned bank responses before full 200-slot GN fitting
+4371b642b7ca7d19c33cc02e351eae095b579777,2026-12-16,1,AS-P14V Add reproducible public checks and an offline timing and risk explorer
+c5ea2bdfa7b59b3b53f525b59b42acf0f317141d,2026-12-16,1,"AS-P14Z Report matched control evidence, operating limits and reproducible continuation"
+f6ff05e56e4ddf25b61397262e33504071d13eb4,2026-12-18,1,"AS-H03 Document AK60-6 digital bench supply, wiring and static acceptance"
+af85ba4aefb435285c046a2809d0634e532827f8,2026-12-18,1,AS-H04 Specify the 1 m Orin NX USB-A to USB-C cable and AK60 force conversion
+67aceadf811beacefd92bcbdbb3fed5ffa7972ec,2026-12-19,1,AS-P15A Register large-scale latent dynamics and counterfactual comparisons
+08b07023cda98bd0e5857bc6b04c1d9b1c038f08,2026-12-19,1,AS-P15D Generate counterfactual trajectories and train scalable latent world encoders
+81911796c079ed3db08aa9494ce9aae587880f07,2026-12-19,1,AS-P15M Compare five Transformer capacities and matched dynamics ablations on the development panel
+f1eaa79a810dba2501aed9dca6773ad1909ea73d,2026-12-19,1,AS-P15F Freeze latent worlds and compare equal-budget data scaling and distribution scoring
+89227914e7aa15056f254588042d4bc8547ee6af,2026-12-19,1,AS-P15T Report locked counterfactual comparisons on fresh and shifted servo families
+08346067f16f78db9037eed164a3729afa3fd537,2026-12-19,1,AS-P15R Verify independent feedback trajectories and reintegrate learned states and coefficients
+a31c6f3eba3c5f43e2c08140f28c7c04925cc3bb,2026-12-19,0,AS-P16PLAN Plan feedback-aware counterfactual decisions and defer execution until P15 closes
+c65a93bfd7ee63e3c90dc1df8d2f0f566d1c90ff,2026-12-19,1,AS-P15P Separate trained path reliance from retraining and replay three-seed feedback
+218709e6917af2e3145a3d7da2b06c18a637fd6d,2026-12-19,1,AS-P15O Isolate hidden controller and command-channel errors on open development panels
+1a24cd514bddd1ef6f98e06f9d74af784f6bf977,2026-12-19,1,AS-P15Q Probe identifiable command dynamics and repropagate on two new simulation panels
+999c138556e1fa1f75f7d6146a4059c52b4c80b4,2026-12-19,1,AS-P15X Evaluate matched eight-pass capacity limits and explicitly propagated hidden states
+e9de90e2658975a6eabd595a99a00ed45ff9ac0f,2026-12-19,1,AS-P15H Recheck eight-pass feedback policies on a separate 128-parent simulation panel
+349514398eb916cf027542f6600d026dafed7bdf,2026-12-19,1,AS-P15V Publish offline model scaling explorer and reproducible numerical verification
+64b4c2b211248f6a74b4094b0c5940657171d8e8,2026-12-19,1,"AS-P15Z Summarize matched model scaling, closed-loop evidence and remaining limits"
+bac110ec80ac5b3f66823b0c6f82d0e272bd23c4,2026-12-19,1,AS-P16S Reconcile the final P15 evidence and register the first offline diagnostics
+d88d3eb5f0710113ae13f12876d32c937b25b5cf,2026-12-19,1,AS-P16AB Rebuild frozen prices and separate first actions from 43008 feedback interventions
+b3ae85d967c410eba0f51b996f7b15546a768a21,2026-12-19,1,AS-P16C Test matched one-step feedback and inspect delayed action observability
+bc3a2c790bc5e3052256a4e50ffb6d777f626470,2026-12-19,1,AS-P16CR Report a negative 96-parent repeat of predicted feedback and freeze this expansion
+14701999d53f762cb32b2b35a8c81e0ed3ebd2e3,2026-12-20,1,AS-P17A Audit prior evidence and register causal drive and control comparisons
+fa0030d343f0a9e5cf941e61e0ee6877abd75595,2026-12-20,1,AS-P17B Trace command clipping and received action separation across 16 interventions
+4b98b21478328ea70c8ba5d3924efaf9a85987a1,2026-12-20,1,AS-P17C Freeze seven drive controllers after matched replay on both prior panels
+b76e85640e33293ed1a0adf6bf5fcec0767b67b4,2026-12-20,1,AS-P17D Compare drive-aware control with matched search and frozen neural policies
+94a9c19de896d22ffca445c35d09ae8ff109e726,2026-12-20,1,"AS-P17E Stress four operating conditions, evaluate neural delay weighting and freeze a risk rule"
+6e9f623814c007b6942f7f1b103f45b686c9c10d,2026-12-20,1,AS-P17R Recheck the frozen history switch on 512 paired development parents
+bf3edc6bbacde17a1d6644e18ceb66bd3d9f62b2,2026-12-20,1,"AS-P17Z Connect the full study history, tail sensitivity and interactive policy interventions"
+37b84fdb506cf1a1f6dadd7a961cb68af47b0696,2026-12-20,1,AS-P18A Register single-actuator interface and off-catalog control comparisons
+63c24560bcb4fa308a305cd399bcd83ba4c2ac8e,2026-12-20,1,AS-P18T Freeze single-axis simulations and specify torque versus current tests
+33fd872397bdb3523884b3804334ec9aacf2e75d,2026-12-20,1,"AS-R19 Define the single-actuator world model, identification and control claims"
+d45861e5a3929f741af6d695394f37413e4e6bd0,2026-12-20,1,AS-P19A Register the local single-axis benchmark and freeze paired checks
+5ee16ca668f46b2ab44ee4fc6307374b08ed9321,2026-12-20,1,AS-P19B Benchmark actuator model order and preserve initial integration failures
+ae129d089e7f0c45e291b560c1aa95ebf8c664b0,2026-12-20,1,AS-P19C Deliver unified high-resolution single-axis benchmark with full MATLAB replay
+61120bf69fd705158aa5da9b787c0bb5078a94c6,2026-12-20,1,AS-P19Z Compare matched mechanical replays and publish the single-axis benchmark guide
+82f6388df4e8503963f5097f5e2f0527c8cbe2bc,2026-12-20,1,AS-P20A Register coupled electrical and mechanical MATLAB comparisons
+f67d2a3ac1f00de18f3a7aa907cf4692db540edf,2026-12-20,1,AS-P20B Implement the MATLAB coupled PMSM and compliant-drive simulation ladder
+b01885e2c36d149de88f115f0e52b094c992e9a8,2026-12-20,1,AS-P20C Compare the four coupled simulation levels and audit electrical sensitivity
+39e5db959b705fd462dabfa662ec592be8b78754,2026-12-20,1,AS-P20Z Verify closed-loop switching and package the MATLAB actuator simulations
+56ef36795be53820b6cf02a5487a02de7d927e2c,2026-12-20,1,AS-P21A Lock a paired four-tier protocol for identifiability-guided history attention
+b884ad294fa8609704773f86305826dda4ddff7d,2026-12-20,1,AS-P21D Separate four-tier training histories and build projected mechanism evidence
+333a11d1c54faf63e6f98c0dc9f5446a155102d8,2026-12-20,1,AS-P21F Lock the physics mixture and paired training ablations after CUDA preflight
+54a3bbb53824702930903cd921dc6d0e4dcbc789,2026-12-20,1,AS-P21X Register four held-tier training folds before neural scoring
+f4b5b828ab61e7389543fea670977ca4ba44129e,2026-12-20,1,AS-P21M Report three-seed mixed-tier results and frozen history interventions
+8d9404b400a8dd8b930809dbd3dd7c03c09aa71f,2026-12-20,1,AS-P21H Preserve held-tier generalization limits across 48 fresh neural fits
+b18a82d06260fd8748f412a3a5acf1a6fce5a096,2026-12-20,1,AS-P21G Test mechanism gates and measure the four-world hindsight error floor
+6127eac3321c2536d4bb9c1f99f8353a6727110d,2026-12-20,1,AS-P21V Validate bounded world voting and replay frozen models under paired friction changes
+d447228f47ac9ebf890fcb5119cbf970bc65bbcd,2026-12-20,1,AS-P21Z Summarize the paired ablations and provide an offline evidence viewer
+107a1a55526504109229f8ec24aa9aafb4be3068,2026-12-20,1,AS-H05 Document unpowered Jetson USB checks and AK60 wiring before R-LINK arrives
+e660f4d3ce5515229e0d1b3255a72bde8543097c,2026-12-20,1,AS-P22A Pair new L2 parents at two feedback densities before testing corrections
+c82d368d11bed4b48c4dfda56111be9f582ec31d,2026-12-20,1,AS-P22N Record unpowered NX adapter verification and prepare static log checks
+3b56edd1ee715c6cbace1a2acac1715ef7697f0c,2026-12-20,1,AS-P22F Condition history corrections on physical estimates and test causal response filters
+bd480f2603c27033de292061648e2421e6dbf183,2026-12-20,1,AS-P22M Preserve new-parent regressions and isolate response corrections under sparse feedback
+ce21e86090403c28bf6101e288bbfc4887948e32,2026-12-20,1,AS-P22Z Distinguish bench supply checks from AK60 startup and log final verification
+eecbfd368ced218f256d57f101acb33d3eb0c030,2026-12-20,1,AS-P22R Preserve silent negatives and verify periodic AK60 status at 50 Hz
+55fc1c02decfafa81d46ad197312932c01b8543d,2026-12-20,1,AS-P22S Record persistent NX setup and test timing ambiguity in paired offline simulation
+a006c25e9abadb12dc3f70a3426c5005e8e869da,2026-12-20,1,AS-P22W Separate reported drive timeout behavior from static receive evidence
+ec2576ba3f1f77f21fb4a4f22c129b0f726442c2,2026-12-20,1,"AS-P22D Verify unloaded AK60 motion, early stop and continuous feedback against CAN logs"
+1e697bdfbb851a088c2684690a2da7b8d22acb81,2026-12-20,1,AS-P22T Audit three unloaded repetitions of four AK60 motion profiles
+3df3c2526aae1bd8f11e94872a9703e46e7ca0e0,2026-12-20,1,AS-P24A Register an independent direction test and a conditional speed ablation
+6500a347ea089ffdc2c493a6bfcd37f9c09258db,2026-12-20,1,AS-P23H Keep new bench data in the project and verify the relocated P22 snapshot
+19e3d88e52feb444687f5ac073a91b5cc8041b8d,2026-12-20,1,AS-P24B Distinguish speed information from memorizing repeated AK60 settings
+79b85120407a3785394d9fc5068ae644ec2b220e,2026-12-20,1,AS-P23F Record three AK60 chirps and multisines with timing and quantization checks
+63be74b104fd5a8ea1bbc026a8150e507641bea4,2026-12-20,1,AS-P24W Test causal AK60 prediction across chirp and multisine recordings
+9210c358a2ae0b7b419e5b1cf39d53167cce5bb8,2026-12-20,1,AS-P23M Verify six bidirectional AK60 boundary crossings and long-travel speed integration
+57b5cd5eb2717941173a2dde58c062c9d693bd82,2026-12-20,1,AS-P24V Reconcile local and net speed integration across nine AK60 traces
+5ed7a2443b3a48afdf8af4b195e91e1fd8aec0e2,2026-12-20,1,AS-P24M Bound scalar correction gains and measure decision risk on new parents
+194632d9015294df78bcbfd72b597f63fd02a7b4,2026-12-20,1,"AS-H06 Plan AK60 load, external measurement and multi-day thermal pilots"
+ba1235ff40990b135094b43c637837f765f782a3,2026-12-20,1,AS-P24R Test which four-world improvements survive a change of parents
+a89abf0b5dd000f31b7404deecd010d4b7fcaa60,2026-12-20,1,AS-P24Z Reconcile the evidence and narrow the next identification study
+5dc4e1c4646f344aa75707f84869c689d199ba02,2026-12-20,1,AS-H07 Scope single-motor tests and verify an open gearbox temperature trace
+72ba624a5798668a9113d933dec215777a343b0e,2026-12-20,1,AS-PORT01 Support independent travel and archive checkouts with verified offline replay
+e4ee8e8452206028a6a3de2071497be81fce8057,2026-12-20,1,AS-PORT02 Record two-way transfer and offline checkout acceptance
+cbef5b6274d426087e773e428b8b3133e12b8139,2026-12-20,1,AS-P25A Publish pending P18 evidence and AK60 GRU baselines and define state replay
+7a33de13a057b1381c2fd9a75eeff6f3d4fd4e44,2026-12-20,1,"AS-H08 Verify local public data, reuse KR300 MAT files and flag NAD split overlap"
+c00869e3505d271ef16660fca60f19c1267d6a85,2026-12-20,1,AS-P25B Reconstruct actuator state and isolate harmful drive-limit corrections
+0fd72e57f4af722824996bc7a78ddc51d0b24a1e,2026-12-20,1,AS-P26A Lock joint drive identification and a new state replay development root
+3789d575d6f39b8e4ab570ae010fc9876ba8da7e,2026-12-20,1,AS-P26B Train and differentiate four coupled drive hypotheses through physical replay
+6feb05894fb088429b9bc99944caa0127962775b,2026-12-20,1,AS-P26C Quantify drive recovery and marginal value of state updates before retesting
+44119f5cc58f508885835110939b6641795ba585,2026-12-20,1,AS-P26P Refit ten external development panels and withhold each thermal speed
+8ff438930ecd5f1fc92a92a6702cc1327ab41c1e,2026-12-20,1,AS-P26R Retest joint state reconstruction on paired dense and coarse histories
+e240055054f2f5c4d14699b7bed38cf6700bc1ed,2026-12-20,1,"AS-P26I Audit joint drive classes, identical histories and prediction versus decision errors"
+8d7531bba002c621297f2856ebabdc53d9d44ffe,2026-12-20,1,AS-P26Z Deliver offline world forecasts and check raw checkpoint bytes
+f4961320415567fd3acd34be7e6030a38f324738,2026-12-21,1,"AS-P27A Lock activation evidence, causal action sensitivity and paired development conditions"
+28a5f007903fbcb6b0dc981691b053623ce74c93,2026-12-21,1,AS-P27B Cross frozen weights and dynamics to isolate cancellation and gradient error
+5c4d825d5cec8c04e3d3e2eb80460b2f16a98976,2026-12-21,1,AS-P27C Specify an independent frozen-vote repeat and two locked controls
+ae9ce3bb642dab8b1a3b4f8d877c365293c1191c,2026-12-21,1,AS-P27D Integrate activation evidence and prefix-causal sensitivity into world forecasts
+274136f8b949907954892c16ede1120951238e90,2026-12-21,1,AS-P27E Separate excitation regimes and audit conditional amplification through limiter switches
+ec5f9fb7081a069ecdf91eeedb938dcf49e80616,2026-12-21,1,AS-P27R 复核冻结投票的修正收益与选案反例
+89947ed473773a9d0ba11f30c1a7ad8b7db0f32f,2026-12-21,1,AS-P27F 固定共同投票估计物理更新与候选门控的独立贡献
+12e753a2e225572eb7e016c4351dfe259d4b7e3b,2026-12-21,1,AS-P27G 配平输入次序后按108种驱动解释对齐限幅激活与释放
+e1d80fd795f52af74e24ba5c08be239d1138ac32,2026-12-21,1,AS-P27P 复核十个公开面板对时延滤波与两种限幅的联合依赖
+eddb7e42407b30fabac3c65e5a604f5e3fcf7b78,2026-12-21,1,AS-P27N 检验108档辨识信息在普通历史和物理世界重分配中的作用
+452a0d098f8f16b4cb20cb38758bab83539ed828,2026-12-21,1,AS-P27M 用混合到达过程复查稀疏辨识和重分配失效
+55f03a6ded0e2f9bd12b52261ba331d71227eddd,2026-12-21,1,AS-P27Z 复核99份训练结果、选案极端反例和第三阶段研究方向
+ab8db4bcd4adceb3c070c31cb93fd82702c7c054,2026-12-21,1,AS-P28L 登记六项开发对照和独立仿真根
+671c16312e5e3aee157cb4231be32968620ac4db,2026-12-21,1,AS-P28AF 留出激励次序并重训公开面板的六项移除对照
+d6988abe9b71e5e3f7828c842c8fd00166bbf932,2026-12-21,1,AS-P28B 复算AK60逐帧时间和跨波形反馈预测
+4ee22320cebf83d641d5c4ea132b6518cc390ed4,2026-12-21,1,AS-P28CDE 复核互补物理假设、分阶段训练与同换案预算风险
+1358d5a0e880011dc76a8d884b2b858c8b04599d,2026-12-21,1,AS-P28R 在两批新模拟父上复查换案并校正继续训练预算
+78c7656e312d4b5970b29921f162fb3afed1b47a,2026-12-21,1,AS-P28Z 分离动作代价聚合的贡献并核验六项实验结果
+4b59619b226f7e4230d8d03e7fcb01c1c8472ac5,2026-12-21,1,AS-P29L 固定逐世界计价与四批新模拟验证方案
+7eaef951052fc5edebd119b4ed9873319123db05,2026-12-21,1,AS-P29EF 复算空载AK60与十面板的幅度误差和高运动误报
+28caef1d75dc7733840ed4b730bbe0ccd64e0ad9,2026-12-21,1,AS-P29AD 在四批新仿真父上验证逐世界计价和共同续策
+95dabd556f943b06649571e24e6593f882a4dc16,2026-12-21,1,AS-P29BC 检验动作影响筛选、连续机械修正和价值学习
+2e363c2891ab0a061684c8a94670d9a2ba0debc8,2026-12-21,1,AS-P29R 完成四个额外常规模拟根的两项冻结复核
+d4bf32fe4da03b788f60a43984f2aab55dfa0ea8,2026-12-21,1,AS-P29Z 复现选案极值、核验训练资产并汇总第三阶段结论
+52ca418d3ca3cba6292b4ab6c6205d90103e14f5,2026-12-21,1,AS-P30L 登记预测决策解耦、风险与滚动控制比较
+17b656da018ad22073fa1e45f7bb12de4ce5126a,2026-12-21,1,AS-P30EF 复核AK60峰值漏报与十面板的逐轴校准
+fe7524a834facdf109115a587a2c31daa91179ac,2026-12-21,0,AS-D57-1221 核对并归档 P15 匿名仿真评分
+dc21106115a4d891011bda8229585b8eea095f32,2026-12-21,1,AS-P30ABC 验证价值风险解耦、同换案预算和物理覆盖
+d7eb4ec30c7122d9066051d2771508ba114124fb,2026-12-21,1,AS-P30D 在独立物理分支上重选并比较电流与饱和代价
+782ae3fb7cef951b19982b8bca5890391f02ea0d,2026-12-21,1,AS-P30R 固定组合代价和动作对修正后复查两批新父
+6cf778134b35fed2f091e02715d79431617b055a,2026-12-21,1,AS-P30Z 核对单条推理、八批模拟和扩容后存储清理
+88926768510e641b5ae51ae9aa2bcdf9c354e772,2026-12-21,1,AS-P31L 登记多拍动作价值、负载和时延测试
+4e40c989348ac38bfc6f99c4d18748b90a5ced42,2026-12-21,1,AS-P31EF 复查AK60反馈新鲜度、误报和公开跨负载峰值通道
+39065c1cfb838c7a1b44d2ace2b2accd7224f003,2026-12-21,1,AS-P31AB 用真实执行后模拟分叉监督动作价值并检验回退
+59393be9a05945687fbf5344cfdd75f979b306f0,2026-12-21,1,AS-P31C 复核轻重惯量与传动外载偏移的三目标闭环
+3ed0ecde99c273abc2f134f0c4294513879d555d,2026-12-21,1,AS-P31T 核对原生单拍控制、反馈去重和定周期延时
+2cfdebb87d8066a89c3a1340f2636a41ad8d0db6,2026-12-21,1,AS-P31R 复核独立重载和外载突变，登记连续改案与时序压力对照
+7c61968ab2c0e4e6a853d19d0dbb5dd956696c4b,2026-12-21,1,AS-P31D 复演不同收包和超期模式下的连续改案及强制回退
+bf94fdeaffa76483606f3469de0e057f7286cb72,2026-12-21,1,AS-P31Z 汇总三拍多负载控制与超期反例，核验训练输入、重建和清理
+e600fe9ec992926465c8889cb0a3ef0e9fd5cb91,2026-12-21,1,AS-P32L 固定执行时序、联合辨识与多拍价值实验对照
+7506fe19055c2556bf1da5cabdb65745ac604ee9,2026-12-21,1,AS-P32F 对照实际记录中的辅助反馈滞后与峰值漏报
+8e5d12f2f7e23bc087855c714e2c3d87316690ce,2026-12-21,1,AS-P32X 登记参数与后验交叉复核及同历史状态交接
+9c23290f72022a9cc7d4bd5e97700a4783fa2884,2026-12-21,1,AS-P32CDE 联合辨识六个物理坐标并复演冻结续策的整段价值
+d8012c282bebc7c57510adeb85c0f08446686f65,2026-12-21,1,AS-P32R0 固定新工况下的六拍价值与联合世界对照
+88380ee598c1c3649880b309c880f50011bf2151,2026-12-21,1,AS-P32AB 分离慢辨识与每拍选案并检验联合更新、交接与超期
+0fb3b9e2acbbe7a02b4086563d31e9fd6bde7092,2026-12-21,1,AS-P32R 独立复核六拍平均收益和联合回写的负结果
+6a213b6551cf59d813b34573e910eabbf79e34ec,2026-12-21,1,AS-P32I 按首处分歧强制复演并定位联合六拍的反例
+2f320b61b9f2ef7889088b1b895384b7c34b8f5a,2026-12-21,1,AS-P32Z 核验全部结果和状态缓存重建，汇总六项判决与复算入口
+c8b6d9a1ba536091ef6c6238a371a6e3d95f0b22,2026-12-21,1,AS-P33L 固定分组辨识、连续状态与六拍风险验收标准
+139a30afb36b890515dfd7e874bd6e6436f7cbdc,2026-12-21,1,AS-P33D1 保留全放行结果，登记受限风险和共同前缀审计
+9a4ebe94c2f1f2647f7cfeb68278c9faf4f23a0f,2026-12-21,1,AS-P33AB 检验切线保护和驱动机械分组，登记风险与状态重演
+35be04ab835111e6123d1f9dfec81d2e9b6f3b34,2026-12-21,1,AS-P33CE 对照共同指令下的七案排名、历史状态和延迟测量重演
+b1839daacfaa585c01ab3eba0338244dfcb3be95,2026-12-21,1,AS-P33F 核对 AK60 和公开记录的后七拍反馈校正及预警
+167e5b6b2248c67464a8dbf52e439968d5952315,2026-12-21,1,AS-P33DR 限制六拍大额误选并检验状态校正、在线复演与控制时限
+f481818cda44006ce7054012559f5e06753a9003,2026-12-21,1,AS-P33Z 汇总耦合辨识和六拍风险，核验缓存重建与清理后复算
+5409bbfcc3e87765d39b872575c47e1dd86cc3c4,2026-12-21,0,AS-R34 提出单电机世界模型重构与未见控制器验收方案
+a3064045b165c0f7aab334ebceea024590f065b5,2026-12-21,0,AS-R34B 以 AK60-6 和 PiPER-H 六轴实物控制为目标重构研究方案
+25cee08b7441f1323c7297bdb28d19c421256dc2,2026-12-21,1,AS-R35B 确立机电世界模型重构、单轴换向与六轴协同牵引研究阶段
+7b4c4ce6d8f2cefbaf1663ae03be8f78a4c4e345,2026-12-21,1,AS-R36B 统一异构执行器组合架构、双平台阶段与 AK60-6 到 PiPER-H 的迁移验证
+f6eb66cee42f35e0b7cf50635eff19d1cbd00b27,2026-12-21,1,AS-R36L 固定异构机电模型、双平台验证和离线开发顺序
+ba4d943033bd5e219631e2fb49d085807b1b14bf,2026-12-21,1,AS-R36A0 核验三域测量与连续状态仿真余量
+e8152a41d4140b6465e5341abb08d6c6524a6620,2026-12-21,1,AS-R36A1 分离连续状态与驱动误置并核验整臂几何和迁移首批实现
+e109388338dd2650a4c9dc7859c34524bc9d6064,2026-12-21,1,AS-R36A2 复核四档标定和两结构单步迁移，保留岭回归与角度反例
+42cf178f21449a522f0df4d899a631a17685f2fc,2026-12-21,1,AS-R36A3 对齐成对损失并复核六轴换姿、测力和卸载代价
+5ffc0f162a77c7aeacc819139b47644fefb8da68,2026-12-21,1,AS-R36A4 核对全部迁移检查点的16步回放和新父上的物理分支截断
+762c77ee6af4e5624e91217dcdcca636ef5a3255,2026-12-21,1,AS-R36Q 固定多步配对设计并启用离线自动打分、续跑与逐档发布
+3a7b0d39d0b9658d52dd0435ed2c94a07e2081bf,2026-12-21,1,AS-R36A5 在8192个新父上核对换被控对象后的迁移退步与轴矩漏估
+024f9a53a118c533ae69bb170f3be59b7f41f62d,2026-12-21,1,AS-R36M1 汇总四步训练与12条标定的来源对照
+8821725aa82af8f17e699f8e9990cc8e2bfb12e1,2026-12-21,1,AS-R36A6 复核16组信息干预及多步清单收尾入口
+5f9f65300e0b0194af4e92badd32d85f1b940545,2026-12-21,1,AS-R36M8 汇总四步训练与96条标定的来源对照
+7daf08ee15ddf5bde5215b5c2be6cd6d4826666c,2026-12-21,1,AS-R36M2 汇总四步训练与24条标定的来源对照
+53b9273ab909cd4333f4567e6dfc3027b983f83c,2026-12-21,1,AS-R36M4 汇总四步训练与48条标定的来源对照
+ae394f09aeebcfae8b2e3731085202d72714ea8a,2026-12-21,1,AS-R36Z 汇总四档多步训练与时间错配对照
+59a51b180e37da2202672ce0ae5e13c7b1aa11e0,2026-12-21,1,AS-R36D0 第二轮结构与数据来源的开发对照登记
+4f274859c6ca378f3994295a761f49269716d020,2026-12-21,1,AS-R36D1 核查四档模型的峰值反例、事件读取与世界覆盖
+07689ea5835a3d90e143fa83a7526e702c805dc0,2026-12-21,1,AS-R36D2 复原历史均值并配平时间反转与符号对照
+dcd7466d704880580fe26de48d542831ef00d766,2026-12-21,1,AS-R36D4 五种事件读出重训与120个目标适配的峰值反例
+7f62499808005a9f84360d190f208c8331984014,2026-12-21,1,AS-R36D5 扩展物理候选、随机替换及校准分层复核
+5d82e62a2ee94fbabb77010bee8c8f3c65e09202,2026-12-21,1,AS-R36D6 按轴复核峰值迁移并冻结历史通道做反例诊断
+ed4e31cb12f0df5998541a243f4988b988b0a836,2026-12-21,1,AS-R36D3 48份时序负对照与跨设备电流知识归因
+70d9d2e9922b8b0564289a51483cfa487c09f169,2026-12-21,1,AS-R36D9 整类运动留出与相同峰值读出检验
+58bd4299faf58372d68f75a7870b89023b36ec4a,2026-12-21,1,AS-R36D10 定位未激励关节的外推并配平随机主干
+bb176b5d1e3c69879d71950b3058ea905a69d9ee,2026-12-21,1,AS-R36D11Q 锁定四步峰值损失的配对试验
+136c1647f9fbab07a11a8f745f191b6de2d92499,2026-12-21,1,AS-R36D12 用本轴电流幅值建立无需预训练的峰值对照
+944fc45710221c828223c0924bb4690dd0e9b7fb,2026-12-21,1,AS-R36D13 分开检验AK跨波形预测与跨设备条件增量
+1e95a7eb4ddab6464fbe8126843d9c94de9d4b73,2026-12-21,1,AS-R36D14 在本机强对照上配平主干与预训练来源
+d2fd17e1afa2b058b6afe26448e75f25385c74bd,2026-12-21,1,AS-R36D15 分离物理状态校正与选案遗憾
+679fee2c3a984f15d7a7f2e294ce25af94ce28b0,2026-12-21,1,AS-R36D16 整种AK波形留出后复核时序信息是否进入主干
+b0c7904438d6ac731ea0d31e00816c66e19747f1,2026-12-21,1,AS-R36D11 72个峰值辅助头及144个逐轴配对复算
+8db71f20072f34650653bfe2aaaaf5d5b803cf6e,2026-12-21,1,AS-R36D18 拆解峰值高估与时刻偏移并复核计算差异
+1797ddace7886846d256ca4126058c11a3e9ed9e,2026-12-21,1,AS-R36D17 修正验证索引并按同一时距检验跨设备电流迁移
+c26aafa8f4d7e27779b41171d2c7753673679996,2026-12-21,1,AS-R36D19 拆分轨迹与峰值读出并复算四档基线
+0f094256d5eb48ddba27dbd5d6ab4f767ede9d6f,2026-12-21,1,AS-R36R1 固化第二轮判决、双输出基线和接续核验
+e19c0b59005c085ec171953b9efff92cc340be82,2026-12-21,1,AS-R36E0 登记机电方程残差和五组权重迁移对照
+b96ca6ff1ba4764c7a2d060d21cf8ddee8ca590e,2026-12-21,1,AS-R36E2 生成四组独立双惯量父和三案连续参照
+062c4ac39151c29eaaf37615f9d79261d7eeadbc,2026-12-21,1,AS-R36E1 枚举五组跨源替换并重训目标读出
+af3526b57d141fc75bce31bbee11fbf79542967c,2026-12-21,1,AS-R36E3 把驱动与阻尼残差写入可微双惯量状态转移
+19e7690471b86f7826bbf92be976c05996bf08a0,2026-12-21,1,AS-R36E4 训练33个方程内残差模型并核对普通与随机主干
+28ebaf40ed8a804a0f566e7f60bf1aeecf062847,2026-12-21,1,AS-R36E6 细分首个因果块及标定量并登记新种子复核
+451f7304c2053b3f2c2a4a4fc3d4dbe934f2e3bd,2026-12-21,1,AS-R36E9Q 登记按时间和测点加权的可微物理更新
+4d0bd1f1eafc81601e7e59a6167caf78d49d67e3,2026-12-21,1,AS-R36E7 六个新源种子复核首块及V和输出投影的移交
+2db20a3a951716b400cf23ecb7f1a477a050bf2a,2026-12-21,1,AS-R36E8 配对拆开时间队列与不可预知外力
+dbff611d529a7be768481e7530c6c66fb7fb75ed,2026-12-21,1,AS-R36E9 验证测点加权进入物理求解及三次非线性强对照
+ed47ea5ab9a17fa60a59a8053e0cb236548dead7,2026-12-22,1,AS-R36E10 恢复后核对冻结网络的新根与迭代预算
+cd3fb4871dba6cac5fb007d8a2d9620aba9d9a62,2026-12-22,1,AS-R36E11 补完断电前的MLP与GRU对照评分
+f1f6b720fb7ebe3d684e461f5e7c385914b94114,2026-12-22,1,AS-R36E12 交叉检验初始估计和后续用权并登记新根
+927d111a572773309f9fcd24524d8077bcce286b,2026-12-22,1,AS-R36E13 两组新仿真复核首次用权及迭代后释放
+54f2cbdf773fde66c6b81d9671025198e0eb6145,2026-12-22,1,AS-R36E14 核对单父与批量推理耗时及后端选择一致性
+d6b8db1408626b6859ab1a12b03cc60ee260f301,2026-12-22,1,AS-R36E15 等标定量复核AK首块对未标定运动族的增量
+d76801c69e92a5005f5663ec22a38b5bd1457930,2026-12-22,1,AS-R36E16 分开评价未知方向、错误脉冲假设与选案风险
+cf456102b690cc7da0748ce5b81b50485ffdc675,2026-12-22,1,AS-R36E17 验证延后反馈、提前卸载及相同历史下的反例
+601b5ec4efcbee065634ff6a17ea1ceae1947e62,2026-12-22,1,AS-R36E18 用两种受力时长共同判别动作及峰值负担
+d6993811ba5f51be71cd16ba0260ddbd8872c125,2026-12-22,1,AS-R36E19 跨十二种持续时间复核并定位第6518号父的反例
+de24f75b587c7708d45e9654fcd12bbc2c298298,2026-12-22,1,AS-R36R2 固定阶段2和3的证据边界及断电恢复后的复核入口
+d54f420515d9ce562f3e48ba191005ae961d2cb5,2026-12-22,1,AS-R36E20Q 登记外力幅度、持续时间、机电偏差与六轴分支
+bfcb859a6d50773660d6eaad802cd29cde34cef0,2026-12-22,1,AS-R36E20A 独立标定外力矩幅度与驱动、传动修正误差
+50e18db1ce1304ff1388fa5230fcc17f7a04ee45,2026-12-22,1,AS-R36E21 连接六组电驱、弹性传动和完整六轴质量矩阵
+a87215fd5355d5e8337351de2cebd6f8dafde60d,2026-12-22,1,AS-R36E20B 配平动作预算并重演幅度、时间和机电区间
+a4ea6136b9b4de6dd7283719c45a87a50fc14229,2026-12-22,1,AS-R36E22 比较六轴协同换姿、对角近似及提前释放
+fc8242c76377d37a43f6d1a9803127146e4038a6,2026-12-22,1,AS-R36E23 用相同半量前史核对六轴反馈与提前撤回
+25bcf6027a5b6057768d0aad09aecd52c8c727a7,2026-12-22,1,AS-R36E20C 联合估计受力起点与幅度并配平严格可选动作
+cbe31775b3a4af5bdc16bbe3cbe4e12909fa33f1,2026-12-22,1,AS-R36E24 检验六轴全局峰值、逐轴负担与严格否决
+e1c32fb926ac141f17227efc709e9f6ed8020ef2,2026-12-22,1,AS-R36E20D 连续幅度验证和相同十七案的反馈增量
+962b17ae903d5d12115d1303060ab364711eaf04,2026-12-22,1,AS-R36E25 用六维局部优化生成协同姿态并逐情景核验
+44928c5d08f8737bb9206d4dace9dc4b6719d7c2,2026-12-22,1,AS-R36E25V 固定改动数量与候选复核六轴积分精度
+5f9a7ebee172007a1354d36aafacc64cbbcda700,2026-12-22,1,AS-R36E20E 复核四十五个卸载时间并修正追加否决通道
+ae7c3c8471b9ddd968673aa0423903b79adfd5ba,2026-12-22,1,AS-R36E20FQ 冻结修正后版本并登记两条新根复核
+9bdb4c8e54c5f77e5c1ee74e2623444d8b7cd2e5,2026-12-22,1,AS-R36E20F 冻结单轴和六轴策略后换新仿真根复核
+e01a3d07bba01b588100739e4f019a8ab9653a9c,2026-12-22,1,AS-R36R3 固定E20至E25判决与六轴接续及回归核验
+7c8cbc8533ef85180aaf4575d938761843a937a5,2026-12-22,1,AS-R36E26Q 登记六轴学习型机电辨识与持续牵引独立对照
+2235136f1379659642dfe3188a60f10c1d716d7d,2026-12-22,1,AS-R36E26A 生成六轴耦合辨识历史和全机参数灵敏度
+d3696bb8152ec3955dd8c66d6cb496c3e1473a44,2026-12-22,1,AS-R36E26B 训练六轴联合估计器并复核独立轨迹和物理强对照
+24afca9342c47525b10c72650aeb825666a5529c,2026-12-22,1,AS-R36E26C 锁定被动弹性测力、两秒持续指标和配对动作预算
+a0dde2989ef44e7126ed8e9d35f89019d5966be2,2026-12-22,1,AS-R36E26EQ 登记十秒保持、突然松脱及独立时序压力复核
+4ed6545cb6cfdb26b60a0050c7b59df86916cdd3,2026-12-22,1,AS-R36E26D 分离六轴换姿和模型辨识的两秒持续张力收益
+5c9f90dfac7abe80220a389616effb42695a0998,2026-12-22,1,AS-R36E26E 复核十秒张力和联合覆盖并记录突然松脱失败
+5664099e671b5d49a583a13280138a18887e1d1b,2026-12-22,1,AS-R36E26F 新旧值根配平求解预算并检查控制差异来源
+b16bc84ab8c80c9cb2e79e0666b7cdec9c0b60a3,2026-12-22,1,AS-R36E26G 冻结原选案核对突然松脱与测力触发后的退出
+19714999b49ddcb7f0a14521f47d1b7154b99933,2026-12-22,1,AS-R36E26V 复核积分步长、长时反例与实际选案耗时
+4584da8f4cb1bc850f8908986387ffe33b3cc6c4,2026-12-22,1,AS-R36E26H 在同一动作上双路径筛选并复核十秒，两种退出均须通过
+d67c686fdf82c9eb555a03de5bee482a40d04594,2026-12-22,1,AS-R36E26L 在共同轴向力与握点位置下复核力臂及瓶颈变化
+241d24c67cf16f728bc24c9b7c65ee041fb1f230,2026-12-22,1,AS-R36E26J 独立根复核退出余量、十秒牵引和模型增量
+08e5980a2da52b7907e9e755f7b03d131f0f327d,2026-12-22,1,AS-R36REV1 核对科学问题、动作效应和六轴控制增量
+f9d7c285c4cb6f2e4b27a1eaab4f4ac18a73a5f6,2026-12-22,1,AS-R36ABC1 设计机电多假设世界模型、双重干预与控制验收
+7dcfde34a16e9641394bd3b5358f0c7c04542f09,2026-12-22,1,AS-R36ABC1Q 登记单轴信息价值与多解联合开发
+278c29717d8dfc18b8861b1f3a3f6493e0966e01,2026-12-22,1,AS-R36ABC1T 登记有限世界学习与机制配对
+f435b90ef54069bbef702bb93dd05872e4ffa848,2026-12-22,1,AS-R36ABC1V 单轴信息、点估计和分支反馈的第一次复核
+ba08f4f6265dda384752d3169a2b4df0c9392deb,2026-12-22,1,AS-R36ABC1B 完成 24 份有限支撑联合学习与复核前签收
+42801e78a8b218b3f0191be1952ad9150dea9fdd,2026-12-22,1,AS-R36ABC1R 同族与库外的固定版本复核
+9177f1623e0aa3b7f9d1d2595e11cad891eb86fa,2026-12-22,1,AS-R36ABC1LQ 登记十拍反馈的实际执行分支对照
+90fa1cc50cf1338f9ed1861e2ff95fe9170b7e90,2026-12-22,1,AS-R36ABC1S 配对连续条件下的世界覆盖与学习抽样
+9935d62607e0d92d338f12d490490e60ca507d50,2026-12-22,1,AS-R36ABC1L 连续十拍控制与反馈来源独立复演
+b4845ab8028d54597596262151a3296999fd1520,2026-12-22,1,AS-R36ABC1A 按历史分配世界范围及五组机电信息价值分解
+0b4d7fbc4664d1effaa2c8a9ec8651115b9f4570,2026-12-22,1,AS-R36ABC1O 分离惯量和限幅的七变量信息试验
+189260299452f88bcabd39d2b7664cab0bc09848,2026-12-22,1,AS-R36ABC1Z 独立复位标定、完整对照回查与单轴阶段结论
+e9dae43c0d4b70031d40d6d6620896d0c4071b55,2026-12-22,1,AS-R36ABC2Q 连续机电世界与零增负担控制开发登记
+6200c98e8ca99088d3a5fe20314fd952a82a9110,2026-12-22,1,AS-R36ABC2V 连续机电模拟与同等负担下的跟踪余量
+3ba8d62b992d050d31b47f5028ce755a5dfa7139,2026-12-22,1,AS-R36ABC2D 连续隐量、干预配对与学习前核验
+c233465f4c952412b7e5533a12e067ef3816378b,2026-12-22,1,AS-R36ABC2P 稳健物理点估计与八项负担反例
+9308f17b070b666511d12b76f3896c1ab97a1aff,2026-12-22,1,AS-R36ABC2A 主动激励的全段负担与信息动作上限
+2b0c02c6e93c61f12a8be5e16485e0cae55705ec,2026-12-22,1,AS-R36ABC2B 连续物理提议、联合训练和首批开发选择
+f7f603f591f411c7bff7bf2e56f7f3fda4ae4ba0,2026-12-22,1,AS-R36ABC2U 连续后验更新和任务内主动辨识
+abd9750f2bd03d4fe4f88e59f6fb04c7f95fe5ea,2026-12-22,1,AS-R36ABC2H 未触发限幅时的物理相容区间
+0cb40ef332f48c872a724f75ca6a3a35d3ab4729,2026-12-22,1,AS-R36ABC2I 连续限幅信息与逐点负担限制的差异
+2ca8b61e5b4ff03b260948327ab0483e6822d87c,2026-12-22,1,AS-R36ABC2C 反馈数值更正与控制器强对照
+7c444a9b631f9021f58a246f3ed76208ba36357d,2026-12-22,1,AS-R36ABC2F 登记相同强控制器的两根独立复核
+c4444f60d7ded7fcdda5a5d4da388eeabe47c01f,2026-12-22,1,AS-R36ABC2K 完成第二组 24 份作用读出并锁定复核版本
+d46ec973bf9fcdeac3a96f3c18ec040c323c6edf,2026-12-22,1,AS-R36ABC2R 同控制预算的独立双根与两拍反向案例
+402b4a49c46a641a59afb4098e5867dcf60f5f8b,2026-12-22,1,AS-R36ABC2G 十二拍更新与替换一拍的余量
+6a118ca37ce08de063c2e70a083931b711e13365,2026-12-22,1,AS-R36ABC2J 机制与首动作双干预、真实后续反馈控制标签
+854078a5752b8b7cbf1e3dc9f577909acc730a53,2026-12-22,1,AS-R36ABC2W 相容机电世界内的虚拟闭环与首次干预
+0df173ee7b3e0f6b0cb30fd4fde57d0068202741,2026-12-22,1,AS-R36ABC2T 控制时机与真实续策学习入口
+5e7210ea31191fa659946f68e0d9fa91e3a94368,2026-12-22,1,AS-R36ABC2Y 核对相同控制权限下延迟行动与继续等待的余量
+ca6d305e655b671cab79434ff1a5ece26411fff8,2026-12-22,1,AS-R36ABC2M 比较物理预报和专用表示学习干预时机的真实增量
+8dc0f4d561d7a511fb056fe4ab15ba1a5c5e9eb1,2026-12-22,1,AS-R36ABC2L0 登记联合限幅与漂移世界并验证可重复干预的反馈执行
+8f7650b0509d3e95f427426945fa6fd06f3ace2b,2026-12-22,1,AS-R36ABC2L1 分解逐拍反馈预演、时机、模型和多世界选择的控制收益
+59465e39963d41091f034d731ca9246143497312,2026-12-22,1,AS-R36ABC2L2 验证联合限幅和漂移的同史条件及带噪误诊
+2701f63a925c3c69da936217e3eb005ef7a0eaee,2026-12-22,1,AS-R36ABC2L3 对比联合限幅截面并实现有噪前缀的连续条件世界生成
+27589a6ba380955d32bda26f5e8fa6e814a93ae0,2026-12-22,1,AS-R36ABC2A2 在回摆期主动辨识并重建有代价的独立控制分支
+e60310991a1c2980046e90b32979f4411fbf46ed,2026-12-22,1,AS-R36ABC2L4 核对首次分歧和实际重规划引起的控制损失与交接收益
+28616115e3a982a1fc5d70908c74ea1cffb2d000,2026-12-22,1,AS-R36ABC2L5 核验 24 份连续生成权重与闭环控制前的全部读出
+4dd55d12e0d31fba3b06318ccd44361b6bc3a33e,2026-12-22,1,AS-R36ABC2L6 分离真实限幅、整机和未来测量权限的控制余量
+71f94231f5c85f457c7c120ad0ad18aa4ab83422,2026-12-22,1,AS-R36ABC2N0 实现整机机制条件分布和相关连续世界的逐拍联合更新
+70a6583f34e088f9ad8052d122e6f0c07d7c7e19,2026-12-22,1,AS-R36ABC2S0 预登记非同步负载变化与参数漂移的模拟对照
+66cc153ef481fcba4d8986fdceb98ad6b33c76d6,2026-12-22,1,AS-R36ABC2S1 核对同历史下的未来事件信息差并记录本轮暂停边界
+cd6918dd72f49dec3243864efd62ccebc6438335,2026-12-22,1,AS-R36ABC2A3 核验主动辨识的全段代价与控制交互量
+5ce0881f9cf0929a82cfe91617fdd10d6638ab87,2026-12-22,1,AS-R36ABC2C2 交还原强物理策略并核对首次行动与后续策略的分解
+bf03d874f2a3cda66a92032d68f65a249247afcb,2026-12-22,1,AS-R36ABC2L7 复核新报文对限幅水平及漂移率分布的控制增量
+2193059f2e5980bf22a9ce7a5df02ff735d6ab37,2026-12-22,1,AS-R36ABC2N1 验证整机分布均值与相同控制权限的物理及去对应比较
+ef2a981f868e970516987aa6e1892ce9cb4bafac,2026-12-22,1,AS-R36ABC2N2 记录相关整机世界对照中的跟踪损失与负担变化
+6c5a71085392a0dc06371c0d8d6c1ee252be684f,2026-12-22,1,AS-R36ABC2N3 核对 1152 片整机控制结果和同一估计器的三种使用方式
+30946ca99f4b9dc9fcdedf949805e18858afb8ea,2026-12-22,1,AS-R36ABC2N4 核验三种子整机分布和机制消融的全部结果
+902708879f94ad7652e520a7e6cddad9f49f3cfb,2026-12-22,1,AS-R36ABC2END 汇总 60 项控制比较和证据边界并按要求暂停
+74b434d7d25c117dee5c384a6d90e6c02914fb4b,2026-12-22,1,AS-R36ABC3D 从电机换向梳理自主预测、世界更新和闭环控制方案
+07ff021fa2be36f867bce9cee5f66d2f3632054f,2026-12-22,1,AS-R36ABC3B1 明确专用 Transformer 机电作用读写及单轴换向推演，固化研究接续约定
+5080458cf868831203df7e75253a1a24999230f4,2026-12-22,1,AS-R36ABC3H 统一研究交接与暂停状态，澄清机电预测、可辨信息和闭环控制的验证顺序
+9825e44964ffd59e185030e9c7a15c37cadf3a6a,2026-12-22,1,AS-R36ABC3I 界定 50 Hz 可辨范围，推导换向记忆与联合算法并保留暂停状态
+42286a15b62fc0c489bce38caef6e55a2351917c,2026-12-22,1,AS-R36P1Q 恢复 D57 离线研究并登记带载换向与松弛的强对照
+5ddb0e0c9d4180c3157fad0e3d89b6d8ba3053b2,2026-12-22,1,AS-R36P1A 实现 50 Hz 带载换向机电记忆、同输入网络和并行评分
+583a63d115403b8f0b668c30935a6620e3e74ec0,2026-12-22,1,AS-R36P1R 核对首批 27 份权重与四根负结果，登记物理分布修正
+8be624040f7428a1f572d6a4b25b972e00304b9a,2026-12-22,1,AS-R36P1B 在相同物理分布上实现历史证据修正与多种子比较
+b35a03fb408fbf80b9d9a0a6c5bb8b47f518bb73,2026-12-22,1,AS-R36P1C 复核 50 Hz 历史转折与分布修正，记录缺失输入修复和新根判据
+f57e2cce08afcfb8e7e24122ad9021ddcfe5386c,2026-12-22,1,AS-R36P1D 冻结权重复核四根，量化零点先验和独立标定排列的影响
+86e2a33d22370a490f698ceeca816474fd8db101,2026-12-22,1,AS-R36P1F 核验标定顺序对照和 69 份权重，记录 P1 结论、反例与复算入口
+9a81c2ecd2a026b34017ba6f7101afc25890539b,2026-12-22,1,AS-R36P1GQ 登记连续低频报文中多机理同时未知的 P1 开发折和强对照
+466f1d308404bd91dbd48672a5a2ff7c715eddc3,2026-12-22,1,AS-R36P1G1 实现多机理双惯量仿真与同报文双时钟辨识，登记主比较
+7c104f50e3e1fa5e8a8c8651451dbb3836fa030b,2026-12-22,1,AS-R36P1G2 实现同世界机理分歧传递与低频自主预报的匹配消融
+5c5bb1ef8a991c0189d404915d1a1aa6518e8ea8,2026-12-22,1,AS-R36P1GR 保存多机理首批负结果和时钟归因，登记共享世界证据对照
+b2e093c42a485086597e6cb923e1d45c4ec9b133,2026-12-22,1,AS-R36P1H1 实现多机理对称证据递推、时钟边缘化与统一分叉
+b58c516f71888c000ef295d74cd4ddb40245c6ca,2026-12-22,1,AS-R36P1HR 核对证据图、时钟误差分解和独立推理，登记机理范围试验
+72d51ae0dc09d6a1bb6a6400282e5a7f8ebdbcc6,2026-12-22,1,AS-R36P1I 完成冻结机理覆盖复核与双时钟误差审计，更新 P1 交接
+00af7120f845969941bc926a3827de9a302c7972,2026-12-23,1,AS-R36P1JM 复核旧机理范围并启动五十二万对象的多机理开发与强物理拟合
+7604fe74688b8203007044392e2cb21aefa5ef81,2026-12-23,1,AS-R36P1KL 实施共同传动状态更新和六路自动规模研究
+9d0cacbcc050c9f596fc1b7c365317047926b660,2026-12-23,1,AS-R36P1NO 补齐持续状态时延和预压松弛反例并联接自动评分与复核
+cec885a403251f503298adcd1bc480415011dd72,2026-12-23,1,AS-R36P1OR 签收60份训练与540组预测，记录联合更新的适用范围和反例
+52cd51c6dd9c6d5a5671ffb0863b861dc739b177,2026-12-23,1,AS-R36P1P1 扩充重载非线性和成对静置历史并分离拟合与验证报文
+429bc4719e9f9856fd39952ed7cb3311a13bd1cb,2026-12-23,1,AS-R36P1P2 联合传动引入留出报文和静置释放，按完整轮次训练
+35ad287fed9eb8d711f62759f6a7d7bddecbf127,2026-12-23,1,AS-R36P1P3 联接持续换载辨识、独立预报和逐对象配对复核
+a32bb43c659665d0fdd6fdd462cb66c1ed742031,2026-12-23,1,AS-R36P1P4 分离区间平均与末速度，登记新根消融和可变惯量物理对照
+21c025b3e06076cc5205110f6e476cb96761f1ed,2026-12-23,1,AS-R36P1P5 固定三种子主结果和换载反例，分开追查时变参考与残差
+beb9f90d43e462fc889edf35684d9f9fb0e29457,2026-12-23,1,AS-R36P1P6 签收34份模型与两批新根，核验过度修正、静置释放和连续换载
+c1df9cb6924621f4af2b5035567c28c1097208c1,2026-12-23,1,AS-R36P1R1 生成连续分叉配对轨迹并登记 ABC 同状态预测和决策检验
+e3729872432405f2902b8a8f86c23a93a51abedb,2026-12-23,1,AS-R36P1R2 统一同化前推进和动作分支，启动连续历史与双干预联合训练
+1806c0242d38a0198c940c667a1d12603687ed0e,2026-12-23,1,AS-R36P1R3 贯通探测证据、连续机电状态和候选动作的同源验收
+aef16d92d6b80200614dc472f3b5e28bb94bf9ed,2026-12-23,1,AS-R36P1R4 连接先验信息价值、等时探测和带负担约束的动作选择
+91ade23880e4236ab8e8c1deb70adc572c36d677,2026-12-23,1,AS-R36P1R5 复核连续主判，分解静置和换载的惯量证据并验证等价向量推进
+fe0442765e44fc5f63bc1ed6c29ab5c779b64a54,2026-12-23,1,AS-R36P1R6 验证探测信息能否抵偿动作代价并隔离 B 的控制贡献
+74f47a283a4b7f82ed6f7ea877bf6dafe753080a,2026-12-23,1,AS-R36P1R7 签收连续 ABC 的23份权重和训练推理一致性、信息成本与约束风险复核
+2b2df2ee9229ea7be0ed98ed15ac9ccf747852fa,2026-12-23,1,AS-R36P1S1 按方向生成机电证据、连续机制配对和负担可行性基准
+5d312763c71bfefaf879e75f88962960c60861da,2026-12-23,1,AS-R36P1S2 由可辨方向驱动机电状态更新并联合学习相对收益和负担风险
+8aa6df4c826cefab53786dcd0e101c66336aafa0,2026-12-23,1,AS-R36P1S3 冻结机理分辨、动作收益风险、等覆盖和独立核验的评分口径
+396a84ea72f7790678bac6e1bdace98b878f387c,2026-12-23,1,AS-R36P1S4 同父生成五种机理和等时探测，登记信息收益及八项负担检验
+6fa1eabfd917111cfd4c7aab96cc70b77b47815a,2026-12-23,1,AS-R36P1S5 让信息价值经过同一 B 和 C 决策，提供两阶段计分与接续入口
+da8678914275db87d948c427b2e24ac6c9c658cc,2026-12-23,1,AS-R36P1S6 核对逐拍状态和八候选决策，保留 GRU 风险与长静置反例
+26d765c790b81b8e9de80658951788581a826a91,2026-12-23,1,AS-R36P1S7 复用物理和神经状态，登记逐方向写入干预与同父最高风险阈值
+d411be751fc496cdafcedff945c3d64ce7c7a2e1,2026-12-23,1,AS-R36P1T1 加入静置中机理变化与未知时延，核对不可预知变化和同源历史
+ecf2f2fdb16049bcb904e2420dec79493c523967,2026-12-23,1,AS-R36P1T2 连续保留多机理物理解释并核查首个可复现轴矩峰值反例
+940093174ea29be16fb11354cbef77de54da4f96,2026-12-23,1,AS-R36P1T3 将多机理状态写入、坐标变换和逐拍越界学习接入联合训练
+5ba758e6dfa670a41f52f9947e2949c0f154c77b,2026-12-23,1,AS-R36P1T4 复算六套物理参照，隔离不可预知变化，修正同分父排序
+6584da526f562395b356ff8b0780eee9292471a4,2026-12-23,1,AS-R36P1T5 以等时预报、六种真实未来和同动作屏蔽检验主动信息
+8dbbdaccfc3a741fa77452aa371eafe5335f859a,2026-12-23,1,AS-R36P1U1 核对时钟等价、采样误报与帧间漏报，隔离碰撞随机流
+ddcda1d2c803bea141e6c0fd518ce0270d6e1b2b,2026-12-23,1,AS-R36P1U2 按同一时钟解释生成连续响应，联合评估采样负担和帧间风险
+7ac9912ed1270fa7faac3c312b1f6b1bbaac6e22,2026-12-23,1,AS-R36P1U3 按相同时钟和动作锁定最不利风险的预报、校准与核验
+79955902b6ddec8840e3840bb9915e50610881a0,2026-12-23,1,AS-R36P1S8 复算主组预报和决策，记录相对 GRU 获益的十四个条件及长静置反例
+21b3e0b704c99f7ffc45b8c0ba91da4508241afd,2026-12-23,1,AS-R36P1S9 统一当前 ABC 联合时序、D57 会话和历史批次交接入口
+766a642f2ad2c27717f2fbdf9201e4697b57da6d,2026-12-23,1,AS-R36P1S10 分离探测动作与报文收益，核查保持和重启时的写入反例
+7e9f7864184ea3673503b1b22e3e3c84c00dde69,2026-12-23,1,AS-R36P1S11 锁定本轮接续清单和结束后暂停要求，交接现有逐拍核验接口
+ff896c52fe7705a6f5131225c30258358ab8d2a0,2026-12-23,1,AS-R36P1S12 收齐本轮静置记忆与提前决策诊断，保留负结果和暂停边界
+207eefcd1026171c402249e4d65beba042caab0f,2026-12-24,1,AS-R36P1Z 完成本轮 ABC 终审、消融与风险核验，暂停 S、T、U 等待审查
+376799fff263dca1ca477c12a15f1150d960dc4a,2026-12-24,1,AS-R37A0 恢复离线联合研究，登记机电状态与未见反馈律并行计划
+e17a0e985cc2682b6db5064d5ee33b183b36e534,2026-12-24,1,AS-R37A1 复算同史控制机会、首动作及静置后可见证据
+ba54c056986e0cb632548924e575abe9b1912504,2026-12-24,1,AS-R37A2 建立可分支的独立机电仿真与变长八路径状态
+0413b595599b74e3eb9813effc44103b7355a292,2026-12-24,1,AS-R37C1 将四种留出反馈律接入虚拟电机并锁定一秒预报
+9d898e3d24085f36f60985312421ef7ff3932534,2026-12-24,1,AS-R37B1 重构八路独立机电状态与同信息学习基线，登记三种子训练
+1b7299ad418b813cd82f8af6527a0e86ab23e5ae,2026-12-24,1,AS-R37C2 核验一秒反馈预报、控制律选择与跨批自动评分
+3309c9dc26a4b8b533cdbdb7b6c2bf77b180d307,2026-12-24,1,AS-R37H1 补交旧六轴仿真入口和 E26K 的四个失败组合
+1a7818c27630ac10ef503c42261c97b22bcd2f9f,2026-12-24,1,AS-R37H2 核验旧 S 训练物理中间层的逐项恢复和保留项
+5d38314c1a01d90d5078d3e187feb20f43acb233,2026-12-24,1,AS-R37H3 记录旧缓存释放并复核原训练与评估输入
+11474b4bf81a36cfd12686db4aca1caa8fd604dd,2026-12-24,1,AS-R37P1X 固定同父历史，独立比较预载位置、静置时长与重启报文
+ec37a36426611ecebb311b3230a34a92aedc5094,2026-12-24,1,AS-R37C3 实现受约束连续参考整形与首动作反馈仿真，保留先导失败
+e612e28008fd6e409a1f47522e5040311504dfd4,2026-12-24,1,AS-R37A3 检验等时行动的信息价值与闭环负担并冻结分支
+39f56f3a55bcdc7db1b973a869dfab81ac3d39ec,2026-12-24,1,AS-R37A4 分离提前动作的机械贡献与净信息，核对所选动作负担
+8251d9b137aff82cc32b538aad77a7e7977f8a24,2026-12-24,1,AS-R37B2 登记首动作反馈作用训练和同预算交互消融
+744072e226023e560869be7a4c6e0f94e4f3d922,2026-12-24,1,AS-R37A5 核验同史下共同控制机会与报文到达后的可辨性
+9b902d67ea3c138efd6a90b6c60e295e4f783303,2026-12-24,1,AS-R37C4 将成对反馈监督接入新任务与留出控制律评价
+a73de22c6aebec61041c729ea090b99f7a2c2509,2026-12-24,1,AS-R37C5 按五项回合复核控制自由度、模型替换和尾部代价
+b9bea1d94f476e045ff1453ab3e336c913ef5fd0,2026-12-24,1,AS-R37P1Y 复核同父静置位置与重启后作用变化，保留时间混杂
+39d3bac12f17139b1bc82206d2e910b9d4df8f40,2026-12-24,1,AS-R37A6 在相同反馈序列上区分时钟、采样与帧内代价翻转
+992021c848abd30b3df1f57e9fcee4ca5096d91a,2026-12-24,1,AS-R37A7 让查询时物理状态更新只读取已到达的实际报文
+1f6a0d4d80bfb670864995d48c89d2544d208451,2026-12-24,1,AS-R37C6 按同一相位估计帧内电流与传动负担并验证控制取舍
+e324abe5d19efbeb68887625ccd6c6f2cea28273,2026-12-24,1,AS-R37A9 核实重启后的更新时点和查询时物理修订的反例
+a6bd0f48c4352d090da53b7a7778edae3ba670d2,2026-12-24,1,AS-R37A8 将物理更新时间干预接入已发首条命令和共同反馈续策
+9d96aeb22e0db4fa64dd391eb722452acc96a7f7,2026-12-24,1,AS-R37A10 复核同一反馈下的及时更新价值与作用误差
+b10a9596378184c40aded84d54d6501e0fae6c01,2026-12-24,1,AS-R37B3 交付单实例连续虚拟执行器与自定义控制律复算
+c567942410353bb25f8976d4da8c015d0a73e994,2026-12-24,1,AS-R37C7 核对五个开发根的帧内估计和实际越界代价
+2fbe833f255a323607aa8da30f5c86c3c53a4f11,2026-12-24,1,AS-R37B4 在八种决策时刻学习双侧机械状态修订与解释质量
+9977eb90dd76de13c4b19e6128dc2926e543a488,2026-12-24,1,AS-R37B5 锁存任意更新时刻的反馈预报和首动作，另路核对时序
+e6864a303e9f2d71decd0e3a635d13e6253bd0cf,2026-12-24,1,AS-R37C8 把每拍的机电状态更新接入保留后续动作的预测控制
+e0d8ff80dcc512318410115e1d20e2f7e7a4d49d,2026-12-24,1,AS-R37C9 逐次还原替换控制方案的得失和负担变化
+1115a37e8cd821c4cf7bff7e207d7b0c7c22c6c8,2026-12-24,1,AS-R37C10 核对留出反馈任务中的预报差、实际收益和负担
+32f46bdc6be9f463d75310fc7a83d3ffda3253fc,2026-12-24,1,AS-R37P2A 按登记主判核对三种机电预测器，定位共同误差
+d3adef21a5e355652063b4667099c5b5da0cccc1,2026-12-24,1,AS-R37B6 复算机电修正的区间量与末端量
+61889a42fbcb924a7582f115938964749ad2d77a,2026-12-24,1,AS-R37B7 用同一观察状态比较区间内力积分、常量和直接修正
+1610e3954d5d8cbfd0fc33c6ccc67c4106ed5aae,2026-12-24,1,AS-R37B8 为区间模型预留新设备父、三个反馈律和联合算法检验
+081097dcb55ed78c97211bb80b8bf4d2a5207e33,2026-12-24,1,AS-R37B9 把任意时刻的状态修订接入区间转移，核对完整回路
+ebfadcc59af6a0d4c2c1d1b79fb2dc9b706644de,2026-12-24,1,AS-R37A11 分别衡量已到信息、提前更新和额外主动信息
+02e39f4073fd9d81bca751332d0b6d72d83b882e,2026-12-24,1,AS-R37C11 核对完整控制交叉、帧内负担及四个新任务
+dd961fa32753fd022334ec0854dc01ff2350a76f,2026-12-24,1,AS-R37C12 在新开发根上执行控制器与机电转移的配对交叉
+1e899ed4093a220fd170aaff7e557b1ebe274feb,2026-12-24,1,AS-R37V1 复算全部主判，识别同历史性能区间与计数平局
+01deba239fe99b80c6d6102f193edb5522467ead,2026-12-24,1,AS-R37S1 打通单机状态更新、区间机电预报和后续策略继承
+ebca9cc075cb9411f8b0ab2466758c00e9ffb86a,2026-12-24,1,AS-R37C13 让计算期间的控制纳入反馈预测
+1aca995f8abf0c2f14057992dc640213b3a264b3,2026-12-24,1,AS-R37H4 核对旧数据依赖与公开副本，释放 E26 复算临时文件
+7e70f71831ff997d5b6b49e8a85279880afc576c,2026-12-24,1,AS-R37V2 把主对照、控制取舍和接续入口整理为可复查的图表
+1b86af8101670cc8a568ccbfd19bcb9de3ed6847,2026-12-24,1,AS-R37V3 把扩展实验和单实例重算接入最后核对
+2d2c38b8f83a7b42835a671ef3f0f0ce348d8283,2026-12-24,1,AS-R37S2 逐一核对单实例六个有效版本与三套控制律
+f62a1b515e980a582a8007b9c55392e5a825b578,2026-12-24,1,AS-R37B10 核对 48 项状态更新比较，定位排序与负担的影响
+000f90c636d3d2948e635b99b06924bc70f26016,2026-12-24,1,AS-R37C14 在同一闭环控制器上验证世界模型差异和策略继承代价
+f3293c0d1969d8a77f0c7b104b33da9489085d2b,2026-12-24,1,AS-R37C15 学习每帧电流与传动轴矩的峰值和均方负担
+19c62e28c7df3dd97d8eef7a1f54fbc5fdc16a0c,2026-12-24,1,AS-R37C16 锁定独立反馈的负担预报与真实决策比较
+17343987edee6167aabca7fb68debe708f8f6ca3,2026-12-24,1,AS-R37C17 接续相同运动预测下的九种代价估计与连续独立执行
+9d21c9cf75ae6c7f468a12da057fd0c54f460707,2026-12-24,1,AS-R37C18 复算快慢反馈下的应用时刻差异和单实例完整时延
+867efd55c484158a2192e3380c6da31c2b378f4d,2026-12-24,1,AS-R37C19 核对帧内物理特征和动作交互对独立反馈及首令的作用
+e2850dc663c86dc5426a06b5e022619f29da3b3d,2026-12-24,1,AS-R37C20 补充同样推演等待期的物理对照和求解迟到复算
+b102935b68e50201032b66bc899e302b59be458e,2026-12-24,1,AS-R37C21 同样处理发令延迟后，分开比较物理方案和实际求解开销
+e708cccd907a0d3748ec565c01453a868e2985fc,2026-12-24,0,AS-D57-1224 归档 R36 的 P1S 与 P1T 合成开发评分汇总
+1ebace14a0712071d2cf143a84be0cc1e48fa230,2026-12-24,1,AS-R37REV1 完成联合算法科学审查，核对闭环增益、条件风险和技术签收
+e5b6c4107a27efa5b7ec27df57b377689aefb9c0,2026-12-24,0,AS-D57-1224B 核对训练依赖，收起 R36 历史输出
+a830f4fb97734d8161b723b4553c2e2bd67a8d2e,2026-12-24,1,AS-D54-1224 | 核验并归档 P13B 合成工况评分

@@ -1,0 +1,649 @@
+path,bytes,headings,first_heading
+AGENTS.md,9932,6,ActuatorScope 协作约定
+README.md,102641,30,ActuatorScope
+RESEARCH.R36B.md,3466,3,ActuatorScope 开发入口 · AS-R36B
+RESEARCH.md,14704,14,在发指令以前，预报电机会怎样带动负载
+docs/01_独立立项建议.md,5481,6,神经执行器模型能否预测未见控制器的实机表现？
+docs/02_文献与分区.md,11871,9,神经执行器独立课题的文献核对
+docs/03_候选方向与评分.md,5404,6,研究方向取舍
+docs/04_理论算例与验证.md,9157,5,从执行器误差到实际闭环表现
+docs/05_第一阶段执行计划.md,10167,8,第一阶段｜先做一个能预测换向的单轴执行器
+docs/06_单轴台架国内选型.md,6927,5,第一套单轴台架怎么选
+docs/07_AK60参数核对.md,9041,7,CubeMars AK60-6 V3.0 KV80 参数核对
+docs/08_主基线与三项研究假设.md,9335,7,以 NeuralActuator 为主基线的研究路线与证据缺口
+docs/09_研究主线与执行计划.md,14758,17,R37 研究主线与执行计划
+docs/10_证据复查与更正.md,7013,4,截至 AS-009N 的证据复查与更正
+docs/11_AK60到货前核对.md,8025,6,AS-H02　AK60-6 V3.0 到货前核对
+docs/12_执行器世界模型.md,14430,8,执行器世界模型能否判断哪条指令的后果还无法预测？
+docs/13_方法查新与动作方向.md,19845,7,ActuatorScope 文献复核与结构实验设计
+docs/14_电机与传动数据.md,19448,7,公开执行器数据与本轮跨文件验证
+docs/15_机械臂数据.md,13047,5,机械臂、计划轨迹与外力数据的选用
+docs/16_一篇论文的联合实验计划.md,28652,15,面向预测控制的执行器辨识、世界模型与跨平台验证
+docs/17_并行执行提示词.md,2188,1,R37 跨会话接续
+docs/18_全量事件索引.md,93512,16,ActuatorScope 研究历程与 127 项事件索引
+docs/19_联合方案与执行判据.md,21051,11,同一篇论文的联合方案与执行判据
+docs/20_外部方法与接口核对.md,3393,1,外部方法与本实验输入权限
+docs/21_P11联合结果与接续.md,8558,6,AS-P11Z　未知驱动的分支预测能否改善实际选择
+docs/22_P12研究结果与下一步.md,9508,6,P12　哪些历史值得保存，模型应如何用于选案
+docs/23_P13研究结果与接续.md,11321,8,P13　新鲜反馈、共同误差与同预算闭环
+docs/24_P14实时闭环结果与接续.md,10433,7,P14　轻量 ForkFormer、反事实代价与实时闭环
+docs/25_AK60数显供电与接线验收.md,14812,8,AK60-6 V3.0 KV80 单轴台架｜数显供电、接线与静态验收
+docs/26_P15模型容量与闭环研究结果.md,11103,8,P15　模型容量、隐状态与闭环收益
+docs/27_P17研究结论与下一阶段.md,15500,7,ActuatorScope 研究复盘与下一阶段
+docs/28_P08R至P17事件索引.md,49428,5,P08R 之后至 P17R 的 108 项主线事件
+docs/29_单电机世界模型研究方案.md,7888,6,单电机世界模型怎样帮助选择下一条指令
+docs/30_单电机基准交付与模型选择.md,6070,5,AK60 单电机基准交付与模型选择
+docs/31_MATLAB单电机仿真交付.md,7720,7,AK60 单电机 · MATLAB 四层仿真交付
+docs/32_P21可辨识性引导实验与接续.md,9917,6,第二阶段首轮结论　电机历史何时值得相信
+docs/33_AK60首次计量与采集.md,24069,10,AK60 首次计量与采集
+docs/34_NX常驻与实机记录.md,5873,4,AS-P22S　NX 环境和 AK60 收帧记录
+docs/35_研究进展与下一步.md,17229,9,从已测动作走向未执行指令预测
+docs/36_P17Z至P24事件索引.md,20205,1,主线事件 236–277　单电机、实测与修正方向
+docs/37_当前阶段与实验顺序.md,7060,6,ActuatorScope　现在处在哪一步
+docs/38_第三阶段联合训练与验收.md,8353,7,第三阶段　神经物理世界模型的联合训练与验收
+docs/39_耦合辨识与联合回写复盘.md,13828,8,第三阶段复盘　哪些辨识信息能改善动作选择
+docs/40_P28多假设与动作价值.md,8233,5,P28　同一批物理预测为何会选出不同的动作
+docs/41_P29逐世界计价与联合训练.md,9101,6,P29　把轨迹预测和动作选择分开验收
+docs/42_P30滚动控制与风险校准.md,7168,5,P30　何时换案，何时承担额外电流
+docs/43_P31多步价值与实时性.md,10509,7,P31　三拍动作价值、多负载预测控制和实时性
+docs/44_P32慢快控制与联合辨识.md,8616,5,P32　多步动作价值、联合辨识与实时控制
+docs/45_P33耦合辨识与六拍风险.md,9340,6,P33　预测改善为什么没有稳定转成控制收益
+docs/53_B阶段研究总纲.md,1098,2,从单电机到整臂，当前先验证什么
+docs/54_AK60-6换向与控制算例.md,11430,12,AK60-6 换向算例　为什么同样的角度读数需要不同的制动
+docs/55_机电耦合Transformer与结构审查.md,1144,2,专用 Transformer 怎样与机电方程配合
+docs/56_PiPER-H全臂牵引与受限交互.md,20500,13,PiPER-H 六轴联合牵引与受限阻力交互
+docs/57_异构执行器与可组合机电世界模型.md,1151,2,六个执行器怎样组成一条机械臂
+docs/58_AK60-6到PiPER-H迁移验证.md,1141,2,权重迁移是单独的技术对照
+docs/R36B_53_B阶段研究总纲.md,15937,7,ActuatorScope 研究总纲　从异构执行器到整臂协同控制
+docs/R36B_55_机电耦合Transformer与结构审查.md,29259,14,B 的计算结构　从一条电流证据到整臂控制后果
+docs/R36B_57_异构执行器与可组合机电世界模型.md,19123,15,异构执行器如何组成一台可自主推演的机器人
+docs/R36B_58_AK60-6到PiPER-H迁移验证.md,19304,14,怎样证明 AK60-6 实测让 PiPER-H 获益
+docs/README.md,3733,3,先看当前问题，再查历史资料
+docs/history.md,51303,11,工作索引 · AS-001 至 AS-009N
+docs/双盘开发与离线复算.md,4542,4,带一块盘继续开发
+experiments/phase1/README.md,13789,7,单轴仿真与盲测协议 v1
+experiments/phase1/axis.md,12725,7,AS-009A　九帧历史下的单轴等效力矩学习和自主传播
+experiments/phase1/branches.md,4620,4,AS-009B　同一段历史下的多条指令与响应
+experiments/phase1/causal_kernel.md,7593,5,AS-009K　按历史估计分段脉冲响应的因果对照
+experiments/phase1/choice.md,3317,3,AS-009Q　两段历史是否真的需要选不同动作
+experiments/phase1/commands.md,5364,4,AS-007 单轴位置指令设计 v1
+experiments/phase1/compute.md,5289,5,AS-009G　何时需要更大显存
+experiments/phase1/continuous_id.md,7685,5,AS-009C　从 50 ms 历史估计连续惯量比和电流环设计频率
+experiments/phase1/continuous_v3.md,3714,3,AS-009D　连续参数与运动起步开发集
+experiments/phase1/crossed.md,4372,4,AS-009H　把基准轨迹与动作效应分开估计
+experiments/phase1/current_features.md,8122,6,AS-009I　最近收到的电流有多少预测价值
+experiments/phase1/current_loop.md,7341,6,AS-006E　带采样电流反馈的虚拟单轴
+experiments/phase1/current_robust.md,7339,5,AS-009R　把带延迟和丢包的观测加入训练
+experiments/phase1/dataset.md,7403,6,ak60_v1 · 单轴仿真数据交付
+experiments/phase1/decision_error.md,2859,2,AS-011OD　预测更准时，候选排序为何仍可能变差
+experiments/phase1/dense_controls.md,6243,4,AS-009JN　用相同的 120 ms 历史比较单轴网络和核模型
+experiments/phase1/development_v2.md,6646,6,AS-008P　模拟开发对照 v2
+experiments/phase1/development_v3.md,4859,5,AS-009　连续随机参数和运动起步
+experiments/phase1/equal_probes.md,5120,4,AS-010OE　等指令能量的补充预标定实验
+experiments/phase1/factorial_axis.md,5795,4,AS-010JD　同一父试验下分开改变惯量、摩擦、内环与运动前缀
+experiments/phase1/feedback_axis.md,4001,4,AS-011OF　按每个外环自己的反馈重新生成命令
+experiments/phase1/feedback_misses.md,1530,1,AS-011OV　哪些增益选错了
+experiments/phase1/feedback_predict.md,5798,4,AS-011OP　五个外环增益的仿真预测冻结
+experiments/phase1/feedback_results.md,4157,3,AS-011OV　同一初态下实际运行五种反馈增益
+experiments/phase1/feedback_score.md,5868,4,AS-011OV　五增益仿真闭环的冻结评分协议
+experiments/phase1/forecast_panel.md,6681,5,AS-008B　未知负载下的 200 ms 负载角预测
+experiments/phase1/fresh.md,4098,4,AS-008F　锁定方法后换一批指令
+experiments/phase1/friction_audit.md,2763,1,AS-010MF　为什么摩擦变化被压得很小
+experiments/phase1/graybox_transfer.md,5726,5,AS-008T　冻结灰箱模型跨电流环验证
+experiments/phase1/graybox_v1.md,6795,5,AS-008G　已知结构的灰箱参数辨识与验证
+experiments/phase1/h07_single_motor.md,4929,5,AS-H07　只有一台 AK60 时的替代实验方案
+experiments/phase1/h08_public_archive.md,5092,4,AS-H08　单电机方案的公开数据归档
+experiments/phase1/held_training.md,2844,1,AS-010T　从训练到评估统一保持周期
+experiments/phase1/jitter_audit.md,8151,4,AS-007Q　随机换向的可见历史与响应差异
+experiments/phase1/jitter_commands.md,7280,6,AS-007J 随机换向与历史重排开发指令
+experiments/phase1/joint_architecture.md,7602,8,AS-009JT　分组状态查询 Transformer 与可微历史修正
+experiments/phase1/joint_dynamics.md,4734,4,AS-009JG　一个可反向传播的双惯量历史辨识器
+experiments/phase1/joint_protocol.md,4511,4,AS-P04　先分离四个因素，再判断联合辨识是否有用
+experiments/phase1/joint_results.md,9253,5,AS-010JV　四因素配对归因与端到端联合辨识
+experiments/phase1/joint_score.md,7446,5,AS-010JV　24 格因子试验的预测评分和复核
+experiments/phase1/joint_warm.md,5488,4,AS-009J　固定未知参数的辨识结果，再估计运动初态
+experiments/phase1/kernel_residual.md,5860,5,AS-008R　用高斯核补偿线性模型的预测残差
+experiments/phase1/latent_protocol.md,5179,4,AS-010JL　逐项检查切点状态与物理参数
+experiments/phase1/latent_results.md,3601,3,AS-010JL　负载、电流环与摩擦到底辨出了多少
+experiments/phase1/loop_effect.md,4115,4,AS-006N　把积分步长和电流内环的影响分开
+experiments/phase1/matched_axis.md,7502,5,AS-008NC　完整规模的 NeuralActuator 单轴适配和冻结预测
+experiments/phase1/matched_protocol.md,4338,3,AS-P03　新工况和统一驱动比较的事前约定
+experiments/phase1/matched_results.md,4572,5,AS-010V　完整网络与融合方案在新工况上的确认
+experiments/phase1/matched_score.md,8211,5,AS-010V　新父试验的九方案评分与复核
+experiments/phase1/mismatch_axis.md,5710,4,AS-010MD　用同一批指令区分传动失配与未见摩擦机理
+experiments/phase1/mismatch_protocol.md,3926,4,AS-P05　物理失配下，学习能否补足数值辨识
+experiments/phase1/mismatch_score.md,8751,6,AS-010MV　未见摩擦机理下的同父预测与选择评分
+experiments/phase1/mm_architecture.md,8221,7,AS-009MP　面向模型失配的条件信息、力矩残差与自适应优化
+experiments/phase1/mm_controls.md,6229,4,AS-009MN　九条分支的单轴力矩网络与因果核对照
+experiments/phase1/mm_gradients.md,6623,5,AS-009MG　条件信息、历史求解与禁用分支的数值核验
+experiments/phase1/mm_recovery.md,3946,4,AS-010MR　残差会不会挤掉摩擦倍率的解释空间
+experiments/phase1/mm_results.md,7449,5,AS-010MV　物理失配下学习修正的收益与代价
+experiments/phase1/mm_six.md,6146,4,AS-010MS　保持网络权重不变，把历史拟合从两步延长到六步
+experiments/phase1/motion_reset.md,5711,5,AS-009W　运动起步时，历史长度和初始状态分别影响什么
+experiments/phase1/multiscale_v3.md,4432,4,AS-009M　同一注意力预算下比较历史长度和电流
+experiments/phase1/new_conditions.md,6268,5,AS-010D　新父试验、未见脉冲和域外机电参数
+experiments/phase1/new_held_source.md,3451,4,AS-010Z　模拟器端采用相同的 17 ms 指令保持
+experiments/phase1/omx.md,9390,5,AS-008NA　NeuralActuator 官方负载基线复算
+experiments/phase1/orth_bias.md,2207,1,AS-010OV　摩擦倍率估计是否过度集中
+experiments/phase1/orth_channels.md,3350,3,AS-010OC　标定之后，哪一项信息改变了决策
+experiments/phase1/orth_controls.md,6197,5,AS-009ON　同历史、同预案下的原方法适配与决策目标对照
+experiments/phase1/orth_gradients.md,6541,5,正交投影、决策损失与因果梯度的独立检查
+experiments/phase1/orth_latency.md,3307,4,AS-010OL　单轴九案比较的同步批量耗时
+experiments/phase1/orth_network.md,5990,6,AS-009OT　参数子空间、探测信息与九案代价联合训练
+experiments/phase1/orth_probes.md,3316,3,AS-010OP　同一识别前段后的四种预标定指令
+experiments/phase1/orth_protocol.md,4245,3,AS-P06　把参数、残差、主动辨识和方案选择放在同一轮检验
+experiments/phase1/orth_results.md,6097,4,AS-010OV　摩擦恢复、九案预测和选择能否同时改善
+experiments/phase1/orth_score.md,7811,5,AS-010OV　八个模拟源的配对评分与预标定复核
+experiments/phase1/orthogonal_axis.md,4325,4,AS-010OD　分开改变传动参数和电流感测时间常数
+experiments/phase1/outside_catalog.md,5747,5,AS-008O　候选目录之外的负载与电流环
+experiments/phase1/p07_active.md,7845,5,AS-P07A　从控制器错选代价估计标定价值
+experiments/phase1/p07_axis.md,4703,4,AS-P07D　新换向历史与留出反馈控制器的单轴模拟
+experiments/phase1/p07_freeze.md,3867,2,AS-P07F　正式评分前的模型和决策记录
+experiments/phase1/p07_gray.md,5481,4,AS-P07B　两步宽灰箱的独立离线入口
+experiments/phase1/p07_influence.md,3148,3,AS-P07I　增益选择差距集中在哪些父试验
+experiments/phase1/p07_latency.md,4422,4,AS-P07L　单条历史下反馈增益选择的同步耗时
+experiments/phase1/p07_menu.md,2615,1,AS-P07M　回放全部四条标定指令，量化还能节省多少代价
+experiments/phase1/p07_method.md,5298,5,AS-P07G　可辨识性感知的软正交与闭环代价差
+experiments/phase1/p07_protocol.md,4750,3,AS-P07　留出控制器下的独立仿真确认
+experiments/phase1/p07_results.md,8088,5,AS-P07R　换了工况和反馈控制器之后，Transformer 能否超过扩展灰箱
+experiments/phase1/p07_score.md,5210,4,AS-P07V　新控制器的独立评分与开封顺序
+experiments/phase1/p07_torque.md,5001,4,AS-P07N　原版网络主体的零标定力矩反馈对照
+experiments/phase1/p07_verify.md,5219,4,AS-P07V　从公开表重建确认组比较
+experiments/phase1/p08_bounds.md,9693,5,AS-P08B　知道第一名有多可靠，能降低全体选择损失吗？
+experiments/phase1/p08_calibration.md,4448,4,AS-P08OV　另一次动作的反馈能减少未知限幅带来的歧义吗
+experiments/phase1/p08_combinations.md,6668,5,AS-P08X　用新的预载历史复核三种组合失配
+experiments/phase1/p08_comparison.md,4323,4,AS-P08XV　给世界模型增加机制组合，能否更准地预测换向效果
+experiments/phase1/p08_encoder_score.md,6809,5,AS-P08EV　固定伺服模型下更换历史估计器的结果
+experiments/phase1/p08_encoders.md,5034,4,AS-P08E　用同一物理传播器比较冻结的历史估计器
+experiments/phase1/p08_hidden.md,4819,5,AS-P08H　相同预载下改变限幅与早期指令幅度
+experiments/phase1/p08_identifiability.md,4619,5,AS-P08HV　相同的历史，为何有的动作能预测，有的不能
+experiments/phase1/p08_interaction.md,8604,5,AS-P08I　预载历史何时会改变动作效果与最优选择
+experiments/phase1/p08_method.md,6873,3,AS-P08M　未知内环下，哪些历史解释会改变换向动作的效果
+experiments/phase1/p08_observation.md,4657,4,AS-P08O　独立噪声下的四种标定观测
+experiments/phase1/p08_protocol.md,3919,4,AS-P08　回到未知内环下的换向预测
+experiments/phase1/p08_public.md,12527,9,AS-P08D　真实遥操作记录上的 200 ms 预测
+experiments/phase1/p08_repeat.md,4764,4,AS-P08N　独立新父、两种新限幅和四种标定输入
+experiments/phase1/p08_repeat_result.md,3264,1,AS-P08NV　标定信息何时能帮上忙
+experiments/phase1/p08_results.md,5931,5,AS-P08V　预测换向指令引起的运动差
+experiments/phase1/p08_source.md,7007,5,AS-P08S　改变内部伺服规律后的同史五预案
+experiments/phase1/p08_timing.md,6726,4,AS-P08T　切点前何时必须停止接收反馈
+experiments/phase1/p09_attention.md,4969,4,AS-P09A　电流环记忆有多难估计
+experiments/phase1/p09_audit.md,8020,6,AS-P09　限幅前的歧义、限幅后的记忆与选择损失
+experiments/phase1/p09_bank.md,5057,5,AS-P09B　同时隐藏三项参数后，怎样选择候选指令
+experiments/phase1/p09_goal_grid.md,2811,4,目标轨迹变化能否让辨识限幅变得更有价值
+experiments/phase1/p09_new.md,4856,4,AS-P09N　新 128 父筛查未支持单状态注意力优势
+experiments/phase1/p09_new_protocol.md,2380,1,AS-P09A　新的 128 个模拟父试验事前规则
+experiments/phase1/p09_piper.md,9177,4,新增复算 · 从 PiPER-L 公开历史文件验证命令条件预测
+experiments/phase1/p09_segments.md,5782,4,AS-P09V　公开机械臂录像、遥测与分段复查
+experiments/phase1/p09_strata.md,4336,4,AS-P09　哪些换向预测变准了，哪些控制选择仍会出错
+experiments/phase1/p11_closed.md,5258,5,AS-P11V　提前信息、缓存精度与闭环误差传播
+experiments/phase1/p11_control.md,26377,11,AS-P11K　流式辨识、固定预算预测控制与主机导出
+experiments/phase1/p11_cost.md,2787,2,AS-P11T　相同读出时间预算下能用哪个模型
+experiments/phase1/p11_coverage.md,5101,5,AS-P11A　误差范围覆盖了真实响应，能否决定选哪一案
+experiments/phase1/p11_cross.md,3544,2,AS-P11X　双惯量模拟器与判据复核
+experiments/phase1/p11_feedback.md,2991,1,AS-P11F　执行原案后，更新什么更有用
+experiments/phase1/p11_final.md,7337,5,"AS-P11W　20,000 步同头比较、误差界和算力核验"
+experiments/phase1/p11_headroom.md,4042,4,P07 的固定增益、可改善余量与筛查条件
+experiments/phase1/p11_interfaces.md,29947,12,AS-P11I　单轴计量回放与 PiPER-H 动力学仿真
+experiments/phase1/p11_legacy.md,2954,1,AS-P11L　原 P07 模型不重训，能否应付新固件
+experiments/phase1/p11_memory.md,2951,3,AS-P11H　近期可见量一致时，积分记忆能否改变选择
+experiments/phase1/p11_mid.md,5249,3,"AS-P11M　2,500 步的同头比较和风险校准"
+experiments/phase1/p11_protocol.md,5049,3,AS-P11C　四任务仿真及并行开发登记
+experiments/phase1/p11_public.md,17036,5,AS-P11P　公开记录上的跨工况预测、物理对照与反馈修正
+experiments/phase1/p11_route.md,2458,1,AS-P11Y　冻结网络后，哪些信息在改变预测
+experiments/phase1/p11_tasks.md,4763,3,AS-P11D　未知固件与四种选择任务的第一轮筛查
+experiments/phase1/p11_training.md,4249,3,AS-P11E　七组件模型及同头训练规则
+experiments/phase1/p11_transfer.md,11554,5,AS-P11PT　模拟历史编码器在公开执行器记录上的冻结读出
+experiments/phase1/p11_world.md,3746,3,AS-P11U　保留多少个物理解释，以及怎样读出方案代价
+experiments/phase1/p12_alt.md,10610,5,AS-P12H　负载解除约束后，早期压紧指令能否改变选择
+experiments/phase1/p12_command.md,2615,1,AS-P12J　旧命令到底要保留多少信息
+experiments/phase1/p12_control.md,20769,13,AS-P12C　提前推演，按末包重排，下一拍重新选择
+experiments/phase1/p12_filter.md,12912,8,AS-P12HF　新鲜反馈下，内部参考能否改变释放后的选择
+experiments/phase1/p12_gate.md,4967,5,AS-P12B　分清缺配对与模型辨识失败
+experiments/phase1/p12_identify.md,5055,5,AS-P12D　可辨识激励和连续参数估计的四任务对照
+experiments/phase1/p12_neural.md,10354,7,AS-P12N　把敏感度的方向、幅度和选择代价分开检验
+experiments/phase1/p12_protocol.md,4957,2,AS-P12A　新一轮开发实验登记
+experiments/phase1/p12_repeat.md,5075,4,AS-P12R　四任务在新开发父上的重复及冲突分解
+experiments/phase1/p12_risk.md,11504,5,AS-P12Q　候选相对 G0 的风险、拒绝与整段表现
+experiments/phase1/p12_signed.md,4297,4,AS-P12S　有符号物理修正需要注意力偏置吗
+experiments/phase1/p13_common.md,4726,4,AS-P13NM　共同预测偏差与新菜单上的可训练修正
+experiments/phase1/p13_contact.md,21175,14,AS-P13H　共同压紧后的平台次序与实时反馈
+experiments/phase1/p13_control.md,26901,13,AS-P13C　同一控制时钟下的连续辨识、动作差修正与滚动重算
+experiments/phase1/p13_diverse.md,10626,5,AS-P13QD　加一个不同来源的方案，能否挽回无人选中的最优案
+experiments/phase1/p13_duty.md,6005,4,AS-P13B　持续用力与回稳后的选择
+experiments/phase1/p13_engine.md,4175,3,AS-P13E　连续辨识、四世界反馈与 49 组合的共享实现
+experiments/phase1/p13_joint_risk.md,10928,6,AS-P13QF　从七个计划扩大到 49 个组合，原来的风险界还适用吗
+experiments/phase1/p13_locked.md,5088,4,AS-P13NR　新父上的共同误差修正和阈值代价
+experiments/phase1/p13_neural.md,9925,6,AS-P13N　物理投影应该改变哪一项
+experiments/phase1/p13_paced.md,7570,4,AS-P13RT　真实时钟下的四世界规划和神经读出
+experiments/phase1/p13_protocol.md,6682,4,AS-P13A　新鲜反馈与同预算闭环的开发登记
+experiments/phase1/p13_risk.md,13676,8,AS-P13Q　所有解释一起错时，绝对遗憾界能否补救
+experiments/phase1/p13_roll.md,5389,4,AS-P13NRL　逐拍执行学习修正及首拍数值分歧
+experiments/phase1/p13_switch.md,4754,4,AS-P13QS　改案收益排序能否避免几乎全拒绝
+experiments/phase1/p14_cache.md,4369,4,AS-P14B　保留全部 200 槽测量的候选响应预计算
+experiments/phase1/p14_cause.md,9948,5,AS-P14C　换一拍动作后，收益如何延续到闭环
+experiments/phase1/p14_clock.md,13197,9,AS-P14I　两次试验独立到包时，接收端能恢复多少共同历史
+experiments/phase1/p14_lite.md,7338,6,AS-P14N　直接给首动作打分的轻量 ForkFormer
+experiments/phase1/p14_protocol.md,4835,6,AS-P14A　从一次选案到逐拍控制的开发登记
+experiments/phase1/p14_refit.md,4908,4,AS-P14E　把每个候选接回真实反馈再训练
+experiments/phase1/p14_risk.md,13741,6,AS-P14Q　共享偏差修正如何进入闭环，何时保留 GN4
+experiments/phase1/p14_roll.md,5791,5,AS-P14R　同一新根上逐拍选择与按时提交
+experiments/phase1/p14_runtime.md,4810,4,AS-P14S　批量物理推演与调度时序交换
+experiments/phase1/p14_window.md,5807,5,AS-P14W　提前辨识的代价与单核配对复查
+experiments/phase1/p15_budget.md,5058,5,AS-P15F　控制更新次数、数据量与后验分散程度
+experiments/phase1/p15_drive.md,4569,4,AS-P15Q　从特权指令通道到可见历史辨识
+experiments/phase1/p15_exposure.md,6277,4,"AS-P15X　固定 4,096 父后的两遍、四遍、八遍及状态直接传播"
+experiments/phase1/p15_feedback.md,6014,5,AS-P15R　无截止的 26 路滚动与显式物理回代
+experiments/phase1/p15_oracle.md,3036,2,AS-P15O　有特权的误差来源诊断
+experiments/phase1/p15_paths.md,5131,5,AS-P15P　三种子闭环与固定权重的通路干预
+experiments/phase1/p15_protocol.md,7026,7,AS-P15A　大容量世界模型的性能试验登记
+experiments/phase1/p15_replay.md,6328,5,AS-P15H　八遍训练是否带来真实反馈下的控制收益
+experiments/phase1/p15_scale.md,6166,4,AS-P15M　从 0.10M 到 14.40M 的同头比较
+experiments/phase1/p15_transfer.md,5649,5,AS-P15T　锁后同分布与参数偏移的完整比较
+experiments/phase1/p15_world.md,5800,4,AS-P15D　从测量到四个可分叉的动态世界
+experiments/phase1/p16_ab.md,8870,5,AS-P16AB　固定计划中哪些收益能保留到下一拍
+experiments/phase1/p16_evidence.md,6051,6,为什么 P16 先检验反馈再改网络
+experiments/phase1/p16_model.md,14224,9,P16 算法设计　从可见历史到下一拍决策
+experiments/phase1/p16_protocol.md,10006,6,P16 实验方案　下一拍反馈能否改变现在的选择？
+experiments/phase1/p16_recheck.md,7528,5,AS-P16CR　预测下一拍反馈的改善未在另外 96 个模拟父组复现
+experiments/phase1/p16_shadow.md,7996,6,AS-P16C　模型内预测一拍反馈后，控制选择怎样变化
+experiments/phase1/p16_start.md,4480,3,AS-P16S　交接与第一批诊断登记
+experiments/phase1/p16_validation.md,13028,5,P16 数据、成本与判定方案
+experiments/phase1/p17_control.md,5316,4,AS-P17D　联合辨识速度与加速度限制后，动作效应和闭环都改善
+experiments/phase1/p17_drive.md,4251,4,AS-P17C　控制器冻结与复算顺序
+experiments/phase1/p17_lag.md,3373,4,AS-P17B　为什么指令到了却看不出差别
+experiments/phase1/p17_protocol.md,3881,3,AS-P17A　先验证可辨识性、动作响应与完整控制
+experiments/phase1/p17_repeat.md,4926,4,AS-P17R　冻结 0.25 切换规则后的 512 父开发复查
+experiments/phase1/p17_shift.md,8474,7,AS-P17E　同父四工况、风险切换、学习辨识与反例重演
+experiments/phase1/p18_protocol.md,3793,4,AS-P18A　单电机算法优先，先判断候选档位与观测分度有多重要
+experiments/phase1/p18_torque_plan.md,2206,1,AS-P18T　电流、驱动力矩与传动轴转矩分开评估
+experiments/phase1/p19_dataset.md,12022,9,AS-P19C　AK60 单电机模拟基准与数据字典
+experiments/phase1/p19_order.md,4740,4,AS-P19B　单轴模型需要几个惯量
+experiments/phase1/p19_protocol.md,4424,4,AS-P19A　单电机基准整理与增强
+experiments/phase1/p20_model.md,6049,6,AS-P20B　MATLAB 机电耦合模型和执行入口
+experiments/phase1/p20_protocol.md,3325,3,AS-P20A　单电机机电耦合仿真登记
+experiments/phase1/p20_results.md,5608,5,AS-P20C　MATLAB 同指令机电耦合结果
+experiments/phase1/p21_data.md,4313,2,AS-P21D　四层合成输入与机制证据
+experiments/phase1/p21_gate.md,3929,4,AS-P21G　门控与世界权重的作用
+experiments/phase1/p21_main.md,4069,4,AS-P21M　四层混合训练的末步结果与待判别机制
+experiments/phase1/p21_protocol.md,3182,2,AS-P21A　第二阶段可辨识性引导 Transformer 实验登记
+experiments/phase1/p21_shift.md,2205,2,AS-P21V　独立父组上的冻结摩擦诊断
+experiments/phase1/p21_training.md,3934,3,AS-P21F　联合头、消融和训练预算
+experiments/phase1/p21_transfer.md,3439,2,AS-P21X　预先固定逐层排除对照
+experiments/phase1/p21_vote.md,2854,4,AS-P21V　只改变物理假设权重能否改善未执行动作预测
+experiments/phase1/p22_ak60_rx.md,4924,2,AS-P22R　AK60-6 实机静态收帧
+experiments/phase1/p22_protocol.md,6682,5,P22 先检验修正是否有益，再讨论扩大模型
+experiments/phase1/p22_results.md,6471,4,AS-P22M　物理拟合之后，怎样判断修正有害
+experiments/phase1/p22d_dynamics.md,6992,6,AS-P22D　AK60 首次空载动态采集
+experiments/phase1/p22d_repeats.md,6221,5,AS-P22T　空载重复采集
+experiments/phase1/p23_band.md,4951,4,AS-P23F　AK60 空载扫频与多正弦
+experiments/phase1/p23_turns.md,5130,5,AS-P23M　AK60 空载跨圈与位置反馈
+experiments/phase1/p24_bench.md,5797,5,AS-P24B　已知指令以后，速度读数还有多少用处
+experiments/phase1/p24_gru.md,4119,3,AS-P25A　单电机的 GRU、延迟二阶对照与早期证据补录
+experiments/phase1/p24_protocol.md,4072,3,AS-P24A　先检验修正方向，再决定是否继续调门控
+experiments/phase1/p24_results.md,9477,6,AS-P24M　现有网络的修正方向够不够
+experiments/phase1/p24_velocity.md,3422,4,AS-P24V　整段速度积分和短窗一致性要分开评价
+experiments/phase1/p24_wave.md,5698,5,AS-P24W　用一种波形预报另一种波形
+experiments/phase1/p24_worlds.md,4446,4,AS-P24R　四个世界的可用空间能兑现多少
+experiments/phase1/p25_plan.md,1833,1,P25　把辨识量写回物理方程
+experiments/phase1/p25_results.md,9101,6,AS-P25B　网络估到的参数能不能直接放回动力学
+experiments/phase1/p26_identification.md,7347,6,AS-P26I　哪些驱动参数能辨识，改善能否转成选案收益
+experiments/phase1/p26_identification_plan.md,1441,1,P26 状态提议的追加辨识实验
+experiments/phase1/p26_protocol.md,4259,3,AS-P26A　第三阶段联合训练与机制辨识
+experiments/phase1/p26_public.md,6290,5,AS-P26P　公开执行器数据上的结构与热漂移检验
+experiments/phase1/p26_repeat.md,3437,3,AS-P26R　新根、稀疏反馈和成对机制监督
+experiments/phase1/p26_repeat_plan.md,1331,1,P26 追加开发复查
+experiments/phase1/p26_results.md,4878,4,AS-P26C　重演误差可以训练，但离目标还有多远
+experiments/phase1/p26_training.md,5204,4,AS-P26B　从历史到可训练的机电积分
+experiments/phase1/p27_confirmation_plan.md,1238,1,P27　冻结投票的追加开发复查
+experiments/phase1/p27_cross.md,3849,4,AS-P27B　为什么连续回写没有稳定超过只学权重
+experiments/phase1/p27_direction.md,4463,3,AS-P27F　连续修正究竟有多少独立价值
+experiments/phase1/p27_excitation.md,6604,4,AS-P27E　分离时延与滤波、限速与限加速度的两组检验
+experiments/phase1/p27_follow.md,5137,4,AS-P27R　冻结投票的配对复查
+experiments/phase1/p27_mixed.md,3768,4,AS-P27M　只改训练可见性，能否恢复稀疏观测的联合辨识
+experiments/phase1/p27_natural.md,4153,4,AS-P27N　把 108 档历史辨识接回普通七案世界模型
+experiments/phase1/p27_order.md,4491,3,AS-P27G　相同幅值与行程下，逐档重放事件能否帮助联合辨识
+experiments/phase1/p27_protocol.md,3088,2,AS-P27A　把历史激励和候选动作的机制敏感性分开
+experiments/phase1/p27_public.md,3652,4,AS-P27P　公开数据中两对驱动环节的冻结干预
+experiments/phase1/p27_results.md,7468,5,AS-P27D　让历史注意力检索与候选动作需要的机制证据对应
+experiments/phase1/p28_ak.md,4072,4,AS-P28B　AK60 实际到达过程与跨波形预测
+experiments/phase1/p28_confirmation.md,1520,1,AS-P28CDE　同换案数后的追加复核登记
+experiments/phase1/p28_external.md,3927,4,AS-P28AF　激励次序留出与公开面板重新训练
+experiments/phase1/p28_follow.md,4186,4,AS-P28R　再训练一遍与逐历史风险规则复核
+experiments/phase1/p28_protocol.md,3074,3,AS-P28L　六项开发计划与主判据
+experiments/phase1/p28_results.md,7750,5,AS-P28CDE　八个物理解释，分阶段训练与选案风险
+experiments/phase1/p29_joint.md,6882,5,AS-P29BC　面向动作的物理解释与控制价值训练
+experiments/phase1/p29_prices.md,4815,4,AS-P29AD　逐世界计价的事前比较与共同续策
+experiments/phase1/p29_protocol.md,2967,1,AS-P29L　多假设计价和控制价值训练的验证
+experiments/phase1/p29_real.md,4540,4,AS-P29EF　已录 AK60 与十个公开面板上的幅度预测
+experiments/phase1/p29_recheck.md,4294,4,"AS-P29R　冻结权重后的额外 1,024 父"
+experiments/phase1/p29_recheck_plan.md,1342,1,"AS-P29R　冻结模型后追加 1,024 个常规模拟父"
+experiments/phase1/p30_effort_plan.md,907,1,AS-P30D2　追加控制代价对照
+experiments/phase1/p30_effort_repeat_plan.md,882,1,AS-P30D3　固定组合后检查另外两批父
+experiments/phase1/p30_pair_plan.md,1096,1,AS-P30G　直接比较候选动作对的追加实验
+experiments/phase1/p30_policy.md,5052,4,AS-P30ABC　预测与换案分开训练
+experiments/phase1/p30_protocol.md,2997,1,AS-P30L　预测与决策解耦，逐条换案和多步重选
+experiments/phase1/p30_real.md,4091,4,AS-P30EF　单电机峰值电流预报和公开数据风险标定
+experiments/phase1/p30_repeat.md,4421,4,AS-P30R　两批新父的独立复核
+experiments/phase1/p30_roll.md,5334,4,AS-P30D　从首拍到连续重选
+experiments/phase1/p31_clock.md,4585,5,AS-P31D　按实际收包间隔和计算超期回放突加外载
+experiments/phase1/p31_clock_plan.md,1368,1,AS-P31D　连续干预和超期保持的开发诊断
+experiments/phase1/p31_confirm.md,3646,4,AS-P31R　精简三拍风险头的配对重载复核
+experiments/phase1/p31_confirm_plan.md,1203,1,AS-P31R　精简风险读出的独立重载复核
+experiments/phase1/p31_forks.md,5345,4,AS-P31AB　同一到达状态上的三拍干预
+experiments/phase1/p31_horizon_plan.md,717,1,AS-P31H　补充预报时长对照
+experiments/phase1/p31_load.md,5811,4,AS-P31C　跨负载三目标滚动控制
+experiments/phase1/p31_protocol.md,3096,1,AS-P31L　用三拍干预学习动作价值并跨载荷验证
+experiments/phase1/p31_real.md,4402,5,AS-P31EF　实测到达年龄、电流预警与跨负载记录
+experiments/phase1/p31_timing.md,4952,4,AS-P31T　从 240 ms 历史到每 17 ms 重选的时间预算
+experiments/phase1/p32_execution.md,8944,6,AS-P32AB　同预算闭环、计算时限和慢快交接
+experiments/phase1/p32_extra_plan.md,1241,1,AS-P32X　主比较之后的机制检查
+experiments/phase1/p32_first.md,3359,4,AS-P32I　第一处分歧能解释多少损失
+experiments/phase1/p32_protocol.md,3908,2,AS-P32L　慢辨识、快速选案与执行一致性
+experiments/phase1/p32_real.md,3499,4,AS-P32F　晚到的反馈还能支持电流和负载预警吗
+experiments/phase1/p32_replica.md,3504,3,AS-P32R　20 ms 六拍价值能否在另一批工况重复获益
+experiments/phase1/p32_replica_plan.md,1396,1,AS-P32R　20 ms 六拍读出的独立复核
+experiments/phase1/p32_train.md,7816,4,AS-P32CDE　学习执行后的整段价值，恢复可微机电回写
+experiments/phase1/p33_budget_plan.md,1704,1,AS-P33D1　追加校准损失预算与状态分化诊断
+experiments/phase1/p33_gradient.md,5695,4,AS-P33AB　驱动与机械切线、预测改善和控制损失
+experiments/phase1/p33_protocol.md,3661,3,AS-P33L　驱动与机械辨识、连续状态分化和六拍风险
+experiments/phase1/p33_real.md,3592,4,AS-P33F　收到一条反馈后，后七拍还能改善多少
+experiments/phase1/p33_repeat_plan.md,1963,1,AS-P33R　冻结风险预算和延迟反馈重演的追加复核
+experiments/phase1/p33_state.md,5267,5,AS-P33CE　相同起点和相同已执行前缀下的连续误差
+experiments/phase1/p33_timing.md,2238,1,AS-P33DR　风险放行入口和连续 20 ms 软件计时
+experiments/phase1/p33_veto.md,6913,5,AS-P33DR　一次六拍提议的尾部风险与独立复核
+experiments/phase1/physics_selection.md,5117,4,AS-008U　用已到达的角度数据选择物理模型
+experiments/phase1/plant.md,4433,3,非线性单轴仿真 v1
+experiments/phase1/power_balance.md,4760,4,单轴电气与机械储能平衡的时钟核验
+experiments/phase1/prefix.md,3882,4,AS-009P　同一历史、不同未来指令的前段一致性
+experiments/phase1/prior_audit.md,5717,4,AS-010MA　学习初值在哪一部分拖累了二轮辨识
+experiments/phase1/prior_split.md,4821,3,AS-010MX　负载惯量的求解起点与正则中心分开后，谁影响更大
+experiments/phase1/probes.md,6017,4,AS-007X 单轴虚拟激励开发记录
+experiments/phase1/projected.md,4915,4,AS-010JP　扣除初态解释后，历史还对哪些参数敏感
+experiments/phase1/release_panel.md,10661,5,AS-008NB　NeuralActuator 发布模型、架构与任务覆盖
+experiments/phase1/sensors.md,4792,5,AS-006 单轴仿真的观测与接收时钟
+experiments/phase1/shifted.md,2853,3,AS-009S　改变脉冲的时间、宽度与幅值
+experiments/phase1/so101_sensitivity.md,5242,4,AS-008NR　SO-101 残差权重与数值后端诊断
+experiments/phase1/state_interventions.md,5725,3,AS-010JI　换向前的哪些状态会改变之后的响应
+experiments/phase1/transfer_results.md,6127,5,AS-010W　训练与执行同频后，融合方案能否稳定选得更好？
+experiments/phase1/transfer_score.md,4737,4,AS-010W　用同一批独立父试验复核两种训练标签
+experiments/phase1/transmission_parts.md,2289,1,AS-010OX　传动组的变化来自哪些参数
+experiments/r36/README.md,20312,137,ActuatorScope 实验记录与复算入口
+experiments/r36/abc2_review.md,6123,5,AS-R36ABC2　单轴联合研究检查页
+experiments/r36/abc3_audit.md,11226,6,同一段运动，为什么有时需要知道电流限幅，有时不用
+experiments/r36/abc3_b_algorithm.md,21520,20,B 的专用 Transformer　从事件读写到一台可以自主运行的虚拟执行器
+experiments/r36/abc3_b_case.md,13159,8,一条 0.09 A 报文怎样改变下一次制动
+experiments/r36/abc3_b_evaluation.md,12603,8,怎样训练 B，什么结果才支持专用 Transformer 的创新
+experiments/r36/abc3_control.md,24379,16,ABC3D　峰值风险、主动辨识和机制与动作双重干预
+experiments/r36/abc3_design.md,12331,9,AS-R36ABC3D　从有限反馈到自主机电预测与闭环控制
+experiments/r36/abc3_evidence.md,7459,6,ABC3D　从已保存的控制分歧界定下一阶段问题
+experiments/r36/abc3_joint.md,17972,11,从低频报文到未执行指令的机电响应
+experiments/r36/abc3_loop.md,21203,9,从一次电机换向看清 B 到底要预测什么，C 最后怎样控制
+experiments/r36/abc3_map.md,10823,6,三项研究假设怎样走到今天
+experiments/r36/abc3_memory.md,13177,11,一次被最后 12 帧隐藏的带载换向
+experiments/r36/abc3_protocol.md,24514,16,ABC3D　怎样定位失效环节并验收实际控制收益
+experiments/r36/abc3_ready.md,7574,6,恢复开发前清单
+experiments/r36/abc3_sampling.md,7490,6,50 Hz 反馈能辨识到哪里
+experiments/r36/abc3_worlds.md,23301,19,ABC3D　B 怎样按控制后果分配世界并持续更新
+experiments/r36/abc_adaptation.md,5061,5,AS-R36ABC1A　从有限历史判断需要哪个世界库
+experiments/r36/abc_closed.md,5994,5,AS-R36ABC1L　连续十拍控制与反馈来源
+experiments/r36/abc_conclusion.md,7945,5,AS-R36ABC1　单轴联合辨识与控制阶段结论
+experiments/r36/abc_design.md,12323,10,从有限反馈预测控制干预的后果
+experiments/r36/abc_finite.md,4970,4,AS-R36ABC1B　32 个机电世界的联合学习和复核前冻结
+experiments/r36/abc_frozen.md,3699,2,AS-R36ABC1R　固定模型后的同族与失配复核
+experiments/r36/abc_lattice.md,5253,5,AS-R36ABC1S　世界库覆盖与固定计算预算
+experiments/r36/abc_loop_plan.md,1474,1,AS-R36ABC1LQ　连续十拍的控制信息与隐变量诊断登记
+experiments/r36/abc_orthogonal.md,5126,5,AS-R36ABC1O　分离惯量、限幅、增益和阻尼
+experiments/r36/abc_protocol.md,28654,20,联合训练、干预实验与控制验收
+experiments/r36/abc_start.md,2906,2,AS-R36ABC1Q　单轴信息价值与多解必要性开发登记
+experiments/r36/abc_support_plan.md,1397,1,AS-R36ABC1R 补充登记　支撑外连续变化和有限预算
+experiments/r36/abc_train_plan.md,2026,1,AS-R36ABC1T　首轮 A、B、C 训练登记
+experiments/r36/abc_value.md,5744,4,AS-R36ABC1V　单轴控制信息价值与多解必要性
+experiments/r36/abc_worlds.md,30738,23,B 怎样从有限历史生成、更新和使用多个机电动力学世界
+experiments/r36/axes.md,4139,5,AS-R36D6 / D8　冻结网络后，定位历史作用和六轴峰值来源
+experiments/r36/b2_bound.md,3244,4,AS-R36ABC2I　连续相容集合的决策价值与分辨率
+experiments/r36/b2_censoring.md,3729,5,AS-R36ABC2H　未触发限幅的相容区间
+experiments/r36/b2_clock.md,5438,3,AS-R36ABC2M　决定何时行动有用，专用网络的增量尚未成立
+experiments/r36/b2_confirmation.md,4481,4,AS-R36ABC2F　连续状态和控制读出的锁定复核
+experiments/r36/b2_learning.md,4621,4,AS-R36ABC2D　连续隐量、干预配对与第一批学习规约
+experiments/r36/b2_live.md,5650,5,AS-R36ABC2G　十二拍持续修正与可替换动作
+experiments/r36/b2_long_plan.md,2354,2,AS-R36ABC2G　持续更新与任务内辨识的多拍基准
+experiments/r36/b2_online.md,5048,5,AS-R36ABC2U　在真实执行过的前缀上更新连续解释
+experiments/r36/b2_points.md,2948,2,AS-R36ABC2P　连续稳健物理参照与真实越过基准的案例
+experiments/r36/b2_probe.md,2872,2,AS-R36ABC2A　主动辨识的负担与可得收益
+experiments/r36/b2_protocol.md,4757,4,AS-R36ABC2Q　连续机电世界、主动辨识与控制负担
+experiments/r36/b2_registry.md,2178,1,AS-R36ABC2K　学习读出签收与开发折结论
+experiments/r36/b2_results.md,5248,5,AS-R36ABC2R　两批锁后模拟复核和反向换案
+experiments/r36/b2_space.md,3514,3,AS-R36ABC2V　同父同负担条件下还能改善多少跟踪
+experiments/r36/b2_stable.md,5010,5,AS-R36ABC2C　新反馈到达时应该与哪个方案比较
+experiments/r36/b2_suffix.md,4196,4,AS-R36ABC2J　机制和动作分叉后让各自的反馈继续控制
+experiments/r36/b2_timing.md,3822,3,AS-R36ABC2T　何时使用一次改案机会
+experiments/r36/b2_virtual.md,4656,5,AS-R36ABC2W　当前机电解释如何预报后续反馈
+experiments/r36/b2_wait_room.md,3116,3,AS-R36ABC2Y　强物理基准之后，等待还有多少价值
+experiments/r36/b2_worlds.md,5871,4,AS-R36ABC2B　连续世界生成与首轮选择结果
+experiments/r36/b3_calibration.md,4097,2,AS-R36ABC2L5　联合限幅连续生成，能否识别真的截断历史
+experiments/r36/b3_closed.md,5275,4,AS-R36ABC2L1　多拍重规划收益和专用读出贡献分开算
+experiments/r36/b3_disagreement.md,5816,4,AS-R36ABC2L4　先验世界更新后，控制为什么还会退步
+experiments/r36/b3_geometry.md,4136,4,AS-R36ABC2L2　联合限幅与漂移的相容世界，前缀能排除什么
+experiments/r36/b3_law.md,6193,4,AS-R36ABC2L3　有噪测量下联合生成限幅水平与漂移率
+experiments/r36/b3_paid.md,3721,4,AS-R36ABC2A3　主动辨识的全程控制账
+experiments/r36/b3_privileged.md,3386,3,AS-R36ABC2L6　知道限幅、整机和未来测量各值多少
+experiments/r36/b3_protocol.md,4179,4,AS-R36ABC2L0　持续反馈下的联合限幅与漂移世界
+experiments/r36/b3_recovery.md,4576,4,AS-R36ABC2A2　不延长标定，利用回摆选择有信息的恢复动作
+experiments/r36/b3_refresh.md,2692,2,AS-R36ABC2L7　新报文来了，更新限幅分布本身有没有控制价值
+experiments/r36/b4_cloud.md,3318,3,AS-R36ABC2N2　直接按八个相关整机世界的平均差控制
+experiments/r36/b4_interval.md,3671,4,AS-R36ABC2N3　把整机联合估计用于相容限幅区间
+experiments/r36/b4_model.md,5387,4,AS-R36ABC2N0　整机连续世界的逐拍联合更新
+experiments/r36/b4_point.md,2841,2,AS-R36ABC2N1　整机后验的均值能否直接带来控制增量
+experiments/r36/b4_posterior.md,3412,2,AS-R36ABC2N4　整机联合分布和结构消融的核验
+experiments/r36/b4_recourse.md,3978,4,AS-R36ABC2C2　第一次意见不同后，如果立即交回强物理控制器
+experiments/r36/b5_pairs.md,4919,5,AS-R36ABC2S1　相同历史下未来换载和漂移方向值多少
+experiments/r36/b5_plan.md,3116,2,AS-R36ABC2S0　复位时刻已知，负载变化与参数漂移何时开始并不确定
+experiments/r36/bypass.md,2733,4,AS-R36D4　恢复普通读取和加入电流事件，为什么没有直接解决峰值问题
+experiments/r36/contrast.md,3837,5,AS-R36D2　同样的成对监督下，是符号、幅值还是均值被覆盖
+experiments/r36/corrector.md,3203,3,AS-R36D15　用已测电流和角度修正物理世界，预测与选案会同步改善吗
+experiments/r36/current.md,3247,4,AS-R36D3　只错开 AK 电流和运动，峰值迁移还成立吗
+experiments/r36/design2.md,3384,3,AS-R36D0　同一目标下分开检查动力学证据与表示缺失
+experiments/r36/e20_calibration.md,3538,3,AS-R36E20A　独立误差标定与新工况
+experiments/r36/e20_continuous.md,3632,5,AS-R36E20D　从三个幅度点到连续幅度检查
+experiments/r36/e20_decisions.md,5034,5,AS-R36E20B　动作改变率与风险的配平
+experiments/r36/e20_onset.md,4726,5,AS-R36E20C　起点与幅度同时不确定时的测量区间
+experiments/r36/e20_phase.md,3668,4,AS-R36E20E　把真实卸载时刻细分到 2.5 ms
+experiments/r36/e20_plan.md,3054,3,AS-R36E20Q　独立标定、等改变率和六轴起步
+experiments/r36/e20_recheck.md,4237,4,AS-R36E20F / E25R　冻结后换独立仿真根
+experiments/r36/e20_recheck_plan.md,1289,1,AS-R36E20FQ　修正后冻结两条路线复核
+experiments/r36/e20_summary.md,7150,4,AS-R36B　E20–E25 开发判决与接续
+experiments/r36/e21_arm.md,3905,4,AS-R36E21　六轴执行器和同一机械系统的双侧耦合
+experiments/r36/e22_choice.md,3742,3,AS-R36E22　六轴换姿选案与提前释放
+experiments/r36/e23_feedback.md,3542,4,AS-R36E23　相同半量前缀，比较反馈后的六轴续案
+experiments/r36/e24_guard.md,3601,3,AS-R36E24　释放时刻、载荷和机电参数变化下的六轴保护对照
+experiments/r36/e25_allocation.md,3331,4,AS-R36E25　从一个补偿方向到六个关节独立分配
+experiments/r36/e25_recheck.md,2627,4,AS-R36E25V　相同改动数量与第三个释放时刻
+experiments/r36/e26_drop.md,2728,2,AS-R36E26G　保持结束时突然松脱
+experiments/r36/e26_dual.md,4217,5,AS-R36E26H / E26I　松脱风险要在发力前进入控制选择
+experiments/r36/e26_extended_plan.md,1770,1,AS-R36E26EQ　持续牵引的追加复核登记
+experiments/r36/e26_history.md,2895,2,AS-R36E26A　可学习六轴世界模型的历史与灵敏度
+experiments/r36/e26_lever.md,2012,1,AS-R36E26L　同一轴向力下为什么换姿有用
+experiments/r36/e26_long.md,3283,4,AS-R36E26E　冻结原动作后的长时、延迟和松脱复核
+experiments/r36/e26_model.md,3601,4,AS-R36E26B　六轴学习型机电世界模型
+experiments/r36/e26_plan.md,3343,4,AS-R36E26Q　六轴学习模型与持续牵引开发登记
+experiments/r36/e26_protocol.md,3671,3,AS-R36E26C　持续牵引、可行性和对照登记
+experiments/r36/e26_pull.md,4303,5,AS-R36E26D　持续牵引主结果与独立贡献
+experiments/r36/e26_reserve.md,4177,5,AS-R36E26J　独立新系统上双退出余量与十秒持续张力
+experiments/r36/e26_runtime.md,2885,3,AS-R36E26V　积分、控制时延与长时反例
+experiments/r36/e26_stale.md,2492,3,AS-R36E26F　保留旧值的新系统与同迭代次数对照
+experiments/r36/e_architecture.md,3399,5,AS-R36E11　把同一个物理更新放到三种主干上
+experiments/r36/e_coupled.md,4753,4,AS-R36E4 / E5　同一物理方程下，专用历史读取有没有增量
+experiments/r36/e_duration.md,4015,4,AS-R36E18　长短两种未来都支持时才改动作
+experiments/r36/e_dynamics.md,4095,5,AS-R36E3　让两个残差实际改变状态转移
+experiments/r36/e_feedback.md,4714,5,AS-R36E17　收到新反馈后能否识别提前卸载
+experiments/r36/e_fresh.md,3515,3,AS-R36E10　冻结测点加权模型，比较一次与三次物理更新
+experiments/r36/e_graft.md,2834,3,AS-R36E6　继续拆第一块，并改变目标机标定量
+experiments/r36/e_grid.md,4100,5,AS-R36E19　两种时长都通过，其他时长还会出现反例吗
+experiments/r36/e_holdfamily.md,3690,4,AS-R36E15　第一块迁移到未标定的 PiPER-H 运动类型
+experiments/r36/e_layers.md,4186,4,AS-R36E1　五组 AK 权重分别对 PiPER-H 有多少贡献
+experiments/r36/e_plan.md,3809,4,AS-R36E0　阶段 2、3 第三轮开发登记
+experiments/r36/e_plant.md,2468,2,AS-R36E2　新仿真父与方程干预的参照
+experiments/r36/e_pulses.md,4099,4,AS-R36E16　施力方向未知，先考虑正反两种情景有用吗
+experiments/r36/e_queue.md,2914,3,AS-R36E8　把队列时延和未来外扰分开
+experiments/r36/e_release.md,3684,4,AS-R36E12　第一次估计与后续权重交叉干预
+experiments/r36/e_reliability.md,5757,4,AS-R36E9　用观测权重重算驱动和传动参数
+experiments/r36/e_reliability_plan.md,2499,3,AS-R36E9Q　让 Transformer 决定物理方程该信哪些观测
+experiments/r36/e_repeat.md,3634,4,AS-R36E7　六次从头重训后，第一块的作用还在吗
+experiments/r36/e_retest.md,4243,5,"AS-R36E13　换 16,384 个新工况复核首次用权"
+experiments/r36/e_summary.md,6767,5,AS-R36B 阶段 2、3 接续　2026-12-22
+experiments/r36/e_time.md,3174,3,AS-R36E14　一次和三次更新的实际耗时
+experiments/r36/evidence.md,4548,5,AS-R36D1　为什么要把平均误差、峰值与记忆分开看
+experiments/r36/increment.md,3178,3,AS-R36D14　同一本轴峰值读出下，Transformer 还补充了什么
+experiments/r36/innovation.md,4404,5,AS-R36D13　扣除电流惯性后，AK 的运动信息能传到哪里
+experiments/r36/multistep.md,2647,2,AS-R36Z　四档标定的四步训练和 16 步回放
+experiments/r36/ood.md,3515,4,AS-R36D10　整类留出时，本轴残差比直接拼接更稳
+experiments/r36/overshoot.md,2521,2,AS-R36D18　峰值减少漏报的同时，预报时刻和高估怎样变了
+experiments/r36/p1_final.md,8424,6,P1　50 Hz 带载换向验证到了哪一步
+experiments/r36/p1_final_review/A.md,8555,5,A　哪一种证据值得写入，哪一次探测值得付费
+experiments/r36/p1_final_review/B.md,12214,9,B　自主运动预报的优势、代价和必要性
+experiments/r36/p1_final_review/C.md,11399,8,C　双重干预学习给预测带来了什么，行动是否真的更好
+experiments/r36/p1_final_review/README.md,10381,7,ActuatorScope P1 终审｜一个模型能否既预报得准，又选得更好
+experiments/r36/p1_final_review/evidence.md,10057,6,核验、失败记录和数据字典
+experiments/r36/p1_joint.md,6023,5,从同一条历史出发，怎样检验一个联合算法
+experiments/r36/p1_method.md,6568,5,P1A　同一机电传播下比较历史读出
+experiments/r36/p1_plan.md,4623,3,P1　50 Hz 带载换向的历史预载与松弛
+experiments/r36/p1_results.md,3902,3,P1A 结果与 P1B 复核登记
+experiments/r36/p1_review.md,4968,4,这轮做到哪里停，审查从哪里开始
+experiments/r36/p1b_method.md,3876,3,P1B　固定物理分布后，学习一项修正能带来什么
+experiments/r36/p1c_review.md,5396,5,P1B–C　强物理起点、早期预载与专用注意力
+experiments/r36/p1d_review.md,5678,5,P1D–E　冻结网络换新装置，检查改进来自哪里
+experiments/r36/p1g_method.md,5536,4,P1G1　带间隙双惯量教师、只读观察器与联合读出
+experiments/r36/p1g_model.md,4767,4,P1G2　历史创新如何传递到尚未执行的动作
+experiments/r36/p1g_plan.md,3714,3,P1G　从事件摘要推进到连续 50 Hz 机电记录
+experiments/r36/p1g_review.md,3804,4,P1G　多机理一起变化，哪些预测真正改善了
+experiments/r36/p1h_method.md,7107,6,P1H　同一批历史怎样生成一套可继续推进的机电状态
+experiments/r36/p1h_plan.md,3124,1,P1H　将不可辨时钟与多时间尺度摩擦分开
+experiments/r36/p1h_review.md,5480,5,P1H　把多种物理解释放入同一证据图
+experiments/r36/p1i_plan.md,1466,1,P1I　冻结算法后的机理支持复核
+experiments/r36/p1i_summary.md,7457,5,P1 多机理预测　从五种解释到一份状态分布
+experiments/r36/p1j_review.md,2356,3,P1J　旧候选能表达什么
+experiments/r36/p1jo_plan.md,5707,5,P1J–O　带载换向中，增加容量还是改变状态演化
+experiments/r36/p1k_schedule.md,2295,1,P1K、L 与 O 的训练登记
+experiments/r36/p1l_method.md,5857,6,P1L　一次换向中的共同传动作用
+experiments/r36/p1n_review.md,4763,4,P1N　每 20 ms 更新一次后，是否还知道负载发生了变化
+experiments/r36/p1o_review.md,7812,6,P1J–O　扩大网络有效，机电更新还需要学会何时保留物理解
+experiments/r36/p1o_tables.md,7006,9,P1O　逐组数值和规模扫描
+experiments/r36/p1p_first.md,4457,4,P1P 的主组结果　学习修正变小了，同输入 GRU 仍领先
+experiments/r36/p1p_moment.md,2525,3,P1P 补充检验　区间平均速度与末速度
+experiments/r36/p1p_plan.md,4950,4,P1P　从报文判断何时修正、释放或更新
+experiments/r36/p1p_refresh.md,1462,1,P1P 连续换载追加复核　更新惯量后，残差还与当前参考一致吗
+experiments/r36/p1p_review.md,9131,8,P1P　新 B 学会了何时修正吗
+experiments/r36/p1p_run.md,6185,6,P1P　怎样从头运行，怎样从回执接续
+experiments/r36/p1p_supplement.md,3918,5,P1P 补充检验汇总
+experiments/r36/p1p_tables.md,14386,13,P1P 逐组成绩与配对下界
+experiments/r36/p1p_train.md,4508,4,P1P　共同机电更新与训练登记
+experiments/r36/p1r_consistency.md,1964,1,训练与推理条件，以及 C 交互训练的追加配对诊断
+experiments/r36/p1r_cross.md,1938,1,固定 A 的具体探测以后，单独替换 B
+experiments/r36/p1r_decision.md,3542,4,A 取得的信息能否让 C 改变动作
+experiments/r36/p1r_first.md,4076,3,P1R　相同状态转移的先行主比较
+experiments/r36/p1r_margin.md,1202,1,预测约束和真实模拟负担之间的距离
+experiments/r36/p1r_plan.md,5465,5,P1R　同一个机电状态先看过去，再独立预演未来
+experiments/r36/p1r_review.md,9841,8,P1R　同一套 ABC 能否在换载、静置和普通工况下连续运行
+experiments/r36/p1r_run.md,8037,9,P1R　决策、可辨识性和在线接续
+experiments/r36/p1r_support.md,1748,1,P1R 附加实验　负载改变需要什么证据
+experiments/r36/p1r_support_table.md,2880,1,A 的持续证据规则　独立复核
+experiments/r36/p1r_tables.md,15677,9,P1R　连续预测与联合诊断数值
+experiments/r36/p1r_train.md,4891,3,P1R　ABC 单一状态递推与联合训练
+experiments/r36/p1r_value.md,2533,1,联合补充诊断　静置中换载后，值得等报文还是主动获取信息
+experiments/r36/p1r_weak.md,1494,1,P1R　弱探测与全段代价
+experiments/r36/p1s_acquisition.md,5405,4,P1S 等时探测与联合决策试验
+experiments/r36/p1s_eval.md,4288,3,P1S 评分和校准登记
+experiments/r36/p1s_first.md,6377,5,P1S 主结果，联合学习改善了哪些预测
+experiments/r36/p1s_idle.md,2643,1,P1S 已见结果后的写入时序试验
+experiments/r36/p1s_plan.md,5379,5,P1S　哪些机理值得更新，动作怎样权衡收益与负担
+experiments/r36/p1s_retention.md,3617,4,P1S 追加收尾，静置期间应当保留哪些信息
+experiments/r36/p1s_run.md,5925,5,P1S 在 D57 如何接续与复算
+experiments/r36/p1s_stream.md,4850,5,P1S 逐拍运行和第一批冻结对照
+experiments/r36/p1s_strict.md,3811,3,P1S 更严风险要求的独立补充
+experiments/r36/p1s_strict_first.md,1967,1,独立风险补充的第一个反例
+experiments/r36/p1s_tables.md,4785,4,P1S 前六份主权重的冻结对照
+experiments/r36/p1s_train.md,4463,2,P1S 联合网络与对照登记
+experiments/r36/p1s_value.md,6519,6,P1S 让 A 写入有用，额外发脉冲的收益来自哪里
+experiments/r36/p1t_acquisition.md,3720,2,P1T 付费信息的整套检验
+experiments/r36/p1t_physics.md,4959,5,P1T 共用的机电状态和方向证据
+experiments/r36/p1t_plan.md,4103,3,P1T 先让每种物理解释自行延续，再由同一个模型决定能否更新
+experiments/r36/p1t_train.md,5569,4,P1T 联合训练与判定
+experiments/r36/p1t_validation.md,3502,4,P1T 六套独立物理参照与发令前无法分辨的变化
+experiments/r36/p1u_clock.md,3223,3,P1U 传感完全相同，动作越界结论会不会相反
+experiments/r36/p1u_diagnosis.md,4589,4,P1U 误报和漏报都存在，必须分开检验
+experiments/r36/p1u_eval.md,3384,2,P1U 预报锁定、风险核验与对账
+experiments/r36/p1u_plan.md,4177,4,P1U 以相容时钟族检验联合算法
+experiments/r36/p1u_train.md,4281,4,P1U 联合模型的相容时钟输出
+experiments/r36/peakloss.md,4567,4,AS-R36D11　把峰值放进训练目标后的收益与代价
+experiments/r36/peakplan.md,2135,1,AS-R36D11Q　四步适配加峰值项，保持源、头和训练量不动
+experiments/r36/pilot.md,2520,1,AS-R36A2　单机新数据是否改善六轴空载下一步预测
+experiments/r36/probe.md,2951,3,AS-R36D9　排除同类动作后，冻结表示还能帮助峰值预报吗
+experiments/r36/queue.md,4936,4,AS-R36Q　离线自动接续与多步迁移复核
+experiments/r36/revision.md,8919,6,AS-R36B　第二轮开发判决与接续
+experiments/r36/samehorizon.md,3375,2,AS-R36D17　同一时距和同一线性读出，从 AK 换到 PiPER-H
+experiments/r36/science_review.md,38657,20,ActuatorScope 阶段审查　哪些机电状态值得辨识，怎样证明它们改善了控制
+experiments/r36/simple.md,3257,3,AS-R36D12　只用本机电流历史，峰值能预报到什么程度
+experiments/r36/stage0.md,4216,2,AS-R36A0　测点、分组与首批独立模拟
+experiments/r36/stage1.md,5358,5,AS-R36A1　连续历史归因与 H 版构型代价
+experiments/r36/stage3.md,5806,4,AS-R36A3　128 个物理解释的作用读出与匹配损失
+experiments/r36/stage4.md,3200,4,AS-R36A4　迁移延长到 16 步，另做新模拟父的权重截断
+experiments/r36/stage5.md,2772,4,AS-R36A5　冻结 S 权重后改用 P19 被控对象
+experiments/r36/stage6.md,2723,3,AS-R36A6　选择风险与峰值轴矩需要哪些物理信息
+experiments/r36/support.md,4742,4,AS-R36D5 / D7　扩大候选机理以后，权重还有多大作用
+experiments/r36/tworeads.md,5429,5,AS-R36D19　状态照常推进，另算每轴未来区间的峰值
+experiments/r36/wave.md,3135,4,AS-R36D16　AK 两种激励互换后，冻结主干是否还携带预测信息
+experiments/r37/README.md,12128,5,R37 · 从持续机电状态到未见控制器的反馈预报
+experiments/r37/availability.md,2898,3,AS-R37A5 · 一份及时的报文值多少
+experiments/r37/baselines.md,3554,1,AS-R37C2 · 旧模型能否预报一套未见过的控制律
+experiments/r37/burden.md,9094,7,AS-R37C15 · 不靠真实负担，可否预报未执行动作的代价
+experiments/r37/burden_result.md,4289,4,AS-R37C19 · 物理积分、绝对量和双重干预各贡献了什么
+experiments/r37/cadence.md,4223,4,AS-R37A7 · 拿到报文与真正更新是两件事
+experiments/r37/clock.md,4080,4,AS-R37A6 · 可见报文一样，控制器选错和负担翻转各有多少
+experiments/r37/control.md,7794,5,AS-R37C3 · 当前命令能否在完整反馈回路中改善任务
+experiments/r37/control_main.md,5269,5,AS-R37C11 · 固定控制器换模型，固定模型换控制器
+experiments/r37/credit.md,3592,3,AS-R37B2 · 反馈控制作用怎样回到机电动力学
+experiments/r37/cross.md,4832,3,AS-R37P1X · 长静置和重启时序拆分
+experiments/r37/diagnostics.md,4645,5,哪些控制后果被早期评分掩盖了
+experiments/r37/evidence.md,4598,5,AS-R37A11 · 证据到达、状态更新和行动机会
+experiments/r37/feedback.md,4417,4,AS-R37C1 · 给世界模型一套未见反馈律
+experiments/r37/fresh.md,5152,5,AS-R37B8 · 区间机电转移的独立开发检验
+experiments/r37/fresh_control.md,3397,2,AS-R37C12 · 两种机电转移、两种观察状态和连续反馈的实际代价
+experiments/r37/handoff.md,5015,3,R37 · 从受控 D57 运行目录接手
+experiments/r37/information.md,5992,4,AS-R37A3 · 等时补测能否改变后续控制
+experiments/r37/interval.md,5070,4,AS-R37C6 · 将帧内负担接回反馈控制器
+experiments/r37/learning.md,5053,3,AS-R37B1 · 每条物理解释能否带着自己的历史继续执行
+experiments/r37/legacy26.md,2025,1,AS-R37H1 · 补齐 E26 旧六轴仿真反例与单实例入口
+experiments/r37/online.md,7831,4,AS-R37S1 · 一台虚拟电机如何连续更新、预报和输出控制建议
+experiments/r37/physical_control.md,4471,3,AS-R37C20 · 在相同生效时刻换掉预测器，另测计算迟到
+experiments/r37/physical_result.md,5106,4,AS-R37C21 · 只要知道要等多久，纯物理能解释多少收益
+experiments/r37/physics.md,7266,5,AS-R37B6 · 一拍内的力何时发生，能否解释共同运动误差
+experiments/r37/plant.md,4455,4,AS-R37A2 · 共同起点和独立模拟对象
+experiments/r37/primary.md,8263,6,AS-R37P2A · 主干能预测什么，哪里还不如旧模型
+experiments/r37/protocol.md,6072,5,AS-R37A0 · P1 与 P2 联合开发协议
+experiments/r37/query.md,6499,5,AS-R37B4 · 在物理更新的任意时刻恢复行动相关机电状态
+experiments/r37/query_result.md,6195,4,AS-R37B10 · 每个时刻恢复机电状态，预测改善有多少落到控制上
+experiments/r37/readout.md,4149,3,AS-R37A8 · 时间更近的机理拟合能否改进实际首动作
+experiments/r37/review_design.md,8450,5,R37 研究判据｜怎样证明突变后的状态更新值得做
+experiments/r37/review_evidence.md,8727,5,审查记录｜范围、分母与复核路径
+experiments/r37/review_results.md,14843,9,逐项审查｜哪些消融支持一项结构
+experiments/r37/science_review.md,11012,7,R37 科学审查｜突变发生后，哪一次更新真正改善了控制？
+experiments/r37/storage.md,3049,2,AS-R37H2 · 可再生中间结果
+experiments/r37/stream.md,4254,4,AS-R37B3 · 单实例虚拟执行器
+experiments/r37/suffix.md,7702,5,AS-R37C8 · 上一拍答应的制动，下一拍还会执行吗
+experiments/r37/suffix_result.md,5572,4,AS-R37C14 · 连续反馈下有了可核对的跟踪优势，原因仍需分开
+experiments/r37/transfer.md,5768,6,AS-R37C4 · 反馈监督的独立任务对照
+experiments/r37/two_rate.md,4623,3,AS-R37C13 · 计算期间仍要控制，如何选择未来才生效的修正
+experiments/r37/two_rate_result.md,5031,4,AS-R37C18 · 发令会晚到，预演这段时间究竟值多少
+experiments/r37/validation.md,6004,5,AS-R37V1 · 一次独立复算发现的平局和指标更正
+logs/daily/2026-12-15.md,61572,52,2026-12-15　ActuatorScope 首日工作日志
+logs/daily/2026-12-16.md,179166,160,2026-12-16　ActuatorScope 工作日志
+logs/daily/2026-12-18.md,4191,3,2026 年 12 月 18 日工作日志
+logs/daily/2026-12-19.md,17074,18,2026-12-19　北京时间
+logs/daily/2026-12-20.md,69721,63,2026-12-20 北京时间
+logs/daily/2026-12-21.md,74499,101,ActuatorScope 研究日志 2026-12-21
+logs/daily/2026-12-22.md,81181,109,ActuatorScope 每日记录　2026-12-22（北京时间）
+logs/daily/2026-12-23.md,37547,38,2026-12-23　ActuatorScope 研究记录（北京时间）
+logs/daily/2026-12-24.md,56680,63,2026-12-24　ActuatorScope 研究记录（北京时间）
+results/README.md,10390,9,AS-003 · 限幅后反向响应的配对实验
+tools/risk13f/protocol.md,2564,1,AS-P13QF 计分前固定的比较

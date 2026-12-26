@@ -1,6 +1,8 @@
 # ActuatorScope
 
-**AS-R37REV1 · 2026-12-24 · 科学审查完成，研究暂停。** [结论](experiments/r37/science_review.md) · [消融](experiments/r37/review_results.md) · [证据](experiments/r37/review_evidence.md) · [研究判据](experiments/r37/review_design.md)。99 份权重及主要模拟结果已生成，最终汇总 1 项报错、3 项受阻。未恢复开发、训练、实验、外检或实物。
+**AS-R38H1 · 已恢复 D57 离线研发**　[R38 研究状态及下一步](experiments/r38/README.md) · [历次假设、反例和 Release](experiments/r38/history.md)。当前重点是用已到反馈同时改进负载状态与传动轴矩预报，并在相同发令时刻检验控制收益和负担。尚无实物闭环或正式外检结论。
+
+## R37 及更早记录，按原日期理解
 
 [单电机调用与计时](experiments/r37/stream.md) · [控制方案替换与重演](experiments/r37/suffix.md) · [运行与复算](experiments/r37/handoff.md) · [工作日志](logs/daily/)
 

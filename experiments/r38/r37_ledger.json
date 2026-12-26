@@ -1,0 +1,201 @@
+{
+  "dependencies": 6103,
+  "entrypoint_changed": {
+    "cadence_eval37.py@6a65ce5d3a21730e7641dce1935a39e86019a5a487a9939903328db18bd36db7": [
+      "cad_0_0_pooled",
+      "cad_0_1_joint",
+      "cad_0_2_equal",
+      "cad_0_3_gru",
+      "cad_1_0_pooled",
+      "cad_1_1_joint",
+      "cad_1_2_equal",
+      "cad_1_3_gru",
+      "cad_2_0_pooled",
+      "cad_2_1_joint",
+      "cad_2_2_equal",
+      "cad_2_3_gru",
+      "cad_3_0_pooled",
+      "cad_3_1_joint",
+      "cad_3_2_equal",
+      "cad_3_3_gru",
+      "cad_4_0_pooled",
+      "cad_4_1_joint",
+      "cad_4_2_equal",
+      "cad_4_3_gru"
+    ],
+    "feedback37.py@673a608663382cd8f7e4d1529452c3896ce4f1ee5acc6234b57cced7a7b5c858": [
+      "anchor_0",
+      "closedtest",
+      "cloud_0",
+      "equal_5011",
+      "equal_5012",
+      "equal_5013",
+      "gru_5011",
+      "gru_5012",
+      "gru_5013",
+      "joint_5011",
+      "joint_5012",
+      "joint_5013",
+      "map_0",
+      "pooled_0"
+    ],
+    "online_test37.py@ccb4d822ebca5b53c0b4e6b7704f7b0ee40db31accc4df309be2cd67d0178989": [
+      "cpu_live_test_composed_6101",
+      "cpu_live_test_full_6101",
+      "cpu_live_test_full_6102",
+      "cpu_live_test_full_6103",
+      "live_test_composed_6101",
+      "live_test_full_6101",
+      "live_test_full_6102",
+      "live_test_full_6103"
+    ],
+    "reconcile37.py@4397d2c5f4b51fa2929e334cf5114d8262efbcf0ad968146cd9b073c3536438e": [
+      "graph_review"
+    ],
+    "transfer37.py@a33ce2d2b72a198269e273817f0f4051c87158bf0830c9a67d13cc8a5e3172a7": [
+      "fresh_0_anchor_0_old",
+      "fresh_0_equal_5011_old",
+      "fresh_0_equal_5012_old",
+      "fresh_0_equal_5013_old",
+      "fresh_0_gru37_6101_old",
+      "fresh_0_gru37_6102_old",
+      "transfer_base",
+      "transfer_data",
+      "transfer_dev",
+      "transfer_object",
+      "trial_0_0_0_pulse",
+      "trial_0_0_0_shape"
+    ]
+  },
+  "entrypoint_current": 1690,
+  "files": 3979,
+  "non_success": {
+    "all_outputs": {
+      "missing": [
+        "audit/delivery.json"
+      ],
+      "status": "blocked",
+      "wave": "wave84"
+    },
+    "complete_receipts": {
+      "missing": [
+        "audit/ledger.json"
+      ],
+      "status": "blocked",
+      "wave": "wave102"
+    },
+    "r37_all_receipts": {
+      "missing": [
+        "audit/final.json"
+      ],
+      "status": "error",
+      "wave": "wave74"
+    },
+    "reconcile_every_stage": {
+      "missing": [
+        "audit/all.json"
+      ],
+      "status": "blocked",
+      "wave": "wave98"
+    }
+  },
+  "old_attempts": [
+    {
+      "attempt": "branches_check.prior1",
+      "inside_first_72": true,
+      "log_retained": true,
+      "now": "ok",
+      "status": "error",
+      "wave": "wave53"
+    },
+    {
+      "attempt": "cad_table_old.prior1",
+      "inside_first_72": true,
+      "log_retained": true,
+      "now": "ok",
+      "status": "error",
+      "wave": "wave35"
+    },
+    {
+      "attempt": "cadence_preflight.prior1",
+      "inside_first_72": true,
+      "log_retained": true,
+      "now": "ok",
+      "status": "error",
+      "wave": "wave33"
+    },
+    {
+      "attempt": "controller_test.prior1",
+      "inside_first_72": true,
+      "log_retained": true,
+      "now": "ok",
+      "status": "error",
+      "wave": "wave15"
+    },
+    {
+      "attempt": "controller_test.prior2",
+      "inside_first_72": true,
+      "log_retained": true,
+      "now": "ok",
+      "status": "error",
+      "wave": "wave15"
+    },
+    {
+      "attempt": "primary_review.prior1",
+      "inside_first_72": false,
+      "log_retained": true,
+      "now": "ok",
+      "status": "error",
+      "wave": "wave72"
+    },
+    {
+      "attempt": "suffix_check.prior1",
+      "inside_first_72": true,
+      "log_retained": true,
+      "now": "ok",
+      "status": "error",
+      "wave": "wave51"
+    }
+  ],
+  "out_of_scope_for_72": [
+    "primary_review.prior1"
+  ],
+  "recorded_outputs_sha256": "6a27b0595dc67ec8af649a3b63cdeb307c02ed306460b60971d387696b4b54d1",
+  "registered": 1749,
+  "states": {
+    "blocked": 3,
+    "error": 1,
+    "ok": 1745
+  },
+  "training": {
+    "wave23": {
+      "epochs": 192,
+      "steps": 18432,
+      "weights": 24
+    },
+    "wave48": {
+      "epochs": 192,
+      "steps": 9216,
+      "weights": 12
+    },
+    "wave6": {
+      "epochs": 864,
+      "steps": 165888,
+      "weights": 36
+    },
+    "wave61": {
+      "epochs": 180,
+      "steps": 34560,
+      "weights": 15
+    },
+    "wave91": {
+      "epochs": 240,
+      "steps": 11520,
+      "weights": 12
+    }
+  },
+  "verified": 3975,
+  "verified_bytes": 774328003,
+  "verified_edges": 6048,
+  "waves": 103
+}
