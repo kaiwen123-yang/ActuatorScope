@@ -1,6 +1,6 @@
 # 在发指令以前，预报电机会怎样带动负载
 
-**AS-R38U12 · D57 合成开发**　U 已核对 458,752 条执行与 1,835,008 次承诺。冻结守卫下 drive 对四个同训消融的 320 项未分出优势，实际受损样例保留。 [本项依据](experiments/r38/program_control_result.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
+**AS-R38R23 · D57 合成开发**　接触时序程序验证不会把保持的同一外测消息当成连续新证据。两日数据全部收齐并核验后才允许评价。 [本项依据](experiments/r38/contact_plan.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
 
 **本轮收口。** 只完成[已登记三项](experiments/r38/close_scope.md)与同会话科学自审。结束即暂停，等用户单独检查。历史计划不构成追加实验权限。
 
