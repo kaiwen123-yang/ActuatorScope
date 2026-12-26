@@ -1,6 +1,6 @@
 # 在发指令以前，预报电机会怎样带动负载
 
-**AS-R38N3 · D57 合成开发**　新根和训练标签已核对。两种积分、虚拟发令和状态切向完成先导验证。 [本项依据](experiments/r38/latent_mechanics.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
+**AS-R38N4 · D57 合成开发**　新观察器的六个版本通过分段、候选和时钟检查，已锁定 18 份从头训练的预算。 [本项依据](experiments/r38/latent_train.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
 
 ## R37 及更早记录，按原日期理解
 

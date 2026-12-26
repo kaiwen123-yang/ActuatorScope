@@ -1,0 +1,680 @@
+{
+  "nmodel_belief_6101": {
+    "after": [
+      "nprobe_belief"
+    ],
+    "args": [
+      "latent_train38.py",
+      "train",
+      "belief",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 15100,
+    "out": [
+      "latent/models/belief_6101.pt",
+      "latent/models/belief_6101.json",
+      "latent/models/belief_6101.resume"
+    ],
+    "ram": 4200,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_teacher38.py",
+      "latent_train38.py"
+    ]
+  },
+  "nmodel_belief_6102": {
+    "after": [
+      "nprobe_belief"
+    ],
+    "args": [
+      "latent_train38.py",
+      "train",
+      "belief",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 15100,
+    "out": [
+      "latent/models/belief_6102.pt",
+      "latent/models/belief_6102.json",
+      "latent/models/belief_6102.resume"
+    ],
+    "ram": 4200,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_teacher38.py",
+      "latent_train38.py"
+    ]
+  },
+  "nmodel_belief_6103": {
+    "after": [
+      "nprobe_belief"
+    ],
+    "args": [
+      "latent_train38.py",
+      "train",
+      "belief",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 15100,
+    "out": [
+      "latent/models/belief_6103.pt",
+      "latent/models/belief_6103.json",
+      "latent/models/belief_6103.resume"
+    ],
+    "ram": 4200,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_teacher38.py",
+      "latent_train38.py"
+    ]
+  },
+  "nmodel_history_6101": {
+    "after": [
+      "nprobe_history"
+    ],
+    "args": [
+      "latent_train38.py",
+      "train",
+      "history",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 15100,
+    "out": [
+      "latent/models/history_6101.pt",
+      "latent/models/history_6101.json",
+      "latent/models/history_6101.resume"
+    ],
+    "ram": 4200,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_teacher38.py",
+      "latent_train38.py"
+    ]
+  },
+  "nmodel_history_6102": {
+    "after": [
+      "nprobe_history"
+    ],
+    "args": [
+      "latent_train38.py",
+      "train",
+      "history",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 15100,
+    "out": [
+      "latent/models/history_6102.pt",
+      "latent/models/history_6102.json",
+      "latent/models/history_6102.resume"
+    ],
+    "ram": 4200,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_teacher38.py",
+      "latent_train38.py"
+    ]
+  },
+  "nmodel_history_6103": {
+    "after": [
+      "nprobe_history"
+    ],
+    "args": [
+      "latent_train38.py",
+      "train",
+      "history",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 15100,
+    "out": [
+      "latent/models/history_6103.pt",
+      "latent/models/history_6103.json",
+      "latent/models/history_6103.resume"
+    ],
+    "ram": 4200,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_teacher38.py",
+      "latent_train38.py"
+    ]
+  },
+  "nmodel_neural_6101": {
+    "after": [
+      "nprobe_neural"
+    ],
+    "args": [
+      "latent_train38.py",
+      "train",
+      "neural",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 15100,
+    "out": [
+      "latent/models/neural_6101.pt",
+      "latent/models/neural_6101.json",
+      "latent/models/neural_6101.resume"
+    ],
+    "ram": 4200,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_teacher38.py",
+      "latent_train38.py"
+    ]
+  },
+  "nmodel_neural_6102": {
+    "after": [
+      "nprobe_neural"
+    ],
+    "args": [
+      "latent_train38.py",
+      "train",
+      "neural",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 15100,
+    "out": [
+      "latent/models/neural_6102.pt",
+      "latent/models/neural_6102.json",
+      "latent/models/neural_6102.resume"
+    ],
+    "ram": 4200,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_teacher38.py",
+      "latent_train38.py"
+    ]
+  },
+  "nmodel_neural_6103": {
+    "after": [
+      "nprobe_neural"
+    ],
+    "args": [
+      "latent_train38.py",
+      "train",
+      "neural",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 15100,
+    "out": [
+      "latent/models/neural_6103.pt",
+      "latent/models/neural_6103.json",
+      "latent/models/neural_6103.resume"
+    ],
+    "ram": 4200,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_teacher38.py",
+      "latent_train38.py"
+    ]
+  },
+  "nmodel_nodiff_6101": {
+    "after": [
+      "nprobe_nodiff"
+    ],
+    "args": [
+      "latent_train38.py",
+      "train",
+      "nodiff",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 15100,
+    "out": [
+      "latent/models/nodiff_6101.pt",
+      "latent/models/nodiff_6101.json",
+      "latent/models/nodiff_6101.resume"
+    ],
+    "ram": 4200,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_teacher38.py",
+      "latent_train38.py"
+    ]
+  },
+  "nmodel_nodiff_6102": {
+    "after": [
+      "nprobe_nodiff"
+    ],
+    "args": [
+      "latent_train38.py",
+      "train",
+      "nodiff",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 15100,
+    "out": [
+      "latent/models/nodiff_6102.pt",
+      "latent/models/nodiff_6102.json",
+      "latent/models/nodiff_6102.resume"
+    ],
+    "ram": 4200,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_teacher38.py",
+      "latent_train38.py"
+    ]
+  },
+  "nmodel_nodiff_6103": {
+    "after": [
+      "nprobe_nodiff"
+    ],
+    "args": [
+      "latent_train38.py",
+      "train",
+      "nodiff",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 15100,
+    "out": [
+      "latent/models/nodiff_6103.pt",
+      "latent/models/nodiff_6103.json",
+      "latent/models/nodiff_6103.resume"
+    ],
+    "ram": 4200,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_teacher38.py",
+      "latent_train38.py"
+    ]
+  },
+  "nmodel_point_6101": {
+    "after": [
+      "nprobe_point"
+    ],
+    "args": [
+      "latent_train38.py",
+      "train",
+      "point",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 15100,
+    "out": [
+      "latent/models/point_6101.pt",
+      "latent/models/point_6101.json",
+      "latent/models/point_6101.resume"
+    ],
+    "ram": 4200,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_teacher38.py",
+      "latent_train38.py"
+    ]
+  },
+  "nmodel_point_6102": {
+    "after": [
+      "nprobe_point"
+    ],
+    "args": [
+      "latent_train38.py",
+      "train",
+      "point",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 15100,
+    "out": [
+      "latent/models/point_6102.pt",
+      "latent/models/point_6102.json",
+      "latent/models/point_6102.resume"
+    ],
+    "ram": 4200,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_teacher38.py",
+      "latent_train38.py"
+    ]
+  },
+  "nmodel_point_6103": {
+    "after": [
+      "nprobe_point"
+    ],
+    "args": [
+      "latent_train38.py",
+      "train",
+      "point",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 15100,
+    "out": [
+      "latent/models/point_6103.pt",
+      "latent/models/point_6103.json",
+      "latent/models/point_6103.resume"
+    ],
+    "ram": 4200,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_teacher38.py",
+      "latent_train38.py"
+    ]
+  },
+  "nmodel_signals_6101": {
+    "after": [
+      "nprobe_signals"
+    ],
+    "args": [
+      "latent_train38.py",
+      "train",
+      "signals",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 15100,
+    "out": [
+      "latent/models/signals_6101.pt",
+      "latent/models/signals_6101.json",
+      "latent/models/signals_6101.resume"
+    ],
+    "ram": 4200,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_teacher38.py",
+      "latent_train38.py"
+    ]
+  },
+  "nmodel_signals_6102": {
+    "after": [
+      "nprobe_signals"
+    ],
+    "args": [
+      "latent_train38.py",
+      "train",
+      "signals",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 15100,
+    "out": [
+      "latent/models/signals_6102.pt",
+      "latent/models/signals_6102.json",
+      "latent/models/signals_6102.resume"
+    ],
+    "ram": 4200,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_teacher38.py",
+      "latent_train38.py"
+    ]
+  },
+  "nmodel_signals_6103": {
+    "after": [
+      "nprobe_signals"
+    ],
+    "args": [
+      "latent_train38.py",
+      "train",
+      "signals",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 15100,
+    "out": [
+      "latent/models/signals_6103.pt",
+      "latent/models/signals_6103.json",
+      "latent/models/signals_6103.resume"
+    ],
+    "ram": 4200,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_teacher38.py",
+      "latent_train38.py"
+    ]
+  },
+  "nprobe_belief": {
+    "after": [
+      "n_targets"
+    ],
+    "args": [
+      "latent_train38.py",
+      "pilot",
+      "belief"
+    ],
+    "cpu": 1,
+    "disk": 16,
+    "gpu": 5700,
+    "out": [
+      "latent/results/train_pilot_belief.json"
+    ],
+    "ram": 3300,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_teacher38.py",
+      "latent_train38.py"
+    ]
+  },
+  "nprobe_history": {
+    "after": [
+      "n_targets"
+    ],
+    "args": [
+      "latent_train38.py",
+      "pilot",
+      "history"
+    ],
+    "cpu": 1,
+    "disk": 16,
+    "gpu": 5700,
+    "out": [
+      "latent/results/train_pilot_history.json"
+    ],
+    "ram": 3300,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_teacher38.py",
+      "latent_train38.py"
+    ]
+  },
+  "nprobe_neural": {
+    "after": [
+      "n_targets"
+    ],
+    "args": [
+      "latent_train38.py",
+      "pilot",
+      "neural"
+    ],
+    "cpu": 1,
+    "disk": 16,
+    "gpu": 5700,
+    "out": [
+      "latent/results/train_pilot_neural.json"
+    ],
+    "ram": 3300,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_teacher38.py",
+      "latent_train38.py"
+    ]
+  },
+  "nprobe_nodiff": {
+    "after": [
+      "n_targets"
+    ],
+    "args": [
+      "latent_train38.py",
+      "pilot",
+      "nodiff"
+    ],
+    "cpu": 1,
+    "disk": 16,
+    "gpu": 5700,
+    "out": [
+      "latent/results/train_pilot_nodiff.json"
+    ],
+    "ram": 3300,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_teacher38.py",
+      "latent_train38.py"
+    ]
+  },
+  "nprobe_point": {
+    "after": [
+      "n_targets"
+    ],
+    "args": [
+      "latent_train38.py",
+      "pilot",
+      "point"
+    ],
+    "cpu": 1,
+    "disk": 16,
+    "gpu": 5700,
+    "out": [
+      "latent/results/train_pilot_point.json"
+    ],
+    "ram": 3300,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_teacher38.py",
+      "latent_train38.py"
+    ]
+  },
+  "nprobe_signals": {
+    "after": [
+      "n_targets"
+    ],
+    "args": [
+      "latent_train38.py",
+      "pilot",
+      "signals"
+    ],
+    "cpu": 1,
+    "disk": 16,
+    "gpu": 5700,
+    "out": [
+      "latent/results/train_pilot_signals.json"
+    ],
+    "ram": 3300,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_teacher38.py",
+      "latent_train38.py"
+    ]
+  }
+}
