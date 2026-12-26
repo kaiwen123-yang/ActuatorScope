@@ -1,0 +1,681 @@
+{
+  "pilot_direct": {
+    "after": [
+      "verify_revision"
+    ],
+    "args": [
+      "train38.py",
+      "pilot",
+      "direct"
+    ],
+    "cpu": 1,
+    "disk": 16,
+    "gpu": 9500,
+    "out": [
+      "results/pilot_direct.json"
+    ],
+    "ram": 4800,
+    "sources": [
+      "core38.py",
+      "model38.py",
+      "train38.py"
+    ]
+  },
+  "pilot_fixedmass": {
+    "after": [
+      "verify_revision"
+    ],
+    "args": [
+      "train38.py",
+      "pilot",
+      "fixedmass"
+    ],
+    "cpu": 1,
+    "disk": 16,
+    "gpu": 9500,
+    "out": [
+      "results/pilot_fixedmass.json"
+    ],
+    "ram": 4800,
+    "sources": [
+      "core38.py",
+      "model38.py",
+      "train38.py"
+    ]
+  },
+  "pilot_gru": {
+    "after": [
+      "verify_revision"
+    ],
+    "args": [
+      "train38.py",
+      "pilot",
+      "gru"
+    ],
+    "cpu": 1,
+    "disk": 16,
+    "gpu": 9500,
+    "out": [
+      "results/pilot_gru.json"
+    ],
+    "ram": 4800,
+    "sources": [
+      "core38.py",
+      "model38.py",
+      "train38.py"
+    ]
+  },
+  "pilot_joint": {
+    "after": [
+      "verify_revision"
+    ],
+    "args": [
+      "train38.py",
+      "pilot",
+      "joint"
+    ],
+    "cpu": 1,
+    "disk": 16,
+    "gpu": 9500,
+    "out": [
+      "results/pilot_joint.json"
+    ],
+    "ram": 4800,
+    "sources": [
+      "core38.py",
+      "model38.py",
+      "train38.py"
+    ]
+  },
+  "pilot_plain": {
+    "after": [
+      "verify_revision"
+    ],
+    "args": [
+      "train38.py",
+      "pilot",
+      "plain"
+    ],
+    "cpu": 1,
+    "disk": 16,
+    "gpu": 9500,
+    "out": [
+      "results/pilot_plain.json"
+    ],
+    "ram": 4800,
+    "sources": [
+      "core38.py",
+      "model38.py",
+      "train38.py"
+    ]
+  },
+  "pilot_retain": {
+    "after": [
+      "verify_revision"
+    ],
+    "args": [
+      "train38.py",
+      "pilot",
+      "retain"
+    ],
+    "cpu": 1,
+    "disk": 16,
+    "gpu": 9500,
+    "out": [
+      "results/pilot_retain.json"
+    ],
+    "ram": 4800,
+    "sources": [
+      "core38.py",
+      "model38.py",
+      "train38.py"
+    ]
+  },
+  "pilot_unpaired": {
+    "after": [
+      "verify_revision"
+    ],
+    "args": [
+      "train38.py",
+      "pilot",
+      "unpaired"
+    ],
+    "cpu": 1,
+    "disk": 16,
+    "gpu": 9500,
+    "out": [
+      "results/pilot_unpaired.json"
+    ],
+    "ram": 4800,
+    "sources": [
+      "core38.py",
+      "model38.py",
+      "train38.py"
+    ]
+  },
+  "train_6101_0_joint": {
+    "after": [
+      "pilot_joint"
+    ],
+    "args": [
+      "train38.py",
+      "joint",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 135,
+    "gpu": 11200,
+    "out": [
+      "models/joint_6101.pt",
+      "models/joint_6101.resume",
+      "models/joint_6101.json"
+    ],
+    "ram": 9600,
+    "sources": [
+      "core38.py",
+      "model38.py",
+      "train38.py"
+    ]
+  },
+  "train_6101_1_plain": {
+    "after": [
+      "pilot_plain"
+    ],
+    "args": [
+      "train38.py",
+      "plain",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 135,
+    "gpu": 11200,
+    "out": [
+      "models/plain_6101.pt",
+      "models/plain_6101.resume",
+      "models/plain_6101.json"
+    ],
+    "ram": 9600,
+    "sources": [
+      "core38.py",
+      "model38.py",
+      "train38.py"
+    ]
+  },
+  "train_6101_2_direct": {
+    "after": [
+      "pilot_direct"
+    ],
+    "args": [
+      "train38.py",
+      "direct",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 135,
+    "gpu": 11200,
+    "out": [
+      "models/direct_6101.pt",
+      "models/direct_6101.resume",
+      "models/direct_6101.json"
+    ],
+    "ram": 9600,
+    "sources": [
+      "core38.py",
+      "model38.py",
+      "train38.py"
+    ]
+  },
+  "train_6101_3_unpaired": {
+    "after": [
+      "pilot_unpaired"
+    ],
+    "args": [
+      "train38.py",
+      "unpaired",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 135,
+    "gpu": 11200,
+    "out": [
+      "models/unpaired_6101.pt",
+      "models/unpaired_6101.resume",
+      "models/unpaired_6101.json"
+    ],
+    "ram": 9600,
+    "sources": [
+      "core38.py",
+      "model38.py",
+      "train38.py"
+    ]
+  },
+  "train_6101_4_gru": {
+    "after": [
+      "pilot_gru"
+    ],
+    "args": [
+      "train38.py",
+      "gru",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 135,
+    "gpu": 11200,
+    "out": [
+      "models/gru_6101.pt",
+      "models/gru_6101.resume",
+      "models/gru_6101.json"
+    ],
+    "ram": 9600,
+    "sources": [
+      "core38.py",
+      "model38.py",
+      "train38.py"
+    ]
+  },
+  "train_6101_5_retain": {
+    "after": [
+      "pilot_retain"
+    ],
+    "args": [
+      "train38.py",
+      "retain",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 135,
+    "gpu": 11200,
+    "out": [
+      "models/retain_6101.pt",
+      "models/retain_6101.resume",
+      "models/retain_6101.json"
+    ],
+    "ram": 9600,
+    "sources": [
+      "core38.py",
+      "model38.py",
+      "train38.py"
+    ]
+  },
+  "train_6101_6_fixedmass": {
+    "after": [
+      "pilot_fixedmass"
+    ],
+    "args": [
+      "train38.py",
+      "fixedmass",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 135,
+    "gpu": 11200,
+    "out": [
+      "models/fixedmass_6101.pt",
+      "models/fixedmass_6101.resume",
+      "models/fixedmass_6101.json"
+    ],
+    "ram": 9600,
+    "sources": [
+      "core38.py",
+      "model38.py",
+      "train38.py"
+    ]
+  },
+  "train_6102_0_joint": {
+    "after": [
+      "pilot_joint"
+    ],
+    "args": [
+      "train38.py",
+      "joint",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 135,
+    "gpu": 11200,
+    "out": [
+      "models/joint_6102.pt",
+      "models/joint_6102.resume",
+      "models/joint_6102.json"
+    ],
+    "ram": 9600,
+    "sources": [
+      "core38.py",
+      "model38.py",
+      "train38.py"
+    ]
+  },
+  "train_6102_1_plain": {
+    "after": [
+      "pilot_plain"
+    ],
+    "args": [
+      "train38.py",
+      "plain",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 135,
+    "gpu": 11200,
+    "out": [
+      "models/plain_6102.pt",
+      "models/plain_6102.resume",
+      "models/plain_6102.json"
+    ],
+    "ram": 9600,
+    "sources": [
+      "core38.py",
+      "model38.py",
+      "train38.py"
+    ]
+  },
+  "train_6102_2_direct": {
+    "after": [
+      "pilot_direct"
+    ],
+    "args": [
+      "train38.py",
+      "direct",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 135,
+    "gpu": 11200,
+    "out": [
+      "models/direct_6102.pt",
+      "models/direct_6102.resume",
+      "models/direct_6102.json"
+    ],
+    "ram": 9600,
+    "sources": [
+      "core38.py",
+      "model38.py",
+      "train38.py"
+    ]
+  },
+  "train_6102_3_unpaired": {
+    "after": [
+      "pilot_unpaired"
+    ],
+    "args": [
+      "train38.py",
+      "unpaired",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 135,
+    "gpu": 11200,
+    "out": [
+      "models/unpaired_6102.pt",
+      "models/unpaired_6102.resume",
+      "models/unpaired_6102.json"
+    ],
+    "ram": 9600,
+    "sources": [
+      "core38.py",
+      "model38.py",
+      "train38.py"
+    ]
+  },
+  "train_6102_4_gru": {
+    "after": [
+      "pilot_gru"
+    ],
+    "args": [
+      "train38.py",
+      "gru",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 135,
+    "gpu": 11200,
+    "out": [
+      "models/gru_6102.pt",
+      "models/gru_6102.resume",
+      "models/gru_6102.json"
+    ],
+    "ram": 9600,
+    "sources": [
+      "core38.py",
+      "model38.py",
+      "train38.py"
+    ]
+  },
+  "train_6102_5_retain": {
+    "after": [
+      "pilot_retain"
+    ],
+    "args": [
+      "train38.py",
+      "retain",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 135,
+    "gpu": 11200,
+    "out": [
+      "models/retain_6102.pt",
+      "models/retain_6102.resume",
+      "models/retain_6102.json"
+    ],
+    "ram": 9600,
+    "sources": [
+      "core38.py",
+      "model38.py",
+      "train38.py"
+    ]
+  },
+  "train_6102_6_fixedmass": {
+    "after": [
+      "pilot_fixedmass"
+    ],
+    "args": [
+      "train38.py",
+      "fixedmass",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 135,
+    "gpu": 11200,
+    "out": [
+      "models/fixedmass_6102.pt",
+      "models/fixedmass_6102.resume",
+      "models/fixedmass_6102.json"
+    ],
+    "ram": 9600,
+    "sources": [
+      "core38.py",
+      "model38.py",
+      "train38.py"
+    ]
+  },
+  "train_6103_0_joint": {
+    "after": [
+      "pilot_joint"
+    ],
+    "args": [
+      "train38.py",
+      "joint",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 135,
+    "gpu": 11200,
+    "out": [
+      "models/joint_6103.pt",
+      "models/joint_6103.resume",
+      "models/joint_6103.json"
+    ],
+    "ram": 9600,
+    "sources": [
+      "core38.py",
+      "model38.py",
+      "train38.py"
+    ]
+  },
+  "train_6103_1_plain": {
+    "after": [
+      "pilot_plain"
+    ],
+    "args": [
+      "train38.py",
+      "plain",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 135,
+    "gpu": 11200,
+    "out": [
+      "models/plain_6103.pt",
+      "models/plain_6103.resume",
+      "models/plain_6103.json"
+    ],
+    "ram": 9600,
+    "sources": [
+      "core38.py",
+      "model38.py",
+      "train38.py"
+    ]
+  },
+  "train_6103_2_direct": {
+    "after": [
+      "pilot_direct"
+    ],
+    "args": [
+      "train38.py",
+      "direct",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 135,
+    "gpu": 11200,
+    "out": [
+      "models/direct_6103.pt",
+      "models/direct_6103.resume",
+      "models/direct_6103.json"
+    ],
+    "ram": 9600,
+    "sources": [
+      "core38.py",
+      "model38.py",
+      "train38.py"
+    ]
+  },
+  "train_6103_3_unpaired": {
+    "after": [
+      "pilot_unpaired"
+    ],
+    "args": [
+      "train38.py",
+      "unpaired",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 135,
+    "gpu": 11200,
+    "out": [
+      "models/unpaired_6103.pt",
+      "models/unpaired_6103.resume",
+      "models/unpaired_6103.json"
+    ],
+    "ram": 9600,
+    "sources": [
+      "core38.py",
+      "model38.py",
+      "train38.py"
+    ]
+  },
+  "train_6103_4_gru": {
+    "after": [
+      "pilot_gru"
+    ],
+    "args": [
+      "train38.py",
+      "gru",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 135,
+    "gpu": 11200,
+    "out": [
+      "models/gru_6103.pt",
+      "models/gru_6103.resume",
+      "models/gru_6103.json"
+    ],
+    "ram": 9600,
+    "sources": [
+      "core38.py",
+      "model38.py",
+      "train38.py"
+    ]
+  },
+  "train_6103_5_retain": {
+    "after": [
+      "pilot_retain"
+    ],
+    "args": [
+      "train38.py",
+      "retain",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 135,
+    "gpu": 11200,
+    "out": [
+      "models/retain_6103.pt",
+      "models/retain_6103.resume",
+      "models/retain_6103.json"
+    ],
+    "ram": 9600,
+    "sources": [
+      "core38.py",
+      "model38.py",
+      "train38.py"
+    ]
+  },
+  "train_6103_6_fixedmass": {
+    "after": [
+      "pilot_fixedmass"
+    ],
+    "args": [
+      "train38.py",
+      "fixedmass",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 135,
+    "gpu": 11200,
+    "out": [
+      "models/fixedmass_6103.pt",
+      "models/fixedmass_6103.resume",
+      "models/fixedmass_6103.json"
+    ],
+    "ram": 9600,
+    "sources": [
+      "core38.py",
+      "model38.py",
+      "train38.py"
+    ]
+  },
+  "verify_revision": {
+    "after": [
+      "separation"
+    ],
+    "args": [
+      "check38.py"
+    ],
+    "cpu": 1,
+    "disk": 16,
+    "gpu": 3800,
+    "out": [
+      "results/structural.json"
+    ],
+    "ram": 3300,
+    "sources": [
+      "check38.py",
+      "core38.py",
+      "model38.py",
+      "train38.py"
+    ]
+  }
+}

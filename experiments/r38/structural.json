@@ -1,0 +1,44 @@
+{
+  "algebra": {
+    "fp32": 5.19741943483254e-07,
+    "fp64": 1.0547118733938987e-15,
+    "n": 16384,
+    "rank_one": 1024,
+    "spectral_ratio": 0.49990014177188796,
+    "zero": 1024
+  },
+  "methods": {
+    "direct": {
+      "max_stream_error": 1.1920928955078125e-07,
+      "parameters": 2781177
+    },
+    "fixedmass": {
+      "max_stream_error": 1.1920928955078125e-07,
+      "parameters": 2781177
+    },
+    "gru": {
+      "max_stream_error": 1.1920928955078125e-07,
+      "parameters": 2883871
+    },
+    "joint": {
+      "max_stream_error": 1.1920928955078125e-07,
+      "parameters": 2781177
+    },
+    "plain": {
+      "max_stream_error": 1.1920928955078125e-07,
+      "parameters": 2779529
+    },
+    "retain": {
+      "max_stream_error": 2.384185791015625e-07,
+      "parameters": 2781177
+    },
+    "unpaired": {
+      "max_stream_error": 1.1920928955078125e-07,
+      "parameters": 2781177
+    }
+  },
+  "source": {
+    "tools/r38/check38.py": "d0f6d38d54b83b1447663d6c4a4b0ded6b3029344a29e391e18a0f23388d4a25",
+    "tools/r38/model38.py": "3fd2ccc8b417fc04a32c1003a1daa16ac75409b1aa9030d633238c6e64254365"
+  }
+}
