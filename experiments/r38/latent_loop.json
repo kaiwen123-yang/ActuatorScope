@@ -1,0 +1,25 @@
+{
+  "arms": 2433024,
+  "max_gap": 2.842170943040401e-14,
+  "parents": 3072,
+  "program": "9b4cc8c40a5bada206426d4a72a44da5c2f4575f457378060332b54b00a19c14",
+  "rows": {
+    "changes": 540,
+    "control": 840,
+    "fixed_1": 840,
+    "fixed_4": 840,
+    "native": 1848,
+    "other": 840,
+    "search": 216
+  },
+  "source": "2cd85601644d7e22b6b56f9512b21e45f675696679ab68946dfb372c808c5ec9",
+  "tables": {
+    "latent_loop_changes.csv": "3bb299db576ca0f056849aaafc3277ad19c3fbf26e9be502b22746b56a2375c2",
+    "latent_loop_control.csv": "5a433b0094306c105e55c54833a71ae7bc91109c2bbf65495b8b7e0eb9761976",
+    "latent_loop_fixed_1.csv": "05d9910c1e863bdf2051dc41b1eb3d36822c10531489ffb9c3f98a8ad36802d7",
+    "latent_loop_fixed_4.csv": "499bf3b7bf9d0d74417c2a807c90db3e986b5da07e7ef32015383c3129d08cc1",
+    "latent_loop_native.csv": "2073e0b7d7dd204c11118dc39e0bdee4396200d395c4d6abb2a5a448c3bbed1c",
+    "latent_loop_other.csv": "0df2b799c1ee829b3ee947ef8c655385703f69dc376bfe8e81a1b6aeb4fe1060",
+    "latent_loop_search.csv": "5686e5991c56d59e21b26bb177223fe108d4bb5f8882f1c209b0d2dc38232ad4"
+  }
+}
