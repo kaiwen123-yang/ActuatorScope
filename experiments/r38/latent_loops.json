@@ -1,0 +1,2304 @@
+{
+  "belief_6101": {
+    "after": "nmodel_belief_6101",
+    "name": "belief",
+    "seed": 6101,
+    "variants": [
+      [
+        4,
+        "fixed",
+        "sample"
+      ],
+      [
+        4,
+        "fixed",
+        "native"
+      ],
+      [
+        4,
+        "mean_dir",
+        "sample"
+      ],
+      [
+        4,
+        "mean_dir",
+        "native"
+      ],
+      [
+        4,
+        "stencil",
+        "sample"
+      ],
+      [
+        4,
+        "contrast",
+        "sample"
+      ],
+      [
+        1,
+        "fixed",
+        "sample"
+      ],
+      [
+        1,
+        "fixed",
+        "native"
+      ],
+      [
+        1,
+        "mean_dir",
+        "sample"
+      ],
+      [
+        1,
+        "mean_dir",
+        "native"
+      ],
+      [
+        1,
+        "stencil",
+        "sample"
+      ],
+      [
+        1,
+        "contrast",
+        "sample"
+      ]
+    ]
+  },
+  "belief_6102": {
+    "after": "nmodel_belief_6102",
+    "name": "belief",
+    "seed": 6102,
+    "variants": [
+      [
+        4,
+        "fixed",
+        "sample"
+      ],
+      [
+        4,
+        "fixed",
+        "native"
+      ],
+      [
+        4,
+        "mean_dir",
+        "sample"
+      ],
+      [
+        4,
+        "mean_dir",
+        "native"
+      ],
+      [
+        4,
+        "stencil",
+        "sample"
+      ],
+      [
+        4,
+        "contrast",
+        "sample"
+      ],
+      [
+        1,
+        "fixed",
+        "sample"
+      ],
+      [
+        1,
+        "fixed",
+        "native"
+      ],
+      [
+        1,
+        "mean_dir",
+        "sample"
+      ],
+      [
+        1,
+        "mean_dir",
+        "native"
+      ],
+      [
+        1,
+        "stencil",
+        "sample"
+      ],
+      [
+        1,
+        "contrast",
+        "sample"
+      ]
+    ]
+  },
+  "belief_6103": {
+    "after": "nmodel_belief_6103",
+    "name": "belief",
+    "seed": 6103,
+    "variants": [
+      [
+        4,
+        "fixed",
+        "sample"
+      ],
+      [
+        4,
+        "fixed",
+        "native"
+      ],
+      [
+        4,
+        "mean_dir",
+        "sample"
+      ],
+      [
+        4,
+        "mean_dir",
+        "native"
+      ],
+      [
+        4,
+        "stencil",
+        "sample"
+      ],
+      [
+        4,
+        "contrast",
+        "sample"
+      ],
+      [
+        1,
+        "fixed",
+        "sample"
+      ],
+      [
+        1,
+        "fixed",
+        "native"
+      ],
+      [
+        1,
+        "mean_dir",
+        "sample"
+      ],
+      [
+        1,
+        "mean_dir",
+        "native"
+      ],
+      [
+        1,
+        "stencil",
+        "sample"
+      ],
+      [
+        1,
+        "contrast",
+        "sample"
+      ]
+    ]
+  },
+  "blind4_6101": {
+    "after": "nmodel_belief_6101",
+    "name": "blind4",
+    "seed": 6101,
+    "variants": [
+      [
+        4,
+        "fixed",
+        "sample"
+      ],
+      [
+        4,
+        "fixed",
+        "native"
+      ],
+      [
+        4,
+        "mean_dir",
+        "sample"
+      ],
+      [
+        4,
+        "mean_dir",
+        "native"
+      ],
+      [
+        1,
+        "fixed",
+        "sample"
+      ],
+      [
+        1,
+        "fixed",
+        "native"
+      ],
+      [
+        1,
+        "mean_dir",
+        "sample"
+      ],
+      [
+        1,
+        "mean_dir",
+        "native"
+      ]
+    ]
+  },
+  "blind4_6102": {
+    "after": "nmodel_belief_6102",
+    "name": "blind4",
+    "seed": 6102,
+    "variants": [
+      [
+        4,
+        "fixed",
+        "sample"
+      ],
+      [
+        4,
+        "fixed",
+        "native"
+      ],
+      [
+        4,
+        "mean_dir",
+        "sample"
+      ],
+      [
+        4,
+        "mean_dir",
+        "native"
+      ],
+      [
+        1,
+        "fixed",
+        "sample"
+      ],
+      [
+        1,
+        "fixed",
+        "native"
+      ],
+      [
+        1,
+        "mean_dir",
+        "sample"
+      ],
+      [
+        1,
+        "mean_dir",
+        "native"
+      ]
+    ]
+  },
+  "blind4_6103": {
+    "after": "nmodel_belief_6103",
+    "name": "blind4",
+    "seed": 6103,
+    "variants": [
+      [
+        4,
+        "fixed",
+        "sample"
+      ],
+      [
+        4,
+        "fixed",
+        "native"
+      ],
+      [
+        4,
+        "mean_dir",
+        "sample"
+      ],
+      [
+        4,
+        "mean_dir",
+        "native"
+      ],
+      [
+        1,
+        "fixed",
+        "sample"
+      ],
+      [
+        1,
+        "fixed",
+        "native"
+      ],
+      [
+        1,
+        "mean_dir",
+        "sample"
+      ],
+      [
+        1,
+        "mean_dir",
+        "native"
+      ]
+    ]
+  },
+  "collapse_6101": {
+    "after": "nmodel_belief_6101",
+    "name": "collapse",
+    "seed": 6101,
+    "variants": [
+      [
+        4,
+        "fixed",
+        "sample"
+      ],
+      [
+        4,
+        "fixed",
+        "native"
+      ],
+      [
+        4,
+        "mean_dir",
+        "sample"
+      ],
+      [
+        4,
+        "mean_dir",
+        "native"
+      ],
+      [
+        1,
+        "fixed",
+        "sample"
+      ],
+      [
+        1,
+        "fixed",
+        "native"
+      ],
+      [
+        1,
+        "mean_dir",
+        "sample"
+      ],
+      [
+        1,
+        "mean_dir",
+        "native"
+      ]
+    ]
+  },
+  "collapse_6102": {
+    "after": "nmodel_belief_6102",
+    "name": "collapse",
+    "seed": 6102,
+    "variants": [
+      [
+        4,
+        "fixed",
+        "sample"
+      ],
+      [
+        4,
+        "fixed",
+        "native"
+      ],
+      [
+        4,
+        "mean_dir",
+        "sample"
+      ],
+      [
+        4,
+        "mean_dir",
+        "native"
+      ],
+      [
+        1,
+        "fixed",
+        "sample"
+      ],
+      [
+        1,
+        "fixed",
+        "native"
+      ],
+      [
+        1,
+        "mean_dir",
+        "sample"
+      ],
+      [
+        1,
+        "mean_dir",
+        "native"
+      ]
+    ]
+  },
+  "collapse_6103": {
+    "after": "nmodel_belief_6103",
+    "name": "collapse",
+    "seed": 6103,
+    "variants": [
+      [
+        4,
+        "fixed",
+        "sample"
+      ],
+      [
+        4,
+        "fixed",
+        "native"
+      ],
+      [
+        4,
+        "mean_dir",
+        "sample"
+      ],
+      [
+        4,
+        "mean_dir",
+        "native"
+      ],
+      [
+        1,
+        "fixed",
+        "sample"
+      ],
+      [
+        1,
+        "fixed",
+        "native"
+      ],
+      [
+        1,
+        "mean_dir",
+        "sample"
+      ],
+      [
+        1,
+        "mean_dir",
+        "native"
+      ]
+    ]
+  },
+  "equal_5011": {
+    "after": "n_unique",
+    "name": "equal",
+    "seed": 5011,
+    "variants": [
+      [
+        4,
+        "fixed",
+        "sample"
+      ],
+      [
+        4,
+        "fixed",
+        "native"
+      ],
+      [
+        4,
+        "mean_dir",
+        "sample"
+      ],
+      [
+        4,
+        "mean_dir",
+        "native"
+      ],
+      [
+        1,
+        "fixed",
+        "sample"
+      ],
+      [
+        1,
+        "fixed",
+        "native"
+      ],
+      [
+        1,
+        "mean_dir",
+        "sample"
+      ],
+      [
+        1,
+        "mean_dir",
+        "native"
+      ]
+    ]
+  },
+  "equal_5012": {
+    "after": "n_unique",
+    "name": "equal",
+    "seed": 5012,
+    "variants": [
+      [
+        4,
+        "fixed",
+        "sample"
+      ],
+      [
+        4,
+        "fixed",
+        "native"
+      ],
+      [
+        4,
+        "mean_dir",
+        "sample"
+      ],
+      [
+        4,
+        "mean_dir",
+        "native"
+      ],
+      [
+        1,
+        "fixed",
+        "sample"
+      ],
+      [
+        1,
+        "fixed",
+        "native"
+      ],
+      [
+        1,
+        "mean_dir",
+        "sample"
+      ],
+      [
+        1,
+        "mean_dir",
+        "native"
+      ]
+    ]
+  },
+  "equal_5013": {
+    "after": "n_unique",
+    "name": "equal",
+    "seed": 5013,
+    "variants": [
+      [
+        4,
+        "fixed",
+        "sample"
+      ],
+      [
+        4,
+        "fixed",
+        "native"
+      ],
+      [
+        4,
+        "mean_dir",
+        "sample"
+      ],
+      [
+        4,
+        "mean_dir",
+        "native"
+      ],
+      [
+        1,
+        "fixed",
+        "sample"
+      ],
+      [
+        1,
+        "fixed",
+        "native"
+      ],
+      [
+        1,
+        "mean_dir",
+        "sample"
+      ],
+      [
+        1,
+        "mean_dir",
+        "native"
+      ]
+    ]
+  },
+  "full_6101": {
+    "after": "n_unique",
+    "name": "full",
+    "seed": 6101,
+    "variants": [
+      [
+        4,
+        "fixed",
+        "sample"
+      ],
+      [
+        4,
+        "fixed",
+        "native"
+      ],
+      [
+        4,
+        "mean_dir",
+        "sample"
+      ],
+      [
+        4,
+        "mean_dir",
+        "native"
+      ],
+      [
+        1,
+        "fixed",
+        "sample"
+      ],
+      [
+        1,
+        "fixed",
+        "native"
+      ],
+      [
+        1,
+        "mean_dir",
+        "sample"
+      ],
+      [
+        1,
+        "mean_dir",
+        "native"
+      ]
+    ]
+  },
+  "full_6102": {
+    "after": "n_unique",
+    "name": "full",
+    "seed": 6102,
+    "variants": [
+      [
+        4,
+        "fixed",
+        "sample"
+      ],
+      [
+        4,
+        "fixed",
+        "native"
+      ],
+      [
+        4,
+        "mean_dir",
+        "sample"
+      ],
+      [
+        4,
+        "mean_dir",
+        "native"
+      ],
+      [
+        1,
+        "fixed",
+        "sample"
+      ],
+      [
+        1,
+        "fixed",
+        "native"
+      ],
+      [
+        1,
+        "mean_dir",
+        "sample"
+      ],
+      [
+        1,
+        "mean_dir",
+        "native"
+      ]
+    ]
+  },
+  "full_6103": {
+    "after": "n_unique",
+    "name": "full",
+    "seed": 6103,
+    "variants": [
+      [
+        4,
+        "fixed",
+        "sample"
+      ],
+      [
+        4,
+        "fixed",
+        "native"
+      ],
+      [
+        4,
+        "mean_dir",
+        "sample"
+      ],
+      [
+        4,
+        "mean_dir",
+        "native"
+      ],
+      [
+        1,
+        "fixed",
+        "sample"
+      ],
+      [
+        1,
+        "fixed",
+        "native"
+      ],
+      [
+        1,
+        "mean_dir",
+        "sample"
+      ],
+      [
+        1,
+        "mean_dir",
+        "native"
+      ]
+    ]
+  },
+  "gru_6101": {
+    "after": "train_6101_4_gru",
+    "name": "gru",
+    "seed": 6101,
+    "variants": [
+      [
+        4,
+        "fixed",
+        "sample"
+      ],
+      [
+        4,
+        "fixed",
+        "native"
+      ],
+      [
+        4,
+        "mean_dir",
+        "sample"
+      ],
+      [
+        4,
+        "mean_dir",
+        "native"
+      ],
+      [
+        4,
+        "stencil",
+        "sample"
+      ],
+      [
+        4,
+        "contrast",
+        "sample"
+      ],
+      [
+        1,
+        "fixed",
+        "sample"
+      ],
+      [
+        1,
+        "fixed",
+        "native"
+      ],
+      [
+        1,
+        "mean_dir",
+        "sample"
+      ],
+      [
+        1,
+        "mean_dir",
+        "native"
+      ],
+      [
+        1,
+        "stencil",
+        "sample"
+      ],
+      [
+        1,
+        "contrast",
+        "sample"
+      ]
+    ]
+  },
+  "gru_6102": {
+    "after": "train_6102_4_gru",
+    "name": "gru",
+    "seed": 6102,
+    "variants": [
+      [
+        4,
+        "fixed",
+        "sample"
+      ],
+      [
+        4,
+        "fixed",
+        "native"
+      ],
+      [
+        4,
+        "mean_dir",
+        "sample"
+      ],
+      [
+        4,
+        "mean_dir",
+        "native"
+      ],
+      [
+        4,
+        "stencil",
+        "sample"
+      ],
+      [
+        4,
+        "contrast",
+        "sample"
+      ],
+      [
+        1,
+        "fixed",
+        "sample"
+      ],
+      [
+        1,
+        "fixed",
+        "native"
+      ],
+      [
+        1,
+        "mean_dir",
+        "sample"
+      ],
+      [
+        1,
+        "mean_dir",
+        "native"
+      ],
+      [
+        1,
+        "stencil",
+        "sample"
+      ],
+      [
+        1,
+        "contrast",
+        "sample"
+      ]
+    ]
+  },
+  "gru_6103": {
+    "after": "train_6103_4_gru",
+    "name": "gru",
+    "seed": 6103,
+    "variants": [
+      [
+        4,
+        "fixed",
+        "sample"
+      ],
+      [
+        4,
+        "fixed",
+        "native"
+      ],
+      [
+        4,
+        "mean_dir",
+        "sample"
+      ],
+      [
+        4,
+        "mean_dir",
+        "native"
+      ],
+      [
+        4,
+        "stencil",
+        "sample"
+      ],
+      [
+        4,
+        "contrast",
+        "sample"
+      ],
+      [
+        1,
+        "fixed",
+        "sample"
+      ],
+      [
+        1,
+        "fixed",
+        "native"
+      ],
+      [
+        1,
+        "mean_dir",
+        "sample"
+      ],
+      [
+        1,
+        "mean_dir",
+        "native"
+      ],
+      [
+        1,
+        "stencil",
+        "sample"
+      ],
+      [
+        1,
+        "contrast",
+        "sample"
+      ]
+    ]
+  },
+  "history_6101": {
+    "after": "nmodel_history_6101",
+    "name": "history",
+    "seed": 6101,
+    "variants": [
+      [
+        4,
+        "fixed",
+        "sample"
+      ],
+      [
+        4,
+        "fixed",
+        "native"
+      ],
+      [
+        4,
+        "mean_dir",
+        "sample"
+      ],
+      [
+        4,
+        "mean_dir",
+        "native"
+      ],
+      [
+        1,
+        "fixed",
+        "sample"
+      ],
+      [
+        1,
+        "fixed",
+        "native"
+      ],
+      [
+        1,
+        "mean_dir",
+        "sample"
+      ],
+      [
+        1,
+        "mean_dir",
+        "native"
+      ]
+    ]
+  },
+  "history_6102": {
+    "after": "nmodel_history_6102",
+    "name": "history",
+    "seed": 6102,
+    "variants": [
+      [
+        4,
+        "fixed",
+        "sample"
+      ],
+      [
+        4,
+        "fixed",
+        "native"
+      ],
+      [
+        4,
+        "mean_dir",
+        "sample"
+      ],
+      [
+        4,
+        "mean_dir",
+        "native"
+      ],
+      [
+        1,
+        "fixed",
+        "sample"
+      ],
+      [
+        1,
+        "fixed",
+        "native"
+      ],
+      [
+        1,
+        "mean_dir",
+        "sample"
+      ],
+      [
+        1,
+        "mean_dir",
+        "native"
+      ]
+    ]
+  },
+  "history_6103": {
+    "after": "nmodel_history_6103",
+    "name": "history",
+    "seed": 6103,
+    "variants": [
+      [
+        4,
+        "fixed",
+        "sample"
+      ],
+      [
+        4,
+        "fixed",
+        "native"
+      ],
+      [
+        4,
+        "mean_dir",
+        "sample"
+      ],
+      [
+        4,
+        "mean_dir",
+        "native"
+      ],
+      [
+        1,
+        "fixed",
+        "sample"
+      ],
+      [
+        1,
+        "fixed",
+        "native"
+      ],
+      [
+        1,
+        "mean_dir",
+        "sample"
+      ],
+      [
+        1,
+        "mean_dir",
+        "native"
+      ]
+    ]
+  },
+  "hot_0": {
+    "after": "n_unique",
+    "name": "hot",
+    "seed": 0,
+    "variants": [
+      [
+        4,
+        "fixed",
+        "sample"
+      ],
+      [
+        4,
+        "fixed",
+        "native"
+      ],
+      [
+        4,
+        "mean_dir",
+        "sample"
+      ],
+      [
+        4,
+        "mean_dir",
+        "native"
+      ],
+      [
+        4,
+        "stencil",
+        "sample"
+      ],
+      [
+        4,
+        "contrast",
+        "sample"
+      ],
+      [
+        1,
+        "fixed",
+        "sample"
+      ],
+      [
+        1,
+        "fixed",
+        "native"
+      ],
+      [
+        1,
+        "mean_dir",
+        "sample"
+      ],
+      [
+        1,
+        "mean_dir",
+        "native"
+      ],
+      [
+        1,
+        "stencil",
+        "sample"
+      ],
+      [
+        1,
+        "contrast",
+        "sample"
+      ]
+    ]
+  },
+  "joint_6101": {
+    "after": "train_6101_0_joint",
+    "name": "joint",
+    "seed": 6101,
+    "variants": [
+      [
+        4,
+        "fixed",
+        "sample"
+      ],
+      [
+        4,
+        "fixed",
+        "native"
+      ],
+      [
+        4,
+        "mean_dir",
+        "sample"
+      ],
+      [
+        4,
+        "mean_dir",
+        "native"
+      ],
+      [
+        4,
+        "stencil",
+        "sample"
+      ],
+      [
+        4,
+        "contrast",
+        "sample"
+      ],
+      [
+        1,
+        "fixed",
+        "sample"
+      ],
+      [
+        1,
+        "fixed",
+        "native"
+      ],
+      [
+        1,
+        "mean_dir",
+        "sample"
+      ],
+      [
+        1,
+        "mean_dir",
+        "native"
+      ],
+      [
+        1,
+        "stencil",
+        "sample"
+      ],
+      [
+        1,
+        "contrast",
+        "sample"
+      ]
+    ]
+  },
+  "joint_6102": {
+    "after": "train_6102_0_joint",
+    "name": "joint",
+    "seed": 6102,
+    "variants": [
+      [
+        4,
+        "fixed",
+        "sample"
+      ],
+      [
+        4,
+        "fixed",
+        "native"
+      ],
+      [
+        4,
+        "mean_dir",
+        "sample"
+      ],
+      [
+        4,
+        "mean_dir",
+        "native"
+      ],
+      [
+        4,
+        "stencil",
+        "sample"
+      ],
+      [
+        4,
+        "contrast",
+        "sample"
+      ],
+      [
+        1,
+        "fixed",
+        "sample"
+      ],
+      [
+        1,
+        "fixed",
+        "native"
+      ],
+      [
+        1,
+        "mean_dir",
+        "sample"
+      ],
+      [
+        1,
+        "mean_dir",
+        "native"
+      ],
+      [
+        1,
+        "stencil",
+        "sample"
+      ],
+      [
+        1,
+        "contrast",
+        "sample"
+      ]
+    ]
+  },
+  "joint_6103": {
+    "after": "train_6103_0_joint",
+    "name": "joint",
+    "seed": 6103,
+    "variants": [
+      [
+        4,
+        "fixed",
+        "sample"
+      ],
+      [
+        4,
+        "fixed",
+        "native"
+      ],
+      [
+        4,
+        "mean_dir",
+        "sample"
+      ],
+      [
+        4,
+        "mean_dir",
+        "native"
+      ],
+      [
+        4,
+        "stencil",
+        "sample"
+      ],
+      [
+        4,
+        "contrast",
+        "sample"
+      ],
+      [
+        1,
+        "fixed",
+        "sample"
+      ],
+      [
+        1,
+        "fixed",
+        "native"
+      ],
+      [
+        1,
+        "mean_dir",
+        "sample"
+      ],
+      [
+        1,
+        "mean_dir",
+        "native"
+      ],
+      [
+        1,
+        "stencil",
+        "sample"
+      ],
+      [
+        1,
+        "contrast",
+        "sample"
+      ]
+    ]
+  },
+  "map_6101": {
+    "after": "nmodel_belief_6101",
+    "name": "map",
+    "seed": 6101,
+    "variants": [
+      [
+        4,
+        "fixed",
+        "sample"
+      ],
+      [
+        4,
+        "mean_dir",
+        "sample"
+      ],
+      [
+        1,
+        "fixed",
+        "sample"
+      ],
+      [
+        1,
+        "mean_dir",
+        "sample"
+      ]
+    ]
+  },
+  "map_6102": {
+    "after": "nmodel_belief_6102",
+    "name": "map",
+    "seed": 6102,
+    "variants": [
+      [
+        4,
+        "fixed",
+        "sample"
+      ],
+      [
+        4,
+        "mean_dir",
+        "sample"
+      ],
+      [
+        1,
+        "fixed",
+        "sample"
+      ],
+      [
+        1,
+        "mean_dir",
+        "sample"
+      ]
+    ]
+  },
+  "map_6103": {
+    "after": "nmodel_belief_6103",
+    "name": "map",
+    "seed": 6103,
+    "variants": [
+      [
+        4,
+        "fixed",
+        "sample"
+      ],
+      [
+        4,
+        "mean_dir",
+        "sample"
+      ],
+      [
+        1,
+        "fixed",
+        "sample"
+      ],
+      [
+        1,
+        "mean_dir",
+        "sample"
+      ]
+    ]
+  },
+  "neural_6101": {
+    "after": "nmodel_neural_6101",
+    "name": "neural",
+    "seed": 6101,
+    "variants": [
+      [
+        4,
+        "fixed",
+        "sample"
+      ],
+      [
+        4,
+        "mean_dir",
+        "sample"
+      ],
+      [
+        4,
+        "stencil",
+        "sample"
+      ],
+      [
+        4,
+        "contrast",
+        "sample"
+      ],
+      [
+        1,
+        "fixed",
+        "sample"
+      ],
+      [
+        1,
+        "mean_dir",
+        "sample"
+      ],
+      [
+        1,
+        "stencil",
+        "sample"
+      ],
+      [
+        1,
+        "contrast",
+        "sample"
+      ]
+    ]
+  },
+  "neural_6102": {
+    "after": "nmodel_neural_6102",
+    "name": "neural",
+    "seed": 6102,
+    "variants": [
+      [
+        4,
+        "fixed",
+        "sample"
+      ],
+      [
+        4,
+        "mean_dir",
+        "sample"
+      ],
+      [
+        4,
+        "stencil",
+        "sample"
+      ],
+      [
+        4,
+        "contrast",
+        "sample"
+      ],
+      [
+        1,
+        "fixed",
+        "sample"
+      ],
+      [
+        1,
+        "mean_dir",
+        "sample"
+      ],
+      [
+        1,
+        "stencil",
+        "sample"
+      ],
+      [
+        1,
+        "contrast",
+        "sample"
+      ]
+    ]
+  },
+  "neural_6103": {
+    "after": "nmodel_neural_6103",
+    "name": "neural",
+    "seed": 6103,
+    "variants": [
+      [
+        4,
+        "fixed",
+        "sample"
+      ],
+      [
+        4,
+        "mean_dir",
+        "sample"
+      ],
+      [
+        4,
+        "stencil",
+        "sample"
+      ],
+      [
+        4,
+        "contrast",
+        "sample"
+      ],
+      [
+        1,
+        "fixed",
+        "sample"
+      ],
+      [
+        1,
+        "mean_dir",
+        "sample"
+      ],
+      [
+        1,
+        "stencil",
+        "sample"
+      ],
+      [
+        1,
+        "contrast",
+        "sample"
+      ]
+    ]
+  },
+  "nodiff_6101": {
+    "after": "nmodel_nodiff_6101",
+    "name": "nodiff",
+    "seed": 6101,
+    "variants": [
+      [
+        4,
+        "fixed",
+        "sample"
+      ],
+      [
+        4,
+        "fixed",
+        "native"
+      ],
+      [
+        4,
+        "mean_dir",
+        "sample"
+      ],
+      [
+        4,
+        "mean_dir",
+        "native"
+      ],
+      [
+        4,
+        "stencil",
+        "sample"
+      ],
+      [
+        4,
+        "contrast",
+        "sample"
+      ],
+      [
+        1,
+        "fixed",
+        "sample"
+      ],
+      [
+        1,
+        "fixed",
+        "native"
+      ],
+      [
+        1,
+        "mean_dir",
+        "sample"
+      ],
+      [
+        1,
+        "mean_dir",
+        "native"
+      ],
+      [
+        1,
+        "stencil",
+        "sample"
+      ],
+      [
+        1,
+        "contrast",
+        "sample"
+      ]
+    ]
+  },
+  "nodiff_6102": {
+    "after": "nmodel_nodiff_6102",
+    "name": "nodiff",
+    "seed": 6102,
+    "variants": [
+      [
+        4,
+        "fixed",
+        "sample"
+      ],
+      [
+        4,
+        "fixed",
+        "native"
+      ],
+      [
+        4,
+        "mean_dir",
+        "sample"
+      ],
+      [
+        4,
+        "mean_dir",
+        "native"
+      ],
+      [
+        4,
+        "stencil",
+        "sample"
+      ],
+      [
+        4,
+        "contrast",
+        "sample"
+      ],
+      [
+        1,
+        "fixed",
+        "sample"
+      ],
+      [
+        1,
+        "fixed",
+        "native"
+      ],
+      [
+        1,
+        "mean_dir",
+        "sample"
+      ],
+      [
+        1,
+        "mean_dir",
+        "native"
+      ],
+      [
+        1,
+        "stencil",
+        "sample"
+      ],
+      [
+        1,
+        "contrast",
+        "sample"
+      ]
+    ]
+  },
+  "nodiff_6103": {
+    "after": "nmodel_nodiff_6103",
+    "name": "nodiff",
+    "seed": 6103,
+    "variants": [
+      [
+        4,
+        "fixed",
+        "sample"
+      ],
+      [
+        4,
+        "fixed",
+        "native"
+      ],
+      [
+        4,
+        "mean_dir",
+        "sample"
+      ],
+      [
+        4,
+        "mean_dir",
+        "native"
+      ],
+      [
+        4,
+        "stencil",
+        "sample"
+      ],
+      [
+        4,
+        "contrast",
+        "sample"
+      ],
+      [
+        1,
+        "fixed",
+        "sample"
+      ],
+      [
+        1,
+        "fixed",
+        "native"
+      ],
+      [
+        1,
+        "mean_dir",
+        "sample"
+      ],
+      [
+        1,
+        "mean_dir",
+        "native"
+      ],
+      [
+        1,
+        "stencil",
+        "sample"
+      ],
+      [
+        1,
+        "contrast",
+        "sample"
+      ]
+    ]
+  },
+  "point_6101": {
+    "after": "nmodel_point_6101",
+    "name": "point",
+    "seed": 6101,
+    "variants": [
+      [
+        4,
+        "fixed",
+        "sample"
+      ],
+      [
+        4,
+        "fixed",
+        "native"
+      ],
+      [
+        4,
+        "mean_dir",
+        "sample"
+      ],
+      [
+        4,
+        "mean_dir",
+        "native"
+      ],
+      [
+        4,
+        "stencil",
+        "sample"
+      ],
+      [
+        4,
+        "contrast",
+        "sample"
+      ],
+      [
+        1,
+        "fixed",
+        "sample"
+      ],
+      [
+        1,
+        "fixed",
+        "native"
+      ],
+      [
+        1,
+        "mean_dir",
+        "sample"
+      ],
+      [
+        1,
+        "mean_dir",
+        "native"
+      ],
+      [
+        1,
+        "stencil",
+        "sample"
+      ],
+      [
+        1,
+        "contrast",
+        "sample"
+      ]
+    ]
+  },
+  "point_6102": {
+    "after": "nmodel_point_6102",
+    "name": "point",
+    "seed": 6102,
+    "variants": [
+      [
+        4,
+        "fixed",
+        "sample"
+      ],
+      [
+        4,
+        "fixed",
+        "native"
+      ],
+      [
+        4,
+        "mean_dir",
+        "sample"
+      ],
+      [
+        4,
+        "mean_dir",
+        "native"
+      ],
+      [
+        4,
+        "stencil",
+        "sample"
+      ],
+      [
+        4,
+        "contrast",
+        "sample"
+      ],
+      [
+        1,
+        "fixed",
+        "sample"
+      ],
+      [
+        1,
+        "fixed",
+        "native"
+      ],
+      [
+        1,
+        "mean_dir",
+        "sample"
+      ],
+      [
+        1,
+        "mean_dir",
+        "native"
+      ],
+      [
+        1,
+        "stencil",
+        "sample"
+      ],
+      [
+        1,
+        "contrast",
+        "sample"
+      ]
+    ]
+  },
+  "point_6103": {
+    "after": "nmodel_point_6103",
+    "name": "point",
+    "seed": 6103,
+    "variants": [
+      [
+        4,
+        "fixed",
+        "sample"
+      ],
+      [
+        4,
+        "fixed",
+        "native"
+      ],
+      [
+        4,
+        "mean_dir",
+        "sample"
+      ],
+      [
+        4,
+        "mean_dir",
+        "native"
+      ],
+      [
+        4,
+        "stencil",
+        "sample"
+      ],
+      [
+        4,
+        "contrast",
+        "sample"
+      ],
+      [
+        1,
+        "fixed",
+        "sample"
+      ],
+      [
+        1,
+        "fixed",
+        "native"
+      ],
+      [
+        1,
+        "mean_dir",
+        "sample"
+      ],
+      [
+        1,
+        "mean_dir",
+        "native"
+      ],
+      [
+        1,
+        "stencil",
+        "sample"
+      ],
+      [
+        1,
+        "contrast",
+        "sample"
+      ]
+    ]
+  },
+  "signals_6101": {
+    "after": "nmodel_signals_6101",
+    "name": "signals",
+    "seed": 6101,
+    "variants": [
+      [
+        4,
+        "fixed",
+        "sample"
+      ],
+      [
+        4,
+        "mean_dir",
+        "sample"
+      ],
+      [
+        1,
+        "fixed",
+        "sample"
+      ],
+      [
+        1,
+        "mean_dir",
+        "sample"
+      ]
+    ]
+  },
+  "signals_6102": {
+    "after": "nmodel_signals_6102",
+    "name": "signals",
+    "seed": 6102,
+    "variants": [
+      [
+        4,
+        "fixed",
+        "sample"
+      ],
+      [
+        4,
+        "mean_dir",
+        "sample"
+      ],
+      [
+        1,
+        "fixed",
+        "sample"
+      ],
+      [
+        1,
+        "mean_dir",
+        "sample"
+      ]
+    ]
+  },
+  "signals_6103": {
+    "after": "nmodel_signals_6103",
+    "name": "signals",
+    "seed": 6103,
+    "variants": [
+      [
+        4,
+        "fixed",
+        "sample"
+      ],
+      [
+        4,
+        "mean_dir",
+        "sample"
+      ],
+      [
+        1,
+        "fixed",
+        "sample"
+      ],
+      [
+        1,
+        "mean_dir",
+        "sample"
+      ]
+    ]
+  },
+  "weighted_6101": {
+    "after": "n_unique",
+    "name": "weighted",
+    "seed": 6101,
+    "variants": [
+      [
+        4,
+        "fixed",
+        "sample"
+      ],
+      [
+        4,
+        "fixed",
+        "native"
+      ],
+      [
+        4,
+        "mean_dir",
+        "sample"
+      ],
+      [
+        4,
+        "mean_dir",
+        "native"
+      ],
+      [
+        1,
+        "fixed",
+        "sample"
+      ],
+      [
+        1,
+        "fixed",
+        "native"
+      ],
+      [
+        1,
+        "mean_dir",
+        "sample"
+      ],
+      [
+        1,
+        "mean_dir",
+        "native"
+      ]
+    ]
+  },
+  "weighted_6102": {
+    "after": "n_unique",
+    "name": "weighted",
+    "seed": 6102,
+    "variants": [
+      [
+        4,
+        "fixed",
+        "sample"
+      ],
+      [
+        4,
+        "fixed",
+        "native"
+      ],
+      [
+        4,
+        "mean_dir",
+        "sample"
+      ],
+      [
+        4,
+        "mean_dir",
+        "native"
+      ],
+      [
+        1,
+        "fixed",
+        "sample"
+      ],
+      [
+        1,
+        "fixed",
+        "native"
+      ],
+      [
+        1,
+        "mean_dir",
+        "sample"
+      ],
+      [
+        1,
+        "mean_dir",
+        "native"
+      ]
+    ]
+  },
+  "weighted_6103": {
+    "after": "n_unique",
+    "name": "weighted",
+    "seed": 6103,
+    "variants": [
+      [
+        4,
+        "fixed",
+        "sample"
+      ],
+      [
+        4,
+        "fixed",
+        "native"
+      ],
+      [
+        4,
+        "mean_dir",
+        "sample"
+      ],
+      [
+        4,
+        "mean_dir",
+        "native"
+      ],
+      [
+        1,
+        "fixed",
+        "sample"
+      ],
+      [
+        1,
+        "fixed",
+        "native"
+      ],
+      [
+        1,
+        "mean_dir",
+        "sample"
+      ],
+      [
+        1,
+        "mean_dir",
+        "native"
+      ]
+    ]
+  },
+  "zeroext_6101": {
+    "after": "nmodel_belief_6101",
+    "name": "zeroext",
+    "seed": 6101,
+    "variants": [
+      [
+        4,
+        "fixed",
+        "sample"
+      ],
+      [
+        4,
+        "mean_dir",
+        "sample"
+      ],
+      [
+        1,
+        "fixed",
+        "sample"
+      ],
+      [
+        1,
+        "mean_dir",
+        "sample"
+      ]
+    ]
+  },
+  "zeroext_6102": {
+    "after": "nmodel_belief_6102",
+    "name": "zeroext",
+    "seed": 6102,
+    "variants": [
+      [
+        4,
+        "fixed",
+        "sample"
+      ],
+      [
+        4,
+        "mean_dir",
+        "sample"
+      ],
+      [
+        1,
+        "fixed",
+        "sample"
+      ],
+      [
+        1,
+        "mean_dir",
+        "sample"
+      ]
+    ]
+  },
+  "zeroext_6103": {
+    "after": "nmodel_belief_6103",
+    "name": "zeroext",
+    "seed": 6103,
+    "variants": [
+      [
+        4,
+        "fixed",
+        "sample"
+      ],
+      [
+        4,
+        "mean_dir",
+        "sample"
+      ],
+      [
+        1,
+        "fixed",
+        "sample"
+      ],
+      [
+        1,
+        "mean_dir",
+        "sample"
+      ]
+    ]
+  }
+}

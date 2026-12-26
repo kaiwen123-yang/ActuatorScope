@@ -1,0 +1,240 @@
+{
+  "cases": {
+    "belief": {
+      "cases": {
+        "1_contrast_sample": 8,
+        "1_fixed_native": 8,
+        "1_fixed_sample": 8,
+        "1_mean_dir_native": 8,
+        "1_mean_dir_sample": 8,
+        "1_stencil_sample": 8,
+        "4_contrast_sample": 8,
+        "4_fixed_native": 8,
+        "4_fixed_sample": 8,
+        "4_mean_dir_native": 8,
+        "4_mean_dir_sample": 8,
+        "4_stencil_sample": 8
+      },
+      "replay_max": 0.0
+    },
+    "blind4": {
+      "cases": {
+        "1_fixed_native": 8,
+        "1_fixed_sample": 8,
+        "1_mean_dir_native": 8,
+        "1_mean_dir_sample": 8,
+        "4_fixed_native": 8,
+        "4_fixed_sample": 8,
+        "4_mean_dir_native": 8,
+        "4_mean_dir_sample": 8
+      },
+      "replay_max": 0.0
+    },
+    "collapse": {
+      "cases": {
+        "1_fixed_native": 8,
+        "1_fixed_sample": 8,
+        "1_mean_dir_native": 8,
+        "1_mean_dir_sample": 8,
+        "4_fixed_native": 8,
+        "4_fixed_sample": 8,
+        "4_mean_dir_native": 8,
+        "4_mean_dir_sample": 8
+      },
+      "replay_max": 0.0
+    },
+    "equal": {
+      "cases": {
+        "1_fixed_native": 8,
+        "1_fixed_sample": 8,
+        "1_mean_dir_native": 8,
+        "1_mean_dir_sample": 8,
+        "4_fixed_native": 8,
+        "4_fixed_sample": 8,
+        "4_mean_dir_native": 8,
+        "4_mean_dir_sample": 8
+      },
+      "replay_max": 0.0
+    },
+    "full": {
+      "cases": {
+        "1_fixed_native": 8,
+        "1_fixed_sample": 8,
+        "1_mean_dir_native": 8,
+        "1_mean_dir_sample": 8,
+        "4_fixed_native": 8,
+        "4_fixed_sample": 8,
+        "4_mean_dir_native": 8,
+        "4_mean_dir_sample": 8
+      },
+      "replay_max": 0.0
+    },
+    "gru": {
+      "cases": {
+        "1_contrast_sample": 8,
+        "1_fixed_native": 8,
+        "1_fixed_sample": 8,
+        "1_mean_dir_native": 8,
+        "1_mean_dir_sample": 8,
+        "1_stencil_sample": 8,
+        "4_contrast_sample": 8,
+        "4_fixed_native": 8,
+        "4_fixed_sample": 8,
+        "4_mean_dir_native": 8,
+        "4_mean_dir_sample": 8,
+        "4_stencil_sample": 8
+      },
+      "replay_max": 0.0
+    },
+    "history": {
+      "cases": {
+        "1_fixed_native": 8,
+        "1_fixed_sample": 8,
+        "1_mean_dir_native": 8,
+        "1_mean_dir_sample": 8,
+        "4_fixed_native": 8,
+        "4_fixed_sample": 8,
+        "4_mean_dir_native": 8,
+        "4_mean_dir_sample": 8
+      },
+      "replay_max": 0.0
+    },
+    "hot": {
+      "cases": {
+        "1_contrast_sample": 8,
+        "1_fixed_native": 8,
+        "1_fixed_sample": 8,
+        "1_mean_dir_native": 8,
+        "1_mean_dir_sample": 8,
+        "1_stencil_sample": 8,
+        "4_contrast_sample": 8,
+        "4_fixed_native": 8,
+        "4_fixed_sample": 8,
+        "4_mean_dir_native": 8,
+        "4_mean_dir_sample": 8,
+        "4_stencil_sample": 8
+      },
+      "replay_max": 0.0
+    },
+    "joint": {
+      "cases": {
+        "1_contrast_sample": 8,
+        "1_fixed_native": 8,
+        "1_fixed_sample": 8,
+        "1_mean_dir_native": 8,
+        "1_mean_dir_sample": 8,
+        "1_stencil_sample": 8,
+        "4_contrast_sample": 8,
+        "4_fixed_native": 8,
+        "4_fixed_sample": 8,
+        "4_mean_dir_native": 8,
+        "4_mean_dir_sample": 8,
+        "4_stencil_sample": 8
+      },
+      "replay_max": 0.0
+    },
+    "map": {
+      "cases": {
+        "1_fixed_sample": 8,
+        "1_mean_dir_sample": 8,
+        "4_fixed_sample": 8,
+        "4_mean_dir_sample": 8
+      },
+      "replay_max": 0.0
+    },
+    "neural": {
+      "cases": {
+        "1_contrast_sample": 8,
+        "1_fixed_sample": 8,
+        "1_mean_dir_sample": 8,
+        "1_stencil_sample": 8,
+        "4_contrast_sample": 8,
+        "4_fixed_sample": 8,
+        "4_mean_dir_sample": 8,
+        "4_stencil_sample": 8
+      },
+      "replay_max": 0.0
+    },
+    "nodiff": {
+      "cases": {
+        "1_contrast_sample": 8,
+        "1_fixed_native": 8,
+        "1_fixed_sample": 8,
+        "1_mean_dir_native": 8,
+        "1_mean_dir_sample": 8,
+        "1_stencil_sample": 8,
+        "4_contrast_sample": 8,
+        "4_fixed_native": 8,
+        "4_fixed_sample": 8,
+        "4_mean_dir_native": 8,
+        "4_mean_dir_sample": 8,
+        "4_stencil_sample": 8
+      },
+      "replay_max": 0.0
+    },
+    "point": {
+      "cases": {
+        "1_contrast_sample": 8,
+        "1_fixed_native": 8,
+        "1_fixed_sample": 8,
+        "1_mean_dir_native": 8,
+        "1_mean_dir_sample": 8,
+        "1_stencil_sample": 8,
+        "4_contrast_sample": 8,
+        "4_fixed_native": 8,
+        "4_fixed_sample": 8,
+        "4_mean_dir_native": 8,
+        "4_mean_dir_sample": 8,
+        "4_stencil_sample": 8
+      },
+      "replay_max": 0.0
+    },
+    "signals": {
+      "cases": {
+        "1_fixed_sample": 8,
+        "1_mean_dir_sample": 8,
+        "4_fixed_sample": 8,
+        "4_mean_dir_sample": 8
+      },
+      "replay_max": 0.0
+    },
+    "weighted": {
+      "cases": {
+        "1_fixed_native": 8,
+        "1_fixed_sample": 8,
+        "1_mean_dir_native": 8,
+        "1_mean_dir_sample": 8,
+        "4_fixed_native": 8,
+        "4_fixed_sample": 8,
+        "4_mean_dir_native": 8,
+        "4_mean_dir_sample": 8
+      },
+      "replay_max": 0.0
+    },
+    "zeroext": {
+      "cases": {
+        "1_fixed_sample": 8,
+        "1_mean_dir_sample": 8,
+        "4_fixed_sample": 8,
+        "4_mean_dir_sample": 8
+      },
+      "replay_max": 0.0
+    }
+  },
+  "sources": {
+    "tools/r37/laws37.py": "c9c8ed3001301d9b96eb7cf03bfe09621f7dd89da9fc91ec611eec29c82cf895",
+    "tools/r38/closed38.py": "6172d6d46574359043bff42ea7589aa7540c329d0a3c5db3d76ed56b88ca2ffc",
+    "tools/r38/core38.py": "d88df37a04f95a3cdef33aea1b33aa1de3fb4579d4261b674e10af08b53da162",
+    "tools/r38/direction38.py": "8ca80f8ca2aa63162b493ac13faa43f814193feb72852a8f9b5f871afbe6fc4a",
+    "tools/r38/episode38.py": "30db6513fe80f2abf6ef7724e895cbcca879e1d616c0589c4e101178f6914f14",
+    "tools/r38/latent38.cu": "89ae741189a5c8a5b7d640a7ff4be6aa0ccf50f9c598533a619e60df9771a9c9",
+    "tools/r38/latent_blind38.cu": "8bfb7f4e40591896109f43a24c76387e045899c837ba5e5b554b7901fa8568b3",
+    "tools/r38/latent_data38.py": "2afbc9960c44579b216a3a4a77a51e43160da3612b24ac8843fd8528615a0244",
+    "tools/r38/latent_mechanics38.py": "7f17db6effe5c738beb127855636e02c4669555d51d5a6608f7681c4369f404a",
+    "tools/r38/latent_observer38.py": "c7f3c49495779d99c0f8d5bc2e8fb1754477f22d15979b811d2909176963938e",
+    "tools/r38/latent_planner38.py": "47d39120e9d4d5f3a81e1e672aa7ccd463423c53c2d5e8b3db9a22f32c89e784",
+    "tools/r38/latent_predict38.py": "62b11fef684a7d7c8f0f79c3af369aadc1e067c811e02bf7a5f3cc12050dcaa2",
+    "tools/r38/planner38.py": "477a6b749c41edd545b67bb41c4fbaa138ec37d73479a3d6478cc1a172d09ba4",
+    "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+  }
+}
