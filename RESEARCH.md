@@ -1,6 +1,6 @@
 # 在发指令以前，预报电机会怎样带动负载
 
-**AS-R38J13 · D57 合成开发**　在看到先平均状态的优势后，登记新六组和完整二乘二乘二试验，判断应在哪一步保留多解。 [本项依据](experiments/r38/factor_plan.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
+**AS-R38J14 · D57 合成开发**　SSS、WWW 的参考控制路径已核对。将在 3072 个独立模拟父上锁住八种角色组合并重演。 [本项依据](experiments/r38/factor_plan.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
 
 ## R37 及更早记录，按原日期理解
 

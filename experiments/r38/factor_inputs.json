@@ -1,0 +1,182 @@
+{
+  "groups": {
+    "independent": 3072,
+    "present": 132832,
+    "previous": 129760,
+    "sets": {
+      "role_future": {
+        "assigned": [
+          184,
+          169,
+          159
+        ],
+        "initial": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a",
+        "seed": 3803503,
+        "teacher": "4a105a6ff7d9200048c9c27d42521bb1f10e1dc7567839582d8fc4a05a76c6d5",
+        "version": "6be8bd88af37748975179c904e7fdb585eaa1f1a15e38fc0ed56503fea299495",
+        "visible": "b91671113d3a630e16a5078d2bfe062b4887c438365059f0ab7bbd5ac39f4acd"
+      },
+      "role_heavy": {
+        "assigned": [
+          171,
+          186,
+          155
+        ],
+        "initial": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a",
+        "seed": 3803501,
+        "teacher": "e5953c69a48e030b257c646d07b608399c0392cf13fabf0b193235da85e3420d",
+        "version": "6be8bd88af37748975179c904e7fdb585eaa1f1a15e38fc0ed56503fea299495",
+        "visible": "9b3cfbc1fe2e3f39f2924e9acda4a45006eb75bd311e890774775a97677187a3"
+      },
+      "role_mix": {
+        "assigned": [
+          160,
+          164,
+          188
+        ],
+        "initial": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a",
+        "seed": 3803504,
+        "teacher": "2074476296932f4f57ae4b3a2487c653f0455f252372b8cfc47694cc735d1bed",
+        "version": "6be8bd88af37748975179c904e7fdb585eaa1f1a15e38fc0ed56503fea299495",
+        "visible": "f630851cf12566f47619bd35e408aba8efdd030b683ea82f95fb49c27b619ea8"
+      },
+      "role_moment": {
+        "assigned": [
+          154,
+          176,
+          182
+        ],
+        "initial": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a",
+        "seed": 3803505,
+        "teacher": "f6c952da375fc3c92e52c528e0c28bb3be99fdc7c7a1cdf85c7696796f10008d",
+        "version": "6be8bd88af37748975179c904e7fdb585eaa1f1a15e38fc0ed56503fea299495",
+        "visible": "1d44b760e333487b406c1719d37511ee1fad858c1c0b8f80fdb9815f27a299d8"
+      },
+      "role_restart": {
+        "assigned": [
+          170,
+          150,
+          192
+        ],
+        "initial": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a",
+        "seed": 3803502,
+        "teacher": "100f429f7e0a951a691872999e65f62db02657392c81f6314d9890976e85b715",
+        "version": "6be8bd88af37748975179c904e7fdb585eaa1f1a15e38fc0ed56503fea299495",
+        "visible": "c0806e6dc804a8c0c6776dafc41afbeeb66c275b306bfe87c8dfe2ccf1c5418d"
+      },
+      "role_track": {
+        "assigned": [
+          157,
+          162,
+          193
+        ],
+        "initial": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a",
+        "seed": 3803500,
+        "teacher": "5a01b530656f486d00974f7b825077cf6faab3fdfc6049f21f4f62f8c2e0f68e",
+        "version": "6be8bd88af37748975179c904e7fdb585eaa1f1a15e38fc0ed56503fea299495",
+        "visible": "b64a95dc59d142139ed5a4d66eb2a6c877cc3a18f00f48907c58fc28f746b51c"
+      }
+    }
+  },
+  "pilot": {
+    "software": {
+      "base": {
+        "tools/r37/laws37.py": "c9c8ed3001301d9b96eb7cf03bfe09621f7dd89da9fc91ec611eec29c82cf895",
+        "tools/r38/closed38.py": "6172d6d46574359043bff42ea7589aa7540c329d0a3c5db3d76ed56b88ca2ffc",
+        "tools/r38/core38.py": "d88df37a04f95a3cdef33aea1b33aa1de3fb4579d4261b674e10af08b53da162",
+        "tools/r38/direction38.py": "8ca80f8ca2aa63162b493ac13faa43f814193feb72852a8f9b5f871afbe6fc4a",
+        "tools/r38/episode38.py": "30db6513fe80f2abf6ef7724e895cbcca879e1d616c0589c4e101178f6914f14",
+        "tools/r38/latent38.cu": "89ae741189a5c8a5b7d640a7ff4be6aa0ccf50f9c598533a619e60df9771a9c9",
+        "tools/r38/latent_blind38.cu": "8bfb7f4e40591896109f43a24c76387e045899c837ba5e5b554b7901fa8568b3",
+        "tools/r38/latent_data38.py": "2afbc9960c44579b216a3a4a77a51e43160da3612b24ac8843fd8528615a0244",
+        "tools/r38/latent_mechanics38.py": "7f17db6effe5c738beb127855636e02c4669555d51d5a6608f7681c4369f404a",
+        "tools/r38/latent_observer38.py": "c7f3c49495779d99c0f8d5bc2e8fb1754477f22d15979b811d2909176963938e",
+        "tools/r38/latent_planner38.py": "47d39120e9d4d5f3a81e1e672aa7ccd463423c53c2d5e8b3db9a22f32c89e784",
+        "tools/r38/latent_predict38.py": "62b11fef684a7d7c8f0f79c3af369aadc1e067c811e02bf7a5f3cc12050dcaa2",
+        "tools/r38/planner38.py": "477a6b749c41edd545b67bb41c4fbaa138ec37d73479a3d6478cc1a172d09ba4",
+        "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+      },
+      "code": {
+        "tools/r38/closed38.py": "6172d6d46574359043bff42ea7589aa7540c329d0a3c5db3d76ed56b88ca2ffc",
+        "tools/r38/factor38.py": "6be8bd88af37748975179c904e7fdb585eaa1f1a15e38fc0ed56503fea299495",
+        "tools/r38/latent_swap38.py": "945b0fc7044fcc3b4ab8f251952d7ead42ce68c3cccf6dd759b76c00738a300a",
+        "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+      },
+      "gate": "e6b2b12885aff3e44192bc312ad8854f6c2db9e1c72f60608baaeb3dcf0e6ae9",
+      "models": {
+        "6101": {
+          "code": {
+            "tools/r37/laws37.py": "c9c8ed3001301d9b96eb7cf03bfe09621f7dd89da9fc91ec611eec29c82cf895",
+            "tools/r38/latent38.cu": "89ae741189a5c8a5b7d640a7ff4be6aa0ccf50f9c598533a619e60df9771a9c9",
+            "tools/r38/latent_blind38.cu": "8bfb7f4e40591896109f43a24c76387e045899c837ba5e5b554b7901fa8568b3",
+            "tools/r38/latent_mechanics38.py": "7f17db6effe5c738beb127855636e02c4669555d51d5a6608f7681c4369f404a",
+            "tools/r38/latent_observer38.py": "c7f3c49495779d99c0f8d5bc2e8fb1754477f22d15979b811d2909176963938e",
+            "tools/r38/latent_predict38.py": "62b11fef684a7d7c8f0f79c3af369aadc1e067c811e02bf7a5f3cc12050dcaa2"
+          },
+          "model": "100efe158a60bb35523122878d730c09b4cb0c56f1070ea0c67264cd188ad65e"
+        },
+        "6102": {
+          "code": {
+            "tools/r37/laws37.py": "c9c8ed3001301d9b96eb7cf03bfe09621f7dd89da9fc91ec611eec29c82cf895",
+            "tools/r38/latent38.cu": "89ae741189a5c8a5b7d640a7ff4be6aa0ccf50f9c598533a619e60df9771a9c9",
+            "tools/r38/latent_blind38.cu": "8bfb7f4e40591896109f43a24c76387e045899c837ba5e5b554b7901fa8568b3",
+            "tools/r38/latent_mechanics38.py": "7f17db6effe5c738beb127855636e02c4669555d51d5a6608f7681c4369f404a",
+            "tools/r38/latent_observer38.py": "c7f3c49495779d99c0f8d5bc2e8fb1754477f22d15979b811d2909176963938e",
+            "tools/r38/latent_predict38.py": "62b11fef684a7d7c8f0f79c3af369aadc1e067c811e02bf7a5f3cc12050dcaa2"
+          },
+          "model": "61fa6c5ef0b77a921c1daa4cfafa52c8e0d71a6119e1b2d30baac1fc36be9a94"
+        },
+        "6103": {
+          "code": {
+            "tools/r37/laws37.py": "c9c8ed3001301d9b96eb7cf03bfe09621f7dd89da9fc91ec611eec29c82cf895",
+            "tools/r38/latent38.cu": "89ae741189a5c8a5b7d640a7ff4be6aa0ccf50f9c598533a619e60df9771a9c9",
+            "tools/r38/latent_blind38.cu": "8bfb7f4e40591896109f43a24c76387e045899c837ba5e5b554b7901fa8568b3",
+            "tools/r38/latent_mechanics38.py": "7f17db6effe5c738beb127855636e02c4669555d51d5a6608f7681c4369f404a",
+            "tools/r38/latent_observer38.py": "c7f3c49495779d99c0f8d5bc2e8fb1754477f22d15979b811d2909176963938e",
+            "tools/r38/latent_predict38.py": "62b11fef684a7d7c8f0f79c3af369aadc1e067c811e02bf7a5f3cc12050dcaa2"
+          },
+          "model": "8b60a54d3f1f22be949ecfc0b9b815e232b1e88f1af7075d70996bd6f2c40389"
+        }
+      },
+      "threshold": "38fdcc68bb43db5b01c6d521026df3403826b63a1b78c04082fefc043385b179"
+    },
+    "tests": [
+      {
+        "filtered": false,
+        "lag": 4,
+        "match": true,
+        "name": "collapse"
+      },
+      {
+        "filtered": false,
+        "lag": 4,
+        "match": true,
+        "name": "belief"
+      },
+      {
+        "filtered": false,
+        "lag": 1,
+        "match": true,
+        "name": "collapse"
+      },
+      {
+        "filtered": false,
+        "lag": 1,
+        "match": true,
+        "name": "belief"
+      },
+      {
+        "filtered": true,
+        "lag": 1,
+        "match": true,
+        "name": "collapse"
+      },
+      {
+        "filtered": true,
+        "lag": 1,
+        "match": true,
+        "name": "belief"
+      }
+    ]
+  }
+}
