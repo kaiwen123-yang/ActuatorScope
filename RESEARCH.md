@@ -1,6 +1,6 @@
 # 在发指令以前，预报电机会怎样带动负载
 
-**AS-R38D1 · D57 合成开发**　新复算显示旧 equal 的绝对预报强，重启后轴矩交互未过零差对照。 [本项依据](experiments/r38/signals.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
+**AS-R38P1 · D57 合成开发**　已登记 32 个新训练根和分开的验证、校准、开发根，尚无该批判决。 [本项依据](experiments/r38/protocol.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
 
 ## R37 及更早记录，按原日期理解
 
