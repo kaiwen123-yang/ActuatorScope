@@ -1,0 +1,14 @@
+{
+  "input_sha256": {
+    "03_02": "f606cb898a3bce4782a34c4f683aa7f6779e087cf29d4bc04ed6a43bf53215bb",
+    "04_01": "dab7e0619b1cd257a437384a5f779f0c9a7445bd795c86179745a5480c6cbd39"
+  },
+  "records": 2,
+  "repeated": [],
+  "streams": 6,
+  "unique_inputs": 2,
+  "version": {
+    "tools/r38/contact_bag38.py": "f39c1bc6220c23da1ab2f36741244fb93d99316d720541e59426446d49f7eafe",
+    "tools/r38/contact_source38.py": "4828001beea3029f4b477eb4df1dbfaae3ab4fbfac84ee9a22196246058f2fe1"
+  }
+}

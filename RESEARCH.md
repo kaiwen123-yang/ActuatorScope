@@ -1,6 +1,6 @@
 # 在发指令以前，预报电机会怎样带动负载
 
-**AS-R38U9 · D57 合成开发**　交互量平方误差拆成方向与幅度，14 个构造例及五组区间检查通过。保留原来的开发判据。 [本项依据](experiments/r38/program_energy.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
+**AS-R38R20 · D57 合成开发**　高负载实测两条先导都有速度字段全零、电流保持与停报风险。训练日外测变化峰值 206.53，对应原表 206 N。未以检查日标注调参。 [本项依据](experiments/r38/contact_pilot.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
 
 ## R37 及更早记录，按原日期理解
 

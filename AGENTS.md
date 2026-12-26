@@ -1,6 +1,6 @@
 # ActuatorScope 协作约定
 
-**AS-R38U9 · D57 合成开发**　交互量平方误差拆成方向与幅度，14 个构造例及五组区间检查通过。保留原来的开发判据。 [本项依据](experiments/r38/program_energy.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
+**AS-R38R20 · D57 合成开发**　高负载实测两条先导都有速度字段全零、电流保持与停报风险。训练日外测变化峰值 206.53，对应原表 206 N。未以检查日标注调参。 [本项依据](experiments/r38/contact_pilot.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
 
 只用现有受控 RUN 的 r38 目录和 tools/r38、experiments/r38。R37 历史只读，1 项签收报错、3 项受阻，已做[跨波次核验](experiments/r38/r37_ledger.json)。不要重启旧队列。每项工作同步现行入口和当日日志。
 
