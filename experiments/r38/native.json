@@ -1,0 +1,62 @@
+{
+  "loaded": {
+    "parents": 512,
+    "sha": "254cfc2cf85c8a774ef8864ec85eb7ad491020845a411338fda2aa5bb835a365",
+    "source": {
+      "tools/r37/laws37.py": "c9c8ed3001301d9b96eb7cf03bfe09621f7dd89da9fc91ec611eec29c82cf895",
+      "tools/r38/closed38.py": "6172d6d46574359043bff42ea7589aa7540c329d0a3c5db3d76ed56b88ca2ffc",
+      "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+    },
+    "tag": "loaded",
+    "teacher": "e2e0b2265f7140340b57def3e2a7b31a203246b3f56ee856f1f95b2e8e58a339",
+    "visible": "7152697b56e54386d1422585ab3adfdcb75bef67309b2778e64e97156fc4e9e5"
+  },
+  "push": {
+    "parents": 512,
+    "sha": "d1e3677e23eae22a4561d49ead7be8107e0cb6c04266f22def7ce0b46058adec",
+    "source": {
+      "tools/r37/laws37.py": "c9c8ed3001301d9b96eb7cf03bfe09621f7dd89da9fc91ec611eec29c82cf895",
+      "tools/r38/closed38.py": "6172d6d46574359043bff42ea7589aa7540c329d0a3c5db3d76ed56b88ca2ffc",
+      "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+    },
+    "tag": "push",
+    "teacher": "98d5ae8ea22cfe52d6f9e58f76351dd4496e246ce3ba2da7e7e7e5a24a248b8d",
+    "visible": "74c178ea62a1b05652b65890061eeb66919d29d30587becc0d7040660eb3b4bb"
+  },
+  "restart": {
+    "parents": 512,
+    "sha": "0660c71551872935cf73b61db482b21fb5c0b3fb250186422e6f37dfd3e48ec5",
+    "source": {
+      "tools/r37/laws37.py": "c9c8ed3001301d9b96eb7cf03bfe09621f7dd89da9fc91ec611eec29c82cf895",
+      "tools/r38/closed38.py": "6172d6d46574359043bff42ea7589aa7540c329d0a3c5db3d76ed56b88ca2ffc",
+      "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+    },
+    "tag": "restart",
+    "teacher": "03569ea5c63f03dc6ae62483c83859a71bc55b4527ddb5ed3ea13999aca0766f",
+    "visible": "073730dac05b088a742dfc9fd3adbfa356490cd94703e18e3e6c0f441e47e9d1"
+  },
+  "surprise": {
+    "parents": 512,
+    "sha": "0a442ecbd69ebfe674a7c8dc0d54d500ce4ee503fc20c9539cff5ee9eb2e661a",
+    "source": {
+      "tools/r37/laws37.py": "c9c8ed3001301d9b96eb7cf03bfe09621f7dd89da9fc91ec611eec29c82cf895",
+      "tools/r38/closed38.py": "6172d6d46574359043bff42ea7589aa7540c329d0a3c5db3d76ed56b88ca2ffc",
+      "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+    },
+    "tag": "surprise",
+    "teacher": "f0a2800f457f10c9b58b9d1c148c47640e5370bee9b85a783e17be3a2342ec58",
+    "visible": "9a4d8aa6a0098b305209f21f897a2ec66800e37ed5fd5c7320d58a22463f4571"
+  },
+  "track": {
+    "parents": 512,
+    "sha": "d6deb76c7476bc5e987aa10ee96a85da9bf644b0634ac62bfb677a90012eb4ee",
+    "source": {
+      "tools/r37/laws37.py": "c9c8ed3001301d9b96eb7cf03bfe09621f7dd89da9fc91ec611eec29c82cf895",
+      "tools/r38/closed38.py": "6172d6d46574359043bff42ea7589aa7540c329d0a3c5db3d76ed56b88ca2ffc",
+      "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+    },
+    "tag": "track",
+    "teacher": "e5a38a4484cc3b89289aaa4bf54cd760e85a638191ba534ff7c989366d0bdcc6",
+    "visible": "8a4724c185769f0b285032faf7067c4030cd6b20e43f26d1807f9929105383bd"
+  }
+}
