@@ -1,0 +1,65 @@
+{
+  "absent_after": true,
+  "checked_p15_score_files": 620,
+  "checked_s_t_receipts": 38,
+  "commit": "b487e66922edb2739b37439fb1cf7676cf7b9f25",
+  "files": {
+    "results/p18_axis.json": {
+      "blob": "331901e2c5ddf836e248f143808da3026e166af9",
+      "shared": true,
+      "size": 3783
+    },
+    "results/p18_axis.npz": {
+      "blob": "9b30eb76f3dd55eadc66237a7ec54b597e9cf68c",
+      "shared": true,
+      "size": 665106
+    },
+    "results/p18_control.csv": {
+      "blob": "0cb563a0f440e69499a92ae1326248ae71ea7079",
+      "shared": true,
+      "size": 8673
+    },
+    "results/p18_pairs.csv": {
+      "blob": "a285870c947c89f085146e9063abccf2cc37fc4d",
+      "shared": true,
+      "size": 29882
+    },
+    "results/p18_torque.csv": {
+      "blob": "155509e15a41c55b00e44826b29da5877699278c",
+      "shared": true,
+      "size": 7232
+    },
+    "results/p18_torque.json": {
+      "blob": "17777e27c876560a37c64f4d6ea11a120990dad5",
+      "shared": true,
+      "size": 4519
+    },
+    "results/p18_torque.npz": {
+      "blob": "4a32e0a4233802b71122011a1e0e02ad56b2c47b",
+      "shared": true,
+      "size": 2279308
+    },
+    "results/p18_torque_pairs.csv": {
+      "blob": "91f685c9fb7af82bc84747e89540670d387fbb6a",
+      "shared": true,
+      "size": 40816
+    },
+    "tools/deploy/p18_axis.cpp": {
+      "blob": "185d38ca5b00bdc19a9d12f2c56f13f2b5ac5527",
+      "shared": false,
+      "size": 1106
+    },
+    "tools/p18_axis.py": {
+      "blob": "e5336916d5a52e5deaf06b4d4025397fcaf899d8",
+      "shared": false,
+      "size": 9941
+    },
+    "tools/p18_torque.py": {
+      "blob": "9109c18f0a436b2c7852229328e2ff062e81ad6c",
+      "shared": true,
+      "size": 5394
+    }
+  },
+  "nonshared_bytes": 11047,
+  "temporary_download_bytes": 193005556
+}
