@@ -1,6 +1,6 @@
 # 在发指令以前，预报电机会怎样带动负载
 
-**AS-R38B7 · D57 合成开发**　1 秒反馈预报对外矩有局部改善，另六组的角度及轴矩均输同起点 plain。主检验完成，未全面通过。 [本项依据](experiments/r38/forecast_result.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
+**AS-R38C10 · D57 合成开发**　80 ms 共同等待下 joint 未超过强对照。新方向改善五组跟踪，去分歧项也能复现，负担上升仍多。 [本项依据](experiments/r38/control_result.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
 
 ## R37 及更早记录，按原日期理解
 

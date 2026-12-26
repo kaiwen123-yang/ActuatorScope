@@ -1,0 +1,16 @@
+{
+  "arm_executions": 523264,
+  "cases": 493,
+  "jobs": 95,
+  "maximum_absolute_cost_gap": 2.842170943040401e-14,
+  "output_rows": {
+    "control": 185,
+    "control_interaction": 20,
+    "control_other": 175,
+    "control_primary": 490,
+    "control_rules": 300,
+    "first": 125,
+    "risk": 6
+  },
+  "source": "0f451282f6497aee75ce586985fe250f7c3c387bef332d22c71a5d0f396977f4"
+}
