@@ -1,0 +1,2988 @@
+{
+  "integrator": {
+    "closed_steps": 2880,
+    "code": {
+      "tools/r38/latent38.cu": "89ae741189a5c8a5b7d640a7ff4be6aa0ccf50f9c598533a619e60df9771a9c9",
+      "tools/r38/latent_check38.py": "792b74b8c8967b695a8fbf99bb45b6e61a5ab08efa74f244c17205681de999c0",
+      "tools/r38/latent_mechanics38.py": "7f17db6effe5c738beb127855636e02c4669555d51d5a6608f7681c4369f404a"
+    },
+    "feedback_opened_max": 0.0,
+    "gradient_by_coordinate": [
+      3.0091197800174996e-07,
+      3.099175955867395e-07,
+      3.372171875071217e-07,
+      6.171822519718262e-07,
+      3.333006475259026e-07,
+      3.0499657555083104e-07,
+      4.621863070042309e-07,
+      3.5813030763165443e-07,
+      4.1842136511149874e-07,
+      4.0487236674380256e-07,
+      2.417835105461563e-07,
+      2.859499375063024e-07,
+      4.676146829751815e-07,
+      4.818418233298871e-07,
+      2.7669238988892175e-07,
+      3.5888356819668843e-07,
+      4.306946834731207e-07,
+      5.727332563765231e-07,
+      3.1074458206603595e-07,
+      4.695335746873752e-07,
+      2.868990520710213e-07,
+      2.7221489062867477e-07,
+      2.804220855523454e-07,
+      4.2661127963583567e-07
+    ],
+    "max_control_difference": 0.0,
+    "open_trajectories": 144,
+    "peak_error": [
+      1.4901161193847656e-08,
+      5.21540641784668e-07,
+      3.8743019104003906e-07,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "latent_data": {
+    "concurrent": 4,
+    "files": 256,
+    "jobs": 103,
+    "span_s": 155.66366267204285
+  },
+  "latent_targets": {
+    "concurrent": 2,
+    "files": 135,
+    "jobs": 68,
+    "span_s": 88.69681739807129
+  },
+  "split": {
+    "added": 49152,
+    "earlier_r37": 91616,
+    "earlier_r38": 56032,
+    "inputs": {
+      "nc_loaded": {
+        "counts": {
+          "clock": 57,
+          "dry": 57,
+          "external": 0,
+          "external_mix": 0,
+          "future": 0,
+          "gear": 57,
+          "idle_load": 57,
+          "idle_mix": 56,
+          "load": 57,
+          "mix": 57,
+          "preload": 57,
+          "stationary": 57
+        },
+        "parents": 512,
+        "physics": "7ad94021bb7ddd1fa757f72d4f6039ff6414bf55b82e50acc5af6cbf264c032c",
+        "source": {
+          "tools/r36/p1m.py": "8f92da1c8c2a52177f01262e6ca4cb216f91b4202e5e9bee4d62f1be33060ac9",
+          "tools/r37/draw37.py": "4279fb427fa0b5d6d4af3507cc71fb23115e74e5f567dbd94a504235e44541c7",
+          "tools/r37/plant37.py": "89749114ab38ddb1dc1d66de5dd8d702a37809c28321cd842e8507df62d469af",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "spec": [
+          3802301,
+          512,
+          160,
+          "heavy"
+        ],
+        "teacher": "ec20e4edfbd62edc7d55b66cc703e52d524d69408dac1b6931382964d4cb0e26",
+        "visible": "bb8def6cfe804930332c678ef5bea44aa052d116e8d6ea15807992f9c4944886"
+      },
+      "nc_moment": {
+        "counts": {
+          "clock": 0,
+          "dry": 0,
+          "external": 512,
+          "external_mix": 0,
+          "future": 0,
+          "gear": 0,
+          "idle_load": 0,
+          "idle_mix": 0,
+          "load": 0,
+          "mix": 0,
+          "preload": 0,
+          "stationary": 0
+        },
+        "parents": 512,
+        "physics": "1762767d35350a51eff4fbd07a66cde34bf83eb19bdbd8368745dac0b847694f",
+        "source": {
+          "tools/r36/p1m.py": "8f92da1c8c2a52177f01262e6ca4cb216f91b4202e5e9bee4d62f1be33060ac9",
+          "tools/r37/draw37.py": "4279fb427fa0b5d6d4af3507cc71fb23115e74e5f567dbd94a504235e44541c7",
+          "tools/r37/plant37.py": "89749114ab38ddb1dc1d66de5dd8d702a37809c28321cd842e8507df62d469af",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "spec": [
+          3802305,
+          512,
+          160,
+          "external"
+        ],
+        "teacher": "67a50be1df8db55a4bfdb46cd60804126890e6e965bb193bb8b7516748eddd5a",
+        "visible": "0766a113f5c5ad881801e426668e9bf5de7508a9ec2bf6c67e0fd2da302b2cce"
+      },
+      "nc_push": {
+        "counts": {
+          "clock": 0,
+          "dry": 0,
+          "external": 0,
+          "external_mix": 512,
+          "future": 0,
+          "gear": 0,
+          "idle_load": 0,
+          "idle_mix": 0,
+          "load": 0,
+          "mix": 0,
+          "preload": 0,
+          "stationary": 0
+        },
+        "parents": 512,
+        "physics": "96f6556c1dbcd2249ecc271f7d9ba5cdd8fee160dc7854072152b7d342ad60e3",
+        "source": {
+          "tools/r36/p1m.py": "8f92da1c8c2a52177f01262e6ca4cb216f91b4202e5e9bee4d62f1be33060ac9",
+          "tools/r37/draw37.py": "4279fb427fa0b5d6d4af3507cc71fb23115e74e5f567dbd94a504235e44541c7",
+          "tools/r37/plant37.py": "89749114ab38ddb1dc1d66de5dd8d702a37809c28321cd842e8507df62d469af",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "spec": [
+          3802304,
+          512,
+          160,
+          "external_mix"
+        ],
+        "teacher": "de34255635dfd199b70e37029833b8f98ac815b9c3da2b81d258d66d4784437a",
+        "visible": "1c7508b828ac28a6496dd26762f077eb6be66dbff5f2d95882a381ecba43d84e"
+      },
+      "nc_restart": {
+        "counts": {
+          "clock": 0,
+          "dry": 0,
+          "external": 0,
+          "external_mix": 0,
+          "future": 0,
+          "gear": 0,
+          "idle_load": 0,
+          "idle_mix": 512,
+          "load": 0,
+          "mix": 0,
+          "preload": 0,
+          "stationary": 0
+        },
+        "parents": 512,
+        "physics": "a690700c338935601e45aafdca49d809e9608872787ee2516756fe0e11189afd",
+        "source": {
+          "tools/r36/p1m.py": "8f92da1c8c2a52177f01262e6ca4cb216f91b4202e5e9bee4d62f1be33060ac9",
+          "tools/r37/draw37.py": "4279fb427fa0b5d6d4af3507cc71fb23115e74e5f567dbd94a504235e44541c7",
+          "tools/r37/plant37.py": "89749114ab38ddb1dc1d66de5dd8d702a37809c28321cd842e8507df62d469af",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "spec": [
+          3802302,
+          512,
+          160,
+          "restart"
+        ],
+        "teacher": "561508c7af0d65bdedb3f4db57c21e9693d831f27088e320d79d45ce00f0b909",
+        "visible": "e35cfe3204e95c996989da6de8c9d93f0654a5ccd13691dbd5207b3324281da7"
+      },
+      "nc_surprise": {
+        "counts": {
+          "clock": 0,
+          "dry": 0,
+          "external": 0,
+          "external_mix": 0,
+          "future": 512,
+          "gear": 0,
+          "idle_load": 0,
+          "idle_mix": 0,
+          "load": 0,
+          "mix": 0,
+          "preload": 0,
+          "stationary": 0
+        },
+        "parents": 512,
+        "physics": "b3f31fca3a117a3475828d3822e3ae641da81c0b9cc2d552ea7c9d7ecb70b2f2",
+        "source": {
+          "tools/r36/p1m.py": "8f92da1c8c2a52177f01262e6ca4cb216f91b4202e5e9bee4d62f1be33060ac9",
+          "tools/r37/draw37.py": "4279fb427fa0b5d6d4af3507cc71fb23115e74e5f567dbd94a504235e44541c7",
+          "tools/r37/plant37.py": "89749114ab38ddb1dc1d66de5dd8d702a37809c28321cd842e8507df62d469af",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "spec": [
+          3802303,
+          512,
+          160,
+          "future"
+        ],
+        "teacher": "f777f90f8678bf22a289dcf259a5f72d5181f38afd0429439da7a819c591a55a",
+        "visible": "6351c28889049b58a714c0ea8d110700a2d214a061a6ec570010d58af7e2f918"
+      },
+      "nc_track": {
+        "counts": {
+          "clock": 57,
+          "dry": 57,
+          "external": 0,
+          "external_mix": 0,
+          "future": 0,
+          "gear": 57,
+          "idle_load": 57,
+          "idle_mix": 56,
+          "load": 57,
+          "mix": 57,
+          "preload": 57,
+          "stationary": 57
+        },
+        "parents": 512,
+        "physics": "2ecd58928e75b8e5f51233f62c1b32a5db67079d2c56dc64d84554f1b73c1177",
+        "source": {
+          "tools/r36/p1m.py": "8f92da1c8c2a52177f01262e6ca4cb216f91b4202e5e9bee4d62f1be33060ac9",
+          "tools/r37/draw37.py": "4279fb427fa0b5d6d4af3507cc71fb23115e74e5f567dbd94a504235e44541c7",
+          "tools/r37/plant37.py": "89749114ab38ddb1dc1d66de5dd8d702a37809c28321cd842e8507df62d469af",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "spec": [
+          3802300,
+          512,
+          160,
+          "ordinary"
+        ],
+        "teacher": "54e241cfe1b5a0d89ccd5d60fc219ea340ecffae65674c6520bf9fb1276ed56b",
+        "visible": "a16d4ebc9fe8f52c5cb0d653411f48eaaf9765d235ad0a4e7b6b9e9ec4b9df17"
+      },
+      "ncheck": {
+        "counts": {
+          "clock": 64,
+          "dry": 64,
+          "external": 128,
+          "external_mix": 64,
+          "future": 0,
+          "gear": 64,
+          "idle_load": 128,
+          "idle_mix": 64,
+          "load": 64,
+          "mix": 128,
+          "preload": 128,
+          "stationary": 128
+        },
+        "parents": 1024,
+        "physics": "e21fc655fc56d9bb004af851c48d926bbc797275f49719ff78a7d124653c1d93",
+        "source": {
+          "tools/r36/p1m.py": "8f92da1c8c2a52177f01262e6ca4cb216f91b4202e5e9bee4d62f1be33060ac9",
+          "tools/r37/draw37.py": "4279fb427fa0b5d6d4af3507cc71fb23115e74e5f567dbd94a504235e44541c7",
+          "tools/r37/plant37.py": "89749114ab38ddb1dc1d66de5dd8d702a37809c28321cd842e8507df62d469af",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "spec": [
+          3802400,
+          1024,
+          160,
+          "train"
+        ],
+        "teacher": "e65aa27e0b7c5ea61d80b6094e619c399adf441fc05091aa48291318d0698dc8",
+        "visible": "bc2bdfbb699c025e0e00546757f0211b0e97e2996386fd00f3475ba90ab3b40c"
+      },
+      "nmargin": {
+        "counts": {
+          "clock": 64,
+          "dry": 64,
+          "external": 128,
+          "external_mix": 64,
+          "future": 0,
+          "gear": 64,
+          "idle_load": 128,
+          "idle_mix": 64,
+          "load": 64,
+          "mix": 128,
+          "preload": 128,
+          "stationary": 128
+        },
+        "parents": 1024,
+        "physics": "9ca6a1c8b2fda93d7a153714bc774a5ca2d2a1ff2b55948fafb5c759c72ab1f8",
+        "source": {
+          "tools/r36/p1m.py": "8f92da1c8c2a52177f01262e6ca4cb216f91b4202e5e9bee4d62f1be33060ac9",
+          "tools/r37/draw37.py": "4279fb427fa0b5d6d4af3507cc71fb23115e74e5f567dbd94a504235e44541c7",
+          "tools/r37/plant37.py": "89749114ab38ddb1dc1d66de5dd8d702a37809c28321cd842e8507df62d469af",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "spec": [
+          3802102,
+          1024,
+          160,
+          "train"
+        ],
+        "teacher": "a9ef7ca25f2d0b82efb91d5388bf2a4133eaa7cf035af7710c3ef9481c9278b6",
+        "visible": "ec9dd0dc9a2da99c7c6c11081ea95b9ad7437449b2920ac7d3f43a98c0dfebd0"
+      },
+      "np_external": {
+        "counts": {
+          "clock": 0,
+          "dry": 0,
+          "external": 1024,
+          "external_mix": 0,
+          "future": 0,
+          "gear": 0,
+          "idle_load": 0,
+          "idle_mix": 0,
+          "load": 0,
+          "mix": 0,
+          "preload": 0,
+          "stationary": 0
+        },
+        "parents": 1024,
+        "physics": "ec74d1a2586813467c29523f60045d286e6f87381d3c821a898b7dcd24727870",
+        "source": {
+          "tools/r36/p1m.py": "8f92da1c8c2a52177f01262e6ca4cb216f91b4202e5e9bee4d62f1be33060ac9",
+          "tools/r37/draw37.py": "4279fb427fa0b5d6d4af3507cc71fb23115e74e5f567dbd94a504235e44541c7",
+          "tools/r37/plant37.py": "89749114ab38ddb1dc1d66de5dd8d702a37809c28321cd842e8507df62d469af",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "spec": [
+          3802206,
+          1024,
+          160,
+          "external"
+        ],
+        "teacher": "5a934da129932039a0682090b21849de085c12475b75c309b758cbbdfa843bde",
+        "visible": "aea3b4ad0770d53af096561adaac26ba627f00397dcf8497a7976ea20856fb25"
+      },
+      "np_external_mix": {
+        "counts": {
+          "clock": 0,
+          "dry": 0,
+          "external": 0,
+          "external_mix": 1024,
+          "future": 0,
+          "gear": 0,
+          "idle_load": 0,
+          "idle_mix": 0,
+          "load": 0,
+          "mix": 0,
+          "preload": 0,
+          "stationary": 0
+        },
+        "parents": 1024,
+        "physics": "13ba3a1ce62f88c1f00726f1a7b1981eda2d6c2826c7674c8d64331401fa323e",
+        "source": {
+          "tools/r36/p1m.py": "8f92da1c8c2a52177f01262e6ca4cb216f91b4202e5e9bee4d62f1be33060ac9",
+          "tools/r37/draw37.py": "4279fb427fa0b5d6d4af3507cc71fb23115e74e5f567dbd94a504235e44541c7",
+          "tools/r37/plant37.py": "89749114ab38ddb1dc1d66de5dd8d702a37809c28321cd842e8507df62d469af",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "spec": [
+          3802207,
+          1024,
+          160,
+          "external_mix"
+        ],
+        "teacher": "500980961698198882bad9984705553fb89b5b35528a5963fa58673a7454afb2",
+        "visible": "3e2601b73b4c67328a961fa917a313f39688d1a269c29c3e346f65c0fdf9c4d1"
+      },
+      "np_heavy": {
+        "counts": {
+          "clock": 114,
+          "dry": 114,
+          "external": 0,
+          "external_mix": 0,
+          "future": 0,
+          "gear": 114,
+          "idle_load": 113,
+          "idle_mix": 113,
+          "load": 114,
+          "mix": 114,
+          "preload": 114,
+          "stationary": 114
+        },
+        "parents": 1024,
+        "physics": "7532a01de8d017e11110a412dedcccc756cf7d2474637f796a8d16863f442a01",
+        "source": {
+          "tools/r36/p1m.py": "8f92da1c8c2a52177f01262e6ca4cb216f91b4202e5e9bee4d62f1be33060ac9",
+          "tools/r37/draw37.py": "4279fb427fa0b5d6d4af3507cc71fb23115e74e5f567dbd94a504235e44541c7",
+          "tools/r37/plant37.py": "89749114ab38ddb1dc1d66de5dd8d702a37809c28321cd842e8507df62d469af",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "spec": [
+          3802201,
+          1024,
+          160,
+          "heavy"
+        ],
+        "teacher": "c953441d0e61c8c3533eb6a71f3e5758a8e7ccf48e4596ecc37cfc2c77322724",
+        "visible": "7e2a772c86a8ed9c9a5bb0bf3349394404f30e72e018d9fd0728d99ae768e753"
+      },
+      "np_inertia": {
+        "counts": {
+          "clock": 0,
+          "dry": 0,
+          "external": 0,
+          "external_mix": 0,
+          "future": 0,
+          "gear": 0,
+          "idle_load": 1024,
+          "idle_mix": 0,
+          "load": 0,
+          "mix": 0,
+          "preload": 0,
+          "stationary": 0
+        },
+        "parents": 1024,
+        "physics": "c099d0652b7d6779199cb2b266749c6f4c112c81e35817f89748b3361da86293",
+        "source": {
+          "tools/r36/p1m.py": "8f92da1c8c2a52177f01262e6ca4cb216f91b4202e5e9bee4d62f1be33060ac9",
+          "tools/r37/draw37.py": "4279fb427fa0b5d6d4af3507cc71fb23115e74e5f567dbd94a504235e44541c7",
+          "tools/r37/plant37.py": "89749114ab38ddb1dc1d66de5dd8d702a37809c28321cd842e8507df62d469af",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "spec": [
+          3802205,
+          1024,
+          160,
+          "inertia"
+        ],
+        "teacher": "5a3d5fa39a0e2f23838e0784424916033ff9054f11903161036306b1c035432c",
+        "visible": "2b3f52c54c8d2b0c9be075e2f52c0872dea7577c104f062a5d05fcaa4579d62d"
+      },
+      "np_long": {
+        "counts": {
+          "clock": 0,
+          "dry": 0,
+          "external": 0,
+          "external_mix": 0,
+          "future": 0,
+          "gear": 0,
+          "idle_load": 0,
+          "idle_mix": 0,
+          "load": 0,
+          "mix": 0,
+          "preload": 1024,
+          "stationary": 0
+        },
+        "parents": 1024,
+        "physics": "659e98d2ee4a2e4f3c4f29c0c89ea07a215994b3b8c60dd959cf47973e491c66",
+        "source": {
+          "tools/r36/p1m.py": "8f92da1c8c2a52177f01262e6ca4cb216f91b4202e5e9bee4d62f1be33060ac9",
+          "tools/r37/draw37.py": "4279fb427fa0b5d6d4af3507cc71fb23115e74e5f567dbd94a504235e44541c7",
+          "tools/r37/plant37.py": "89749114ab38ddb1dc1d66de5dd8d702a37809c28321cd842e8507df62d469af",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "spec": [
+          3802204,
+          1024,
+          224,
+          "long"
+        ],
+        "teacher": "d9c7ef5f56338498e3f2a92efb49e7368d3b5686f239c1f2f5862aa15741aa8f",
+        "visible": "4c6152a66fc97b679cc89285e45a230c118b279ea2c73b5673e8fe41a6bfc664"
+      },
+      "np_move": {
+        "counts": {
+          "clock": 0,
+          "dry": 0,
+          "external": 0,
+          "external_mix": 0,
+          "future": 0,
+          "gear": 0,
+          "idle_load": 0,
+          "idle_mix": 0,
+          "load": 0,
+          "mix": 0,
+          "preload": 1024,
+          "stationary": 0
+        },
+        "parents": 1024,
+        "physics": "cde3719fe23ef991d86892d2738c7b2402a1be43d09f9f17c1cbfa30f9e3cc76",
+        "source": {
+          "tools/r36/p1m.py": "8f92da1c8c2a52177f01262e6ca4cb216f91b4202e5e9bee4d62f1be33060ac9",
+          "tools/r37/draw37.py": "4279fb427fa0b5d6d4af3507cc71fb23115e74e5f567dbd94a504235e44541c7",
+          "tools/r37/plant37.py": "89749114ab38ddb1dc1d66de5dd8d702a37809c28321cd842e8507df62d469af",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "spec": [
+          3802203,
+          1024,
+          160,
+          "move"
+        ],
+        "teacher": "7de98e134f70cb0194338bf52df3fb2ed055b71923f2ecab92b8662c63302fe6",
+        "visible": "8f4e3482bd61506cc49ed7f7400e3c78e2a20e12cec60419681452095ec652d9"
+      },
+      "np_ordinary": {
+        "counts": {
+          "clock": 114,
+          "dry": 114,
+          "external": 0,
+          "external_mix": 0,
+          "future": 0,
+          "gear": 114,
+          "idle_load": 113,
+          "idle_mix": 113,
+          "load": 114,
+          "mix": 114,
+          "preload": 114,
+          "stationary": 114
+        },
+        "parents": 1024,
+        "physics": "fbe21b79f54161630048264b15ef745abceb6c841aedddb8091f0b587cde103c",
+        "source": {
+          "tools/r36/p1m.py": "8f92da1c8c2a52177f01262e6ca4cb216f91b4202e5e9bee4d62f1be33060ac9",
+          "tools/r37/draw37.py": "4279fb427fa0b5d6d4af3507cc71fb23115e74e5f567dbd94a504235e44541c7",
+          "tools/r37/plant37.py": "89749114ab38ddb1dc1d66de5dd8d702a37809c28321cd842e8507df62d469af",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "spec": [
+          3802200,
+          1024,
+          160,
+          "ordinary"
+        ],
+        "teacher": "022166d5459c4fee75428c54f4dc8e71c26a4e59d4a5142ca611d6be89315cf4",
+        "visible": "a3b7ef6c658cb0b2820adb9eb86e1cb149b6611ba0a46ecb570e4828fb4356ed"
+      },
+      "np_rest": {
+        "counts": {
+          "clock": 0,
+          "dry": 0,
+          "external": 0,
+          "external_mix": 0,
+          "future": 0,
+          "gear": 0,
+          "idle_load": 0,
+          "idle_mix": 0,
+          "load": 0,
+          "mix": 0,
+          "preload": 1024,
+          "stationary": 0
+        },
+        "parents": 1024,
+        "physics": "56c18f0625f1098a579770c2eab1e392116a8325b15046a1fcd5020122afa9db",
+        "source": {
+          "tools/r36/p1m.py": "8f92da1c8c2a52177f01262e6ca4cb216f91b4202e5e9bee4d62f1be33060ac9",
+          "tools/r37/draw37.py": "4279fb427fa0b5d6d4af3507cc71fb23115e74e5f567dbd94a504235e44541c7",
+          "tools/r37/plant37.py": "89749114ab38ddb1dc1d66de5dd8d702a37809c28321cd842e8507df62d469af",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "spec": [
+          3802202,
+          1024,
+          160,
+          "rest"
+        ],
+        "teacher": "abbf5d63c5de1671d9a8c9650c617de393a94edecace323a427f2cc7d8474998",
+        "visible": "2a59593c306a208511a377dd1c00a84e1a8961add49fb3379274c871fb956601"
+      },
+      "nprice": {
+        "counts": {
+          "clock": 64,
+          "dry": 64,
+          "external": 128,
+          "external_mix": 64,
+          "future": 0,
+          "gear": 64,
+          "idle_load": 128,
+          "idle_mix": 64,
+          "load": 64,
+          "mix": 128,
+          "preload": 128,
+          "stationary": 128
+        },
+        "parents": 1024,
+        "physics": "cc4f188dac402a45b92f487369d1420330eda1167544ff7cc30084364b6309cd",
+        "source": {
+          "tools/r36/p1m.py": "8f92da1c8c2a52177f01262e6ca4cb216f91b4202e5e9bee4d62f1be33060ac9",
+          "tools/r37/draw37.py": "4279fb427fa0b5d6d4af3507cc71fb23115e74e5f567dbd94a504235e44541c7",
+          "tools/r37/plant37.py": "89749114ab38ddb1dc1d66de5dd8d702a37809c28321cd842e8507df62d469af",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "spec": [
+          3802101,
+          1024,
+          160,
+          "train"
+        ],
+        "teacher": "829d5903a12dc2faf7b34ac6e214ce44ca7790ae6ab386f75ffc6a66d6f2258e",
+        "visible": "b981042e2e8208b4efe638229c6a87f5ea50ccb3975a3b2eff0e265b579b8e5d"
+      },
+      "nstress": {
+        "counts": {
+          "clock": 0,
+          "dry": 0,
+          "external": 0,
+          "external_mix": 0,
+          "future": 1024,
+          "gear": 0,
+          "idle_load": 0,
+          "idle_mix": 0,
+          "load": 0,
+          "mix": 0,
+          "preload": 0,
+          "stationary": 0
+        },
+        "parents": 1024,
+        "physics": "16db2322b9e6ab4cc044c5ae6ebded24a21a10d4a59b3a3cc30906ed483ed51d",
+        "source": {
+          "tools/r36/p1m.py": "8f92da1c8c2a52177f01262e6ca4cb216f91b4202e5e9bee4d62f1be33060ac9",
+          "tools/r37/draw37.py": "4279fb427fa0b5d6d4af3507cc71fb23115e74e5f567dbd94a504235e44541c7",
+          "tools/r37/plant37.py": "89749114ab38ddb1dc1d66de5dd8d702a37809c28321cd842e8507df62d469af",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "spec": [
+          3802401,
+          1024,
+          160,
+          "future"
+        ],
+        "teacher": "9ba87cf888b1dc8e3d83d6ed9016d5fb8e9c67d7bdd7256409dedc2a325af6f1",
+        "visible": "584b80ac2bc67d39f001e87003050dc0f3525304b87f2d2cc7bbb8666319e24e"
+      },
+      "ntrain00": {
+        "counts": {
+          "clock": 0,
+          "dry": 0,
+          "external": 0,
+          "external_mix": 1024,
+          "future": 0,
+          "gear": 0,
+          "idle_load": 0,
+          "idle_mix": 0,
+          "load": 0,
+          "mix": 0,
+          "preload": 0,
+          "stationary": 0
+        },
+        "parents": 1024,
+        "physics": "455fd1cdb189d8ee5263610c796d6c947b544e8fb48f1230ef3622f9b52a5044",
+        "source": {
+          "tools/r36/p1m.py": "8f92da1c8c2a52177f01262e6ca4cb216f91b4202e5e9bee4d62f1be33060ac9",
+          "tools/r37/draw37.py": "4279fb427fa0b5d6d4af3507cc71fb23115e74e5f567dbd94a504235e44541c7",
+          "tools/r37/plant37.py": "89749114ab38ddb1dc1d66de5dd8d702a37809c28321cd842e8507df62d469af",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "spec": [
+          3802000,
+          1024,
+          160,
+          "external_mix"
+        ],
+        "teacher": "03f88b870db8f1077b80866b3fed5b5cf352ada1ff3d8b0b5c341a5008f2bbfa",
+        "visible": "e36411ea2492dfe11676970270f89fa3ed3c8ee56620d02466446fddfcb6b3c6"
+      },
+      "ntrain01": {
+        "counts": {
+          "clock": 0,
+          "dry": 0,
+          "external": 1024,
+          "external_mix": 0,
+          "future": 0,
+          "gear": 0,
+          "idle_load": 0,
+          "idle_mix": 0,
+          "load": 0,
+          "mix": 0,
+          "preload": 0,
+          "stationary": 0
+        },
+        "parents": 1024,
+        "physics": "d4a09fc48667f59dba8d02791a35e96d2e7bea34f867ab112f9511ca406ffd6c",
+        "source": {
+          "tools/r36/p1m.py": "8f92da1c8c2a52177f01262e6ca4cb216f91b4202e5e9bee4d62f1be33060ac9",
+          "tools/r37/draw37.py": "4279fb427fa0b5d6d4af3507cc71fb23115e74e5f567dbd94a504235e44541c7",
+          "tools/r37/plant37.py": "89749114ab38ddb1dc1d66de5dd8d702a37809c28321cd842e8507df62d469af",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "spec": [
+          3802001,
+          1024,
+          160,
+          "external"
+        ],
+        "teacher": "9f099e12aac8c6ab6c13c09eb5382966043b7ec80d40796f5ea3139674e9c1af",
+        "visible": "637a09159a4dad7978622337bdd6a64e609038cf6f0bbc3aadd3486536948f79"
+      },
+      "ntrain02": {
+        "counts": {
+          "clock": 64,
+          "dry": 64,
+          "external": 128,
+          "external_mix": 64,
+          "future": 0,
+          "gear": 64,
+          "idle_load": 128,
+          "idle_mix": 64,
+          "load": 64,
+          "mix": 128,
+          "preload": 128,
+          "stationary": 128
+        },
+        "parents": 1024,
+        "physics": "4e7f1722b7e33c34bedb3da0ec4d6c887d9bc58b5e930c3dae729771d0080e8e",
+        "source": {
+          "tools/r36/p1m.py": "8f92da1c8c2a52177f01262e6ca4cb216f91b4202e5e9bee4d62f1be33060ac9",
+          "tools/r37/draw37.py": "4279fb427fa0b5d6d4af3507cc71fb23115e74e5f567dbd94a504235e44541c7",
+          "tools/r37/plant37.py": "89749114ab38ddb1dc1d66de5dd8d702a37809c28321cd842e8507df62d469af",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "spec": [
+          3802002,
+          1024,
+          160,
+          "train"
+        ],
+        "teacher": "bbf199c734b877bfa3a719848135390b766b076a61bca83506b2ccd481340fca",
+        "visible": "eeed8f5ebd05b36271ce2f6f9845cff8cbd38270111a7774cc6cf4a3f776b730"
+      },
+      "ntrain03": {
+        "counts": {
+          "clock": 0,
+          "dry": 0,
+          "external": 0,
+          "external_mix": 1024,
+          "future": 0,
+          "gear": 0,
+          "idle_load": 0,
+          "idle_mix": 0,
+          "load": 0,
+          "mix": 0,
+          "preload": 0,
+          "stationary": 0
+        },
+        "parents": 1024,
+        "physics": "8cfe7fd36db88e4254bdb4008418a6abcc8d45f9b09ad318fc7666ec57a92559",
+        "source": {
+          "tools/r36/p1m.py": "8f92da1c8c2a52177f01262e6ca4cb216f91b4202e5e9bee4d62f1be33060ac9",
+          "tools/r37/draw37.py": "4279fb427fa0b5d6d4af3507cc71fb23115e74e5f567dbd94a504235e44541c7",
+          "tools/r37/plant37.py": "89749114ab38ddb1dc1d66de5dd8d702a37809c28321cd842e8507df62d469af",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "spec": [
+          3802003,
+          1024,
+          224,
+          "external_mix"
+        ],
+        "teacher": "0891017b742914d3c5d4dc1c7f8a92172a7f3f2a4e61c6a049a661585ff352e9",
+        "visible": "1addf92153e67f5508a6d33cf9fd81398a5fbc309661cc0951e3eb9f45de44b9"
+      },
+      "ntrain04": {
+        "counts": {
+          "clock": 114,
+          "dry": 114,
+          "external": 0,
+          "external_mix": 0,
+          "future": 0,
+          "gear": 114,
+          "idle_load": 113,
+          "idle_mix": 113,
+          "load": 114,
+          "mix": 114,
+          "preload": 114,
+          "stationary": 114
+        },
+        "parents": 1024,
+        "physics": "702a0bbb9b2cb46e407c9e8322b6df6e61e7f4b8e6b1a9f1b239f67559583deb",
+        "source": {
+          "tools/r36/p1m.py": "8f92da1c8c2a52177f01262e6ca4cb216f91b4202e5e9bee4d62f1be33060ac9",
+          "tools/r37/draw37.py": "4279fb427fa0b5d6d4af3507cc71fb23115e74e5f567dbd94a504235e44541c7",
+          "tools/r37/plant37.py": "89749114ab38ddb1dc1d66de5dd8d702a37809c28321cd842e8507df62d469af",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "spec": [
+          3802004,
+          1024,
+          160,
+          "heavy"
+        ],
+        "teacher": "fdc4aac193775bd546bdc1e4931a985e169b50e59b984a97f1970df85aa0a14d",
+        "visible": "cd1c6910ff69845e3990273d70dcaa27512f60e23ed16002bc07dc25410b4a3f"
+      },
+      "ntrain05": {
+        "counts": {
+          "clock": 0,
+          "dry": 0,
+          "external": 1024,
+          "external_mix": 0,
+          "future": 0,
+          "gear": 0,
+          "idle_load": 0,
+          "idle_mix": 0,
+          "load": 0,
+          "mix": 0,
+          "preload": 0,
+          "stationary": 0
+        },
+        "parents": 1024,
+        "physics": "d1b11c48aa68fc1f1d8dbbb8859c3bf1dd38e741b8f20393a2f80f066a6b60bf",
+        "source": {
+          "tools/r36/p1m.py": "8f92da1c8c2a52177f01262e6ca4cb216f91b4202e5e9bee4d62f1be33060ac9",
+          "tools/r37/draw37.py": "4279fb427fa0b5d6d4af3507cc71fb23115e74e5f567dbd94a504235e44541c7",
+          "tools/r37/plant37.py": "89749114ab38ddb1dc1d66de5dd8d702a37809c28321cd842e8507df62d469af",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "spec": [
+          3802005,
+          1024,
+          160,
+          "external"
+        ],
+        "teacher": "1dde24ea4573c607b0cb0b8b1edbd4aea6f0ddd8f04073837ef3e3215374b48e",
+        "visible": "a75a68428e3985fc464a55715316ebb4566f7227a8124f5621b929eee441d9f3"
+      },
+      "ntrain06": {
+        "counts": {
+          "clock": 0,
+          "dry": 0,
+          "external": 0,
+          "external_mix": 0,
+          "future": 0,
+          "gear": 0,
+          "idle_load": 0,
+          "idle_mix": 0,
+          "load": 0,
+          "mix": 0,
+          "preload": 1024,
+          "stationary": 0
+        },
+        "parents": 1024,
+        "physics": "029fce21d82a723674e6b6f8f5ac04c30ece774470f9018636eb838275a5c68f",
+        "source": {
+          "tools/r36/p1m.py": "8f92da1c8c2a52177f01262e6ca4cb216f91b4202e5e9bee4d62f1be33060ac9",
+          "tools/r37/draw37.py": "4279fb427fa0b5d6d4af3507cc71fb23115e74e5f567dbd94a504235e44541c7",
+          "tools/r37/plant37.py": "89749114ab38ddb1dc1d66de5dd8d702a37809c28321cd842e8507df62d469af",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "spec": [
+          3802006,
+          1024,
+          160,
+          "move"
+        ],
+        "teacher": "0fdf5e1fb13b43041971fb4dc85773f47ca558ab2071143ee6d1c8350c0982eb",
+        "visible": "a8d2ee4e74809013ff0128868e30576b3e7aef9b83a9aeddd835665872864bc4"
+      },
+      "ntrain07": {
+        "counts": {
+          "clock": 0,
+          "dry": 0,
+          "external": 0,
+          "external_mix": 1024,
+          "future": 0,
+          "gear": 0,
+          "idle_load": 0,
+          "idle_mix": 0,
+          "load": 0,
+          "mix": 0,
+          "preload": 0,
+          "stationary": 0
+        },
+        "parents": 1024,
+        "physics": "4d5f42eb987fadb097bb126a545d0b4f65653d11df8576715d1c4a38af145447",
+        "source": {
+          "tools/r36/p1m.py": "8f92da1c8c2a52177f01262e6ca4cb216f91b4202e5e9bee4d62f1be33060ac9",
+          "tools/r37/draw37.py": "4279fb427fa0b5d6d4af3507cc71fb23115e74e5f567dbd94a504235e44541c7",
+          "tools/r37/plant37.py": "89749114ab38ddb1dc1d66de5dd8d702a37809c28321cd842e8507df62d469af",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "spec": [
+          3802007,
+          1024,
+          224,
+          "external_mix"
+        ],
+        "teacher": "45d3ab86443a81f433c46c02a343643d7e779451c3952ece99eb20aedd439e1e",
+        "visible": "4ec9cbdf51d66c81e491cc1340b27b1fafabf343da5af60243c2938cef92ee24"
+      },
+      "ntrain08": {
+        "counts": {
+          "clock": 0,
+          "dry": 0,
+          "external": 0,
+          "external_mix": 1024,
+          "future": 0,
+          "gear": 0,
+          "idle_load": 0,
+          "idle_mix": 0,
+          "load": 0,
+          "mix": 0,
+          "preload": 0,
+          "stationary": 0
+        },
+        "parents": 1024,
+        "physics": "cae73108347c0471847593cadcae94fa617e6c5d9f9d4fab03c098530039d485",
+        "source": {
+          "tools/r36/p1m.py": "8f92da1c8c2a52177f01262e6ca4cb216f91b4202e5e9bee4d62f1be33060ac9",
+          "tools/r37/draw37.py": "4279fb427fa0b5d6d4af3507cc71fb23115e74e5f567dbd94a504235e44541c7",
+          "tools/r37/plant37.py": "89749114ab38ddb1dc1d66de5dd8d702a37809c28321cd842e8507df62d469af",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "spec": [
+          3802008,
+          1024,
+          160,
+          "external_mix"
+        ],
+        "teacher": "0a4152f5cdec236686aa90cf66f4527d014f78bd999767137c36a010ce15c8c3",
+        "visible": "808ec1b589cb4e5e1b8a624706c723c68d012b0d75e3b598b48ea05c68c2d4df"
+      },
+      "ntrain09": {
+        "counts": {
+          "clock": 0,
+          "dry": 0,
+          "external": 1024,
+          "external_mix": 0,
+          "future": 0,
+          "gear": 0,
+          "idle_load": 0,
+          "idle_mix": 0,
+          "load": 0,
+          "mix": 0,
+          "preload": 0,
+          "stationary": 0
+        },
+        "parents": 1024,
+        "physics": "18f6dbfff0e7d0084a27c9ce5b468f4e55edc27b62fe1ad1e69efce3611f406c",
+        "source": {
+          "tools/r36/p1m.py": "8f92da1c8c2a52177f01262e6ca4cb216f91b4202e5e9bee4d62f1be33060ac9",
+          "tools/r37/draw37.py": "4279fb427fa0b5d6d4af3507cc71fb23115e74e5f567dbd94a504235e44541c7",
+          "tools/r37/plant37.py": "89749114ab38ddb1dc1d66de5dd8d702a37809c28321cd842e8507df62d469af",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "spec": [
+          3802009,
+          1024,
+          160,
+          "external"
+        ],
+        "teacher": "c616529cf412c54a8e2424cafb4efadffbc1aa0d6568b6b8373af777a9302901",
+        "visible": "07cc689d838ab776dc85e566c13a205f83e9694bd6b92acd1958e7c651dd8dc5"
+      },
+      "ntrain10": {
+        "counts": {
+          "clock": 64,
+          "dry": 64,
+          "external": 128,
+          "external_mix": 64,
+          "future": 0,
+          "gear": 64,
+          "idle_load": 128,
+          "idle_mix": 64,
+          "load": 64,
+          "mix": 128,
+          "preload": 128,
+          "stationary": 128
+        },
+        "parents": 1024,
+        "physics": "dfbae718ccb7600fc0e44ca42ebc72fe541031ee7af91b289a6411799f9c399d",
+        "source": {
+          "tools/r36/p1m.py": "8f92da1c8c2a52177f01262e6ca4cb216f91b4202e5e9bee4d62f1be33060ac9",
+          "tools/r37/draw37.py": "4279fb427fa0b5d6d4af3507cc71fb23115e74e5f567dbd94a504235e44541c7",
+          "tools/r37/plant37.py": "89749114ab38ddb1dc1d66de5dd8d702a37809c28321cd842e8507df62d469af",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "spec": [
+          3802010,
+          1024,
+          160,
+          "train"
+        ],
+        "teacher": "6e3856f7025cde0e1ec645f29234ae41b9b248fcbf0c53cf4336d5f09229f9c2",
+        "visible": "776625759256e41ec478622f25c6d69ffa16a67eca77f7d0e9b4ef9b1ada30b4"
+      },
+      "ntrain11": {
+        "counts": {
+          "clock": 0,
+          "dry": 0,
+          "external": 0,
+          "external_mix": 1024,
+          "future": 0,
+          "gear": 0,
+          "idle_load": 0,
+          "idle_mix": 0,
+          "load": 0,
+          "mix": 0,
+          "preload": 0,
+          "stationary": 0
+        },
+        "parents": 1024,
+        "physics": "cf47373a079bdc5d400963d6f4ea9ce2e8743f75e55e05e4b5ca4a866d2e4ae2",
+        "source": {
+          "tools/r36/p1m.py": "8f92da1c8c2a52177f01262e6ca4cb216f91b4202e5e9bee4d62f1be33060ac9",
+          "tools/r37/draw37.py": "4279fb427fa0b5d6d4af3507cc71fb23115e74e5f567dbd94a504235e44541c7",
+          "tools/r37/plant37.py": "89749114ab38ddb1dc1d66de5dd8d702a37809c28321cd842e8507df62d469af",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "spec": [
+          3802011,
+          1024,
+          224,
+          "external_mix"
+        ],
+        "teacher": "c6bc73e4c8fa32c7ae38bb85c877f2902a7a142b3ad5e3cfad8ce646aa5ea373",
+        "visible": "74965924f84017da59ea07d397bbfa303b67a32722c8c57176e83db60dbf7195"
+      },
+      "ntrain12": {
+        "counts": {
+          "clock": 114,
+          "dry": 114,
+          "external": 0,
+          "external_mix": 0,
+          "future": 0,
+          "gear": 114,
+          "idle_load": 113,
+          "idle_mix": 113,
+          "load": 114,
+          "mix": 114,
+          "preload": 114,
+          "stationary": 114
+        },
+        "parents": 1024,
+        "physics": "53a7faef84607fc12545ab0bfd543e50816e243d312a931fe4bb216dfb15e72f",
+        "source": {
+          "tools/r36/p1m.py": "8f92da1c8c2a52177f01262e6ca4cb216f91b4202e5e9bee4d62f1be33060ac9",
+          "tools/r37/draw37.py": "4279fb427fa0b5d6d4af3507cc71fb23115e74e5f567dbd94a504235e44541c7",
+          "tools/r37/plant37.py": "89749114ab38ddb1dc1d66de5dd8d702a37809c28321cd842e8507df62d469af",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "spec": [
+          3802012,
+          1024,
+          160,
+          "heavy"
+        ],
+        "teacher": "def2bd54bcf04f2a0dad303e2679f6f9c67ad4bdd2dab25e97c7534a4a2ac350",
+        "visible": "78d02fb20369b019edb3a549fcf7d5d22c68f8b05df361b5ed5c878f5e425f03"
+      },
+      "ntrain13": {
+        "counts": {
+          "clock": 0,
+          "dry": 0,
+          "external": 1024,
+          "external_mix": 0,
+          "future": 0,
+          "gear": 0,
+          "idle_load": 0,
+          "idle_mix": 0,
+          "load": 0,
+          "mix": 0,
+          "preload": 0,
+          "stationary": 0
+        },
+        "parents": 1024,
+        "physics": "3da71e8189e2a661b76b3f779227cfc809363ec47a54b50f5ab34a1ff201eae2",
+        "source": {
+          "tools/r36/p1m.py": "8f92da1c8c2a52177f01262e6ca4cb216f91b4202e5e9bee4d62f1be33060ac9",
+          "tools/r37/draw37.py": "4279fb427fa0b5d6d4af3507cc71fb23115e74e5f567dbd94a504235e44541c7",
+          "tools/r37/plant37.py": "89749114ab38ddb1dc1d66de5dd8d702a37809c28321cd842e8507df62d469af",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "spec": [
+          3802013,
+          1024,
+          160,
+          "external"
+        ],
+        "teacher": "619e9d16c7a3656640766384b0773d359d292e1a7824f9844ad6bd17d61ac7ba",
+        "visible": "d8c3eada83d17652f06102f92e0ff518b4a1b519722f0db553b1ae04a8df4c70"
+      },
+      "ntrain14": {
+        "counts": {
+          "clock": 0,
+          "dry": 0,
+          "external": 0,
+          "external_mix": 0,
+          "future": 0,
+          "gear": 0,
+          "idle_load": 0,
+          "idle_mix": 0,
+          "load": 0,
+          "mix": 0,
+          "preload": 1024,
+          "stationary": 0
+        },
+        "parents": 1024,
+        "physics": "a4968a6e59b5972e46c9c3e71ed55183d71562cfe406c541a36014d6639f263f",
+        "source": {
+          "tools/r36/p1m.py": "8f92da1c8c2a52177f01262e6ca4cb216f91b4202e5e9bee4d62f1be33060ac9",
+          "tools/r37/draw37.py": "4279fb427fa0b5d6d4af3507cc71fb23115e74e5f567dbd94a504235e44541c7",
+          "tools/r37/plant37.py": "89749114ab38ddb1dc1d66de5dd8d702a37809c28321cd842e8507df62d469af",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "spec": [
+          3802014,
+          1024,
+          160,
+          "move"
+        ],
+        "teacher": "7938d648882ba1a0aa368432ce72505b406107c07de0f445b3669ff06ea0205f",
+        "visible": "209e205367d3743287ff87d7dd6612c9772c20f86eafbfa0182f4b66310e32e0"
+      },
+      "ntrain15": {
+        "counts": {
+          "clock": 0,
+          "dry": 0,
+          "external": 0,
+          "external_mix": 1024,
+          "future": 0,
+          "gear": 0,
+          "idle_load": 0,
+          "idle_mix": 0,
+          "load": 0,
+          "mix": 0,
+          "preload": 0,
+          "stationary": 0
+        },
+        "parents": 1024,
+        "physics": "58d391db001246a48d0a5ed89ce6943b154124d97e476d4a301767c7df7936e5",
+        "source": {
+          "tools/r36/p1m.py": "8f92da1c8c2a52177f01262e6ca4cb216f91b4202e5e9bee4d62f1be33060ac9",
+          "tools/r37/draw37.py": "4279fb427fa0b5d6d4af3507cc71fb23115e74e5f567dbd94a504235e44541c7",
+          "tools/r37/plant37.py": "89749114ab38ddb1dc1d66de5dd8d702a37809c28321cd842e8507df62d469af",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "spec": [
+          3802015,
+          1024,
+          224,
+          "external_mix"
+        ],
+        "teacher": "76fcffd4328572bb12ba02eddfe1e5bb7a5565647bcd8f64c0120aaea22a94a4",
+        "visible": "35f7f406077b14cebf9cad9e5d2903ef834b89d59fded44519d678bdd508d962"
+      },
+      "ntrain16": {
+        "counts": {
+          "clock": 0,
+          "dry": 0,
+          "external": 0,
+          "external_mix": 1024,
+          "future": 0,
+          "gear": 0,
+          "idle_load": 0,
+          "idle_mix": 0,
+          "load": 0,
+          "mix": 0,
+          "preload": 0,
+          "stationary": 0
+        },
+        "parents": 1024,
+        "physics": "a824a5f9b7b93a76c17bae92364db175e0ee44e5bb796d1490c33068fe1198da",
+        "source": {
+          "tools/r36/p1m.py": "8f92da1c8c2a52177f01262e6ca4cb216f91b4202e5e9bee4d62f1be33060ac9",
+          "tools/r37/draw37.py": "4279fb427fa0b5d6d4af3507cc71fb23115e74e5f567dbd94a504235e44541c7",
+          "tools/r37/plant37.py": "89749114ab38ddb1dc1d66de5dd8d702a37809c28321cd842e8507df62d469af",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "spec": [
+          3802016,
+          1024,
+          160,
+          "external_mix"
+        ],
+        "teacher": "ebc1c9d4a6a684cec669b06a16354c5c2486e403ab2c74dc22eb29ccd710ff24",
+        "visible": "fed4f661452f8d874d92876a9271fed4445d26212dbb6005943f99e8d41d07ea"
+      },
+      "ntrain17": {
+        "counts": {
+          "clock": 0,
+          "dry": 0,
+          "external": 1024,
+          "external_mix": 0,
+          "future": 0,
+          "gear": 0,
+          "idle_load": 0,
+          "idle_mix": 0,
+          "load": 0,
+          "mix": 0,
+          "preload": 0,
+          "stationary": 0
+        },
+        "parents": 1024,
+        "physics": "dc28e7e6f4e809bf3eddfe4987e6c4be54efb336497d26fee9fa1977f8a09b30",
+        "source": {
+          "tools/r36/p1m.py": "8f92da1c8c2a52177f01262e6ca4cb216f91b4202e5e9bee4d62f1be33060ac9",
+          "tools/r37/draw37.py": "4279fb427fa0b5d6d4af3507cc71fb23115e74e5f567dbd94a504235e44541c7",
+          "tools/r37/plant37.py": "89749114ab38ddb1dc1d66de5dd8d702a37809c28321cd842e8507df62d469af",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "spec": [
+          3802017,
+          1024,
+          160,
+          "external"
+        ],
+        "teacher": "c7055a4bc8d933d29548584ca9a78543208433503d5f19292a33754e32e42a17",
+        "visible": "2b64e2e6b98ee22b3b83b0272e275f9dbe003e3343ffa57fe729a3cb05f13aa8"
+      },
+      "ntrain18": {
+        "counts": {
+          "clock": 64,
+          "dry": 64,
+          "external": 128,
+          "external_mix": 64,
+          "future": 0,
+          "gear": 64,
+          "idle_load": 128,
+          "idle_mix": 64,
+          "load": 64,
+          "mix": 128,
+          "preload": 128,
+          "stationary": 128
+        },
+        "parents": 1024,
+        "physics": "f013a00605b1255a0a846f8ce201c0a5f49b911287f3c3c1cbae87b68ae88f4a",
+        "source": {
+          "tools/r36/p1m.py": "8f92da1c8c2a52177f01262e6ca4cb216f91b4202e5e9bee4d62f1be33060ac9",
+          "tools/r37/draw37.py": "4279fb427fa0b5d6d4af3507cc71fb23115e74e5f567dbd94a504235e44541c7",
+          "tools/r37/plant37.py": "89749114ab38ddb1dc1d66de5dd8d702a37809c28321cd842e8507df62d469af",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "spec": [
+          3802018,
+          1024,
+          160,
+          "train"
+        ],
+        "teacher": "a73179bf1b94c6260e80bd08ead9c74670bea1481b24143e86eaa72ecce7f72b",
+        "visible": "60e209145a3158ecda34ce56bc154fb693a30be941f44af57f1be2e3acb5fa0a"
+      },
+      "ntrain19": {
+        "counts": {
+          "clock": 0,
+          "dry": 0,
+          "external": 0,
+          "external_mix": 1024,
+          "future": 0,
+          "gear": 0,
+          "idle_load": 0,
+          "idle_mix": 0,
+          "load": 0,
+          "mix": 0,
+          "preload": 0,
+          "stationary": 0
+        },
+        "parents": 1024,
+        "physics": "4a5053b0a10684a4b7e1d8c6fdda979f8f5c0b627612b5b55bdaa12adfd77a80",
+        "source": {
+          "tools/r36/p1m.py": "8f92da1c8c2a52177f01262e6ca4cb216f91b4202e5e9bee4d62f1be33060ac9",
+          "tools/r37/draw37.py": "4279fb427fa0b5d6d4af3507cc71fb23115e74e5f567dbd94a504235e44541c7",
+          "tools/r37/plant37.py": "89749114ab38ddb1dc1d66de5dd8d702a37809c28321cd842e8507df62d469af",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "spec": [
+          3802019,
+          1024,
+          224,
+          "external_mix"
+        ],
+        "teacher": "1392e723b53bfa44a57585c14b08b78a50c9791ab40d83ca35186ed57906e981",
+        "visible": "6929a79e06958100f22acf5cc73151a0cb4b86a977690235a21a321188c6c7a4"
+      },
+      "ntrain20": {
+        "counts": {
+          "clock": 114,
+          "dry": 114,
+          "external": 0,
+          "external_mix": 0,
+          "future": 0,
+          "gear": 114,
+          "idle_load": 113,
+          "idle_mix": 113,
+          "load": 114,
+          "mix": 114,
+          "preload": 114,
+          "stationary": 114
+        },
+        "parents": 1024,
+        "physics": "40c2b5b848b879dd1e81e4e8b578cc2654f1b915c2b15edfe0cd411f08f5322b",
+        "source": {
+          "tools/r36/p1m.py": "8f92da1c8c2a52177f01262e6ca4cb216f91b4202e5e9bee4d62f1be33060ac9",
+          "tools/r37/draw37.py": "4279fb427fa0b5d6d4af3507cc71fb23115e74e5f567dbd94a504235e44541c7",
+          "tools/r37/plant37.py": "89749114ab38ddb1dc1d66de5dd8d702a37809c28321cd842e8507df62d469af",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "spec": [
+          3802020,
+          1024,
+          160,
+          "heavy"
+        ],
+        "teacher": "c061d5f1e93d02f25ba73d395f1a0f8e37e15e5b0f715831466b66d479ef020d",
+        "visible": "ab70aec5e9e4c6ffed2bf254853c47c5a3f4ffbe45bf079b708eaeb7e059436d"
+      },
+      "ntrain21": {
+        "counts": {
+          "clock": 0,
+          "dry": 0,
+          "external": 1024,
+          "external_mix": 0,
+          "future": 0,
+          "gear": 0,
+          "idle_load": 0,
+          "idle_mix": 0,
+          "load": 0,
+          "mix": 0,
+          "preload": 0,
+          "stationary": 0
+        },
+        "parents": 1024,
+        "physics": "7c18075b0bc21450fd9aed71dafdd3501552601b3f0f09dfb0468f05b430ca18",
+        "source": {
+          "tools/r36/p1m.py": "8f92da1c8c2a52177f01262e6ca4cb216f91b4202e5e9bee4d62f1be33060ac9",
+          "tools/r37/draw37.py": "4279fb427fa0b5d6d4af3507cc71fb23115e74e5f567dbd94a504235e44541c7",
+          "tools/r37/plant37.py": "89749114ab38ddb1dc1d66de5dd8d702a37809c28321cd842e8507df62d469af",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "spec": [
+          3802021,
+          1024,
+          160,
+          "external"
+        ],
+        "teacher": "e4bf75fb2cfb3b5bfef531aff55545c0ec3bc31ced5f02eab19dd53de56194f9",
+        "visible": "f20d4bba79c82159462f15591012a733f65b85af291fd96ace048fa49b478835"
+      },
+      "ntrain22": {
+        "counts": {
+          "clock": 0,
+          "dry": 0,
+          "external": 0,
+          "external_mix": 0,
+          "future": 0,
+          "gear": 0,
+          "idle_load": 0,
+          "idle_mix": 0,
+          "load": 0,
+          "mix": 0,
+          "preload": 1024,
+          "stationary": 0
+        },
+        "parents": 1024,
+        "physics": "08f6bb61b3b578b141ce0d8d39bf3ef71e5ff21b27d55467e65e456a28952fc6",
+        "source": {
+          "tools/r36/p1m.py": "8f92da1c8c2a52177f01262e6ca4cb216f91b4202e5e9bee4d62f1be33060ac9",
+          "tools/r37/draw37.py": "4279fb427fa0b5d6d4af3507cc71fb23115e74e5f567dbd94a504235e44541c7",
+          "tools/r37/plant37.py": "89749114ab38ddb1dc1d66de5dd8d702a37809c28321cd842e8507df62d469af",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "spec": [
+          3802022,
+          1024,
+          160,
+          "move"
+        ],
+        "teacher": "31bb3574117f8a179b1e93f6c28344503346a7f562c362cc838979faa46e896f",
+        "visible": "99c2ebca91e7ff0c8a1b75943780356c442d7554f638812878686da596e780df"
+      },
+      "ntrain23": {
+        "counts": {
+          "clock": 0,
+          "dry": 0,
+          "external": 0,
+          "external_mix": 1024,
+          "future": 0,
+          "gear": 0,
+          "idle_load": 0,
+          "idle_mix": 0,
+          "load": 0,
+          "mix": 0,
+          "preload": 0,
+          "stationary": 0
+        },
+        "parents": 1024,
+        "physics": "1c2698edf2b9ab0b6655b3699e2e30ce88f7c7f67c44a73d5ffa791962fd1431",
+        "source": {
+          "tools/r36/p1m.py": "8f92da1c8c2a52177f01262e6ca4cb216f91b4202e5e9bee4d62f1be33060ac9",
+          "tools/r37/draw37.py": "4279fb427fa0b5d6d4af3507cc71fb23115e74e5f567dbd94a504235e44541c7",
+          "tools/r37/plant37.py": "89749114ab38ddb1dc1d66de5dd8d702a37809c28321cd842e8507df62d469af",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "spec": [
+          3802023,
+          1024,
+          224,
+          "external_mix"
+        ],
+        "teacher": "0f6321d69e5ea7791e91962bc2f10af1c5c443dff73f954412f25e3d1eed1dba",
+        "visible": "e3cc851d2bdb42da2c9d15910913f027f9e12e6145072f0ddfffed146d342f9d"
+      },
+      "ntrain24": {
+        "counts": {
+          "clock": 0,
+          "dry": 0,
+          "external": 0,
+          "external_mix": 1024,
+          "future": 0,
+          "gear": 0,
+          "idle_load": 0,
+          "idle_mix": 0,
+          "load": 0,
+          "mix": 0,
+          "preload": 0,
+          "stationary": 0
+        },
+        "parents": 1024,
+        "physics": "0bbae17a5ea70837f0164437d5a2abbe44187c2fd464efd23f976051553607dd",
+        "source": {
+          "tools/r36/p1m.py": "8f92da1c8c2a52177f01262e6ca4cb216f91b4202e5e9bee4d62f1be33060ac9",
+          "tools/r37/draw37.py": "4279fb427fa0b5d6d4af3507cc71fb23115e74e5f567dbd94a504235e44541c7",
+          "tools/r37/plant37.py": "89749114ab38ddb1dc1d66de5dd8d702a37809c28321cd842e8507df62d469af",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "spec": [
+          3802024,
+          1024,
+          160,
+          "external_mix"
+        ],
+        "teacher": "9a4eb1d4d5b27481fc043c66fdd9389c3d92b5d5ac22bb45929b9f703259b238",
+        "visible": "037c8c34736c6e4a17f1713b48647ae527445889cd1272928e130bf7748b2b59"
+      },
+      "ntrain25": {
+        "counts": {
+          "clock": 0,
+          "dry": 0,
+          "external": 1024,
+          "external_mix": 0,
+          "future": 0,
+          "gear": 0,
+          "idle_load": 0,
+          "idle_mix": 0,
+          "load": 0,
+          "mix": 0,
+          "preload": 0,
+          "stationary": 0
+        },
+        "parents": 1024,
+        "physics": "b6ed1c6f8fb408b856d57b458c8e92181c17c0f6eb36d0555b4a942d3716a731",
+        "source": {
+          "tools/r36/p1m.py": "8f92da1c8c2a52177f01262e6ca4cb216f91b4202e5e9bee4d62f1be33060ac9",
+          "tools/r37/draw37.py": "4279fb427fa0b5d6d4af3507cc71fb23115e74e5f567dbd94a504235e44541c7",
+          "tools/r37/plant37.py": "89749114ab38ddb1dc1d66de5dd8d702a37809c28321cd842e8507df62d469af",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "spec": [
+          3802025,
+          1024,
+          160,
+          "external"
+        ],
+        "teacher": "cdd151597895d94fa27ac62a625e3997084222291f7c4289354fff477c4a8b13",
+        "visible": "4fb0acaf3332c6e6fdda13bf70801281e04cb65771b3dd27ae6bcd106dc51590"
+      },
+      "ntrain26": {
+        "counts": {
+          "clock": 64,
+          "dry": 64,
+          "external": 128,
+          "external_mix": 64,
+          "future": 0,
+          "gear": 64,
+          "idle_load": 128,
+          "idle_mix": 64,
+          "load": 64,
+          "mix": 128,
+          "preload": 128,
+          "stationary": 128
+        },
+        "parents": 1024,
+        "physics": "92037edce028bc1675f9e41f8f1ca916b1d1cc9fe25eccfa4e8b4cf23dbb3286",
+        "source": {
+          "tools/r36/p1m.py": "8f92da1c8c2a52177f01262e6ca4cb216f91b4202e5e9bee4d62f1be33060ac9",
+          "tools/r37/draw37.py": "4279fb427fa0b5d6d4af3507cc71fb23115e74e5f567dbd94a504235e44541c7",
+          "tools/r37/plant37.py": "89749114ab38ddb1dc1d66de5dd8d702a37809c28321cd842e8507df62d469af",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "spec": [
+          3802026,
+          1024,
+          160,
+          "train"
+        ],
+        "teacher": "05d591e8cc8eb1aeaf53dc5f6fc7abc969259fc5b6cf6d9543d86638da531ec1",
+        "visible": "0eff38847b5f54053191914758700e2a07cd65c1d14aaf5ef1a80a2a65f8f3dc"
+      },
+      "ntrain27": {
+        "counts": {
+          "clock": 0,
+          "dry": 0,
+          "external": 0,
+          "external_mix": 1024,
+          "future": 0,
+          "gear": 0,
+          "idle_load": 0,
+          "idle_mix": 0,
+          "load": 0,
+          "mix": 0,
+          "preload": 0,
+          "stationary": 0
+        },
+        "parents": 1024,
+        "physics": "57435e5656125bf0e65ababd19c0dccd4a1ec8204856128a8300c77405286c76",
+        "source": {
+          "tools/r36/p1m.py": "8f92da1c8c2a52177f01262e6ca4cb216f91b4202e5e9bee4d62f1be33060ac9",
+          "tools/r37/draw37.py": "4279fb427fa0b5d6d4af3507cc71fb23115e74e5f567dbd94a504235e44541c7",
+          "tools/r37/plant37.py": "89749114ab38ddb1dc1d66de5dd8d702a37809c28321cd842e8507df62d469af",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "spec": [
+          3802027,
+          1024,
+          224,
+          "external_mix"
+        ],
+        "teacher": "cd5df084298a1fcb925cdebdd90c2b374c99aed887618599d573cb5e64c75946",
+        "visible": "1bb1e85add74a0a540a4949530ca8081acd363a250814e85664101030c6882c3"
+      },
+      "ntrain28": {
+        "counts": {
+          "clock": 114,
+          "dry": 114,
+          "external": 0,
+          "external_mix": 0,
+          "future": 0,
+          "gear": 114,
+          "idle_load": 113,
+          "idle_mix": 113,
+          "load": 114,
+          "mix": 114,
+          "preload": 114,
+          "stationary": 114
+        },
+        "parents": 1024,
+        "physics": "d033dc46e52ea40580ea7f42fdaee1bcf32aea79722f569e6a95f58464e623b4",
+        "source": {
+          "tools/r36/p1m.py": "8f92da1c8c2a52177f01262e6ca4cb216f91b4202e5e9bee4d62f1be33060ac9",
+          "tools/r37/draw37.py": "4279fb427fa0b5d6d4af3507cc71fb23115e74e5f567dbd94a504235e44541c7",
+          "tools/r37/plant37.py": "89749114ab38ddb1dc1d66de5dd8d702a37809c28321cd842e8507df62d469af",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "spec": [
+          3802028,
+          1024,
+          160,
+          "heavy"
+        ],
+        "teacher": "7377121c9dd24247c046403c1096ce907e5796e8af59fa5c64b3b351eab8028f",
+        "visible": "708af5b6f50f2766b72658e3dbe6b32fe2f95e906b043d0345235784204ac3f4"
+      },
+      "ntrain29": {
+        "counts": {
+          "clock": 0,
+          "dry": 0,
+          "external": 1024,
+          "external_mix": 0,
+          "future": 0,
+          "gear": 0,
+          "idle_load": 0,
+          "idle_mix": 0,
+          "load": 0,
+          "mix": 0,
+          "preload": 0,
+          "stationary": 0
+        },
+        "parents": 1024,
+        "physics": "3c39f6d90f317f15b0495e7331a76f9d4f029d6b7cbc6d947c0b3210a2cba950",
+        "source": {
+          "tools/r36/p1m.py": "8f92da1c8c2a52177f01262e6ca4cb216f91b4202e5e9bee4d62f1be33060ac9",
+          "tools/r37/draw37.py": "4279fb427fa0b5d6d4af3507cc71fb23115e74e5f567dbd94a504235e44541c7",
+          "tools/r37/plant37.py": "89749114ab38ddb1dc1d66de5dd8d702a37809c28321cd842e8507df62d469af",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "spec": [
+          3802029,
+          1024,
+          160,
+          "external"
+        ],
+        "teacher": "d6fd844375c5c5c087f08a9f6c5bca21bfe4b42402fe1367d64ecef870cd31d5",
+        "visible": "bcd037211adc579506ac717c754fc287315c23f2c161bfed75b694cdd421cbfd"
+      },
+      "ntrain30": {
+        "counts": {
+          "clock": 0,
+          "dry": 0,
+          "external": 0,
+          "external_mix": 0,
+          "future": 0,
+          "gear": 0,
+          "idle_load": 0,
+          "idle_mix": 0,
+          "load": 0,
+          "mix": 0,
+          "preload": 1024,
+          "stationary": 0
+        },
+        "parents": 1024,
+        "physics": "6e97978f74cfe86f56222ca78ca9cb6fe1fce3978f2067eaebac0b0f870dabd2",
+        "source": {
+          "tools/r36/p1m.py": "8f92da1c8c2a52177f01262e6ca4cb216f91b4202e5e9bee4d62f1be33060ac9",
+          "tools/r37/draw37.py": "4279fb427fa0b5d6d4af3507cc71fb23115e74e5f567dbd94a504235e44541c7",
+          "tools/r37/plant37.py": "89749114ab38ddb1dc1d66de5dd8d702a37809c28321cd842e8507df62d469af",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "spec": [
+          3802030,
+          1024,
+          160,
+          "move"
+        ],
+        "teacher": "584ced038557d9fd91ee03daff9199289a20e2cff982fdac948fc2528cc5a997",
+        "visible": "f4d2966afbbdc8163fc99b56469e4dd4737c2b1d384805b4e75501d3e5a703d6"
+      },
+      "ntrain31": {
+        "counts": {
+          "clock": 0,
+          "dry": 0,
+          "external": 0,
+          "external_mix": 1024,
+          "future": 0,
+          "gear": 0,
+          "idle_load": 0,
+          "idle_mix": 0,
+          "load": 0,
+          "mix": 0,
+          "preload": 0,
+          "stationary": 0
+        },
+        "parents": 1024,
+        "physics": "9b39b2f3cc3ebe134b0abfdb14cce1beb2e5e2cd24b215f0248d852f33e1e2ff",
+        "source": {
+          "tools/r36/p1m.py": "8f92da1c8c2a52177f01262e6ca4cb216f91b4202e5e9bee4d62f1be33060ac9",
+          "tools/r37/draw37.py": "4279fb427fa0b5d6d4af3507cc71fb23115e74e5f567dbd94a504235e44541c7",
+          "tools/r37/plant37.py": "89749114ab38ddb1dc1d66de5dd8d702a37809c28321cd842e8507df62d469af",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "spec": [
+          3802031,
+          1024,
+          224,
+          "external_mix"
+        ],
+        "teacher": "08e88a2ec15ca144e301b562f52202f38768d3b036e8df572b6353d238331ab3",
+        "visible": "e68863f197c97731a78ee09ed2c6a81fef7504302a4d229c1d9accc9fb72f473"
+      },
+      "nvalid": {
+        "counts": {
+          "clock": 64,
+          "dry": 64,
+          "external": 128,
+          "external_mix": 64,
+          "future": 0,
+          "gear": 64,
+          "idle_load": 128,
+          "idle_mix": 64,
+          "load": 64,
+          "mix": 128,
+          "preload": 128,
+          "stationary": 128
+        },
+        "parents": 1024,
+        "physics": "1ae48646ae0564de7e0ed7c6f9c4db5a9a2073dd2a2a4685f505f129780aefdd",
+        "source": {
+          "tools/r36/p1m.py": "8f92da1c8c2a52177f01262e6ca4cb216f91b4202e5e9bee4d62f1be33060ac9",
+          "tools/r37/draw37.py": "4279fb427fa0b5d6d4af3507cc71fb23115e74e5f567dbd94a504235e44541c7",
+          "tools/r37/plant37.py": "89749114ab38ddb1dc1d66de5dd8d702a37809c28321cd842e8507df62d469af",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "spec": [
+          3802100,
+          1024,
+          160,
+          "train"
+        ],
+        "teacher": "c8ca1ab5d61a258bd11421ed5d5681ac93e97b8722a8f9ad0b6fb44ac00e9ba4",
+        "visible": "8dbfe3f4bff04c89e339175bcb1d7a4545a57924f75b9ae98fb834f200eeb55c"
+      }
+    },
+    "previous_split": "0c97e7e7c0ce9b635e8d2f9f3a7936608bd101204dc8861bafcaaeb3ebe4ce37",
+    "training": 65536
+  },
+  "targets": {
+    "blocks": {
+      "ntrain00": {
+        "end_classes": [
+          360,
+          664,
+          293,
+          189,
+          337,
+          205
+        ],
+        "parents": 1024,
+        "sha": "7449977da5b75141065878a67dca04288a3630fd50177f56d09ae56d36f24177",
+        "sources": {
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "ticks": 28,
+        "version": "03f88b870db8f1077b80866b3fed5b5cf352ada1ff3d8b0b5c341a5008f2bbfa",
+        "visible": "e36411ea2492dfe11676970270f89fa3ed3c8ee56620d02466446fddfcb6b3c6"
+      },
+      "ntrain01": {
+        "end_classes": [
+          347,
+          677,
+          170,
+          342,
+          177,
+          335
+        ],
+        "parents": 1024,
+        "sha": "5d060bde46c2ca2d4ca56f0e1b28b591a7f2881a7543c86becf50cd0b5454a7e",
+        "sources": {
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "ticks": 28,
+        "version": "9f099e12aac8c6ab6c13c09eb5382966043b7ec80d40796f5ea3139674e9c1af",
+        "visible": "637a09159a4dad7978622337bdd6a64e609038cf6f0bbc3aadd3486536948f79"
+      },
+      "ntrain02": {
+        "end_classes": [
+          785,
+          1071,
+          31,
+          61,
+          44,
+          56
+        ],
+        "parents": 1024,
+        "sha": "68c200688e7bf395702bee638739cf38cf6d791cfcaab6c894299f8b0dd0edfb",
+        "sources": {
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "ticks": 28,
+        "version": "bbf199c734b877bfa3a719848135390b766b076a61bca83506b2ccd481340fca",
+        "visible": "eeed8f5ebd05b36271ce2f6f9845cff8cbd38270111a7774cc6cf4a3f776b730"
+      },
+      "ntrain03": {
+        "end_classes": [
+          368,
+          656,
+          298,
+          195,
+          325,
+          206
+        ],
+        "parents": 1024,
+        "sha": "26fb9236da9bf94af50ded9b55837b8af2a838641b0d123f4da34948730442e2",
+        "sources": {
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "ticks": 44,
+        "version": "0891017b742914d3c5d4dc1c7f8a92172a7f3f2a4e61c6a049a661585ff352e9",
+        "visible": "1addf92153e67f5508a6d33cf9fd81398a5fbc309661cc0951e3eb9f45de44b9"
+      },
+      "ntrain04": {
+        "end_classes": [
+          454,
+          1594,
+          0,
+          0,
+          0,
+          0
+        ],
+        "parents": 1024,
+        "sha": "da225e442b9d0466970c3e3c01825204d5f2b2d6e74df5570b31ed77ea356415",
+        "sources": {
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "ticks": 28,
+        "version": "fdc4aac193775bd546bdc1e4931a985e169b50e59b984a97f1970df85aa0a14d",
+        "visible": "cd1c6910ff69845e3990273d70dcaa27512f60e23ed16002bc07dc25410b4a3f"
+      },
+      "ntrain05": {
+        "end_classes": [
+          362,
+          662,
+          165,
+          304,
+          197,
+          358
+        ],
+        "parents": 1024,
+        "sha": "d15577a22cf5a583b62c9ac851599771fff54c26143ee1dd6d587fb23f5b892e",
+        "sources": {
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "ticks": 28,
+        "version": "1dde24ea4573c607b0cb0b8b1edbd4aea6f0ddd8f04073837ef3e3215374b48e",
+        "visible": "a75a68428e3985fc464a55715316ebb4566f7227a8124f5621b929eee441d9f3"
+      },
+      "ntrain06": {
+        "end_classes": [
+          750,
+          1298,
+          0,
+          0,
+          0,
+          0
+        ],
+        "parents": 1024,
+        "sha": "7ec10fb4ab0144013a004c8ad7e4b62d6893bc9ab4e256d5911ff4d7a8f479f5",
+        "sources": {
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "ticks": 28,
+        "version": "0fdf5e1fb13b43041971fb4dc85773f47ca558ab2071143ee6d1c8350c0982eb",
+        "visible": "a8d2ee4e74809013ff0128868e30576b3e7aef9b83a9aeddd835665872864bc4"
+      },
+      "ntrain07": {
+        "end_classes": [
+          365,
+          659,
+          329,
+          210,
+          295,
+          190
+        ],
+        "parents": 1024,
+        "sha": "e5febaf40be3ba4890cb8bb2d944141187e13cc5b578e2a768be41a1975a4e5d",
+        "sources": {
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "ticks": 44,
+        "version": "45d3ab86443a81f433c46c02a343643d7e779451c3952ece99eb20aedd439e1e",
+        "visible": "4ec9cbdf51d66c81e491cc1340b27b1fafabf343da5af60243c2938cef92ee24"
+      },
+      "ntrain08": {
+        "end_classes": [
+          350,
+          674,
+          324,
+          198,
+          314,
+          188
+        ],
+        "parents": 1024,
+        "sha": "aeaa8d5f9fb3065c88c09e49b2dc52dd788d2e672e2804aba600c6baaadb5eab",
+        "sources": {
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "ticks": 28,
+        "version": "0a4152f5cdec236686aa90cf66f4527d014f78bd999767137c36a010ce15c8c3",
+        "visible": "808ec1b589cb4e5e1b8a624706c723c68d012b0d75e3b598b48ea05c68c2d4df"
+      },
+      "ntrain09": {
+        "end_classes": [
+          370,
+          654,
+          181,
+          316,
+          189,
+          338
+        ],
+        "parents": 1024,
+        "sha": "8b3fd0ea0213af4e134cb6fb7040925b21f2c330ba7b0cbce494009b9f9c77c6",
+        "sources": {
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "ticks": 28,
+        "version": "c616529cf412c54a8e2424cafb4efadffbc1aa0d6568b6b8373af777a9302901",
+        "visible": "07cc689d838ab776dc85e566c13a205f83e9694bd6b92acd1958e7c651dd8dc5"
+      },
+      "ntrain10": {
+        "end_classes": [
+          801,
+          1055,
+          43,
+          43,
+          51,
+          55
+        ],
+        "parents": 1024,
+        "sha": "4e5dd9458b389c5ed6a5d828515de91f8ec5110317db5e8773a3764fef0c3990",
+        "sources": {
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "ticks": 28,
+        "version": "6e3856f7025cde0e1ec645f29234ae41b9b248fcbf0c53cf4336d5f09229f9c2",
+        "visible": "776625759256e41ec478622f25c6d69ffa16a67eca77f7d0e9b4ef9b1ada30b4"
+      },
+      "ntrain11": {
+        "end_classes": [
+          359,
+          665,
+          313,
+          176,
+          325,
+          210
+        ],
+        "parents": 1024,
+        "sha": "be531ece38a95cf2777b2f5ea854344002bc27a1340a8725b724b0f32619f085",
+        "sources": {
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "ticks": 44,
+        "version": "c6bc73e4c8fa32c7ae38bb85c877f2902a7a142b3ad5e3cfad8ce646aa5ea373",
+        "visible": "74965924f84017da59ea07d397bbfa303b67a32722c8c57176e83db60dbf7195"
+      },
+      "ntrain12": {
+        "end_classes": [
+          454,
+          1594,
+          0,
+          0,
+          0,
+          0
+        ],
+        "parents": 1024,
+        "sha": "9ae5cd94abff86efadddf6f4646bb1cc9e94244587de6b2c9f43ab251347f41d",
+        "sources": {
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "ticks": 28,
+        "version": "def2bd54bcf04f2a0dad303e2679f6f9c67ad4bdd2dab25e97c7534a4a2ac350",
+        "visible": "78d02fb20369b019edb3a549fcf7d5d22c68f8b05df361b5ed5c878f5e425f03"
+      },
+      "ntrain13": {
+        "end_classes": [
+          361,
+          663,
+          184,
+          337,
+          177,
+          326
+        ],
+        "parents": 1024,
+        "sha": "445da27f5190b315ae7a34a9fcff7f21d41d0368046f3e9fb236bcd95b79ce94",
+        "sources": {
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "ticks": 28,
+        "version": "619e9d16c7a3656640766384b0773d359d292e1a7824f9844ad6bd17d61ac7ba",
+        "visible": "d8c3eada83d17652f06102f92e0ff518b4a1b519722f0db553b1ae04a8df4c70"
+      },
+      "ntrain14": {
+        "end_classes": [
+          716,
+          1332,
+          0,
+          0,
+          0,
+          0
+        ],
+        "parents": 1024,
+        "sha": "417609402368121002f8e1ca18f0e74a1c8f3eb2e947ab62e1e3f5dd9a5a397b",
+        "sources": {
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "ticks": 28,
+        "version": "7938d648882ba1a0aa368432ce72505b406107c07de0f445b3669ff06ea0205f",
+        "visible": "209e205367d3743287ff87d7dd6612c9772c20f86eafbfa0182f4b66310e32e0"
+      },
+      "ntrain15": {
+        "end_classes": [
+          372,
+          652,
+          328,
+          194,
+          297,
+          205
+        ],
+        "parents": 1024,
+        "sha": "99248d955b1b2a885943e29f8fa148b193b70c4e02a7c4393da00c4d854a372b",
+        "sources": {
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "ticks": 44,
+        "version": "76fcffd4328572bb12ba02eddfe1e5bb7a5565647bcd8f64c0120aaea22a94a4",
+        "visible": "35f7f406077b14cebf9cad9e5d2903ef834b89d59fded44519d678bdd508d962"
+      },
+      "ntrain16": {
+        "end_classes": [
+          354,
+          670,
+          322,
+          197,
+          318,
+          187
+        ],
+        "parents": 1024,
+        "sha": "3781dec9f5c2d1b649aea6e0b2bb05a588d9a6d34bc7aaa4a189743e48aa8d12",
+        "sources": {
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "ticks": 28,
+        "version": "ebc1c9d4a6a684cec669b06a16354c5c2486e403ab2c74dc22eb29ccd710ff24",
+        "visible": "fed4f661452f8d874d92876a9271fed4445d26212dbb6005943f99e8d41d07ea"
+      },
+      "ntrain17": {
+        "end_classes": [
+          354,
+          670,
+          179,
+          303,
+          175,
+          367
+        ],
+        "parents": 1024,
+        "sha": "d0a83282e504a2aa1a59c396c71320f700dbb4fa35ba916dc8ca7ca39521003e",
+        "sources": {
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "ticks": 28,
+        "version": "c7055a4bc8d933d29548584ca9a78543208433503d5f19292a33754e32e42a17",
+        "visible": "2b64e2e6b98ee22b3b83b0272e275f9dbe003e3343ffa57fe729a3cb05f13aa8"
+      },
+      "ntrain18": {
+        "end_classes": [
+          768,
+          1088,
+          38,
+          56,
+          42,
+          56
+        ],
+        "parents": 1024,
+        "sha": "97e07029fb04976711528c11717d02ffb0b5d8457199ca5fbeb7f6458ec8171f",
+        "sources": {
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "ticks": 28,
+        "version": "a73179bf1b94c6260e80bd08ead9c74670bea1481b24143e86eaa72ecce7f72b",
+        "visible": "60e209145a3158ecda34ce56bc154fb693a30be941f44af57f1be2e3acb5fa0a"
+      },
+      "ntrain19": {
+        "end_classes": [
+          360,
+          664,
+          318,
+          186,
+          319,
+          201
+        ],
+        "parents": 1024,
+        "sha": "2ef0db6d83e156041c4c8ac06122a01e2fbd40cb008f980495aad6663d826c36",
+        "sources": {
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "ticks": 44,
+        "version": "1392e723b53bfa44a57585c14b08b78a50c9791ab40d83ca35186ed57906e981",
+        "visible": "6929a79e06958100f22acf5cc73151a0cb4b86a977690235a21a321188c6c7a4"
+      },
+      "ntrain20": {
+        "end_classes": [
+          454,
+          1594,
+          0,
+          0,
+          0,
+          0
+        ],
+        "parents": 1024,
+        "sha": "8e2b1cb57e89ad48eb2c254135d66259cdac2b2085df1e2e139f2ee12e426279",
+        "sources": {
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "ticks": 28,
+        "version": "c061d5f1e93d02f25ba73d395f1a0f8e37e15e5b0f715831466b66d479ef020d",
+        "visible": "ab70aec5e9e4c6ffed2bf254853c47c5a3f4ffbe45bf079b708eaeb7e059436d"
+      },
+      "ntrain21": {
+        "end_classes": [
+          384,
+          640,
+          175,
+          318,
+          209,
+          322
+        ],
+        "parents": 1024,
+        "sha": "6d7fd7bc5905653c960927bbfc2225788e30e77d3ec5f16d7a6436cfcb84b86c",
+        "sources": {
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "ticks": 28,
+        "version": "e4bf75fb2cfb3b5bfef531aff55545c0ec3bc31ced5f02eab19dd53de56194f9",
+        "visible": "f20d4bba79c82159462f15591012a733f65b85af291fd96ace048fa49b478835"
+      },
+      "ntrain22": {
+        "end_classes": [
+          764,
+          1284,
+          0,
+          0,
+          0,
+          0
+        ],
+        "parents": 1024,
+        "sha": "a502ae996f3ea9704e546cb16bd1fc20305d62eecaf076a40a3bde52aaa51aa0",
+        "sources": {
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "ticks": 28,
+        "version": "31bb3574117f8a179b1e93f6c28344503346a7f562c362cc838979faa46e896f",
+        "visible": "99c2ebca91e7ff0c8a1b75943780356c442d7554f638812878686da596e780df"
+      },
+      "ntrain23": {
+        "end_classes": [
+          367,
+          657,
+          314,
+          198,
+          315,
+          197
+        ],
+        "parents": 1024,
+        "sha": "70e3ae8ecd9a1ac124e25c353f7aa3d3798f33be56d063d5b080bc7566bbdab2",
+        "sources": {
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "ticks": 44,
+        "version": "0f6321d69e5ea7791e91962bc2f10af1c5c443dff73f954412f25e3d1eed1dba",
+        "visible": "e3cc851d2bdb42da2c9d15910913f027f9e12e6145072f0ddfffed146d342f9d"
+      },
+      "ntrain24": {
+        "end_classes": [
+          349,
+          675,
+          335,
+          178,
+          318,
+          193
+        ],
+        "parents": 1024,
+        "sha": "b910df495fcaba02ad1b2d17286d3b07ee72614b576b500069ae532e3dd2cef6",
+        "sources": {
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "ticks": 28,
+        "version": "9a4eb1d4d5b27481fc043c66fdd9389c3d92b5d5ac22bb45929b9f703259b238",
+        "visible": "037c8c34736c6e4a17f1713b48647ae527445889cd1272928e130bf7748b2b59"
+      },
+      "ntrain25": {
+        "end_classes": [
+          330,
+          694,
+          157,
+          347,
+          173,
+          347
+        ],
+        "parents": 1024,
+        "sha": "bdbe7d79c2f63b729cd2225a22f6de46a4aaf73ca7108855b5527a38c00fbb67",
+        "sources": {
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "ticks": 28,
+        "version": "cdd151597895d94fa27ac62a625e3997084222291f7c4289354fff477c4a8b13",
+        "visible": "4fb0acaf3332c6e6fdda13bf70801281e04cb65771b3dd27ae6bcd106dc51590"
+      },
+      "ntrain26": {
+        "end_classes": [
+          770,
+          1086,
+          44,
+          55,
+          50,
+          43
+        ],
+        "parents": 1024,
+        "sha": "b300076a1b4a1f85aaa403e896b93f60c43b6a5af3979254fee246f035c11b12",
+        "sources": {
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "ticks": 28,
+        "version": "05d591e8cc8eb1aeaf53dc5f6fc7abc969259fc5b6cf6d9543d86638da531ec1",
+        "visible": "0eff38847b5f54053191914758700e2a07cd65c1d14aaf5ef1a80a2a65f8f3dc"
+      },
+      "ntrain27": {
+        "end_classes": [
+          346,
+          678,
+          349,
+          195,
+          298,
+          182
+        ],
+        "parents": 1024,
+        "sha": "3ff0905d01f99bd59d875d5bc05d1efc4ebf1814e3f25974925e2148199989d0",
+        "sources": {
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "ticks": 44,
+        "version": "cd5df084298a1fcb925cdebdd90c2b374c99aed887618599d573cb5e64c75946",
+        "visible": "1bb1e85add74a0a540a4949530ca8081acd363a250814e85664101030c6882c3"
+      },
+      "ntrain28": {
+        "end_classes": [
+          454,
+          1594,
+          0,
+          0,
+          0,
+          0
+        ],
+        "parents": 1024,
+        "sha": "83866ac69364b4f2edc4cb7b38f1e8795fdcfa5b697507d91442cd05ae915f9c",
+        "sources": {
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "ticks": 28,
+        "version": "7377121c9dd24247c046403c1096ce907e5796e8af59fa5c64b3b351eab8028f",
+        "visible": "708af5b6f50f2766b72658e3dbe6b32fe2f95e906b043d0345235784204ac3f4"
+      },
+      "ntrain29": {
+        "end_classes": [
+          360,
+          664,
+          180,
+          334,
+          180,
+          330
+        ],
+        "parents": 1024,
+        "sha": "c831cc3326e29e7566abd53d2d02e671d462a68daf964edc95d67dc076b3541c",
+        "sources": {
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "ticks": 28,
+        "version": "d6fd844375c5c5c087f08a9f6c5bca21bfe4b42402fe1367d64ecef870cd31d5",
+        "visible": "bcd037211adc579506ac717c754fc287315c23f2c161bfed75b694cdd421cbfd"
+      },
+      "ntrain30": {
+        "end_classes": [
+          730,
+          1318,
+          0,
+          0,
+          0,
+          0
+        ],
+        "parents": 1024,
+        "sha": "cc2a562208921530d4f67bf6991abb307b281a6172011bf4b7202572c378a1e2",
+        "sources": {
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "ticks": 28,
+        "version": "584ced038557d9fd91ee03daff9199289a20e2cff982fdac948fc2528cc5a997",
+        "visible": "f4d2966afbbdc8163fc99b56469e4dd4737c2b1d384805b4e75501d3e5a703d6"
+      },
+      "ntrain31": {
+        "end_classes": [
+          356,
+          668,
+          323,
+          200,
+          324,
+          177
+        ],
+        "parents": 1024,
+        "sha": "99e9eb8695308cfb93f1e29a8dcd838ed0fae7778ad8595938ab07df705e07df",
+        "sources": {
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "ticks": 44,
+        "version": "08e88a2ec15ca144e301b562f52202f38768d3b036e8df572b6353d238331ab3",
+        "visible": "e68863f197c97731a78ee09ed2c6a81fef7504302a4d229c1d9accc9fb72f473"
+      },
+      "nvalid": {
+        "end_classes": [
+          798,
+          1058,
+          37,
+          58,
+          39,
+          58
+        ],
+        "parents": 1024,
+        "sha": "f95bc30dc397442ed60db27a891ec6fa6ae99fcc51f6d1d7ff3d9b9e49a90cb7",
+        "sources": {
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "ticks": 28,
+        "version": "c8ca1ab5d61a258bd11421ed5d5681ac93e97b8722a8f9ad0b6fb44ac00e9ba4",
+        "visible": "8dbfe3f4bff04c89e339175bcb1d7a4545a57924f75b9ae98fb834f200eeb55c"
+      },
+      "pilot": {
+        "end_classes": [
+          48,
+          68,
+          3,
+          3,
+          2,
+          4
+        ],
+        "parents": 64,
+        "sha": "b4916c50320e401256b217f5ff8a17f64cb5a76abb662e4be58d8779eeac1ce4",
+        "sources": {
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "ticks": 28,
+        "version": "01ec175b31c0ee67f4f9ac71b85babc15801d834929b13bcba0658574447fd95",
+        "visible": "ac1c9eba2142fb15f8aa03d9a2a32f06e7d613fc51b9e8a976af9a6a9c2d0ac9"
+      },
+      "pilot_shift": {
+        "end_classes": [
+          50,
+          78,
+          0,
+          0,
+          0,
+          0
+        ],
+        "parents": 64,
+        "sha": "0aa6bbf12eb5ba90ddfe6c176ef12096c8fa0aa12769b0967fb19e3ae8aa1b5d",
+        "sources": {
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "ticks": 28,
+        "version": "523a5d2534d086d653d5db1f18b66296f5ef98a1fe17fe2a19e073efb1a373a4",
+        "visible": "6b94d62e3fcc99bad75f83ff1dc80fd003301ca608d7c6745dd1edd6bc5a7963"
+      },
+      "t00": {
+        "end_classes": [
+          760,
+          1096,
+          35,
+          48,
+          45,
+          64
+        ],
+        "parents": 1024,
+        "sha": "7e4c215ba515a6c5a0e586587fd68e5f49b6dc6464f8e134085a569d18c5d989",
+        "sources": {
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "ticks": 28,
+        "version": "f918fad2bee6ab884f89e2af58ffda00694e2bb1ddb4b14331ccd607699efdaa",
+        "visible": "76c190be4e844e1f6e09abe9d339f082193d6c250bdcb3e9928b9a1f027e1c1d"
+      },
+      "t01": {
+        "end_classes": [
+          769,
+          1087,
+          48,
+          50,
+          43,
+          51
+        ],
+        "parents": 1024,
+        "sha": "26ee4f0ec94d03097feb24c19a32c7dded3c1952d6d19240bd3e0121545b2c19",
+        "sources": {
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "ticks": 28,
+        "version": "422658c621ae9b2a21b8f523f9868b5647683513eb8162ce88a7a00f8822ecea",
+        "visible": "5873bad0538f6283e11ea86c68ce8a9e503a9b4313f72bd0680ab57af168ed54"
+      },
+      "t02": {
+        "end_classes": [
+          768,
+          1088,
+          36,
+          57,
+          45,
+          54
+        ],
+        "parents": 1024,
+        "sha": "a5d9cb0bd2a7186a915018150e0bd1b6c30752cb8987f1e285b582d3a07fa872",
+        "sources": {
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "ticks": 44,
+        "version": "a713f7c080d34710bb22e54a900ebfe230b3c35e6ad74c5c7080c88c2a9d91a8",
+        "visible": "5f137182a4719810305ddd1f0f555b333a8f02ecd407c6d56d45aee147360db7"
+      },
+      "t03": {
+        "end_classes": [
+          745,
+          1111,
+          37,
+          57,
+          43,
+          55
+        ],
+        "parents": 1024,
+        "sha": "2737c6419f5e156bf3ecf47a4aee4d173828b380c29fec9e7c53aa6a5825ed05",
+        "sources": {
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "ticks": 28,
+        "version": "8e20308d17a0fb794a0e05d58e35c9c7f0e082895a7be3cf4c2ed13e979171fe",
+        "visible": "4977a36227e91c4b7a22b998c4be7255a75d340145c83b17c60091169643b401"
+      },
+      "t04": {
+        "end_classes": [
+          787,
+          1069,
+          39,
+          51,
+          39,
+          63
+        ],
+        "parents": 1024,
+        "sha": "47fe36157a355ee712f6527fccdc9df5a5bddda1fcfd88eeca61cc16e2d0bd14",
+        "sources": {
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "ticks": 28,
+        "version": "7055df2bbf431feaf4e2367ea4cce2c40a9ac6b75e23f8b374f9e64f6c327c25",
+        "visible": "9e0fcc4f99a895a617c72e30405f1eb693a5c4fa2de68cf6c4f8128ab8f62e8d"
+      },
+      "t05": {
+        "end_classes": [
+          754,
+          1102,
+          37,
+          58,
+          41,
+          56
+        ],
+        "parents": 1024,
+        "sha": "e54b8e6709f551a5eb7f056827dc179efd2aadd34ac0ce7d8c752c1ac58ce744",
+        "sources": {
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "ticks": 28,
+        "version": "479e088443523884ac082b9c87b0463bd86b5c87806fe6a29b0debac0be30d49",
+        "visible": "882cc154764e3212734bdd3446e12b875a914df5cdbe810ff4327fcbaeb1c0cf"
+      },
+      "t06": {
+        "end_classes": [
+          751,
+          1105,
+          38,
+          54,
+          39,
+          61
+        ],
+        "parents": 1024,
+        "sha": "c1ad68ad7677d47802fd53351b11dca4b7008b48046e5b9aaf9e3569ddcc99b9",
+        "sources": {
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "ticks": 44,
+        "version": "e94c87112e865652a3092a6b50688535758f2711915026c6b7c1e2b2cdeceb2f",
+        "visible": "5a325631cf60f6f28baf23beb422fbffd22cc88bc58690ce79c3066280580f4e"
+      },
+      "t07": {
+        "end_classes": [
+          768,
+          1088,
+          46,
+          46,
+          47,
+          53
+        ],
+        "parents": 1024,
+        "sha": "8a776da2424f21b40f40b6226dba564d236edd0a936abb1ccfe4cf7d1bccf704",
+        "sources": {
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "ticks": 28,
+        "version": "8497f0ff37ce7a8108ff6db1d6f636042f52d95f3db7d8ff88c04ada35c7daed",
+        "visible": "9cf7975ca25d407cee44b4622e3269d49c4b489cbcfb1a70ada48c94619dd5df"
+      },
+      "t08": {
+        "end_classes": [
+          766,
+          1090,
+          33,
+          59,
+          44,
+          56
+        ],
+        "parents": 1024,
+        "sha": "6ce245cf7642a36d60ca8b5eba64a89d0d6978338f820ac50993ca238d2fe1f1",
+        "sources": {
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "ticks": 28,
+        "version": "38fdaad1935ab381da82c014078ea55747fa28bfe0f21d794edf4ae0ccaf4613",
+        "visible": "df53642dff279111a7b6885facb3d534d0f037b66cc7a21576e5a67e2165ed45"
+      },
+      "t09": {
+        "end_classes": [
+          792,
+          1064,
+          39,
+          54,
+          51,
+          48
+        ],
+        "parents": 1024,
+        "sha": "d684df435cc5336902bf5481e8a8b6de6d4c043a4fb091ab05766851c0702f56",
+        "sources": {
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "ticks": 28,
+        "version": "1084775506294a4d3b013f41093fcaa686f08865ea04ec8ac7bdb03504397e74",
+        "visible": "0cef4c339f4563bb8c8be910db6f15f8e87abe3d6833c25cde3a13c5d113cdd0"
+      },
+      "t10": {
+        "end_classes": [
+          738,
+          1118,
+          38,
+          56,
+          51,
+          47
+        ],
+        "parents": 1024,
+        "sha": "9260ef321f0210a65833c93d8e74112f13905d15ffd21b5abee4df200601eddf",
+        "sources": {
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "ticks": 44,
+        "version": "8ab94aa1c575060660e004c37687982dda1ba3f66daf56b2791bdd39322b07ce",
+        "visible": "c8ca56bcf1f6bf2e226c27cf16cd9e2d52b86e0255a45bb928469f2cbbc83786"
+      },
+      "t11": {
+        "end_classes": [
+          756,
+          1100,
+          43,
+          65,
+          46,
+          38
+        ],
+        "parents": 1024,
+        "sha": "269a2caae265494663dd2558e4eb7edb0c52758cbdfd5b91aa6159096b45d5ee",
+        "sources": {
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "ticks": 28,
+        "version": "f9a3e452fed82556f09e6ca8ea130a86c99dfde89aa5280c4839fdb35a478d54",
+        "visible": "117eea05bc1a5b095154db7746e4bf079c10794f16f49b12d8cff12b2d2c5014"
+      },
+      "t12": {
+        "end_classes": [
+          760,
+          1096,
+          36,
+          65,
+          41,
+          50
+        ],
+        "parents": 1024,
+        "sha": "ae771d62ca370028b11292ca838cb7f52c775d808cc4638becb50aeae6ee1d03",
+        "sources": {
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "ticks": 28,
+        "version": "2b73105f50733d3c2aaed9e7321bbfd2ddcdfaa3d7191bab513a17b774c2911e",
+        "visible": "6f0161336fea0035f10bd3de392bd61aa0940d4429c0a3fff4ca22616af1e9fe"
+      },
+      "t13": {
+        "end_classes": [
+          779,
+          1077,
+          36,
+          55,
+          44,
+          57
+        ],
+        "parents": 1024,
+        "sha": "b373a9ae7f4f7970cb7e6a21728792f07de126054f3ad43d1112f4369035101b",
+        "sources": {
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "ticks": 28,
+        "version": "2c2f13d0a63e2bdfb85e3b63561e0f7ae61636308d7a46b8015d2cf34eee9d7b",
+        "visible": "eb6baa0e1f573ebccc7ebd657f3041ccd03a11bfd3721af2cddbccd5af3f90c6"
+      },
+      "t14": {
+        "end_classes": [
+          764,
+          1092,
+          52,
+          50,
+          31,
+          59
+        ],
+        "parents": 1024,
+        "sha": "4e09017ac5a883ba5759407710e74597a885d0b37b4321499da1ad2d36d2345f",
+        "sources": {
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "ticks": 44,
+        "version": "614131451425284443d0afb76a7f3c32245ac342c4e847115d88c69577629968",
+        "visible": "0353ffd168279ceddc906ce8615fd0d0be9ecca6022f66ca78ab87ecb72468fd"
+      },
+      "t15": {
+        "end_classes": [
+          788,
+          1068,
+          39,
+          56,
+          53,
+          44
+        ],
+        "parents": 1024,
+        "sha": "0dda687c8d470723bd0b4cc8b61937a8a1c8e0ede9259a3ad700911bfb678689",
+        "sources": {
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "ticks": 28,
+        "version": "b45e23fa9453e8ac128e9a37e781727548865180ff8c68c0e0ca2a45f8ca4c9c",
+        "visible": "e2536a70743c6e3b18dd35977dd4b45b3e3f4e1f29713f4588402cb8c143fdeb"
+      },
+      "t16": {
+        "end_classes": [
+          747,
+          1109,
+          34,
+          58,
+          36,
+          64
+        ],
+        "parents": 1024,
+        "sha": "be06d362871a98b8081cdee47767ad6463741bae87fad3b8214f3f9601196be3",
+        "sources": {
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "ticks": 28,
+        "version": "850eed42c216705aa7dc28ae9ba0c22842363023366d0adeb7b71e5dab076472",
+        "visible": "1c73ce4350777d066a7de9c6be5822048b1ee0a648f8d4fd6b767a5771e4ba9c"
+      },
+      "t17": {
+        "end_classes": [
+          772,
+          1084,
+          48,
+          59,
+          35,
+          50
+        ],
+        "parents": 1024,
+        "sha": "177fd91bab184decb1691118dead2798ee43233485c02c5a4c4b9460d51b2aee",
+        "sources": {
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "ticks": 28,
+        "version": "4ca19957070c1ca6c6b83ad159a03477188dd705a686384bc9f550387669e320",
+        "visible": "c4114c64fe05a728f358606602a024510a6be2dac104a71d79db7b4b20118364"
+      },
+      "t18": {
+        "end_classes": [
+          763,
+          1093,
+          40,
+          58,
+          37,
+          57
+        ],
+        "parents": 1024,
+        "sha": "c05fbca1a5078a0f600e64b307ef140bf8f6235b1061cd3bf826682392a5766c",
+        "sources": {
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "ticks": 44,
+        "version": "2023ec0a13f169d066cc77f96c73e6886076ed5a9081db27ed705b37436d331f",
+        "visible": "1cfcb26f4af038c36ca2a9d854610d18e6a7d8c70cf9c1bb6d2ff0e5e859063c"
+      },
+      "t19": {
+        "end_classes": [
+          723,
+          1133,
+          53,
+          55,
+          36,
+          48
+        ],
+        "parents": 1024,
+        "sha": "cce32f2b71d79140049ad91025d4c3883cfa1f958103970d525622bf90198942",
+        "sources": {
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "ticks": 28,
+        "version": "81e2809d1bf0dec8010a7701519d5c8f60f0f518014f6ec89b092e3fb5b36d30",
+        "visible": "dffcc67a98ac5a77e458bf56cc26b1c7f21d3bdeb396f1bdf059aaf99d9dcda5"
+      },
+      "t20": {
+        "end_classes": [
+          762,
+          1094,
+          37,
+          57,
+          40,
+          58
+        ],
+        "parents": 1024,
+        "sha": "de4b08f51c93252b68b3ee07f904089c6100309d151d2946f050a64afda17c6c",
+        "sources": {
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "ticks": 28,
+        "version": "83c9d00ec5a67265c4bc0cefaeb7c3261b589ec29219bf334347fc9c85c63b8f",
+        "visible": "aec2b3814a074de6a5af627dd3d61a7bab44fc6321a0b7273a26bc9c6c151d2b"
+      },
+      "t21": {
+        "end_classes": [
+          731,
+          1125,
+          46,
+          56,
+          38,
+          52
+        ],
+        "parents": 1024,
+        "sha": "c7dfa94c44428e9402bcb43f78b09e5ecc9c346650961edf25abaf1cad7201c2",
+        "sources": {
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "ticks": 28,
+        "version": "782c7f4b845f73a5b93c15b6fb629520672a6ae4d2e6a8a7031371bb7db40802",
+        "visible": "1e2f8313603b0a56a558a5eeae2903bc8b754f7fa9370870869504f2158a9597"
+      },
+      "t22": {
+        "end_classes": [
+          769,
+          1087,
+          37,
+          58,
+          40,
+          57
+        ],
+        "parents": 1024,
+        "sha": "ae60b45969dacbd46bf7c20d06b9781aaf6336e132b86bed47c6cf30354ba8f1",
+        "sources": {
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "ticks": 44,
+        "version": "74728c500d97596e5931ff57d613fce32f1bd8b0cac199be12e846794753ef1d",
+        "visible": "7e3a2fb94eb82cf2c7dd0bb94381e02486c29042c359f648b216e83a56f3aac5"
+      },
+      "t23": {
+        "end_classes": [
+          750,
+          1106,
+          42,
+          56,
+          38,
+          56
+        ],
+        "parents": 1024,
+        "sha": "daae773620b11df30043ad90a342d64e480fb96ee4a18f9fa5f76d791c15a33e",
+        "sources": {
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "ticks": 28,
+        "version": "f3dd619f69b6d6c43e1b613a9fc25f96d53f86279277b0a38b6fac1e6c56de2c",
+        "visible": "542ff8717f3ea6eea34f12dd41be9a16a84049d6869f94366f86081b1a7dce24"
+      },
+      "t24": {
+        "end_classes": [
+          715,
+          1141,
+          42,
+          52,
+          44,
+          54
+        ],
+        "parents": 1024,
+        "sha": "bafab7921307f182951b357c31b442fb9729cfc9e266c9188a984af041f5d108",
+        "sources": {
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "ticks": 28,
+        "version": "22e32bb0c7435391841c69ec9e1967212827e9cb5350ef11a44b21344575be07",
+        "visible": "7af7d728a3ee1d8ea68211960be4d8d7abff204abfe99d45c146dcd28b5654cf"
+      },
+      "t25": {
+        "end_classes": [
+          757,
+          1099,
+          45,
+          51,
+          37,
+          59
+        ],
+        "parents": 1024,
+        "sha": "6ed81093ec630dfaf0ab59bf6e22726b02a5d55056b91886cb98072cc6cb81c7",
+        "sources": {
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "ticks": 28,
+        "version": "e053da606ea09babc2ed518db12d2b61fc1ff08e6120a4f98d96894c3e56cadf",
+        "visible": "fcd6be8aca4e170e0f8e8b86b5df442bd99ec318f065d643d06b728ca636c19d"
+      },
+      "t26": {
+        "end_classes": [
+          787,
+          1069,
+          38,
+          57,
+          38,
+          59
+        ],
+        "parents": 1024,
+        "sha": "0afb43adb1322e0a6645ed31d15c946000747f146e2c06b809e565b1f2a90f56",
+        "sources": {
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "ticks": 44,
+        "version": "ed6c7012aeb441afd92a2de3b71e55cd7fff212303ba773d28bd1ad23014cf72",
+        "visible": "0fa58abd9ee098484a5526c0334dfc0ffcb0db413da9f04471d061c8a1faf53c"
+      },
+      "t27": {
+        "end_classes": [
+          777,
+          1079,
+          42,
+          52,
+          52,
+          46
+        ],
+        "parents": 1024,
+        "sha": "e9fb453b101a80225f8a6fd6a5eea1a620a8a000a194b265f48c53a94c32c2b0",
+        "sources": {
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "ticks": 28,
+        "version": "6423a4db17059784775eef33ebf012790539b78698a76eda3f85b9514a2dccc3",
+        "visible": "f0854ab9f05c43a5f37ecd4c0474aa125ee058adfe6c5d3229c7743f2fccc692"
+      },
+      "t28": {
+        "end_classes": [
+          787,
+          1069,
+          50,
+          58,
+          46,
+          38
+        ],
+        "parents": 1024,
+        "sha": "61c4308eb25e8cb0f2ff2d4e9d7bdf1d8545d29e7b8e397b491922b484fec959",
+        "sources": {
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "ticks": 28,
+        "version": "b4680e1f1648b3deb34d2abab6b0e39459b50c2e61d2ddd585440468e989bea9",
+        "visible": "4bb936a349c68d45a20cb11bbecfbd4c7e35e5e36472441ba379d03ae2d57f52"
+      },
+      "t29": {
+        "end_classes": [
+          762,
+          1094,
+          48,
+          64,
+          39,
+          41
+        ],
+        "parents": 1024,
+        "sha": "c1845e35acc47b6403e104d84a78bfe7468ba6b4d528cd92192dc4a70aeb8d3e",
+        "sources": {
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "ticks": 28,
+        "version": "9f51f8e56be9214b1713b5190f333a3d2dac171f4260cbba76a56eec673c2744",
+        "visible": "f7ae7aea2e88f46d852a234492c13a6d3cfeeda816455247d80e3c959c114b34"
+      },
+      "t30": {
+        "end_classes": [
+          771,
+          1085,
+          41,
+          48,
+          45,
+          58
+        ],
+        "parents": 1024,
+        "sha": "d0208b60ec28b940a4f9243c962d9ee1125fbf709314d9b8ae4daaed0be21db0",
+        "sources": {
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "ticks": 44,
+        "version": "f4f6745585a8f13e0fcd8d3b22d506c274c3495781447ae041418105571870be",
+        "visible": "2f239be4e2b1286b6b26b0aea8923185113fe6920686ceb95d1234d5ff408751"
+      },
+      "t31": {
+        "end_classes": [
+          765,
+          1091,
+          41,
+          58,
+          30,
+          63
+        ],
+        "parents": 1024,
+        "sha": "bcf567c5319293f18b68fe6213115c7cc85265542003a1f4780550599f5fa54c",
+        "sources": {
+          "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "ticks": 28,
+        "version": "97bee2328140352ac8c372f9ef64cda5e2e23d7b70bb247ff065ff5b6beef94e",
+        "visible": "255f56a05470b69bcbd225047d804dc6d10ba00f0898f3319334449b03d4976e"
+      }
+    },
+    "data": "d2b5711d314eaed1021f772943c9b388746c9973fa7be215ecf7b7727ac33f01",
+    "histogram": [
+      39457,
+      64223,
+      6709,
+      6910,
+      6783,
+      6990
+    ],
+    "parents": 65536,
+    "rows": 67
+  }
+}
