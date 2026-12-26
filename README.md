@@ -1,6 +1,6 @@
 # ActuatorScope
 
-**AS-R38R16 · D57 合成开发**　PiPER-H 留出整族时，加入其余关节全部信号的 MLP 在 12 条上角度与电流均退步。 [本项依据](experiments/r38/coupling.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
+**AS-R38R17 · D57 合成开发**　不读接触标签的标定在六条上为 1.4584 N，均值优势由一方向主导。检出 200 g 持物时段重复。 [本项依据](experiments/r38/gravity.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
 
 ## R37 及更早记录，按原日期理解
 

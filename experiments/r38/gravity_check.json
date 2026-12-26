@@ -1,0 +1,78 @@
+{
+  "calibration": {
+    "coefficient": {
+      "free_gravity": -1.6453657667254722,
+      "free_mean": -1.5953680028377055,
+      "free_motion": -1.7023938396323173,
+      "raw": -1.240276884295534
+    },
+    "free": 95644,
+    "gravity": 32080,
+    "program": {
+      "tools/r38/gravity38.py": "952a9de9995f8fbdc1c5cc64dfa3cfd984396f2936c9cea6cdc4a206b420e5b6"
+    }
+  },
+  "identical_six_step_windows": {
+    "force_sensor/train vs force_sensor/validation": 0,
+    "force_sensor/train vs motor_condition/validation#held": 0,
+    "force_sensor/train vs weight/validation#held": 0,
+    "force_unlabeled/train vs force_sensor/train": 0,
+    "force_unlabeled/train vs force_sensor/validation": 0,
+    "force_unlabeled/train vs motor_condition/validation#held": 0,
+    "force_unlabeled/train vs weight/validation#held": 0,
+    "motor_condition/train#held vs force_sensor/validation": 0,
+    "motor_condition/train#held vs motor_condition/validation#held": 0,
+    "motor_condition/train#held vs weight/validation#held": 0,
+    "motor_condition/validation#held vs force_sensor/train": 0,
+    "motor_condition/validation#held vs force_sensor/validation": 0,
+    "motor_condition/validation#held vs weight/validation#held": 347,
+    "weight/train vs force_sensor/train": 0,
+    "weight/train vs force_sensor/validation": 0,
+    "weight/train vs motor_condition/validation#held": 0,
+    "weight/train vs weight/validation#held": 0,
+    "weight/validation vs force_sensor/train": 0,
+    "weight/validation vs force_sensor/validation": 0
+  },
+  "locked": {
+    "commit": "b246013f44dc0628680e7395e7a3e86dce178279582d800836f432bb1aeeab84",
+    "files": {
+      "pending_train_x.npz": "9f35ec6cfe0b5b1fa1f1700068a08dd499ff3b8b7792a675ad84c4668a1d4719",
+      "pending_train_y.npz": "f86bdddd7d1de18c614076fd1ce72ffdeead5d0be8585d1d69b83c4fe619ab87",
+      "pending_train_z.npz": "4bd97cec41ae7fce5be9c9c37d44594fe9d0f07fb5cdd7ebfc361e9eb80b8d39",
+      "pending_validation_x.npz": "aa96b39f1bbf098a4a31f3d1cc7a282ee17f5269c384fa1f4f9c21a890836177",
+      "pending_validation_y.npz": "0f4b438150f99fed43d6b6d4034c7f72e3ece8b5b0686ec9c8475cf7ab6c246e",
+      "pending_validation_z.npz": "b0b29b0db8840fc736cd7fd5123a9df2f8ae98e1145465e936e47e162a355bc7"
+    },
+    "stage": "88f033fc00654dcbdeac6c592c38c314cd545c0527171e1318e85c0babbe8007"
+  },
+  "overlap_by_condition": {
+    "motor_condition/train#pick_place_object_200g vs weight/train#pick_place_object_200g": [
+      2595,
+      2595,
+      2595
+    ],
+    "motor_condition/validation#pick_place_object_200g vs weight/validation#pick_place_object_200g": [
+      347,
+      347,
+      347
+    ]
+  },
+  "whole_record": {
+    "angle": {
+      "cross_split": 0,
+      "unique": 306
+    },
+    "command": {
+      "cross_split": 0,
+      "unique": 306
+    },
+    "current": {
+      "cross_split": 0,
+      "unique": 306
+    },
+    "joint": {
+      "cross_split": 0,
+      "unique": 306
+    }
+  }
+}
