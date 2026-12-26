@@ -1,6 +1,6 @@
 # ActuatorScope 协作约定
 
-**AS-R38E9 · D57 合成开发**　初标判据在原程序只报警 1.66%，但启动时已改变程序检出率仅 9.18%。60 项实际控制比较无明确差异。 [本项依据](experiments/r38/initial_result.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
+**AS-R38U4 · D57 合成开发**　新程序版预定八组运动预报、四组真实反馈仿真与 AK60 离线检查。等时域 neural 和 point 均保留。 [本项依据](experiments/r38/program_eval.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
 
 只用现有受控 RUN 的 r38 目录和 tools/r38、experiments/r38。R37 历史只读，1 项签收报错、3 项受阻，已做[跨波次核验](experiments/r38/r37_ledger.json)。不要重启旧队列。每项工作同步现行入口和当日日志。
 
