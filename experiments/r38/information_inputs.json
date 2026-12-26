@@ -1,0 +1,79 @@
+[
+  {
+    "code": {
+      "tools/r38/information38.py": "807f82cf2beaff3f75a48e30959c09c5e1ce671767bb3badd141ab56b0614e9e",
+      "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+    },
+    "inputs": "9639d1a547fdd49b54fd0275d4fc3a4228367aae978de325b2389595ef80e6aa",
+    "kind": "stationary",
+    "output": "a43c23e1bb3014e20e79bb1d3fd264d508ecdddcad6674970b5ce50bcbc41ea6",
+    "parents": 256,
+    "seed": 3801601
+  },
+  {
+    "code": {
+      "tools/r38/information38.py": "807f82cf2beaff3f75a48e30959c09c5e1ce671767bb3badd141ab56b0614e9e",
+      "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+    },
+    "inputs": "40f3c47c1fa2eda44991c50504fe9af29ea05044695b4313d7c7ff8a1f132fcb",
+    "kind": "load",
+    "output": "3248cc9f48cd30c48ca5c4a004e984c1d2fe964ec22bf12efd16c73e13f9aa22",
+    "parents": 256,
+    "seed": 3801602
+  },
+  {
+    "code": {
+      "tools/r38/information38.py": "807f82cf2beaff3f75a48e30959c09c5e1ce671767bb3badd141ab56b0614e9e",
+      "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+    },
+    "inputs": "57bc26133df39297d86cfebd2b0631efd00a4a92a4d0449996a9e26315328ddc",
+    "kind": "dry",
+    "output": "d72076c7628091839575d97ab252cf5d2738616f71546a900d8aae627c091c3c",
+    "parents": 256,
+    "seed": 3801603
+  },
+  {
+    "code": {
+      "tools/r38/information38.py": "807f82cf2beaff3f75a48e30959c09c5e1ce671767bb3badd141ab56b0614e9e",
+      "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+    },
+    "inputs": "ed1b4bce7e332204055ed93399fc0099352e13bce87a177c0c90290b84adab9f",
+    "kind": "gear",
+    "output": "f13a7a14c60e4735ba1049309c3a048d71281da47f5d3e37b93039674b459d13",
+    "parents": 256,
+    "seed": 3801604
+  },
+  {
+    "code": {
+      "tools/r38/information38.py": "807f82cf2beaff3f75a48e30959c09c5e1ce671767bb3badd141ab56b0614e9e",
+      "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+    },
+    "inputs": "5441c36d5e998588d1f2fa1117a3e175a484c8924397f2e072f51cafc68b9ef3",
+    "kind": "clock",
+    "output": "2b4cfc604d22f98eadbbc20fd80e6b621168b5146147b7459c340b8af027838f",
+    "parents": 256,
+    "seed": 3801605
+  },
+  {
+    "code": {
+      "tools/r38/information38.py": "807f82cf2beaff3f75a48e30959c09c5e1ce671767bb3badd141ab56b0614e9e",
+      "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+    },
+    "inputs": "07cdba88c112e0eddf248a8d503833d067e0006141408b65119763bf0ef992ce",
+    "kind": "mix",
+    "output": "4ed0c80fcc53aca3d12b405b3f68165a44f7e7f36a321b5424cd08d67f27cf4c",
+    "parents": 256,
+    "seed": 3801606
+  },
+  {
+    "code": {
+      "tools/r38/information38.py": "807f82cf2beaff3f75a48e30959c09c5e1ce671767bb3badd141ab56b0614e9e",
+      "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+    },
+    "inputs": "e53308da61316b132b35a277d87f7b256b47e58674b1bb7a8728a6a2fe63290c",
+    "kind": "external",
+    "output": "303da35dc91d095345fd2d4761827627b4dc2b8ce85455bb7e6db9ceab104979",
+    "parents": 256,
+    "seed": 3801607
+  }
+]
