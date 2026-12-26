@@ -1,0 +1,529 @@
+{
+  "b2_accept_dev": {
+    "basis": "historical",
+    "bytes": 195293,
+    "sha256": "0edd9c0c919fe2ac558df30677676852c8af4b2d9b924b0f1b7ec9e37ca2f092"
+  },
+  "b2_decisions_dev": {
+    "basis": "historical",
+    "bytes": 508630,
+    "sha256": "2da861e19bffec5c237499a5a3971bf37a17ced3247bfe90aa41ae49abdca762"
+  },
+  "b2_gate_cal_frozen": {
+    "basis": "b2_grid_cal",
+    "bytes": 64018,
+    "sha256": "3dfda87ee77e7d6e75909aa9bbf8bb626f1b3c256cd4564ceae9be66fa6243fd"
+  },
+  "b2_gate_cal_general": {
+    "basis": "b2_grid_cal",
+    "bytes": 63632,
+    "sha256": "386c86e7409b2b13de62e7260bac797cc2a6383c1e02ee2a3f9deb4d50af8b0c"
+  },
+  "b2_gate_cal_gru": {
+    "basis": "b2_grid_cal",
+    "bytes": 65929,
+    "sha256": "a9db2e2d9f33e31ce060a2598edcfc469b9cb62f49849480663ed2eb1b381983"
+  },
+  "b2_gate_cal_joint": {
+    "basis": "b2_grid_cal",
+    "bytes": 64282,
+    "sha256": "12a55e79be0359403ed5fa9cfecf6b2a4922105b622147046543dbfb0cb1e5e8"
+  },
+  "b2_gate_cal_matched": {
+    "basis": "b2_grid_cal",
+    "bytes": 64281,
+    "sha256": "0049062524e765ff44aed1b69dd2358ad26dd179d4935bf0f75aae898fcb11d0"
+  },
+  "b2_gate_cal_mechanism": {
+    "basis": "b2_grid_cal",
+    "bytes": 63565,
+    "sha256": "d48b9a5479263bec6deac0b9e8ff853da44618cc4309b16a9f53f5a06b58cef7"
+  },
+  "b2_gate_cal_pair": {
+    "basis": "b2_grid_cal",
+    "bytes": 65192,
+    "sha256": "e67077c0268fdb560a320d9d2b59db6b33ddda2fa68f749182b04db6a8d15412"
+  },
+  "b2_gate_cal_permuted": {
+    "basis": "b2_grid_cal",
+    "bytes": 64825,
+    "sha256": "a098027e4e4b26742c00e80decb54776a69a6145ff8436f74189b42229071d4a"
+  },
+  "b2_gate_dev_frozen": {
+    "basis": "b2_grid_dev",
+    "bytes": 66958,
+    "sha256": "9709ebb1ec31fd6b6d072bed1178122b30ec042c3a3f1f8f7073ba8ba1ded707"
+  },
+  "b2_gate_dev_general": {
+    "basis": "b2_grid_dev",
+    "bytes": 66014,
+    "sha256": "df7f5a36f02b5feef3212d35f636ff0c7148639a32ad751a63f020d94b639b6f"
+  },
+  "b2_gate_dev_gru": {
+    "basis": "b2_grid_dev",
+    "bytes": 66566,
+    "sha256": "dd2827d68dead05d84957370e280b8ef61eda585aee3964f7827c2291227b3f3"
+  },
+  "b2_gate_dev_joint": {
+    "basis": "b2_grid_dev",
+    "bytes": 66148,
+    "sha256": "025311d712c0ba742f7e21af032b3dd9c07c0c9d9614c80af3309a99dcbda09a"
+  },
+  "b2_gate_dev_matched": {
+    "basis": "b2_grid_dev",
+    "bytes": 66805,
+    "sha256": "51fbbae176947ccce7d62d8d3e7333017d3f5f4c7a781c27423f4ec51222cdcf"
+  },
+  "b2_gate_dev_mechanism": {
+    "basis": "b2_grid_dev",
+    "bytes": 66714,
+    "sha256": "e56f0c0fcf9d8a62b622d0ca262257b46fcbe63f9a2a56087793390c67b54579"
+  },
+  "b2_gate_dev_pair": {
+    "basis": "b2_grid_dev",
+    "bytes": 66420,
+    "sha256": "1c4e8c7dca85955dd88196604d8b2bd04bf24f086555fb2efa05916d41afc50a"
+  },
+  "b2_gate_dev_permuted": {
+    "basis": "b2_grid_dev",
+    "bytes": 66734,
+    "sha256": "86076d0a732dd6d9a09fbce383fb2a2d29119624845fc0bf22eaf8caa59445dd"
+  },
+  "b2_guard_dev": {
+    "basis": "historical",
+    "bytes": 19540,
+    "sha256": "a6488ab93c1b8895f0f5c8b9ed8a006b1e30ef0d1dab2f6659ce215cdbc30a9e"
+  },
+  "b2_value_cal_frozen": {
+    "basis": "b2_grid_cal",
+    "bytes": 22860,
+    "sha256": "e3c7e0de1448dc7b7a7b5aae96eaab0e0d004445622a01d3fd23f342be4ab020"
+  },
+  "b2_value_cal_general": {
+    "basis": "b2_grid_cal",
+    "bytes": 22868,
+    "sha256": "82db7aeb9ea6608fdfd2324169011a2ed1fb930763fd0944523ed07952bdbe20"
+  },
+  "b2_value_cal_gru": {
+    "basis": "b2_grid_cal",
+    "bytes": 22860,
+    "sha256": "9dd515d688ddc40d0ab4de0c347adf170df826a94bf9eb6ee867b70f9d1382ac"
+  },
+  "b2_value_cal_joint": {
+    "basis": "b2_grid_cal",
+    "bytes": 22865,
+    "sha256": "92f53604f6b55e62a44bd4ff71661b456d3dd2f733cdb5e33ee452f90e3964b1"
+  },
+  "b2_value_cal_matched": {
+    "basis": "b2_grid_cal",
+    "bytes": 22882,
+    "sha256": "fc39f5a73de78f9917d51f7d3e50714096c96ed416446a9aa08af06d1526a487"
+  },
+  "b2_value_cal_mechanism": {
+    "basis": "b2_grid_cal",
+    "bytes": 22859,
+    "sha256": "b99e5343dca08a625ccd71b259a9d09013c4395e59e282895859f74514a322c4"
+  },
+  "b2_value_cal_pair": {
+    "basis": "b2_grid_cal",
+    "bytes": 22867,
+    "sha256": "64b24a73a6b3336e70ad100bd1f53b87e6a1b9fa21ea8008045172c15e1150bd"
+  },
+  "b2_value_cal_permuted": {
+    "basis": "b2_grid_cal",
+    "bytes": 22850,
+    "sha256": "48e4d1087669064dfbe3c7c01a3d7fb48eca2e943b909091f5bab4f57cdd2b19"
+  },
+  "b2_value_dev_frozen": {
+    "basis": "b2_grid_dev",
+    "bytes": 22867,
+    "sha256": "ea22e2c88fd32dd42706d7214429408babb3ab239d1d84636992d522cfa3d456"
+  },
+  "b2_value_dev_general": {
+    "basis": "b2_grid_dev",
+    "bytes": 22869,
+    "sha256": "89daf2cd50ca5e38cdd2900e12cd9fbb41b71fbad3e2d74b1dd11a092980e868"
+  },
+  "b2_value_dev_gru": {
+    "basis": "b2_grid_dev",
+    "bytes": 22876,
+    "sha256": "821186215c9fe6adcc77925786c99740b843154acd35ff55e6744339ef4cab9d"
+  },
+  "b2_value_dev_joint": {
+    "basis": "b2_grid_dev",
+    "bytes": 22873,
+    "sha256": "e661ceb304b6b21c035d18bbd36f4ebc482f7637b5d7310ec3c860ba0d24fa3e"
+  },
+  "b2_value_dev_matched": {
+    "basis": "b2_grid_dev",
+    "bytes": 22875,
+    "sha256": "1d9dca6501c5f5163ea0db9b6561bd3bfb5d79f2c51255150007f592cef50243"
+  },
+  "b2_value_dev_mechanism": {
+    "basis": "b2_grid_dev",
+    "bytes": 22875,
+    "sha256": "1a91903a1befd3680f07f49f10bb75e3a8ef132f1f641b0b320db363212b9493"
+  },
+  "b2_value_dev_pair": {
+    "basis": "b2_grid_dev",
+    "bytes": 22860,
+    "sha256": "4e8de738bc5d189cbf3aeb61a4fbebd5493934ca94ce0981c87913a1a83dd689"
+  },
+  "b2_value_dev_permuted": {
+    "basis": "b2_grid_dev",
+    "bytes": 22880,
+    "sha256": "f165e17abd8e0a0f7ef5b152e3497dbd3b90d332ff05b262ee2b161449e054fc"
+  },
+  "b4_compare_cal_avg_physical": {
+    "basis": "b4_compare_cal_avg_physical_joint_matched",
+    "bytes": 63970,
+    "methods": [
+      "avg12",
+      "limited",
+      "low12",
+      "nominal",
+      "physical_avg",
+      "point12",
+      "refit",
+      "robust12",
+      "robust2",
+      "single"
+    ],
+    "models": [
+      "physical"
+    ],
+    "pairs": [
+      "physical_avg_vs_avg12",
+      "physical_avg_vs_point12"
+    ],
+    "sha256": "88aa8516b550bd74396494282fec96ce76a1b73e60e27fc3e9d2677b3a8b18b5"
+  },
+  "b4_compare_cal_avg_physical_joint": {
+    "basis": "b4_compare_cal_avg_physical_joint_matched",
+    "bytes": 139694,
+    "methods": [
+      "avg12",
+      "joint_avg",
+      "limited",
+      "low12",
+      "nominal",
+      "physical_avg",
+      "point12",
+      "refit",
+      "robust12",
+      "robust2",
+      "single"
+    ],
+    "models": [
+      "physical",
+      "joint"
+    ],
+    "pairs": [
+      "joint_avg_vs_avg12",
+      "joint_avg_vs_limited",
+      "joint_avg_vs_low12",
+      "joint_avg_vs_physical_avg",
+      "joint_avg_vs_point12",
+      "joint_avg_vs_refit",
+      "joint_avg_vs_robust12",
+      "physical_avg_vs_avg12",
+      "physical_avg_vs_point12"
+    ],
+    "sha256": "3e402b1b1c1aedda939e0909fa7cc286132f0aabe69e3650d4ab6cfe2c90da95"
+  },
+  "b4_compare_cal_interval_physical": {
+    "basis": "b4_compare_cal_interval_physical_joint_matched",
+    "bytes": 63942,
+    "methods": [
+      "avg12",
+      "limited",
+      "low12",
+      "nominal",
+      "physical_interval",
+      "point12",
+      "refit",
+      "robust12",
+      "robust2",
+      "single"
+    ],
+    "models": [
+      "physical"
+    ],
+    "pairs": [
+      "physical_interval_vs_avg12",
+      "physical_interval_vs_point12"
+    ],
+    "sha256": "0fce9f1101cbc262d7bb80b8338b1146dd8b6895172ba59ed97b8b8f00d1883f"
+  },
+  "b4_compare_cal_interval_physical_joint": {
+    "basis": "b4_compare_cal_interval_physical_joint_matched",
+    "bytes": 139611,
+    "methods": [
+      "avg12",
+      "joint_interval",
+      "limited",
+      "low12",
+      "nominal",
+      "physical_interval",
+      "point12",
+      "refit",
+      "robust12",
+      "robust2",
+      "single"
+    ],
+    "models": [
+      "physical",
+      "joint"
+    ],
+    "pairs": [
+      "joint_interval_vs_avg12",
+      "joint_interval_vs_limited",
+      "joint_interval_vs_low12",
+      "joint_interval_vs_physical_interval",
+      "joint_interval_vs_point12",
+      "joint_interval_vs_refit",
+      "joint_interval_vs_robust12",
+      "physical_interval_vs_avg12",
+      "physical_interval_vs_point12"
+    ],
+    "sha256": "0601742f55a3af1a5629228811f182c8c956d80d5367d9fb577153e47d741ae1"
+  },
+  "b4_compare_cal_point_physical": {
+    "basis": "b4_compare_cal_point_physical_joint_matched",
+    "bytes": 63982,
+    "methods": [
+      "avg12",
+      "limited",
+      "low12",
+      "nominal",
+      "physical_point",
+      "point12",
+      "refit",
+      "robust12",
+      "robust2",
+      "single"
+    ],
+    "models": [
+      "physical"
+    ],
+    "pairs": [
+      "physical_point_vs_avg12",
+      "physical_point_vs_point12"
+    ],
+    "sha256": "5a08cb13a1c771ace3a283d6a6a72fe6edde9d3c8ea2aa54206eb5c9ec5e9638"
+  },
+  "b4_compare_cal_point_physical_joint": {
+    "basis": "b4_compare_cal_point_physical_joint_matched",
+    "bytes": 139712,
+    "methods": [
+      "avg12",
+      "joint_point",
+      "limited",
+      "low12",
+      "nominal",
+      "physical_point",
+      "point12",
+      "refit",
+      "robust12",
+      "robust2",
+      "single"
+    ],
+    "models": [
+      "physical",
+      "joint"
+    ],
+    "pairs": [
+      "joint_point_vs_avg12",
+      "joint_point_vs_limited",
+      "joint_point_vs_low12",
+      "joint_point_vs_physical_point",
+      "joint_point_vs_point12",
+      "joint_point_vs_refit",
+      "joint_point_vs_robust12",
+      "physical_point_vs_avg12",
+      "physical_point_vs_point12"
+    ],
+    "sha256": "9a74f51031124942152a8cb7a5ceafffbcd32c6461e88d70d0f49a400cc2adad"
+  },
+  "b4_compare_dev_avg_physical": {
+    "basis": "b4_compare_dev_avg_physical_joint_matched",
+    "bytes": 63759,
+    "methods": [
+      "avg12",
+      "limited",
+      "low12",
+      "nominal",
+      "physical_avg",
+      "point12",
+      "refit",
+      "robust12",
+      "robust2",
+      "single"
+    ],
+    "models": [
+      "physical"
+    ],
+    "pairs": [
+      "physical_avg_vs_avg12",
+      "physical_avg_vs_point12"
+    ],
+    "sha256": "83cfd447f2b88357efdc56a41c3124c1963f521c64893025c9c8b93bc4e46d89"
+  },
+  "b4_compare_dev_avg_physical_joint": {
+    "basis": "b4_compare_dev_avg_physical_joint_matched",
+    "bytes": 139440,
+    "methods": [
+      "avg12",
+      "joint_avg",
+      "limited",
+      "low12",
+      "nominal",
+      "physical_avg",
+      "point12",
+      "refit",
+      "robust12",
+      "robust2",
+      "single"
+    ],
+    "models": [
+      "physical",
+      "joint"
+    ],
+    "pairs": [
+      "joint_avg_vs_avg12",
+      "joint_avg_vs_limited",
+      "joint_avg_vs_low12",
+      "joint_avg_vs_physical_avg",
+      "joint_avg_vs_point12",
+      "joint_avg_vs_refit",
+      "joint_avg_vs_robust12",
+      "physical_avg_vs_avg12",
+      "physical_avg_vs_point12"
+    ],
+    "sha256": "4b19e901473b39b257bc13b2256c877d212a016adccc7883af1eec716a21e0ab"
+  },
+  "b4_compare_dev_interval_physical": {
+    "basis": "b4_compare_dev_interval_physical_joint_matched",
+    "bytes": 63746,
+    "methods": [
+      "avg12",
+      "limited",
+      "low12",
+      "nominal",
+      "physical_interval",
+      "point12",
+      "refit",
+      "robust12",
+      "robust2",
+      "single"
+    ],
+    "models": [
+      "physical"
+    ],
+    "pairs": [
+      "physical_interval_vs_avg12",
+      "physical_interval_vs_point12"
+    ],
+    "sha256": "e07d6b9d0680ac8624905b5daa810ddfd5b4efd3a6e5cce5417d7c6da57a6880"
+  },
+  "b4_compare_dev_interval_physical_joint": {
+    "basis": "b4_compare_dev_interval_physical_joint_matched",
+    "bytes": 139388,
+    "methods": [
+      "avg12",
+      "joint_interval",
+      "limited",
+      "low12",
+      "nominal",
+      "physical_interval",
+      "point12",
+      "refit",
+      "robust12",
+      "robust2",
+      "single"
+    ],
+    "models": [
+      "physical",
+      "joint"
+    ],
+    "pairs": [
+      "joint_interval_vs_avg12",
+      "joint_interval_vs_limited",
+      "joint_interval_vs_low12",
+      "joint_interval_vs_physical_interval",
+      "joint_interval_vs_point12",
+      "joint_interval_vs_refit",
+      "joint_interval_vs_robust12",
+      "physical_interval_vs_avg12",
+      "physical_interval_vs_point12"
+    ],
+    "sha256": "8917100367ebcee40951a75496b396710d139f0e518eb85a29488244d3d1bd82"
+  },
+  "b4_compare_dev_point_physical": {
+    "basis": "b4_compare_dev_point_physical_joint_matched",
+    "bytes": 63781,
+    "methods": [
+      "avg12",
+      "limited",
+      "low12",
+      "nominal",
+      "physical_point",
+      "point12",
+      "refit",
+      "robust12",
+      "robust2",
+      "single"
+    ],
+    "models": [
+      "physical"
+    ],
+    "pairs": [
+      "physical_point_vs_avg12",
+      "physical_point_vs_point12"
+    ],
+    "sha256": "b1de59fa6d7198d36131e4a9c427909d886a37ff584d63c8d65b00ad190bfd5a"
+  },
+  "b4_compare_dev_point_physical_joint": {
+    "basis": "b4_compare_dev_point_physical_joint_matched",
+    "bytes": 139423,
+    "methods": [
+      "avg12",
+      "joint_point",
+      "limited",
+      "low12",
+      "nominal",
+      "physical_point",
+      "point12",
+      "refit",
+      "robust12",
+      "robust2",
+      "single"
+    ],
+    "models": [
+      "physical",
+      "joint"
+    ],
+    "pairs": [
+      "joint_point_vs_avg12",
+      "joint_point_vs_limited",
+      "joint_point_vs_low12",
+      "joint_point_vs_physical_point",
+      "joint_point_vs_point12",
+      "joint_point_vs_refit",
+      "joint_point_vs_robust12",
+      "physical_point_vs_avg12",
+      "physical_point_vs_point12"
+    ],
+    "sha256": "625bf1a31d77d47c422f5c0c0fcfd2f78a99769ad93b439814a0632896f1239d"
+  },
+  "d3pilot": {
+    "basis": "d3",
+    "bytes": 36892,
+    "groups": [
+      "12",
+      "96"
+    ],
+    "new_models": 24,
+    "sha256": "5729e11427434bcb8445b0d799df4732a44e522ae2b1b7009823a93b8326d818"
+  }
+}
