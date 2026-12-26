@@ -1,6 +1,6 @@
 # ActuatorScope
 
-**AS-R38C6 · D57 合成开发**　追加同为 17 案的动作构造研究，保持主判不变。 [本项依据](experiments/r38/direction_plan.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
+**AS-R38C7 · D57 合成开发**　768 次单例 GPU 忙时选案一致，仍未保证 20 ms 重规划。 [本项依据](experiments/r38/gpu.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
 
 ## R37 及更早记录，按原日期理解
 
