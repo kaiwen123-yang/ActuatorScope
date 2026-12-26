@@ -1,6 +1,6 @@
 # ActuatorScope
 
-**AS-R38T1 · D57 合成开发**　针对十拍训练外推五十拍的混杂，登记同命令分解、递归量化对照和 24 份补充训练。 [本项依据](experiments/r38/horizon_plan.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
+**AS-R38T2 · D57 合成开发**　给原训练轨迹补充三条 50 拍共同动作，短时与长时分支同初值、同输入、同更新数。 [本项依据](experiments/r38/horizon_plan.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
 
 ## R37 及更早记录，按原日期理解
 

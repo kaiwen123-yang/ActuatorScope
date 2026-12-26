@@ -1,0 +1,1805 @@
+{
+  "durbank_duration_external": {
+    "after": [
+      "n_score"
+    ],
+    "args": [
+      "horizon_data38.py",
+      "new",
+      "duration_external"
+    ],
+    "cpu": 2,
+    "disk": 140,
+    "gpu": 3700,
+    "out": [
+      "raw/duration_external.visible.npz",
+      "raw/duration_external.teacher.npz",
+      "raw/duration_external.json",
+      "physics/duration_external.npz",
+      "physics/duration_external.json"
+    ],
+    "ram": 3300,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "plant38.py",
+      "prepare38.py"
+    ]
+  },
+  "durbank_duration_external_mix": {
+    "after": [
+      "n_score"
+    ],
+    "args": [
+      "horizon_data38.py",
+      "new",
+      "duration_external_mix"
+    ],
+    "cpu": 2,
+    "disk": 140,
+    "gpu": 3700,
+    "out": [
+      "raw/duration_external_mix.visible.npz",
+      "raw/duration_external_mix.teacher.npz",
+      "raw/duration_external_mix.json",
+      "physics/duration_external_mix.npz",
+      "physics/duration_external_mix.json"
+    ],
+    "ram": 3300,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "plant38.py",
+      "prepare38.py"
+    ]
+  },
+  "durbank_duration_heavy": {
+    "after": [
+      "n_score"
+    ],
+    "args": [
+      "horizon_data38.py",
+      "new",
+      "duration_heavy"
+    ],
+    "cpu": 2,
+    "disk": 140,
+    "gpu": 3700,
+    "out": [
+      "raw/duration_heavy.visible.npz",
+      "raw/duration_heavy.teacher.npz",
+      "raw/duration_heavy.json",
+      "physics/duration_heavy.npz",
+      "physics/duration_heavy.json"
+    ],
+    "ram": 3300,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "plant38.py",
+      "prepare38.py"
+    ]
+  },
+  "durbank_duration_inertia": {
+    "after": [
+      "n_score"
+    ],
+    "args": [
+      "horizon_data38.py",
+      "new",
+      "duration_inertia"
+    ],
+    "cpu": 2,
+    "disk": 140,
+    "gpu": 3700,
+    "out": [
+      "raw/duration_inertia.visible.npz",
+      "raw/duration_inertia.teacher.npz",
+      "raw/duration_inertia.json",
+      "physics/duration_inertia.npz",
+      "physics/duration_inertia.json"
+    ],
+    "ram": 3300,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "plant38.py",
+      "prepare38.py"
+    ]
+  },
+  "durbank_duration_long": {
+    "after": [
+      "n_score"
+    ],
+    "args": [
+      "horizon_data38.py",
+      "new",
+      "duration_long"
+    ],
+    "cpu": 2,
+    "disk": 140,
+    "gpu": 3700,
+    "out": [
+      "raw/duration_long.visible.npz",
+      "raw/duration_long.teacher.npz",
+      "raw/duration_long.json",
+      "physics/duration_long.npz",
+      "physics/duration_long.json"
+    ],
+    "ram": 3300,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "plant38.py",
+      "prepare38.py"
+    ]
+  },
+  "durbank_duration_move": {
+    "after": [
+      "n_score"
+    ],
+    "args": [
+      "horizon_data38.py",
+      "new",
+      "duration_move"
+    ],
+    "cpu": 2,
+    "disk": 140,
+    "gpu": 3700,
+    "out": [
+      "raw/duration_move.visible.npz",
+      "raw/duration_move.teacher.npz",
+      "raw/duration_move.json",
+      "physics/duration_move.npz",
+      "physics/duration_move.json"
+    ],
+    "ram": 3300,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "plant38.py",
+      "prepare38.py"
+    ]
+  },
+  "durbank_duration_ordinary": {
+    "after": [
+      "n_score"
+    ],
+    "args": [
+      "horizon_data38.py",
+      "new",
+      "duration_ordinary"
+    ],
+    "cpu": 2,
+    "disk": 140,
+    "gpu": 3700,
+    "out": [
+      "raw/duration_ordinary.visible.npz",
+      "raw/duration_ordinary.teacher.npz",
+      "raw/duration_ordinary.json",
+      "physics/duration_ordinary.npz",
+      "physics/duration_ordinary.json"
+    ],
+    "ram": 3300,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "plant38.py",
+      "prepare38.py"
+    ]
+  },
+  "durbank_duration_rest": {
+    "after": [
+      "n_score"
+    ],
+    "args": [
+      "horizon_data38.py",
+      "new",
+      "duration_rest"
+    ],
+    "cpu": 2,
+    "disk": 140,
+    "gpu": 3700,
+    "out": [
+      "raw/duration_rest.visible.npz",
+      "raw/duration_rest.teacher.npz",
+      "raw/duration_rest.json",
+      "physics/duration_rest.npz",
+      "physics/duration_rest.json"
+    ],
+    "ram": 3300,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "plant38.py",
+      "prepare38.py"
+    ]
+  },
+  "dursplit": {
+    "after": [
+      "durteacher_t00",
+      "durteacher_t01",
+      "durteacher_t02",
+      "durteacher_t03",
+      "durteacher_t04",
+      "durteacher_t05",
+      "durteacher_t06",
+      "durteacher_t07",
+      "durteacher_t08",
+      "durteacher_t09",
+      "durteacher_t10",
+      "durteacher_t11",
+      "durteacher_t12",
+      "durteacher_t13",
+      "durteacher_t14",
+      "durteacher_t15",
+      "durteacher_t16",
+      "durteacher_t17",
+      "durteacher_t18",
+      "durteacher_t19",
+      "durteacher_t20",
+      "durteacher_t21",
+      "durteacher_t22",
+      "durteacher_t23",
+      "durteacher_t24",
+      "durteacher_t25",
+      "durteacher_t26",
+      "durteacher_t27",
+      "durteacher_t28",
+      "durteacher_t29",
+      "durteacher_t30",
+      "durteacher_t31",
+      "durteacher_ntrain00",
+      "durteacher_ntrain01",
+      "durteacher_ntrain02",
+      "durteacher_ntrain03",
+      "durteacher_ntrain04",
+      "durteacher_ntrain05",
+      "durteacher_ntrain06",
+      "durteacher_ntrain07",
+      "durteacher_ntrain08",
+      "durteacher_ntrain09",
+      "durteacher_ntrain10",
+      "durteacher_ntrain11",
+      "durteacher_ntrain12",
+      "durteacher_ntrain13",
+      "durteacher_ntrain14",
+      "durteacher_ntrain15",
+      "durteacher_ntrain16",
+      "durteacher_ntrain17",
+      "durteacher_ntrain18",
+      "durteacher_ntrain19",
+      "durteacher_ntrain20",
+      "durteacher_ntrain21",
+      "durteacher_ntrain22",
+      "durteacher_ntrain23",
+      "durteacher_ntrain24",
+      "durteacher_ntrain25",
+      "durteacher_ntrain26",
+      "durteacher_ntrain27",
+      "durteacher_ntrain28",
+      "durteacher_ntrain29",
+      "durteacher_ntrain30",
+      "durteacher_ntrain31",
+      "durteacher_nvalid",
+      "durbank_duration_ordinary",
+      "durbank_duration_heavy",
+      "durbank_duration_rest",
+      "durbank_duration_move",
+      "durbank_duration_long",
+      "durbank_duration_inertia",
+      "durbank_duration_external",
+      "durbank_duration_external_mix"
+    ],
+    "args": [
+      "horizon_data38.py",
+      "pack"
+    ],
+    "cpu": 1,
+    "disk": 16,
+    "gpu": 0,
+    "out": [
+      "duration/results/verified.json"
+    ],
+    "ram": 3600,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py"
+    ]
+  },
+  "durteacher_ntrain00": {
+    "after": [
+      "n_targets"
+    ],
+    "args": [
+      "horizon_data38.py",
+      "label",
+      "ntrain00"
+    ],
+    "cpu": 3,
+    "disk": 65,
+    "gpu": 0,
+    "out": [
+      "duration/teacher/ntrain00.npz",
+      "duration/teacher/ntrain00.json"
+    ],
+    "ram": 2100,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "plant38.py"
+    ]
+  },
+  "durteacher_ntrain01": {
+    "after": [
+      "n_targets"
+    ],
+    "args": [
+      "horizon_data38.py",
+      "label",
+      "ntrain01"
+    ],
+    "cpu": 3,
+    "disk": 65,
+    "gpu": 0,
+    "out": [
+      "duration/teacher/ntrain01.npz",
+      "duration/teacher/ntrain01.json"
+    ],
+    "ram": 2100,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "plant38.py"
+    ]
+  },
+  "durteacher_ntrain02": {
+    "after": [
+      "n_targets"
+    ],
+    "args": [
+      "horizon_data38.py",
+      "label",
+      "ntrain02"
+    ],
+    "cpu": 3,
+    "disk": 65,
+    "gpu": 0,
+    "out": [
+      "duration/teacher/ntrain02.npz",
+      "duration/teacher/ntrain02.json"
+    ],
+    "ram": 2100,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "plant38.py"
+    ]
+  },
+  "durteacher_ntrain03": {
+    "after": [
+      "n_targets"
+    ],
+    "args": [
+      "horizon_data38.py",
+      "label",
+      "ntrain03"
+    ],
+    "cpu": 3,
+    "disk": 65,
+    "gpu": 0,
+    "out": [
+      "duration/teacher/ntrain03.npz",
+      "duration/teacher/ntrain03.json"
+    ],
+    "ram": 2100,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "plant38.py"
+    ]
+  },
+  "durteacher_ntrain04": {
+    "after": [
+      "n_targets"
+    ],
+    "args": [
+      "horizon_data38.py",
+      "label",
+      "ntrain04"
+    ],
+    "cpu": 3,
+    "disk": 65,
+    "gpu": 0,
+    "out": [
+      "duration/teacher/ntrain04.npz",
+      "duration/teacher/ntrain04.json"
+    ],
+    "ram": 2100,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "plant38.py"
+    ]
+  },
+  "durteacher_ntrain05": {
+    "after": [
+      "n_targets"
+    ],
+    "args": [
+      "horizon_data38.py",
+      "label",
+      "ntrain05"
+    ],
+    "cpu": 3,
+    "disk": 65,
+    "gpu": 0,
+    "out": [
+      "duration/teacher/ntrain05.npz",
+      "duration/teacher/ntrain05.json"
+    ],
+    "ram": 2100,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "plant38.py"
+    ]
+  },
+  "durteacher_ntrain06": {
+    "after": [
+      "n_targets"
+    ],
+    "args": [
+      "horizon_data38.py",
+      "label",
+      "ntrain06"
+    ],
+    "cpu": 3,
+    "disk": 65,
+    "gpu": 0,
+    "out": [
+      "duration/teacher/ntrain06.npz",
+      "duration/teacher/ntrain06.json"
+    ],
+    "ram": 2100,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "plant38.py"
+    ]
+  },
+  "durteacher_ntrain07": {
+    "after": [
+      "n_targets"
+    ],
+    "args": [
+      "horizon_data38.py",
+      "label",
+      "ntrain07"
+    ],
+    "cpu": 3,
+    "disk": 65,
+    "gpu": 0,
+    "out": [
+      "duration/teacher/ntrain07.npz",
+      "duration/teacher/ntrain07.json"
+    ],
+    "ram": 2100,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "plant38.py"
+    ]
+  },
+  "durteacher_ntrain08": {
+    "after": [
+      "n_targets"
+    ],
+    "args": [
+      "horizon_data38.py",
+      "label",
+      "ntrain08"
+    ],
+    "cpu": 3,
+    "disk": 65,
+    "gpu": 0,
+    "out": [
+      "duration/teacher/ntrain08.npz",
+      "duration/teacher/ntrain08.json"
+    ],
+    "ram": 2100,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "plant38.py"
+    ]
+  },
+  "durteacher_ntrain09": {
+    "after": [
+      "n_targets"
+    ],
+    "args": [
+      "horizon_data38.py",
+      "label",
+      "ntrain09"
+    ],
+    "cpu": 3,
+    "disk": 65,
+    "gpu": 0,
+    "out": [
+      "duration/teacher/ntrain09.npz",
+      "duration/teacher/ntrain09.json"
+    ],
+    "ram": 2100,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "plant38.py"
+    ]
+  },
+  "durteacher_ntrain10": {
+    "after": [
+      "n_targets"
+    ],
+    "args": [
+      "horizon_data38.py",
+      "label",
+      "ntrain10"
+    ],
+    "cpu": 3,
+    "disk": 65,
+    "gpu": 0,
+    "out": [
+      "duration/teacher/ntrain10.npz",
+      "duration/teacher/ntrain10.json"
+    ],
+    "ram": 2100,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "plant38.py"
+    ]
+  },
+  "durteacher_ntrain11": {
+    "after": [
+      "n_targets"
+    ],
+    "args": [
+      "horizon_data38.py",
+      "label",
+      "ntrain11"
+    ],
+    "cpu": 3,
+    "disk": 65,
+    "gpu": 0,
+    "out": [
+      "duration/teacher/ntrain11.npz",
+      "duration/teacher/ntrain11.json"
+    ],
+    "ram": 2100,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "plant38.py"
+    ]
+  },
+  "durteacher_ntrain12": {
+    "after": [
+      "n_targets"
+    ],
+    "args": [
+      "horizon_data38.py",
+      "label",
+      "ntrain12"
+    ],
+    "cpu": 3,
+    "disk": 65,
+    "gpu": 0,
+    "out": [
+      "duration/teacher/ntrain12.npz",
+      "duration/teacher/ntrain12.json"
+    ],
+    "ram": 2100,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "plant38.py"
+    ]
+  },
+  "durteacher_ntrain13": {
+    "after": [
+      "n_targets"
+    ],
+    "args": [
+      "horizon_data38.py",
+      "label",
+      "ntrain13"
+    ],
+    "cpu": 3,
+    "disk": 65,
+    "gpu": 0,
+    "out": [
+      "duration/teacher/ntrain13.npz",
+      "duration/teacher/ntrain13.json"
+    ],
+    "ram": 2100,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "plant38.py"
+    ]
+  },
+  "durteacher_ntrain14": {
+    "after": [
+      "n_targets"
+    ],
+    "args": [
+      "horizon_data38.py",
+      "label",
+      "ntrain14"
+    ],
+    "cpu": 3,
+    "disk": 65,
+    "gpu": 0,
+    "out": [
+      "duration/teacher/ntrain14.npz",
+      "duration/teacher/ntrain14.json"
+    ],
+    "ram": 2100,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "plant38.py"
+    ]
+  },
+  "durteacher_ntrain15": {
+    "after": [
+      "n_targets"
+    ],
+    "args": [
+      "horizon_data38.py",
+      "label",
+      "ntrain15"
+    ],
+    "cpu": 3,
+    "disk": 65,
+    "gpu": 0,
+    "out": [
+      "duration/teacher/ntrain15.npz",
+      "duration/teacher/ntrain15.json"
+    ],
+    "ram": 2100,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "plant38.py"
+    ]
+  },
+  "durteacher_ntrain16": {
+    "after": [
+      "n_targets"
+    ],
+    "args": [
+      "horizon_data38.py",
+      "label",
+      "ntrain16"
+    ],
+    "cpu": 3,
+    "disk": 65,
+    "gpu": 0,
+    "out": [
+      "duration/teacher/ntrain16.npz",
+      "duration/teacher/ntrain16.json"
+    ],
+    "ram": 2100,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "plant38.py"
+    ]
+  },
+  "durteacher_ntrain17": {
+    "after": [
+      "n_targets"
+    ],
+    "args": [
+      "horizon_data38.py",
+      "label",
+      "ntrain17"
+    ],
+    "cpu": 3,
+    "disk": 65,
+    "gpu": 0,
+    "out": [
+      "duration/teacher/ntrain17.npz",
+      "duration/teacher/ntrain17.json"
+    ],
+    "ram": 2100,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "plant38.py"
+    ]
+  },
+  "durteacher_ntrain18": {
+    "after": [
+      "n_targets"
+    ],
+    "args": [
+      "horizon_data38.py",
+      "label",
+      "ntrain18"
+    ],
+    "cpu": 3,
+    "disk": 65,
+    "gpu": 0,
+    "out": [
+      "duration/teacher/ntrain18.npz",
+      "duration/teacher/ntrain18.json"
+    ],
+    "ram": 2100,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "plant38.py"
+    ]
+  },
+  "durteacher_ntrain19": {
+    "after": [
+      "n_targets"
+    ],
+    "args": [
+      "horizon_data38.py",
+      "label",
+      "ntrain19"
+    ],
+    "cpu": 3,
+    "disk": 65,
+    "gpu": 0,
+    "out": [
+      "duration/teacher/ntrain19.npz",
+      "duration/teacher/ntrain19.json"
+    ],
+    "ram": 2100,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "plant38.py"
+    ]
+  },
+  "durteacher_ntrain20": {
+    "after": [
+      "n_targets"
+    ],
+    "args": [
+      "horizon_data38.py",
+      "label",
+      "ntrain20"
+    ],
+    "cpu": 3,
+    "disk": 65,
+    "gpu": 0,
+    "out": [
+      "duration/teacher/ntrain20.npz",
+      "duration/teacher/ntrain20.json"
+    ],
+    "ram": 2100,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "plant38.py"
+    ]
+  },
+  "durteacher_ntrain21": {
+    "after": [
+      "n_targets"
+    ],
+    "args": [
+      "horizon_data38.py",
+      "label",
+      "ntrain21"
+    ],
+    "cpu": 3,
+    "disk": 65,
+    "gpu": 0,
+    "out": [
+      "duration/teacher/ntrain21.npz",
+      "duration/teacher/ntrain21.json"
+    ],
+    "ram": 2100,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "plant38.py"
+    ]
+  },
+  "durteacher_ntrain22": {
+    "after": [
+      "n_targets"
+    ],
+    "args": [
+      "horizon_data38.py",
+      "label",
+      "ntrain22"
+    ],
+    "cpu": 3,
+    "disk": 65,
+    "gpu": 0,
+    "out": [
+      "duration/teacher/ntrain22.npz",
+      "duration/teacher/ntrain22.json"
+    ],
+    "ram": 2100,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "plant38.py"
+    ]
+  },
+  "durteacher_ntrain23": {
+    "after": [
+      "n_targets"
+    ],
+    "args": [
+      "horizon_data38.py",
+      "label",
+      "ntrain23"
+    ],
+    "cpu": 3,
+    "disk": 65,
+    "gpu": 0,
+    "out": [
+      "duration/teacher/ntrain23.npz",
+      "duration/teacher/ntrain23.json"
+    ],
+    "ram": 2100,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "plant38.py"
+    ]
+  },
+  "durteacher_ntrain24": {
+    "after": [
+      "n_targets"
+    ],
+    "args": [
+      "horizon_data38.py",
+      "label",
+      "ntrain24"
+    ],
+    "cpu": 3,
+    "disk": 65,
+    "gpu": 0,
+    "out": [
+      "duration/teacher/ntrain24.npz",
+      "duration/teacher/ntrain24.json"
+    ],
+    "ram": 2100,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "plant38.py"
+    ]
+  },
+  "durteacher_ntrain25": {
+    "after": [
+      "n_targets"
+    ],
+    "args": [
+      "horizon_data38.py",
+      "label",
+      "ntrain25"
+    ],
+    "cpu": 3,
+    "disk": 65,
+    "gpu": 0,
+    "out": [
+      "duration/teacher/ntrain25.npz",
+      "duration/teacher/ntrain25.json"
+    ],
+    "ram": 2100,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "plant38.py"
+    ]
+  },
+  "durteacher_ntrain26": {
+    "after": [
+      "n_targets"
+    ],
+    "args": [
+      "horizon_data38.py",
+      "label",
+      "ntrain26"
+    ],
+    "cpu": 3,
+    "disk": 65,
+    "gpu": 0,
+    "out": [
+      "duration/teacher/ntrain26.npz",
+      "duration/teacher/ntrain26.json"
+    ],
+    "ram": 2100,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "plant38.py"
+    ]
+  },
+  "durteacher_ntrain27": {
+    "after": [
+      "n_targets"
+    ],
+    "args": [
+      "horizon_data38.py",
+      "label",
+      "ntrain27"
+    ],
+    "cpu": 3,
+    "disk": 65,
+    "gpu": 0,
+    "out": [
+      "duration/teacher/ntrain27.npz",
+      "duration/teacher/ntrain27.json"
+    ],
+    "ram": 2100,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "plant38.py"
+    ]
+  },
+  "durteacher_ntrain28": {
+    "after": [
+      "n_targets"
+    ],
+    "args": [
+      "horizon_data38.py",
+      "label",
+      "ntrain28"
+    ],
+    "cpu": 3,
+    "disk": 65,
+    "gpu": 0,
+    "out": [
+      "duration/teacher/ntrain28.npz",
+      "duration/teacher/ntrain28.json"
+    ],
+    "ram": 2100,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "plant38.py"
+    ]
+  },
+  "durteacher_ntrain29": {
+    "after": [
+      "n_targets"
+    ],
+    "args": [
+      "horizon_data38.py",
+      "label",
+      "ntrain29"
+    ],
+    "cpu": 3,
+    "disk": 65,
+    "gpu": 0,
+    "out": [
+      "duration/teacher/ntrain29.npz",
+      "duration/teacher/ntrain29.json"
+    ],
+    "ram": 2100,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "plant38.py"
+    ]
+  },
+  "durteacher_ntrain30": {
+    "after": [
+      "n_targets"
+    ],
+    "args": [
+      "horizon_data38.py",
+      "label",
+      "ntrain30"
+    ],
+    "cpu": 3,
+    "disk": 65,
+    "gpu": 0,
+    "out": [
+      "duration/teacher/ntrain30.npz",
+      "duration/teacher/ntrain30.json"
+    ],
+    "ram": 2100,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "plant38.py"
+    ]
+  },
+  "durteacher_ntrain31": {
+    "after": [
+      "n_targets"
+    ],
+    "args": [
+      "horizon_data38.py",
+      "label",
+      "ntrain31"
+    ],
+    "cpu": 3,
+    "disk": 65,
+    "gpu": 0,
+    "out": [
+      "duration/teacher/ntrain31.npz",
+      "duration/teacher/ntrain31.json"
+    ],
+    "ram": 2100,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "plant38.py"
+    ]
+  },
+  "durteacher_nvalid": {
+    "after": [
+      "n_targets"
+    ],
+    "args": [
+      "horizon_data38.py",
+      "label",
+      "nvalid"
+    ],
+    "cpu": 3,
+    "disk": 65,
+    "gpu": 0,
+    "out": [
+      "duration/teacher/nvalid.npz",
+      "duration/teacher/nvalid.json"
+    ],
+    "ram": 2100,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "plant38.py"
+    ]
+  },
+  "durteacher_t00": {
+    "after": [
+      "n_targets"
+    ],
+    "args": [
+      "horizon_data38.py",
+      "label",
+      "t00"
+    ],
+    "cpu": 3,
+    "disk": 65,
+    "gpu": 0,
+    "out": [
+      "duration/teacher/t00.npz",
+      "duration/teacher/t00.json"
+    ],
+    "ram": 2100,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "plant38.py"
+    ]
+  },
+  "durteacher_t01": {
+    "after": [
+      "n_targets"
+    ],
+    "args": [
+      "horizon_data38.py",
+      "label",
+      "t01"
+    ],
+    "cpu": 3,
+    "disk": 65,
+    "gpu": 0,
+    "out": [
+      "duration/teacher/t01.npz",
+      "duration/teacher/t01.json"
+    ],
+    "ram": 2100,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "plant38.py"
+    ]
+  },
+  "durteacher_t02": {
+    "after": [
+      "n_targets"
+    ],
+    "args": [
+      "horizon_data38.py",
+      "label",
+      "t02"
+    ],
+    "cpu": 3,
+    "disk": 65,
+    "gpu": 0,
+    "out": [
+      "duration/teacher/t02.npz",
+      "duration/teacher/t02.json"
+    ],
+    "ram": 2100,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "plant38.py"
+    ]
+  },
+  "durteacher_t03": {
+    "after": [
+      "n_targets"
+    ],
+    "args": [
+      "horizon_data38.py",
+      "label",
+      "t03"
+    ],
+    "cpu": 3,
+    "disk": 65,
+    "gpu": 0,
+    "out": [
+      "duration/teacher/t03.npz",
+      "duration/teacher/t03.json"
+    ],
+    "ram": 2100,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "plant38.py"
+    ]
+  },
+  "durteacher_t04": {
+    "after": [
+      "n_targets"
+    ],
+    "args": [
+      "horizon_data38.py",
+      "label",
+      "t04"
+    ],
+    "cpu": 3,
+    "disk": 65,
+    "gpu": 0,
+    "out": [
+      "duration/teacher/t04.npz",
+      "duration/teacher/t04.json"
+    ],
+    "ram": 2100,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "plant38.py"
+    ]
+  },
+  "durteacher_t05": {
+    "after": [
+      "n_targets"
+    ],
+    "args": [
+      "horizon_data38.py",
+      "label",
+      "t05"
+    ],
+    "cpu": 3,
+    "disk": 65,
+    "gpu": 0,
+    "out": [
+      "duration/teacher/t05.npz",
+      "duration/teacher/t05.json"
+    ],
+    "ram": 2100,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "plant38.py"
+    ]
+  },
+  "durteacher_t06": {
+    "after": [
+      "n_targets"
+    ],
+    "args": [
+      "horizon_data38.py",
+      "label",
+      "t06"
+    ],
+    "cpu": 3,
+    "disk": 65,
+    "gpu": 0,
+    "out": [
+      "duration/teacher/t06.npz",
+      "duration/teacher/t06.json"
+    ],
+    "ram": 2100,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "plant38.py"
+    ]
+  },
+  "durteacher_t07": {
+    "after": [
+      "n_targets"
+    ],
+    "args": [
+      "horizon_data38.py",
+      "label",
+      "t07"
+    ],
+    "cpu": 3,
+    "disk": 65,
+    "gpu": 0,
+    "out": [
+      "duration/teacher/t07.npz",
+      "duration/teacher/t07.json"
+    ],
+    "ram": 2100,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "plant38.py"
+    ]
+  },
+  "durteacher_t08": {
+    "after": [
+      "n_targets"
+    ],
+    "args": [
+      "horizon_data38.py",
+      "label",
+      "t08"
+    ],
+    "cpu": 3,
+    "disk": 65,
+    "gpu": 0,
+    "out": [
+      "duration/teacher/t08.npz",
+      "duration/teacher/t08.json"
+    ],
+    "ram": 2100,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "plant38.py"
+    ]
+  },
+  "durteacher_t09": {
+    "after": [
+      "n_targets"
+    ],
+    "args": [
+      "horizon_data38.py",
+      "label",
+      "t09"
+    ],
+    "cpu": 3,
+    "disk": 65,
+    "gpu": 0,
+    "out": [
+      "duration/teacher/t09.npz",
+      "duration/teacher/t09.json"
+    ],
+    "ram": 2100,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "plant38.py"
+    ]
+  },
+  "durteacher_t10": {
+    "after": [
+      "n_targets"
+    ],
+    "args": [
+      "horizon_data38.py",
+      "label",
+      "t10"
+    ],
+    "cpu": 3,
+    "disk": 65,
+    "gpu": 0,
+    "out": [
+      "duration/teacher/t10.npz",
+      "duration/teacher/t10.json"
+    ],
+    "ram": 2100,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "plant38.py"
+    ]
+  },
+  "durteacher_t11": {
+    "after": [
+      "n_targets"
+    ],
+    "args": [
+      "horizon_data38.py",
+      "label",
+      "t11"
+    ],
+    "cpu": 3,
+    "disk": 65,
+    "gpu": 0,
+    "out": [
+      "duration/teacher/t11.npz",
+      "duration/teacher/t11.json"
+    ],
+    "ram": 2100,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "plant38.py"
+    ]
+  },
+  "durteacher_t12": {
+    "after": [
+      "n_targets"
+    ],
+    "args": [
+      "horizon_data38.py",
+      "label",
+      "t12"
+    ],
+    "cpu": 3,
+    "disk": 65,
+    "gpu": 0,
+    "out": [
+      "duration/teacher/t12.npz",
+      "duration/teacher/t12.json"
+    ],
+    "ram": 2100,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "plant38.py"
+    ]
+  },
+  "durteacher_t13": {
+    "after": [
+      "n_targets"
+    ],
+    "args": [
+      "horizon_data38.py",
+      "label",
+      "t13"
+    ],
+    "cpu": 3,
+    "disk": 65,
+    "gpu": 0,
+    "out": [
+      "duration/teacher/t13.npz",
+      "duration/teacher/t13.json"
+    ],
+    "ram": 2100,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "plant38.py"
+    ]
+  },
+  "durteacher_t14": {
+    "after": [
+      "n_targets"
+    ],
+    "args": [
+      "horizon_data38.py",
+      "label",
+      "t14"
+    ],
+    "cpu": 3,
+    "disk": 65,
+    "gpu": 0,
+    "out": [
+      "duration/teacher/t14.npz",
+      "duration/teacher/t14.json"
+    ],
+    "ram": 2100,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "plant38.py"
+    ]
+  },
+  "durteacher_t15": {
+    "after": [
+      "n_targets"
+    ],
+    "args": [
+      "horizon_data38.py",
+      "label",
+      "t15"
+    ],
+    "cpu": 3,
+    "disk": 65,
+    "gpu": 0,
+    "out": [
+      "duration/teacher/t15.npz",
+      "duration/teacher/t15.json"
+    ],
+    "ram": 2100,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "plant38.py"
+    ]
+  },
+  "durteacher_t16": {
+    "after": [
+      "n_targets"
+    ],
+    "args": [
+      "horizon_data38.py",
+      "label",
+      "t16"
+    ],
+    "cpu": 3,
+    "disk": 65,
+    "gpu": 0,
+    "out": [
+      "duration/teacher/t16.npz",
+      "duration/teacher/t16.json"
+    ],
+    "ram": 2100,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "plant38.py"
+    ]
+  },
+  "durteacher_t17": {
+    "after": [
+      "n_targets"
+    ],
+    "args": [
+      "horizon_data38.py",
+      "label",
+      "t17"
+    ],
+    "cpu": 3,
+    "disk": 65,
+    "gpu": 0,
+    "out": [
+      "duration/teacher/t17.npz",
+      "duration/teacher/t17.json"
+    ],
+    "ram": 2100,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "plant38.py"
+    ]
+  },
+  "durteacher_t18": {
+    "after": [
+      "n_targets"
+    ],
+    "args": [
+      "horizon_data38.py",
+      "label",
+      "t18"
+    ],
+    "cpu": 3,
+    "disk": 65,
+    "gpu": 0,
+    "out": [
+      "duration/teacher/t18.npz",
+      "duration/teacher/t18.json"
+    ],
+    "ram": 2100,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "plant38.py"
+    ]
+  },
+  "durteacher_t19": {
+    "after": [
+      "n_targets"
+    ],
+    "args": [
+      "horizon_data38.py",
+      "label",
+      "t19"
+    ],
+    "cpu": 3,
+    "disk": 65,
+    "gpu": 0,
+    "out": [
+      "duration/teacher/t19.npz",
+      "duration/teacher/t19.json"
+    ],
+    "ram": 2100,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "plant38.py"
+    ]
+  },
+  "durteacher_t20": {
+    "after": [
+      "n_targets"
+    ],
+    "args": [
+      "horizon_data38.py",
+      "label",
+      "t20"
+    ],
+    "cpu": 3,
+    "disk": 65,
+    "gpu": 0,
+    "out": [
+      "duration/teacher/t20.npz",
+      "duration/teacher/t20.json"
+    ],
+    "ram": 2100,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "plant38.py"
+    ]
+  },
+  "durteacher_t21": {
+    "after": [
+      "n_targets"
+    ],
+    "args": [
+      "horizon_data38.py",
+      "label",
+      "t21"
+    ],
+    "cpu": 3,
+    "disk": 65,
+    "gpu": 0,
+    "out": [
+      "duration/teacher/t21.npz",
+      "duration/teacher/t21.json"
+    ],
+    "ram": 2100,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "plant38.py"
+    ]
+  },
+  "durteacher_t22": {
+    "after": [
+      "n_targets"
+    ],
+    "args": [
+      "horizon_data38.py",
+      "label",
+      "t22"
+    ],
+    "cpu": 3,
+    "disk": 65,
+    "gpu": 0,
+    "out": [
+      "duration/teacher/t22.npz",
+      "duration/teacher/t22.json"
+    ],
+    "ram": 2100,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "plant38.py"
+    ]
+  },
+  "durteacher_t23": {
+    "after": [
+      "n_targets"
+    ],
+    "args": [
+      "horizon_data38.py",
+      "label",
+      "t23"
+    ],
+    "cpu": 3,
+    "disk": 65,
+    "gpu": 0,
+    "out": [
+      "duration/teacher/t23.npz",
+      "duration/teacher/t23.json"
+    ],
+    "ram": 2100,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "plant38.py"
+    ]
+  },
+  "durteacher_t24": {
+    "after": [
+      "n_targets"
+    ],
+    "args": [
+      "horizon_data38.py",
+      "label",
+      "t24"
+    ],
+    "cpu": 3,
+    "disk": 65,
+    "gpu": 0,
+    "out": [
+      "duration/teacher/t24.npz",
+      "duration/teacher/t24.json"
+    ],
+    "ram": 2100,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "plant38.py"
+    ]
+  },
+  "durteacher_t25": {
+    "after": [
+      "n_targets"
+    ],
+    "args": [
+      "horizon_data38.py",
+      "label",
+      "t25"
+    ],
+    "cpu": 3,
+    "disk": 65,
+    "gpu": 0,
+    "out": [
+      "duration/teacher/t25.npz",
+      "duration/teacher/t25.json"
+    ],
+    "ram": 2100,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "plant38.py"
+    ]
+  },
+  "durteacher_t26": {
+    "after": [
+      "n_targets"
+    ],
+    "args": [
+      "horizon_data38.py",
+      "label",
+      "t26"
+    ],
+    "cpu": 3,
+    "disk": 65,
+    "gpu": 0,
+    "out": [
+      "duration/teacher/t26.npz",
+      "duration/teacher/t26.json"
+    ],
+    "ram": 2100,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "plant38.py"
+    ]
+  },
+  "durteacher_t27": {
+    "after": [
+      "n_targets"
+    ],
+    "args": [
+      "horizon_data38.py",
+      "label",
+      "t27"
+    ],
+    "cpu": 3,
+    "disk": 65,
+    "gpu": 0,
+    "out": [
+      "duration/teacher/t27.npz",
+      "duration/teacher/t27.json"
+    ],
+    "ram": 2100,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "plant38.py"
+    ]
+  },
+  "durteacher_t28": {
+    "after": [
+      "n_targets"
+    ],
+    "args": [
+      "horizon_data38.py",
+      "label",
+      "t28"
+    ],
+    "cpu": 3,
+    "disk": 65,
+    "gpu": 0,
+    "out": [
+      "duration/teacher/t28.npz",
+      "duration/teacher/t28.json"
+    ],
+    "ram": 2100,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "plant38.py"
+    ]
+  },
+  "durteacher_t29": {
+    "after": [
+      "n_targets"
+    ],
+    "args": [
+      "horizon_data38.py",
+      "label",
+      "t29"
+    ],
+    "cpu": 3,
+    "disk": 65,
+    "gpu": 0,
+    "out": [
+      "duration/teacher/t29.npz",
+      "duration/teacher/t29.json"
+    ],
+    "ram": 2100,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "plant38.py"
+    ]
+  },
+  "durteacher_t30": {
+    "after": [
+      "n_targets"
+    ],
+    "args": [
+      "horizon_data38.py",
+      "label",
+      "t30"
+    ],
+    "cpu": 3,
+    "disk": 65,
+    "gpu": 0,
+    "out": [
+      "duration/teacher/t30.npz",
+      "duration/teacher/t30.json"
+    ],
+    "ram": 2100,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "plant38.py"
+    ]
+  },
+  "durteacher_t31": {
+    "after": [
+      "n_targets"
+    ],
+    "args": [
+      "horizon_data38.py",
+      "label",
+      "t31"
+    ],
+    "cpu": 3,
+    "disk": 65,
+    "gpu": 0,
+    "out": [
+      "duration/teacher/t31.npz",
+      "duration/teacher/t31.json"
+    ],
+    "ram": 2100,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "plant38.py"
+    ]
+  }
+}
