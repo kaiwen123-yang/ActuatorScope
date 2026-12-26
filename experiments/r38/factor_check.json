@@ -1,0 +1,11 @@
+{
+  "arms": 147456,
+  "locked": "0146d914a3c1f18fd67064c723a6b5c70f2ecf7494f475760d38a545a4e0cdd8",
+  "outputs": {
+    "factor.csv": "ee80de51175166eebd7488a945e3db10f1444db90be96b35b49f224fd7dec271",
+    "factor_effects.csv": "eb7cfbb4840eeaa4073748dc07f2f1205b55898d690bd20ea4e21c5a1df0bb83",
+    "factor_gap.csv": "27082e96ac67a26a03ce87ef2906f9d497c7880b9a8fce0eac14daaa887367fb",
+    "factor_primary.csv": "3860e751e17fc11f975c4bee9cfa614a545f8b8b642c52d0bb4b356a386cae47"
+  },
+  "parents": 3072
+}
