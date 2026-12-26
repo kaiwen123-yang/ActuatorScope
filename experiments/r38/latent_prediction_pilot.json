@@ -1,0 +1,63 @@
+{
+  "cases": [
+    {
+      "histories": 16,
+      "method": "belief",
+      "prefix": 11
+    },
+    {
+      "histories": 16,
+      "method": "point",
+      "prefix": 11
+    },
+    {
+      "histories": 16,
+      "method": "nodiff",
+      "prefix": 11
+    },
+    {
+      "histories": 16,
+      "method": "neural",
+      "prefix": 11
+    },
+    {
+      "histories": 16,
+      "method": "history",
+      "prefix": 11
+    },
+    {
+      "histories": 16,
+      "method": "signals",
+      "prefix": 11
+    },
+    {
+      "histories": 16,
+      "method": "map",
+      "prefix": 11
+    },
+    {
+      "histories": 16,
+      "method": "collapse",
+      "prefix": 11
+    },
+    {
+      "histories": 16,
+      "method": "uniform",
+      "prefix": 11
+    },
+    {
+      "histories": 16,
+      "method": "zeroext",
+      "prefix": 11
+    },
+    {
+      "histories": 16,
+      "method": "blind4",
+      "prefix": 11
+    }
+  ],
+  "source": {
+    "tools/r38/latent_blind38.cu": "8bfb7f4e40591896109f43a24c76387e045899c837ba5e5b554b7901fa8568b3",
+    "tools/r38/latent_predict38.py": "62b11fef684a7d7c8f0f79c3af369aadc1e067c811e02bf7a5f3cc12050dcaa2"
+  }
+}

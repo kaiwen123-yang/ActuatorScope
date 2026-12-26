@@ -13,3 +13,11 @@ AS-R38N5 · [输入](latent_plan.md) · [训练和标签](latent_train.md) · [�
 ### 什么会改变判断
 
 如果完整传播只胜单世界回归而不能胜相同世界状态先平均后推进，多解不可单独宣称。若效应只靠新的内部训练标签，保留方法能力，另列未知真实驱动尚不可用的差距。若外矩幅度改进伴随无外矩时的误报或控制风险升高，保持原反例。A 的最终价值还需要已到证据改变赶得上的决策，C 则需要真实换令后的控制证明。评估时不得按隐藏标签切换算法。即便在已知动力学族全部获胜，也仍需在改变内部程序、时延规律或摩擦模型的对象上验证。
+
+## AS-R38N6 自动预报和独立积分已接通
+
+[输入锁与预测](../../tools/r38/latent_predict38.py) · [已发指令的无回包推进](../../tools/r38/latent_blind38.cu) · [独立反馈对象和评分](../../tools/r38/latent_score38.py) · [先导](latent_prediction_pilot.json) · [预报图](latent_forecast.json)
+
+- 6 个新模型加 5 个同权干预，均以初始化模型对未发生变化的 16 条先导历史做检查。改写第 12 拍起的目标，先前 11 拍的预报逐值不动；同历史各输出一致。blind4 刻意污染最后四拍回包与灰箱输入，在公共外环接管以前的确定命令预报、估计状态与组合质量逐值不变。从四拍前物理状态只推进已发令，再续算六拍，与一次推进十拍核对。首四拍没有消耗对照臂或未来真值。
+- 用旧 ordinary 已签收资料对 2,048 历史 × 3 律 × 50 拍重算。原来并行处理各律，本次分开处理，七通道及区间负担逐值相同。未使用新结果调试。新预测图 67 个方法及种子组合 × 8 个新组，536 份预报逐一核对输入与模型摘要，之后才允许真值评分。核验总计 78 作业 629 件输出。
+- 先运行 python -B tools/r38/latent_predict38.py pilot 和 python -B tools/r38/latent_score38.py check。已有清单无需重建。需要时运行 python -B tools/r38/latent_score38.py graph。在 D57 的 tmux 中以 python -Bu tools/r38/chain38.py after latent_train latent_forecast --slots 5 等上游全部核验再推进。最后用 python -B tools/r38/queue38.py verify latent_forecast。若上游失败，只在定位原因并核对原回执后接续。训练或预报进程不因运行时间长而停止。

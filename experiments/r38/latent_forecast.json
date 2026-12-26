@@ -1,0 +1,2871 @@
+{
+  "n_law_np_external": {
+    "after": [
+      "n_lock"
+    ],
+    "args": [
+      "latent_score38.py",
+      "np_external"
+    ],
+    "cpu": 2,
+    "disk": 56,
+    "gpu": 0,
+    "out": [
+      "latent/results/np_external.json",
+      "latent/results/np_external.npz"
+    ],
+    "ram": 3800,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "latent_score38.py",
+      "model38.py",
+      "plant38.py",
+      "predict38.py"
+    ]
+  },
+  "n_law_np_external_mix": {
+    "after": [
+      "n_lock"
+    ],
+    "args": [
+      "latent_score38.py",
+      "np_external_mix"
+    ],
+    "cpu": 2,
+    "disk": 56,
+    "gpu": 0,
+    "out": [
+      "latent/results/np_external_mix.json",
+      "latent/results/np_external_mix.npz"
+    ],
+    "ram": 3800,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "latent_score38.py",
+      "model38.py",
+      "plant38.py",
+      "predict38.py"
+    ]
+  },
+  "n_law_np_heavy": {
+    "after": [
+      "n_lock"
+    ],
+    "args": [
+      "latent_score38.py",
+      "np_heavy"
+    ],
+    "cpu": 2,
+    "disk": 56,
+    "gpu": 0,
+    "out": [
+      "latent/results/np_heavy.json",
+      "latent/results/np_heavy.npz"
+    ],
+    "ram": 3800,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "latent_score38.py",
+      "model38.py",
+      "plant38.py",
+      "predict38.py"
+    ]
+  },
+  "n_law_np_inertia": {
+    "after": [
+      "n_lock"
+    ],
+    "args": [
+      "latent_score38.py",
+      "np_inertia"
+    ],
+    "cpu": 2,
+    "disk": 56,
+    "gpu": 0,
+    "out": [
+      "latent/results/np_inertia.json",
+      "latent/results/np_inertia.npz"
+    ],
+    "ram": 3800,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "latent_score38.py",
+      "model38.py",
+      "plant38.py",
+      "predict38.py"
+    ]
+  },
+  "n_law_np_long": {
+    "after": [
+      "n_lock"
+    ],
+    "args": [
+      "latent_score38.py",
+      "np_long"
+    ],
+    "cpu": 2,
+    "disk": 56,
+    "gpu": 0,
+    "out": [
+      "latent/results/np_long.json",
+      "latent/results/np_long.npz"
+    ],
+    "ram": 3800,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "latent_score38.py",
+      "model38.py",
+      "plant38.py",
+      "predict38.py"
+    ]
+  },
+  "n_law_np_move": {
+    "after": [
+      "n_lock"
+    ],
+    "args": [
+      "latent_score38.py",
+      "np_move"
+    ],
+    "cpu": 2,
+    "disk": 56,
+    "gpu": 0,
+    "out": [
+      "latent/results/np_move.json",
+      "latent/results/np_move.npz"
+    ],
+    "ram": 3800,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "latent_score38.py",
+      "model38.py",
+      "plant38.py",
+      "predict38.py"
+    ]
+  },
+  "n_law_np_ordinary": {
+    "after": [
+      "n_lock"
+    ],
+    "args": [
+      "latent_score38.py",
+      "np_ordinary"
+    ],
+    "cpu": 2,
+    "disk": 56,
+    "gpu": 0,
+    "out": [
+      "latent/results/np_ordinary.json",
+      "latent/results/np_ordinary.npz"
+    ],
+    "ram": 3800,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "latent_score38.py",
+      "model38.py",
+      "plant38.py",
+      "predict38.py"
+    ]
+  },
+  "n_law_np_rest": {
+    "after": [
+      "n_lock"
+    ],
+    "args": [
+      "latent_score38.py",
+      "np_rest"
+    ],
+    "cpu": 2,
+    "disk": 56,
+    "gpu": 0,
+    "out": [
+      "latent/results/np_rest.json",
+      "latent/results/np_rest.npz"
+    ],
+    "ram": 3800,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "latent_score38.py",
+      "model38.py",
+      "plant38.py",
+      "predict38.py"
+    ]
+  },
+  "n_lock": {
+    "after": [
+      "nforecast_belief_6101",
+      "nforecast_belief_6102",
+      "nforecast_belief_6103",
+      "nforecast_point_6101",
+      "nforecast_point_6102",
+      "nforecast_point_6103",
+      "nforecast_nodiff_6101",
+      "nforecast_nodiff_6102",
+      "nforecast_nodiff_6103",
+      "nforecast_neural_6101",
+      "nforecast_neural_6102",
+      "nforecast_neural_6103",
+      "nforecast_history_6101",
+      "nforecast_history_6102",
+      "nforecast_history_6103",
+      "nforecast_signals_6101",
+      "nforecast_signals_6102",
+      "nforecast_signals_6103",
+      "nforecast_map_6101",
+      "nforecast_map_6102",
+      "nforecast_map_6103",
+      "nforecast_collapse_6101",
+      "nforecast_collapse_6102",
+      "nforecast_collapse_6103",
+      "nforecast_uniform_6101",
+      "nforecast_uniform_6102",
+      "nforecast_uniform_6103",
+      "nforecast_zeroext_6101",
+      "nforecast_zeroext_6102",
+      "nforecast_zeroext_6103",
+      "nforecast_blind4_6101",
+      "nforecast_blind4_6102",
+      "nforecast_blind4_6103",
+      "nforecast_joint_6101",
+      "nforecast_joint_6102",
+      "nforecast_joint_6103",
+      "nforecast_plain_6101",
+      "nforecast_plain_6102",
+      "nforecast_plain_6103",
+      "nforecast_direct_6101",
+      "nforecast_direct_6102",
+      "nforecast_direct_6103",
+      "nforecast_unpaired_6101",
+      "nforecast_unpaired_6102",
+      "nforecast_unpaired_6103",
+      "nforecast_gru_6101",
+      "nforecast_gru_6102",
+      "nforecast_gru_6103",
+      "nforecast_retain_6101",
+      "nforecast_retain_6102",
+      "nforecast_retain_6103",
+      "nforecast_fixedmass_6101",
+      "nforecast_fixedmass_6102",
+      "nforecast_fixedmass_6103",
+      "nforecast_port_6101",
+      "nforecast_port_6102",
+      "nforecast_port_6103",
+      "nforecast_gru37_6101",
+      "nforecast_gru37_6102",
+      "nforecast_gru37_6103",
+      "nforecast_full_6101",
+      "nforecast_full_6102",
+      "nforecast_full_6103",
+      "nforecast_equal_5011",
+      "nforecast_equal_5012",
+      "nforecast_equal_5013",
+      "nforecast_cloud_0"
+    ],
+    "args": [
+      "latent_predict38.py",
+      "lock"
+    ],
+    "cpu": 1,
+    "disk": 16,
+    "gpu": 0,
+    "out": [
+      "latent/pred/locked.json"
+    ],
+    "ram": 4200,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "model38.py",
+      "predict38.py"
+    ]
+  },
+  "n_score": {
+    "after": [
+      "n_law_np_ordinary",
+      "n_law_np_heavy",
+      "n_law_np_rest",
+      "n_law_np_move",
+      "n_law_np_long",
+      "n_law_np_inertia",
+      "n_law_np_external",
+      "n_law_np_external_mix"
+    ],
+    "args": [
+      "latent_score38.py",
+      "score"
+    ],
+    "cpu": 1,
+    "disk": 16,
+    "gpu": 0,
+    "out": [
+      "latent/results/latent_prediction.csv",
+      "latent/results/latent_primary.csv",
+      "latent/results/latent_more.csv",
+      "latent/results/latent_zero.csv",
+      "latent/results/latent_force.csv",
+      "latent/results/latent_reliability.csv",
+      "latent/results/latent_age.csv",
+      "latent/results/latent_seeds.csv"
+    ],
+    "ram": 4900,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "latent_score38.py",
+      "model38.py",
+      "predict38.py",
+      "score38.py"
+    ]
+  },
+  "nforecast_belief_6101": {
+    "after": [
+      "nforecast_pilot",
+      "nmodel_belief_6101"
+    ],
+    "args": [
+      "latent_predict38.py",
+      "belief",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 160,
+    "gpu": 7300,
+    "out": [
+      "latent/pred/belief_6101_np_ordinary.npz",
+      "latent/pred/belief_6101_np_heavy.npz",
+      "latent/pred/belief_6101_np_rest.npz",
+      "latent/pred/belief_6101_np_move.npz",
+      "latent/pred/belief_6101_np_long.npz",
+      "latent/pred/belief_6101_np_inertia.npz",
+      "latent/pred/belief_6101_np_external.npz",
+      "latent/pred/belief_6101_np_external_mix.npz",
+      "latent/pred/belief_6101.json"
+    ],
+    "ram": 4200,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "model38.py",
+      "predict38.py"
+    ]
+  },
+  "nforecast_belief_6102": {
+    "after": [
+      "nforecast_pilot",
+      "nmodel_belief_6102"
+    ],
+    "args": [
+      "latent_predict38.py",
+      "belief",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 160,
+    "gpu": 7300,
+    "out": [
+      "latent/pred/belief_6102_np_ordinary.npz",
+      "latent/pred/belief_6102_np_heavy.npz",
+      "latent/pred/belief_6102_np_rest.npz",
+      "latent/pred/belief_6102_np_move.npz",
+      "latent/pred/belief_6102_np_long.npz",
+      "latent/pred/belief_6102_np_inertia.npz",
+      "latent/pred/belief_6102_np_external.npz",
+      "latent/pred/belief_6102_np_external_mix.npz",
+      "latent/pred/belief_6102.json"
+    ],
+    "ram": 4200,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "model38.py",
+      "predict38.py"
+    ]
+  },
+  "nforecast_belief_6103": {
+    "after": [
+      "nforecast_pilot",
+      "nmodel_belief_6103"
+    ],
+    "args": [
+      "latent_predict38.py",
+      "belief",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 160,
+    "gpu": 7300,
+    "out": [
+      "latent/pred/belief_6103_np_ordinary.npz",
+      "latent/pred/belief_6103_np_heavy.npz",
+      "latent/pred/belief_6103_np_rest.npz",
+      "latent/pred/belief_6103_np_move.npz",
+      "latent/pred/belief_6103_np_long.npz",
+      "latent/pred/belief_6103_np_inertia.npz",
+      "latent/pred/belief_6103_np_external.npz",
+      "latent/pred/belief_6103_np_external_mix.npz",
+      "latent/pred/belief_6103.json"
+    ],
+    "ram": 4200,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "model38.py",
+      "predict38.py"
+    ]
+  },
+  "nforecast_blind4_6101": {
+    "after": [
+      "nforecast_pilot",
+      "nmodel_belief_6101"
+    ],
+    "args": [
+      "latent_predict38.py",
+      "blind4",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 160,
+    "gpu": 7300,
+    "out": [
+      "latent/pred/blind4_6101_np_ordinary.npz",
+      "latent/pred/blind4_6101_np_heavy.npz",
+      "latent/pred/blind4_6101_np_rest.npz",
+      "latent/pred/blind4_6101_np_move.npz",
+      "latent/pred/blind4_6101_np_long.npz",
+      "latent/pred/blind4_6101_np_inertia.npz",
+      "latent/pred/blind4_6101_np_external.npz",
+      "latent/pred/blind4_6101_np_external_mix.npz",
+      "latent/pred/blind4_6101.json"
+    ],
+    "ram": 4200,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "model38.py",
+      "predict38.py"
+    ]
+  },
+  "nforecast_blind4_6102": {
+    "after": [
+      "nforecast_pilot",
+      "nmodel_belief_6102"
+    ],
+    "args": [
+      "latent_predict38.py",
+      "blind4",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 160,
+    "gpu": 7300,
+    "out": [
+      "latent/pred/blind4_6102_np_ordinary.npz",
+      "latent/pred/blind4_6102_np_heavy.npz",
+      "latent/pred/blind4_6102_np_rest.npz",
+      "latent/pred/blind4_6102_np_move.npz",
+      "latent/pred/blind4_6102_np_long.npz",
+      "latent/pred/blind4_6102_np_inertia.npz",
+      "latent/pred/blind4_6102_np_external.npz",
+      "latent/pred/blind4_6102_np_external_mix.npz",
+      "latent/pred/blind4_6102.json"
+    ],
+    "ram": 4200,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "model38.py",
+      "predict38.py"
+    ]
+  },
+  "nforecast_blind4_6103": {
+    "after": [
+      "nforecast_pilot",
+      "nmodel_belief_6103"
+    ],
+    "args": [
+      "latent_predict38.py",
+      "blind4",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 160,
+    "gpu": 7300,
+    "out": [
+      "latent/pred/blind4_6103_np_ordinary.npz",
+      "latent/pred/blind4_6103_np_heavy.npz",
+      "latent/pred/blind4_6103_np_rest.npz",
+      "latent/pred/blind4_6103_np_move.npz",
+      "latent/pred/blind4_6103_np_long.npz",
+      "latent/pred/blind4_6103_np_inertia.npz",
+      "latent/pred/blind4_6103_np_external.npz",
+      "latent/pred/blind4_6103_np_external_mix.npz",
+      "latent/pred/blind4_6103.json"
+    ],
+    "ram": 4200,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "model38.py",
+      "predict38.py"
+    ]
+  },
+  "nforecast_cloud_0": {
+    "after": [
+      "nforecast_pilot"
+    ],
+    "args": [
+      "latent_predict38.py",
+      "cloud",
+      "0"
+    ],
+    "cpu": 1,
+    "disk": 160,
+    "gpu": 7300,
+    "out": [
+      "latent/pred/cloud_0_np_ordinary.npz",
+      "latent/pred/cloud_0_np_heavy.npz",
+      "latent/pred/cloud_0_np_rest.npz",
+      "latent/pred/cloud_0_np_move.npz",
+      "latent/pred/cloud_0_np_long.npz",
+      "latent/pred/cloud_0_np_inertia.npz",
+      "latent/pred/cloud_0_np_external.npz",
+      "latent/pred/cloud_0_np_external_mix.npz",
+      "latent/pred/cloud_0.json"
+    ],
+    "ram": 4200,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "model38.py",
+      "predict38.py"
+    ]
+  },
+  "nforecast_collapse_6101": {
+    "after": [
+      "nforecast_pilot",
+      "nmodel_belief_6101"
+    ],
+    "args": [
+      "latent_predict38.py",
+      "collapse",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 160,
+    "gpu": 7300,
+    "out": [
+      "latent/pred/collapse_6101_np_ordinary.npz",
+      "latent/pred/collapse_6101_np_heavy.npz",
+      "latent/pred/collapse_6101_np_rest.npz",
+      "latent/pred/collapse_6101_np_move.npz",
+      "latent/pred/collapse_6101_np_long.npz",
+      "latent/pred/collapse_6101_np_inertia.npz",
+      "latent/pred/collapse_6101_np_external.npz",
+      "latent/pred/collapse_6101_np_external_mix.npz",
+      "latent/pred/collapse_6101.json"
+    ],
+    "ram": 4200,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "model38.py",
+      "predict38.py"
+    ]
+  },
+  "nforecast_collapse_6102": {
+    "after": [
+      "nforecast_pilot",
+      "nmodel_belief_6102"
+    ],
+    "args": [
+      "latent_predict38.py",
+      "collapse",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 160,
+    "gpu": 7300,
+    "out": [
+      "latent/pred/collapse_6102_np_ordinary.npz",
+      "latent/pred/collapse_6102_np_heavy.npz",
+      "latent/pred/collapse_6102_np_rest.npz",
+      "latent/pred/collapse_6102_np_move.npz",
+      "latent/pred/collapse_6102_np_long.npz",
+      "latent/pred/collapse_6102_np_inertia.npz",
+      "latent/pred/collapse_6102_np_external.npz",
+      "latent/pred/collapse_6102_np_external_mix.npz",
+      "latent/pred/collapse_6102.json"
+    ],
+    "ram": 4200,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "model38.py",
+      "predict38.py"
+    ]
+  },
+  "nforecast_collapse_6103": {
+    "after": [
+      "nforecast_pilot",
+      "nmodel_belief_6103"
+    ],
+    "args": [
+      "latent_predict38.py",
+      "collapse",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 160,
+    "gpu": 7300,
+    "out": [
+      "latent/pred/collapse_6103_np_ordinary.npz",
+      "latent/pred/collapse_6103_np_heavy.npz",
+      "latent/pred/collapse_6103_np_rest.npz",
+      "latent/pred/collapse_6103_np_move.npz",
+      "latent/pred/collapse_6103_np_long.npz",
+      "latent/pred/collapse_6103_np_inertia.npz",
+      "latent/pred/collapse_6103_np_external.npz",
+      "latent/pred/collapse_6103_np_external_mix.npz",
+      "latent/pred/collapse_6103.json"
+    ],
+    "ram": 4200,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "model38.py",
+      "predict38.py"
+    ]
+  },
+  "nforecast_direct_6101": {
+    "after": [
+      "nforecast_pilot",
+      "train_6101_2_direct"
+    ],
+    "args": [
+      "latent_predict38.py",
+      "direct",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 160,
+    "gpu": 7300,
+    "out": [
+      "latent/pred/direct_6101_np_ordinary.npz",
+      "latent/pred/direct_6101_np_heavy.npz",
+      "latent/pred/direct_6101_np_rest.npz",
+      "latent/pred/direct_6101_np_move.npz",
+      "latent/pred/direct_6101_np_long.npz",
+      "latent/pred/direct_6101_np_inertia.npz",
+      "latent/pred/direct_6101_np_external.npz",
+      "latent/pred/direct_6101_np_external_mix.npz",
+      "latent/pred/direct_6101.json"
+    ],
+    "ram": 4200,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "model38.py",
+      "predict38.py"
+    ]
+  },
+  "nforecast_direct_6102": {
+    "after": [
+      "nforecast_pilot",
+      "train_6102_2_direct"
+    ],
+    "args": [
+      "latent_predict38.py",
+      "direct",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 160,
+    "gpu": 7300,
+    "out": [
+      "latent/pred/direct_6102_np_ordinary.npz",
+      "latent/pred/direct_6102_np_heavy.npz",
+      "latent/pred/direct_6102_np_rest.npz",
+      "latent/pred/direct_6102_np_move.npz",
+      "latent/pred/direct_6102_np_long.npz",
+      "latent/pred/direct_6102_np_inertia.npz",
+      "latent/pred/direct_6102_np_external.npz",
+      "latent/pred/direct_6102_np_external_mix.npz",
+      "latent/pred/direct_6102.json"
+    ],
+    "ram": 4200,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "model38.py",
+      "predict38.py"
+    ]
+  },
+  "nforecast_direct_6103": {
+    "after": [
+      "nforecast_pilot",
+      "train_6103_2_direct"
+    ],
+    "args": [
+      "latent_predict38.py",
+      "direct",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 160,
+    "gpu": 7300,
+    "out": [
+      "latent/pred/direct_6103_np_ordinary.npz",
+      "latent/pred/direct_6103_np_heavy.npz",
+      "latent/pred/direct_6103_np_rest.npz",
+      "latent/pred/direct_6103_np_move.npz",
+      "latent/pred/direct_6103_np_long.npz",
+      "latent/pred/direct_6103_np_inertia.npz",
+      "latent/pred/direct_6103_np_external.npz",
+      "latent/pred/direct_6103_np_external_mix.npz",
+      "latent/pred/direct_6103.json"
+    ],
+    "ram": 4200,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "model38.py",
+      "predict38.py"
+    ]
+  },
+  "nforecast_equal_5011": {
+    "after": [
+      "nforecast_pilot"
+    ],
+    "args": [
+      "latent_predict38.py",
+      "equal",
+      "5011"
+    ],
+    "cpu": 1,
+    "disk": 160,
+    "gpu": 7300,
+    "out": [
+      "latent/pred/equal_5011_np_ordinary.npz",
+      "latent/pred/equal_5011_np_heavy.npz",
+      "latent/pred/equal_5011_np_rest.npz",
+      "latent/pred/equal_5011_np_move.npz",
+      "latent/pred/equal_5011_np_long.npz",
+      "latent/pred/equal_5011_np_inertia.npz",
+      "latent/pred/equal_5011_np_external.npz",
+      "latent/pred/equal_5011_np_external_mix.npz",
+      "latent/pred/equal_5011.json"
+    ],
+    "ram": 4200,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "model38.py",
+      "predict38.py"
+    ]
+  },
+  "nforecast_equal_5012": {
+    "after": [
+      "nforecast_pilot"
+    ],
+    "args": [
+      "latent_predict38.py",
+      "equal",
+      "5012"
+    ],
+    "cpu": 1,
+    "disk": 160,
+    "gpu": 7300,
+    "out": [
+      "latent/pred/equal_5012_np_ordinary.npz",
+      "latent/pred/equal_5012_np_heavy.npz",
+      "latent/pred/equal_5012_np_rest.npz",
+      "latent/pred/equal_5012_np_move.npz",
+      "latent/pred/equal_5012_np_long.npz",
+      "latent/pred/equal_5012_np_inertia.npz",
+      "latent/pred/equal_5012_np_external.npz",
+      "latent/pred/equal_5012_np_external_mix.npz",
+      "latent/pred/equal_5012.json"
+    ],
+    "ram": 4200,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "model38.py",
+      "predict38.py"
+    ]
+  },
+  "nforecast_equal_5013": {
+    "after": [
+      "nforecast_pilot"
+    ],
+    "args": [
+      "latent_predict38.py",
+      "equal",
+      "5013"
+    ],
+    "cpu": 1,
+    "disk": 160,
+    "gpu": 7300,
+    "out": [
+      "latent/pred/equal_5013_np_ordinary.npz",
+      "latent/pred/equal_5013_np_heavy.npz",
+      "latent/pred/equal_5013_np_rest.npz",
+      "latent/pred/equal_5013_np_move.npz",
+      "latent/pred/equal_5013_np_long.npz",
+      "latent/pred/equal_5013_np_inertia.npz",
+      "latent/pred/equal_5013_np_external.npz",
+      "latent/pred/equal_5013_np_external_mix.npz",
+      "latent/pred/equal_5013.json"
+    ],
+    "ram": 4200,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "model38.py",
+      "predict38.py"
+    ]
+  },
+  "nforecast_fixedmass_6101": {
+    "after": [
+      "nforecast_pilot",
+      "train_6101_6_fixedmass"
+    ],
+    "args": [
+      "latent_predict38.py",
+      "fixedmass",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 160,
+    "gpu": 7300,
+    "out": [
+      "latent/pred/fixedmass_6101_np_ordinary.npz",
+      "latent/pred/fixedmass_6101_np_heavy.npz",
+      "latent/pred/fixedmass_6101_np_rest.npz",
+      "latent/pred/fixedmass_6101_np_move.npz",
+      "latent/pred/fixedmass_6101_np_long.npz",
+      "latent/pred/fixedmass_6101_np_inertia.npz",
+      "latent/pred/fixedmass_6101_np_external.npz",
+      "latent/pred/fixedmass_6101_np_external_mix.npz",
+      "latent/pred/fixedmass_6101.json"
+    ],
+    "ram": 4200,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "model38.py",
+      "predict38.py"
+    ]
+  },
+  "nforecast_fixedmass_6102": {
+    "after": [
+      "nforecast_pilot",
+      "train_6102_6_fixedmass"
+    ],
+    "args": [
+      "latent_predict38.py",
+      "fixedmass",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 160,
+    "gpu": 7300,
+    "out": [
+      "latent/pred/fixedmass_6102_np_ordinary.npz",
+      "latent/pred/fixedmass_6102_np_heavy.npz",
+      "latent/pred/fixedmass_6102_np_rest.npz",
+      "latent/pred/fixedmass_6102_np_move.npz",
+      "latent/pred/fixedmass_6102_np_long.npz",
+      "latent/pred/fixedmass_6102_np_inertia.npz",
+      "latent/pred/fixedmass_6102_np_external.npz",
+      "latent/pred/fixedmass_6102_np_external_mix.npz",
+      "latent/pred/fixedmass_6102.json"
+    ],
+    "ram": 4200,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "model38.py",
+      "predict38.py"
+    ]
+  },
+  "nforecast_fixedmass_6103": {
+    "after": [
+      "nforecast_pilot",
+      "train_6103_6_fixedmass"
+    ],
+    "args": [
+      "latent_predict38.py",
+      "fixedmass",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 160,
+    "gpu": 7300,
+    "out": [
+      "latent/pred/fixedmass_6103_np_ordinary.npz",
+      "latent/pred/fixedmass_6103_np_heavy.npz",
+      "latent/pred/fixedmass_6103_np_rest.npz",
+      "latent/pred/fixedmass_6103_np_move.npz",
+      "latent/pred/fixedmass_6103_np_long.npz",
+      "latent/pred/fixedmass_6103_np_inertia.npz",
+      "latent/pred/fixedmass_6103_np_external.npz",
+      "latent/pred/fixedmass_6103_np_external_mix.npz",
+      "latent/pred/fixedmass_6103.json"
+    ],
+    "ram": 4200,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "model38.py",
+      "predict38.py"
+    ]
+  },
+  "nforecast_full_6101": {
+    "after": [
+      "nforecast_pilot"
+    ],
+    "args": [
+      "latent_predict38.py",
+      "full",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 160,
+    "gpu": 7300,
+    "out": [
+      "latent/pred/full_6101_np_ordinary.npz",
+      "latent/pred/full_6101_np_heavy.npz",
+      "latent/pred/full_6101_np_rest.npz",
+      "latent/pred/full_6101_np_move.npz",
+      "latent/pred/full_6101_np_long.npz",
+      "latent/pred/full_6101_np_inertia.npz",
+      "latent/pred/full_6101_np_external.npz",
+      "latent/pred/full_6101_np_external_mix.npz",
+      "latent/pred/full_6101.json"
+    ],
+    "ram": 4200,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "model38.py",
+      "predict38.py"
+    ]
+  },
+  "nforecast_full_6102": {
+    "after": [
+      "nforecast_pilot"
+    ],
+    "args": [
+      "latent_predict38.py",
+      "full",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 160,
+    "gpu": 7300,
+    "out": [
+      "latent/pred/full_6102_np_ordinary.npz",
+      "latent/pred/full_6102_np_heavy.npz",
+      "latent/pred/full_6102_np_rest.npz",
+      "latent/pred/full_6102_np_move.npz",
+      "latent/pred/full_6102_np_long.npz",
+      "latent/pred/full_6102_np_inertia.npz",
+      "latent/pred/full_6102_np_external.npz",
+      "latent/pred/full_6102_np_external_mix.npz",
+      "latent/pred/full_6102.json"
+    ],
+    "ram": 4200,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "model38.py",
+      "predict38.py"
+    ]
+  },
+  "nforecast_full_6103": {
+    "after": [
+      "nforecast_pilot"
+    ],
+    "args": [
+      "latent_predict38.py",
+      "full",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 160,
+    "gpu": 7300,
+    "out": [
+      "latent/pred/full_6103_np_ordinary.npz",
+      "latent/pred/full_6103_np_heavy.npz",
+      "latent/pred/full_6103_np_rest.npz",
+      "latent/pred/full_6103_np_move.npz",
+      "latent/pred/full_6103_np_long.npz",
+      "latent/pred/full_6103_np_inertia.npz",
+      "latent/pred/full_6103_np_external.npz",
+      "latent/pred/full_6103_np_external_mix.npz",
+      "latent/pred/full_6103.json"
+    ],
+    "ram": 4200,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "model38.py",
+      "predict38.py"
+    ]
+  },
+  "nforecast_gru37_6101": {
+    "after": [
+      "nforecast_pilot"
+    ],
+    "args": [
+      "latent_predict38.py",
+      "gru37",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 160,
+    "gpu": 7300,
+    "out": [
+      "latent/pred/gru37_6101_np_ordinary.npz",
+      "latent/pred/gru37_6101_np_heavy.npz",
+      "latent/pred/gru37_6101_np_rest.npz",
+      "latent/pred/gru37_6101_np_move.npz",
+      "latent/pred/gru37_6101_np_long.npz",
+      "latent/pred/gru37_6101_np_inertia.npz",
+      "latent/pred/gru37_6101_np_external.npz",
+      "latent/pred/gru37_6101_np_external_mix.npz",
+      "latent/pred/gru37_6101.json"
+    ],
+    "ram": 4200,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "model38.py",
+      "predict38.py"
+    ]
+  },
+  "nforecast_gru37_6102": {
+    "after": [
+      "nforecast_pilot"
+    ],
+    "args": [
+      "latent_predict38.py",
+      "gru37",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 160,
+    "gpu": 7300,
+    "out": [
+      "latent/pred/gru37_6102_np_ordinary.npz",
+      "latent/pred/gru37_6102_np_heavy.npz",
+      "latent/pred/gru37_6102_np_rest.npz",
+      "latent/pred/gru37_6102_np_move.npz",
+      "latent/pred/gru37_6102_np_long.npz",
+      "latent/pred/gru37_6102_np_inertia.npz",
+      "latent/pred/gru37_6102_np_external.npz",
+      "latent/pred/gru37_6102_np_external_mix.npz",
+      "latent/pred/gru37_6102.json"
+    ],
+    "ram": 4200,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "model38.py",
+      "predict38.py"
+    ]
+  },
+  "nforecast_gru37_6103": {
+    "after": [
+      "nforecast_pilot"
+    ],
+    "args": [
+      "latent_predict38.py",
+      "gru37",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 160,
+    "gpu": 7300,
+    "out": [
+      "latent/pred/gru37_6103_np_ordinary.npz",
+      "latent/pred/gru37_6103_np_heavy.npz",
+      "latent/pred/gru37_6103_np_rest.npz",
+      "latent/pred/gru37_6103_np_move.npz",
+      "latent/pred/gru37_6103_np_long.npz",
+      "latent/pred/gru37_6103_np_inertia.npz",
+      "latent/pred/gru37_6103_np_external.npz",
+      "latent/pred/gru37_6103_np_external_mix.npz",
+      "latent/pred/gru37_6103.json"
+    ],
+    "ram": 4200,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "model38.py",
+      "predict38.py"
+    ]
+  },
+  "nforecast_gru_6101": {
+    "after": [
+      "nforecast_pilot",
+      "train_6101_4_gru"
+    ],
+    "args": [
+      "latent_predict38.py",
+      "gru",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 160,
+    "gpu": 7300,
+    "out": [
+      "latent/pred/gru_6101_np_ordinary.npz",
+      "latent/pred/gru_6101_np_heavy.npz",
+      "latent/pred/gru_6101_np_rest.npz",
+      "latent/pred/gru_6101_np_move.npz",
+      "latent/pred/gru_6101_np_long.npz",
+      "latent/pred/gru_6101_np_inertia.npz",
+      "latent/pred/gru_6101_np_external.npz",
+      "latent/pred/gru_6101_np_external_mix.npz",
+      "latent/pred/gru_6101.json"
+    ],
+    "ram": 4200,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "model38.py",
+      "predict38.py"
+    ]
+  },
+  "nforecast_gru_6102": {
+    "after": [
+      "nforecast_pilot",
+      "train_6102_4_gru"
+    ],
+    "args": [
+      "latent_predict38.py",
+      "gru",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 160,
+    "gpu": 7300,
+    "out": [
+      "latent/pred/gru_6102_np_ordinary.npz",
+      "latent/pred/gru_6102_np_heavy.npz",
+      "latent/pred/gru_6102_np_rest.npz",
+      "latent/pred/gru_6102_np_move.npz",
+      "latent/pred/gru_6102_np_long.npz",
+      "latent/pred/gru_6102_np_inertia.npz",
+      "latent/pred/gru_6102_np_external.npz",
+      "latent/pred/gru_6102_np_external_mix.npz",
+      "latent/pred/gru_6102.json"
+    ],
+    "ram": 4200,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "model38.py",
+      "predict38.py"
+    ]
+  },
+  "nforecast_gru_6103": {
+    "after": [
+      "nforecast_pilot",
+      "train_6103_4_gru"
+    ],
+    "args": [
+      "latent_predict38.py",
+      "gru",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 160,
+    "gpu": 7300,
+    "out": [
+      "latent/pred/gru_6103_np_ordinary.npz",
+      "latent/pred/gru_6103_np_heavy.npz",
+      "latent/pred/gru_6103_np_rest.npz",
+      "latent/pred/gru_6103_np_move.npz",
+      "latent/pred/gru_6103_np_long.npz",
+      "latent/pred/gru_6103_np_inertia.npz",
+      "latent/pred/gru_6103_np_external.npz",
+      "latent/pred/gru_6103_np_external_mix.npz",
+      "latent/pred/gru_6103.json"
+    ],
+    "ram": 4200,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "model38.py",
+      "predict38.py"
+    ]
+  },
+  "nforecast_history_6101": {
+    "after": [
+      "nforecast_pilot",
+      "nmodel_history_6101"
+    ],
+    "args": [
+      "latent_predict38.py",
+      "history",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 160,
+    "gpu": 7300,
+    "out": [
+      "latent/pred/history_6101_np_ordinary.npz",
+      "latent/pred/history_6101_np_heavy.npz",
+      "latent/pred/history_6101_np_rest.npz",
+      "latent/pred/history_6101_np_move.npz",
+      "latent/pred/history_6101_np_long.npz",
+      "latent/pred/history_6101_np_inertia.npz",
+      "latent/pred/history_6101_np_external.npz",
+      "latent/pred/history_6101_np_external_mix.npz",
+      "latent/pred/history_6101.json"
+    ],
+    "ram": 4200,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "model38.py",
+      "predict38.py"
+    ]
+  },
+  "nforecast_history_6102": {
+    "after": [
+      "nforecast_pilot",
+      "nmodel_history_6102"
+    ],
+    "args": [
+      "latent_predict38.py",
+      "history",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 160,
+    "gpu": 7300,
+    "out": [
+      "latent/pred/history_6102_np_ordinary.npz",
+      "latent/pred/history_6102_np_heavy.npz",
+      "latent/pred/history_6102_np_rest.npz",
+      "latent/pred/history_6102_np_move.npz",
+      "latent/pred/history_6102_np_long.npz",
+      "latent/pred/history_6102_np_inertia.npz",
+      "latent/pred/history_6102_np_external.npz",
+      "latent/pred/history_6102_np_external_mix.npz",
+      "latent/pred/history_6102.json"
+    ],
+    "ram": 4200,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "model38.py",
+      "predict38.py"
+    ]
+  },
+  "nforecast_history_6103": {
+    "after": [
+      "nforecast_pilot",
+      "nmodel_history_6103"
+    ],
+    "args": [
+      "latent_predict38.py",
+      "history",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 160,
+    "gpu": 7300,
+    "out": [
+      "latent/pred/history_6103_np_ordinary.npz",
+      "latent/pred/history_6103_np_heavy.npz",
+      "latent/pred/history_6103_np_rest.npz",
+      "latent/pred/history_6103_np_move.npz",
+      "latent/pred/history_6103_np_long.npz",
+      "latent/pred/history_6103_np_inertia.npz",
+      "latent/pred/history_6103_np_external.npz",
+      "latent/pred/history_6103_np_external_mix.npz",
+      "latent/pred/history_6103.json"
+    ],
+    "ram": 4200,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "model38.py",
+      "predict38.py"
+    ]
+  },
+  "nforecast_joint_6101": {
+    "after": [
+      "nforecast_pilot",
+      "train_6101_0_joint"
+    ],
+    "args": [
+      "latent_predict38.py",
+      "joint",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 160,
+    "gpu": 7300,
+    "out": [
+      "latent/pred/joint_6101_np_ordinary.npz",
+      "latent/pred/joint_6101_np_heavy.npz",
+      "latent/pred/joint_6101_np_rest.npz",
+      "latent/pred/joint_6101_np_move.npz",
+      "latent/pred/joint_6101_np_long.npz",
+      "latent/pred/joint_6101_np_inertia.npz",
+      "latent/pred/joint_6101_np_external.npz",
+      "latent/pred/joint_6101_np_external_mix.npz",
+      "latent/pred/joint_6101.json"
+    ],
+    "ram": 4200,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "model38.py",
+      "predict38.py"
+    ]
+  },
+  "nforecast_joint_6102": {
+    "after": [
+      "nforecast_pilot",
+      "train_6102_0_joint"
+    ],
+    "args": [
+      "latent_predict38.py",
+      "joint",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 160,
+    "gpu": 7300,
+    "out": [
+      "latent/pred/joint_6102_np_ordinary.npz",
+      "latent/pred/joint_6102_np_heavy.npz",
+      "latent/pred/joint_6102_np_rest.npz",
+      "latent/pred/joint_6102_np_move.npz",
+      "latent/pred/joint_6102_np_long.npz",
+      "latent/pred/joint_6102_np_inertia.npz",
+      "latent/pred/joint_6102_np_external.npz",
+      "latent/pred/joint_6102_np_external_mix.npz",
+      "latent/pred/joint_6102.json"
+    ],
+    "ram": 4200,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "model38.py",
+      "predict38.py"
+    ]
+  },
+  "nforecast_joint_6103": {
+    "after": [
+      "nforecast_pilot",
+      "train_6103_0_joint"
+    ],
+    "args": [
+      "latent_predict38.py",
+      "joint",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 160,
+    "gpu": 7300,
+    "out": [
+      "latent/pred/joint_6103_np_ordinary.npz",
+      "latent/pred/joint_6103_np_heavy.npz",
+      "latent/pred/joint_6103_np_rest.npz",
+      "latent/pred/joint_6103_np_move.npz",
+      "latent/pred/joint_6103_np_long.npz",
+      "latent/pred/joint_6103_np_inertia.npz",
+      "latent/pred/joint_6103_np_external.npz",
+      "latent/pred/joint_6103_np_external_mix.npz",
+      "latent/pred/joint_6103.json"
+    ],
+    "ram": 4200,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "model38.py",
+      "predict38.py"
+    ]
+  },
+  "nforecast_map_6101": {
+    "after": [
+      "nforecast_pilot",
+      "nmodel_belief_6101"
+    ],
+    "args": [
+      "latent_predict38.py",
+      "map",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 160,
+    "gpu": 7300,
+    "out": [
+      "latent/pred/map_6101_np_ordinary.npz",
+      "latent/pred/map_6101_np_heavy.npz",
+      "latent/pred/map_6101_np_rest.npz",
+      "latent/pred/map_6101_np_move.npz",
+      "latent/pred/map_6101_np_long.npz",
+      "latent/pred/map_6101_np_inertia.npz",
+      "latent/pred/map_6101_np_external.npz",
+      "latent/pred/map_6101_np_external_mix.npz",
+      "latent/pred/map_6101.json"
+    ],
+    "ram": 4200,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "model38.py",
+      "predict38.py"
+    ]
+  },
+  "nforecast_map_6102": {
+    "after": [
+      "nforecast_pilot",
+      "nmodel_belief_6102"
+    ],
+    "args": [
+      "latent_predict38.py",
+      "map",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 160,
+    "gpu": 7300,
+    "out": [
+      "latent/pred/map_6102_np_ordinary.npz",
+      "latent/pred/map_6102_np_heavy.npz",
+      "latent/pred/map_6102_np_rest.npz",
+      "latent/pred/map_6102_np_move.npz",
+      "latent/pred/map_6102_np_long.npz",
+      "latent/pred/map_6102_np_inertia.npz",
+      "latent/pred/map_6102_np_external.npz",
+      "latent/pred/map_6102_np_external_mix.npz",
+      "latent/pred/map_6102.json"
+    ],
+    "ram": 4200,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "model38.py",
+      "predict38.py"
+    ]
+  },
+  "nforecast_map_6103": {
+    "after": [
+      "nforecast_pilot",
+      "nmodel_belief_6103"
+    ],
+    "args": [
+      "latent_predict38.py",
+      "map",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 160,
+    "gpu": 7300,
+    "out": [
+      "latent/pred/map_6103_np_ordinary.npz",
+      "latent/pred/map_6103_np_heavy.npz",
+      "latent/pred/map_6103_np_rest.npz",
+      "latent/pred/map_6103_np_move.npz",
+      "latent/pred/map_6103_np_long.npz",
+      "latent/pred/map_6103_np_inertia.npz",
+      "latent/pred/map_6103_np_external.npz",
+      "latent/pred/map_6103_np_external_mix.npz",
+      "latent/pred/map_6103.json"
+    ],
+    "ram": 4200,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "model38.py",
+      "predict38.py"
+    ]
+  },
+  "nforecast_neural_6101": {
+    "after": [
+      "nforecast_pilot",
+      "nmodel_neural_6101"
+    ],
+    "args": [
+      "latent_predict38.py",
+      "neural",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 160,
+    "gpu": 7300,
+    "out": [
+      "latent/pred/neural_6101_np_ordinary.npz",
+      "latent/pred/neural_6101_np_heavy.npz",
+      "latent/pred/neural_6101_np_rest.npz",
+      "latent/pred/neural_6101_np_move.npz",
+      "latent/pred/neural_6101_np_long.npz",
+      "latent/pred/neural_6101_np_inertia.npz",
+      "latent/pred/neural_6101_np_external.npz",
+      "latent/pred/neural_6101_np_external_mix.npz",
+      "latent/pred/neural_6101.json"
+    ],
+    "ram": 4200,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "model38.py",
+      "predict38.py"
+    ]
+  },
+  "nforecast_neural_6102": {
+    "after": [
+      "nforecast_pilot",
+      "nmodel_neural_6102"
+    ],
+    "args": [
+      "latent_predict38.py",
+      "neural",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 160,
+    "gpu": 7300,
+    "out": [
+      "latent/pred/neural_6102_np_ordinary.npz",
+      "latent/pred/neural_6102_np_heavy.npz",
+      "latent/pred/neural_6102_np_rest.npz",
+      "latent/pred/neural_6102_np_move.npz",
+      "latent/pred/neural_6102_np_long.npz",
+      "latent/pred/neural_6102_np_inertia.npz",
+      "latent/pred/neural_6102_np_external.npz",
+      "latent/pred/neural_6102_np_external_mix.npz",
+      "latent/pred/neural_6102.json"
+    ],
+    "ram": 4200,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "model38.py",
+      "predict38.py"
+    ]
+  },
+  "nforecast_neural_6103": {
+    "after": [
+      "nforecast_pilot",
+      "nmodel_neural_6103"
+    ],
+    "args": [
+      "latent_predict38.py",
+      "neural",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 160,
+    "gpu": 7300,
+    "out": [
+      "latent/pred/neural_6103_np_ordinary.npz",
+      "latent/pred/neural_6103_np_heavy.npz",
+      "latent/pred/neural_6103_np_rest.npz",
+      "latent/pred/neural_6103_np_move.npz",
+      "latent/pred/neural_6103_np_long.npz",
+      "latent/pred/neural_6103_np_inertia.npz",
+      "latent/pred/neural_6103_np_external.npz",
+      "latent/pred/neural_6103_np_external_mix.npz",
+      "latent/pred/neural_6103.json"
+    ],
+    "ram": 4200,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "model38.py",
+      "predict38.py"
+    ]
+  },
+  "nforecast_nodiff_6101": {
+    "after": [
+      "nforecast_pilot",
+      "nmodel_nodiff_6101"
+    ],
+    "args": [
+      "latent_predict38.py",
+      "nodiff",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 160,
+    "gpu": 7300,
+    "out": [
+      "latent/pred/nodiff_6101_np_ordinary.npz",
+      "latent/pred/nodiff_6101_np_heavy.npz",
+      "latent/pred/nodiff_6101_np_rest.npz",
+      "latent/pred/nodiff_6101_np_move.npz",
+      "latent/pred/nodiff_6101_np_long.npz",
+      "latent/pred/nodiff_6101_np_inertia.npz",
+      "latent/pred/nodiff_6101_np_external.npz",
+      "latent/pred/nodiff_6101_np_external_mix.npz",
+      "latent/pred/nodiff_6101.json"
+    ],
+    "ram": 4200,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "model38.py",
+      "predict38.py"
+    ]
+  },
+  "nforecast_nodiff_6102": {
+    "after": [
+      "nforecast_pilot",
+      "nmodel_nodiff_6102"
+    ],
+    "args": [
+      "latent_predict38.py",
+      "nodiff",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 160,
+    "gpu": 7300,
+    "out": [
+      "latent/pred/nodiff_6102_np_ordinary.npz",
+      "latent/pred/nodiff_6102_np_heavy.npz",
+      "latent/pred/nodiff_6102_np_rest.npz",
+      "latent/pred/nodiff_6102_np_move.npz",
+      "latent/pred/nodiff_6102_np_long.npz",
+      "latent/pred/nodiff_6102_np_inertia.npz",
+      "latent/pred/nodiff_6102_np_external.npz",
+      "latent/pred/nodiff_6102_np_external_mix.npz",
+      "latent/pred/nodiff_6102.json"
+    ],
+    "ram": 4200,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "model38.py",
+      "predict38.py"
+    ]
+  },
+  "nforecast_nodiff_6103": {
+    "after": [
+      "nforecast_pilot",
+      "nmodel_nodiff_6103"
+    ],
+    "args": [
+      "latent_predict38.py",
+      "nodiff",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 160,
+    "gpu": 7300,
+    "out": [
+      "latent/pred/nodiff_6103_np_ordinary.npz",
+      "latent/pred/nodiff_6103_np_heavy.npz",
+      "latent/pred/nodiff_6103_np_rest.npz",
+      "latent/pred/nodiff_6103_np_move.npz",
+      "latent/pred/nodiff_6103_np_long.npz",
+      "latent/pred/nodiff_6103_np_inertia.npz",
+      "latent/pred/nodiff_6103_np_external.npz",
+      "latent/pred/nodiff_6103_np_external_mix.npz",
+      "latent/pred/nodiff_6103.json"
+    ],
+    "ram": 4200,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "model38.py",
+      "predict38.py"
+    ]
+  },
+  "nforecast_pilot": {
+    "after": [
+      "n_targets"
+    ],
+    "args": [
+      "latent_predict38.py",
+      "pilot"
+    ],
+    "cpu": 1,
+    "disk": 16,
+    "gpu": 4700,
+    "out": [
+      "latent/results/prediction_pilot.json"
+    ],
+    "ram": 3200,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "model38.py",
+      "predict38.py"
+    ]
+  },
+  "nforecast_plain_6101": {
+    "after": [
+      "nforecast_pilot",
+      "train_6101_1_plain"
+    ],
+    "args": [
+      "latent_predict38.py",
+      "plain",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 160,
+    "gpu": 7300,
+    "out": [
+      "latent/pred/plain_6101_np_ordinary.npz",
+      "latent/pred/plain_6101_np_heavy.npz",
+      "latent/pred/plain_6101_np_rest.npz",
+      "latent/pred/plain_6101_np_move.npz",
+      "latent/pred/plain_6101_np_long.npz",
+      "latent/pred/plain_6101_np_inertia.npz",
+      "latent/pred/plain_6101_np_external.npz",
+      "latent/pred/plain_6101_np_external_mix.npz",
+      "latent/pred/plain_6101.json"
+    ],
+    "ram": 4200,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "model38.py",
+      "predict38.py"
+    ]
+  },
+  "nforecast_plain_6102": {
+    "after": [
+      "nforecast_pilot",
+      "train_6102_1_plain"
+    ],
+    "args": [
+      "latent_predict38.py",
+      "plain",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 160,
+    "gpu": 7300,
+    "out": [
+      "latent/pred/plain_6102_np_ordinary.npz",
+      "latent/pred/plain_6102_np_heavy.npz",
+      "latent/pred/plain_6102_np_rest.npz",
+      "latent/pred/plain_6102_np_move.npz",
+      "latent/pred/plain_6102_np_long.npz",
+      "latent/pred/plain_6102_np_inertia.npz",
+      "latent/pred/plain_6102_np_external.npz",
+      "latent/pred/plain_6102_np_external_mix.npz",
+      "latent/pred/plain_6102.json"
+    ],
+    "ram": 4200,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "model38.py",
+      "predict38.py"
+    ]
+  },
+  "nforecast_plain_6103": {
+    "after": [
+      "nforecast_pilot",
+      "train_6103_1_plain"
+    ],
+    "args": [
+      "latent_predict38.py",
+      "plain",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 160,
+    "gpu": 7300,
+    "out": [
+      "latent/pred/plain_6103_np_ordinary.npz",
+      "latent/pred/plain_6103_np_heavy.npz",
+      "latent/pred/plain_6103_np_rest.npz",
+      "latent/pred/plain_6103_np_move.npz",
+      "latent/pred/plain_6103_np_long.npz",
+      "latent/pred/plain_6103_np_inertia.npz",
+      "latent/pred/plain_6103_np_external.npz",
+      "latent/pred/plain_6103_np_external_mix.npz",
+      "latent/pred/plain_6103.json"
+    ],
+    "ram": 4200,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "model38.py",
+      "predict38.py"
+    ]
+  },
+  "nforecast_point_6101": {
+    "after": [
+      "nforecast_pilot",
+      "nmodel_point_6101"
+    ],
+    "args": [
+      "latent_predict38.py",
+      "point",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 160,
+    "gpu": 7300,
+    "out": [
+      "latent/pred/point_6101_np_ordinary.npz",
+      "latent/pred/point_6101_np_heavy.npz",
+      "latent/pred/point_6101_np_rest.npz",
+      "latent/pred/point_6101_np_move.npz",
+      "latent/pred/point_6101_np_long.npz",
+      "latent/pred/point_6101_np_inertia.npz",
+      "latent/pred/point_6101_np_external.npz",
+      "latent/pred/point_6101_np_external_mix.npz",
+      "latent/pred/point_6101.json"
+    ],
+    "ram": 4200,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "model38.py",
+      "predict38.py"
+    ]
+  },
+  "nforecast_point_6102": {
+    "after": [
+      "nforecast_pilot",
+      "nmodel_point_6102"
+    ],
+    "args": [
+      "latent_predict38.py",
+      "point",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 160,
+    "gpu": 7300,
+    "out": [
+      "latent/pred/point_6102_np_ordinary.npz",
+      "latent/pred/point_6102_np_heavy.npz",
+      "latent/pred/point_6102_np_rest.npz",
+      "latent/pred/point_6102_np_move.npz",
+      "latent/pred/point_6102_np_long.npz",
+      "latent/pred/point_6102_np_inertia.npz",
+      "latent/pred/point_6102_np_external.npz",
+      "latent/pred/point_6102_np_external_mix.npz",
+      "latent/pred/point_6102.json"
+    ],
+    "ram": 4200,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "model38.py",
+      "predict38.py"
+    ]
+  },
+  "nforecast_point_6103": {
+    "after": [
+      "nforecast_pilot",
+      "nmodel_point_6103"
+    ],
+    "args": [
+      "latent_predict38.py",
+      "point",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 160,
+    "gpu": 7300,
+    "out": [
+      "latent/pred/point_6103_np_ordinary.npz",
+      "latent/pred/point_6103_np_heavy.npz",
+      "latent/pred/point_6103_np_rest.npz",
+      "latent/pred/point_6103_np_move.npz",
+      "latent/pred/point_6103_np_long.npz",
+      "latent/pred/point_6103_np_inertia.npz",
+      "latent/pred/point_6103_np_external.npz",
+      "latent/pred/point_6103_np_external_mix.npz",
+      "latent/pred/point_6103.json"
+    ],
+    "ram": 4200,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "model38.py",
+      "predict38.py"
+    ]
+  },
+  "nforecast_port_6101": {
+    "after": [
+      "nforecast_pilot"
+    ],
+    "args": [
+      "latent_predict38.py",
+      "port",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 160,
+    "gpu": 7300,
+    "out": [
+      "latent/pred/port_6101_np_ordinary.npz",
+      "latent/pred/port_6101_np_heavy.npz",
+      "latent/pred/port_6101_np_rest.npz",
+      "latent/pred/port_6101_np_move.npz",
+      "latent/pred/port_6101_np_long.npz",
+      "latent/pred/port_6101_np_inertia.npz",
+      "latent/pred/port_6101_np_external.npz",
+      "latent/pred/port_6101_np_external_mix.npz",
+      "latent/pred/port_6101.json"
+    ],
+    "ram": 4200,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "model38.py",
+      "predict38.py"
+    ]
+  },
+  "nforecast_port_6102": {
+    "after": [
+      "nforecast_pilot"
+    ],
+    "args": [
+      "latent_predict38.py",
+      "port",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 160,
+    "gpu": 7300,
+    "out": [
+      "latent/pred/port_6102_np_ordinary.npz",
+      "latent/pred/port_6102_np_heavy.npz",
+      "latent/pred/port_6102_np_rest.npz",
+      "latent/pred/port_6102_np_move.npz",
+      "latent/pred/port_6102_np_long.npz",
+      "latent/pred/port_6102_np_inertia.npz",
+      "latent/pred/port_6102_np_external.npz",
+      "latent/pred/port_6102_np_external_mix.npz",
+      "latent/pred/port_6102.json"
+    ],
+    "ram": 4200,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "model38.py",
+      "predict38.py"
+    ]
+  },
+  "nforecast_port_6103": {
+    "after": [
+      "nforecast_pilot"
+    ],
+    "args": [
+      "latent_predict38.py",
+      "port",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 160,
+    "gpu": 7300,
+    "out": [
+      "latent/pred/port_6103_np_ordinary.npz",
+      "latent/pred/port_6103_np_heavy.npz",
+      "latent/pred/port_6103_np_rest.npz",
+      "latent/pred/port_6103_np_move.npz",
+      "latent/pred/port_6103_np_long.npz",
+      "latent/pred/port_6103_np_inertia.npz",
+      "latent/pred/port_6103_np_external.npz",
+      "latent/pred/port_6103_np_external_mix.npz",
+      "latent/pred/port_6103.json"
+    ],
+    "ram": 4200,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "model38.py",
+      "predict38.py"
+    ]
+  },
+  "nforecast_retain_6101": {
+    "after": [
+      "nforecast_pilot",
+      "train_6101_5_retain"
+    ],
+    "args": [
+      "latent_predict38.py",
+      "retain",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 160,
+    "gpu": 7300,
+    "out": [
+      "latent/pred/retain_6101_np_ordinary.npz",
+      "latent/pred/retain_6101_np_heavy.npz",
+      "latent/pred/retain_6101_np_rest.npz",
+      "latent/pred/retain_6101_np_move.npz",
+      "latent/pred/retain_6101_np_long.npz",
+      "latent/pred/retain_6101_np_inertia.npz",
+      "latent/pred/retain_6101_np_external.npz",
+      "latent/pred/retain_6101_np_external_mix.npz",
+      "latent/pred/retain_6101.json"
+    ],
+    "ram": 4200,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "model38.py",
+      "predict38.py"
+    ]
+  },
+  "nforecast_retain_6102": {
+    "after": [
+      "nforecast_pilot",
+      "train_6102_5_retain"
+    ],
+    "args": [
+      "latent_predict38.py",
+      "retain",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 160,
+    "gpu": 7300,
+    "out": [
+      "latent/pred/retain_6102_np_ordinary.npz",
+      "latent/pred/retain_6102_np_heavy.npz",
+      "latent/pred/retain_6102_np_rest.npz",
+      "latent/pred/retain_6102_np_move.npz",
+      "latent/pred/retain_6102_np_long.npz",
+      "latent/pred/retain_6102_np_inertia.npz",
+      "latent/pred/retain_6102_np_external.npz",
+      "latent/pred/retain_6102_np_external_mix.npz",
+      "latent/pred/retain_6102.json"
+    ],
+    "ram": 4200,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "model38.py",
+      "predict38.py"
+    ]
+  },
+  "nforecast_retain_6103": {
+    "after": [
+      "nforecast_pilot",
+      "train_6103_5_retain"
+    ],
+    "args": [
+      "latent_predict38.py",
+      "retain",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 160,
+    "gpu": 7300,
+    "out": [
+      "latent/pred/retain_6103_np_ordinary.npz",
+      "latent/pred/retain_6103_np_heavy.npz",
+      "latent/pred/retain_6103_np_rest.npz",
+      "latent/pred/retain_6103_np_move.npz",
+      "latent/pred/retain_6103_np_long.npz",
+      "latent/pred/retain_6103_np_inertia.npz",
+      "latent/pred/retain_6103_np_external.npz",
+      "latent/pred/retain_6103_np_external_mix.npz",
+      "latent/pred/retain_6103.json"
+    ],
+    "ram": 4200,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "model38.py",
+      "predict38.py"
+    ]
+  },
+  "nforecast_signals_6101": {
+    "after": [
+      "nforecast_pilot",
+      "nmodel_signals_6101"
+    ],
+    "args": [
+      "latent_predict38.py",
+      "signals",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 160,
+    "gpu": 7300,
+    "out": [
+      "latent/pred/signals_6101_np_ordinary.npz",
+      "latent/pred/signals_6101_np_heavy.npz",
+      "latent/pred/signals_6101_np_rest.npz",
+      "latent/pred/signals_6101_np_move.npz",
+      "latent/pred/signals_6101_np_long.npz",
+      "latent/pred/signals_6101_np_inertia.npz",
+      "latent/pred/signals_6101_np_external.npz",
+      "latent/pred/signals_6101_np_external_mix.npz",
+      "latent/pred/signals_6101.json"
+    ],
+    "ram": 4200,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "model38.py",
+      "predict38.py"
+    ]
+  },
+  "nforecast_signals_6102": {
+    "after": [
+      "nforecast_pilot",
+      "nmodel_signals_6102"
+    ],
+    "args": [
+      "latent_predict38.py",
+      "signals",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 160,
+    "gpu": 7300,
+    "out": [
+      "latent/pred/signals_6102_np_ordinary.npz",
+      "latent/pred/signals_6102_np_heavy.npz",
+      "latent/pred/signals_6102_np_rest.npz",
+      "latent/pred/signals_6102_np_move.npz",
+      "latent/pred/signals_6102_np_long.npz",
+      "latent/pred/signals_6102_np_inertia.npz",
+      "latent/pred/signals_6102_np_external.npz",
+      "latent/pred/signals_6102_np_external_mix.npz",
+      "latent/pred/signals_6102.json"
+    ],
+    "ram": 4200,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "model38.py",
+      "predict38.py"
+    ]
+  },
+  "nforecast_signals_6103": {
+    "after": [
+      "nforecast_pilot",
+      "nmodel_signals_6103"
+    ],
+    "args": [
+      "latent_predict38.py",
+      "signals",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 160,
+    "gpu": 7300,
+    "out": [
+      "latent/pred/signals_6103_np_ordinary.npz",
+      "latent/pred/signals_6103_np_heavy.npz",
+      "latent/pred/signals_6103_np_rest.npz",
+      "latent/pred/signals_6103_np_move.npz",
+      "latent/pred/signals_6103_np_long.npz",
+      "latent/pred/signals_6103_np_inertia.npz",
+      "latent/pred/signals_6103_np_external.npz",
+      "latent/pred/signals_6103_np_external_mix.npz",
+      "latent/pred/signals_6103.json"
+    ],
+    "ram": 4200,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "model38.py",
+      "predict38.py"
+    ]
+  },
+  "nforecast_uniform_6101": {
+    "after": [
+      "nforecast_pilot",
+      "nmodel_belief_6101"
+    ],
+    "args": [
+      "latent_predict38.py",
+      "uniform",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 160,
+    "gpu": 7300,
+    "out": [
+      "latent/pred/uniform_6101_np_ordinary.npz",
+      "latent/pred/uniform_6101_np_heavy.npz",
+      "latent/pred/uniform_6101_np_rest.npz",
+      "latent/pred/uniform_6101_np_move.npz",
+      "latent/pred/uniform_6101_np_long.npz",
+      "latent/pred/uniform_6101_np_inertia.npz",
+      "latent/pred/uniform_6101_np_external.npz",
+      "latent/pred/uniform_6101_np_external_mix.npz",
+      "latent/pred/uniform_6101.json"
+    ],
+    "ram": 4200,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "model38.py",
+      "predict38.py"
+    ]
+  },
+  "nforecast_uniform_6102": {
+    "after": [
+      "nforecast_pilot",
+      "nmodel_belief_6102"
+    ],
+    "args": [
+      "latent_predict38.py",
+      "uniform",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 160,
+    "gpu": 7300,
+    "out": [
+      "latent/pred/uniform_6102_np_ordinary.npz",
+      "latent/pred/uniform_6102_np_heavy.npz",
+      "latent/pred/uniform_6102_np_rest.npz",
+      "latent/pred/uniform_6102_np_move.npz",
+      "latent/pred/uniform_6102_np_long.npz",
+      "latent/pred/uniform_6102_np_inertia.npz",
+      "latent/pred/uniform_6102_np_external.npz",
+      "latent/pred/uniform_6102_np_external_mix.npz",
+      "latent/pred/uniform_6102.json"
+    ],
+    "ram": 4200,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "model38.py",
+      "predict38.py"
+    ]
+  },
+  "nforecast_uniform_6103": {
+    "after": [
+      "nforecast_pilot",
+      "nmodel_belief_6103"
+    ],
+    "args": [
+      "latent_predict38.py",
+      "uniform",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 160,
+    "gpu": 7300,
+    "out": [
+      "latent/pred/uniform_6103_np_ordinary.npz",
+      "latent/pred/uniform_6103_np_heavy.npz",
+      "latent/pred/uniform_6103_np_rest.npz",
+      "latent/pred/uniform_6103_np_move.npz",
+      "latent/pred/uniform_6103_np_long.npz",
+      "latent/pred/uniform_6103_np_inertia.npz",
+      "latent/pred/uniform_6103_np_external.npz",
+      "latent/pred/uniform_6103_np_external_mix.npz",
+      "latent/pred/uniform_6103.json"
+    ],
+    "ram": 4200,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "model38.py",
+      "predict38.py"
+    ]
+  },
+  "nforecast_unpaired_6101": {
+    "after": [
+      "nforecast_pilot",
+      "train_6101_3_unpaired"
+    ],
+    "args": [
+      "latent_predict38.py",
+      "unpaired",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 160,
+    "gpu": 7300,
+    "out": [
+      "latent/pred/unpaired_6101_np_ordinary.npz",
+      "latent/pred/unpaired_6101_np_heavy.npz",
+      "latent/pred/unpaired_6101_np_rest.npz",
+      "latent/pred/unpaired_6101_np_move.npz",
+      "latent/pred/unpaired_6101_np_long.npz",
+      "latent/pred/unpaired_6101_np_inertia.npz",
+      "latent/pred/unpaired_6101_np_external.npz",
+      "latent/pred/unpaired_6101_np_external_mix.npz",
+      "latent/pred/unpaired_6101.json"
+    ],
+    "ram": 4200,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "model38.py",
+      "predict38.py"
+    ]
+  },
+  "nforecast_unpaired_6102": {
+    "after": [
+      "nforecast_pilot",
+      "train_6102_3_unpaired"
+    ],
+    "args": [
+      "latent_predict38.py",
+      "unpaired",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 160,
+    "gpu": 7300,
+    "out": [
+      "latent/pred/unpaired_6102_np_ordinary.npz",
+      "latent/pred/unpaired_6102_np_heavy.npz",
+      "latent/pred/unpaired_6102_np_rest.npz",
+      "latent/pred/unpaired_6102_np_move.npz",
+      "latent/pred/unpaired_6102_np_long.npz",
+      "latent/pred/unpaired_6102_np_inertia.npz",
+      "latent/pred/unpaired_6102_np_external.npz",
+      "latent/pred/unpaired_6102_np_external_mix.npz",
+      "latent/pred/unpaired_6102.json"
+    ],
+    "ram": 4200,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "model38.py",
+      "predict38.py"
+    ]
+  },
+  "nforecast_unpaired_6103": {
+    "after": [
+      "nforecast_pilot",
+      "train_6103_3_unpaired"
+    ],
+    "args": [
+      "latent_predict38.py",
+      "unpaired",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 160,
+    "gpu": 7300,
+    "out": [
+      "latent/pred/unpaired_6103_np_ordinary.npz",
+      "latent/pred/unpaired_6103_np_heavy.npz",
+      "latent/pred/unpaired_6103_np_rest.npz",
+      "latent/pred/unpaired_6103_np_move.npz",
+      "latent/pred/unpaired_6103_np_long.npz",
+      "latent/pred/unpaired_6103_np_inertia.npz",
+      "latent/pred/unpaired_6103_np_external.npz",
+      "latent/pred/unpaired_6103_np_external_mix.npz",
+      "latent/pred/unpaired_6103.json"
+    ],
+    "ram": 4200,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "model38.py",
+      "predict38.py"
+    ]
+  },
+  "nforecast_zeroext_6101": {
+    "after": [
+      "nforecast_pilot",
+      "nmodel_belief_6101"
+    ],
+    "args": [
+      "latent_predict38.py",
+      "zeroext",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 160,
+    "gpu": 7300,
+    "out": [
+      "latent/pred/zeroext_6101_np_ordinary.npz",
+      "latent/pred/zeroext_6101_np_heavy.npz",
+      "latent/pred/zeroext_6101_np_rest.npz",
+      "latent/pred/zeroext_6101_np_move.npz",
+      "latent/pred/zeroext_6101_np_long.npz",
+      "latent/pred/zeroext_6101_np_inertia.npz",
+      "latent/pred/zeroext_6101_np_external.npz",
+      "latent/pred/zeroext_6101_np_external_mix.npz",
+      "latent/pred/zeroext_6101.json"
+    ],
+    "ram": 4200,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "model38.py",
+      "predict38.py"
+    ]
+  },
+  "nforecast_zeroext_6102": {
+    "after": [
+      "nforecast_pilot",
+      "nmodel_belief_6102"
+    ],
+    "args": [
+      "latent_predict38.py",
+      "zeroext",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 160,
+    "gpu": 7300,
+    "out": [
+      "latent/pred/zeroext_6102_np_ordinary.npz",
+      "latent/pred/zeroext_6102_np_heavy.npz",
+      "latent/pred/zeroext_6102_np_rest.npz",
+      "latent/pred/zeroext_6102_np_move.npz",
+      "latent/pred/zeroext_6102_np_long.npz",
+      "latent/pred/zeroext_6102_np_inertia.npz",
+      "latent/pred/zeroext_6102_np_external.npz",
+      "latent/pred/zeroext_6102_np_external_mix.npz",
+      "latent/pred/zeroext_6102.json"
+    ],
+    "ram": 4200,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "model38.py",
+      "predict38.py"
+    ]
+  },
+  "nforecast_zeroext_6103": {
+    "after": [
+      "nforecast_pilot",
+      "nmodel_belief_6103"
+    ],
+    "args": [
+      "latent_predict38.py",
+      "zeroext",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 160,
+    "gpu": 7300,
+    "out": [
+      "latent/pred/zeroext_6103_np_ordinary.npz",
+      "latent/pred/zeroext_6103_np_heavy.npz",
+      "latent/pred/zeroext_6103_np_rest.npz",
+      "latent/pred/zeroext_6103_np_move.npz",
+      "latent/pred/zeroext_6103_np_long.npz",
+      "latent/pred/zeroext_6103_np_inertia.npz",
+      "latent/pred/zeroext_6103_np_external.npz",
+      "latent/pred/zeroext_6103_np_external_mix.npz",
+      "latent/pred/zeroext_6103.json"
+    ],
+    "ram": 4200,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_blind38.cu",
+      "latent_data38.py",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "model38.py",
+      "predict38.py"
+    ]
+  }
+}
