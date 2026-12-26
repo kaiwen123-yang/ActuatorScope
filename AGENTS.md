@@ -1,6 +1,6 @@
 # ActuatorScope 协作约定
 
-**AS-R38X7 · D57 合成开发**　跨程序跟踪 36 项全部有利，条件风险与覆盖 27 项通过。CPU 20 ms 时钟有 61/2048 次迟到或跳过。 [本项依据](experiments/r38/firmware_control.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
+**AS-R38T4 · D57 合成开发**　普通递归的角度误差从前十拍 2.74 增到后四十拍 5.28 mrad，去内部量化仍相近。 [本项依据](experiments/r38/feedback_duration.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
 
 只用现有受控 RUN 的 r38 目录和 tools/r38、experiments/r38。R37 历史只读，1 项签收报错、3 项受阻，已做[跨波次核验](experiments/r38/r37_ledger.json)。不要重启旧队列。每项工作同步现行入口和当日日志。
 

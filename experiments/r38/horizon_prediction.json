@@ -1,0 +1,2293 @@
+{
+  "durforecast_belief_initial_6101": {
+    "after": [
+      "nmodel_belief_6101",
+      "durpilot"
+    ],
+    "args": [
+      "horizon_predict38.py",
+      "predict",
+      "belief",
+      "initial",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 5500,
+    "out": [
+      "duration/pred/belief_initial_6101_duration_ordinary.npz",
+      "duration/pred/belief_initial_6101_duration_heavy.npz",
+      "duration/pred/belief_initial_6101_duration_rest.npz",
+      "duration/pred/belief_initial_6101_duration_move.npz",
+      "duration/pred/belief_initial_6101_duration_long.npz",
+      "duration/pred/belief_initial_6101_duration_inertia.npz",
+      "duration/pred/belief_initial_6101_duration_external.npz",
+      "duration/pred/belief_initial_6101_duration_external_mix.npz",
+      "duration/pred/belief_initial_6101.json"
+    ],
+    "ram": 3500,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "horizon_feedback38.py",
+      "horizon_predict38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "latent_score38.py",
+      "plant38.py",
+      "score38.py"
+    ]
+  },
+  "durforecast_belief_initial_6102": {
+    "after": [
+      "nmodel_belief_6102",
+      "durpilot"
+    ],
+    "args": [
+      "horizon_predict38.py",
+      "predict",
+      "belief",
+      "initial",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 5500,
+    "out": [
+      "duration/pred/belief_initial_6102_duration_ordinary.npz",
+      "duration/pred/belief_initial_6102_duration_heavy.npz",
+      "duration/pred/belief_initial_6102_duration_rest.npz",
+      "duration/pred/belief_initial_6102_duration_move.npz",
+      "duration/pred/belief_initial_6102_duration_long.npz",
+      "duration/pred/belief_initial_6102_duration_inertia.npz",
+      "duration/pred/belief_initial_6102_duration_external.npz",
+      "duration/pred/belief_initial_6102_duration_external_mix.npz",
+      "duration/pred/belief_initial_6102.json"
+    ],
+    "ram": 3500,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "horizon_feedback38.py",
+      "horizon_predict38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "latent_score38.py",
+      "plant38.py",
+      "score38.py"
+    ]
+  },
+  "durforecast_belief_initial_6103": {
+    "after": [
+      "nmodel_belief_6103",
+      "durpilot"
+    ],
+    "args": [
+      "horizon_predict38.py",
+      "predict",
+      "belief",
+      "initial",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 5500,
+    "out": [
+      "duration/pred/belief_initial_6103_duration_ordinary.npz",
+      "duration/pred/belief_initial_6103_duration_heavy.npz",
+      "duration/pred/belief_initial_6103_duration_rest.npz",
+      "duration/pred/belief_initial_6103_duration_move.npz",
+      "duration/pred/belief_initial_6103_duration_long.npz",
+      "duration/pred/belief_initial_6103_duration_inertia.npz",
+      "duration/pred/belief_initial_6103_duration_external.npz",
+      "duration/pred/belief_initial_6103_duration_external_mix.npz",
+      "duration/pred/belief_initial_6103.json"
+    ],
+    "ram": 3500,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "horizon_feedback38.py",
+      "horizon_predict38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "latent_score38.py",
+      "plant38.py",
+      "score38.py"
+    ]
+  },
+  "durforecast_belief_long_6101": {
+    "after": [
+      "durfit_belief_long_6101",
+      "durpilot"
+    ],
+    "args": [
+      "horizon_predict38.py",
+      "predict",
+      "belief",
+      "long",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 5500,
+    "out": [
+      "duration/pred/belief_long_6101_duration_ordinary.npz",
+      "duration/pred/belief_long_6101_duration_heavy.npz",
+      "duration/pred/belief_long_6101_duration_rest.npz",
+      "duration/pred/belief_long_6101_duration_move.npz",
+      "duration/pred/belief_long_6101_duration_long.npz",
+      "duration/pred/belief_long_6101_duration_inertia.npz",
+      "duration/pred/belief_long_6101_duration_external.npz",
+      "duration/pred/belief_long_6101_duration_external_mix.npz",
+      "duration/pred/belief_long_6101.json"
+    ],
+    "ram": 3500,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "horizon_feedback38.py",
+      "horizon_predict38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "latent_score38.py",
+      "plant38.py",
+      "score38.py"
+    ]
+  },
+  "durforecast_belief_long_6102": {
+    "after": [
+      "durfit_belief_long_6102",
+      "durpilot"
+    ],
+    "args": [
+      "horizon_predict38.py",
+      "predict",
+      "belief",
+      "long",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 5500,
+    "out": [
+      "duration/pred/belief_long_6102_duration_ordinary.npz",
+      "duration/pred/belief_long_6102_duration_heavy.npz",
+      "duration/pred/belief_long_6102_duration_rest.npz",
+      "duration/pred/belief_long_6102_duration_move.npz",
+      "duration/pred/belief_long_6102_duration_long.npz",
+      "duration/pred/belief_long_6102_duration_inertia.npz",
+      "duration/pred/belief_long_6102_duration_external.npz",
+      "duration/pred/belief_long_6102_duration_external_mix.npz",
+      "duration/pred/belief_long_6102.json"
+    ],
+    "ram": 3500,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "horizon_feedback38.py",
+      "horizon_predict38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "latent_score38.py",
+      "plant38.py",
+      "score38.py"
+    ]
+  },
+  "durforecast_belief_long_6103": {
+    "after": [
+      "durfit_belief_long_6103",
+      "durpilot"
+    ],
+    "args": [
+      "horizon_predict38.py",
+      "predict",
+      "belief",
+      "long",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 5500,
+    "out": [
+      "duration/pred/belief_long_6103_duration_ordinary.npz",
+      "duration/pred/belief_long_6103_duration_heavy.npz",
+      "duration/pred/belief_long_6103_duration_rest.npz",
+      "duration/pred/belief_long_6103_duration_move.npz",
+      "duration/pred/belief_long_6103_duration_long.npz",
+      "duration/pred/belief_long_6103_duration_inertia.npz",
+      "duration/pred/belief_long_6103_duration_external.npz",
+      "duration/pred/belief_long_6103_duration_external_mix.npz",
+      "duration/pred/belief_long_6103.json"
+    ],
+    "ram": 3500,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "horizon_feedback38.py",
+      "horizon_predict38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "latent_score38.py",
+      "plant38.py",
+      "score38.py"
+    ]
+  },
+  "durforecast_belief_short_6101": {
+    "after": [
+      "durfit_belief_short_6101",
+      "durpilot"
+    ],
+    "args": [
+      "horizon_predict38.py",
+      "predict",
+      "belief",
+      "short",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 5500,
+    "out": [
+      "duration/pred/belief_short_6101_duration_ordinary.npz",
+      "duration/pred/belief_short_6101_duration_heavy.npz",
+      "duration/pred/belief_short_6101_duration_rest.npz",
+      "duration/pred/belief_short_6101_duration_move.npz",
+      "duration/pred/belief_short_6101_duration_long.npz",
+      "duration/pred/belief_short_6101_duration_inertia.npz",
+      "duration/pred/belief_short_6101_duration_external.npz",
+      "duration/pred/belief_short_6101_duration_external_mix.npz",
+      "duration/pred/belief_short_6101.json"
+    ],
+    "ram": 3500,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "horizon_feedback38.py",
+      "horizon_predict38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "latent_score38.py",
+      "plant38.py",
+      "score38.py"
+    ]
+  },
+  "durforecast_belief_short_6102": {
+    "after": [
+      "durfit_belief_short_6102",
+      "durpilot"
+    ],
+    "args": [
+      "horizon_predict38.py",
+      "predict",
+      "belief",
+      "short",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 5500,
+    "out": [
+      "duration/pred/belief_short_6102_duration_ordinary.npz",
+      "duration/pred/belief_short_6102_duration_heavy.npz",
+      "duration/pred/belief_short_6102_duration_rest.npz",
+      "duration/pred/belief_short_6102_duration_move.npz",
+      "duration/pred/belief_short_6102_duration_long.npz",
+      "duration/pred/belief_short_6102_duration_inertia.npz",
+      "duration/pred/belief_short_6102_duration_external.npz",
+      "duration/pred/belief_short_6102_duration_external_mix.npz",
+      "duration/pred/belief_short_6102.json"
+    ],
+    "ram": 3500,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "horizon_feedback38.py",
+      "horizon_predict38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "latent_score38.py",
+      "plant38.py",
+      "score38.py"
+    ]
+  },
+  "durforecast_belief_short_6103": {
+    "after": [
+      "durfit_belief_short_6103",
+      "durpilot"
+    ],
+    "args": [
+      "horizon_predict38.py",
+      "predict",
+      "belief",
+      "short",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 5500,
+    "out": [
+      "duration/pred/belief_short_6103_duration_ordinary.npz",
+      "duration/pred/belief_short_6103_duration_heavy.npz",
+      "duration/pred/belief_short_6103_duration_rest.npz",
+      "duration/pred/belief_short_6103_duration_move.npz",
+      "duration/pred/belief_short_6103_duration_long.npz",
+      "duration/pred/belief_short_6103_duration_inertia.npz",
+      "duration/pred/belief_short_6103_duration_external.npz",
+      "duration/pred/belief_short_6103_duration_external_mix.npz",
+      "duration/pred/belief_short_6103.json"
+    ],
+    "ram": 3500,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "horizon_feedback38.py",
+      "horizon_predict38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "latent_score38.py",
+      "plant38.py",
+      "score38.py"
+    ]
+  },
+  "durforecast_neural_initial_6101": {
+    "after": [
+      "nmodel_neural_6101",
+      "durpilot"
+    ],
+    "args": [
+      "horizon_predict38.py",
+      "predict",
+      "neural",
+      "initial",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 5500,
+    "out": [
+      "duration/pred/neural_initial_6101_duration_ordinary.npz",
+      "duration/pred/neural_initial_6101_duration_heavy.npz",
+      "duration/pred/neural_initial_6101_duration_rest.npz",
+      "duration/pred/neural_initial_6101_duration_move.npz",
+      "duration/pred/neural_initial_6101_duration_long.npz",
+      "duration/pred/neural_initial_6101_duration_inertia.npz",
+      "duration/pred/neural_initial_6101_duration_external.npz",
+      "duration/pred/neural_initial_6101_duration_external_mix.npz",
+      "duration/pred/neural_initial_6101.json"
+    ],
+    "ram": 3500,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "horizon_feedback38.py",
+      "horizon_predict38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "latent_score38.py",
+      "plant38.py",
+      "score38.py"
+    ]
+  },
+  "durforecast_neural_initial_6102": {
+    "after": [
+      "nmodel_neural_6102",
+      "durpilot"
+    ],
+    "args": [
+      "horizon_predict38.py",
+      "predict",
+      "neural",
+      "initial",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 5500,
+    "out": [
+      "duration/pred/neural_initial_6102_duration_ordinary.npz",
+      "duration/pred/neural_initial_6102_duration_heavy.npz",
+      "duration/pred/neural_initial_6102_duration_rest.npz",
+      "duration/pred/neural_initial_6102_duration_move.npz",
+      "duration/pred/neural_initial_6102_duration_long.npz",
+      "duration/pred/neural_initial_6102_duration_inertia.npz",
+      "duration/pred/neural_initial_6102_duration_external.npz",
+      "duration/pred/neural_initial_6102_duration_external_mix.npz",
+      "duration/pred/neural_initial_6102.json"
+    ],
+    "ram": 3500,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "horizon_feedback38.py",
+      "horizon_predict38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "latent_score38.py",
+      "plant38.py",
+      "score38.py"
+    ]
+  },
+  "durforecast_neural_initial_6103": {
+    "after": [
+      "nmodel_neural_6103",
+      "durpilot"
+    ],
+    "args": [
+      "horizon_predict38.py",
+      "predict",
+      "neural",
+      "initial",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 5500,
+    "out": [
+      "duration/pred/neural_initial_6103_duration_ordinary.npz",
+      "duration/pred/neural_initial_6103_duration_heavy.npz",
+      "duration/pred/neural_initial_6103_duration_rest.npz",
+      "duration/pred/neural_initial_6103_duration_move.npz",
+      "duration/pred/neural_initial_6103_duration_long.npz",
+      "duration/pred/neural_initial_6103_duration_inertia.npz",
+      "duration/pred/neural_initial_6103_duration_external.npz",
+      "duration/pred/neural_initial_6103_duration_external_mix.npz",
+      "duration/pred/neural_initial_6103.json"
+    ],
+    "ram": 3500,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "horizon_feedback38.py",
+      "horizon_predict38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "latent_score38.py",
+      "plant38.py",
+      "score38.py"
+    ]
+  },
+  "durforecast_neural_long_6101": {
+    "after": [
+      "durfit_neural_long_6101",
+      "durpilot"
+    ],
+    "args": [
+      "horizon_predict38.py",
+      "predict",
+      "neural",
+      "long",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 5500,
+    "out": [
+      "duration/pred/neural_long_6101_duration_ordinary.npz",
+      "duration/pred/neural_long_6101_duration_heavy.npz",
+      "duration/pred/neural_long_6101_duration_rest.npz",
+      "duration/pred/neural_long_6101_duration_move.npz",
+      "duration/pred/neural_long_6101_duration_long.npz",
+      "duration/pred/neural_long_6101_duration_inertia.npz",
+      "duration/pred/neural_long_6101_duration_external.npz",
+      "duration/pred/neural_long_6101_duration_external_mix.npz",
+      "duration/pred/neural_long_6101.json"
+    ],
+    "ram": 3500,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "horizon_feedback38.py",
+      "horizon_predict38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "latent_score38.py",
+      "plant38.py",
+      "score38.py"
+    ]
+  },
+  "durforecast_neural_long_6102": {
+    "after": [
+      "durfit_neural_long_6102",
+      "durpilot"
+    ],
+    "args": [
+      "horizon_predict38.py",
+      "predict",
+      "neural",
+      "long",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 5500,
+    "out": [
+      "duration/pred/neural_long_6102_duration_ordinary.npz",
+      "duration/pred/neural_long_6102_duration_heavy.npz",
+      "duration/pred/neural_long_6102_duration_rest.npz",
+      "duration/pred/neural_long_6102_duration_move.npz",
+      "duration/pred/neural_long_6102_duration_long.npz",
+      "duration/pred/neural_long_6102_duration_inertia.npz",
+      "duration/pred/neural_long_6102_duration_external.npz",
+      "duration/pred/neural_long_6102_duration_external_mix.npz",
+      "duration/pred/neural_long_6102.json"
+    ],
+    "ram": 3500,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "horizon_feedback38.py",
+      "horizon_predict38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "latent_score38.py",
+      "plant38.py",
+      "score38.py"
+    ]
+  },
+  "durforecast_neural_long_6103": {
+    "after": [
+      "durfit_neural_long_6103",
+      "durpilot"
+    ],
+    "args": [
+      "horizon_predict38.py",
+      "predict",
+      "neural",
+      "long",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 5500,
+    "out": [
+      "duration/pred/neural_long_6103_duration_ordinary.npz",
+      "duration/pred/neural_long_6103_duration_heavy.npz",
+      "duration/pred/neural_long_6103_duration_rest.npz",
+      "duration/pred/neural_long_6103_duration_move.npz",
+      "duration/pred/neural_long_6103_duration_long.npz",
+      "duration/pred/neural_long_6103_duration_inertia.npz",
+      "duration/pred/neural_long_6103_duration_external.npz",
+      "duration/pred/neural_long_6103_duration_external_mix.npz",
+      "duration/pred/neural_long_6103.json"
+    ],
+    "ram": 3500,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "horizon_feedback38.py",
+      "horizon_predict38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "latent_score38.py",
+      "plant38.py",
+      "score38.py"
+    ]
+  },
+  "durforecast_neural_short_6101": {
+    "after": [
+      "durfit_neural_short_6101",
+      "durpilot"
+    ],
+    "args": [
+      "horizon_predict38.py",
+      "predict",
+      "neural",
+      "short",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 5500,
+    "out": [
+      "duration/pred/neural_short_6101_duration_ordinary.npz",
+      "duration/pred/neural_short_6101_duration_heavy.npz",
+      "duration/pred/neural_short_6101_duration_rest.npz",
+      "duration/pred/neural_short_6101_duration_move.npz",
+      "duration/pred/neural_short_6101_duration_long.npz",
+      "duration/pred/neural_short_6101_duration_inertia.npz",
+      "duration/pred/neural_short_6101_duration_external.npz",
+      "duration/pred/neural_short_6101_duration_external_mix.npz",
+      "duration/pred/neural_short_6101.json"
+    ],
+    "ram": 3500,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "horizon_feedback38.py",
+      "horizon_predict38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "latent_score38.py",
+      "plant38.py",
+      "score38.py"
+    ]
+  },
+  "durforecast_neural_short_6102": {
+    "after": [
+      "durfit_neural_short_6102",
+      "durpilot"
+    ],
+    "args": [
+      "horizon_predict38.py",
+      "predict",
+      "neural",
+      "short",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 5500,
+    "out": [
+      "duration/pred/neural_short_6102_duration_ordinary.npz",
+      "duration/pred/neural_short_6102_duration_heavy.npz",
+      "duration/pred/neural_short_6102_duration_rest.npz",
+      "duration/pred/neural_short_6102_duration_move.npz",
+      "duration/pred/neural_short_6102_duration_long.npz",
+      "duration/pred/neural_short_6102_duration_inertia.npz",
+      "duration/pred/neural_short_6102_duration_external.npz",
+      "duration/pred/neural_short_6102_duration_external_mix.npz",
+      "duration/pred/neural_short_6102.json"
+    ],
+    "ram": 3500,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "horizon_feedback38.py",
+      "horizon_predict38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "latent_score38.py",
+      "plant38.py",
+      "score38.py"
+    ]
+  },
+  "durforecast_neural_short_6103": {
+    "after": [
+      "durfit_neural_short_6103",
+      "durpilot"
+    ],
+    "args": [
+      "horizon_predict38.py",
+      "predict",
+      "neural",
+      "short",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 5500,
+    "out": [
+      "duration/pred/neural_short_6103_duration_ordinary.npz",
+      "duration/pred/neural_short_6103_duration_heavy.npz",
+      "duration/pred/neural_short_6103_duration_rest.npz",
+      "duration/pred/neural_short_6103_duration_move.npz",
+      "duration/pred/neural_short_6103_duration_long.npz",
+      "duration/pred/neural_short_6103_duration_inertia.npz",
+      "duration/pred/neural_short_6103_duration_external.npz",
+      "duration/pred/neural_short_6103_duration_external_mix.npz",
+      "duration/pred/neural_short_6103.json"
+    ],
+    "ram": 3500,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "horizon_feedback38.py",
+      "horizon_predict38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "latent_score38.py",
+      "plant38.py",
+      "score38.py"
+    ]
+  },
+  "durforecast_nodiff_initial_6101": {
+    "after": [
+      "nmodel_nodiff_6101",
+      "durpilot"
+    ],
+    "args": [
+      "horizon_predict38.py",
+      "predict",
+      "nodiff",
+      "initial",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 5500,
+    "out": [
+      "duration/pred/nodiff_initial_6101_duration_ordinary.npz",
+      "duration/pred/nodiff_initial_6101_duration_heavy.npz",
+      "duration/pred/nodiff_initial_6101_duration_rest.npz",
+      "duration/pred/nodiff_initial_6101_duration_move.npz",
+      "duration/pred/nodiff_initial_6101_duration_long.npz",
+      "duration/pred/nodiff_initial_6101_duration_inertia.npz",
+      "duration/pred/nodiff_initial_6101_duration_external.npz",
+      "duration/pred/nodiff_initial_6101_duration_external_mix.npz",
+      "duration/pred/nodiff_initial_6101.json"
+    ],
+    "ram": 3500,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "horizon_feedback38.py",
+      "horizon_predict38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "latent_score38.py",
+      "plant38.py",
+      "score38.py"
+    ]
+  },
+  "durforecast_nodiff_initial_6102": {
+    "after": [
+      "nmodel_nodiff_6102",
+      "durpilot"
+    ],
+    "args": [
+      "horizon_predict38.py",
+      "predict",
+      "nodiff",
+      "initial",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 5500,
+    "out": [
+      "duration/pred/nodiff_initial_6102_duration_ordinary.npz",
+      "duration/pred/nodiff_initial_6102_duration_heavy.npz",
+      "duration/pred/nodiff_initial_6102_duration_rest.npz",
+      "duration/pred/nodiff_initial_6102_duration_move.npz",
+      "duration/pred/nodiff_initial_6102_duration_long.npz",
+      "duration/pred/nodiff_initial_6102_duration_inertia.npz",
+      "duration/pred/nodiff_initial_6102_duration_external.npz",
+      "duration/pred/nodiff_initial_6102_duration_external_mix.npz",
+      "duration/pred/nodiff_initial_6102.json"
+    ],
+    "ram": 3500,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "horizon_feedback38.py",
+      "horizon_predict38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "latent_score38.py",
+      "plant38.py",
+      "score38.py"
+    ]
+  },
+  "durforecast_nodiff_initial_6103": {
+    "after": [
+      "nmodel_nodiff_6103",
+      "durpilot"
+    ],
+    "args": [
+      "horizon_predict38.py",
+      "predict",
+      "nodiff",
+      "initial",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 5500,
+    "out": [
+      "duration/pred/nodiff_initial_6103_duration_ordinary.npz",
+      "duration/pred/nodiff_initial_6103_duration_heavy.npz",
+      "duration/pred/nodiff_initial_6103_duration_rest.npz",
+      "duration/pred/nodiff_initial_6103_duration_move.npz",
+      "duration/pred/nodiff_initial_6103_duration_long.npz",
+      "duration/pred/nodiff_initial_6103_duration_inertia.npz",
+      "duration/pred/nodiff_initial_6103_duration_external.npz",
+      "duration/pred/nodiff_initial_6103_duration_external_mix.npz",
+      "duration/pred/nodiff_initial_6103.json"
+    ],
+    "ram": 3500,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "horizon_feedback38.py",
+      "horizon_predict38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "latent_score38.py",
+      "plant38.py",
+      "score38.py"
+    ]
+  },
+  "durforecast_nodiff_long_6101": {
+    "after": [
+      "durfit_nodiff_long_6101",
+      "durpilot"
+    ],
+    "args": [
+      "horizon_predict38.py",
+      "predict",
+      "nodiff",
+      "long",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 5500,
+    "out": [
+      "duration/pred/nodiff_long_6101_duration_ordinary.npz",
+      "duration/pred/nodiff_long_6101_duration_heavy.npz",
+      "duration/pred/nodiff_long_6101_duration_rest.npz",
+      "duration/pred/nodiff_long_6101_duration_move.npz",
+      "duration/pred/nodiff_long_6101_duration_long.npz",
+      "duration/pred/nodiff_long_6101_duration_inertia.npz",
+      "duration/pred/nodiff_long_6101_duration_external.npz",
+      "duration/pred/nodiff_long_6101_duration_external_mix.npz",
+      "duration/pred/nodiff_long_6101.json"
+    ],
+    "ram": 3500,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "horizon_feedback38.py",
+      "horizon_predict38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "latent_score38.py",
+      "plant38.py",
+      "score38.py"
+    ]
+  },
+  "durforecast_nodiff_long_6102": {
+    "after": [
+      "durfit_nodiff_long_6102",
+      "durpilot"
+    ],
+    "args": [
+      "horizon_predict38.py",
+      "predict",
+      "nodiff",
+      "long",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 5500,
+    "out": [
+      "duration/pred/nodiff_long_6102_duration_ordinary.npz",
+      "duration/pred/nodiff_long_6102_duration_heavy.npz",
+      "duration/pred/nodiff_long_6102_duration_rest.npz",
+      "duration/pred/nodiff_long_6102_duration_move.npz",
+      "duration/pred/nodiff_long_6102_duration_long.npz",
+      "duration/pred/nodiff_long_6102_duration_inertia.npz",
+      "duration/pred/nodiff_long_6102_duration_external.npz",
+      "duration/pred/nodiff_long_6102_duration_external_mix.npz",
+      "duration/pred/nodiff_long_6102.json"
+    ],
+    "ram": 3500,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "horizon_feedback38.py",
+      "horizon_predict38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "latent_score38.py",
+      "plant38.py",
+      "score38.py"
+    ]
+  },
+  "durforecast_nodiff_long_6103": {
+    "after": [
+      "durfit_nodiff_long_6103",
+      "durpilot"
+    ],
+    "args": [
+      "horizon_predict38.py",
+      "predict",
+      "nodiff",
+      "long",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 5500,
+    "out": [
+      "duration/pred/nodiff_long_6103_duration_ordinary.npz",
+      "duration/pred/nodiff_long_6103_duration_heavy.npz",
+      "duration/pred/nodiff_long_6103_duration_rest.npz",
+      "duration/pred/nodiff_long_6103_duration_move.npz",
+      "duration/pred/nodiff_long_6103_duration_long.npz",
+      "duration/pred/nodiff_long_6103_duration_inertia.npz",
+      "duration/pred/nodiff_long_6103_duration_external.npz",
+      "duration/pred/nodiff_long_6103_duration_external_mix.npz",
+      "duration/pred/nodiff_long_6103.json"
+    ],
+    "ram": 3500,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "horizon_feedback38.py",
+      "horizon_predict38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "latent_score38.py",
+      "plant38.py",
+      "score38.py"
+    ]
+  },
+  "durforecast_nodiff_short_6101": {
+    "after": [
+      "durfit_nodiff_short_6101",
+      "durpilot"
+    ],
+    "args": [
+      "horizon_predict38.py",
+      "predict",
+      "nodiff",
+      "short",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 5500,
+    "out": [
+      "duration/pred/nodiff_short_6101_duration_ordinary.npz",
+      "duration/pred/nodiff_short_6101_duration_heavy.npz",
+      "duration/pred/nodiff_short_6101_duration_rest.npz",
+      "duration/pred/nodiff_short_6101_duration_move.npz",
+      "duration/pred/nodiff_short_6101_duration_long.npz",
+      "duration/pred/nodiff_short_6101_duration_inertia.npz",
+      "duration/pred/nodiff_short_6101_duration_external.npz",
+      "duration/pred/nodiff_short_6101_duration_external_mix.npz",
+      "duration/pred/nodiff_short_6101.json"
+    ],
+    "ram": 3500,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "horizon_feedback38.py",
+      "horizon_predict38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "latent_score38.py",
+      "plant38.py",
+      "score38.py"
+    ]
+  },
+  "durforecast_nodiff_short_6102": {
+    "after": [
+      "durfit_nodiff_short_6102",
+      "durpilot"
+    ],
+    "args": [
+      "horizon_predict38.py",
+      "predict",
+      "nodiff",
+      "short",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 5500,
+    "out": [
+      "duration/pred/nodiff_short_6102_duration_ordinary.npz",
+      "duration/pred/nodiff_short_6102_duration_heavy.npz",
+      "duration/pred/nodiff_short_6102_duration_rest.npz",
+      "duration/pred/nodiff_short_6102_duration_move.npz",
+      "duration/pred/nodiff_short_6102_duration_long.npz",
+      "duration/pred/nodiff_short_6102_duration_inertia.npz",
+      "duration/pred/nodiff_short_6102_duration_external.npz",
+      "duration/pred/nodiff_short_6102_duration_external_mix.npz",
+      "duration/pred/nodiff_short_6102.json"
+    ],
+    "ram": 3500,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "horizon_feedback38.py",
+      "horizon_predict38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "latent_score38.py",
+      "plant38.py",
+      "score38.py"
+    ]
+  },
+  "durforecast_nodiff_short_6103": {
+    "after": [
+      "durfit_nodiff_short_6103",
+      "durpilot"
+    ],
+    "args": [
+      "horizon_predict38.py",
+      "predict",
+      "nodiff",
+      "short",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 5500,
+    "out": [
+      "duration/pred/nodiff_short_6103_duration_ordinary.npz",
+      "duration/pred/nodiff_short_6103_duration_heavy.npz",
+      "duration/pred/nodiff_short_6103_duration_rest.npz",
+      "duration/pred/nodiff_short_6103_duration_move.npz",
+      "duration/pred/nodiff_short_6103_duration_long.npz",
+      "duration/pred/nodiff_short_6103_duration_inertia.npz",
+      "duration/pred/nodiff_short_6103_duration_external.npz",
+      "duration/pred/nodiff_short_6103_duration_external_mix.npz",
+      "duration/pred/nodiff_short_6103.json"
+    ],
+    "ram": 3500,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "horizon_feedback38.py",
+      "horizon_predict38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "latent_score38.py",
+      "plant38.py",
+      "score38.py"
+    ]
+  },
+  "durforecast_point_initial_6101": {
+    "after": [
+      "nmodel_point_6101",
+      "durpilot"
+    ],
+    "args": [
+      "horizon_predict38.py",
+      "predict",
+      "point",
+      "initial",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 5500,
+    "out": [
+      "duration/pred/point_initial_6101_duration_ordinary.npz",
+      "duration/pred/point_initial_6101_duration_heavy.npz",
+      "duration/pred/point_initial_6101_duration_rest.npz",
+      "duration/pred/point_initial_6101_duration_move.npz",
+      "duration/pred/point_initial_6101_duration_long.npz",
+      "duration/pred/point_initial_6101_duration_inertia.npz",
+      "duration/pred/point_initial_6101_duration_external.npz",
+      "duration/pred/point_initial_6101_duration_external_mix.npz",
+      "duration/pred/point_initial_6101.json"
+    ],
+    "ram": 3500,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "horizon_feedback38.py",
+      "horizon_predict38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "latent_score38.py",
+      "plant38.py",
+      "score38.py"
+    ]
+  },
+  "durforecast_point_initial_6102": {
+    "after": [
+      "nmodel_point_6102",
+      "durpilot"
+    ],
+    "args": [
+      "horizon_predict38.py",
+      "predict",
+      "point",
+      "initial",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 5500,
+    "out": [
+      "duration/pred/point_initial_6102_duration_ordinary.npz",
+      "duration/pred/point_initial_6102_duration_heavy.npz",
+      "duration/pred/point_initial_6102_duration_rest.npz",
+      "duration/pred/point_initial_6102_duration_move.npz",
+      "duration/pred/point_initial_6102_duration_long.npz",
+      "duration/pred/point_initial_6102_duration_inertia.npz",
+      "duration/pred/point_initial_6102_duration_external.npz",
+      "duration/pred/point_initial_6102_duration_external_mix.npz",
+      "duration/pred/point_initial_6102.json"
+    ],
+    "ram": 3500,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "horizon_feedback38.py",
+      "horizon_predict38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "latent_score38.py",
+      "plant38.py",
+      "score38.py"
+    ]
+  },
+  "durforecast_point_initial_6103": {
+    "after": [
+      "nmodel_point_6103",
+      "durpilot"
+    ],
+    "args": [
+      "horizon_predict38.py",
+      "predict",
+      "point",
+      "initial",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 5500,
+    "out": [
+      "duration/pred/point_initial_6103_duration_ordinary.npz",
+      "duration/pred/point_initial_6103_duration_heavy.npz",
+      "duration/pred/point_initial_6103_duration_rest.npz",
+      "duration/pred/point_initial_6103_duration_move.npz",
+      "duration/pred/point_initial_6103_duration_long.npz",
+      "duration/pred/point_initial_6103_duration_inertia.npz",
+      "duration/pred/point_initial_6103_duration_external.npz",
+      "duration/pred/point_initial_6103_duration_external_mix.npz",
+      "duration/pred/point_initial_6103.json"
+    ],
+    "ram": 3500,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "horizon_feedback38.py",
+      "horizon_predict38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "latent_score38.py",
+      "plant38.py",
+      "score38.py"
+    ]
+  },
+  "durforecast_point_long_6101": {
+    "after": [
+      "durfit_point_long_6101",
+      "durpilot"
+    ],
+    "args": [
+      "horizon_predict38.py",
+      "predict",
+      "point",
+      "long",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 5500,
+    "out": [
+      "duration/pred/point_long_6101_duration_ordinary.npz",
+      "duration/pred/point_long_6101_duration_heavy.npz",
+      "duration/pred/point_long_6101_duration_rest.npz",
+      "duration/pred/point_long_6101_duration_move.npz",
+      "duration/pred/point_long_6101_duration_long.npz",
+      "duration/pred/point_long_6101_duration_inertia.npz",
+      "duration/pred/point_long_6101_duration_external.npz",
+      "duration/pred/point_long_6101_duration_external_mix.npz",
+      "duration/pred/point_long_6101.json"
+    ],
+    "ram": 3500,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "horizon_feedback38.py",
+      "horizon_predict38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "latent_score38.py",
+      "plant38.py",
+      "score38.py"
+    ]
+  },
+  "durforecast_point_long_6102": {
+    "after": [
+      "durfit_point_long_6102",
+      "durpilot"
+    ],
+    "args": [
+      "horizon_predict38.py",
+      "predict",
+      "point",
+      "long",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 5500,
+    "out": [
+      "duration/pred/point_long_6102_duration_ordinary.npz",
+      "duration/pred/point_long_6102_duration_heavy.npz",
+      "duration/pred/point_long_6102_duration_rest.npz",
+      "duration/pred/point_long_6102_duration_move.npz",
+      "duration/pred/point_long_6102_duration_long.npz",
+      "duration/pred/point_long_6102_duration_inertia.npz",
+      "duration/pred/point_long_6102_duration_external.npz",
+      "duration/pred/point_long_6102_duration_external_mix.npz",
+      "duration/pred/point_long_6102.json"
+    ],
+    "ram": 3500,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "horizon_feedback38.py",
+      "horizon_predict38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "latent_score38.py",
+      "plant38.py",
+      "score38.py"
+    ]
+  },
+  "durforecast_point_long_6103": {
+    "after": [
+      "durfit_point_long_6103",
+      "durpilot"
+    ],
+    "args": [
+      "horizon_predict38.py",
+      "predict",
+      "point",
+      "long",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 5500,
+    "out": [
+      "duration/pred/point_long_6103_duration_ordinary.npz",
+      "duration/pred/point_long_6103_duration_heavy.npz",
+      "duration/pred/point_long_6103_duration_rest.npz",
+      "duration/pred/point_long_6103_duration_move.npz",
+      "duration/pred/point_long_6103_duration_long.npz",
+      "duration/pred/point_long_6103_duration_inertia.npz",
+      "duration/pred/point_long_6103_duration_external.npz",
+      "duration/pred/point_long_6103_duration_external_mix.npz",
+      "duration/pred/point_long_6103.json"
+    ],
+    "ram": 3500,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "horizon_feedback38.py",
+      "horizon_predict38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "latent_score38.py",
+      "plant38.py",
+      "score38.py"
+    ]
+  },
+  "durforecast_point_short_6101": {
+    "after": [
+      "durfit_point_short_6101",
+      "durpilot"
+    ],
+    "args": [
+      "horizon_predict38.py",
+      "predict",
+      "point",
+      "short",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 5500,
+    "out": [
+      "duration/pred/point_short_6101_duration_ordinary.npz",
+      "duration/pred/point_short_6101_duration_heavy.npz",
+      "duration/pred/point_short_6101_duration_rest.npz",
+      "duration/pred/point_short_6101_duration_move.npz",
+      "duration/pred/point_short_6101_duration_long.npz",
+      "duration/pred/point_short_6101_duration_inertia.npz",
+      "duration/pred/point_short_6101_duration_external.npz",
+      "duration/pred/point_short_6101_duration_external_mix.npz",
+      "duration/pred/point_short_6101.json"
+    ],
+    "ram": 3500,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "horizon_feedback38.py",
+      "horizon_predict38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "latent_score38.py",
+      "plant38.py",
+      "score38.py"
+    ]
+  },
+  "durforecast_point_short_6102": {
+    "after": [
+      "durfit_point_short_6102",
+      "durpilot"
+    ],
+    "args": [
+      "horizon_predict38.py",
+      "predict",
+      "point",
+      "short",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 5500,
+    "out": [
+      "duration/pred/point_short_6102_duration_ordinary.npz",
+      "duration/pred/point_short_6102_duration_heavy.npz",
+      "duration/pred/point_short_6102_duration_rest.npz",
+      "duration/pred/point_short_6102_duration_move.npz",
+      "duration/pred/point_short_6102_duration_long.npz",
+      "duration/pred/point_short_6102_duration_inertia.npz",
+      "duration/pred/point_short_6102_duration_external.npz",
+      "duration/pred/point_short_6102_duration_external_mix.npz",
+      "duration/pred/point_short_6102.json"
+    ],
+    "ram": 3500,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "horizon_feedback38.py",
+      "horizon_predict38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "latent_score38.py",
+      "plant38.py",
+      "score38.py"
+    ]
+  },
+  "durforecast_point_short_6103": {
+    "after": [
+      "durfit_point_short_6103",
+      "durpilot"
+    ],
+    "args": [
+      "horizon_predict38.py",
+      "predict",
+      "point",
+      "short",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 5500,
+    "out": [
+      "duration/pred/point_short_6103_duration_ordinary.npz",
+      "duration/pred/point_short_6103_duration_heavy.npz",
+      "duration/pred/point_short_6103_duration_rest.npz",
+      "duration/pred/point_short_6103_duration_move.npz",
+      "duration/pred/point_short_6103_duration_long.npz",
+      "duration/pred/point_short_6103_duration_inertia.npz",
+      "duration/pred/point_short_6103_duration_external.npz",
+      "duration/pred/point_short_6103_duration_external_mix.npz",
+      "duration/pred/point_short_6103.json"
+    ],
+    "ram": 3500,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "horizon_feedback38.py",
+      "horizon_predict38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "latent_score38.py",
+      "plant38.py",
+      "score38.py"
+    ]
+  },
+  "durforecast_quantized_initial_6101": {
+    "after": [
+      "nmodel_neural_6101",
+      "durpilot"
+    ],
+    "args": [
+      "horizon_predict38.py",
+      "predict",
+      "quantized",
+      "initial",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 5500,
+    "out": [
+      "duration/pred/quantized_initial_6101_duration_ordinary.npz",
+      "duration/pred/quantized_initial_6101_duration_heavy.npz",
+      "duration/pred/quantized_initial_6101_duration_rest.npz",
+      "duration/pred/quantized_initial_6101_duration_move.npz",
+      "duration/pred/quantized_initial_6101_duration_long.npz",
+      "duration/pred/quantized_initial_6101_duration_inertia.npz",
+      "duration/pred/quantized_initial_6101_duration_external.npz",
+      "duration/pred/quantized_initial_6101_duration_external_mix.npz",
+      "duration/pred/quantized_initial_6101.json"
+    ],
+    "ram": 3500,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "horizon_feedback38.py",
+      "horizon_predict38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "latent_score38.py",
+      "plant38.py",
+      "score38.py"
+    ]
+  },
+  "durforecast_quantized_initial_6102": {
+    "after": [
+      "nmodel_neural_6102",
+      "durpilot"
+    ],
+    "args": [
+      "horizon_predict38.py",
+      "predict",
+      "quantized",
+      "initial",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 5500,
+    "out": [
+      "duration/pred/quantized_initial_6102_duration_ordinary.npz",
+      "duration/pred/quantized_initial_6102_duration_heavy.npz",
+      "duration/pred/quantized_initial_6102_duration_rest.npz",
+      "duration/pred/quantized_initial_6102_duration_move.npz",
+      "duration/pred/quantized_initial_6102_duration_long.npz",
+      "duration/pred/quantized_initial_6102_duration_inertia.npz",
+      "duration/pred/quantized_initial_6102_duration_external.npz",
+      "duration/pred/quantized_initial_6102_duration_external_mix.npz",
+      "duration/pred/quantized_initial_6102.json"
+    ],
+    "ram": 3500,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "horizon_feedback38.py",
+      "horizon_predict38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "latent_score38.py",
+      "plant38.py",
+      "score38.py"
+    ]
+  },
+  "durforecast_quantized_initial_6103": {
+    "after": [
+      "nmodel_neural_6103",
+      "durpilot"
+    ],
+    "args": [
+      "horizon_predict38.py",
+      "predict",
+      "quantized",
+      "initial",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 5500,
+    "out": [
+      "duration/pred/quantized_initial_6103_duration_ordinary.npz",
+      "duration/pred/quantized_initial_6103_duration_heavy.npz",
+      "duration/pred/quantized_initial_6103_duration_rest.npz",
+      "duration/pred/quantized_initial_6103_duration_move.npz",
+      "duration/pred/quantized_initial_6103_duration_long.npz",
+      "duration/pred/quantized_initial_6103_duration_inertia.npz",
+      "duration/pred/quantized_initial_6103_duration_external.npz",
+      "duration/pred/quantized_initial_6103_duration_external_mix.npz",
+      "duration/pred/quantized_initial_6103.json"
+    ],
+    "ram": 3500,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "horizon_feedback38.py",
+      "horizon_predict38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "latent_score38.py",
+      "plant38.py",
+      "score38.py"
+    ]
+  },
+  "durforecast_quantized_long_6101": {
+    "after": [
+      "durfit_neural_long_6101",
+      "durpilot"
+    ],
+    "args": [
+      "horizon_predict38.py",
+      "predict",
+      "quantized",
+      "long",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 5500,
+    "out": [
+      "duration/pred/quantized_long_6101_duration_ordinary.npz",
+      "duration/pred/quantized_long_6101_duration_heavy.npz",
+      "duration/pred/quantized_long_6101_duration_rest.npz",
+      "duration/pred/quantized_long_6101_duration_move.npz",
+      "duration/pred/quantized_long_6101_duration_long.npz",
+      "duration/pred/quantized_long_6101_duration_inertia.npz",
+      "duration/pred/quantized_long_6101_duration_external.npz",
+      "duration/pred/quantized_long_6101_duration_external_mix.npz",
+      "duration/pred/quantized_long_6101.json"
+    ],
+    "ram": 3500,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "horizon_feedback38.py",
+      "horizon_predict38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "latent_score38.py",
+      "plant38.py",
+      "score38.py"
+    ]
+  },
+  "durforecast_quantized_long_6102": {
+    "after": [
+      "durfit_neural_long_6102",
+      "durpilot"
+    ],
+    "args": [
+      "horizon_predict38.py",
+      "predict",
+      "quantized",
+      "long",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 5500,
+    "out": [
+      "duration/pred/quantized_long_6102_duration_ordinary.npz",
+      "duration/pred/quantized_long_6102_duration_heavy.npz",
+      "duration/pred/quantized_long_6102_duration_rest.npz",
+      "duration/pred/quantized_long_6102_duration_move.npz",
+      "duration/pred/quantized_long_6102_duration_long.npz",
+      "duration/pred/quantized_long_6102_duration_inertia.npz",
+      "duration/pred/quantized_long_6102_duration_external.npz",
+      "duration/pred/quantized_long_6102_duration_external_mix.npz",
+      "duration/pred/quantized_long_6102.json"
+    ],
+    "ram": 3500,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "horizon_feedback38.py",
+      "horizon_predict38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "latent_score38.py",
+      "plant38.py",
+      "score38.py"
+    ]
+  },
+  "durforecast_quantized_long_6103": {
+    "after": [
+      "durfit_neural_long_6103",
+      "durpilot"
+    ],
+    "args": [
+      "horizon_predict38.py",
+      "predict",
+      "quantized",
+      "long",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 5500,
+    "out": [
+      "duration/pred/quantized_long_6103_duration_ordinary.npz",
+      "duration/pred/quantized_long_6103_duration_heavy.npz",
+      "duration/pred/quantized_long_6103_duration_rest.npz",
+      "duration/pred/quantized_long_6103_duration_move.npz",
+      "duration/pred/quantized_long_6103_duration_long.npz",
+      "duration/pred/quantized_long_6103_duration_inertia.npz",
+      "duration/pred/quantized_long_6103_duration_external.npz",
+      "duration/pred/quantized_long_6103_duration_external_mix.npz",
+      "duration/pred/quantized_long_6103.json"
+    ],
+    "ram": 3500,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "horizon_feedback38.py",
+      "horizon_predict38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "latent_score38.py",
+      "plant38.py",
+      "score38.py"
+    ]
+  },
+  "durforecast_quantized_short_6101": {
+    "after": [
+      "durfit_neural_short_6101",
+      "durpilot"
+    ],
+    "args": [
+      "horizon_predict38.py",
+      "predict",
+      "quantized",
+      "short",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 5500,
+    "out": [
+      "duration/pred/quantized_short_6101_duration_ordinary.npz",
+      "duration/pred/quantized_short_6101_duration_heavy.npz",
+      "duration/pred/quantized_short_6101_duration_rest.npz",
+      "duration/pred/quantized_short_6101_duration_move.npz",
+      "duration/pred/quantized_short_6101_duration_long.npz",
+      "duration/pred/quantized_short_6101_duration_inertia.npz",
+      "duration/pred/quantized_short_6101_duration_external.npz",
+      "duration/pred/quantized_short_6101_duration_external_mix.npz",
+      "duration/pred/quantized_short_6101.json"
+    ],
+    "ram": 3500,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "horizon_feedback38.py",
+      "horizon_predict38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "latent_score38.py",
+      "plant38.py",
+      "score38.py"
+    ]
+  },
+  "durforecast_quantized_short_6102": {
+    "after": [
+      "durfit_neural_short_6102",
+      "durpilot"
+    ],
+    "args": [
+      "horizon_predict38.py",
+      "predict",
+      "quantized",
+      "short",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 5500,
+    "out": [
+      "duration/pred/quantized_short_6102_duration_ordinary.npz",
+      "duration/pred/quantized_short_6102_duration_heavy.npz",
+      "duration/pred/quantized_short_6102_duration_rest.npz",
+      "duration/pred/quantized_short_6102_duration_move.npz",
+      "duration/pred/quantized_short_6102_duration_long.npz",
+      "duration/pred/quantized_short_6102_duration_inertia.npz",
+      "duration/pred/quantized_short_6102_duration_external.npz",
+      "duration/pred/quantized_short_6102_duration_external_mix.npz",
+      "duration/pred/quantized_short_6102.json"
+    ],
+    "ram": 3500,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "horizon_feedback38.py",
+      "horizon_predict38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "latent_score38.py",
+      "plant38.py",
+      "score38.py"
+    ]
+  },
+  "durforecast_quantized_short_6103": {
+    "after": [
+      "durfit_neural_short_6103",
+      "durpilot"
+    ],
+    "args": [
+      "horizon_predict38.py",
+      "predict",
+      "quantized",
+      "short",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 120,
+    "gpu": 5500,
+    "out": [
+      "duration/pred/quantized_short_6103_duration_ordinary.npz",
+      "duration/pred/quantized_short_6103_duration_heavy.npz",
+      "duration/pred/quantized_short_6103_duration_rest.npz",
+      "duration/pred/quantized_short_6103_duration_move.npz",
+      "duration/pred/quantized_short_6103_duration_long.npz",
+      "duration/pred/quantized_short_6103_duration_inertia.npz",
+      "duration/pred/quantized_short_6103_duration_external.npz",
+      "duration/pred/quantized_short_6103_duration_external_mix.npz",
+      "duration/pred/quantized_short_6103.json"
+    ],
+    "ram": 3500,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "horizon_feedback38.py",
+      "horizon_predict38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "latent_score38.py",
+      "plant38.py",
+      "score38.py"
+    ]
+  },
+  "durlock": {
+    "after": [
+      "durforecast_belief_initial_6101",
+      "durforecast_belief_initial_6102",
+      "durforecast_belief_initial_6103",
+      "durforecast_belief_short_6101",
+      "durforecast_belief_short_6102",
+      "durforecast_belief_short_6103",
+      "durforecast_belief_long_6101",
+      "durforecast_belief_long_6102",
+      "durforecast_belief_long_6103",
+      "durforecast_point_initial_6101",
+      "durforecast_point_initial_6102",
+      "durforecast_point_initial_6103",
+      "durforecast_point_short_6101",
+      "durforecast_point_short_6102",
+      "durforecast_point_short_6103",
+      "durforecast_point_long_6101",
+      "durforecast_point_long_6102",
+      "durforecast_point_long_6103",
+      "durforecast_neural_initial_6101",
+      "durforecast_neural_initial_6102",
+      "durforecast_neural_initial_6103",
+      "durforecast_neural_short_6101",
+      "durforecast_neural_short_6102",
+      "durforecast_neural_short_6103",
+      "durforecast_neural_long_6101",
+      "durforecast_neural_long_6102",
+      "durforecast_neural_long_6103",
+      "durforecast_nodiff_initial_6101",
+      "durforecast_nodiff_initial_6102",
+      "durforecast_nodiff_initial_6103",
+      "durforecast_nodiff_short_6101",
+      "durforecast_nodiff_short_6102",
+      "durforecast_nodiff_short_6103",
+      "durforecast_nodiff_long_6101",
+      "durforecast_nodiff_long_6102",
+      "durforecast_nodiff_long_6103",
+      "durforecast_quantized_initial_6101",
+      "durforecast_quantized_initial_6102",
+      "durforecast_quantized_initial_6103",
+      "durforecast_quantized_short_6101",
+      "durforecast_quantized_short_6102",
+      "durforecast_quantized_short_6103",
+      "durforecast_quantized_long_6101",
+      "durforecast_quantized_long_6102",
+      "durforecast_quantized_long_6103"
+    ],
+    "args": [
+      "horizon_predict38.py",
+      "lock"
+    ],
+    "cpu": 1,
+    "disk": 16,
+    "gpu": 0,
+    "out": [
+      "duration/pred/lock.json"
+    ],
+    "ram": 3000,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "horizon_feedback38.py",
+      "horizon_predict38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "latent_score38.py",
+      "plant38.py",
+      "score38.py"
+    ]
+  },
+  "durpilot": {
+    "after": [
+      "dursplit"
+    ],
+    "args": [
+      "horizon_predict38.py",
+      "pilot"
+    ],
+    "cpu": 1,
+    "disk": 16,
+    "gpu": 4600,
+    "out": [
+      "duration/results/predict_pilot.json"
+    ],
+    "ram": 3500,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "horizon_feedback38.py",
+      "horizon_predict38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "latent_score38.py",
+      "plant38.py",
+      "score38.py"
+    ]
+  },
+  "durreal_duration_external": {
+    "after": [
+      "durlock"
+    ],
+    "args": [
+      "horizon_predict38.py",
+      "actual",
+      "duration_external"
+    ],
+    "cpu": 2,
+    "disk": 30,
+    "gpu": 0,
+    "out": [
+      "duration/results/duration_external.npz",
+      "duration/results/duration_external.json"
+    ],
+    "ram": 3400,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "horizon_feedback38.py",
+      "horizon_predict38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "latent_score38.py",
+      "plant38.py",
+      "score38.py"
+    ]
+  },
+  "durreal_duration_external_mix": {
+    "after": [
+      "durlock"
+    ],
+    "args": [
+      "horizon_predict38.py",
+      "actual",
+      "duration_external_mix"
+    ],
+    "cpu": 2,
+    "disk": 30,
+    "gpu": 0,
+    "out": [
+      "duration/results/duration_external_mix.npz",
+      "duration/results/duration_external_mix.json"
+    ],
+    "ram": 3400,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "horizon_feedback38.py",
+      "horizon_predict38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "latent_score38.py",
+      "plant38.py",
+      "score38.py"
+    ]
+  },
+  "durreal_duration_heavy": {
+    "after": [
+      "durlock"
+    ],
+    "args": [
+      "horizon_predict38.py",
+      "actual",
+      "duration_heavy"
+    ],
+    "cpu": 2,
+    "disk": 30,
+    "gpu": 0,
+    "out": [
+      "duration/results/duration_heavy.npz",
+      "duration/results/duration_heavy.json"
+    ],
+    "ram": 3400,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "horizon_feedback38.py",
+      "horizon_predict38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "latent_score38.py",
+      "plant38.py",
+      "score38.py"
+    ]
+  },
+  "durreal_duration_inertia": {
+    "after": [
+      "durlock"
+    ],
+    "args": [
+      "horizon_predict38.py",
+      "actual",
+      "duration_inertia"
+    ],
+    "cpu": 2,
+    "disk": 30,
+    "gpu": 0,
+    "out": [
+      "duration/results/duration_inertia.npz",
+      "duration/results/duration_inertia.json"
+    ],
+    "ram": 3400,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "horizon_feedback38.py",
+      "horizon_predict38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "latent_score38.py",
+      "plant38.py",
+      "score38.py"
+    ]
+  },
+  "durreal_duration_long": {
+    "after": [
+      "durlock"
+    ],
+    "args": [
+      "horizon_predict38.py",
+      "actual",
+      "duration_long"
+    ],
+    "cpu": 2,
+    "disk": 30,
+    "gpu": 0,
+    "out": [
+      "duration/results/duration_long.npz",
+      "duration/results/duration_long.json"
+    ],
+    "ram": 3400,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "horizon_feedback38.py",
+      "horizon_predict38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "latent_score38.py",
+      "plant38.py",
+      "score38.py"
+    ]
+  },
+  "durreal_duration_move": {
+    "after": [
+      "durlock"
+    ],
+    "args": [
+      "horizon_predict38.py",
+      "actual",
+      "duration_move"
+    ],
+    "cpu": 2,
+    "disk": 30,
+    "gpu": 0,
+    "out": [
+      "duration/results/duration_move.npz",
+      "duration/results/duration_move.json"
+    ],
+    "ram": 3400,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "horizon_feedback38.py",
+      "horizon_predict38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "latent_score38.py",
+      "plant38.py",
+      "score38.py"
+    ]
+  },
+  "durreal_duration_ordinary": {
+    "after": [
+      "durlock"
+    ],
+    "args": [
+      "horizon_predict38.py",
+      "actual",
+      "duration_ordinary"
+    ],
+    "cpu": 2,
+    "disk": 30,
+    "gpu": 0,
+    "out": [
+      "duration/results/duration_ordinary.npz",
+      "duration/results/duration_ordinary.json"
+    ],
+    "ram": 3400,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "horizon_feedback38.py",
+      "horizon_predict38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "latent_score38.py",
+      "plant38.py",
+      "score38.py"
+    ]
+  },
+  "durreal_duration_rest": {
+    "after": [
+      "durlock"
+    ],
+    "args": [
+      "horizon_predict38.py",
+      "actual",
+      "duration_rest"
+    ],
+    "cpu": 2,
+    "disk": 30,
+    "gpu": 0,
+    "out": [
+      "duration/results/duration_rest.npz",
+      "duration/results/duration_rest.json"
+    ],
+    "ram": 3400,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "horizon_feedback38.py",
+      "horizon_predict38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "latent_score38.py",
+      "plant38.py",
+      "score38.py"
+    ]
+  },
+  "durscore": {
+    "after": [
+      "durreal_duration_ordinary",
+      "durreal_duration_heavy",
+      "durreal_duration_rest",
+      "durreal_duration_move",
+      "durreal_duration_long",
+      "durreal_duration_inertia",
+      "durreal_duration_external",
+      "durreal_duration_external_mix"
+    ],
+    "args": [
+      "horizon_predict38.py",
+      "score"
+    ],
+    "cpu": 1,
+    "disk": 16,
+    "gpu": 0,
+    "out": [
+      "duration/results/duration.csv",
+      "duration/results/duration_time.csv",
+      "duration/results/duration_structure.csv",
+      "duration/results/duration_extra.csv",
+      "duration/results/duration_seeds.csv"
+    ],
+    "ram": 3600,
+    "sources": [
+      "core38.py",
+      "horizon_data38.py",
+      "horizon_feedback38.py",
+      "horizon_predict38.py",
+      "horizon_train38.py",
+      "latent38.cu",
+      "latent_mechanics38.py",
+      "latent_observer38.py",
+      "latent_predict38.py",
+      "latent_score38.py",
+      "plant38.py",
+      "score38.py"
+    ]
+  }
+}

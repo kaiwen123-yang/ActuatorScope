@@ -1,0 +1,38 @@
+{
+  "summary": {
+    "files": "5ce27dda318acbe81416d8ca0007bbac783eb313f05a8064b5209df827e43e34",
+    "result": "d0402ad0cf5bca2cf29cf10c928d3a322f1c1449d78d52b499aa69ce9546415b",
+    "rows": 576,
+    "source": "0cede306976f2d3dca26383dd77fdaba80510fa14911d910a5a7485f1ee48d18"
+  },
+  "pilot": {
+    "cases": [
+      {
+        "common": 10,
+        "histories": 12,
+        "method": "belief"
+      },
+      {
+        "common": 10,
+        "histories": 12,
+        "method": "point"
+      },
+      {
+        "common": 10,
+        "histories": 12,
+        "method": "neural"
+      },
+      {
+        "common": 10,
+        "histories": 12,
+        "method": "nodiff"
+      },
+      {
+        "common": 10,
+        "histories": 12,
+        "method": "quantized"
+      }
+    ],
+    "source": "8da4d1197bc253d2f9ab1599791448b8210658eccfee114a7de5eaa5eebeb495"
+  }
+}
