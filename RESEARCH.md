@@ -1,6 +1,6 @@
 # 在发指令以前，预报电机会怎样带动负载
 
-**AS-R38J4 · D57 合成开发**　失配判别的双工况训练接口已核对。按父固定种子，四次决策全部锁住后才反事实拟合。 [本项依据](experiments/r38/latent_risk_plan.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
+**AS-R38J5 · D57 合成开发**　风险试算发现浮点批形状差，已固定输入槽。完整闭环校准与复核先后锁存。 [本项依据](experiments/r38/latent_risk_plan.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
 
 ## R37 及更早记录，按原日期理解
 
