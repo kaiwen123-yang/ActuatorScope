@@ -1,6 +1,6 @@
 # 在发指令以前，预报电机会怎样带动负载
 
-**AS-R38N8 · D57 合成开发**　同监督下机电推进的 24 项反馈预报胜神经递归，但未证明优于同训练的单解推进。混合外矩误差减半。 [本项依据](experiments/r38/latent_prediction.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
+**AS-R38T1 · D57 合成开发**　针对十拍训练外推五十拍的混杂，登记同命令分解、递归量化对照和 24 份补充训练。 [本项依据](experiments/r38/horizon_plan.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
 
 ## R37 及更早记录，按原日期理解
 
