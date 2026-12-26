@@ -1,6 +1,6 @@
 # ActuatorScope 协作约定
 
-**AS-R38U8 · D57 合成开发**　单实例先导 112 次选案与掩码一致。另一组 80 次命令复核有 4 次差异超过 1 µrad。训练及完整评估继续。 [本项依据](experiments/r38/program_cpu.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
+**AS-R38R18 · D57 合成开发**　早期高负载数据清单现已核对出处、许可和编号。新开发检验按日期区分法兰与独立外力。U 的训练及后续队列继续。 [本项依据](experiments/r38/contact_source.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
 
 只用现有受控 RUN 的 r38 目录和 tools/r38、experiments/r38。R37 历史只读，1 项签收报错、3 项受阻，已做[跨波次核验](experiments/r38/r37_ledger.json)。不要重启旧队列。每项工作同步现行入口和当日日志。
 
