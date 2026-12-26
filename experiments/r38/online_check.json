@@ -1,0 +1,172 @@
+{
+  "cpu": {
+    "executions": 2048,
+    "initial_packets": 159,
+    "requested": 8192,
+    "summaries": {
+      "online_match": "3d7c4680aa959b1ff9a11ec7bda719b7198311eed430be8138cfda9cd68774c6",
+      "online_summary": "2d9c90b04008ca3c9098b2f544e0f41565044305445b8ad51a76c0a9987b49af",
+      "online_time": "3ea01ad1d640795c21029a76ae047ac3a4993366e78acbc1e27cd77d64eb6c46"
+    },
+    "version": {
+      "code": "061152877b7e7e215037599fbc6aec2c5785f78b129ad2856f73ea909640817e",
+      "cpu": {
+        "algorithms": {
+          "tools/r37/laws37.py": "c9c8ed3001301d9b96eb7cf03bfe09621f7dd89da9fc91ec611eec29c82cf895",
+          "tools/r38/closed38.py": "6172d6d46574359043bff42ea7589aa7540c329d0a3c5db3d76ed56b88ca2ffc",
+          "tools/r38/core38.py": "d88df37a04f95a3cdef33aea1b33aa1de3fb4579d4261b674e10af08b53da162",
+          "tools/r38/direction38.py": "8ca80f8ca2aa63162b493ac13faa43f814193feb72852a8f9b5f871afbe6fc4a",
+          "tools/r38/episode38.py": "30db6513fe80f2abf6ef7724e895cbcca879e1d616c0589c4e101178f6914f14",
+          "tools/r38/latent38.cu": "89ae741189a5c8a5b7d640a7ff4be6aa0ccf50f9c598533a619e60df9771a9c9",
+          "tools/r38/latent_blind38.cu": "8bfb7f4e40591896109f43a24c76387e045899c837ba5e5b554b7901fa8568b3",
+          "tools/r38/latent_data38.py": "2afbc9960c44579b216a3a4a77a51e43160da3612b24ac8843fd8528615a0244",
+          "tools/r38/latent_mechanics38.py": "7f17db6effe5c738beb127855636e02c4669555d51d5a6608f7681c4369f404a",
+          "tools/r38/latent_observer38.py": "c7f3c49495779d99c0f8d5bc2e8fb1754477f22d15979b811d2909176963938e",
+          "tools/r38/latent_planner38.py": "47d39120e9d4d5f3a81e1e672aa7ccd463423c53c2d5e8b3db9a22f32c89e784",
+          "tools/r38/latent_predict38.py": "62b11fef684a7d7c8f0f79c3af369aadc1e067c811e02bf7a5f3cc12050dcaa2",
+          "tools/r38/planner38.py": "477a6b749c41edd545b67bb41c4fbaa138ec37d73479a3d6478cc1a172d09ba4",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+        },
+        "checkpoints": {
+          "6101": {
+            "code": {
+              "tools/r37/laws37.py": "c9c8ed3001301d9b96eb7cf03bfe09621f7dd89da9fc91ec611eec29c82cf895",
+              "tools/r38/latent38.cu": "89ae741189a5c8a5b7d640a7ff4be6aa0ccf50f9c598533a619e60df9771a9c9",
+              "tools/r38/latent_blind38.cu": "8bfb7f4e40591896109f43a24c76387e045899c837ba5e5b554b7901fa8568b3",
+              "tools/r38/latent_mechanics38.py": "7f17db6effe5c738beb127855636e02c4669555d51d5a6608f7681c4369f404a",
+              "tools/r38/latent_observer38.py": "c7f3c49495779d99c0f8d5bc2e8fb1754477f22d15979b811d2909176963938e",
+              "tools/r38/latent_predict38.py": "62b11fef684a7d7c8f0f79c3af369aadc1e067c811e02bf7a5f3cc12050dcaa2"
+            },
+            "model": "100efe158a60bb35523122878d730c09b4cb0c56f1070ea0c67264cd188ad65e"
+          },
+          "6102": {
+            "code": {
+              "tools/r37/laws37.py": "c9c8ed3001301d9b96eb7cf03bfe09621f7dd89da9fc91ec611eec29c82cf895",
+              "tools/r38/latent38.cu": "89ae741189a5c8a5b7d640a7ff4be6aa0ccf50f9c598533a619e60df9771a9c9",
+              "tools/r38/latent_blind38.cu": "8bfb7f4e40591896109f43a24c76387e045899c837ba5e5b554b7901fa8568b3",
+              "tools/r38/latent_mechanics38.py": "7f17db6effe5c738beb127855636e02c4669555d51d5a6608f7681c4369f404a",
+              "tools/r38/latent_observer38.py": "c7f3c49495779d99c0f8d5bc2e8fb1754477f22d15979b811d2909176963938e",
+              "tools/r38/latent_predict38.py": "62b11fef684a7d7c8f0f79c3af369aadc1e067c811e02bf7a5f3cc12050dcaa2"
+            },
+            "model": "61fa6c5ef0b77a921c1daa4cfafa52c8e0d71a6119e1b2d30baac1fc36be9a94"
+          },
+          "6103": {
+            "code": {
+              "tools/r37/laws37.py": "c9c8ed3001301d9b96eb7cf03bfe09621f7dd89da9fc91ec611eec29c82cf895",
+              "tools/r38/latent38.cu": "89ae741189a5c8a5b7d640a7ff4be6aa0ccf50f9c598533a619e60df9771a9c9",
+              "tools/r38/latent_blind38.cu": "8bfb7f4e40591896109f43a24c76387e045899c837ba5e5b554b7901fa8568b3",
+              "tools/r38/latent_mechanics38.py": "7f17db6effe5c738beb127855636e02c4669555d51d5a6608f7681c4369f404a",
+              "tools/r38/latent_observer38.py": "c7f3c49495779d99c0f8d5bc2e8fb1754477f22d15979b811d2909176963938e",
+              "tools/r38/latent_predict38.py": "62b11fef684a7d7c8f0f79c3af369aadc1e067c811e02bf7a5f3cc12050dcaa2"
+            },
+            "model": "8b60a54d3f1f22be949ecfc0b9b815e232b1e88f1af7075d70996bd6f2c40389"
+          }
+        },
+        "detectors": "e6b2b12885aff3e44192bc312ad8854f6c2db9e1c72f60608baaeb3dcf0e6ae9",
+        "policy": "38fdcc68bb43db5b01c6d521026df3403826b63a1b78c04082fefc043385b179",
+        "source": {
+          "tools/r36/p1t_stream.py": "74858b2d770c8e79f72a6a60230625e1772aa0731b665a21dbe36b0db31e3d42",
+          "tools/r37/actuator37.py": "0f55dcbeeeff22168a947a25236fa59a3e5267a313e21678f30ecdadea380086",
+          "tools/r38/latent38.cu": "89ae741189a5c8a5b7d640a7ff4be6aa0ccf50f9c598533a619e60df9771a9c9",
+          "tools/r38/latent_cpu38.py": "55946c4ec3db29f8e49d0099f023e7065cffc44132d0fc15d51f5a226e04bff4",
+          "tools/r38/latent_observer38.py": "c7f3c49495779d99c0f8d5bc2e8fb1754477f22d15979b811d2909176963938e"
+        }
+      },
+      "forecast": "afb574e4483035b2608bd02eaf249c1009d39615622721086de578ae1b6dba86",
+      "rules": {
+        "1": "mean_features_15",
+        "4": "reconsider_08"
+      },
+      "threads": 2
+    }
+  },
+  "hypotheses": 468,
+  "policy": {
+    "executions": 110592,
+    "output": {
+      "firmware_policy": "97c63c14b7d821a224d9bffce9976f01c9acf40fb022abfa8263fa50ea62ccfc",
+      "firmware_policy_tests": "013eb929603c67e251d262dab47c584a3c2f7c19f42dcfdca3e7b602ab59654a"
+    },
+    "parents": 2048,
+    "primary": 36,
+    "records": 108,
+    "tests": 468,
+    "version": {
+      "forecasts": "afb574e4483035b2608bd02eaf249c1009d39615622721086de578ae1b6dba86",
+      "model": {
+        "calibrated_predictors": "e6b2b12885aff3e44192bc312ad8854f6c2db9e1c72f60608baaeb3dcf0e6ae9",
+        "model": {
+          "code": {
+            "tools/r38/latent_risk_data38.py": "71b3af0df2725ed2f83e8406bfd1f9315fbc7f5e8833fda4645b8b1a1a795ec3",
+            "tools/r38/latent_risk_features38.py": "0598cd48546ac6f1ef9a17ed1cb61e0054caa17f90799d24826a56b8a97e0894"
+          },
+          "data": "f57034305484e8a637c1ee976142e3071f68414394ea3e3f841342e632a0fed2",
+          "parameters": {
+            "6101": {
+              "code": {
+                "tools/r37/laws37.py": "c9c8ed3001301d9b96eb7cf03bfe09621f7dd89da9fc91ec611eec29c82cf895",
+                "tools/r38/latent38.cu": "89ae741189a5c8a5b7d640a7ff4be6aa0ccf50f9c598533a619e60df9771a9c9",
+                "tools/r38/latent_blind38.cu": "8bfb7f4e40591896109f43a24c76387e045899c837ba5e5b554b7901fa8568b3",
+                "tools/r38/latent_mechanics38.py": "7f17db6effe5c738beb127855636e02c4669555d51d5a6608f7681c4369f404a",
+                "tools/r38/latent_observer38.py": "c7f3c49495779d99c0f8d5bc2e8fb1754477f22d15979b811d2909176963938e",
+                "tools/r38/latent_predict38.py": "62b11fef684a7d7c8f0f79c3af369aadc1e067c811e02bf7a5f3cc12050dcaa2"
+              },
+              "model": "100efe158a60bb35523122878d730c09b4cb0c56f1070ea0c67264cd188ad65e"
+            },
+            "6102": {
+              "code": {
+                "tools/r37/laws37.py": "c9c8ed3001301d9b96eb7cf03bfe09621f7dd89da9fc91ec611eec29c82cf895",
+                "tools/r38/latent38.cu": "89ae741189a5c8a5b7d640a7ff4be6aa0ccf50f9c598533a619e60df9771a9c9",
+                "tools/r38/latent_blind38.cu": "8bfb7f4e40591896109f43a24c76387e045899c837ba5e5b554b7901fa8568b3",
+                "tools/r38/latent_mechanics38.py": "7f17db6effe5c738beb127855636e02c4669555d51d5a6608f7681c4369f404a",
+                "tools/r38/latent_observer38.py": "c7f3c49495779d99c0f8d5bc2e8fb1754477f22d15979b811d2909176963938e",
+                "tools/r38/latent_predict38.py": "62b11fef684a7d7c8f0f79c3af369aadc1e067c811e02bf7a5f3cc12050dcaa2"
+              },
+              "model": "61fa6c5ef0b77a921c1daa4cfafa52c8e0d71a6119e1b2d30baac1fc36be9a94"
+            },
+            "6103": {
+              "code": {
+                "tools/r37/laws37.py": "c9c8ed3001301d9b96eb7cf03bfe09621f7dd89da9fc91ec611eec29c82cf895",
+                "tools/r38/latent38.cu": "89ae741189a5c8a5b7d640a7ff4be6aa0ccf50f9c598533a619e60df9771a9c9",
+                "tools/r38/latent_blind38.cu": "8bfb7f4e40591896109f43a24c76387e045899c837ba5e5b554b7901fa8568b3",
+                "tools/r38/latent_mechanics38.py": "7f17db6effe5c738beb127855636e02c4669555d51d5a6608f7681c4369f404a",
+                "tools/r38/latent_observer38.py": "c7f3c49495779d99c0f8d5bc2e8fb1754477f22d15979b811d2909176963938e",
+                "tools/r38/latent_predict38.py": "62b11fef684a7d7c8f0f79c3af369aadc1e067c811e02bf7a5f3cc12050dcaa2"
+              },
+              "model": "8b60a54d3f1f22be949ecfc0b9b815e232b1e88f1af7075d70996bd6f2c40389"
+            }
+          },
+          "physical": {
+            "tools/r37/laws37.py": "c9c8ed3001301d9b96eb7cf03bfe09621f7dd89da9fc91ec611eec29c82cf895",
+            "tools/r38/closed38.py": "6172d6d46574359043bff42ea7589aa7540c329d0a3c5db3d76ed56b88ca2ffc",
+            "tools/r38/core38.py": "d88df37a04f95a3cdef33aea1b33aa1de3fb4579d4261b674e10af08b53da162",
+            "tools/r38/direction38.py": "8ca80f8ca2aa63162b493ac13faa43f814193feb72852a8f9b5f871afbe6fc4a",
+            "tools/r38/episode38.py": "30db6513fe80f2abf6ef7724e895cbcca879e1d616c0589c4e101178f6914f14",
+            "tools/r38/latent38.cu": "89ae741189a5c8a5b7d640a7ff4be6aa0ccf50f9c598533a619e60df9771a9c9",
+            "tools/r38/latent_blind38.cu": "8bfb7f4e40591896109f43a24c76387e045899c837ba5e5b554b7901fa8568b3",
+            "tools/r38/latent_data38.py": "2afbc9960c44579b216a3a4a77a51e43160da3612b24ac8843fd8528615a0244",
+            "tools/r38/latent_mechanics38.py": "7f17db6effe5c738beb127855636e02c4669555d51d5a6608f7681c4369f404a",
+            "tools/r38/latent_observer38.py": "c7f3c49495779d99c0f8d5bc2e8fb1754477f22d15979b811d2909176963938e",
+            "tools/r38/latent_planner38.py": "47d39120e9d4d5f3a81e1e672aa7ccd463423c53c2d5e8b3db9a22f32c89e784",
+            "tools/r38/latent_predict38.py": "62b11fef684a7d7c8f0f79c3af369aadc1e067c811e02bf7a5f3cc12050dcaa2",
+            "tools/r38/planner38.py": "477a6b749c41edd545b67bb41c4fbaa138ec37d73479a3d6478cc1a172d09ba4",
+            "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609"
+          }
+        },
+        "source": {
+          "tools/r38/latent_certificate38.py": "302c61c57746e54d90601b2edec2c1c4e44f37a25c63d4010c02b39876f1e251",
+          "tools/r38/latent_risk_fit38.py": "308bba0651033ef728b1cb8a0b1cf47aba91fcab7c1d4eabd43c9ae54dc387f9",
+          "tools/r38/latent_risk_run38.py": "dab86e365e52ab4b0010266f252835f8670cc45b09f04c9447298f38c6a8f0ab"
+        }
+      },
+      "selected": {
+        "1": "mean_features_15",
+        "4": "reconsider_08"
+      },
+      "selection": "38fdcc68bb43db5b01c6d521026df3403826b63a1b78c04082fefc043385b179",
+      "source": "deccd0f7d27bb15d006ed85bc6aa2e261939ae7434ea67d22657edd9969c4d8a"
+    }
+  },
+  "source": "1c7cadfe5902d275f3f898765533a6fe05f47e42d8efe773faaf721ee68e9d06",
+  "timing_comparisons": 8192
+}
