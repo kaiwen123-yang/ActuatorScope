@@ -1,6 +1,6 @@
 # ActuatorScope
 
-**AS-R38T4 · D57 合成开发**　普通递归的角度误差从前十拍 2.74 增到后四十拍 5.28 mrad，去内部量化仍相近。 [本项依据](experiments/r38/feedback_duration.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
+**AS-R38J8 · D57 合成开发**　固定一拍生效、已锁风险权重和动作生成方法，在相同四根两套程序检查估计器的增量。 [本项依据](experiments/r38/swap_plan.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
 
 ## R37 及更早记录，按原日期理解
 
