@@ -1,0 +1,212 @@
+{
+  "code": {
+    "tools/r38/force_balance38.py": "fd7444e734877dab89dbca6c86e5da242468f5dd7093cc8f49f80312d0a4ce57"
+  },
+  "inputs": "b246013f44dc0628680e7395e7a3e86dce178279582d800836f432bb1aeeab84",
+  "results": {
+    "seen_combined": {
+      "median_max_eigenvalue": 5.039773145766902,
+      "median_min_eigenvalue": 0.8197205602525652,
+      "normal_max": 7.105427357601002e-15
+    },
+    "seen_coupled": {
+      "median_max_eigenvalue": 3.13544979153865,
+      "median_min_eigenvalue": 0.5653257157007494,
+      "normal_max": 7.105427357601002e-15
+    },
+    "seen_current": {
+      "median_max_eigenvalue": 4.658956626361283,
+      "median_min_eigenvalue": 0.7640166600991711,
+      "normal_max": 7.105427357601002e-15
+    },
+    "seen_error": {
+      "median_max_eigenvalue": 3.704902483853827,
+      "median_min_eigenvalue": 0.7316598870044202,
+      "normal_max": 7.105427357601002e-15
+    },
+    "seen_fixed_pose": {
+      "median_max_eigenvalue": 4.92727963693731,
+      "median_min_eigenvalue": 0.7800818947954204,
+      "normal_max": 7.105427357601002e-15
+    },
+    "seen_last": {
+      "median_max_eigenvalue": 5.039385208116431,
+      "median_min_eigenvalue": 0.8200603997160683,
+      "normal_max": 7.105427357601002e-15
+    },
+    "seen_no_free": {
+      "median_max_eigenvalue": 4.604455934000593,
+      "median_min_eigenvalue": 0.7232561813985943,
+      "normal_max": 7.105427357601002e-15
+    },
+    "seen_no_prior": {
+      "median_max_eigenvalue": 5.039773145766902,
+      "median_min_eigenvalue": 0.8197205602525652,
+      "normal_max": 7.105427357601002e-15
+    },
+    "seen_sha": "4090a1115d76a788112fd9df667c1d55a11f928adc8c779a77f3cc05ed056cea",
+    "seen_short": {
+      "median_max_eigenvalue": 5.039763152100103,
+      "median_min_eigenvalue": 0.8198260244699791,
+      "normal_max": 7.105427357601002e-15
+    },
+    "seen_white": {
+      "median_max_eigenvalue": 7.806614469043695,
+      "median_min_eigenvalue": 1.7992339248551792,
+      "normal_max": 1.4210854715202004e-14
+    },
+    "x_combined": {
+      "median_max_eigenvalue": 3.8859843059812587,
+      "median_min_eigenvalue": 0.8892928644817856,
+      "normal_max": 7.105427357601002e-15
+    },
+    "x_coupled": {
+      "median_max_eigenvalue": 2.2095165053275463,
+      "median_min_eigenvalue": 0.5026809051609823,
+      "normal_max": 2.6645352591003757e-15
+    },
+    "x_current": {
+      "median_max_eigenvalue": 3.565655967512211,
+      "median_min_eigenvalue": 0.8269902718999391,
+      "normal_max": 5.329070518200751e-15
+    },
+    "x_error": {
+      "median_max_eigenvalue": 2.8339414454508374,
+      "median_min_eigenvalue": 0.7790680429291459,
+      "normal_max": 5.329070518200751e-15
+    },
+    "x_fixed_pose": {
+      "median_max_eigenvalue": 3.319830750118431,
+      "median_min_eigenvalue": 0.6795789758493717,
+      "normal_max": 3.552713678800501e-15
+    },
+    "x_last": {
+      "median_max_eigenvalue": 3.885772528849734,
+      "median_min_eigenvalue": 0.8894668362661629,
+      "normal_max": 1.0658141036401503e-14
+    },
+    "x_no_free": {
+      "median_max_eigenvalue": 3.405147555907401,
+      "median_min_eigenvalue": 0.8194568685608008,
+      "normal_max": 5.329070518200751e-15
+    },
+    "x_no_prior": {
+      "median_max_eigenvalue": 3.8859843059812587,
+      "median_min_eigenvalue": 0.8892928644817856,
+      "normal_max": 1.0658141036401503e-14
+    },
+    "x_sha": "f26b6b74602c5d616eba468a31528677eec51eb6f839a861c2da39486490ad84",
+    "x_short": {
+      "median_max_eigenvalue": 3.885772528849733,
+      "median_min_eigenvalue": 0.8891745243843632,
+      "normal_max": 5.329070518200751e-15
+    },
+    "x_white": {
+      "median_max_eigenvalue": 6.983608956361433,
+      "median_min_eigenvalue": 1.9673615479040822,
+      "normal_max": 7.105427357601002e-15
+    },
+    "y_combined": {
+      "median_max_eigenvalue": 4.9554618374651165,
+      "median_min_eigenvalue": 0.8011962495256846,
+      "normal_max": 1.4210854715202004e-14
+    },
+    "y_coupled": {
+      "median_max_eigenvalue": 3.431816625097916,
+      "median_min_eigenvalue": 0.4034894338721413,
+      "normal_max": 7.105427357601002e-15
+    },
+    "y_current": {
+      "median_max_eigenvalue": 4.6161166368542315,
+      "median_min_eigenvalue": 0.7572526656072764,
+      "normal_max": 1.4210854715202004e-14
+    },
+    "y_error": {
+      "median_max_eigenvalue": 3.5631445963481494,
+      "median_min_eigenvalue": 0.7067535873075311,
+      "normal_max": 7.105427357601002e-15
+    },
+    "y_fixed_pose": {
+      "median_max_eigenvalue": 4.987164371878842,
+      "median_min_eigenvalue": 0.7646838646315919,
+      "normal_max": 1.4210854715202004e-14
+    },
+    "y_last": {
+      "median_max_eigenvalue": 4.9560740545670185,
+      "median_min_eigenvalue": 0.8013354244493539,
+      "normal_max": 1.4210854715202004e-14
+    },
+    "y_no_free": {
+      "median_max_eigenvalue": 4.574208971883832,
+      "median_min_eigenvalue": 0.6947258963699408,
+      "normal_max": 1.4210854715202004e-14
+    },
+    "y_no_prior": {
+      "median_max_eigenvalue": 4.9554618374651165,
+      "median_min_eigenvalue": 0.8011962495256846,
+      "normal_max": 1.4210854715202004e-14
+    },
+    "y_sha": "ce7909daf8d061ddc396810c22e0dd8634f3821e62ee2c1aa227aca74f625c45",
+    "y_short": {
+      "median_max_eigenvalue": 4.955655495117473,
+      "median_min_eigenvalue": 0.8011483291300274,
+      "normal_max": 2.1316282072803006e-14
+    },
+    "y_white": {
+      "median_max_eigenvalue": 7.616116237831035,
+      "median_min_eigenvalue": 1.7712099231782805,
+      "normal_max": 2.842170943040401e-14
+    },
+    "z_combined": {
+      "median_max_eigenvalue": 4.77177115848931,
+      "median_min_eigenvalue": 0.39061934464318926,
+      "normal_max": 1.7763568394002505e-15
+    },
+    "z_coupled": {
+      "median_max_eigenvalue": 3.3938502179582084,
+      "median_min_eigenvalue": 0.06103152878430829,
+      "normal_max": 8.881784197001252e-16
+    },
+    "z_current": {
+      "median_max_eigenvalue": 4.407568806415277,
+      "median_min_eigenvalue": 0.3619408835889405,
+      "normal_max": 8.881784197001252e-16
+    },
+    "z_error": {
+      "median_max_eigenvalue": 3.430998333537313,
+      "median_min_eigenvalue": 0.3228188717535504,
+      "normal_max": 1.7763568394002505e-15
+    },
+    "z_fixed_pose": {
+      "median_max_eigenvalue": 4.753828862803784,
+      "median_min_eigenvalue": 0.3589553657652895,
+      "normal_max": 1.7763568394002505e-15
+    },
+    "z_last": {
+      "median_max_eigenvalue": 4.7727923534568095,
+      "median_min_eigenvalue": 0.3905768948336053,
+      "normal_max": 1.7763568394002505e-15
+    },
+    "z_no_free": {
+      "median_max_eigenvalue": 4.316320015499964,
+      "median_min_eigenvalue": 0.31686156407153954,
+      "normal_max": 8.881784197001252e-16
+    },
+    "z_no_prior": {
+      "median_max_eigenvalue": 4.77177115848931,
+      "median_min_eigenvalue": 0.39061934464318926,
+      "normal_max": 1.7763568394002505e-15
+    },
+    "z_sha": "fb7ad692f86252a7b8093187af3c69baf427254505dcc21515b04c1248a2f728",
+    "z_short": {
+      "median_max_eigenvalue": 4.772502240748231,
+      "median_min_eigenvalue": 0.3906110804724702,
+      "normal_max": 1.7763568394002505e-15
+    },
+    "z_white": {
+      "median_max_eigenvalue": 6.7639045797750255,
+      "median_min_eigenvalue": 0.7475927059030762,
+      "normal_max": 3.552713678800501e-15
+    }
+  }
+}

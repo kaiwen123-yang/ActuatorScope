@@ -1,6 +1,6 @@
 # ActuatorScope
 
-**AS-R38C5 · D57 合成开发**　等价筛选降低了 CPU 查询耗时，仍有超窗，未建立硬实时。 [本项依据](experiments/r38/timing.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
+**AS-R38R8 · D57 合成开发**　OMX 的空载回归补偿在跨轴时退步，下一项分开验证同动作参考。 [本项依据](experiments/r38/balance.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
 
 ## R37 及更早记录，按原日期理解
 
