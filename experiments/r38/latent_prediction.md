@@ -1,5 +1,7 @@
 # 多解机电模型改善了哪一种预测
 
+**结论更正见 [AS-R38T5](duration_result.md)。** 下文只适用于原十拍训练。五十拍训练后普通递归的平均反馈角度更准，原 24/24 不能支持结构普胜。
+
 AS-R38N8 · D57 单轴合成开发 · [原登记](latent_forecast_plan.md) · [结果总表](latent_prediction.csv) · [主要对照](latent_primary.csv) · [外矩](latent_force.csv) · [零交互](latent_zero.csv) · [补充](latent_more.csv) · [逐种子](latent_seeds.csv)
 
 **可保留的核心信号是未来动作训练和机电传播。** 在相同内部监督下，仅靠历史重建状态的 history，预报不及受未来动作共同训练的 belief。把传播换成直接递归网络 neural，给定命令时角度更准，面对 1 秒反馈时却有明显误差累积。先平均状态再作机电推进的 point 与主法很接近。多解逐条传播是否值得付额外代价，要由运动和控制共同判断。

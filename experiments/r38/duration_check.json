@@ -1,0 +1,9 @@
+{
+  "checks": 854,
+  "max_seed_gap": 1.7763568394002505e-15,
+  "parents": 4096,
+  "seal": "a94ae57473cbd17285289bef50224e856916a52987136224a6d9e32bdc9f10da",
+  "seed_rows": 360,
+  "training_steps": 98304,
+  "version": "1bfa6dbcad17054288875aa8cad3d3ae739b88fe405e015008fe336f0c7e25ba"
+}
