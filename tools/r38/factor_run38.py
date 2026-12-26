@@ -189,7 +189,7 @@ def run():
     p.npred.setup()
     stamp=sign()
     nets={s:p.make("belief",s)for s in SEEDS}
-    heads=swap.gate()
+    heads=f.swap.gate()
     files={}
     for tag in TAGS:
         for lag,guard in CONDITIONS:

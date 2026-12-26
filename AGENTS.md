@@ -1,6 +1,6 @@
 # ActuatorScope 协作约定
 
-**AS-R38J14 · D57 合成开发**　SSS、WWW 的参考控制路径已核对。将在 3072 个独立模拟父上锁住八种角色组合并重演。 [本项依据](experiments/r38/factor_plan.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
+**AS-R38J15 · D57 合成开发**　已修正控制重演入口，原图的输入、判据和模型均不变。首批轨迹开始签收。 [本项依据](experiments/r38/factor_plan.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
 
 只用现有受控 RUN 的 r38 目录和 tools/r38、experiments/r38。R37 历史只读，1 项签收报错、3 项受阻，已做[跨波次核验](experiments/r38/r37_ledger.json)。不要重启旧队列。每项工作同步现行入口和当日日志。
 
