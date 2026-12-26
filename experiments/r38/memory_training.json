@@ -1,0 +1,1004 @@
+{
+  "mm_interfaces": {
+    "after": [
+      "mm_numerical"
+    ],
+    "args": [
+      "memory_interface38.py"
+    ],
+    "cpu": 1,
+    "disk": 16,
+    "gpu": 5300,
+    "out": [
+      "memory/results/interface.json"
+    ],
+    "ram": 4800,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_observer38.py",
+      "latent_train38.py",
+      "memory_check38.py",
+      "memory_interface38.py",
+      "memory_observer38.py",
+      "memory_physics38.py",
+      "memory_queue38.py",
+      "program_check38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_train38.py"
+    ]
+  },
+  "mm_numerical": {
+    "after": [],
+    "args": [
+      "memory_check38.py"
+    ],
+    "cpu": 1,
+    "disk": 16,
+    "gpu": 4300,
+    "out": [
+      "memory/results/history_check.json"
+    ],
+    "ram": 3900,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_observer38.py",
+      "latent_train38.py",
+      "memory_check38.py",
+      "memory_interface38.py",
+      "memory_observer38.py",
+      "memory_physics38.py",
+      "memory_queue38.py",
+      "program_check38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_train38.py"
+    ]
+  },
+  "mm_pilot_anchor": {
+    "after": [
+      "mm_interfaces"
+    ],
+    "args": [
+      "memory_train38.py",
+      "pilot",
+      "anchor"
+    ],
+    "cpu": 1,
+    "disk": 16,
+    "gpu": 6800,
+    "out": [
+      "memory/results/pilot_anchor.json"
+    ],
+    "ram": 5100,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_observer38.py",
+      "latent_train38.py",
+      "memory_check38.py",
+      "memory_interface38.py",
+      "memory_observer38.py",
+      "memory_physics38.py",
+      "memory_queue38.py",
+      "memory_train38.py",
+      "program_check38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_train38.py"
+    ]
+  },
+  "mm_pilot_direct": {
+    "after": [
+      "mm_interfaces"
+    ],
+    "args": [
+      "memory_train38.py",
+      "pilot",
+      "direct"
+    ],
+    "cpu": 1,
+    "disk": 16,
+    "gpu": 6800,
+    "out": [
+      "memory/results/pilot_direct.json"
+    ],
+    "ram": 5100,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_observer38.py",
+      "latent_train38.py",
+      "memory_check38.py",
+      "memory_interface38.py",
+      "memory_observer38.py",
+      "memory_physics38.py",
+      "memory_queue38.py",
+      "memory_train38.py",
+      "program_check38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_train38.py"
+    ]
+  },
+  "mm_pilot_memory": {
+    "after": [
+      "mm_interfaces"
+    ],
+    "args": [
+      "memory_train38.py",
+      "pilot",
+      "memory"
+    ],
+    "cpu": 1,
+    "disk": 16,
+    "gpu": 6800,
+    "out": [
+      "memory/results/pilot_memory.json"
+    ],
+    "ram": 5100,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_observer38.py",
+      "latent_train38.py",
+      "memory_check38.py",
+      "memory_interface38.py",
+      "memory_observer38.py",
+      "memory_physics38.py",
+      "memory_queue38.py",
+      "memory_train38.py",
+      "program_check38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_train38.py"
+    ]
+  },
+  "mm_pilot_neural": {
+    "after": [
+      "mm_interfaces"
+    ],
+    "args": [
+      "memory_train38.py",
+      "pilot",
+      "neural"
+    ],
+    "cpu": 1,
+    "disk": 16,
+    "gpu": 6800,
+    "out": [
+      "memory/results/pilot_neural.json"
+    ],
+    "ram": 5100,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_observer38.py",
+      "latent_train38.py",
+      "memory_check38.py",
+      "memory_interface38.py",
+      "memory_observer38.py",
+      "memory_physics38.py",
+      "memory_queue38.py",
+      "memory_train38.py",
+      "program_check38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_train38.py"
+    ]
+  },
+  "mm_pilot_nodiff": {
+    "after": [
+      "mm_interfaces"
+    ],
+    "args": [
+      "memory_train38.py",
+      "pilot",
+      "nodiff"
+    ],
+    "cpu": 1,
+    "disk": 16,
+    "gpu": 6800,
+    "out": [
+      "memory/results/pilot_nodiff.json"
+    ],
+    "ram": 5100,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_observer38.py",
+      "latent_train38.py",
+      "memory_check38.py",
+      "memory_interface38.py",
+      "memory_observer38.py",
+      "memory_physics38.py",
+      "memory_queue38.py",
+      "memory_train38.py",
+      "program_check38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_train38.py"
+    ]
+  },
+  "mm_pilot_reset": {
+    "after": [
+      "mm_interfaces"
+    ],
+    "args": [
+      "memory_train38.py",
+      "pilot",
+      "reset"
+    ],
+    "cpu": 1,
+    "disk": 16,
+    "gpu": 6800,
+    "out": [
+      "memory/results/pilot_reset.json"
+    ],
+    "ram": 5100,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_observer38.py",
+      "latent_train38.py",
+      "memory_check38.py",
+      "memory_interface38.py",
+      "memory_observer38.py",
+      "memory_physics38.py",
+      "memory_queue38.py",
+      "memory_train38.py",
+      "program_check38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_train38.py"
+    ]
+  },
+  "mm_train_anchor_6101": {
+    "after": [
+      "mm_pilot_memory",
+      "mm_pilot_direct",
+      "mm_pilot_reset",
+      "mm_pilot_anchor",
+      "mm_pilot_nodiff",
+      "mm_pilot_neural"
+    ],
+    "args": [
+      "memory_train38.py",
+      "anchor",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 60,
+    "gpu": 13200,
+    "out": [
+      "memory/models/anchor_6101.pt",
+      "memory/models/anchor_6101.resume",
+      "memory/models/anchor_6101.json"
+    ],
+    "ram": 5500,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_observer38.py",
+      "latent_train38.py",
+      "memory_check38.py",
+      "memory_interface38.py",
+      "memory_observer38.py",
+      "memory_physics38.py",
+      "memory_queue38.py",
+      "memory_train38.py",
+      "program_check38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_train38.py"
+    ]
+  },
+  "mm_train_anchor_6102": {
+    "after": [
+      "mm_pilot_memory",
+      "mm_pilot_direct",
+      "mm_pilot_reset",
+      "mm_pilot_anchor",
+      "mm_pilot_nodiff",
+      "mm_pilot_neural"
+    ],
+    "args": [
+      "memory_train38.py",
+      "anchor",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 60,
+    "gpu": 13200,
+    "out": [
+      "memory/models/anchor_6102.pt",
+      "memory/models/anchor_6102.resume",
+      "memory/models/anchor_6102.json"
+    ],
+    "ram": 5500,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_observer38.py",
+      "latent_train38.py",
+      "memory_check38.py",
+      "memory_interface38.py",
+      "memory_observer38.py",
+      "memory_physics38.py",
+      "memory_queue38.py",
+      "memory_train38.py",
+      "program_check38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_train38.py"
+    ]
+  },
+  "mm_train_anchor_6103": {
+    "after": [
+      "mm_pilot_memory",
+      "mm_pilot_direct",
+      "mm_pilot_reset",
+      "mm_pilot_anchor",
+      "mm_pilot_nodiff",
+      "mm_pilot_neural"
+    ],
+    "args": [
+      "memory_train38.py",
+      "anchor",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 60,
+    "gpu": 13200,
+    "out": [
+      "memory/models/anchor_6103.pt",
+      "memory/models/anchor_6103.resume",
+      "memory/models/anchor_6103.json"
+    ],
+    "ram": 5500,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_observer38.py",
+      "latent_train38.py",
+      "memory_check38.py",
+      "memory_interface38.py",
+      "memory_observer38.py",
+      "memory_physics38.py",
+      "memory_queue38.py",
+      "memory_train38.py",
+      "program_check38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_train38.py"
+    ]
+  },
+  "mm_train_direct_6101": {
+    "after": [
+      "mm_pilot_memory",
+      "mm_pilot_direct",
+      "mm_pilot_reset",
+      "mm_pilot_anchor",
+      "mm_pilot_nodiff",
+      "mm_pilot_neural"
+    ],
+    "args": [
+      "memory_train38.py",
+      "direct",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 60,
+    "gpu": 13200,
+    "out": [
+      "memory/models/direct_6101.pt",
+      "memory/models/direct_6101.resume",
+      "memory/models/direct_6101.json"
+    ],
+    "ram": 5500,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_observer38.py",
+      "latent_train38.py",
+      "memory_check38.py",
+      "memory_interface38.py",
+      "memory_observer38.py",
+      "memory_physics38.py",
+      "memory_queue38.py",
+      "memory_train38.py",
+      "program_check38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_train38.py"
+    ]
+  },
+  "mm_train_direct_6102": {
+    "after": [
+      "mm_pilot_memory",
+      "mm_pilot_direct",
+      "mm_pilot_reset",
+      "mm_pilot_anchor",
+      "mm_pilot_nodiff",
+      "mm_pilot_neural"
+    ],
+    "args": [
+      "memory_train38.py",
+      "direct",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 60,
+    "gpu": 13200,
+    "out": [
+      "memory/models/direct_6102.pt",
+      "memory/models/direct_6102.resume",
+      "memory/models/direct_6102.json"
+    ],
+    "ram": 5500,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_observer38.py",
+      "latent_train38.py",
+      "memory_check38.py",
+      "memory_interface38.py",
+      "memory_observer38.py",
+      "memory_physics38.py",
+      "memory_queue38.py",
+      "memory_train38.py",
+      "program_check38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_train38.py"
+    ]
+  },
+  "mm_train_direct_6103": {
+    "after": [
+      "mm_pilot_memory",
+      "mm_pilot_direct",
+      "mm_pilot_reset",
+      "mm_pilot_anchor",
+      "mm_pilot_nodiff",
+      "mm_pilot_neural"
+    ],
+    "args": [
+      "memory_train38.py",
+      "direct",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 60,
+    "gpu": 13200,
+    "out": [
+      "memory/models/direct_6103.pt",
+      "memory/models/direct_6103.resume",
+      "memory/models/direct_6103.json"
+    ],
+    "ram": 5500,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_observer38.py",
+      "latent_train38.py",
+      "memory_check38.py",
+      "memory_interface38.py",
+      "memory_observer38.py",
+      "memory_physics38.py",
+      "memory_queue38.py",
+      "memory_train38.py",
+      "program_check38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_train38.py"
+    ]
+  },
+  "mm_train_memory_6101": {
+    "after": [
+      "mm_pilot_memory",
+      "mm_pilot_direct",
+      "mm_pilot_reset",
+      "mm_pilot_anchor",
+      "mm_pilot_nodiff",
+      "mm_pilot_neural"
+    ],
+    "args": [
+      "memory_train38.py",
+      "memory",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 60,
+    "gpu": 13200,
+    "out": [
+      "memory/models/memory_6101.pt",
+      "memory/models/memory_6101.resume",
+      "memory/models/memory_6101.json"
+    ],
+    "ram": 5500,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_observer38.py",
+      "latent_train38.py",
+      "memory_check38.py",
+      "memory_interface38.py",
+      "memory_observer38.py",
+      "memory_physics38.py",
+      "memory_queue38.py",
+      "memory_train38.py",
+      "program_check38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_train38.py"
+    ]
+  },
+  "mm_train_memory_6102": {
+    "after": [
+      "mm_pilot_memory",
+      "mm_pilot_direct",
+      "mm_pilot_reset",
+      "mm_pilot_anchor",
+      "mm_pilot_nodiff",
+      "mm_pilot_neural"
+    ],
+    "args": [
+      "memory_train38.py",
+      "memory",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 60,
+    "gpu": 13200,
+    "out": [
+      "memory/models/memory_6102.pt",
+      "memory/models/memory_6102.resume",
+      "memory/models/memory_6102.json"
+    ],
+    "ram": 5500,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_observer38.py",
+      "latent_train38.py",
+      "memory_check38.py",
+      "memory_interface38.py",
+      "memory_observer38.py",
+      "memory_physics38.py",
+      "memory_queue38.py",
+      "memory_train38.py",
+      "program_check38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_train38.py"
+    ]
+  },
+  "mm_train_memory_6103": {
+    "after": [
+      "mm_pilot_memory",
+      "mm_pilot_direct",
+      "mm_pilot_reset",
+      "mm_pilot_anchor",
+      "mm_pilot_nodiff",
+      "mm_pilot_neural"
+    ],
+    "args": [
+      "memory_train38.py",
+      "memory",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 60,
+    "gpu": 13200,
+    "out": [
+      "memory/models/memory_6103.pt",
+      "memory/models/memory_6103.resume",
+      "memory/models/memory_6103.json"
+    ],
+    "ram": 5500,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_observer38.py",
+      "latent_train38.py",
+      "memory_check38.py",
+      "memory_interface38.py",
+      "memory_observer38.py",
+      "memory_physics38.py",
+      "memory_queue38.py",
+      "memory_train38.py",
+      "program_check38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_train38.py"
+    ]
+  },
+  "mm_train_neural_6101": {
+    "after": [
+      "mm_pilot_memory",
+      "mm_pilot_direct",
+      "mm_pilot_reset",
+      "mm_pilot_anchor",
+      "mm_pilot_nodiff",
+      "mm_pilot_neural"
+    ],
+    "args": [
+      "memory_train38.py",
+      "neural",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 60,
+    "gpu": 13200,
+    "out": [
+      "memory/models/neural_6101.pt",
+      "memory/models/neural_6101.resume",
+      "memory/models/neural_6101.json"
+    ],
+    "ram": 5500,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_observer38.py",
+      "latent_train38.py",
+      "memory_check38.py",
+      "memory_interface38.py",
+      "memory_observer38.py",
+      "memory_physics38.py",
+      "memory_queue38.py",
+      "memory_train38.py",
+      "program_check38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_train38.py"
+    ]
+  },
+  "mm_train_neural_6102": {
+    "after": [
+      "mm_pilot_memory",
+      "mm_pilot_direct",
+      "mm_pilot_reset",
+      "mm_pilot_anchor",
+      "mm_pilot_nodiff",
+      "mm_pilot_neural"
+    ],
+    "args": [
+      "memory_train38.py",
+      "neural",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 60,
+    "gpu": 13200,
+    "out": [
+      "memory/models/neural_6102.pt",
+      "memory/models/neural_6102.resume",
+      "memory/models/neural_6102.json"
+    ],
+    "ram": 5500,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_observer38.py",
+      "latent_train38.py",
+      "memory_check38.py",
+      "memory_interface38.py",
+      "memory_observer38.py",
+      "memory_physics38.py",
+      "memory_queue38.py",
+      "memory_train38.py",
+      "program_check38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_train38.py"
+    ]
+  },
+  "mm_train_neural_6103": {
+    "after": [
+      "mm_pilot_memory",
+      "mm_pilot_direct",
+      "mm_pilot_reset",
+      "mm_pilot_anchor",
+      "mm_pilot_nodiff",
+      "mm_pilot_neural"
+    ],
+    "args": [
+      "memory_train38.py",
+      "neural",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 60,
+    "gpu": 13200,
+    "out": [
+      "memory/models/neural_6103.pt",
+      "memory/models/neural_6103.resume",
+      "memory/models/neural_6103.json"
+    ],
+    "ram": 5500,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_observer38.py",
+      "latent_train38.py",
+      "memory_check38.py",
+      "memory_interface38.py",
+      "memory_observer38.py",
+      "memory_physics38.py",
+      "memory_queue38.py",
+      "memory_train38.py",
+      "program_check38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_train38.py"
+    ]
+  },
+  "mm_train_nodiff_6101": {
+    "after": [
+      "mm_pilot_memory",
+      "mm_pilot_direct",
+      "mm_pilot_reset",
+      "mm_pilot_anchor",
+      "mm_pilot_nodiff",
+      "mm_pilot_neural"
+    ],
+    "args": [
+      "memory_train38.py",
+      "nodiff",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 60,
+    "gpu": 13200,
+    "out": [
+      "memory/models/nodiff_6101.pt",
+      "memory/models/nodiff_6101.resume",
+      "memory/models/nodiff_6101.json"
+    ],
+    "ram": 5500,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_observer38.py",
+      "latent_train38.py",
+      "memory_check38.py",
+      "memory_interface38.py",
+      "memory_observer38.py",
+      "memory_physics38.py",
+      "memory_queue38.py",
+      "memory_train38.py",
+      "program_check38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_train38.py"
+    ]
+  },
+  "mm_train_nodiff_6102": {
+    "after": [
+      "mm_pilot_memory",
+      "mm_pilot_direct",
+      "mm_pilot_reset",
+      "mm_pilot_anchor",
+      "mm_pilot_nodiff",
+      "mm_pilot_neural"
+    ],
+    "args": [
+      "memory_train38.py",
+      "nodiff",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 60,
+    "gpu": 13200,
+    "out": [
+      "memory/models/nodiff_6102.pt",
+      "memory/models/nodiff_6102.resume",
+      "memory/models/nodiff_6102.json"
+    ],
+    "ram": 5500,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_observer38.py",
+      "latent_train38.py",
+      "memory_check38.py",
+      "memory_interface38.py",
+      "memory_observer38.py",
+      "memory_physics38.py",
+      "memory_queue38.py",
+      "memory_train38.py",
+      "program_check38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_train38.py"
+    ]
+  },
+  "mm_train_nodiff_6103": {
+    "after": [
+      "mm_pilot_memory",
+      "mm_pilot_direct",
+      "mm_pilot_reset",
+      "mm_pilot_anchor",
+      "mm_pilot_nodiff",
+      "mm_pilot_neural"
+    ],
+    "args": [
+      "memory_train38.py",
+      "nodiff",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 60,
+    "gpu": 13200,
+    "out": [
+      "memory/models/nodiff_6103.pt",
+      "memory/models/nodiff_6103.resume",
+      "memory/models/nodiff_6103.json"
+    ],
+    "ram": 5500,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_observer38.py",
+      "latent_train38.py",
+      "memory_check38.py",
+      "memory_interface38.py",
+      "memory_observer38.py",
+      "memory_physics38.py",
+      "memory_queue38.py",
+      "memory_train38.py",
+      "program_check38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_train38.py"
+    ]
+  },
+  "mm_train_reset_6101": {
+    "after": [
+      "mm_pilot_memory",
+      "mm_pilot_direct",
+      "mm_pilot_reset",
+      "mm_pilot_anchor",
+      "mm_pilot_nodiff",
+      "mm_pilot_neural"
+    ],
+    "args": [
+      "memory_train38.py",
+      "reset",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 60,
+    "gpu": 13200,
+    "out": [
+      "memory/models/reset_6101.pt",
+      "memory/models/reset_6101.resume",
+      "memory/models/reset_6101.json"
+    ],
+    "ram": 5500,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_observer38.py",
+      "latent_train38.py",
+      "memory_check38.py",
+      "memory_interface38.py",
+      "memory_observer38.py",
+      "memory_physics38.py",
+      "memory_queue38.py",
+      "memory_train38.py",
+      "program_check38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_train38.py"
+    ]
+  },
+  "mm_train_reset_6102": {
+    "after": [
+      "mm_pilot_memory",
+      "mm_pilot_direct",
+      "mm_pilot_reset",
+      "mm_pilot_anchor",
+      "mm_pilot_nodiff",
+      "mm_pilot_neural"
+    ],
+    "args": [
+      "memory_train38.py",
+      "reset",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 60,
+    "gpu": 13200,
+    "out": [
+      "memory/models/reset_6102.pt",
+      "memory/models/reset_6102.resume",
+      "memory/models/reset_6102.json"
+    ],
+    "ram": 5500,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_observer38.py",
+      "latent_train38.py",
+      "memory_check38.py",
+      "memory_interface38.py",
+      "memory_observer38.py",
+      "memory_physics38.py",
+      "memory_queue38.py",
+      "memory_train38.py",
+      "program_check38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_train38.py"
+    ]
+  },
+  "mm_train_reset_6103": {
+    "after": [
+      "mm_pilot_memory",
+      "mm_pilot_direct",
+      "mm_pilot_reset",
+      "mm_pilot_anchor",
+      "mm_pilot_nodiff",
+      "mm_pilot_neural"
+    ],
+    "args": [
+      "memory_train38.py",
+      "reset",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 60,
+    "gpu": 13200,
+    "out": [
+      "memory/models/reset_6103.pt",
+      "memory/models/reset_6103.resume",
+      "memory/models/reset_6103.json"
+    ],
+    "ram": 5500,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_observer38.py",
+      "latent_train38.py",
+      "memory_check38.py",
+      "memory_interface38.py",
+      "memory_observer38.py",
+      "memory_physics38.py",
+      "memory_queue38.py",
+      "memory_train38.py",
+      "program_check38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_train38.py"
+    ]
+  }
+}

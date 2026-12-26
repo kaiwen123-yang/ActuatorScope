@@ -1,0 +1,78 @@
+{
+  "recipe": {
+    "batch": 512,
+    "clip": 3.0,
+    "epochs": 12,
+    "initial": "64fb62518031f2d63a22222c0f7ae872a2c478be00b0e922ae8bd1dedb37d3ae",
+    "initial_model": "drive",
+    "initial_steps": 8192,
+    "input": "65ba4fae06358418aabfaf03ce8fa3c10d62ad409494222c88c5acd42bccaa1b",
+    "mechanics": {
+      "tools/r38/latent38.cu": "89ae741189a5c8a5b7d640a7ff4be6aa0ccf50f9c598533a619e60df9771a9c9",
+      "tools/r38/latent_observer38.py": "c7f3c49495779d99c0f8d5bc2e8fb1754477f22d15979b811d2909176963938e",
+      "tools/r38/memory_observer38.py": "d5415f520b27b8b8f62955e4ac8f2df6d087b09cdf33f0d07d43a25fd6d6e404",
+      "tools/r38/memory_physics38.py": "3446e81697c461a9a01809a624699e203e69444b7930d25ff232ef6ad6edd875",
+      "tools/r38/program_data38.py": "f9842a60e3eb0dc57c2d01caf576ada1d3613d85d0cda2413560cc811df15b66",
+      "tools/r38/program_mechanics38.py": "c04126c3dd3a544c81742996507fe86fe3b8f965c68b7a3f23d85d070616d80c",
+      "tools/r38/program_observer38.py": "cc1c797d3aa19a75fc21d7923b2931d7e661120ad6963b8fff783a9b39de2a7c"
+    },
+    "method": "memory",
+    "peak": [
+      0.0002,
+      0.00085
+    ],
+    "seed": 6101,
+    "steps": 256,
+    "version": {
+      "tools/r38/latent38.cu": "89ae741189a5c8a5b7d640a7ff4be6aa0ccf50f9c598533a619e60df9771a9c9",
+      "tools/r38/latent_observer38.py": "c7f3c49495779d99c0f8d5bc2e8fb1754477f22d15979b811d2909176963938e",
+      "tools/r38/latent_train38.py": "0b4677299aaadd33921b9e8fb266bdcaa54f8c45cdc8d36796fee08019c2d0f5",
+      "tools/r38/memory_check38.py": "c7d176d53d1063ba77e3718b247211e86346221cdb3d4e5f54bbd6a6fed71ed3",
+      "tools/r38/memory_interface38.py": "da2d9b205b523ed5cababcd237dacd0447fd6a746634fd55e8140fc28de7f2ff",
+      "tools/r38/memory_observer38.py": "d5415f520b27b8b8f62955e4ac8f2df6d087b09cdf33f0d07d43a25fd6d6e404",
+      "tools/r38/memory_physics38.py": "3446e81697c461a9a01809a624699e203e69444b7930d25ff232ef6ad6edd875",
+      "tools/r38/memory_train38.py": "c8cc8214641c4cb1669edc5395187a8899ac08671669dc970775658c3f812e69",
+      "tools/r38/program_check38.py": "c2eae2895f2f69a69978602eff646f56a30cc21172b8f6d748d0f95822af68c4",
+      "tools/r38/program_data38.py": "f9842a60e3eb0dc57c2d01caf576ada1d3613d85d0cda2413560cc811df15b66",
+      "tools/r38/program_mechanics38.py": "c04126c3dd3a544c81742996507fe86fe3b8f965c68b7a3f23d85d070616d80c",
+      "tools/r38/program_observer38.py": "cc1c797d3aa19a75fc21d7923b2931d7e661120ad6963b8fff783a9b39de2a7c",
+      "tools/r38/program_train38.py": "9751394ecaf61ff804043363a99e96057d31095ee33f2cd0c4b20fa4b5afe1cd"
+    },
+    "warm": 256
+  },
+  "resume_max": 1.1574229574762285e-08,
+  "rows": [
+    {
+      "grad": 7.352132320404053,
+      "histories": 128,
+      "loss": 1.7851989269256592,
+      "peak": 590,
+      "step": 1,
+      "ticks": 160
+    },
+    {
+      "grad": 4.006269454956055,
+      "histories": 512,
+      "loss": 1.1532971858978271,
+      "peak": 3084,
+      "step": 2,
+      "ticks": 224
+    },
+    {
+      "grad": 7.326397895812988,
+      "histories": 128,
+      "loss": 1.7800123691558838,
+      "peak": 3084,
+      "step": 3,
+      "ticks": 160
+    },
+    {
+      "grad": 3.3775699138641357,
+      "histories": 512,
+      "loss": 1.6729018688201904,
+      "peak": 3084,
+      "step": 4,
+      "ticks": 160
+    }
+  ]
+}
