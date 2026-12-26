@@ -1,0 +1,888 @@
+{
+  "up_cpu_match_up_loop_late_jitter": {
+    "after": [
+      "up_cpu_stream"
+    ],
+    "args": [
+      "program_service38.py",
+      "match",
+      "up_loop_late",
+      "jitter"
+    ],
+    "cpu": 2,
+    "disk": 16,
+    "gpu": 0,
+    "out": [
+      "program/cpu/match_up_loop_late_jitter.json"
+    ],
+    "ram": 3700,
+    "sources": [
+      "closed38.py",
+      "core38.py",
+      "direction38.py",
+      "latent38.cu",
+      "latent_cpu38.py",
+      "latent_online38.py",
+      "latent_planner38.py",
+      "latent_risk_fit38.py",
+      "program_control38.py",
+      "program_cpu38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_predict38.py",
+      "program_replay38.py",
+      "program_score38.py",
+      "program_service38.py"
+    ]
+  },
+  "up_cpu_match_up_loop_late_standard": {
+    "after": [
+      "up_cpu_stream"
+    ],
+    "args": [
+      "program_service38.py",
+      "match",
+      "up_loop_late",
+      "standard"
+    ],
+    "cpu": 2,
+    "disk": 16,
+    "gpu": 0,
+    "out": [
+      "program/cpu/match_up_loop_late_standard.json"
+    ],
+    "ram": 3700,
+    "sources": [
+      "closed38.py",
+      "core38.py",
+      "direction38.py",
+      "latent38.cu",
+      "latent_cpu38.py",
+      "latent_online38.py",
+      "latent_planner38.py",
+      "latent_risk_fit38.py",
+      "program_control38.py",
+      "program_cpu38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_predict38.py",
+      "program_replay38.py",
+      "program_score38.py",
+      "program_service38.py"
+    ]
+  },
+  "up_cpu_match_up_loop_late_unknown": {
+    "after": [
+      "up_cpu_stream"
+    ],
+    "args": [
+      "program_service38.py",
+      "match",
+      "up_loop_late",
+      "unknown"
+    ],
+    "cpu": 2,
+    "disk": 16,
+    "gpu": 0,
+    "out": [
+      "program/cpu/match_up_loop_late_unknown.json"
+    ],
+    "ram": 3700,
+    "sources": [
+      "closed38.py",
+      "core38.py",
+      "direction38.py",
+      "latent38.cu",
+      "latent_cpu38.py",
+      "latent_online38.py",
+      "latent_planner38.py",
+      "latent_risk_fit38.py",
+      "program_control38.py",
+      "program_cpu38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_predict38.py",
+      "program_replay38.py",
+      "program_score38.py",
+      "program_service38.py"
+    ]
+  },
+  "up_cpu_match_up_loop_late_variable": {
+    "after": [
+      "up_cpu_stream"
+    ],
+    "args": [
+      "program_service38.py",
+      "match",
+      "up_loop_late",
+      "variable"
+    ],
+    "cpu": 2,
+    "disk": 16,
+    "gpu": 0,
+    "out": [
+      "program/cpu/match_up_loop_late_variable.json"
+    ],
+    "ram": 3700,
+    "sources": [
+      "closed38.py",
+      "core38.py",
+      "direction38.py",
+      "latent38.cu",
+      "latent_cpu38.py",
+      "latent_online38.py",
+      "latent_planner38.py",
+      "latent_risk_fit38.py",
+      "program_control38.py",
+      "program_cpu38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_predict38.py",
+      "program_replay38.py",
+      "program_score38.py",
+      "program_service38.py"
+    ]
+  },
+  "up_cpu_match_up_loop_mix_jitter": {
+    "after": [
+      "up_cpu_stream"
+    ],
+    "args": [
+      "program_service38.py",
+      "match",
+      "up_loop_mix",
+      "jitter"
+    ],
+    "cpu": 2,
+    "disk": 16,
+    "gpu": 0,
+    "out": [
+      "program/cpu/match_up_loop_mix_jitter.json"
+    ],
+    "ram": 3700,
+    "sources": [
+      "closed38.py",
+      "core38.py",
+      "direction38.py",
+      "latent38.cu",
+      "latent_cpu38.py",
+      "latent_online38.py",
+      "latent_planner38.py",
+      "latent_risk_fit38.py",
+      "program_control38.py",
+      "program_cpu38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_predict38.py",
+      "program_replay38.py",
+      "program_score38.py",
+      "program_service38.py"
+    ]
+  },
+  "up_cpu_match_up_loop_mix_standard": {
+    "after": [
+      "up_cpu_stream"
+    ],
+    "args": [
+      "program_service38.py",
+      "match",
+      "up_loop_mix",
+      "standard"
+    ],
+    "cpu": 2,
+    "disk": 16,
+    "gpu": 0,
+    "out": [
+      "program/cpu/match_up_loop_mix_standard.json"
+    ],
+    "ram": 3700,
+    "sources": [
+      "closed38.py",
+      "core38.py",
+      "direction38.py",
+      "latent38.cu",
+      "latent_cpu38.py",
+      "latent_online38.py",
+      "latent_planner38.py",
+      "latent_risk_fit38.py",
+      "program_control38.py",
+      "program_cpu38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_predict38.py",
+      "program_replay38.py",
+      "program_score38.py",
+      "program_service38.py"
+    ]
+  },
+  "up_cpu_match_up_loop_mix_unknown": {
+    "after": [
+      "up_cpu_stream"
+    ],
+    "args": [
+      "program_service38.py",
+      "match",
+      "up_loop_mix",
+      "unknown"
+    ],
+    "cpu": 2,
+    "disk": 16,
+    "gpu": 0,
+    "out": [
+      "program/cpu/match_up_loop_mix_unknown.json"
+    ],
+    "ram": 3700,
+    "sources": [
+      "closed38.py",
+      "core38.py",
+      "direction38.py",
+      "latent38.cu",
+      "latent_cpu38.py",
+      "latent_online38.py",
+      "latent_planner38.py",
+      "latent_risk_fit38.py",
+      "program_control38.py",
+      "program_cpu38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_predict38.py",
+      "program_replay38.py",
+      "program_score38.py",
+      "program_service38.py"
+    ]
+  },
+  "up_cpu_match_up_loop_mix_variable": {
+    "after": [
+      "up_cpu_stream"
+    ],
+    "args": [
+      "program_service38.py",
+      "match",
+      "up_loop_mix",
+      "variable"
+    ],
+    "cpu": 2,
+    "disk": 16,
+    "gpu": 0,
+    "out": [
+      "program/cpu/match_up_loop_mix_variable.json"
+    ],
+    "ram": 3700,
+    "sources": [
+      "closed38.py",
+      "core38.py",
+      "direction38.py",
+      "latent38.cu",
+      "latent_cpu38.py",
+      "latent_online38.py",
+      "latent_planner38.py",
+      "latent_risk_fit38.py",
+      "program_control38.py",
+      "program_cpu38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_predict38.py",
+      "program_replay38.py",
+      "program_score38.py",
+      "program_service38.py"
+    ]
+  },
+  "up_cpu_match_up_loop_moment_jitter": {
+    "after": [
+      "up_cpu_stream"
+    ],
+    "args": [
+      "program_service38.py",
+      "match",
+      "up_loop_moment",
+      "jitter"
+    ],
+    "cpu": 2,
+    "disk": 16,
+    "gpu": 0,
+    "out": [
+      "program/cpu/match_up_loop_moment_jitter.json"
+    ],
+    "ram": 3700,
+    "sources": [
+      "closed38.py",
+      "core38.py",
+      "direction38.py",
+      "latent38.cu",
+      "latent_cpu38.py",
+      "latent_online38.py",
+      "latent_planner38.py",
+      "latent_risk_fit38.py",
+      "program_control38.py",
+      "program_cpu38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_predict38.py",
+      "program_replay38.py",
+      "program_score38.py",
+      "program_service38.py"
+    ]
+  },
+  "up_cpu_match_up_loop_moment_standard": {
+    "after": [
+      "up_cpu_stream"
+    ],
+    "args": [
+      "program_service38.py",
+      "match",
+      "up_loop_moment",
+      "standard"
+    ],
+    "cpu": 2,
+    "disk": 16,
+    "gpu": 0,
+    "out": [
+      "program/cpu/match_up_loop_moment_standard.json"
+    ],
+    "ram": 3700,
+    "sources": [
+      "closed38.py",
+      "core38.py",
+      "direction38.py",
+      "latent38.cu",
+      "latent_cpu38.py",
+      "latent_online38.py",
+      "latent_planner38.py",
+      "latent_risk_fit38.py",
+      "program_control38.py",
+      "program_cpu38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_predict38.py",
+      "program_replay38.py",
+      "program_score38.py",
+      "program_service38.py"
+    ]
+  },
+  "up_cpu_match_up_loop_moment_unknown": {
+    "after": [
+      "up_cpu_stream"
+    ],
+    "args": [
+      "program_service38.py",
+      "match",
+      "up_loop_moment",
+      "unknown"
+    ],
+    "cpu": 2,
+    "disk": 16,
+    "gpu": 0,
+    "out": [
+      "program/cpu/match_up_loop_moment_unknown.json"
+    ],
+    "ram": 3700,
+    "sources": [
+      "closed38.py",
+      "core38.py",
+      "direction38.py",
+      "latent38.cu",
+      "latent_cpu38.py",
+      "latent_online38.py",
+      "latent_planner38.py",
+      "latent_risk_fit38.py",
+      "program_control38.py",
+      "program_cpu38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_predict38.py",
+      "program_replay38.py",
+      "program_score38.py",
+      "program_service38.py"
+    ]
+  },
+  "up_cpu_match_up_loop_moment_variable": {
+    "after": [
+      "up_cpu_stream"
+    ],
+    "args": [
+      "program_service38.py",
+      "match",
+      "up_loop_moment",
+      "variable"
+    ],
+    "cpu": 2,
+    "disk": 16,
+    "gpu": 0,
+    "out": [
+      "program/cpu/match_up_loop_moment_variable.json"
+    ],
+    "ram": 3700,
+    "sources": [
+      "closed38.py",
+      "core38.py",
+      "direction38.py",
+      "latent38.cu",
+      "latent_cpu38.py",
+      "latent_online38.py",
+      "latent_planner38.py",
+      "latent_risk_fit38.py",
+      "program_control38.py",
+      "program_cpu38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_predict38.py",
+      "program_replay38.py",
+      "program_score38.py",
+      "program_service38.py"
+    ]
+  },
+  "up_cpu_match_up_loop_ordinary_jitter": {
+    "after": [
+      "up_cpu_stream"
+    ],
+    "args": [
+      "program_service38.py",
+      "match",
+      "up_loop_ordinary",
+      "jitter"
+    ],
+    "cpu": 2,
+    "disk": 16,
+    "gpu": 0,
+    "out": [
+      "program/cpu/match_up_loop_ordinary_jitter.json"
+    ],
+    "ram": 3700,
+    "sources": [
+      "closed38.py",
+      "core38.py",
+      "direction38.py",
+      "latent38.cu",
+      "latent_cpu38.py",
+      "latent_online38.py",
+      "latent_planner38.py",
+      "latent_risk_fit38.py",
+      "program_control38.py",
+      "program_cpu38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_predict38.py",
+      "program_replay38.py",
+      "program_score38.py",
+      "program_service38.py"
+    ]
+  },
+  "up_cpu_match_up_loop_ordinary_standard": {
+    "after": [
+      "up_cpu_stream"
+    ],
+    "args": [
+      "program_service38.py",
+      "match",
+      "up_loop_ordinary",
+      "standard"
+    ],
+    "cpu": 2,
+    "disk": 16,
+    "gpu": 0,
+    "out": [
+      "program/cpu/match_up_loop_ordinary_standard.json"
+    ],
+    "ram": 3700,
+    "sources": [
+      "closed38.py",
+      "core38.py",
+      "direction38.py",
+      "latent38.cu",
+      "latent_cpu38.py",
+      "latent_online38.py",
+      "latent_planner38.py",
+      "latent_risk_fit38.py",
+      "program_control38.py",
+      "program_cpu38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_predict38.py",
+      "program_replay38.py",
+      "program_score38.py",
+      "program_service38.py"
+    ]
+  },
+  "up_cpu_match_up_loop_ordinary_unknown": {
+    "after": [
+      "up_cpu_stream"
+    ],
+    "args": [
+      "program_service38.py",
+      "match",
+      "up_loop_ordinary",
+      "unknown"
+    ],
+    "cpu": 2,
+    "disk": 16,
+    "gpu": 0,
+    "out": [
+      "program/cpu/match_up_loop_ordinary_unknown.json"
+    ],
+    "ram": 3700,
+    "sources": [
+      "closed38.py",
+      "core38.py",
+      "direction38.py",
+      "latent38.cu",
+      "latent_cpu38.py",
+      "latent_online38.py",
+      "latent_planner38.py",
+      "latent_risk_fit38.py",
+      "program_control38.py",
+      "program_cpu38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_predict38.py",
+      "program_replay38.py",
+      "program_score38.py",
+      "program_service38.py"
+    ]
+  },
+  "up_cpu_match_up_loop_ordinary_variable": {
+    "after": [
+      "up_cpu_stream"
+    ],
+    "args": [
+      "program_service38.py",
+      "match",
+      "up_loop_ordinary",
+      "variable"
+    ],
+    "cpu": 2,
+    "disk": 16,
+    "gpu": 0,
+    "out": [
+      "program/cpu/match_up_loop_ordinary_variable.json"
+    ],
+    "ram": 3700,
+    "sources": [
+      "closed38.py",
+      "core38.py",
+      "direction38.py",
+      "latent38.cu",
+      "latent_cpu38.py",
+      "latent_online38.py",
+      "latent_planner38.py",
+      "latent_risk_fit38.py",
+      "program_control38.py",
+      "program_cpu38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_predict38.py",
+      "program_replay38.py",
+      "program_score38.py",
+      "program_service38.py"
+    ]
+  },
+  "up_cpu_probe": {
+    "after": [
+      "up_totals"
+    ],
+    "args": [
+      "program_cpu38.py"
+    ],
+    "cpu": 2,
+    "disk": 16,
+    "gpu": 4800,
+    "out": [
+      "program/results/cpu_pilot.json"
+    ],
+    "ram": 3900,
+    "sources": [
+      "closed38.py",
+      "core38.py",
+      "direction38.py",
+      "latent38.cu",
+      "latent_cpu38.py",
+      "latent_online38.py",
+      "latent_planner38.py",
+      "latent_risk_fit38.py",
+      "program_control38.py",
+      "program_cpu38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_predict38.py",
+      "program_replay38.py",
+      "program_score38.py"
+    ]
+  },
+  "up_cpu_stream": {
+    "after": [
+      "up_cpu_probe"
+    ],
+    "args": [
+      "program_service38.py",
+      "pilot"
+    ],
+    "cpu": 2,
+    "disk": 16,
+    "gpu": 0,
+    "out": [
+      "program/results/service_pilot.json"
+    ],
+    "ram": 3000,
+    "sources": [
+      "closed38.py",
+      "core38.py",
+      "direction38.py",
+      "latent38.cu",
+      "latent_cpu38.py",
+      "latent_online38.py",
+      "latent_planner38.py",
+      "latent_risk_fit38.py",
+      "program_control38.py",
+      "program_cpu38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_predict38.py",
+      "program_replay38.py",
+      "program_score38.py",
+      "program_service38.py"
+    ]
+  },
+  "up_cpu_time_up_loop_late": {
+    "after": [
+      "up_cpu_time_up_loop_mix"
+    ],
+    "args": [
+      "program_service38.py",
+      "timed",
+      "up_loop_late"
+    ],
+    "cpu": 2,
+    "disk": 75,
+    "gpu": 0,
+    "out": [
+      "program/cpu/service_up_loop_late_standard.npz",
+      "program/cpu/service_up_loop_late_standard.json",
+      "program/cpu/service_up_loop_late_variable.npz",
+      "program/cpu/service_up_loop_late_variable.json",
+      "program/cpu/service_up_loop_late_unknown.npz",
+      "program/cpu/service_up_loop_late_unknown.json",
+      "program/cpu/service_up_loop_late_jitter.npz",
+      "program/cpu/service_up_loop_late_jitter.json"
+    ],
+    "ram": 3500,
+    "sources": [
+      "closed38.py",
+      "core38.py",
+      "direction38.py",
+      "latent38.cu",
+      "latent_cpu38.py",
+      "latent_online38.py",
+      "latent_planner38.py",
+      "latent_risk_fit38.py",
+      "program_control38.py",
+      "program_cpu38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_predict38.py",
+      "program_replay38.py",
+      "program_score38.py",
+      "program_service38.py"
+    ]
+  },
+  "up_cpu_time_up_loop_mix": {
+    "after": [
+      "up_cpu_time_up_loop_ordinary"
+    ],
+    "args": [
+      "program_service38.py",
+      "timed",
+      "up_loop_mix"
+    ],
+    "cpu": 2,
+    "disk": 75,
+    "gpu": 0,
+    "out": [
+      "program/cpu/service_up_loop_mix_standard.npz",
+      "program/cpu/service_up_loop_mix_standard.json",
+      "program/cpu/service_up_loop_mix_variable.npz",
+      "program/cpu/service_up_loop_mix_variable.json",
+      "program/cpu/service_up_loop_mix_unknown.npz",
+      "program/cpu/service_up_loop_mix_unknown.json",
+      "program/cpu/service_up_loop_mix_jitter.npz",
+      "program/cpu/service_up_loop_mix_jitter.json"
+    ],
+    "ram": 3500,
+    "sources": [
+      "closed38.py",
+      "core38.py",
+      "direction38.py",
+      "latent38.cu",
+      "latent_cpu38.py",
+      "latent_online38.py",
+      "latent_planner38.py",
+      "latent_risk_fit38.py",
+      "program_control38.py",
+      "program_cpu38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_predict38.py",
+      "program_replay38.py",
+      "program_score38.py",
+      "program_service38.py"
+    ]
+  },
+  "up_cpu_time_up_loop_moment": {
+    "after": [
+      "up_cpu_time_up_loop_late"
+    ],
+    "args": [
+      "program_service38.py",
+      "timed",
+      "up_loop_moment"
+    ],
+    "cpu": 2,
+    "disk": 75,
+    "gpu": 0,
+    "out": [
+      "program/cpu/service_up_loop_moment_standard.npz",
+      "program/cpu/service_up_loop_moment_standard.json",
+      "program/cpu/service_up_loop_moment_variable.npz",
+      "program/cpu/service_up_loop_moment_variable.json",
+      "program/cpu/service_up_loop_moment_unknown.npz",
+      "program/cpu/service_up_loop_moment_unknown.json",
+      "program/cpu/service_up_loop_moment_jitter.npz",
+      "program/cpu/service_up_loop_moment_jitter.json"
+    ],
+    "ram": 3500,
+    "sources": [
+      "closed38.py",
+      "core38.py",
+      "direction38.py",
+      "latent38.cu",
+      "latent_cpu38.py",
+      "latent_online38.py",
+      "latent_planner38.py",
+      "latent_risk_fit38.py",
+      "program_control38.py",
+      "program_cpu38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_predict38.py",
+      "program_replay38.py",
+      "program_score38.py",
+      "program_service38.py"
+    ]
+  },
+  "up_cpu_time_up_loop_ordinary": {
+    "after": [
+      "up_cpu_match_up_loop_ordinary_standard",
+      "up_cpu_match_up_loop_ordinary_variable",
+      "up_cpu_match_up_loop_ordinary_unknown",
+      "up_cpu_match_up_loop_ordinary_jitter",
+      "up_cpu_match_up_loop_mix_standard",
+      "up_cpu_match_up_loop_mix_variable",
+      "up_cpu_match_up_loop_mix_unknown",
+      "up_cpu_match_up_loop_mix_jitter",
+      "up_cpu_match_up_loop_late_standard",
+      "up_cpu_match_up_loop_late_variable",
+      "up_cpu_match_up_loop_late_unknown",
+      "up_cpu_match_up_loop_late_jitter",
+      "up_cpu_match_up_loop_moment_standard",
+      "up_cpu_match_up_loop_moment_variable",
+      "up_cpu_match_up_loop_moment_unknown",
+      "up_cpu_match_up_loop_moment_jitter"
+    ],
+    "args": [
+      "program_service38.py",
+      "timed",
+      "up_loop_ordinary"
+    ],
+    "cpu": 2,
+    "disk": 75,
+    "gpu": 0,
+    "out": [
+      "program/cpu/service_up_loop_ordinary_standard.npz",
+      "program/cpu/service_up_loop_ordinary_standard.json",
+      "program/cpu/service_up_loop_ordinary_variable.npz",
+      "program/cpu/service_up_loop_ordinary_variable.json",
+      "program/cpu/service_up_loop_ordinary_unknown.npz",
+      "program/cpu/service_up_loop_ordinary_unknown.json",
+      "program/cpu/service_up_loop_ordinary_jitter.npz",
+      "program/cpu/service_up_loop_ordinary_jitter.json"
+    ],
+    "ram": 3500,
+    "sources": [
+      "closed38.py",
+      "core38.py",
+      "direction38.py",
+      "latent38.cu",
+      "latent_cpu38.py",
+      "latent_online38.py",
+      "latent_planner38.py",
+      "latent_risk_fit38.py",
+      "program_control38.py",
+      "program_cpu38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_predict38.py",
+      "program_replay38.py",
+      "program_score38.py",
+      "program_service38.py"
+    ]
+  },
+  "up_cpu_totals": {
+    "after": [
+      "up_cpu_time_up_loop_moment"
+    ],
+    "args": [
+      "program_service38.py",
+      "report"
+    ],
+    "cpu": 3,
+    "disk": 16,
+    "gpu": 0,
+    "out": [
+      "program/results/program_cpu_match.csv",
+      "program/results/program_cpu_results.csv",
+      "program/results/program_cpu_latency.csv",
+      "program/results/program_cpu_costs.csv",
+      "program/results/cpu_result.json"
+    ],
+    "ram": 4200,
+    "sources": [
+      "closed38.py",
+      "core38.py",
+      "direction38.py",
+      "latent38.cu",
+      "latent_cpu38.py",
+      "latent_online38.py",
+      "latent_planner38.py",
+      "latent_risk_fit38.py",
+      "program_control38.py",
+      "program_cpu38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_predict38.py",
+      "program_replay38.py",
+      "program_score38.py",
+      "program_service38.py"
+    ]
+  }
+}

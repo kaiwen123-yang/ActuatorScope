@@ -1,6 +1,6 @@
 # 在发指令以前，预报电机会怎样带动负载
 
-**AS-R38U7 · D57 合成开发**　将逐请求核对全部 28 条控制路径，并在另外 192 父上比较计时和名义执行。第一批六份权重已训练完成，其他任务继续。 [本项依据](experiments/r38/program_cpu.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
+**AS-R38U8 · D57 合成开发**　单实例先导 112 次选案与掩码一致。另一组 80 次命令复核有 4 次差异超过 1 µrad。训练及完整评估继续。 [本项依据](experiments/r38/program_cpu.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
 
 ## R37 及更早记录，按原日期理解
 
