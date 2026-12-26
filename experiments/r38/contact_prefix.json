@@ -1,0 +1,20 @@
+{
+  "inputs": [
+    {
+      "cut": 3562,
+      "mode": "fast",
+      "total": 7122
+    },
+    {
+      "cut": 357,
+      "mode": "grid50",
+      "total": 713
+    }
+  ],
+  "source": {
+    "tools/r38/contact_bag38.py": "f39c1bc6220c23da1ab2f36741244fb93d99316d720541e59426446d49f7eafe",
+    "tools/r38/contact_clock38.py": "6afc038cac6ac5736fdbe82b3fb7b1ac04cf44d07183e7c2d5b849b524fd2233",
+    "tools/r38/contact_fit38.py": "97a8e727116e4b7b97c5cba2a6e7055d118dee153bee1aa755abe333e5eab40a",
+    "tools/r38/contact_source38.py": "4828001beea3029f4b477eb4df1dbfaae3ab4fbfac84ee9a22196246058f2fe1"
+  }
+}

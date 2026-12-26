@@ -1,6 +1,6 @@
 # ActuatorScope 协作约定
 
-**AS-R38R21 · D57 合成开发**　公开接触训练日的传感器峰值和说明表有不一致，保留原波形，固定跨日时序和覆盖分母。U 已开始锁定控制记录。 [本项依据](experiments/r38/contact_plan.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
+**AS-R38R22 · D57 合成开发**　高频和 50 Hz 查询的前缀核对通过。低频法确实未使用中间到达的高频包。训练和检查日的测量分开。 [本项依据](experiments/r38/contact_plan.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
 
 **本轮收口。** 只完成[已登记三项](experiments/r38/close_scope.md)与同会话科学自审。结束即暂停，等用户单独检查。历史计划不构成追加实验权限。
 
