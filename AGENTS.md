@@ -1,6 +1,6 @@
 # ActuatorScope 协作约定
 
-**AS-R38B3 · D57 合成开发**　持续写入有作用，单独逆算子的误差优势未建立，外矩写入有反例。 [本项依据](experiments/r38/revision_result.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
+**AS-R38R12 · D57 合成开发**　冻结权重之外，增加独立波形上的读出校准和同宽非线性对照。 [本项依据](experiments/r38/transfer.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
 
 只用现有受控 RUN 的 r38 目录和 tools/r38、experiments/r38。R37 历史只读，1 项签收报错、3 项受阻，已做[跨波次核验](experiments/r38/r37_ledger.json)。不要重启旧队列。每项工作同步现行入口和当日日志。
 
