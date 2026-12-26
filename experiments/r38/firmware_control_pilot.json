@@ -1,0 +1,19 @@
+{
+  "probes": [
+    {
+      "arms": 8,
+      "decisions": 4,
+      "lag": 4,
+      "matching": true,
+      "policies": 3
+    },
+    {
+      "arms": 8,
+      "decisions": 4,
+      "lag": 1,
+      "matching": true,
+      "policies": 3
+    }
+  ],
+  "source": "deccd0f7d27bb15d006ed85bc6aa2e261939ae7434ea67d22657edd9969c4d8a"
+}

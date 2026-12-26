@@ -28,3 +28,9 @@ AS-R38X1 · 2026-12-26 · [研究定义](../r36/abc3_joint.md) · [当前推进�
 新四个根中，初始灰箱拟合分数中位数在 base 为 0.131–0.140，drive 为 0.982–1.000，clock 为 0.790–0.805，both 为 1.208–1.234。该分数是旧拟合器的内部损失，用于检查分布变化，不是外力读数或绝对置信度。R38 既有 107,232 个初标与新 4 × 2,048 个版本记录合并核对，相同初标指纹为零。四个版本共享父和标定指令，不能扩大独立设备分母。
 
 在 D57 依次运行 python -B tools/r38/firmware38.py pilot 及 prepare。原 18 份 N 权重和旧基线齐全时，python -B tools/r38/firmware_score38.py graph 可构图。另在 tmux 运行 python -Bu tools/r38/chain38.py after latent_forecast firmware_forecast --slots 3。按真实签收核验上游，再执行 33 个预测、1 个预报锁、18 个反馈参考和 1 个评分作业，计划 602 份受控产物。两组 release 强制指向 base 的同一预报文件。独立对象必须在预报锁后才可用于计分。用 python -B tools/r38/queue38.py verify firmware_forecast 核验。
+
+## AS-R38X3 策略冻结后的执行
+
+[跨程序执行](../../tools/r38/firmware_control38.py) · [先导](firmware_control_pilot.json)。以原 pilot_shift 八条历史、两种等待、各自选定策略、mean 与 strict 各四次请求，重演每次承诺。第一次移植在进入物理对象前发现调用者重复把校正量转换为 CUDA 张量。删除额外转换后，所有最终轨迹与原 RK4 逐值对齐，所有请求实际可改时刻以前的作用不变。原模型与判别器未改动。
+
+按前述 X2 完成锁存和预报。运行 python -B tools/r38/firmware_control38.py pilot，再运行同脚本 run。D57 的 tmux 使用 after 等候上游实际退出。每一工况、时距、种子均重新按自身报文决策。三方案每次共用真实外生流，不共享自身已发令后的测量。每组初始 512 父仍为独立分母。固件偏移下当步动作和实际轨迹锁定后，按四次候选承诺重算十二项负担与运动改进；与独立代价函数逐项核对。release 先核对前四帧轨迹和最早两次决策不提前分叉。
