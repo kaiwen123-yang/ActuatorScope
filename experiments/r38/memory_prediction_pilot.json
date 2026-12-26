@@ -1,0 +1,73 @@
+{
+  "methods": [
+    {
+      "method": "memory",
+      "reference": false,
+      "rows": 16
+    },
+    {
+      "method": "direct",
+      "reference": false,
+      "rows": 16
+    },
+    {
+      "method": "reset",
+      "reference": false,
+      "rows": 16
+    },
+    {
+      "method": "anchor",
+      "reference": false,
+      "rows": 16
+    },
+    {
+      "method": "nodiff",
+      "reference": false,
+      "rows": 16
+    },
+    {
+      "method": "neural",
+      "reference": false,
+      "rows": 16
+    },
+    {
+      "method": "U_drive",
+      "reference": true,
+      "rows": 16
+    },
+    {
+      "method": "U_worlds",
+      "reference": true,
+      "rows": 16
+    }
+  ],
+  "source": {
+    "tools/r37/bank37.py": "cdb89c1b66d5d60c2bed1cb01c4f55867afbc6196333cee5a237ad883b4262bd",
+    "tools/r37/fit37.py": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a",
+    "tools/r37/laws37.py": "c9c8ed3001301d9b96eb7cf03bfe09621f7dd89da9fc91ec611eec29c82cf895",
+    "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+    "tools/r38/core38.py": "d88df37a04f95a3cdef33aea1b33aa1de3fb4579d4261b674e10af08b53da162",
+    "tools/r38/horizon_data38.py": "9b16bf0c2461f046c5c7fbfa3c4e71b39b790d70deac6bfdf34d2371ea9027b7",
+    "tools/r38/horizon_predict38.py": "8da4d1197bc253d2f9ab1599791448b8210658eccfee114a7de5eaa5eebeb495",
+    "tools/r38/horizon_train38.py": "9856775f66c4741c1fb192b1b51b36d5f99d7c4e5065eb8773ea3c1035b2d461",
+    "tools/r38/latent38.cu": "89ae741189a5c8a5b7d640a7ff4be6aa0ccf50f9c598533a619e60df9771a9c9",
+    "tools/r38/latent_observer38.py": "c7f3c49495779d99c0f8d5bc2e8fb1754477f22d15979b811d2909176963938e",
+    "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+    "tools/r38/latent_train38.py": "0b4677299aaadd33921b9e8fb266bdcaa54f8c45cdc8d36796fee08019c2d0f5",
+    "tools/r38/memory_check38.py": "c7d176d53d1063ba77e3718b247211e86346221cdb3d4e5f54bbd6a6fed71ed3",
+    "tools/r38/memory_data38.py": "d262e8febc2b49f73771bea7c3a11af6afc8b0d3159b4be6bdd0ac608a07e390",
+    "tools/r38/memory_interface38.py": "da2d9b205b523ed5cababcd237dacd0447fd6a746634fd55e8140fc28de7f2ff",
+    "tools/r38/memory_observer38.py": "d5415f520b27b8b8f62955e4ac8f2df6d087b09cdf33f0d07d43a25fd6d6e404",
+    "tools/r38/memory_physics38.py": "3446e81697c461a9a01809a624699e203e69444b7930d25ff232ef6ad6edd875",
+    "tools/r38/memory_predict38.py": "da94e19b2af5fc7398ce2be491a7b54e67a1fe7c75c0e7790a332b155a46babc",
+    "tools/r38/memory_train38.py": "c8cc8214641c4cb1669edc5395187a8899ac08671669dc970775658c3f812e69",
+    "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609",
+    "tools/r38/program_check38.py": "c2eae2895f2f69a69978602eff646f56a30cc21172b8f6d748d0f95822af68c4",
+    "tools/r38/program_data38.py": "f9842a60e3eb0dc57c2d01caf576ada1d3613d85d0cda2413560cc811df15b66",
+    "tools/r38/program_mechanics38.py": "c04126c3dd3a544c81742996507fe86fe3b8f965c68b7a3f23d85d070616d80c",
+    "tools/r38/program_observer38.py": "cc1c797d3aa19a75fc21d7923b2931d7e661120ad6963b8fff783a9b39de2a7c",
+    "tools/r38/program_predict38.py": "7ef6be8dad5851308850910c2493ff67e079e689874916caebaa063cf5b74b80",
+    "tools/r38/program_train38.py": "9751394ecaf61ff804043363a99e96057d31095ee33f2cd0c4b20fa4b5afe1cd",
+    "tools/r38/transfer38.py": "878d14e5bb526ae10d02d06c047d773eb4ebaa0c0cdfcf01abc597d2f0384c52"
+  }
+}

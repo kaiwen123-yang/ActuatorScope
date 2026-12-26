@@ -1,0 +1,1745 @@
+{
+  "mm_ak": {
+    "after": [
+      "mm_pred_lock"
+    ],
+    "args": [
+      "memory_score38.py",
+      "recorded"
+    ],
+    "cpu": 1,
+    "disk": 50,
+    "gpu": 0,
+    "out": [
+      "memory/pred/calibrated_chirp.npz",
+      "memory/pred/calibrated_multisine.npz",
+      "memory/results/ak_lock.json",
+      "memory/results/recorded.json",
+      "memory/results/memory_ak.csv"
+    ],
+    "ram": 4400,
+    "sources": [
+      "closed38.py",
+      "core38.py",
+      "forecast_audit38.py",
+      "latent38.cu",
+      "latent_observer38.py",
+      "latent_score38.py",
+      "latent_train38.py",
+      "memory_check38.py",
+      "memory_data38.py",
+      "memory_interface38.py",
+      "memory_observer38.py",
+      "memory_physics38.py",
+      "memory_predict38.py",
+      "memory_queue38.py",
+      "memory_score38.py",
+      "memory_train38.py",
+      "program_check38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_predict38.py",
+      "program_report38.py",
+      "program_score38.py",
+      "program_train38.py",
+      "real_calibrate38.py",
+      "score38.py",
+      "transfer38.py"
+    ]
+  },
+  "mm_measures": {
+    "after": [
+      "mm_reference_mm_pred_ordinary",
+      "mm_reference_mm_pred_heavy",
+      "mm_reference_mm_pred_rest",
+      "mm_reference_mm_pred_move",
+      "mm_reference_mm_pred_long",
+      "mm_reference_mm_pred_inertia",
+      "mm_reference_mm_pred_external",
+      "mm_reference_mm_pred_external_mix"
+    ],
+    "args": [
+      "memory_score38.py",
+      "score"
+    ],
+    "cpu": 2,
+    "disk": 56,
+    "gpu": 0,
+    "out": [
+      "memory/results/memory_prediction.csv",
+      "memory/results/memory_primary.csv",
+      "memory/results/memory_old.csv",
+      "memory/results/memory_interaction.csv",
+      "memory/results/memory_force.csv",
+      "memory/results/memory_zero.csv",
+      "memory/results/memory_seeds.csv",
+      "memory/results/memory_energy.csv",
+      "memory/results/scores.json"
+    ],
+    "ram": 7600,
+    "sources": [
+      "closed38.py",
+      "core38.py",
+      "forecast_audit38.py",
+      "latent38.cu",
+      "latent_observer38.py",
+      "latent_score38.py",
+      "latent_train38.py",
+      "memory_check38.py",
+      "memory_data38.py",
+      "memory_interface38.py",
+      "memory_observer38.py",
+      "memory_physics38.py",
+      "memory_predict38.py",
+      "memory_queue38.py",
+      "memory_score38.py",
+      "memory_train38.py",
+      "program_check38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_predict38.py",
+      "program_report38.py",
+      "program_score38.py",
+      "program_train38.py",
+      "real_calibrate38.py",
+      "score38.py",
+      "transfer38.py"
+    ]
+  },
+  "mm_pred_lock": {
+    "after": [
+      "mm_predict_memory_6101",
+      "mm_predict_memory_6102",
+      "mm_predict_memory_6103",
+      "mm_predict_direct_6101",
+      "mm_predict_direct_6102",
+      "mm_predict_direct_6103",
+      "mm_predict_reset_6101",
+      "mm_predict_reset_6102",
+      "mm_predict_reset_6103",
+      "mm_predict_anchor_6101",
+      "mm_predict_anchor_6102",
+      "mm_predict_anchor_6103",
+      "mm_predict_nodiff_6101",
+      "mm_predict_nodiff_6102",
+      "mm_predict_nodiff_6103",
+      "mm_predict_neural_6101",
+      "mm_predict_neural_6102",
+      "mm_predict_neural_6103",
+      "mm_predict_U_drive_6101",
+      "mm_predict_U_drive_6102",
+      "mm_predict_U_drive_6103",
+      "mm_predict_U_worlds_6101",
+      "mm_predict_U_worlds_6102",
+      "mm_predict_U_worlds_6103"
+    ],
+    "args": [
+      "memory_predict38.py",
+      "lock"
+    ],
+    "cpu": 1,
+    "disk": 16,
+    "gpu": 0,
+    "out": [
+      "memory/pred/locked.json"
+    ],
+    "ram": 4100,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_observer38.py",
+      "latent_train38.py",
+      "memory_check38.py",
+      "memory_data38.py",
+      "memory_interface38.py",
+      "memory_observer38.py",
+      "memory_physics38.py",
+      "memory_predict38.py",
+      "memory_queue38.py",
+      "memory_train38.py",
+      "program_check38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_predict38.py",
+      "program_train38.py",
+      "transfer38.py"
+    ]
+  },
+  "mm_pred_pilot": {
+    "after": [
+      "mm_train_memory_6101",
+      "mm_train_memory_6102",
+      "mm_train_memory_6103",
+      "mm_train_direct_6101",
+      "mm_train_direct_6102",
+      "mm_train_direct_6103",
+      "mm_train_reset_6101",
+      "mm_train_reset_6102",
+      "mm_train_reset_6103",
+      "mm_train_anchor_6101",
+      "mm_train_anchor_6102",
+      "mm_train_anchor_6103",
+      "mm_train_nodiff_6101",
+      "mm_train_nodiff_6102",
+      "mm_train_nodiff_6103",
+      "mm_train_neural_6101",
+      "mm_train_neural_6102",
+      "mm_train_neural_6103"
+    ],
+    "args": [
+      "memory_predict38.py",
+      "test"
+    ],
+    "cpu": 1,
+    "disk": 16,
+    "gpu": 4900,
+    "out": [
+      "memory/results/prediction_pilot.json"
+    ],
+    "ram": 4100,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_observer38.py",
+      "latent_train38.py",
+      "memory_check38.py",
+      "memory_data38.py",
+      "memory_interface38.py",
+      "memory_observer38.py",
+      "memory_physics38.py",
+      "memory_predict38.py",
+      "memory_queue38.py",
+      "memory_train38.py",
+      "program_check38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_predict38.py",
+      "program_train38.py",
+      "transfer38.py"
+    ]
+  },
+  "mm_predict_U_drive_6101": {
+    "after": [
+      "mm_pred_pilot"
+    ],
+    "args": [
+      "memory_predict38.py",
+      "U_drive",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 280,
+    "gpu": 5700,
+    "out": [
+      "memory/pred/U_drive_6101_mm_pred_ordinary.npz",
+      "memory/pred/U_drive_6101_mm_pred_heavy.npz",
+      "memory/pred/U_drive_6101_mm_pred_rest.npz",
+      "memory/pred/U_drive_6101_mm_pred_move.npz",
+      "memory/pred/U_drive_6101_mm_pred_long.npz",
+      "memory/pred/U_drive_6101_mm_pred_inertia.npz",
+      "memory/pred/U_drive_6101_mm_pred_external.npz",
+      "memory/pred/U_drive_6101_mm_pred_external_mix.npz",
+      "memory/pred/U_drive_6101_chirp.npz",
+      "memory/pred/U_drive_6101_multisine.npz",
+      "memory/pred/U_drive_6101.json"
+    ],
+    "ram": 4900,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_observer38.py",
+      "latent_train38.py",
+      "memory_check38.py",
+      "memory_data38.py",
+      "memory_interface38.py",
+      "memory_observer38.py",
+      "memory_physics38.py",
+      "memory_predict38.py",
+      "memory_queue38.py",
+      "memory_train38.py",
+      "program_check38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_predict38.py",
+      "program_train38.py",
+      "transfer38.py"
+    ]
+  },
+  "mm_predict_U_drive_6102": {
+    "after": [
+      "mm_pred_pilot"
+    ],
+    "args": [
+      "memory_predict38.py",
+      "U_drive",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 280,
+    "gpu": 5700,
+    "out": [
+      "memory/pred/U_drive_6102_mm_pred_ordinary.npz",
+      "memory/pred/U_drive_6102_mm_pred_heavy.npz",
+      "memory/pred/U_drive_6102_mm_pred_rest.npz",
+      "memory/pred/U_drive_6102_mm_pred_move.npz",
+      "memory/pred/U_drive_6102_mm_pred_long.npz",
+      "memory/pred/U_drive_6102_mm_pred_inertia.npz",
+      "memory/pred/U_drive_6102_mm_pred_external.npz",
+      "memory/pred/U_drive_6102_mm_pred_external_mix.npz",
+      "memory/pred/U_drive_6102_chirp.npz",
+      "memory/pred/U_drive_6102_multisine.npz",
+      "memory/pred/U_drive_6102.json"
+    ],
+    "ram": 4900,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_observer38.py",
+      "latent_train38.py",
+      "memory_check38.py",
+      "memory_data38.py",
+      "memory_interface38.py",
+      "memory_observer38.py",
+      "memory_physics38.py",
+      "memory_predict38.py",
+      "memory_queue38.py",
+      "memory_train38.py",
+      "program_check38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_predict38.py",
+      "program_train38.py",
+      "transfer38.py"
+    ]
+  },
+  "mm_predict_U_drive_6103": {
+    "after": [
+      "mm_pred_pilot"
+    ],
+    "args": [
+      "memory_predict38.py",
+      "U_drive",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 280,
+    "gpu": 5700,
+    "out": [
+      "memory/pred/U_drive_6103_mm_pred_ordinary.npz",
+      "memory/pred/U_drive_6103_mm_pred_heavy.npz",
+      "memory/pred/U_drive_6103_mm_pred_rest.npz",
+      "memory/pred/U_drive_6103_mm_pred_move.npz",
+      "memory/pred/U_drive_6103_mm_pred_long.npz",
+      "memory/pred/U_drive_6103_mm_pred_inertia.npz",
+      "memory/pred/U_drive_6103_mm_pred_external.npz",
+      "memory/pred/U_drive_6103_mm_pred_external_mix.npz",
+      "memory/pred/U_drive_6103_chirp.npz",
+      "memory/pred/U_drive_6103_multisine.npz",
+      "memory/pred/U_drive_6103.json"
+    ],
+    "ram": 4900,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_observer38.py",
+      "latent_train38.py",
+      "memory_check38.py",
+      "memory_data38.py",
+      "memory_interface38.py",
+      "memory_observer38.py",
+      "memory_physics38.py",
+      "memory_predict38.py",
+      "memory_queue38.py",
+      "memory_train38.py",
+      "program_check38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_predict38.py",
+      "program_train38.py",
+      "transfer38.py"
+    ]
+  },
+  "mm_predict_U_worlds_6101": {
+    "after": [
+      "mm_pred_pilot"
+    ],
+    "args": [
+      "memory_predict38.py",
+      "U_worlds",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 280,
+    "gpu": 5700,
+    "out": [
+      "memory/pred/U_worlds_6101_mm_pred_ordinary.npz",
+      "memory/pred/U_worlds_6101_mm_pred_heavy.npz",
+      "memory/pred/U_worlds_6101_mm_pred_rest.npz",
+      "memory/pred/U_worlds_6101_mm_pred_move.npz",
+      "memory/pred/U_worlds_6101_mm_pred_long.npz",
+      "memory/pred/U_worlds_6101_mm_pred_inertia.npz",
+      "memory/pred/U_worlds_6101_mm_pred_external.npz",
+      "memory/pred/U_worlds_6101_mm_pred_external_mix.npz",
+      "memory/pred/U_worlds_6101_chirp.npz",
+      "memory/pred/U_worlds_6101_multisine.npz",
+      "memory/pred/U_worlds_6101.json"
+    ],
+    "ram": 4900,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_observer38.py",
+      "latent_train38.py",
+      "memory_check38.py",
+      "memory_data38.py",
+      "memory_interface38.py",
+      "memory_observer38.py",
+      "memory_physics38.py",
+      "memory_predict38.py",
+      "memory_queue38.py",
+      "memory_train38.py",
+      "program_check38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_predict38.py",
+      "program_train38.py",
+      "transfer38.py"
+    ]
+  },
+  "mm_predict_U_worlds_6102": {
+    "after": [
+      "mm_pred_pilot"
+    ],
+    "args": [
+      "memory_predict38.py",
+      "U_worlds",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 280,
+    "gpu": 5700,
+    "out": [
+      "memory/pred/U_worlds_6102_mm_pred_ordinary.npz",
+      "memory/pred/U_worlds_6102_mm_pred_heavy.npz",
+      "memory/pred/U_worlds_6102_mm_pred_rest.npz",
+      "memory/pred/U_worlds_6102_mm_pred_move.npz",
+      "memory/pred/U_worlds_6102_mm_pred_long.npz",
+      "memory/pred/U_worlds_6102_mm_pred_inertia.npz",
+      "memory/pred/U_worlds_6102_mm_pred_external.npz",
+      "memory/pred/U_worlds_6102_mm_pred_external_mix.npz",
+      "memory/pred/U_worlds_6102_chirp.npz",
+      "memory/pred/U_worlds_6102_multisine.npz",
+      "memory/pred/U_worlds_6102.json"
+    ],
+    "ram": 4900,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_observer38.py",
+      "latent_train38.py",
+      "memory_check38.py",
+      "memory_data38.py",
+      "memory_interface38.py",
+      "memory_observer38.py",
+      "memory_physics38.py",
+      "memory_predict38.py",
+      "memory_queue38.py",
+      "memory_train38.py",
+      "program_check38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_predict38.py",
+      "program_train38.py",
+      "transfer38.py"
+    ]
+  },
+  "mm_predict_U_worlds_6103": {
+    "after": [
+      "mm_pred_pilot"
+    ],
+    "args": [
+      "memory_predict38.py",
+      "U_worlds",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 280,
+    "gpu": 5700,
+    "out": [
+      "memory/pred/U_worlds_6103_mm_pred_ordinary.npz",
+      "memory/pred/U_worlds_6103_mm_pred_heavy.npz",
+      "memory/pred/U_worlds_6103_mm_pred_rest.npz",
+      "memory/pred/U_worlds_6103_mm_pred_move.npz",
+      "memory/pred/U_worlds_6103_mm_pred_long.npz",
+      "memory/pred/U_worlds_6103_mm_pred_inertia.npz",
+      "memory/pred/U_worlds_6103_mm_pred_external.npz",
+      "memory/pred/U_worlds_6103_mm_pred_external_mix.npz",
+      "memory/pred/U_worlds_6103_chirp.npz",
+      "memory/pred/U_worlds_6103_multisine.npz",
+      "memory/pred/U_worlds_6103.json"
+    ],
+    "ram": 4900,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_observer38.py",
+      "latent_train38.py",
+      "memory_check38.py",
+      "memory_data38.py",
+      "memory_interface38.py",
+      "memory_observer38.py",
+      "memory_physics38.py",
+      "memory_predict38.py",
+      "memory_queue38.py",
+      "memory_train38.py",
+      "program_check38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_predict38.py",
+      "program_train38.py",
+      "transfer38.py"
+    ]
+  },
+  "mm_predict_anchor_6101": {
+    "after": [
+      "mm_pred_pilot"
+    ],
+    "args": [
+      "memory_predict38.py",
+      "anchor",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 280,
+    "gpu": 5700,
+    "out": [
+      "memory/pred/anchor_6101_mm_pred_ordinary.npz",
+      "memory/pred/anchor_6101_mm_pred_heavy.npz",
+      "memory/pred/anchor_6101_mm_pred_rest.npz",
+      "memory/pred/anchor_6101_mm_pred_move.npz",
+      "memory/pred/anchor_6101_mm_pred_long.npz",
+      "memory/pred/anchor_6101_mm_pred_inertia.npz",
+      "memory/pred/anchor_6101_mm_pred_external.npz",
+      "memory/pred/anchor_6101_mm_pred_external_mix.npz",
+      "memory/pred/anchor_6101_chirp.npz",
+      "memory/pred/anchor_6101_multisine.npz",
+      "memory/pred/anchor_6101.json"
+    ],
+    "ram": 4900,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_observer38.py",
+      "latent_train38.py",
+      "memory_check38.py",
+      "memory_data38.py",
+      "memory_interface38.py",
+      "memory_observer38.py",
+      "memory_physics38.py",
+      "memory_predict38.py",
+      "memory_queue38.py",
+      "memory_train38.py",
+      "program_check38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_predict38.py",
+      "program_train38.py",
+      "transfer38.py"
+    ]
+  },
+  "mm_predict_anchor_6102": {
+    "after": [
+      "mm_pred_pilot"
+    ],
+    "args": [
+      "memory_predict38.py",
+      "anchor",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 280,
+    "gpu": 5700,
+    "out": [
+      "memory/pred/anchor_6102_mm_pred_ordinary.npz",
+      "memory/pred/anchor_6102_mm_pred_heavy.npz",
+      "memory/pred/anchor_6102_mm_pred_rest.npz",
+      "memory/pred/anchor_6102_mm_pred_move.npz",
+      "memory/pred/anchor_6102_mm_pred_long.npz",
+      "memory/pred/anchor_6102_mm_pred_inertia.npz",
+      "memory/pred/anchor_6102_mm_pred_external.npz",
+      "memory/pred/anchor_6102_mm_pred_external_mix.npz",
+      "memory/pred/anchor_6102_chirp.npz",
+      "memory/pred/anchor_6102_multisine.npz",
+      "memory/pred/anchor_6102.json"
+    ],
+    "ram": 4900,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_observer38.py",
+      "latent_train38.py",
+      "memory_check38.py",
+      "memory_data38.py",
+      "memory_interface38.py",
+      "memory_observer38.py",
+      "memory_physics38.py",
+      "memory_predict38.py",
+      "memory_queue38.py",
+      "memory_train38.py",
+      "program_check38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_predict38.py",
+      "program_train38.py",
+      "transfer38.py"
+    ]
+  },
+  "mm_predict_anchor_6103": {
+    "after": [
+      "mm_pred_pilot"
+    ],
+    "args": [
+      "memory_predict38.py",
+      "anchor",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 280,
+    "gpu": 5700,
+    "out": [
+      "memory/pred/anchor_6103_mm_pred_ordinary.npz",
+      "memory/pred/anchor_6103_mm_pred_heavy.npz",
+      "memory/pred/anchor_6103_mm_pred_rest.npz",
+      "memory/pred/anchor_6103_mm_pred_move.npz",
+      "memory/pred/anchor_6103_mm_pred_long.npz",
+      "memory/pred/anchor_6103_mm_pred_inertia.npz",
+      "memory/pred/anchor_6103_mm_pred_external.npz",
+      "memory/pred/anchor_6103_mm_pred_external_mix.npz",
+      "memory/pred/anchor_6103_chirp.npz",
+      "memory/pred/anchor_6103_multisine.npz",
+      "memory/pred/anchor_6103.json"
+    ],
+    "ram": 4900,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_observer38.py",
+      "latent_train38.py",
+      "memory_check38.py",
+      "memory_data38.py",
+      "memory_interface38.py",
+      "memory_observer38.py",
+      "memory_physics38.py",
+      "memory_predict38.py",
+      "memory_queue38.py",
+      "memory_train38.py",
+      "program_check38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_predict38.py",
+      "program_train38.py",
+      "transfer38.py"
+    ]
+  },
+  "mm_predict_direct_6101": {
+    "after": [
+      "mm_pred_pilot"
+    ],
+    "args": [
+      "memory_predict38.py",
+      "direct",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 280,
+    "gpu": 5700,
+    "out": [
+      "memory/pred/direct_6101_mm_pred_ordinary.npz",
+      "memory/pred/direct_6101_mm_pred_heavy.npz",
+      "memory/pred/direct_6101_mm_pred_rest.npz",
+      "memory/pred/direct_6101_mm_pred_move.npz",
+      "memory/pred/direct_6101_mm_pred_long.npz",
+      "memory/pred/direct_6101_mm_pred_inertia.npz",
+      "memory/pred/direct_6101_mm_pred_external.npz",
+      "memory/pred/direct_6101_mm_pred_external_mix.npz",
+      "memory/pred/direct_6101_chirp.npz",
+      "memory/pred/direct_6101_multisine.npz",
+      "memory/pred/direct_6101.json"
+    ],
+    "ram": 4900,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_observer38.py",
+      "latent_train38.py",
+      "memory_check38.py",
+      "memory_data38.py",
+      "memory_interface38.py",
+      "memory_observer38.py",
+      "memory_physics38.py",
+      "memory_predict38.py",
+      "memory_queue38.py",
+      "memory_train38.py",
+      "program_check38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_predict38.py",
+      "program_train38.py",
+      "transfer38.py"
+    ]
+  },
+  "mm_predict_direct_6102": {
+    "after": [
+      "mm_pred_pilot"
+    ],
+    "args": [
+      "memory_predict38.py",
+      "direct",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 280,
+    "gpu": 5700,
+    "out": [
+      "memory/pred/direct_6102_mm_pred_ordinary.npz",
+      "memory/pred/direct_6102_mm_pred_heavy.npz",
+      "memory/pred/direct_6102_mm_pred_rest.npz",
+      "memory/pred/direct_6102_mm_pred_move.npz",
+      "memory/pred/direct_6102_mm_pred_long.npz",
+      "memory/pred/direct_6102_mm_pred_inertia.npz",
+      "memory/pred/direct_6102_mm_pred_external.npz",
+      "memory/pred/direct_6102_mm_pred_external_mix.npz",
+      "memory/pred/direct_6102_chirp.npz",
+      "memory/pred/direct_6102_multisine.npz",
+      "memory/pred/direct_6102.json"
+    ],
+    "ram": 4900,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_observer38.py",
+      "latent_train38.py",
+      "memory_check38.py",
+      "memory_data38.py",
+      "memory_interface38.py",
+      "memory_observer38.py",
+      "memory_physics38.py",
+      "memory_predict38.py",
+      "memory_queue38.py",
+      "memory_train38.py",
+      "program_check38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_predict38.py",
+      "program_train38.py",
+      "transfer38.py"
+    ]
+  },
+  "mm_predict_direct_6103": {
+    "after": [
+      "mm_pred_pilot"
+    ],
+    "args": [
+      "memory_predict38.py",
+      "direct",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 280,
+    "gpu": 5700,
+    "out": [
+      "memory/pred/direct_6103_mm_pred_ordinary.npz",
+      "memory/pred/direct_6103_mm_pred_heavy.npz",
+      "memory/pred/direct_6103_mm_pred_rest.npz",
+      "memory/pred/direct_6103_mm_pred_move.npz",
+      "memory/pred/direct_6103_mm_pred_long.npz",
+      "memory/pred/direct_6103_mm_pred_inertia.npz",
+      "memory/pred/direct_6103_mm_pred_external.npz",
+      "memory/pred/direct_6103_mm_pred_external_mix.npz",
+      "memory/pred/direct_6103_chirp.npz",
+      "memory/pred/direct_6103_multisine.npz",
+      "memory/pred/direct_6103.json"
+    ],
+    "ram": 4900,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_observer38.py",
+      "latent_train38.py",
+      "memory_check38.py",
+      "memory_data38.py",
+      "memory_interface38.py",
+      "memory_observer38.py",
+      "memory_physics38.py",
+      "memory_predict38.py",
+      "memory_queue38.py",
+      "memory_train38.py",
+      "program_check38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_predict38.py",
+      "program_train38.py",
+      "transfer38.py"
+    ]
+  },
+  "mm_predict_memory_6101": {
+    "after": [
+      "mm_pred_pilot"
+    ],
+    "args": [
+      "memory_predict38.py",
+      "memory",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 280,
+    "gpu": 5700,
+    "out": [
+      "memory/pred/memory_6101_mm_pred_ordinary.npz",
+      "memory/pred/memory_6101_mm_pred_heavy.npz",
+      "memory/pred/memory_6101_mm_pred_rest.npz",
+      "memory/pred/memory_6101_mm_pred_move.npz",
+      "memory/pred/memory_6101_mm_pred_long.npz",
+      "memory/pred/memory_6101_mm_pred_inertia.npz",
+      "memory/pred/memory_6101_mm_pred_external.npz",
+      "memory/pred/memory_6101_mm_pred_external_mix.npz",
+      "memory/pred/memory_6101_chirp.npz",
+      "memory/pred/memory_6101_multisine.npz",
+      "memory/pred/memory_6101.json"
+    ],
+    "ram": 4900,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_observer38.py",
+      "latent_train38.py",
+      "memory_check38.py",
+      "memory_data38.py",
+      "memory_interface38.py",
+      "memory_observer38.py",
+      "memory_physics38.py",
+      "memory_predict38.py",
+      "memory_queue38.py",
+      "memory_train38.py",
+      "program_check38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_predict38.py",
+      "program_train38.py",
+      "transfer38.py"
+    ]
+  },
+  "mm_predict_memory_6102": {
+    "after": [
+      "mm_pred_pilot"
+    ],
+    "args": [
+      "memory_predict38.py",
+      "memory",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 280,
+    "gpu": 5700,
+    "out": [
+      "memory/pred/memory_6102_mm_pred_ordinary.npz",
+      "memory/pred/memory_6102_mm_pred_heavy.npz",
+      "memory/pred/memory_6102_mm_pred_rest.npz",
+      "memory/pred/memory_6102_mm_pred_move.npz",
+      "memory/pred/memory_6102_mm_pred_long.npz",
+      "memory/pred/memory_6102_mm_pred_inertia.npz",
+      "memory/pred/memory_6102_mm_pred_external.npz",
+      "memory/pred/memory_6102_mm_pred_external_mix.npz",
+      "memory/pred/memory_6102_chirp.npz",
+      "memory/pred/memory_6102_multisine.npz",
+      "memory/pred/memory_6102.json"
+    ],
+    "ram": 4900,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_observer38.py",
+      "latent_train38.py",
+      "memory_check38.py",
+      "memory_data38.py",
+      "memory_interface38.py",
+      "memory_observer38.py",
+      "memory_physics38.py",
+      "memory_predict38.py",
+      "memory_queue38.py",
+      "memory_train38.py",
+      "program_check38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_predict38.py",
+      "program_train38.py",
+      "transfer38.py"
+    ]
+  },
+  "mm_predict_memory_6103": {
+    "after": [
+      "mm_pred_pilot"
+    ],
+    "args": [
+      "memory_predict38.py",
+      "memory",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 280,
+    "gpu": 5700,
+    "out": [
+      "memory/pred/memory_6103_mm_pred_ordinary.npz",
+      "memory/pred/memory_6103_mm_pred_heavy.npz",
+      "memory/pred/memory_6103_mm_pred_rest.npz",
+      "memory/pred/memory_6103_mm_pred_move.npz",
+      "memory/pred/memory_6103_mm_pred_long.npz",
+      "memory/pred/memory_6103_mm_pred_inertia.npz",
+      "memory/pred/memory_6103_mm_pred_external.npz",
+      "memory/pred/memory_6103_mm_pred_external_mix.npz",
+      "memory/pred/memory_6103_chirp.npz",
+      "memory/pred/memory_6103_multisine.npz",
+      "memory/pred/memory_6103.json"
+    ],
+    "ram": 4900,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_observer38.py",
+      "latent_train38.py",
+      "memory_check38.py",
+      "memory_data38.py",
+      "memory_interface38.py",
+      "memory_observer38.py",
+      "memory_physics38.py",
+      "memory_predict38.py",
+      "memory_queue38.py",
+      "memory_train38.py",
+      "program_check38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_predict38.py",
+      "program_train38.py",
+      "transfer38.py"
+    ]
+  },
+  "mm_predict_neural_6101": {
+    "after": [
+      "mm_pred_pilot"
+    ],
+    "args": [
+      "memory_predict38.py",
+      "neural",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 280,
+    "gpu": 5700,
+    "out": [
+      "memory/pred/neural_6101_mm_pred_ordinary.npz",
+      "memory/pred/neural_6101_mm_pred_heavy.npz",
+      "memory/pred/neural_6101_mm_pred_rest.npz",
+      "memory/pred/neural_6101_mm_pred_move.npz",
+      "memory/pred/neural_6101_mm_pred_long.npz",
+      "memory/pred/neural_6101_mm_pred_inertia.npz",
+      "memory/pred/neural_6101_mm_pred_external.npz",
+      "memory/pred/neural_6101_mm_pred_external_mix.npz",
+      "memory/pred/neural_6101_chirp.npz",
+      "memory/pred/neural_6101_multisine.npz",
+      "memory/pred/neural_6101.json"
+    ],
+    "ram": 4900,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_observer38.py",
+      "latent_train38.py",
+      "memory_check38.py",
+      "memory_data38.py",
+      "memory_interface38.py",
+      "memory_observer38.py",
+      "memory_physics38.py",
+      "memory_predict38.py",
+      "memory_queue38.py",
+      "memory_train38.py",
+      "program_check38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_predict38.py",
+      "program_train38.py",
+      "transfer38.py"
+    ]
+  },
+  "mm_predict_neural_6102": {
+    "after": [
+      "mm_pred_pilot"
+    ],
+    "args": [
+      "memory_predict38.py",
+      "neural",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 280,
+    "gpu": 5700,
+    "out": [
+      "memory/pred/neural_6102_mm_pred_ordinary.npz",
+      "memory/pred/neural_6102_mm_pred_heavy.npz",
+      "memory/pred/neural_6102_mm_pred_rest.npz",
+      "memory/pred/neural_6102_mm_pred_move.npz",
+      "memory/pred/neural_6102_mm_pred_long.npz",
+      "memory/pred/neural_6102_mm_pred_inertia.npz",
+      "memory/pred/neural_6102_mm_pred_external.npz",
+      "memory/pred/neural_6102_mm_pred_external_mix.npz",
+      "memory/pred/neural_6102_chirp.npz",
+      "memory/pred/neural_6102_multisine.npz",
+      "memory/pred/neural_6102.json"
+    ],
+    "ram": 4900,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_observer38.py",
+      "latent_train38.py",
+      "memory_check38.py",
+      "memory_data38.py",
+      "memory_interface38.py",
+      "memory_observer38.py",
+      "memory_physics38.py",
+      "memory_predict38.py",
+      "memory_queue38.py",
+      "memory_train38.py",
+      "program_check38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_predict38.py",
+      "program_train38.py",
+      "transfer38.py"
+    ]
+  },
+  "mm_predict_neural_6103": {
+    "after": [
+      "mm_pred_pilot"
+    ],
+    "args": [
+      "memory_predict38.py",
+      "neural",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 280,
+    "gpu": 5700,
+    "out": [
+      "memory/pred/neural_6103_mm_pred_ordinary.npz",
+      "memory/pred/neural_6103_mm_pred_heavy.npz",
+      "memory/pred/neural_6103_mm_pred_rest.npz",
+      "memory/pred/neural_6103_mm_pred_move.npz",
+      "memory/pred/neural_6103_mm_pred_long.npz",
+      "memory/pred/neural_6103_mm_pred_inertia.npz",
+      "memory/pred/neural_6103_mm_pred_external.npz",
+      "memory/pred/neural_6103_mm_pred_external_mix.npz",
+      "memory/pred/neural_6103_chirp.npz",
+      "memory/pred/neural_6103_multisine.npz",
+      "memory/pred/neural_6103.json"
+    ],
+    "ram": 4900,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_observer38.py",
+      "latent_train38.py",
+      "memory_check38.py",
+      "memory_data38.py",
+      "memory_interface38.py",
+      "memory_observer38.py",
+      "memory_physics38.py",
+      "memory_predict38.py",
+      "memory_queue38.py",
+      "memory_train38.py",
+      "program_check38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_predict38.py",
+      "program_train38.py",
+      "transfer38.py"
+    ]
+  },
+  "mm_predict_nodiff_6101": {
+    "after": [
+      "mm_pred_pilot"
+    ],
+    "args": [
+      "memory_predict38.py",
+      "nodiff",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 280,
+    "gpu": 5700,
+    "out": [
+      "memory/pred/nodiff_6101_mm_pred_ordinary.npz",
+      "memory/pred/nodiff_6101_mm_pred_heavy.npz",
+      "memory/pred/nodiff_6101_mm_pred_rest.npz",
+      "memory/pred/nodiff_6101_mm_pred_move.npz",
+      "memory/pred/nodiff_6101_mm_pred_long.npz",
+      "memory/pred/nodiff_6101_mm_pred_inertia.npz",
+      "memory/pred/nodiff_6101_mm_pred_external.npz",
+      "memory/pred/nodiff_6101_mm_pred_external_mix.npz",
+      "memory/pred/nodiff_6101_chirp.npz",
+      "memory/pred/nodiff_6101_multisine.npz",
+      "memory/pred/nodiff_6101.json"
+    ],
+    "ram": 4900,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_observer38.py",
+      "latent_train38.py",
+      "memory_check38.py",
+      "memory_data38.py",
+      "memory_interface38.py",
+      "memory_observer38.py",
+      "memory_physics38.py",
+      "memory_predict38.py",
+      "memory_queue38.py",
+      "memory_train38.py",
+      "program_check38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_predict38.py",
+      "program_train38.py",
+      "transfer38.py"
+    ]
+  },
+  "mm_predict_nodiff_6102": {
+    "after": [
+      "mm_pred_pilot"
+    ],
+    "args": [
+      "memory_predict38.py",
+      "nodiff",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 280,
+    "gpu": 5700,
+    "out": [
+      "memory/pred/nodiff_6102_mm_pred_ordinary.npz",
+      "memory/pred/nodiff_6102_mm_pred_heavy.npz",
+      "memory/pred/nodiff_6102_mm_pred_rest.npz",
+      "memory/pred/nodiff_6102_mm_pred_move.npz",
+      "memory/pred/nodiff_6102_mm_pred_long.npz",
+      "memory/pred/nodiff_6102_mm_pred_inertia.npz",
+      "memory/pred/nodiff_6102_mm_pred_external.npz",
+      "memory/pred/nodiff_6102_mm_pred_external_mix.npz",
+      "memory/pred/nodiff_6102_chirp.npz",
+      "memory/pred/nodiff_6102_multisine.npz",
+      "memory/pred/nodiff_6102.json"
+    ],
+    "ram": 4900,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_observer38.py",
+      "latent_train38.py",
+      "memory_check38.py",
+      "memory_data38.py",
+      "memory_interface38.py",
+      "memory_observer38.py",
+      "memory_physics38.py",
+      "memory_predict38.py",
+      "memory_queue38.py",
+      "memory_train38.py",
+      "program_check38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_predict38.py",
+      "program_train38.py",
+      "transfer38.py"
+    ]
+  },
+  "mm_predict_nodiff_6103": {
+    "after": [
+      "mm_pred_pilot"
+    ],
+    "args": [
+      "memory_predict38.py",
+      "nodiff",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 280,
+    "gpu": 5700,
+    "out": [
+      "memory/pred/nodiff_6103_mm_pred_ordinary.npz",
+      "memory/pred/nodiff_6103_mm_pred_heavy.npz",
+      "memory/pred/nodiff_6103_mm_pred_rest.npz",
+      "memory/pred/nodiff_6103_mm_pred_move.npz",
+      "memory/pred/nodiff_6103_mm_pred_long.npz",
+      "memory/pred/nodiff_6103_mm_pred_inertia.npz",
+      "memory/pred/nodiff_6103_mm_pred_external.npz",
+      "memory/pred/nodiff_6103_mm_pred_external_mix.npz",
+      "memory/pred/nodiff_6103_chirp.npz",
+      "memory/pred/nodiff_6103_multisine.npz",
+      "memory/pred/nodiff_6103.json"
+    ],
+    "ram": 4900,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_observer38.py",
+      "latent_train38.py",
+      "memory_check38.py",
+      "memory_data38.py",
+      "memory_interface38.py",
+      "memory_observer38.py",
+      "memory_physics38.py",
+      "memory_predict38.py",
+      "memory_queue38.py",
+      "memory_train38.py",
+      "program_check38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_predict38.py",
+      "program_train38.py",
+      "transfer38.py"
+    ]
+  },
+  "mm_predict_reset_6101": {
+    "after": [
+      "mm_pred_pilot"
+    ],
+    "args": [
+      "memory_predict38.py",
+      "reset",
+      "6101"
+    ],
+    "cpu": 1,
+    "disk": 280,
+    "gpu": 5700,
+    "out": [
+      "memory/pred/reset_6101_mm_pred_ordinary.npz",
+      "memory/pred/reset_6101_mm_pred_heavy.npz",
+      "memory/pred/reset_6101_mm_pred_rest.npz",
+      "memory/pred/reset_6101_mm_pred_move.npz",
+      "memory/pred/reset_6101_mm_pred_long.npz",
+      "memory/pred/reset_6101_mm_pred_inertia.npz",
+      "memory/pred/reset_6101_mm_pred_external.npz",
+      "memory/pred/reset_6101_mm_pred_external_mix.npz",
+      "memory/pred/reset_6101_chirp.npz",
+      "memory/pred/reset_6101_multisine.npz",
+      "memory/pred/reset_6101.json"
+    ],
+    "ram": 4900,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_observer38.py",
+      "latent_train38.py",
+      "memory_check38.py",
+      "memory_data38.py",
+      "memory_interface38.py",
+      "memory_observer38.py",
+      "memory_physics38.py",
+      "memory_predict38.py",
+      "memory_queue38.py",
+      "memory_train38.py",
+      "program_check38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_predict38.py",
+      "program_train38.py",
+      "transfer38.py"
+    ]
+  },
+  "mm_predict_reset_6102": {
+    "after": [
+      "mm_pred_pilot"
+    ],
+    "args": [
+      "memory_predict38.py",
+      "reset",
+      "6102"
+    ],
+    "cpu": 1,
+    "disk": 280,
+    "gpu": 5700,
+    "out": [
+      "memory/pred/reset_6102_mm_pred_ordinary.npz",
+      "memory/pred/reset_6102_mm_pred_heavy.npz",
+      "memory/pred/reset_6102_mm_pred_rest.npz",
+      "memory/pred/reset_6102_mm_pred_move.npz",
+      "memory/pred/reset_6102_mm_pred_long.npz",
+      "memory/pred/reset_6102_mm_pred_inertia.npz",
+      "memory/pred/reset_6102_mm_pred_external.npz",
+      "memory/pred/reset_6102_mm_pred_external_mix.npz",
+      "memory/pred/reset_6102_chirp.npz",
+      "memory/pred/reset_6102_multisine.npz",
+      "memory/pred/reset_6102.json"
+    ],
+    "ram": 4900,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_observer38.py",
+      "latent_train38.py",
+      "memory_check38.py",
+      "memory_data38.py",
+      "memory_interface38.py",
+      "memory_observer38.py",
+      "memory_physics38.py",
+      "memory_predict38.py",
+      "memory_queue38.py",
+      "memory_train38.py",
+      "program_check38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_predict38.py",
+      "program_train38.py",
+      "transfer38.py"
+    ]
+  },
+  "mm_predict_reset_6103": {
+    "after": [
+      "mm_pred_pilot"
+    ],
+    "args": [
+      "memory_predict38.py",
+      "reset",
+      "6103"
+    ],
+    "cpu": 1,
+    "disk": 280,
+    "gpu": 5700,
+    "out": [
+      "memory/pred/reset_6103_mm_pred_ordinary.npz",
+      "memory/pred/reset_6103_mm_pred_heavy.npz",
+      "memory/pred/reset_6103_mm_pred_rest.npz",
+      "memory/pred/reset_6103_mm_pred_move.npz",
+      "memory/pred/reset_6103_mm_pred_long.npz",
+      "memory/pred/reset_6103_mm_pred_inertia.npz",
+      "memory/pred/reset_6103_mm_pred_external.npz",
+      "memory/pred/reset_6103_mm_pred_external_mix.npz",
+      "memory/pred/reset_6103_chirp.npz",
+      "memory/pred/reset_6103_multisine.npz",
+      "memory/pred/reset_6103.json"
+    ],
+    "ram": 4900,
+    "sources": [
+      "core38.py",
+      "latent38.cu",
+      "latent_observer38.py",
+      "latent_train38.py",
+      "memory_check38.py",
+      "memory_data38.py",
+      "memory_interface38.py",
+      "memory_observer38.py",
+      "memory_physics38.py",
+      "memory_predict38.py",
+      "memory_queue38.py",
+      "memory_train38.py",
+      "program_check38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_predict38.py",
+      "program_train38.py",
+      "transfer38.py"
+    ]
+  },
+  "mm_reference_mm_pred_external": {
+    "after": [
+      "mm_pred_lock"
+    ],
+    "args": [
+      "memory_score38.py",
+      "mm_pred_external"
+    ],
+    "cpu": 3,
+    "disk": 130,
+    "gpu": 0,
+    "out": [
+      "memory/results/actual_mm_pred_external.npz",
+      "memory/results/actual_mm_pred_external.json"
+    ],
+    "ram": 4200,
+    "sources": [
+      "closed38.py",
+      "core38.py",
+      "forecast_audit38.py",
+      "latent38.cu",
+      "latent_observer38.py",
+      "latent_score38.py",
+      "latent_train38.py",
+      "memory_check38.py",
+      "memory_data38.py",
+      "memory_interface38.py",
+      "memory_observer38.py",
+      "memory_physics38.py",
+      "memory_predict38.py",
+      "memory_queue38.py",
+      "memory_score38.py",
+      "memory_train38.py",
+      "program_check38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_predict38.py",
+      "program_report38.py",
+      "program_score38.py",
+      "program_train38.py",
+      "real_calibrate38.py",
+      "score38.py",
+      "transfer38.py"
+    ]
+  },
+  "mm_reference_mm_pred_external_mix": {
+    "after": [
+      "mm_pred_lock"
+    ],
+    "args": [
+      "memory_score38.py",
+      "mm_pred_external_mix"
+    ],
+    "cpu": 3,
+    "disk": 130,
+    "gpu": 0,
+    "out": [
+      "memory/results/actual_mm_pred_external_mix.npz",
+      "memory/results/actual_mm_pred_external_mix.json"
+    ],
+    "ram": 4200,
+    "sources": [
+      "closed38.py",
+      "core38.py",
+      "forecast_audit38.py",
+      "latent38.cu",
+      "latent_observer38.py",
+      "latent_score38.py",
+      "latent_train38.py",
+      "memory_check38.py",
+      "memory_data38.py",
+      "memory_interface38.py",
+      "memory_observer38.py",
+      "memory_physics38.py",
+      "memory_predict38.py",
+      "memory_queue38.py",
+      "memory_score38.py",
+      "memory_train38.py",
+      "program_check38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_predict38.py",
+      "program_report38.py",
+      "program_score38.py",
+      "program_train38.py",
+      "real_calibrate38.py",
+      "score38.py",
+      "transfer38.py"
+    ]
+  },
+  "mm_reference_mm_pred_heavy": {
+    "after": [
+      "mm_pred_lock"
+    ],
+    "args": [
+      "memory_score38.py",
+      "mm_pred_heavy"
+    ],
+    "cpu": 3,
+    "disk": 130,
+    "gpu": 0,
+    "out": [
+      "memory/results/actual_mm_pred_heavy.npz",
+      "memory/results/actual_mm_pred_heavy.json"
+    ],
+    "ram": 4200,
+    "sources": [
+      "closed38.py",
+      "core38.py",
+      "forecast_audit38.py",
+      "latent38.cu",
+      "latent_observer38.py",
+      "latent_score38.py",
+      "latent_train38.py",
+      "memory_check38.py",
+      "memory_data38.py",
+      "memory_interface38.py",
+      "memory_observer38.py",
+      "memory_physics38.py",
+      "memory_predict38.py",
+      "memory_queue38.py",
+      "memory_score38.py",
+      "memory_train38.py",
+      "program_check38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_predict38.py",
+      "program_report38.py",
+      "program_score38.py",
+      "program_train38.py",
+      "real_calibrate38.py",
+      "score38.py",
+      "transfer38.py"
+    ]
+  },
+  "mm_reference_mm_pred_inertia": {
+    "after": [
+      "mm_pred_lock"
+    ],
+    "args": [
+      "memory_score38.py",
+      "mm_pred_inertia"
+    ],
+    "cpu": 3,
+    "disk": 130,
+    "gpu": 0,
+    "out": [
+      "memory/results/actual_mm_pred_inertia.npz",
+      "memory/results/actual_mm_pred_inertia.json"
+    ],
+    "ram": 4200,
+    "sources": [
+      "closed38.py",
+      "core38.py",
+      "forecast_audit38.py",
+      "latent38.cu",
+      "latent_observer38.py",
+      "latent_score38.py",
+      "latent_train38.py",
+      "memory_check38.py",
+      "memory_data38.py",
+      "memory_interface38.py",
+      "memory_observer38.py",
+      "memory_physics38.py",
+      "memory_predict38.py",
+      "memory_queue38.py",
+      "memory_score38.py",
+      "memory_train38.py",
+      "program_check38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_predict38.py",
+      "program_report38.py",
+      "program_score38.py",
+      "program_train38.py",
+      "real_calibrate38.py",
+      "score38.py",
+      "transfer38.py"
+    ]
+  },
+  "mm_reference_mm_pred_long": {
+    "after": [
+      "mm_pred_lock"
+    ],
+    "args": [
+      "memory_score38.py",
+      "mm_pred_long"
+    ],
+    "cpu": 3,
+    "disk": 130,
+    "gpu": 0,
+    "out": [
+      "memory/results/actual_mm_pred_long.npz",
+      "memory/results/actual_mm_pred_long.json"
+    ],
+    "ram": 4200,
+    "sources": [
+      "closed38.py",
+      "core38.py",
+      "forecast_audit38.py",
+      "latent38.cu",
+      "latent_observer38.py",
+      "latent_score38.py",
+      "latent_train38.py",
+      "memory_check38.py",
+      "memory_data38.py",
+      "memory_interface38.py",
+      "memory_observer38.py",
+      "memory_physics38.py",
+      "memory_predict38.py",
+      "memory_queue38.py",
+      "memory_score38.py",
+      "memory_train38.py",
+      "program_check38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_predict38.py",
+      "program_report38.py",
+      "program_score38.py",
+      "program_train38.py",
+      "real_calibrate38.py",
+      "score38.py",
+      "transfer38.py"
+    ]
+  },
+  "mm_reference_mm_pred_move": {
+    "after": [
+      "mm_pred_lock"
+    ],
+    "args": [
+      "memory_score38.py",
+      "mm_pred_move"
+    ],
+    "cpu": 3,
+    "disk": 130,
+    "gpu": 0,
+    "out": [
+      "memory/results/actual_mm_pred_move.npz",
+      "memory/results/actual_mm_pred_move.json"
+    ],
+    "ram": 4200,
+    "sources": [
+      "closed38.py",
+      "core38.py",
+      "forecast_audit38.py",
+      "latent38.cu",
+      "latent_observer38.py",
+      "latent_score38.py",
+      "latent_train38.py",
+      "memory_check38.py",
+      "memory_data38.py",
+      "memory_interface38.py",
+      "memory_observer38.py",
+      "memory_physics38.py",
+      "memory_predict38.py",
+      "memory_queue38.py",
+      "memory_score38.py",
+      "memory_train38.py",
+      "program_check38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_predict38.py",
+      "program_report38.py",
+      "program_score38.py",
+      "program_train38.py",
+      "real_calibrate38.py",
+      "score38.py",
+      "transfer38.py"
+    ]
+  },
+  "mm_reference_mm_pred_ordinary": {
+    "after": [
+      "mm_pred_lock"
+    ],
+    "args": [
+      "memory_score38.py",
+      "mm_pred_ordinary"
+    ],
+    "cpu": 3,
+    "disk": 130,
+    "gpu": 0,
+    "out": [
+      "memory/results/actual_mm_pred_ordinary.npz",
+      "memory/results/actual_mm_pred_ordinary.json"
+    ],
+    "ram": 4200,
+    "sources": [
+      "closed38.py",
+      "core38.py",
+      "forecast_audit38.py",
+      "latent38.cu",
+      "latent_observer38.py",
+      "latent_score38.py",
+      "latent_train38.py",
+      "memory_check38.py",
+      "memory_data38.py",
+      "memory_interface38.py",
+      "memory_observer38.py",
+      "memory_physics38.py",
+      "memory_predict38.py",
+      "memory_queue38.py",
+      "memory_score38.py",
+      "memory_train38.py",
+      "program_check38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_predict38.py",
+      "program_report38.py",
+      "program_score38.py",
+      "program_train38.py",
+      "real_calibrate38.py",
+      "score38.py",
+      "transfer38.py"
+    ]
+  },
+  "mm_reference_mm_pred_rest": {
+    "after": [
+      "mm_pred_lock"
+    ],
+    "args": [
+      "memory_score38.py",
+      "mm_pred_rest"
+    ],
+    "cpu": 3,
+    "disk": 130,
+    "gpu": 0,
+    "out": [
+      "memory/results/actual_mm_pred_rest.npz",
+      "memory/results/actual_mm_pred_rest.json"
+    ],
+    "ram": 4200,
+    "sources": [
+      "closed38.py",
+      "core38.py",
+      "forecast_audit38.py",
+      "latent38.cu",
+      "latent_observer38.py",
+      "latent_score38.py",
+      "latent_train38.py",
+      "memory_check38.py",
+      "memory_data38.py",
+      "memory_interface38.py",
+      "memory_observer38.py",
+      "memory_physics38.py",
+      "memory_predict38.py",
+      "memory_queue38.py",
+      "memory_score38.py",
+      "memory_train38.py",
+      "program_check38.py",
+      "program_data38.py",
+      "program_mechanics38.py",
+      "program_observer38.py",
+      "program_predict38.py",
+      "program_report38.py",
+      "program_score38.py",
+      "program_train38.py",
+      "real_calibrate38.py",
+      "score38.py",
+      "transfer38.py"
+    ]
+  }
+}
