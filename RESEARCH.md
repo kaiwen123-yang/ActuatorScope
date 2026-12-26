@@ -1,6 +1,6 @@
 # 在发指令以前，预报电机会怎样带动负载
 
-**AS-R38J16 · D57 合成开发**　删去 signals 无用重估后，2048 次请求无超时，实际负担上升父和程序组合从 11 增至 25，保留两种对照。 [本项依据](experiments/r38/light_result.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
+**AS-R38E6 · D57 合成开发**　误报校准 24 个阈值无一在四组同时通过，按登记不切程序。60 项控制差严格为零。 [本项依据](experiments/r38/gate_result.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
 
 ## R37 及更早记录，按原日期理解
 

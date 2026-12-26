@@ -1,0 +1,439 @@
+{
+  "calibration": {
+    "cutoff": null,
+    "files": {
+      "gcal_future": "51619270e119a7d3cb1d356d936b1681f781b7797dd9a66cdf9b741ca4223cc6",
+      "gcal_mix": "2598d616b6c0e36c1ce4fbd1f0d49e1d13a2014a62281fc39b6c5d117cdfeee5",
+      "gcal_moment": "11247f03595e59c57d82a271c80af40dee4c6e98ac25708c8964784373207114",
+      "gcal_regular": "ace0d50edbdb74e750d9af052ef6ee6d5e02f487c71ab1607625c95835872db4"
+    },
+    "source": {
+      "anchors": "787856e657e3de74650b77d9e95af9884a60b5ac12092c2e13565c41de90a2ef",
+      "bank": "ac5406b7833cfd548a279b89750bea94b5bdd41cb290894ad52d6015870e09da",
+      "parameters": {
+        "6101": {
+          "code": {
+            "tools/r37/laws37.py": "c9c8ed3001301d9b96eb7cf03bfe09621f7dd89da9fc91ec611eec29c82cf895",
+            "tools/r38/latent38.cu": "89ae741189a5c8a5b7d640a7ff4be6aa0ccf50f9c598533a619e60df9771a9c9",
+            "tools/r38/latent_blind38.cu": "8bfb7f4e40591896109f43a24c76387e045899c837ba5e5b554b7901fa8568b3",
+            "tools/r38/latent_mechanics38.py": "7f17db6effe5c738beb127855636e02c4669555d51d5a6608f7681c4369f404a",
+            "tools/r38/latent_observer38.py": "c7f3c49495779d99c0f8d5bc2e8fb1754477f22d15979b811d2909176963938e",
+            "tools/r38/latent_predict38.py": "62b11fef684a7d7c8f0f79c3af369aadc1e067c811e02bf7a5f3cc12050dcaa2"
+          },
+          "model": "100efe158a60bb35523122878d730c09b4cb0c56f1070ea0c67264cd188ad65e"
+        },
+        "6102": {
+          "code": {
+            "tools/r37/laws37.py": "c9c8ed3001301d9b96eb7cf03bfe09621f7dd89da9fc91ec611eec29c82cf895",
+            "tools/r38/latent38.cu": "89ae741189a5c8a5b7d640a7ff4be6aa0ccf50f9c598533a619e60df9771a9c9",
+            "tools/r38/latent_blind38.cu": "8bfb7f4e40591896109f43a24c76387e045899c837ba5e5b554b7901fa8568b3",
+            "tools/r38/latent_mechanics38.py": "7f17db6effe5c738beb127855636e02c4669555d51d5a6608f7681c4369f404a",
+            "tools/r38/latent_observer38.py": "c7f3c49495779d99c0f8d5bc2e8fb1754477f22d15979b811d2909176963938e",
+            "tools/r38/latent_predict38.py": "62b11fef684a7d7c8f0f79c3af369aadc1e067c811e02bf7a5f3cc12050dcaa2"
+          },
+          "model": "61fa6c5ef0b77a921c1daa4cfafa52c8e0d71a6119e1b2d30baac1fc36be9a94"
+        },
+        "6103": {
+          "code": {
+            "tools/r37/laws37.py": "c9c8ed3001301d9b96eb7cf03bfe09621f7dd89da9fc91ec611eec29c82cf895",
+            "tools/r38/latent38.cu": "89ae741189a5c8a5b7d640a7ff4be6aa0ccf50f9c598533a619e60df9771a9c9",
+            "tools/r38/latent_blind38.cu": "8bfb7f4e40591896109f43a24c76387e045899c837ba5e5b554b7901fa8568b3",
+            "tools/r38/latent_mechanics38.py": "7f17db6effe5c738beb127855636e02c4669555d51d5a6608f7681c4369f404a",
+            "tools/r38/latent_observer38.py": "c7f3c49495779d99c0f8d5bc2e8fb1754477f22d15979b811d2909176963938e",
+            "tools/r38/latent_predict38.py": "62b11fef684a7d7c8f0f79c3af369aadc1e067c811e02bf7a5f3cc12050dcaa2"
+          },
+          "model": "8b60a54d3f1f22be949ecfc0b9b815e232b1e88f1af7075d70996bd6f2c40389"
+        }
+      },
+      "source": {
+        "tools/r38/adapt38.py": "d506f520831c099ad9c27207bafd71a672b348e5db918c9eb5c2f5003950b1dd",
+        "tools/r38/shift_gate_data38.py": "d6eb456f3949fbe86bd5a08a22419086a728618b3c12094bf4145e9e3640b3f1",
+        "tools/r38/shift_gate_select38.py": "38362eedd39a6e539d98513cb960a03220de2bfbba3cc3ff3a7596c9ff11f63a"
+      }
+    },
+    "summary": "f312a0caac6eed03e4f0c60b738948a04a7e097f77f31dc765e4d511734da3aa"
+  },
+  "inputs": {
+    "calibration": 2048,
+    "cases": {
+      "gcal_future_standard": {
+        "arms": 1024,
+        "labels": null,
+        "model_counts": [
+          162,
+          195,
+          155
+        ],
+        "physical": {
+          "tools/r37/bank37.py": "cdb89c1b66d5d60c2bed1cb01c4f55867afbc6196333cee5a237ad883b4262bd",
+          "tools/r37/fit37.py": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a"
+        },
+        "profile": "standard",
+        "seed": 3803402,
+        "source": {
+          "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609",
+          "tools/r38/shift_gate_data38.py": "d6eb456f3949fbe86bd5a08a22419086a728618b3c12094bf4145e9e3640b3f1"
+        },
+        "tag": "gcal_future",
+        "visible": "2694b96436922f1ca2a6463200dbaa0dc8d9ee78657fdfc7389cd04f3be49465"
+      },
+      "gcal_mix_standard": {
+        "arms": 1024,
+        "labels": null,
+        "model_counts": [
+          165,
+          172,
+          175
+        ],
+        "physical": {
+          "tools/r37/bank37.py": "cdb89c1b66d5d60c2bed1cb01c4f55867afbc6196333cee5a237ad883b4262bd",
+          "tools/r37/fit37.py": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a"
+        },
+        "profile": "standard",
+        "seed": 3803401,
+        "source": {
+          "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609",
+          "tools/r38/shift_gate_data38.py": "d6eb456f3949fbe86bd5a08a22419086a728618b3c12094bf4145e9e3640b3f1"
+        },
+        "tag": "gcal_mix",
+        "visible": "3a56acf9802322640528281398b908b3587b33a0a098c8df946ddbb9bf9ef350"
+      },
+      "gcal_moment_standard": {
+        "arms": 1024,
+        "labels": null,
+        "model_counts": [
+          175,
+          176,
+          161
+        ],
+        "physical": {
+          "tools/r37/bank37.py": "cdb89c1b66d5d60c2bed1cb01c4f55867afbc6196333cee5a237ad883b4262bd",
+          "tools/r37/fit37.py": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a"
+        },
+        "profile": "standard",
+        "seed": 3803403,
+        "source": {
+          "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609",
+          "tools/r38/shift_gate_data38.py": "d6eb456f3949fbe86bd5a08a22419086a728618b3c12094bf4145e9e3640b3f1"
+        },
+        "tag": "gcal_moment",
+        "visible": "d963913e5f8b1df6213e860eabd337430eecf6d75d292159c282126ff683c351"
+      },
+      "gcal_regular_standard": {
+        "arms": 1024,
+        "labels": null,
+        "model_counts": [
+          172,
+          181,
+          159
+        ],
+        "physical": {
+          "tools/r37/bank37.py": "cdb89c1b66d5d60c2bed1cb01c4f55867afbc6196333cee5a237ad883b4262bd",
+          "tools/r37/fit37.py": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a"
+        },
+        "profile": "standard",
+        "seed": 3803400,
+        "source": {
+          "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609",
+          "tools/r38/shift_gate_data38.py": "d6eb456f3949fbe86bd5a08a22419086a728618b3c12094bf4145e9e3640b3f1"
+        },
+        "tag": "gcal_regular",
+        "visible": "529999d858792e12493808b2ad7acc574f5b5dadf6e9c7dfeff8e7433f9c217b"
+      },
+      "geval_future_late": {
+        "arms": 1024,
+        "labels": "4c1995e8ba5536e6f089b1f7bb0ab09eff7a24c169571ff0b0a55dbacd3872af",
+        "model_counts": [
+          186,
+          187,
+          139
+        ],
+        "physical": {
+          "tools/r37/bank37.py": "cdb89c1b66d5d60c2bed1cb01c4f55867afbc6196333cee5a237ad883b4262bd",
+          "tools/r37/fit37.py": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a"
+        },
+        "profile": "late",
+        "seed": 3803412,
+        "source": {
+          "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609",
+          "tools/r38/shift_gate_data38.py": "d6eb456f3949fbe86bd5a08a22419086a728618b3c12094bf4145e9e3640b3f1"
+        },
+        "tag": "geval_future",
+        "visible": "35382bcfc1aace909b993ff13d52dab687fc19a22912678a8e4c357614bc0609"
+      },
+      "geval_future_standard": {
+        "arms": 1024,
+        "labels": "bd31a554ea421f784b23884970f3b8cc627add9df1a2e54d7d769a63b9bb60e7",
+        "model_counts": [
+          186,
+          187,
+          139
+        ],
+        "physical": {
+          "tools/r37/bank37.py": "cdb89c1b66d5d60c2bed1cb01c4f55867afbc6196333cee5a237ad883b4262bd",
+          "tools/r37/fit37.py": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a"
+        },
+        "profile": "standard",
+        "seed": 3803412,
+        "source": {
+          "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609",
+          "tools/r38/shift_gate_data38.py": "d6eb456f3949fbe86bd5a08a22419086a728618b3c12094bf4145e9e3640b3f1"
+        },
+        "tag": "geval_future",
+        "visible": "eb0db61be88a6a5534bc99da12561653a1dda864087fe6d0e0fc96acd841fff2"
+      },
+      "geval_future_vary": {
+        "arms": 1024,
+        "labels": "edd6a176dd2a584ffd3fbc546f811cd3f4ad89fba7b0b31720980b27df5d0685",
+        "model_counts": [
+          186,
+          187,
+          139
+        ],
+        "physical": {
+          "tools/r37/bank37.py": "cdb89c1b66d5d60c2bed1cb01c4f55867afbc6196333cee5a237ad883b4262bd",
+          "tools/r37/fit37.py": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a"
+        },
+        "profile": "vary",
+        "seed": 3803412,
+        "source": {
+          "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609",
+          "tools/r38/shift_gate_data38.py": "d6eb456f3949fbe86bd5a08a22419086a728618b3c12094bf4145e9e3640b3f1"
+        },
+        "tag": "geval_future",
+        "visible": "b0c4ee20922a67e3627d462e41420a342965cd624739e0a17816612434d29cc4"
+      },
+      "geval_mix_late": {
+        "arms": 1024,
+        "labels": "37f171ca74252da9262ed18e87e10776ef725790fb29ff1c6ffeb7f6ba2cafe0",
+        "model_counts": [
+          157,
+          187,
+          168
+        ],
+        "physical": {
+          "tools/r37/bank37.py": "cdb89c1b66d5d60c2bed1cb01c4f55867afbc6196333cee5a237ad883b4262bd",
+          "tools/r37/fit37.py": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a"
+        },
+        "profile": "late",
+        "seed": 3803411,
+        "source": {
+          "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609",
+          "tools/r38/shift_gate_data38.py": "d6eb456f3949fbe86bd5a08a22419086a728618b3c12094bf4145e9e3640b3f1"
+        },
+        "tag": "geval_mix",
+        "visible": "d7f3d767f371b6f3f34eaf6cbf168b3e90727f8069d8cde1323af8f217ea68ca"
+      },
+      "geval_mix_standard": {
+        "arms": 1024,
+        "labels": "9d791d64fdd9021200e88b7c4888920d97df4957c55c4cb99044bac46cc9d31a",
+        "model_counts": [
+          157,
+          187,
+          168
+        ],
+        "physical": {
+          "tools/r37/bank37.py": "cdb89c1b66d5d60c2bed1cb01c4f55867afbc6196333cee5a237ad883b4262bd",
+          "tools/r37/fit37.py": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a"
+        },
+        "profile": "standard",
+        "seed": 3803411,
+        "source": {
+          "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609",
+          "tools/r38/shift_gate_data38.py": "d6eb456f3949fbe86bd5a08a22419086a728618b3c12094bf4145e9e3640b3f1"
+        },
+        "tag": "geval_mix",
+        "visible": "dc9a28107aecb4467b5f519fd9d185269803d848f5bc40ba1416692f6a41130d"
+      },
+      "geval_mix_vary": {
+        "arms": 1024,
+        "labels": "5e100d574b1c70debbf7d02280503f53a8bc760d5470030022e2f8b499d9169f",
+        "model_counts": [
+          157,
+          187,
+          168
+        ],
+        "physical": {
+          "tools/r37/bank37.py": "cdb89c1b66d5d60c2bed1cb01c4f55867afbc6196333cee5a237ad883b4262bd",
+          "tools/r37/fit37.py": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a"
+        },
+        "profile": "vary",
+        "seed": 3803411,
+        "source": {
+          "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609",
+          "tools/r38/shift_gate_data38.py": "d6eb456f3949fbe86bd5a08a22419086a728618b3c12094bf4145e9e3640b3f1"
+        },
+        "tag": "geval_mix",
+        "visible": "fb32c7ed06bad55c3be03426a608d78f03c1c6009a8ac46f9d4057cb5a2528a5"
+      },
+      "geval_moment_late": {
+        "arms": 1024,
+        "labels": "6293a831741439166b60f3d98990338f1437fba07b4d4f8840ef6c199f04de99",
+        "model_counts": [
+          174,
+          173,
+          165
+        ],
+        "physical": {
+          "tools/r37/bank37.py": "cdb89c1b66d5d60c2bed1cb01c4f55867afbc6196333cee5a237ad883b4262bd",
+          "tools/r37/fit37.py": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a"
+        },
+        "profile": "late",
+        "seed": 3803413,
+        "source": {
+          "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609",
+          "tools/r38/shift_gate_data38.py": "d6eb456f3949fbe86bd5a08a22419086a728618b3c12094bf4145e9e3640b3f1"
+        },
+        "tag": "geval_moment",
+        "visible": "0dd71933d956d0fbb03466fc2e697a229769ee23bb10121a98c96e1db84536e3"
+      },
+      "geval_moment_standard": {
+        "arms": 1024,
+        "labels": "35c041c66dc477e4ebea3f296f0a4748b66fb4a3104d195f2a75bdff5d1c1271",
+        "model_counts": [
+          174,
+          173,
+          165
+        ],
+        "physical": {
+          "tools/r37/bank37.py": "cdb89c1b66d5d60c2bed1cb01c4f55867afbc6196333cee5a237ad883b4262bd",
+          "tools/r37/fit37.py": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a"
+        },
+        "profile": "standard",
+        "seed": 3803413,
+        "source": {
+          "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609",
+          "tools/r38/shift_gate_data38.py": "d6eb456f3949fbe86bd5a08a22419086a728618b3c12094bf4145e9e3640b3f1"
+        },
+        "tag": "geval_moment",
+        "visible": "9dd7e2811fce6a8d461dd35acee177814d0b4e646391251b13f2fcce0b83a341"
+      },
+      "geval_moment_vary": {
+        "arms": 1024,
+        "labels": "f10d253de8062ec2ac52e5b02c081c2884fd140aadc59097be1ffe95bcbb6aeb",
+        "model_counts": [
+          174,
+          173,
+          165
+        ],
+        "physical": {
+          "tools/r37/bank37.py": "cdb89c1b66d5d60c2bed1cb01c4f55867afbc6196333cee5a237ad883b4262bd",
+          "tools/r37/fit37.py": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a"
+        },
+        "profile": "vary",
+        "seed": 3803413,
+        "source": {
+          "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609",
+          "tools/r38/shift_gate_data38.py": "d6eb456f3949fbe86bd5a08a22419086a728618b3c12094bf4145e9e3640b3f1"
+        },
+        "tag": "geval_moment",
+        "visible": "6b0ff1c5d4f8c683d0ded64384abd44231c73d22887dde70be5de0d7a0b8e0a1"
+      },
+      "geval_regular_late": {
+        "arms": 1024,
+        "labels": "068103b9da85cba7ab6623404f4da709d77d6b0301a45a38272e1384e9e8eba4",
+        "model_counts": [
+          166,
+          160,
+          186
+        ],
+        "physical": {
+          "tools/r37/bank37.py": "cdb89c1b66d5d60c2bed1cb01c4f55867afbc6196333cee5a237ad883b4262bd",
+          "tools/r37/fit37.py": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a"
+        },
+        "profile": "late",
+        "seed": 3803410,
+        "source": {
+          "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609",
+          "tools/r38/shift_gate_data38.py": "d6eb456f3949fbe86bd5a08a22419086a728618b3c12094bf4145e9e3640b3f1"
+        },
+        "tag": "geval_regular",
+        "visible": "882a45f769042587cea2505875af678335a8f8be982f791b23972b530e64d58e"
+      },
+      "geval_regular_standard": {
+        "arms": 1024,
+        "labels": "4ed9ace8c6248b8906d3a23e5670e3c19dc9aa0ff9a6d011546bd979faae0194",
+        "model_counts": [
+          166,
+          160,
+          186
+        ],
+        "physical": {
+          "tools/r37/bank37.py": "cdb89c1b66d5d60c2bed1cb01c4f55867afbc6196333cee5a237ad883b4262bd",
+          "tools/r37/fit37.py": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a"
+        },
+        "profile": "standard",
+        "seed": 3803410,
+        "source": {
+          "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609",
+          "tools/r38/shift_gate_data38.py": "d6eb456f3949fbe86bd5a08a22419086a728618b3c12094bf4145e9e3640b3f1"
+        },
+        "tag": "geval_regular",
+        "visible": "6460d5d63d2e6d2088090391b583bbe28bc562a76ca957878b96855f2769a934"
+      },
+      "geval_regular_vary": {
+        "arms": 1024,
+        "labels": "edb7bb21f2fa81280fe6dfb9c07215d5a3f5cb3a5b6d9503a9a05ae2aca597a6",
+        "model_counts": [
+          166,
+          160,
+          186
+        ],
+        "physical": {
+          "tools/r37/bank37.py": "cdb89c1b66d5d60c2bed1cb01c4f55867afbc6196333cee5a237ad883b4262bd",
+          "tools/r37/fit37.py": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a"
+        },
+        "profile": "vary",
+        "seed": 3803410,
+        "source": {
+          "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+          "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609",
+          "tools/r38/shift_gate_data38.py": "d6eb456f3949fbe86bd5a08a22419086a728618b3c12094bf4145e9e3640b3f1"
+        },
+        "tag": "geval_regular",
+        "visible": "71f9ce6e512128e11daaae03061e559549b0ee1816e61e516abbc2f42a2ebddb"
+      }
+    },
+    "checked": 129760,
+    "original": 123616,
+    "validation": 2048
+  },
+  "verification": {
+    "forecast": "03c01c009c7ee1cf266241306ae29601806d2d2368e027072ff2c2fbc55fbcd4",
+    "policy": "7aeeb930e5d5656c9acf08a9327e2669e324a4f30d8b99d238509138c325c822",
+    "results": {
+      "accepted.csv": "cdc193f80f480bc09204aecb06a38854f9b934ddf2b89fbcacf370731975117b",
+      "calibration.csv": "f312a0caac6eed03e4f0c60b738948a04a7e097f77f31dc765e4d511734da3aa",
+      "gate_ak.csv": "82815b52991e17ee4c22acfef750b38096f1987695b407d5345d2862abcf13f9",
+      "gate_control.csv": "272cbdd06a89531de9ea5f4c9a2f49d0b7e8b3b2eafa8a92913d77f307bfa248",
+      "gate_control_pairs.csv": "643bd8f74329067897ac57a54013a2513dbcf1e53ca74cd3f84bdef8cedebf52",
+      "gate_pairs.csv": "3b285348e6c5eabd483bfdfab91a62c5bf3bdbd121bf7133de363fce5136de30",
+      "gate_prediction.csv": "64b75ffc1a97ab320bbd28ec0764a1d1ba862d78d3f81afa1fee608230e8b714"
+    },
+    "source": {
+      "choice": "1ed2526e0ef51b43193d223498aaa9cc07eb4c5c406fb401689c547e7a99f0dc",
+      "filter": "38fdcc68bb43db5b01c6d521026df3403826b63a1b78c04082fefc043385b179",
+      "program": {
+        "tools/r38/adapt_control38.py": "15199ccc69c6357385bbca68dc798d3b7c3025924a8f0f2cbecb74b004778464",
+        "tools/r38/adapt_score38.py": "fc79c575e70de473ff1063723c6d20e9d8c1587facb3f71ed94be5975ccc5dcb",
+        "tools/r38/shift_gate_run38.py": "e7a0bb0b757cfb045b3df111fe12f46a3ada806ec396c45a7b93099a7bd28eaa"
+      },
+      "threshold": "c22410fb578cd4b8a2ba8f9bae4d81b5fcd5b210d18b9822e576097efa7321a9"
+    }
+  }
+}
