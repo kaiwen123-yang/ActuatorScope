@@ -1,0 +1,19 @@
+{
+  "code": {
+    "tools/r38/force_offset38.py": "fdd9d35772ea080a2fe1c35b03f0dcc78bcbb407f15aff932c9d0153299916f1"
+  },
+  "files": {
+    "offset_x_training_oof.npz": "fbff4c925f5d989b42c2610c4e9ac95044a4573ea59aa0364f215494da0b7adc",
+    "offset_x_validation.npz": "f898df90bdc25ea3e9ead2f26db3ee22094f51b6df362f986135f14ca0a66e30",
+    "offset_y_training_oof.npz": "5498f2ba31389d630bb590ccd2a14743ceb5d6b8ad037ccffaf80a61af5c3c0c",
+    "offset_y_validation.npz": "f75b60c78531d5b55685982db5ae7137b8db0056d5f2627d30a1c3246db2fbe9",
+    "offset_z_training_oof.npz": "37d0e7d72d12d5c4cd46d2cef88792e60f1dcccf72d0ff02d88701bb21726169",
+    "offset_z_validation.npz": "003aa63cf90d2b2c34c03f130909613ea47e6cdd99cd32cf0d9363440636e482"
+  },
+  "inputs": "b246013f44dc0628680e7395e7a3e86dce178279582d800836f432bb1aeeab84",
+  "r9_factor": {
+    "x": 1.0000000000055436,
+    "y": 1.0000000000075024,
+    "z": 1.0000000000055353
+  }
+}

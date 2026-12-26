@@ -1,6 +1,6 @@
 # ActuatorScope
 
-**AS-R38R10 · D57 合成开发**　48 条接触轨迹整轴轮留复核，配对共享改善但不相关参考也有作用。 [本项依据](experiments/r38/force_oof.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
+**AS-R38R11 · D57 合成开发**　按关节固定空载均值接近逐行参考，不能把改善全部归给精确配对。 [本项依据](experiments/r38/offset.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
 
 ## R37 及更早记录，按原日期理解
 
