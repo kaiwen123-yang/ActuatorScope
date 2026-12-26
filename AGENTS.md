@@ -1,6 +1,6 @@
 # ActuatorScope 协作约定
 
-**AS-R38T5 · D57 合成开发**　更正 N8。双方补训至 50 拍后，普通递归平均反馈角度更准，机电法只保留部分轴矩优势。后续必须用等时域对照。 [本项依据](experiments/r38/duration_result.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
+**AS-R38U1 · D57 合成开发**　保留等时域反例，新增四臂联合设计。在同一物理父上同时改变内部程序、负载历史与候选动作。 [本项依据](experiments/r38/program_joint_plan.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
 
 只用现有受控 RUN 的 r38 目录和 tools/r38、experiments/r38。R37 历史只读，1 项签收报错、3 项受阻，已做[跨波次核验](experiments/r38/r37_ledger.json)。不要重启旧队列。每项工作同步现行入口和当日日志。
 

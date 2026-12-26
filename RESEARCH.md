@@ -1,6 +1,6 @@
 # 在发指令以前，预报电机会怎样带动负载
 
-**AS-R38T5 · D57 合成开发**　更正 N8。双方补训至 50 拍后，普通递归平均反馈角度更准，机电法只保留部分轴矩优势。后续必须用等时域对照。 [本项依据](experiments/r38/duration_result.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
+**AS-R38U1 · D57 合成开发**　保留等时域反例，新增四臂联合设计。在同一物理父上同时改变内部程序、负载历史与候选动作。 [本项依据](experiments/r38/program_joint_plan.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
 
 ## R37 及更早记录，按原日期理解
 
