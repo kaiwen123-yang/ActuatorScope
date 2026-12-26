@@ -1,0 +1,10 @@
+{
+  "graph": "1901ddaadb775615ae283cfe27d549a0bad8823f568979acce0a5061ff7fcbb3",
+  "max_jobs": 6,
+  "peak_allocated_mib": 7500,
+  "source": "6c2379233d7130acdc413a577aaa92b1eb46a5d173a707b93546f024943d0e8a",
+  "stage_seconds": 3045.5103001594543,
+  "steps": 184320,
+  "sum_loop_seconds": 12875.545603770763,
+  "weights": 18
+}
