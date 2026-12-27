@@ -1,6 +1,6 @@
 # ActuatorScope
 
-**AS-R39G1 · 2026-12-27**　原仿真保留了电流到力矩、惯量和阻尼标尺。扩展模型族存在任意长同史而绝对轴矩不同的对称性，给出下界与可打破它的条件。 [本项依据](experiments/r39/scale.md) · [当前进度](experiments/r39/README.md)
+**AS-R39G2 · 2026-12-27**　锁定 4,096 个新开发父、三尺度、四程序与两种标定运动。相对非增和 1 N·m 合成上限分开，原方案回退也计代价。 [本项依据](experiments/r39/scale_plan.md) · [当前进度](experiments/r39/README.md)
 
 见 [ABC 目标与执行顺序](experiments/r39/README.md)、[历史与原始分母](experiments/r39/history.md) 和 [R38 同前缀勘误](experiments/r38/prefix_u.md)。原始 U12 与 M 递归表须按更正值解释。正式封存、实物接入及新采集仍关闭。旧版的计划与暂停只对应当时批次。
 
