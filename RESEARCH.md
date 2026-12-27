@@ -1,6 +1,6 @@
 # 在发指令以前，预报电机会怎样带动负载
 
-**AS-R39H3 · 2026-12-27**　以 8ff065c 为界，7 个分支、4 个标签合计 772 次提交，13,792 个对象全部校验。清理 33 份可公开恢复的临时副本。 [本项依据](experiments/r39/public.md) · [当前进度](experiments/r39/README.md)
+**AS-R39L2 · 2026-12-27**　补核 NEXT、WARP、低成本手臂静置与多模型对偶控制等原文。下一组实测同时检验自由运动误差及外载被吸收的风险。 [本项依据](experiments/r39/literature_follow.md) · [当前进度](experiments/r39/README.md)
 
 见 [ABC 目标与执行顺序](experiments/r39/README.md)、[历史与原始分母](experiments/r39/history.md) 和 [R38 同前缀勘误](experiments/r38/prefix_u.md)。原始 U12 与 M 递归表须按更正值解释。正式封存、实物接入及新采集仍关闭。旧版的计划与暂停只对应当时批次。
 
