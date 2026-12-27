@@ -1,0 +1,12 @@
+{
+  "baseline_error": 5.551115123125783e-17,
+  "files": 108,
+  "magnitude_A": 0.05,
+  "rows": 3888,
+  "samples": 62208,
+  "source": {
+    "tools/r39/free_data39.py": "350e9fb659d09d31861271fed637994770b0b08fca84af3a01778bcf48d97c90",
+    "tools/r39/free_fit39.py": "baf1fe58d89c7df2a9dfff3586bdb36f6bc5360f7e0ffba1c96499e5be7ec066",
+    "tools/r39/free_sense39.py": "2696af44ef9c271f056ffe09254780535572c1cb33bd9122da33a59e30470b9b"
+  }
+}

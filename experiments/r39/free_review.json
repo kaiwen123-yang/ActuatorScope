@@ -1,0 +1,20 @@
+{
+  "gains": "3c98d2914a5b4715a68cf43d7f636f1db17cb8e7d6c417aaa4b98062497a04c9",
+  "groups": 96,
+  "identities": 972,
+  "max_gap": 3.552713678800501e-15,
+  "records": 648,
+  "series": "e914b04377a9d7b57a23bb8f9fd8ca58d1424374fb487bffc0918015964ed718",
+  "sources": {
+    "tools/r38/force38.py": "3eebc3c762cf2a083e3334b6a1597258f8b94699ecf7b4a375a659a135769f88",
+    "tools/r38/force_offset38.py": "fdd9d35772ea080a2fe1c35b03f0dcc78bcbb407f15aff932c9d0153299916f1",
+    "tools/r38/force_oof38.py": "e30e98014309c1b0deb245491ed5b9b7d6a4939dc971a89be1abddd417c60505",
+    "tools/r38/latent_train38.py": "0b4677299aaadd33921b9e8fb266bdcaa54f8c45cdc8d36796fee08019c2d0f5",
+    "tools/r39/free_data39.py": "350e9fb659d09d31861271fed637994770b0b08fca84af3a01778bcf48d97c90",
+    "tools/r39/free_fit39.py": "baf1fe58d89c7df2a9dfff3586bdb36f6bc5360f7e0ffba1c96499e5be7ec066",
+    "tools/r39/free_score39.py": "11337f09d16f903dc27e928448127e2ffa6f60b5c3a52c433ac754bb4867cc5a",
+    "tools/r39/omx39.py": "0220deb4996f489877926e43571eb8ebd56f00f0aac21c962a819541b2aaa67e",
+    "tools/r39/quiet39.py": "939816053fedf0e6fca78068cae823d7c72ae3dd96085c5e736de80ffa5d28ef"
+  },
+  "trials": 1296
+}
