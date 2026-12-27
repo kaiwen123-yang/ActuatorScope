@@ -1,0 +1,71 @@
+{
+  "checks": [
+    {
+      "contact": 0,
+      "old_equal": false,
+      "queries": 257,
+      "reloaded": true,
+      "train": 14687,
+      "updates": 8,
+      "variant": "command"
+    },
+    {
+      "contact": 0,
+      "old_equal": false,
+      "queries": 257,
+      "reloaded": true,
+      "train": 14687,
+      "updates": 8,
+      "variant": "pose"
+    },
+    {
+      "contact": 521,
+      "old_equal": false,
+      "queries": 257,
+      "reloaded": true,
+      "train": 14687,
+      "updates": 8,
+      "variant": "pair_motion"
+    },
+    {
+      "contact": 521,
+      "old_equal": false,
+      "queries": 257,
+      "reloaded": true,
+      "train": 14687,
+      "updates": 8,
+      "variant": "pair_error"
+    },
+    {
+      "contact": 521,
+      "old_equal": false,
+      "queries": 257,
+      "reloaded": true,
+      "train": 14687,
+      "updates": 8,
+      "variant": "pair_past"
+    },
+    {
+      "contact": 0,
+      "old_equal": true,
+      "queries": 257,
+      "reloaded": true,
+      "train": 14687,
+      "updates": 8,
+      "variant": "self_error"
+    }
+  ],
+  "command_decimals": 11,
+  "max_position_gap": 2.220446049250313e-16,
+  "paired_rows": 32781,
+  "prior": "1d9dc18a96ab996d669640e36f4854210ec33590e1244c386354a627151a48ac",
+  "source": {
+    "tools/r38/force38.py": "3eebc3c762cf2a083e3334b6a1597258f8b94699ecf7b4a375a659a135769f88",
+    "tools/r38/force_offset38.py": "fdd9d35772ea080a2fe1c35b03f0dcc78bcbb407f15aff932c9d0153299916f1",
+    "tools/r38/force_oof38.py": "e30e98014309c1b0deb245491ed5b9b7d6a4939dc971a89be1abddd417c60505",
+    "tools/r38/latent_train38.py": "0b4677299aaadd33921b9e8fb266bdcaa54f8c45cdc8d36796fee08019c2d0f5",
+    "tools/r39/free_data39.py": "350e9fb659d09d31861271fed637994770b0b08fca84af3a01778bcf48d97c90",
+    "tools/r39/free_fit39.py": "baf1fe58d89c7df2a9dfff3586bdb36f6bc5360f7e0ffba1c96499e5be7ec066",
+    "tools/r39/paired_fit39.py": "65c736782c26595c1d11921bb3af2723c2d85539d31edd184f752ef614b5798b"
+  }
+}
