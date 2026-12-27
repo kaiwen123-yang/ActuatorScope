@@ -1,6 +1,6 @@
 # ActuatorScope 协作约定
 
-**AS-R39I4 · 2026-12-27**　同一个父上分开改变作用混合、出现时刻和输入延迟。测试 4,096 个独立仿真父，预先固定 15 法、756 项主比较和 45 项因素变化。 [本项依据](experiments/r39/arrival_test.md) · [当前进度](experiments/r39/README.md)
+**AS-R39Y3 · 2026-12-27**　新 6,144 个仿真父上，读包显著降低状态误差。专门为辨识选前缀，相对同校正的直接控制，两层合格净差都跨零且事件更多。 [本项依据](experiments/r39/recourse_result.md) · [当前进度](experiments/r39/README.md)
 
 见 [ABC 目标与执行顺序](experiments/r39/README.md)、[历史与原始分母](experiments/r39/history.md) 和 [R38 同前缀勘误](experiments/r38/prefix_u.md)。原始 U12 与 M 递归表须按更正值解释。正式封存、实物接入及新采集仍关闭。旧版的计划与暂停只对应当时批次。
 
