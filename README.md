@@ -1,6 +1,6 @@
 # ActuatorScope
 
-**AS-R39W3 · 2026-12-27**　过去总作用和当前轴矩的时间与物理量都不同。固定 P19 过去 100 行，六种同宽时序估计器、保持和线性回归分别核验。 [本项依据](experiments/r39/instant_plan.md) · [当前进度](experiments/r39/README.md)
+**AS-R39Q3 · 2026-12-27**　新 8,192 仿真父上，压力预演 16/16 组通过。合格改善 2.27489 mrad，较等八拍多 1.86105，较本地选择多 0.06037，仍有增负担与单臂受损。 [本项依据](experiments/r39/early_result.md) · [当前进度](experiments/r39/README.md)
 
 见 [ABC 目标与执行顺序](experiments/r39/README.md)、[历史与原始分母](experiments/r39/history.md) 和 [R38 同前缀勘误](experiments/r38/prefix_u.md)。原始 U12 与 M 递归表须按更正值解释。正式封存、实物接入及新采集仍关闭。旧版的计划与暂停只对应当时批次。
 
