@@ -1,6 +1,6 @@
 # ActuatorScope
 
-**AS-R39R17 · 2026-12-27**　六档 Transformer 的可见性、同命令和中断恢复先导通过。原 48+6 条接触动作与三个对照逐项核对，GPU 队列按原控制条件训练。 [本项依据](experiments/r39/exclusion_run.md) · [当前进度](experiments/r39/README.md)
+**AS-R39AB1 · 2026-12-27**　在方向尚未揭示的准备期，评估听取反馈是否值得换动作。联合使用机电分支、真实回包与动作后果，额外对照自然、代价相同的直接和晚变化。 [本项依据](experiments/r39/preparation.md) · [当前进度](experiments/r39/README.md)
 
 见 [ABC 目标与执行顺序](experiments/r39/README.md)、[历史与原始分母](experiments/r39/history.md) 和 [R38 同前缀勘误](experiments/r38/prefix_u.md)。原始 U12 与 M 递归表须按更正值解释。正式封存、实物接入及新采集仍关闭。旧版的计划与暂停只对应当时批次。
 
