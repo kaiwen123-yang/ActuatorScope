@@ -1,0 +1,20 @@
+[
+  {
+    "cut": "common",
+    "differences": 0,
+    "histories": 128,
+    "max_gain_change_mrad": 0.017573640491210796
+  },
+  {
+    "cut": "forward",
+    "differences": 0,
+    "histories": 128,
+    "max_gain_change_mrad": 0.009948108719328275
+  },
+  {
+    "cut": "reverse",
+    "differences": 0,
+    "histories": 128,
+    "max_gain_change_mrad": 0.0177041163445395
+  }
+]
