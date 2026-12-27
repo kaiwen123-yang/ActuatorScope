@@ -1,0 +1,33 @@
+{
+  "blocked": [],
+  "bytes": 923734580,
+  "edges": 28,
+  "failed": [],
+  "files": 41,
+  "graph": "preparetraining",
+  "sha": "6dd24051ce0a5e0a843a3fd3bdfb9f3c25107446325d2239d12eb140d7442467",
+  "success": 21,
+  "tickets": {
+    "prep_bin0": "af609fda05275d0641c60853534a11fa5e18cd8f72e14f7253876d811742b5ea",
+    "prep_bin1": "5fdd28d80d2e954873e7c6e6bf16e95a522986795b4802461a224e2114b67568",
+    "prep_bin2": "a9d378198d452154bb03e710d47039db5b6e6158c15fbd9bc90800422bc20e9c",
+    "prep_bin3": "b9d14a63debd383803651717afa620eb4e1bad07b357c900674070386c7cc59e",
+    "prep_fit0": "a39df6468957cf05fbd645d222903aee3b125d956ef31929e7466e2131a03a5f",
+    "prep_fit1": "ce07937777bfbefa406a6ec33af05942855b65cf8cce4656a45e3aa0470353ba",
+    "prep_fit2": "77dfbc574070651d82f05e0b65842c3f5bb004dbaa0ffd219faa8a5f663bcd30",
+    "prep_fit3": "b45e8ba1c9b4f365da85a8913869a96b76a901ffc0ed7a184679ba3b1c8b3faa",
+    "prep_fit4": "fda3ddf516304b89842d1da69977df358d26d9b48c36432c3c0dca1e36a93a63",
+    "prep_fit5": "b10746e49b6a46fd5f0c2d20fd2cad3b9e91fabd6c702e92ce68c45c87f05e5c",
+    "prep_fit6": "08e667bc4f300c75df4f7455a19416724228c5b33d379fc0066a7b14c6e4415c",
+    "prep_fit7": "a20f52d5227a8c42d02959d648637d370bc5219a8825d3a0974ba42b191319c7",
+    "score_prep_fit0": "f94fcd3598bbd7cc29b1b9b90d1bd0ef3e809728bb98b2ca1872203dd6c0b4c6",
+    "score_prep_fit1": "e9142781e6b1ce34177df5d01ac3d0bc2e8509291ab0391c5d5a12ac35d9e613",
+    "score_prep_fit2": "5325389c9b999b171fa24c4e551e2fe93bafcd60def2820f2b4e9cfc36fdd7a9",
+    "score_prep_fit3": "318f20e27287c8d5b9ab081ed55d2604a3dbd21de1764c10a50ed9eee2344832",
+    "score_prep_fit4": "ca7b8077de08e93a40700f9458623faa37bc7fdaaf5e77741d221c3ef429d920",
+    "score_prep_fit5": "1ad52dfe2fc477efb0e84248f8c4e65d646138bfa22664b49e9417a9c674d383",
+    "score_prep_fit6": "9a608d49a737a4e49bd2ebab6985bd90d51f293f54efdb7e3551f97b1b5fa118",
+    "score_prep_fit7": "8042d664e2e796c1a7b445536ec97bb4616a2ab960382c05e90f881f3d37a3fd",
+    "seal": "53b998d56982f460f594e9622d12f802fea006cf41d193687d5ae5237422b37c"
+  }
+}

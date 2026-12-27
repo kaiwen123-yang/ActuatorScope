@@ -1,0 +1,21 @@
+{
+  "blocked": [],
+  "bytes": 13854865,
+  "edges": 8,
+  "failed": [],
+  "files": 74,
+  "graph": "preparelearn",
+  "sha": "768409e39b016bfa2325b6267e99a180ff9312116f484d0e7158a2c540e5610b",
+  "success": 9,
+  "tickets": {
+    "seal": "2a95af86d0279bc9f94a8483956323124a8f629f7ddf7cf475bbbe4d5d9bb849",
+    "signal_arrival": "831f3f07f1806015881dca70a7b6f39cc418d347ddcf7b07634a293befe92ab4",
+    "signal_before": "4217a1ec363e7728aff12837b80a020286792989c4a7ea475ec04c8f61be0bf9",
+    "signal_static": "23464d0da4350e93fd07119c48b2d53765edccc7c40a8c03a06936ff4b4e49c3",
+    "value_arrival": "c5589c2b1fd6319c62e29056d133b03d9eb74434f37db4c4bdfc584ff8564d53",
+    "value_before": "08f25af860759447c02295750f737691b7ac80b50f884e9c33acda050dfe9d51",
+    "value_blindphysics": "5450ab53922cba152a5356ee28b289d6252d6d02f311adb21a14c535217f0d92",
+    "value_nodiff": "8d0c5c857b7a2e30ef8c2df98c4201b44603c661313883084b3973cd8504e53a",
+    "value_static": "de92b456000a7475109afa7971e0a3ecaf0dac6202f5897f6a6e246e832dc034"
+  }
+}
