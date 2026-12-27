@@ -1,6 +1,6 @@
 # ActuatorScope 协作约定
 
-**AS-R39H6 · 2026-12-28**　两份已公开重复导出核销，1,012 份旧仿真结果保持逐字节一致，新共享约 1.585 GiB。 [本项依据](experiments/r39/storage_follow.md) · [当前进度](experiments/r39/README.md)
+**AS-R39M1 · 2026-12-28**　原后缀不能补救的情形增多，现分开检验提前回零与自有回包反馈。只登记训练侧诊断。 [本项依据](experiments/r39/feedback_preflight.md) · [当前进度](experiments/r39/README.md)
 
 见 [ABC 目标与执行顺序](experiments/r39/README.md)、[历史与原始分母](experiments/r39/history.md) 和 [R38 同前缀勘误](experiments/r38/prefix_u.md)。原始 U12 与 M 递归表须按更正值解释。正式封存、实物接入及新采集仍关闭。旧版的计划与暂停只对应当时批次。
 
