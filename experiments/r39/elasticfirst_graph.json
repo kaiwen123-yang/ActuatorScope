@@ -1,0 +1,21 @@
+{
+  "blocked": [],
+  "bytes": 40826983,
+  "edges": 8,
+  "failed": [],
+  "files": 18,
+  "graph": "elasticfirst",
+  "sha": "1bf2da6728fe6b274801372d1902d6357c7fe50667f69457c2e080f837d09e1b",
+  "success": 9,
+  "tickets": {
+    "elastic_check0": "64dc68176b1c7d253e6b9c34b57ad67c0cbf372c99df2a7b6da241abc3726178",
+    "elastic_check1": "c316d3351f98102019546c3a202bbc30f6a9c8613dcf9392abf52b7e555218bc",
+    "elastic_check2": "0ddd3d9deacd2de3f2f38c03bc2f06d59a7ff59baac22a032a6ab93f2254a60e",
+    "elastic_check3": "a01738d609d2d3263b1337f5195f8c1e2e99e3482852a783f3b5d357574e8e52",
+    "elastic_check4": "b366430940ca788aaec3852cbaa2d0b163704d1f0513b30cbf826cdae8c0623e",
+    "elastic_check5": "fef79d70c6d46161f090ad39d5b449a1c1a1980c20d1083b25237a55452f9726",
+    "elastic_check6": "f0bc651c4e273420b1302b587be6163b83e2bddbd39b5cf24cc2a5df5396ea07",
+    "elastic_check7": "790c76d8291087ce58f5d252e9a8d02e694869bf656b18b5689c34d7902379eb",
+    "seal": "b39b5cb19d928bbbe2f39f0b991eeff0ff20d12d50eb3ffbd33266aa9f6ebd6b"
+  }
+}

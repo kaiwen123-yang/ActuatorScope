@@ -1,0 +1,17 @@
+{
+  "blocked": [],
+  "bytes": 6356747,
+  "edges": 4,
+  "failed": [],
+  "files": 38,
+  "graph": "elasticvalue",
+  "sha": "5a34162bcad06f15cf02db25007a1f6292ee36e411e4001922f457041537a1dd",
+  "success": 5,
+  "tickets": {
+    "arrival": "9eb0d49f3f9ed6dcc38a3ef50d09e2aa420ee036ab2d28ed30deba737dca68d1",
+    "blind": "dbd58eaa1d1b8e5c419fef10caa2f5006f11539652835477e5945d03e725c42d",
+    "nodiff": "9cfc31ca3b7fdf0d426cdfc30e0c2beb0bfd127a9139b80e4268062fd3077a98",
+    "seal": "e36c0048815656ab2bdda07fda7372752ff8670366500e1962de1152b16a4681",
+    "static": "f13f35063f7b5a7a7e9f6ff216221a4c7614994374bb53f72940e1854bff5962"
+  }
+}
