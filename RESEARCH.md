@@ -1,6 +1,6 @@
 # 在发指令以前，预报电机会怎样带动负载
 
-**AS-R39V5 · 2026-12-27**　沿用六条旧实测，核对回复至下一次请求的实际间隔，分离提前 1、2、4 拍的反馈缺失与未来时刻外推。 [本项依据](experiments/r39/ak_clock_plan.md) · [当前进度](experiments/r39/README.md)
+**AS-R39V6 · 2026-12-27**　原 AK60 六条实测中 13,340/13,350 个回包至下次请求间隔不足 1 ms。提前一拍后，电流预报误差多 4.68 与 4.32 mA，明显超过旧模型间差异。 [本项依据](experiments/r39/ak_window.md) · [当前进度](experiments/r39/README.md)
 
 见 [ABC 目标与执行顺序](experiments/r39/README.md)、[历史与原始分母](experiments/r39/history.md) 和 [R38 同前缀勘误](experiments/r38/prefix_u.md)。原始 U12 与 M 递归表须按更正值解释。正式封存、实物接入及新采集仍关闭。旧版的计划与暂停只对应当时批次。
 

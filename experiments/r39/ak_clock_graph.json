@@ -1,0 +1,13 @@
+{
+  "blocked": [],
+  "bytes": 24182,
+  "edges": 0,
+  "failed": [],
+  "files": 6,
+  "graph": "akclock",
+  "sha": "543c67a889eb77376fecaa504f2606c3e363b2ab951435bf93c86cef19094967",
+  "success": 1,
+  "tickets": {
+    "one": "9b977290a327e7b9d83866ae2548b6ed682e5b2a26930a4319d9f617922ffcc2"
+  }
+}
