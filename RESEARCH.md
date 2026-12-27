@@ -1,6 +1,6 @@
 # 在发指令以前，预报电机会怎样带动负载
 
-**AS-R39T5 · 2026-12-27**　5,376 个非零模拟父的主动净合格改善差为 +0.17033 mrad，额外信息双差仅 +0.00329，区间跨零。负担增加率高 6.94 个百分点。 [本项依据](experiments/r39/dual_result.md) · [当前进度](experiments/r39/README.md)
+**AS-R39Z2 · 2026-12-27**　新联合方案保留两个负载解释，先监督条件后果，再按合法质量计价。固定 12 法、三种子、同一 8,192 训练父与末轮规则。 [本项依据](experiments/r39/branch_plan.md) · [当前进度](experiments/r39/README.md)
 
 见 [ABC 目标与执行顺序](experiments/r39/README.md)、[历史与原始分母](experiments/r39/history.md) 和 [R38 同前缀勘误](experiments/r38/prefix_u.md)。原始 U12 与 M 递归表须按更正值解释。正式封存、实物接入及新采集仍关闭。旧版的计划与暂停只对应当时批次。
 
