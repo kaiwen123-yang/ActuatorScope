@@ -1,6 +1,6 @@
 # 在发指令以前，预报电机会怎样带动负载
 
-**AS-R39M5 · 2026-12-28**　8,192 新学习父与 8,192 新检查父分离。动作库价值和主动辨识价值按两个问题检验。 [本项依据](experiments/r39/menu_trial.md) · [当前进度](experiments/r39/README.md)
+**AS-R39M6 · 2026-12-28**　新增 20,480 个父，初始防重 81/81。四库按 39 个不同配置共享真实计算，各自决策仍限 17 个。 [本项依据](experiments/r39/menu_run.md) · [当前进度](experiments/r39/README.md)
 
 见 [ABC 目标与执行顺序](experiments/r39/README.md)、[历史与原始分母](experiments/r39/history.md) 和 [R38 同前缀勘误](experiments/r38/prefix_u.md)。原始 U12 与 M 递归表须按更正值解释。正式封存、实物接入及新采集仍关闭。旧版的计划与暂停只对应当时批次。
 
