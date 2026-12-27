@@ -1,6 +1,6 @@
 # ActuatorScope
 
-**AS-R39M1 · 2026-12-28**　原后缀不能补救的情形增多，现分开检验提前回零与自有回包反馈。只登记训练侧诊断。 [本项依据](experiments/r39/feedback_preflight.md) · [当前进度](experiments/r39/README.md)
+**AS-R39H7 · 2026-12-28**　D57 已能按北京时间查询每张图和每条 tmux 命令链的实际结束时间，运行估计单列。 [本项依据](experiments/r39/timeline.md) · [当前进度](experiments/r39/README.md)
 
 见 [ABC 目标与执行顺序](experiments/r39/README.md)、[历史与原始分母](experiments/r39/history.md) 和 [R38 同前缀勘误](experiments/r38/prefix_u.md)。原始 U12 与 M 递归表须按更正值解释。正式封存、实物接入及新采集仍关闭。旧版的计划与暂停只对应当时批次。
 
