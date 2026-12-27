@@ -1,6 +1,6 @@
 # ActuatorScope 协作约定
 
-**AS-R39S5 · 2026-12-27**　单电机实例只接受已发命令、已到报文与标定。CPU 物理步与 CUDA 核对通过，CUDA 图保留全部候选。准备决策先导仍超过 20 ms。 [本项依据](experiments/r39/single_controller.md) · [当前进度](experiments/r39/README.md)
+**AS-R39AB4 · 2026-12-27**　7,798,784 条完整候选。主动相对同样读包的直接法仅 45/4,096 个父换前缀，五项主判均未满足。最大互信息使估力更准却增加负担。 [本项依据](experiments/r39/preparation_result.md) · [当前进度](experiments/r39/README.md)
 
 见 [ABC 目标与执行顺序](experiments/r39/README.md)、[历史与原始分母](experiments/r39/history.md) 和 [R38 同前缀勘误](experiments/r38/prefix_u.md)。原始 U12 与 M 递归表须按更正值解释。正式封存、实物接入及新采集仍关闭。旧版的计划与暂停只对应当时批次。
 

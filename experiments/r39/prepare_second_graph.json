@@ -1,0 +1,21 @@
+{
+  "blocked": [],
+  "bytes": 37047490,
+  "edges": 8,
+  "failed": [],
+  "files": 65,
+  "graph": "preparesecond",
+  "sha": "1b7aaf7c37ef23c689b7915debf64f5366892a2da10d964ef208183af9d22d4c",
+  "success": 9,
+  "tickets": {
+    "prep_exam0": "005943ea3d0e5d28c6716c5cff0ca11ace9106715c2e0ddf8f218d1c1ff51372",
+    "prep_exam1": "329232b92cd52de2afba6b8a4ce88cf98605734d80d50dbe96f50d97be574c0a",
+    "prep_exam2": "f0917c16c2b09aa00dad3d490c148bafa876c01e67465a80cf51740a6b456c0e",
+    "prep_exam3": "a5d84aab6a13a71837f4b1be325372277fb84ecb702b825d8d1919221ad7df53",
+    "prep_exam4": "30a4124b58f7f6413f60761536af14dff6c8e807f3ab46ef4f0f60a436664235",
+    "prep_exam5": "c2e60233fc199ef709ad8b4c7545666aee54969a2b9699ec689645c728553ba2",
+    "prep_exam6": "1344932c192c915052dc040586912ee989839de711cb36b99161a67d3e006367",
+    "prep_exam7": "9781b0c0f3b5a79c8174e674ba2b29e3027151793f7b60d242442d77fd057519",
+    "second": "046d7560dd130571a791b91a271aa4d4d2d74917fe22f577d02b8ee469bbbd20"
+  }
+}

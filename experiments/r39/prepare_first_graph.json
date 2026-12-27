@@ -1,0 +1,22 @@
+{
+  "blocked": [],
+  "bytes": 25229510,
+  "edges": 16,
+  "failed": [],
+  "files": 19,
+  "graph": "preparefirst",
+  "sha": "81384712d46ddd8590836bcdc0316666902141bd7527b290f8d155f937699247",
+  "success": 10,
+  "tickets": {
+    "calibrate": "56ced0607754592b361757f1c46668e6cf510853a4d44cdec1ce7e647bb03f3b",
+    "first": "f3d29d63159be0969a04c11c03b57effcaa47e3167f62f200355a4f2af512aca",
+    "prep_exam0": "a6246eea3ff7e266c8bbb24b76f527ff21f0bbafca9b4ac05d5b21031a1b2f4b",
+    "prep_exam1": "c6ad7b1c03b2bfd0025523594aae59e59ca3c7c947ca3f8a4c0e6b68c8e7276b",
+    "prep_exam2": "50e87baa086eb663fdc42010a8439688eff77ac02bbea67cc5707d984dab0ff1",
+    "prep_exam3": "f8d6680322cfd0eb0b01595b830b1da745d594357848a04889fd17d9eef3d1d8",
+    "prep_exam4": "24e50be4222c69f877c17317bca81c9151f8d0706d9a3cf503f77bf4ea135459",
+    "prep_exam5": "a0ac5404e507cb14748cc30849382e5ab0ddb180c02e407742b82fe1b7afd8c3",
+    "prep_exam6": "168ba77650eec9415a500e402a908eb0018c0a90142852a58937525d486365a4",
+    "prep_exam7": "0a35739c097570146b6b4cf99bab0a915c0249cdfa52735f49ec99ea4cae042b"
+  }
+}
