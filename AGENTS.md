@@ -1,6 +1,6 @@
 # ActuatorScope 协作约定
 
-**AS-R39F2 · 2026-12-27**　7,168 个非零训练父中 7,145 对起点同史，外矩单点 MAE 下限 47.52 mN·m。控制合格改善的知情差仅 0.08445 mrad。 [本项依据](experiments/r39/alias_result.md) · [当前进度](experiments/r39/README.md)
+**AS-R39F3 · 2026-12-27**　同一主干先估附加作用幅度，按换向证据保留两种机理。冻结 8 种学习版本和未追加训练的原模型。 [本项依据](experiments/r39/law.md) · [当前进度](experiments/r39/README.md)
 
 见 [ABC 目标与执行顺序](experiments/r39/README.md)、[历史与原始分母](experiments/r39/history.md) 和 [R38 同前缀勘误](experiments/r38/prefix_u.md)。原始 U12 与 M 递归表须按更正值解释。正式封存、实物接入及新采集仍关闭。旧版的计划与暂停只对应当时批次。
 
