@@ -1,6 +1,6 @@
 # 在发指令以前，预报电机会怎样带动负载
 
-**AS-R39R10 · 2026-12-27**　108 条公开开发记录已重建。五个网络的八步与中断重跑逐值相同，225 个网络和 45 个线性对照进入六路 CPU 队列。 [本项依据](experiments/r39/free_fit.md) · [当前进度](experiments/r39/README.md)
+**AS-R39R11 · 2026-12-27**　按既有配对精度对齐 29,811 个接触切点，复验物理投影误差和 192 个软件扰动读数。正式估力与灵敏度图等电流末轮。 [本项依据](experiments/r39/free_score.md) · [当前进度](experiments/r39/README.md)
 
 见 [ABC 目标与执行顺序](experiments/r39/README.md)、[历史与原始分母](experiments/r39/history.md) 和 [R38 同前缀勘误](experiments/r38/prefix_u.md)。原始 U12 与 M 递归表须按更正值解释。正式封存、实物接入及新采集仍关闭。旧版的计划与暂停只对应当时批次。
 
