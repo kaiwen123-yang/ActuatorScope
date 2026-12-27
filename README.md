@@ -1,6 +1,6 @@
 # ActuatorScope
 
-**AS-R39AB14 · 2026-12-27**　主动识别达到五项中的四项。早换载合格改善多 0.01926 mrad，增负担多 3.47 个百分点。晚换载收益转负。 [本项依据](experiments/r39/phase_result.md) · [当前进度](experiments/r39/README.md)
+**AS-R39E4 · 2026-12-27**　外载联合与纯位置风险复核使用分开的新父。先复算既有 4,096 父的积分敏感性和可行后缀。 [本项依据](experiments/r39/elastic_protocol.md) · [当前进度](experiments/r39/README.md)
 
 见 [ABC 目标与执行顺序](experiments/r39/README.md)、[历史与原始分母](experiments/r39/history.md) 和 [R38 同前缀勘误](experiments/r38/prefix_u.md)。原始 U12 与 M 递归表须按更正值解释。正式封存、实物接入及新采集仍关闭。旧版的计划与暂停只对应当时批次。
 
