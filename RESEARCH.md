@@ -1,6 +1,6 @@
 # 在发指令以前，预报电机会怎样带动负载
 
-**AS-R39N1 · 2026-12-27**　即使相同控制器，交换基准次序也能出现正的合格改善。沿用原 4,096 父，每种策略重新执行八次，分开同扰动、独立运行与组合边界。 [本项依据](experiments/r39/coupling_plan.md) · [当前进度](experiments/r39/README.md)
+**AS-R39N2 · 2026-12-27**　6 个先导父上，原策略与自身独立重测时 84.75% 的有序配对触及原负担门槛。保留原判，额外设置 16 次拟合和 39 次秩校准。 [本项依据](experiments/r39/noise_floor.md) · [当前进度](experiments/r39/README.md)
 
 见 [ABC 目标与执行顺序](experiments/r39/README.md)、[历史与原始分母](experiments/r39/history.md) 和 [R38 同前缀勘误](experiments/r38/prefix_u.md)。原始 U12 与 M 递归表须按更正值解释。正式封存、实物接入及新采集仍关闭。旧版的计划与暂停只对应当时批次。
 
