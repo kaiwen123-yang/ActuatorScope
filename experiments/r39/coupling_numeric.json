@@ -1,0 +1,17 @@
+{
+  "cases": 72,
+  "difference": 1.84297022087776e-14,
+  "example": {
+    "independent": 1.0,
+    "lower": 0.0,
+    "paired": 0.0,
+    "product": 0.5,
+    "upper": 1.0
+  },
+  "groups": 6,
+  "source": {
+    "tools/r39/coupling39.py": "e246247ae210d3efb95ec76aec6f62298ba427742f663ff78a5700a645114fdf",
+    "tools/r39/coupling_score39.py": "46ce3aff62b86502b9472f560742ad1105a517b9cf5d9d20c57fe74b5aa59f8a"
+  },
+  "tests": 24
+}
