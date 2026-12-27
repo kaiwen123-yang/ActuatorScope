@@ -1,0 +1,144 @@
+{
+  "counts": [
+    [
+      26537,
+      26537
+    ],
+    [
+      3274,
+      3274
+    ]
+  ],
+  "entries": 65562,
+  "files": 108,
+  "folds": [
+    {
+      "axis": "x",
+      "fit_files": 24,
+      "fit_rows": 14687,
+      "fold": 0,
+      "query_files": 16,
+      "query_rows": 9746
+    },
+    {
+      "axis": "x",
+      "fit_files": 24,
+      "fit_rows": 14502,
+      "fold": 1,
+      "query_files": 16,
+      "query_rows": 10116
+    },
+    {
+      "axis": "x",
+      "fit_files": 24,
+      "fit_rows": 14592,
+      "fold": 2,
+      "query_files": 16,
+      "query_rows": 9936
+    },
+    {
+      "axis": "x",
+      "fit_files": 24,
+      "fit_rows": 14899,
+      "fold": 3,
+      "query_files": 16,
+      "query_rows": 9322
+    },
+    {
+      "axis": "x",
+      "fit_files": 32,
+      "fit_rows": 19560,
+      "fold": 4,
+      "query_files": 36,
+      "query_rows": 16158
+    },
+    {
+      "axis": "y",
+      "fit_files": 24,
+      "fit_rows": 12291,
+      "fold": 0,
+      "query_files": 16,
+      "query_rows": 8030
+    },
+    {
+      "axis": "y",
+      "fit_files": 24,
+      "fit_rows": 12077,
+      "fold": 1,
+      "query_files": 16,
+      "query_rows": 8458
+    },
+    {
+      "axis": "y",
+      "fit_files": 24,
+      "fit_rows": 12242,
+      "fold": 2,
+      "query_files": 16,
+      "query_rows": 8128
+    },
+    {
+      "axis": "y",
+      "fit_files": 24,
+      "fit_rows": 12308,
+      "fold": 3,
+      "query_files": 16,
+      "query_rows": 7996
+    },
+    {
+      "axis": "y",
+      "fit_files": 32,
+      "fit_rows": 16306,
+      "fold": 4,
+      "query_files": 36,
+      "query_rows": 23704
+    },
+    {
+      "axis": "z",
+      "fit_files": 24,
+      "fit_rows": 13448,
+      "fold": 0,
+      "query_files": 16,
+      "query_rows": 8480
+    },
+    {
+      "axis": "z",
+      "fit_files": 24,
+      "fit_rows": 12863,
+      "fold": 1,
+      "query_files": 16,
+      "query_rows": 9650
+    },
+    {
+      "axis": "z",
+      "fit_files": 24,
+      "fit_rows": 13346,
+      "fold": 2,
+      "query_files": 16,
+      "query_rows": 8684
+    },
+    {
+      "axis": "z",
+      "fit_files": 24,
+      "fit_rows": 13407,
+      "fold": 3,
+      "query_files": 16,
+      "query_rows": 8562
+    },
+    {
+      "axis": "z",
+      "fit_files": 32,
+      "fit_rows": 17688,
+      "fold": 4,
+      "query_files": 36,
+      "query_rows": 20300
+    }
+  ],
+  "hash": "a99b057e276bf81137ca83638e3e86112c97d70fc1dd14b3903e0db3e9e1ee31",
+  "input": "b246013f44dc0628680e7395e7a3e86dce178279582d800836f432bb1aeeab84",
+  "source": {
+    "tools/r38/force38.py": "3eebc3c762cf2a083e3334b6a1597258f8b94699ecf7b4a375a659a135769f88",
+    "tools/r38/force_offset38.py": "fdd9d35772ea080a2fe1c35b03f0dcc78bcbb407f15aff932c9d0153299916f1",
+    "tools/r38/force_oof38.py": "e30e98014309c1b0deb245491ed5b9b7d6a4939dc971a89be1abddd417c60505",
+    "tools/r39/free_data39.py": "350e9fb659d09d31861271fed637994770b0b08fca84af3a01778bcf48d97c90"
+  }
+}

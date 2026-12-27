@@ -1,0 +1,58 @@
+{
+  "checks": [
+    {
+      "inputs": 14687,
+      "interrupted": 3,
+      "max_error": 0.0,
+      "method": "motion50",
+      "parameters": 236804,
+      "queries": 574,
+      "steps": 8
+    },
+    {
+      "inputs": 14687,
+      "interrupted": 3,
+      "max_error": 0.0,
+      "method": "error12",
+      "parameters": 238852,
+      "queries": 574,
+      "steps": 8
+    },
+    {
+      "inputs": 14687,
+      "interrupted": 3,
+      "max_error": 0.0,
+      "method": "error50",
+      "parameters": 238852,
+      "queries": 574,
+      "steps": 8
+    },
+    {
+      "inputs": 14687,
+      "interrupted": 3,
+      "max_error": 0.0,
+      "method": "residual50",
+      "parameters": 236804,
+      "queries": 574,
+      "steps": 8
+    },
+    {
+      "inputs": 14687,
+      "interrupted": 3,
+      "max_error": 0.0,
+      "method": "past50",
+      "parameters": 240900,
+      "queries": 574,
+      "steps": 8
+    }
+  ],
+  "inputs": "e914b04377a9d7b57a23bb8f9fd8ca58d1424374fb487bffc0918015964ed718",
+  "sources": {
+    "tools/r38/force38.py": "3eebc3c762cf2a083e3334b6a1597258f8b94699ecf7b4a375a659a135769f88",
+    "tools/r38/force_offset38.py": "fdd9d35772ea080a2fe1c35b03f0dcc78bcbb407f15aff932c9d0153299916f1",
+    "tools/r38/force_oof38.py": "e30e98014309c1b0deb245491ed5b9b7d6a4939dc971a89be1abddd417c60505",
+    "tools/r38/latent_train38.py": "0b4677299aaadd33921b9e8fb266bdcaa54f8c45cdc8d36796fee08019c2d0f5",
+    "tools/r39/free_data39.py": "350e9fb659d09d31861271fed637994770b0b08fca84af3a01778bcf48d97c90",
+    "tools/r39/free_fit39.py": "baf1fe58d89c7df2a9dfff3586bdb36f6bc5360f7e0ffba1c96499e5be7ec066"
+  }
+}
