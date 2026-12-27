@@ -1,0 +1,13 @@
+{
+  "blocked": [],
+  "bytes": 295139,
+  "edges": 0,
+  "failed": [],
+  "files": 4,
+  "graph": "hostprofiles",
+  "sha": "45d331f8ccb3214b44c33e3e12a1183b54ef5c9572968f07f9b9867d15e5d8dd",
+  "success": 1,
+  "tickets": {
+    "time": "023b9f0330a626f4539ae671e434ad4e9c0982d3e4a7e1d07f33dcef4e5504ef"
+  }
+}

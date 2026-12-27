@@ -1,6 +1,6 @@
 # ActuatorScope
 
-**AS-R39S6 · 2026-12-27**　两个版本各 298 个父和 1,192 条完整结果，前后选择和后验与批量一致。主组第一决定 CPU 256/256、GPU 图 161/256 超过 20 ms。 [本项依据](experiments/r39/single_result.md) · [当前进度](experiments/r39/README.md)
+**AS-R39S7 · 2026-12-27**　Q 的 local 与 stress 各 512 个 CPU 请求，分别有 22、39 次越过 20 ms。K 的 768 个选择与批量一致但全部迟到。 [本项依据](experiments/r39/policy_time.md) · [当前进度](experiments/r39/README.md)
 
 见 [ABC 目标与执行顺序](experiments/r39/README.md)、[历史与原始分母](experiments/r39/history.md) 和 [R38 同前缀勘误](experiments/r38/prefix_u.md)。原始 U12 与 M 递归表须按更正值解释。正式封存、实物接入及新采集仍关闭。旧版的计划与暂停只对应当时批次。
 
