@@ -1,0 +1,15 @@
+{
+  "blocked": [],
+  "bytes": 8745769,
+  "edges": 2,
+  "failed": [],
+  "files": 8,
+  "graph": "akstream",
+  "sha": "44d97c6627edc6b6acb14d7681ae22cdd53f70bd876680cea486c92f1930927f",
+  "success": 3,
+  "tickets": {
+    "chirp": "a09a4101f6bf72005f00b58b14043c5cb41c2698489778de7e182860ad1c382b",
+    "multisine": "48dfb76e08eba4d2f17a6f4eba2bb2ac45cfc03b012673f3750c6cbfcf8b02ac",
+    "score": "fb6ae18cdceec32dab667abb4ad9b73408e260556ac6decf0665af79fc397cf5"
+  }
+}
