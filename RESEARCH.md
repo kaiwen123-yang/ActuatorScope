@@ -1,6 +1,6 @@
 # 在发指令以前，预报电机会怎样带动负载
 
-**AS-R39M2 · 2026-12-28**　166,320 条动作与量化回包复核逐值一致。反馈库降低无解比例，但只用新库会损失跟踪。 [本项依据](experiments/r39/feedback_kernel.md) · [当前进度](experiments/r39/README.md)
+**AS-R39M3 · 2026-12-28**　反馈候选从 545 个参数配置向 17 项压缩。已固定覆盖目标、三种权重与训练内选择和复核分组。 [本项依据](experiments/r39/menu_design.md) · [当前进度](experiments/r39/README.md)
 
 见 [ABC 目标与执行顺序](experiments/r39/README.md)、[历史与原始分母](experiments/r39/history.md) 和 [R38 同前缀勘误](experiments/r38/prefix_u.md)。原始 U12 与 M 递归表须按更正值解释。正式封存、实物接入及新采集仍关闭。旧版的计划与暂停只对应当时批次。
 
