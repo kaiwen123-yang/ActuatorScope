@@ -1,0 +1,21 @@
+{
+  "blocked": [],
+  "bytes": 24661,
+  "edges": 8,
+  "failed": [],
+  "files": 10,
+  "graph": "arrivalpilot",
+  "sha": "f0a7a1de04f5377f324de76f996bb852679f29a055eba8caf6859061eb80d09f",
+  "success": 9,
+  "tickets": {
+    "arrival": "8c382ca3968a5ab267e8210bc05ca65e25e0319a798848652a0d00dd6c29b185",
+    "before": "0528c8b9a248e4a973544e4a28a1900583f106f56b3d70d3232235cff4ef3532",
+    "carry": "45fa91f637b0a8750ec1fe4b5bc3bf779b859fd3208aa041cd016c120cde8feb",
+    "clock": "765eab33d5a2e655f2a7b488b67ad030bb97ecce1663c38855d9b64ba6d27214",
+    "individual": "de77ee2fdf458ba6d348bade9cb63ff8684643dc03f65a70e655bc3727cda3d6",
+    "nodiff": "938d376812538154164d272c65e51b9d34366d75f8232fce414b3655f33df910",
+    "reset": "8c0000194e93fd6a996fa9c31361aeee1876afcd06ec6ebe764cbe8957d8c9dd",
+    "review": "0d5ebbd36b6eea90e922f5672725783d0f1f63602d7c6dfe90880443bc7558a6",
+    "single": "a93483454c855eec7a548fdd847c9edb1c5b68eb049ab203a5e5dc36f1be5947"
+  }
+}
