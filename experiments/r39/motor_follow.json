@@ -1,0 +1,16 @@
+{
+  "files": {
+    "guard_loo_trial5.npz": "fe7d3ef9b3c79ca1a69c3f916207a0b678e67e57e23912472a633b7e82fa6371",
+    "guard_loo_trial6.npz": "a850ee7f12fb91b101c791b2baa62c5cdc7adb4d86d6dd675e49aba13133dc87",
+    "guard_loo_trial8.npz": "a998e6513cb4053355eb11e444ab9abe7b767015c51afefbf90c2fcaec3b4a96",
+    "guard_loo_trial9-compensation.npz": "7f2f3f8efe4e101493044432c04e93bc10a8247f2c585efe70fa214401fa2388",
+    "guard_trial5_trial6.npz": "d44dada83a941b8ac7534544d062100ea34fd0ee2faef89dcc5b3ccb099c3ebd",
+    "guard_trial5_trial8.npz": "ca0a518afeb55688127acbe48a5a69905dbc07f72c0afde98ef6857f2cd7c6e5",
+    "guard_trial5_trial9-compensation.npz": "0704dcdabc2938161acfeef5de79b11d63cd962153526f19ec81c3368234a703"
+  },
+  "prior": "59e1fa3bdcb17b92aa6f65a2ced06af3da3c78a6d68101dd572d4351049c8b7b",
+  "source": {
+    "tools/r39/motor39.py": "bacef7fe1a21c0efadc8a3be6d04563f97b6686b54eeae4097a14a5143c3f751",
+    "tools/r39/motor_follow39.py": "7f94e9e0ddd781ccfb232588a63de772e4dea19440125c3f871e2a5f3797c529"
+  }
+}

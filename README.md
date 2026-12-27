@@ -1,6 +1,6 @@
 # ActuatorScope
 
-**AS-R39R3 · 2026-12-27**　TMotor 四文件当前读出 RMS 降至 0.9302 N·m。新包直接条件化在 trial8 阶跃严重外推，不能用于控制。 [本项依据](experiments/r39/motor.md) · [当前进度](experiments/r39/README.md)
+**AS-R39R4 · 2026-12-27**　TMotor 一包更新的越界外推可受限，回退版 1.4916 N·m，仍未超过训练形状 1.4819 N·m。 [本项依据](experiments/r39/motor_follow.md) · [当前进度](experiments/r39/README.md)
 
 见 [ABC 目标与执行顺序](experiments/r39/README.md)、[历史与原始分母](experiments/r39/history.md) 和 [R38 同前缀勘误](experiments/r38/prefix_u.md)。原始 U12 与 M 递归表须按更正值解释。正式封存、实物接入及新采集仍关闭。旧版的计划与暂停只对应当时批次。
 
