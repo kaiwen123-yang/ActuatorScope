@@ -1,6 +1,6 @@
 # ActuatorScope 协作约定
 
-**AS-R39V4 · 2026-12-27**　一台 AK60-6、六条记录、1,164 个互不重叠的目标窗。标定后与 nominal 相比角度在两波形方向相反，电流平均差不足 0.13 mA。 [本项依据](experiments/r39/actuator_real.md) · [当前进度](experiments/r39/README.md)
+**AS-R39Z7 · 2026-12-27**　双差学习在原族同史的条件响应降低 0.279 mN·m。换向后 inside 比 pair 轴矩更准，两层合格跟踪改善却低 0.05406 与 0.06997 mrad。 [本项依据](experiments/r39/branch_result.md) · [当前进度](experiments/r39/README.md)
 
 见 [ABC 目标与执行顺序](experiments/r39/README.md)、[历史与原始分母](experiments/r39/history.md) 和 [R38 同前缀勘误](experiments/r38/prefix_u.md)。原始 U12 与 M 递归表须按更正值解释。正式封存、实物接入及新采集仍关闭。旧版的计划与暂停只对应当时批次。
 
