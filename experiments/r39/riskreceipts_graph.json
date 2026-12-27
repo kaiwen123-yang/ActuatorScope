@@ -1,0 +1,21 @@
+{
+  "blocked": [],
+  "bytes": 260911943,
+  "edges": 8,
+  "failed": [],
+  "files": 65,
+  "graph": "riskreceipts",
+  "sha": "d0c93c59c48eca0238cf47d4a92e0a6ed38798c53eecf85a03c9888aa5b6ddda",
+  "success": 9,
+  "tickets": {
+    "risk_check0": "d233bf9eb766f5f5cb506a8978cf035faf7bc222ffad9b2e762ad5e751cd62c2",
+    "risk_check1": "20ac6907b47dc5ac28ae239fea4f81e3d2577fabce461b63edf89b1d5c2adae4",
+    "risk_check2": "8cc96f2ea2622d2ce7d457ad22ed4a8f231aed36d4d876310e5f5557453a4249",
+    "risk_check3": "01b621e654e42033084041014a942f0207d90f0f6b23d587ac3cd5f030a15ac7",
+    "risk_check4": "ec700b79d2aef9eef57d21dec88c538e09e15c2214b40e73b7fcb979bd1b6078",
+    "risk_check5": "eec26d3334041942ecc8725235e9f7628c2de3db51474a6aa5b5e112f9d3f448",
+    "risk_check6": "b6e6cbd85bfa775d03dd47660d959442710f29e7594842846e924522881070f9",
+    "risk_check7": "37537534a8238fe092bb9aafc1c31f31239087ca44e2998b464a0bc18a88e182",
+    "seal": "618283e533c726fe70071e53e57f679f333290604d9850c2f4d4857ff9c7fedf"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "blocked": [],
+  "bytes": 344244,
+  "edges": 1,
+  "failed": [],
+  "files": 12,
+  "graph": "riskfirst",
+  "sha": "94009f31c3408d61fee7173fdda8ee24824fdd12a9cc3fa758d151c8949dd526",
+  "success": 2,
+  "tickets": {
+    "first": "b8769b3ca8c5f89e77f7b109c287cab450e34cb15eec8b5b128f41d7fecc9f1c",
+    "tune": "8e9314450f960d7e323f15e7440e826b1d5c0575b00e01202a9701d9c9344826"
+  }
+}

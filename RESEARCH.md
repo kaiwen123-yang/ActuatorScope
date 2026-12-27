@@ -1,6 +1,6 @@
 # 在发指令以前，预报电机会怎样带动负载
 
-**AS-R39AB17 · 2026-12-28**　两种准备风险估价器完成 18,432 步。标定组 3,899,392 个后果已签收，检查组只有事前预测。 [本项依据](experiments/r39/risk_run.md) · [当前进度](experiments/r39/README.md)
+**AS-R39AB18 · 2026-12-28**　48 组配置中只有一组达到四项，所选不启用在线不可行罚项和差值筛选。新父首选差异 957/4,096。 [本项依据](experiments/r39/risk_selection.md) · [当前进度](experiments/r39/README.md)
 
 见 [ABC 目标与执行顺序](experiments/r39/README.md)、[历史与原始分母](experiments/r39/history.md) 和 [R38 同前缀勘误](experiments/r38/prefix_u.md)。原始 U12 与 M 递归表须按更正值解释。正式封存、实物接入及新采集仍关闭。旧版的计划与暂停只对应当时批次。
 
