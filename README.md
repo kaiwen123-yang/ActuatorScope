@@ -1,6 +1,6 @@
 # ActuatorScope
 
-**AS-R39M4 · 2026-12-28**　1,024 个训练侧复核父，固定 17 次查询的合格机会 2.09229 到 2.56656 mrad，不可行少 14.20 个百分点。 [本项依据](experiments/r39/menu_result.md) · [当前进度](experiments/r39/README.md)
+**AS-R39M5 · 2026-12-28**　8,192 新学习父与 8,192 新检查父分离。动作库价值和主动辨识价值按两个问题检验。 [本项依据](experiments/r39/menu_trial.md) · [当前进度](experiments/r39/README.md)
 
 见 [ABC 目标与执行顺序](experiments/r39/README.md)、[历史与原始分母](experiments/r39/history.md) 和 [R38 同前缀勘误](experiments/r38/prefix_u.md)。原始 U12 与 M 递归表须按更正值解释。正式封存、实物接入及新采集仍关闭。旧版的计划与暂停只对应当时批次。
 
