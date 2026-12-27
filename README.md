@@ -1,6 +1,6 @@
 # ActuatorScope
 
-**AS-R39R11 · 2026-12-27**　按既有配对精度对齐 29,811 个接触切点，复验物理投影误差和 192 个软件扰动读数。正式估力与灵敏度图等电流末轮。 [本项依据](experiments/r39/free_score.md) · [当前进度](experiments/r39/README.md)
+**AS-R39N1 · 2026-12-27**　即使相同控制器，交换基准次序也能出现正的合格改善。沿用原 4,096 父，每种策略重新执行八次，分开同扰动、独立运行与组合边界。 [本项依据](experiments/r39/coupling_plan.md) · [当前进度](experiments/r39/README.md)
 
 见 [ABC 目标与执行顺序](experiments/r39/README.md)、[历史与原始分母](experiments/r39/history.md) 和 [R38 同前缀勘误](experiments/r38/prefix_u.md)。原始 U12 与 M 递归表须按更正值解释。正式封存、实物接入及新采集仍关闭。旧版的计划与暂停只对应当时批次。
 
