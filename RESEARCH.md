@@ -1,6 +1,6 @@
 # 在发指令以前，预报电机会怎样带动负载
 
-**AS-R39K5 · 2026-12-27**　保留 47/48 原判，所有权重和门槛不动。一次性新增 16,384 个独立父与先导，按原八组、六条件和 1,920 项事件及覆盖要求复验。 [本项依据](experiments/r39/repeat_plan.md) · [当前进度](experiments/r39/README.md)
+**AS-R39N9 · 2026-12-27**　0 ms 下 88 条网格轴矩大幅增加，5、20、60 ms 均只余 16 条，来自同一父。原最坏增量依赖传动瞬时切换，严格口径下仍有其他负担。 [本项依据](experiments/r39/ramp_result.md) · [当前进度](experiments/r39/README.md)
 
 见 [ABC 目标与执行顺序](experiments/r39/README.md)、[历史与原始分母](experiments/r39/history.md) 和 [R38 同前缀勘误](experiments/r38/prefix_u.md)。原始 U12 与 M 递归表须按更正值解释。正式封存、实物接入及新采集仍关闭。旧版的计划与暂停只对应当时批次。
 
