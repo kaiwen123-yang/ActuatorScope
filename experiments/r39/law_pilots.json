@@ -1,0 +1,218 @@
+{
+  "pilot_constant": {
+    "elapsed": 1.72663664072752,
+    "loss": [
+      2.480743885040283,
+      2.4805264472961426,
+      2.480078935623169,
+      2.479409694671631
+    ],
+    "method": "constant",
+    "parameters": 97690,
+    "restore": 0.0,
+    "seed": 6101,
+    "source": {
+      "tools/r37/laws37.py": "c9c8ed3001301d9b96eb7cf03bfe09621f7dd89da9fc91ec611eec29c82cf895",
+      "tools/r38/latent38.cu": "89ae741189a5c8a5b7d640a7ff4be6aa0ccf50f9c598533a619e60df9771a9c9",
+      "tools/r38/program_mechanics38.py": "c04126c3dd3a544c81742996507fe86fe3b8f965c68b7a3f23d85d070616d80c",
+      "tools/r39/alias_data39.py": "ccf134cb5169de3b4a7f1252f07cf8f0968bf5be548ae02a2a0edb0e5665778e",
+      "tools/r39/alias_features39.py": "2d95abe76142e218ab718c2589643240b0fa9f8bc79fa5ac1b08c14cb9c5f851",
+      "tools/r39/alias_flow39.py": "81779b152152601a760b2c7e40e6b8e877b7e3ca89399c4aa8a314d4330655f2",
+      "tools/r39/alias_labels39.py": "139221d7ff5c2ff901b36c943d5db6cae1908df9fe87a914905421e4c24e2f90",
+      "tools/r39/alias_model39.py": "9c0d6b641ad7ca7d90c06ba05060a042b00e440f9b0c519da9a1f897f6879628",
+      "tools/r39/alias_train39.py": "e45349e3bcdad3e09e45b6c5da0eda1455e2e93fcd0610f11851a12a4aa765ff",
+      "tools/r39/base39.py": "8b2e325db26e3430bbcfac34717ca01ce2d6c12e4294a46992e64355309cd187",
+      "tools/r39/joint39.py": "b313191c05c051cffc92549a5331d32fa6ff80d9abf7712b82cb0528bfab80fa",
+      "tools/r39/servo39.py": "3a405154578dd8ab7125c0f063315dfb43973776feb4b73eaae7f58c181a8671"
+    }
+  },
+  "pilot_direct": {
+    "elapsed": 1.7101598586887121,
+    "loss": [
+      2.7017970085144043,
+      2.7016031742095947,
+      2.7012221813201904,
+      2.7006442546844482
+    ],
+    "method": "direct",
+    "parameters": 97690,
+    "restore": 0.0,
+    "seed": 6101,
+    "source": {
+      "tools/r37/laws37.py": "c9c8ed3001301d9b96eb7cf03bfe09621f7dd89da9fc91ec611eec29c82cf895",
+      "tools/r38/latent38.cu": "89ae741189a5c8a5b7d640a7ff4be6aa0ccf50f9c598533a619e60df9771a9c9",
+      "tools/r38/program_mechanics38.py": "c04126c3dd3a544c81742996507fe86fe3b8f965c68b7a3f23d85d070616d80c",
+      "tools/r39/alias_data39.py": "ccf134cb5169de3b4a7f1252f07cf8f0968bf5be548ae02a2a0edb0e5665778e",
+      "tools/r39/alias_features39.py": "2d95abe76142e218ab718c2589643240b0fa9f8bc79fa5ac1b08c14cb9c5f851",
+      "tools/r39/alias_flow39.py": "81779b152152601a760b2c7e40e6b8e877b7e3ca89399c4aa8a314d4330655f2",
+      "tools/r39/alias_labels39.py": "139221d7ff5c2ff901b36c943d5db6cae1908df9fe87a914905421e4c24e2f90",
+      "tools/r39/alias_model39.py": "9c0d6b641ad7ca7d90c06ba05060a042b00e440f9b0c519da9a1f897f6879628",
+      "tools/r39/alias_train39.py": "e45349e3bcdad3e09e45b6c5da0eda1455e2e93fcd0610f11851a12a4aa765ff",
+      "tools/r39/base39.py": "8b2e325db26e3430bbcfac34717ca01ce2d6c12e4294a46992e64355309cd187",
+      "tools/r39/joint39.py": "b313191c05c051cffc92549a5331d32fa6ff80d9abf7712b82cb0528bfab80fa",
+      "tools/r39/servo39.py": "3a405154578dd8ab7125c0f063315dfb43973776feb4b73eaae7f58c181a8671"
+    }
+  },
+  "pilot_equal": {
+    "elapsed": 1.7201750818639994,
+    "loss": [
+      2.7013044357299805,
+      2.701092004776001,
+      2.700662612915039,
+      2.700007200241089
+    ],
+    "method": "equal",
+    "parameters": 97690,
+    "restore": 0.0,
+    "seed": 6101,
+    "source": {
+      "tools/r37/laws37.py": "c9c8ed3001301d9b96eb7cf03bfe09621f7dd89da9fc91ec611eec29c82cf895",
+      "tools/r38/latent38.cu": "89ae741189a5c8a5b7d640a7ff4be6aa0ccf50f9c598533a619e60df9771a9c9",
+      "tools/r38/program_mechanics38.py": "c04126c3dd3a544c81742996507fe86fe3b8f965c68b7a3f23d85d070616d80c",
+      "tools/r39/alias_data39.py": "ccf134cb5169de3b4a7f1252f07cf8f0968bf5be548ae02a2a0edb0e5665778e",
+      "tools/r39/alias_features39.py": "2d95abe76142e218ab718c2589643240b0fa9f8bc79fa5ac1b08c14cb9c5f851",
+      "tools/r39/alias_flow39.py": "81779b152152601a760b2c7e40e6b8e877b7e3ca89399c4aa8a314d4330655f2",
+      "tools/r39/alias_labels39.py": "139221d7ff5c2ff901b36c943d5db6cae1908df9fe87a914905421e4c24e2f90",
+      "tools/r39/alias_model39.py": "9c0d6b641ad7ca7d90c06ba05060a042b00e440f9b0c519da9a1f897f6879628",
+      "tools/r39/alias_train39.py": "e45349e3bcdad3e09e45b6c5da0eda1455e2e93fcd0610f11851a12a4aa765ff",
+      "tools/r39/base39.py": "8b2e325db26e3430bbcfac34717ca01ce2d6c12e4294a46992e64355309cd187",
+      "tools/r39/joint39.py": "b313191c05c051cffc92549a5331d32fa6ff80d9abf7712b82cb0528bfab80fa",
+      "tools/r39/servo39.py": "3a405154578dd8ab7125c0f063315dfb43973776feb4b73eaae7f58c181a8671"
+    }
+  },
+  "pilot_nodiff": {
+    "elapsed": 1.607540711760521,
+    "loss": [
+      2.337388515472412,
+      2.3371798992156982,
+      2.336754560470581,
+      2.3361027240753174
+    ],
+    "method": "nodiff",
+    "parameters": 97690,
+    "restore": 0.0,
+    "seed": 6101,
+    "source": {
+      "tools/r37/laws37.py": "c9c8ed3001301d9b96eb7cf03bfe09621f7dd89da9fc91ec611eec29c82cf895",
+      "tools/r38/latent38.cu": "89ae741189a5c8a5b7d640a7ff4be6aa0ccf50f9c598533a619e60df9771a9c9",
+      "tools/r38/program_mechanics38.py": "c04126c3dd3a544c81742996507fe86fe3b8f965c68b7a3f23d85d070616d80c",
+      "tools/r39/alias_data39.py": "ccf134cb5169de3b4a7f1252f07cf8f0968bf5be548ae02a2a0edb0e5665778e",
+      "tools/r39/alias_features39.py": "2d95abe76142e218ab718c2589643240b0fa9f8bc79fa5ac1b08c14cb9c5f851",
+      "tools/r39/alias_flow39.py": "81779b152152601a760b2c7e40e6b8e877b7e3ca89399c4aa8a314d4330655f2",
+      "tools/r39/alias_labels39.py": "139221d7ff5c2ff901b36c943d5db6cae1908df9fe87a914905421e4c24e2f90",
+      "tools/r39/alias_model39.py": "9c0d6b641ad7ca7d90c06ba05060a042b00e440f9b0c519da9a1f897f6879628",
+      "tools/r39/alias_train39.py": "e45349e3bcdad3e09e45b6c5da0eda1455e2e93fcd0610f11851a12a4aa765ff",
+      "tools/r39/base39.py": "8b2e325db26e3430bbcfac34717ca01ce2d6c12e4294a46992e64355309cd187",
+      "tools/r39/joint39.py": "b313191c05c051cffc92549a5331d32fa6ff80d9abf7712b82cb0528bfab80fa",
+      "tools/r39/servo39.py": "3a405154578dd8ab7125c0f063315dfb43973776feb4b73eaae7f58c181a8671"
+    }
+  },
+  "pilot_pair": {
+    "elapsed": 1.9552617315202951,
+    "loss": [
+      2.3706860542297363,
+      2.3704781532287598,
+      2.370051860809326,
+      2.369398355484009
+    ],
+    "method": "pair",
+    "parameters": 97690,
+    "restore": 0.0,
+    "seed": 6101,
+    "source": {
+      "tools/r37/laws37.py": "c9c8ed3001301d9b96eb7cf03bfe09621f7dd89da9fc91ec611eec29c82cf895",
+      "tools/r38/latent38.cu": "89ae741189a5c8a5b7d640a7ff4be6aa0ccf50f9c598533a619e60df9771a9c9",
+      "tools/r38/program_mechanics38.py": "c04126c3dd3a544c81742996507fe86fe3b8f965c68b7a3f23d85d070616d80c",
+      "tools/r39/alias_data39.py": "ccf134cb5169de3b4a7f1252f07cf8f0968bf5be548ae02a2a0edb0e5665778e",
+      "tools/r39/alias_features39.py": "2d95abe76142e218ab718c2589643240b0fa9f8bc79fa5ac1b08c14cb9c5f851",
+      "tools/r39/alias_flow39.py": "81779b152152601a760b2c7e40e6b8e877b7e3ca89399c4aa8a314d4330655f2",
+      "tools/r39/alias_labels39.py": "139221d7ff5c2ff901b36c943d5db6cae1908df9fe87a914905421e4c24e2f90",
+      "tools/r39/alias_model39.py": "9c0d6b641ad7ca7d90c06ba05060a042b00e440f9b0c519da9a1f897f6879628",
+      "tools/r39/alias_train39.py": "e45349e3bcdad3e09e45b6c5da0eda1455e2e93fcd0610f11851a12a4aa765ff",
+      "tools/r39/base39.py": "8b2e325db26e3430bbcfac34717ca01ce2d6c12e4294a46992e64355309cd187",
+      "tools/r39/joint39.py": "b313191c05c051cffc92549a5331d32fa6ff80d9abf7712b82cb0528bfab80fa",
+      "tools/r39/servo39.py": "3a405154578dd8ab7125c0f063315dfb43973776feb4b73eaae7f58c181a8671"
+    }
+  },
+  "pilot_single": {
+    "elapsed": 1.4984740354120731,
+    "loss": [
+      2.3852977752685547,
+      2.3850879669189453,
+      2.3846607208251953,
+      2.3840010166168213
+    ],
+    "method": "single",
+    "parameters": 97690,
+    "restore": 0.0,
+    "seed": 6101,
+    "source": {
+      "tools/r37/laws37.py": "c9c8ed3001301d9b96eb7cf03bfe09621f7dd89da9fc91ec611eec29c82cf895",
+      "tools/r38/latent38.cu": "89ae741189a5c8a5b7d640a7ff4be6aa0ccf50f9c598533a619e60df9771a9c9",
+      "tools/r38/program_mechanics38.py": "c04126c3dd3a544c81742996507fe86fe3b8f965c68b7a3f23d85d070616d80c",
+      "tools/r39/alias_data39.py": "ccf134cb5169de3b4a7f1252f07cf8f0968bf5be548ae02a2a0edb0e5665778e",
+      "tools/r39/alias_features39.py": "2d95abe76142e218ab718c2589643240b0fa9f8bc79fa5ac1b08c14cb9c5f851",
+      "tools/r39/alias_flow39.py": "81779b152152601a760b2c7e40e6b8e877b7e3ca89399c4aa8a314d4330655f2",
+      "tools/r39/alias_labels39.py": "139221d7ff5c2ff901b36c943d5db6cae1908df9fe87a914905421e4c24e2f90",
+      "tools/r39/alias_model39.py": "9c0d6b641ad7ca7d90c06ba05060a042b00e440f9b0c519da9a1f897f6879628",
+      "tools/r39/alias_train39.py": "e45349e3bcdad3e09e45b6c5da0eda1455e2e93fcd0610f11851a12a4aa765ff",
+      "tools/r39/base39.py": "8b2e325db26e3430bbcfac34717ca01ce2d6c12e4294a46992e64355309cd187",
+      "tools/r39/joint39.py": "b313191c05c051cffc92549a5331d32fa6ff80d9abf7712b82cb0528bfab80fa",
+      "tools/r39/servo39.py": "3a405154578dd8ab7125c0f063315dfb43973776feb4b73eaae7f58c181a8671"
+    }
+  },
+  "pilot_temporal": {
+    "elapsed": 2.5531993117183447,
+    "loss": [
+      2.383315086364746,
+      2.383075475692749,
+      2.382598876953125,
+      2.381885290145874
+    ],
+    "method": "temporal",
+    "parameters": 141828,
+    "restore": 0.0,
+    "seed": 6101,
+    "source": {
+      "tools/r37/laws37.py": "c9c8ed3001301d9b96eb7cf03bfe09621f7dd89da9fc91ec611eec29c82cf895",
+      "tools/r38/latent38.cu": "89ae741189a5c8a5b7d640a7ff4be6aa0ccf50f9c598533a619e60df9771a9c9",
+      "tools/r38/program_mechanics38.py": "c04126c3dd3a544c81742996507fe86fe3b8f965c68b7a3f23d85d070616d80c",
+      "tools/r39/alias_data39.py": "ccf134cb5169de3b4a7f1252f07cf8f0968bf5be548ae02a2a0edb0e5665778e",
+      "tools/r39/alias_features39.py": "2d95abe76142e218ab718c2589643240b0fa9f8bc79fa5ac1b08c14cb9c5f851",
+      "tools/r39/alias_flow39.py": "81779b152152601a760b2c7e40e6b8e877b7e3ca89399c4aa8a314d4330655f2",
+      "tools/r39/alias_labels39.py": "139221d7ff5c2ff901b36c943d5db6cae1908df9fe87a914905421e4c24e2f90",
+      "tools/r39/alias_model39.py": "9c0d6b641ad7ca7d90c06ba05060a042b00e440f9b0c519da9a1f897f6879628",
+      "tools/r39/alias_train39.py": "e45349e3bcdad3e09e45b6c5da0eda1455e2e93fcd0610f11851a12a4aa765ff",
+      "tools/r39/base39.py": "8b2e325db26e3430bbcfac34717ca01ce2d6c12e4294a46992e64355309cd187",
+      "tools/r39/joint39.py": "b313191c05c051cffc92549a5331d32fa6ff80d9abf7712b82cb0528bfab80fa",
+      "tools/r39/servo39.py": "3a405154578dd8ab7125c0f063315dfb43973776feb4b73eaae7f58c181a8671"
+    }
+  },
+  "pilot_ungated": {
+    "elapsed": 1.6711984146386385,
+    "loss": [
+      2.3693246841430664,
+      2.3691084384918213,
+      2.3686702251434326,
+      2.367997884750366
+    ],
+    "method": "ungated",
+    "parameters": 97690,
+    "restore": 0.0,
+    "seed": 6101,
+    "source": {
+      "tools/r37/laws37.py": "c9c8ed3001301d9b96eb7cf03bfe09621f7dd89da9fc91ec611eec29c82cf895",
+      "tools/r38/latent38.cu": "89ae741189a5c8a5b7d640a7ff4be6aa0ccf50f9c598533a619e60df9771a9c9",
+      "tools/r38/program_mechanics38.py": "c04126c3dd3a544c81742996507fe86fe3b8f965c68b7a3f23d85d070616d80c",
+      "tools/r39/alias_data39.py": "ccf134cb5169de3b4a7f1252f07cf8f0968bf5be548ae02a2a0edb0e5665778e",
+      "tools/r39/alias_features39.py": "2d95abe76142e218ab718c2589643240b0fa9f8bc79fa5ac1b08c14cb9c5f851",
+      "tools/r39/alias_flow39.py": "81779b152152601a760b2c7e40e6b8e877b7e3ca89399c4aa8a314d4330655f2",
+      "tools/r39/alias_labels39.py": "139221d7ff5c2ff901b36c943d5db6cae1908df9fe87a914905421e4c24e2f90",
+      "tools/r39/alias_model39.py": "9c0d6b641ad7ca7d90c06ba05060a042b00e440f9b0c519da9a1f897f6879628",
+      "tools/r39/alias_train39.py": "e45349e3bcdad3e09e45b6c5da0eda1455e2e93fcd0610f11851a12a4aa765ff",
+      "tools/r39/base39.py": "8b2e325db26e3430bbcfac34717ca01ce2d6c12e4294a46992e64355309cd187",
+      "tools/r39/joint39.py": "b313191c05c051cffc92549a5331d32fa6ff80d9abf7712b82cb0528bfab80fa",
+      "tools/r39/servo39.py": "3a405154578dd8ab7125c0f063315dfb43973776feb4b73eaae7f58c181a8671"
+    }
+  }
+}
