@@ -1,0 +1,24 @@
+{
+  "applied": true,
+  "by_destination_mib": {
+    "p1h2": 568,
+    "p1r": 411,
+    "p1s": 62,
+    "p1t": 6,
+    "r37": 1994,
+    "r38": 84
+  },
+  "bytes": 13471129704,
+  "counts_mib": {
+    "shared": 3125
+  },
+  "execution": "fbaa4ae173a09430f3eb4bb664777a4c947fe488a91bdf211dbb692b81096012",
+  "index": "8357535972fe887c46afa505586f6a1d8c36792a4dc3af9d786dd186276fc807",
+  "matched_mib": 3125,
+  "objects": 514,
+  "pairs": 322,
+  "scanned": 9665,
+  "scanned_bytes": 199079883946,
+  "touched": 514,
+  "verified": 1028
+}
