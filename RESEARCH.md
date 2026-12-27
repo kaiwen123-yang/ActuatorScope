@@ -1,6 +1,6 @@
 # 在发指令以前，预报电机会怎样带动负载
 
-**AS-R39C6 · 2026-12-27**　延后八拍、累计 0.03 的规则在新四组复查全过，事件为 42/1,229，平均合格改善 0.4344 mrad。选择组上等待牺牲约 76% 合格改善。 [本项依据](experiments/r39/delay_rule.md) · [当前进度](experiments/r39/README.md)
+**AS-R39W2 · 2026-12-27**　40 份原输入逐字节相同。256 个开发父，24 ms 弱平衡在已知源时钟下把过去总作用误差降到 0.01313 N·m，直接代作当前轴矩反而更差。 [本项依据](experiments/r39/balance_result.md) · [当前进度](experiments/r39/README.md)
 
 见 [ABC 目标与执行顺序](experiments/r39/README.md)、[历史与原始分母](experiments/r39/history.md) 和 [R38 同前缀勘误](experiments/r38/prefix_u.md)。原始 U12 与 M 递归表须按更正值解释。正式封存、实物接入及新采集仍关闭。旧版的计划与暂停只对应当时批次。
 

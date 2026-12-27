@@ -1,0 +1,9 @@
+{
+  "integration": 5.792588630981754e-13,
+  "max_bound_fraction": 0.45282419984378486,
+  "source": {
+    "tools/r39/balance39.py": "578d4074fc878e6329eeed73ef5e46be8173a63f0ca804e6680065f7f9438e32",
+    "tools/r39/balance_check39.py": "985a3f185ac965872d4ec00ef67acea8f8592d53881bfc4ae39ba85514cf40d9"
+  },
+  "trials": 288
+}
