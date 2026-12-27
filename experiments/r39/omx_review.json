@@ -1,0 +1,13 @@
+{
+  "locked": "2613bff04e462321671b512b93814b519bfa3e0229369235c36ac476aa57e9dd",
+  "max_gap_N": 8.881784197001252e-16,
+  "models": 36,
+  "prior_rows": 162,
+  "records": 972,
+  "source": {
+    "tools/r39/omx_score39.py": "0257c83050b67ea23f9ad41e7a4a6d06db0a7786e1d89aaae6cc401e6c8a1dd3"
+  },
+  "summary": 144,
+  "total_steps": 43200,
+  "trials": 1404
+}

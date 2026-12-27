@@ -1,6 +1,6 @@
 # ActuatorScope 协作约定
 
-**AS-R39R4 · 2026-12-27**　TMotor 一包更新的越界外推可受限，回退版 1.4916 N·m，仍未超过训练形状 1.4819 N·m。 [本项依据](experiments/r39/motor_follow.md) · [当前进度](experiments/r39/README.md)
+**AS-R39R5 · 2026-12-27**　OMX 整轴轮留 48 条的三维误差从 1.5366 降到 1.4866 N，同时空载参考输出超过 1 N 的比例从 14.59% 增至 24.12%。 [本项依据](experiments/r39/omx.md) · [当前进度](experiments/r39/README.md)
 
 见 [ABC 目标与执行顺序](experiments/r39/README.md)、[历史与原始分母](experiments/r39/history.md) 和 [R38 同前缀勘误](experiments/r38/prefix_u.md)。原始 U12 与 M 递归表须按更正值解释。正式封存、实物接入及新采集仍关闭。旧版的计划与暂停只对应当时批次。
 
