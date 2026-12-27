@@ -1,6 +1,6 @@
 # ActuatorScope 协作约定
 
-**AS-R39K7 · 2026-12-27**　复验每组 2,048 父，主方法 48/48，全部 19 个读出对照也通过。原分母仍为 47/48。相对同一 B 的符号规则，六条件均减少负担和受损。 [本项依据](experiments/r39/repeat_result.md) · [当前进度](experiments/r39/README.md)
+**AS-R39AB2 · 2026-12-27**　新增 10,304 个含先导的父。三个世界模型均完成候选预报，方向、前缀和机理交换后逐值还原。两次决定分别约束取反馈与模拟后果的顺序。 [本项依据](experiments/r39/preparation_run.md) · [当前进度](experiments/r39/README.md)
 
 见 [ABC 目标与执行顺序](experiments/r39/README.md)、[历史与原始分母](experiments/r39/history.md) 和 [R38 同前缀勘误](experiments/r38/prefix_u.md)。原始 U12 与 M 递归表须按更正值解释。正式封存、实物接入及新采集仍关闭。旧版的计划与暂停只对应当时批次。
 
