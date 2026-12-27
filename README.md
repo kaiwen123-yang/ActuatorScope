@@ -1,6 +1,6 @@
 # ActuatorScope
 
-**AS-R39L3 · 2026-12-27**　补查低刚度执行器时延、受载摩擦、CoPRE 的状态遮蔽、两种采样型对偶控制原文。后续把参照时钟与真实回包分开，把信息收益落在可改变的后续决策上。 [本项依据](experiments/r39/reading_timing.md) · [当前进度](experiments/r39/README.md)
+**AS-R39R16 · 2026-12-27**　保持同一 Transformer 和相同的已发命令。只改变估计内部作用时能用的末段状态，预定 H 为 6 对 0，另查 1、12、24、50 行。 [本项依据](experiments/r39/exclusion_plan.md) · [当前进度](experiments/r39/README.md)
 
 见 [ABC 目标与执行顺序](experiments/r39/README.md)、[历史与原始分母](experiments/r39/history.md) 和 [R38 同前缀勘误](experiments/r38/prefix_u.md)。原始 U12 与 M 递归表须按更正值解释。正式封存、实物接入及新采集仍关闭。旧版的计划与暂停只对应当时批次。
 
