@@ -1,6 +1,6 @@
 # ActuatorScope 协作约定
 
-**AS-R39C8 · 2026-12-27**　4,096 父、80 个控制组合全部复算。joint 在 native 下胜 neural、落后 U_drive。严格规则下 single 收益更高，负担也更多。 [本项依据](experiments/r39/closed_result.md) · [当前进度](experiments/r39/README.md)
+**AS-R39C9 · 2026-12-27**　2,048 个新仿真父，17 次候选查询不变。ray 的合格改善较原搜索多 0.89207 和 0.70365 mrad，与 single、nodiff 和强物理同方向对照仍接近。 [本项依据](experiments/r39/ray_result.md) · [当前进度](experiments/r39/README.md)
 
 见 [ABC 目标与执行顺序](experiments/r39/README.md)、[历史与原始分母](experiments/r39/history.md) 和 [R38 同前缀勘误](experiments/r38/prefix_u.md)。原始 U12 与 M 递归表须按更正值解释。正式封存、实物接入及新采集仍关闭。旧版的计划与暂停只对应当时批次。
 
