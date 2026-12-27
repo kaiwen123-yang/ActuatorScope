@@ -1,6 +1,6 @@
 # ActuatorScope 协作约定
 
-**AS-R39S4 · 2026-12-27**　从已到历史和标定开始，在单实例中依次给出准备动作、后验和反馈后缀。两次时限单测，禁止跨不同算法合并最好时间和收益。 [本项依据](experiments/r39/runtime_plan.md) · [当前进度](experiments/r39/README.md)
+**AS-R39S5 · 2026-12-27**　单电机实例只接受已发命令、已到报文与标定。CPU 物理步与 CUDA 核对通过，CUDA 图保留全部候选。准备决策先导仍超过 20 ms。 [本项依据](experiments/r39/single_controller.md) · [当前进度](experiments/r39/README.md)
 
 见 [ABC 目标与执行顺序](experiments/r39/README.md)、[历史与原始分母](experiments/r39/history.md) 和 [R38 同前缀勘误](experiments/r38/prefix_u.md)。原始 U12 与 M 递归表须按更正值解释。正式封存、实物接入及新采集仍关闭。旧版的计划与暂停只对应当时批次。
 
