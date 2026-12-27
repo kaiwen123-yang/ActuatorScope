@@ -1,6 +1,6 @@
 # 在发指令以前，预报电机会怎样带动负载
 
-**AS-R39R21 · 2026-12-27**　六种力读出先导通过，原 R6 的 54 条记录六项指标逐值一致。 [本项依据](experiments/r39/metric_force_run.md) · [当前进度](experiments/r39/README.md)
+**AS-R39E1 · 2026-12-27**　新增可变外载开发任务，区分已接合状态与未来可能接合的事件，分别记位置和外矩目标。 [本项依据](experiments/r39/elastic_task.md) · [当前进度](experiments/r39/README.md)
 
 见 [ABC 目标与执行顺序](experiments/r39/README.md)、[历史与原始分母](experiments/r39/history.md) 和 [R38 同前缀勘误](experiments/r38/prefix_u.md)。原始 U12 与 M 递归表须按更正值解释。正式封存、实物接入及新采集仍关闭。旧版的计划与暂停只对应当时批次。
 
