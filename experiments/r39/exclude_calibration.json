@@ -1,0 +1,506 @@
+{
+  "cases": [
+    {
+      "axis": "x",
+      "gain": -1.6465455895681331,
+      "records": 32,
+      "rows": 19400,
+      "seed": 6101,
+      "training": "c4ef5fba8f0de82572afc7ea7d5dc3a3ac4c7815b9b5fe63774e1624e4387945",
+      "withheld": 0
+    },
+    {
+      "axis": "x",
+      "gain": -1.630323612079555,
+      "records": 32,
+      "rows": 19400,
+      "seed": 6101,
+      "training": "c4ef5fba8f0de82572afc7ea7d5dc3a3ac4c7815b9b5fe63774e1624e4387945",
+      "withheld": 1
+    },
+    {
+      "axis": "x",
+      "gain": -1.6493074673536716,
+      "records": 32,
+      "rows": 19400,
+      "seed": 6101,
+      "training": "c4ef5fba8f0de82572afc7ea7d5dc3a3ac4c7815b9b5fe63774e1624e4387945",
+      "withheld": 6
+    },
+    {
+      "axis": "x",
+      "gain": -1.603037426485886,
+      "records": 32,
+      "rows": 19400,
+      "seed": 6101,
+      "training": "c4ef5fba8f0de82572afc7ea7d5dc3a3ac4c7815b9b5fe63774e1624e4387945",
+      "withheld": 12
+    },
+    {
+      "axis": "x",
+      "gain": -1.5882301883752683,
+      "records": 32,
+      "rows": 19400,
+      "seed": 6101,
+      "training": "c4ef5fba8f0de82572afc7ea7d5dc3a3ac4c7815b9b5fe63774e1624e4387945",
+      "withheld": 24
+    },
+    {
+      "axis": "x",
+      "gain": -1.519733415292006,
+      "records": 32,
+      "rows": 19400,
+      "seed": 6101,
+      "training": "c4ef5fba8f0de82572afc7ea7d5dc3a3ac4c7815b9b5fe63774e1624e4387945",
+      "withheld": 50
+    },
+    {
+      "axis": "x",
+      "gain": -1.6278488340115955,
+      "records": 32,
+      "rows": 19400,
+      "seed": 6102,
+      "training": "c4ef5fba8f0de82572afc7ea7d5dc3a3ac4c7815b9b5fe63774e1624e4387945",
+      "withheld": 0
+    },
+    {
+      "axis": "x",
+      "gain": -1.6217995749208942,
+      "records": 32,
+      "rows": 19400,
+      "seed": 6102,
+      "training": "c4ef5fba8f0de82572afc7ea7d5dc3a3ac4c7815b9b5fe63774e1624e4387945",
+      "withheld": 1
+    },
+    {
+      "axis": "x",
+      "gain": -1.6316242456408994,
+      "records": 32,
+      "rows": 19400,
+      "seed": 6102,
+      "training": "c4ef5fba8f0de82572afc7ea7d5dc3a3ac4c7815b9b5fe63774e1624e4387945",
+      "withheld": 6
+    },
+    {
+      "axis": "x",
+      "gain": -1.5954304762816993,
+      "records": 32,
+      "rows": 19400,
+      "seed": 6102,
+      "training": "c4ef5fba8f0de82572afc7ea7d5dc3a3ac4c7815b9b5fe63774e1624e4387945",
+      "withheld": 12
+    },
+    {
+      "axis": "x",
+      "gain": -1.5850235741941976,
+      "records": 32,
+      "rows": 19400,
+      "seed": 6102,
+      "training": "c4ef5fba8f0de82572afc7ea7d5dc3a3ac4c7815b9b5fe63774e1624e4387945",
+      "withheld": 24
+    },
+    {
+      "axis": "x",
+      "gain": -1.5280051047641043,
+      "records": 32,
+      "rows": 19400,
+      "seed": 6102,
+      "training": "c4ef5fba8f0de82572afc7ea7d5dc3a3ac4c7815b9b5fe63774e1624e4387945",
+      "withheld": 50
+    },
+    {
+      "axis": "x",
+      "gain": -1.6763884302503906,
+      "records": 32,
+      "rows": 19400,
+      "seed": 6103,
+      "training": "c4ef5fba8f0de82572afc7ea7d5dc3a3ac4c7815b9b5fe63774e1624e4387945",
+      "withheld": 0
+    },
+    {
+      "axis": "x",
+      "gain": -1.625564534276526,
+      "records": 32,
+      "rows": 19400,
+      "seed": 6103,
+      "training": "c4ef5fba8f0de82572afc7ea7d5dc3a3ac4c7815b9b5fe63774e1624e4387945",
+      "withheld": 1
+    },
+    {
+      "axis": "x",
+      "gain": -1.6477026508716448,
+      "records": 32,
+      "rows": 19400,
+      "seed": 6103,
+      "training": "c4ef5fba8f0de82572afc7ea7d5dc3a3ac4c7815b9b5fe63774e1624e4387945",
+      "withheld": 6
+    },
+    {
+      "axis": "x",
+      "gain": -1.597639166482834,
+      "records": 32,
+      "rows": 19400,
+      "seed": 6103,
+      "training": "c4ef5fba8f0de82572afc7ea7d5dc3a3ac4c7815b9b5fe63774e1624e4387945",
+      "withheld": 12
+    },
+    {
+      "axis": "x",
+      "gain": -1.5940047562512791,
+      "records": 32,
+      "rows": 19400,
+      "seed": 6103,
+      "training": "c4ef5fba8f0de82572afc7ea7d5dc3a3ac4c7815b9b5fe63774e1624e4387945",
+      "withheld": 24
+    },
+    {
+      "axis": "x",
+      "gain": -1.5316577315740776,
+      "records": 32,
+      "rows": 19400,
+      "seed": 6103,
+      "training": "c4ef5fba8f0de82572afc7ea7d5dc3a3ac4c7815b9b5fe63774e1624e4387945",
+      "withheld": 50
+    },
+    {
+      "axis": "y",
+      "gain": -2.063116742454598,
+      "records": 32,
+      "rows": 16146,
+      "seed": 6101,
+      "training": "2af0f91369fcba07e812c9907ac27c14df5bf5c7f815b3db47cfbb8e8215db5d",
+      "withheld": 0
+    },
+    {
+      "axis": "y",
+      "gain": -1.9852718846229516,
+      "records": 32,
+      "rows": 16146,
+      "seed": 6101,
+      "training": "2af0f91369fcba07e812c9907ac27c14df5bf5c7f815b3db47cfbb8e8215db5d",
+      "withheld": 1
+    },
+    {
+      "axis": "y",
+      "gain": -1.8703117331730639,
+      "records": 32,
+      "rows": 16146,
+      "seed": 6101,
+      "training": "2af0f91369fcba07e812c9907ac27c14df5bf5c7f815b3db47cfbb8e8215db5d",
+      "withheld": 6
+    },
+    {
+      "axis": "y",
+      "gain": -1.8833660693186942,
+      "records": 32,
+      "rows": 16146,
+      "seed": 6101,
+      "training": "2af0f91369fcba07e812c9907ac27c14df5bf5c7f815b3db47cfbb8e8215db5d",
+      "withheld": 12
+    },
+    {
+      "axis": "y",
+      "gain": -1.8654343705072811,
+      "records": 32,
+      "rows": 16146,
+      "seed": 6101,
+      "training": "2af0f91369fcba07e812c9907ac27c14df5bf5c7f815b3db47cfbb8e8215db5d",
+      "withheld": 24
+    },
+    {
+      "axis": "y",
+      "gain": -1.7618174522258712,
+      "records": 32,
+      "rows": 16146,
+      "seed": 6101,
+      "training": "2af0f91369fcba07e812c9907ac27c14df5bf5c7f815b3db47cfbb8e8215db5d",
+      "withheld": 50
+    },
+    {
+      "axis": "y",
+      "gain": -2.0044206472703854,
+      "records": 32,
+      "rows": 16146,
+      "seed": 6102,
+      "training": "2af0f91369fcba07e812c9907ac27c14df5bf5c7f815b3db47cfbb8e8215db5d",
+      "withheld": 0
+    },
+    {
+      "axis": "y",
+      "gain": -1.961850582765445,
+      "records": 32,
+      "rows": 16146,
+      "seed": 6102,
+      "training": "2af0f91369fcba07e812c9907ac27c14df5bf5c7f815b3db47cfbb8e8215db5d",
+      "withheld": 1
+    },
+    {
+      "axis": "y",
+      "gain": -1.8858953825966178,
+      "records": 32,
+      "rows": 16146,
+      "seed": 6102,
+      "training": "2af0f91369fcba07e812c9907ac27c14df5bf5c7f815b3db47cfbb8e8215db5d",
+      "withheld": 6
+    },
+    {
+      "axis": "y",
+      "gain": -1.8786874087107213,
+      "records": 32,
+      "rows": 16146,
+      "seed": 6102,
+      "training": "2af0f91369fcba07e812c9907ac27c14df5bf5c7f815b3db47cfbb8e8215db5d",
+      "withheld": 12
+    },
+    {
+      "axis": "y",
+      "gain": -1.8478448186585417,
+      "records": 32,
+      "rows": 16146,
+      "seed": 6102,
+      "training": "2af0f91369fcba07e812c9907ac27c14df5bf5c7f815b3db47cfbb8e8215db5d",
+      "withheld": 24
+    },
+    {
+      "axis": "y",
+      "gain": -1.7466624985110755,
+      "records": 32,
+      "rows": 16146,
+      "seed": 6102,
+      "training": "2af0f91369fcba07e812c9907ac27c14df5bf5c7f815b3db47cfbb8e8215db5d",
+      "withheld": 50
+    },
+    {
+      "axis": "y",
+      "gain": -2.056765283500081,
+      "records": 32,
+      "rows": 16146,
+      "seed": 6103,
+      "training": "2af0f91369fcba07e812c9907ac27c14df5bf5c7f815b3db47cfbb8e8215db5d",
+      "withheld": 0
+    },
+    {
+      "axis": "y",
+      "gain": -1.990643220137796,
+      "records": 32,
+      "rows": 16146,
+      "seed": 6103,
+      "training": "2af0f91369fcba07e812c9907ac27c14df5bf5c7f815b3db47cfbb8e8215db5d",
+      "withheld": 1
+    },
+    {
+      "axis": "y",
+      "gain": -1.9006319536817833,
+      "records": 32,
+      "rows": 16146,
+      "seed": 6103,
+      "training": "2af0f91369fcba07e812c9907ac27c14df5bf5c7f815b3db47cfbb8e8215db5d",
+      "withheld": 6
+    },
+    {
+      "axis": "y",
+      "gain": -1.8828371737544871,
+      "records": 32,
+      "rows": 16146,
+      "seed": 6103,
+      "training": "2af0f91369fcba07e812c9907ac27c14df5bf5c7f815b3db47cfbb8e8215db5d",
+      "withheld": 12
+    },
+    {
+      "axis": "y",
+      "gain": -1.8568104320919252,
+      "records": 32,
+      "rows": 16146,
+      "seed": 6103,
+      "training": "2af0f91369fcba07e812c9907ac27c14df5bf5c7f815b3db47cfbb8e8215db5d",
+      "withheld": 24
+    },
+    {
+      "axis": "y",
+      "gain": -1.751961809974008,
+      "records": 32,
+      "rows": 16146,
+      "seed": 6103,
+      "training": "2af0f91369fcba07e812c9907ac27c14df5bf5c7f815b3db47cfbb8e8215db5d",
+      "withheld": 50
+    },
+    {
+      "axis": "z",
+      "gain": -1.5657593872356677,
+      "records": 32,
+      "rows": 17528,
+      "seed": 6101,
+      "training": "68aee97ae63e2e260182f5c063726072aaab21b0a4ca14180b876298b20b1aad",
+      "withheld": 0
+    },
+    {
+      "axis": "z",
+      "gain": -1.5336007412486967,
+      "records": 32,
+      "rows": 17528,
+      "seed": 6101,
+      "training": "68aee97ae63e2e260182f5c063726072aaab21b0a4ca14180b876298b20b1aad",
+      "withheld": 1
+    },
+    {
+      "axis": "z",
+      "gain": -1.5918221922088236,
+      "records": 32,
+      "rows": 17528,
+      "seed": 6101,
+      "training": "68aee97ae63e2e260182f5c063726072aaab21b0a4ca14180b876298b20b1aad",
+      "withheld": 6
+    },
+    {
+      "axis": "z",
+      "gain": -1.5586096055806666,
+      "records": 32,
+      "rows": 17528,
+      "seed": 6101,
+      "training": "68aee97ae63e2e260182f5c063726072aaab21b0a4ca14180b876298b20b1aad",
+      "withheld": 12
+    },
+    {
+      "axis": "z",
+      "gain": -1.5450961633744287,
+      "records": 32,
+      "rows": 17528,
+      "seed": 6101,
+      "training": "68aee97ae63e2e260182f5c063726072aaab21b0a4ca14180b876298b20b1aad",
+      "withheld": 24
+    },
+    {
+      "axis": "z",
+      "gain": -1.4856816536147537,
+      "records": 32,
+      "rows": 17528,
+      "seed": 6101,
+      "training": "68aee97ae63e2e260182f5c063726072aaab21b0a4ca14180b876298b20b1aad",
+      "withheld": 50
+    },
+    {
+      "axis": "z",
+      "gain": -1.5503046072487179,
+      "records": 32,
+      "rows": 17528,
+      "seed": 6102,
+      "training": "68aee97ae63e2e260182f5c063726072aaab21b0a4ca14180b876298b20b1aad",
+      "withheld": 0
+    },
+    {
+      "axis": "z",
+      "gain": -1.5372003832922407,
+      "records": 32,
+      "rows": 17528,
+      "seed": 6102,
+      "training": "68aee97ae63e2e260182f5c063726072aaab21b0a4ca14180b876298b20b1aad",
+      "withheld": 1
+    },
+    {
+      "axis": "z",
+      "gain": -1.5811767017701495,
+      "records": 32,
+      "rows": 17528,
+      "seed": 6102,
+      "training": "68aee97ae63e2e260182f5c063726072aaab21b0a4ca14180b876298b20b1aad",
+      "withheld": 6
+    },
+    {
+      "axis": "z",
+      "gain": -1.5425481539977584,
+      "records": 32,
+      "rows": 17528,
+      "seed": 6102,
+      "training": "68aee97ae63e2e260182f5c063726072aaab21b0a4ca14180b876298b20b1aad",
+      "withheld": 12
+    },
+    {
+      "axis": "z",
+      "gain": -1.5311459512870271,
+      "records": 32,
+      "rows": 17528,
+      "seed": 6102,
+      "training": "68aee97ae63e2e260182f5c063726072aaab21b0a4ca14180b876298b20b1aad",
+      "withheld": 24
+    },
+    {
+      "axis": "z",
+      "gain": -1.4728078532288746,
+      "records": 32,
+      "rows": 17528,
+      "seed": 6102,
+      "training": "68aee97ae63e2e260182f5c063726072aaab21b0a4ca14180b876298b20b1aad",
+      "withheld": 50
+    },
+    {
+      "axis": "z",
+      "gain": -1.6197659327469318,
+      "records": 32,
+      "rows": 17528,
+      "seed": 6103,
+      "training": "68aee97ae63e2e260182f5c063726072aaab21b0a4ca14180b876298b20b1aad",
+      "withheld": 0
+    },
+    {
+      "axis": "z",
+      "gain": -1.5440921322152814,
+      "records": 32,
+      "rows": 17528,
+      "seed": 6103,
+      "training": "68aee97ae63e2e260182f5c063726072aaab21b0a4ca14180b876298b20b1aad",
+      "withheld": 1
+    },
+    {
+      "axis": "z",
+      "gain": -1.590230007889075,
+      "records": 32,
+      "rows": 17528,
+      "seed": 6103,
+      "training": "68aee97ae63e2e260182f5c063726072aaab21b0a4ca14180b876298b20b1aad",
+      "withheld": 6
+    },
+    {
+      "axis": "z",
+      "gain": -1.551732589106536,
+      "records": 32,
+      "rows": 17528,
+      "seed": 6103,
+      "training": "68aee97ae63e2e260182f5c063726072aaab21b0a4ca14180b876298b20b1aad",
+      "withheld": 12
+    },
+    {
+      "axis": "z",
+      "gain": -1.5428110335135226,
+      "records": 32,
+      "rows": 17528,
+      "seed": 6103,
+      "training": "68aee97ae63e2e260182f5c063726072aaab21b0a4ca14180b876298b20b1aad",
+      "withheld": 24
+    },
+    {
+      "axis": "z",
+      "gain": -1.4836740080380528,
+      "records": 32,
+      "rows": 17528,
+      "seed": 6103,
+      "training": "68aee97ae63e2e260182f5c063726072aaab21b0a4ca14180b876298b20b1aad",
+      "withheld": 50
+    }
+  ],
+  "predictors": "ba1b1d018de341bbab7555b16e260a6a00bbab121ef9e48ab28c3f0d08bac7c6",
+  "source": {
+    "tools/r38/force38.py": "3eebc3c762cf2a083e3334b6a1597258f8b94699ecf7b4a375a659a135769f88",
+    "tools/r38/force_offset38.py": "fdd9d35772ea080a2fe1c35b03f0dcc78bcbb407f15aff932c9d0153299916f1",
+    "tools/r38/force_oof38.py": "e30e98014309c1b0deb245491ed5b9b7d6a4939dc971a89be1abddd417c60505",
+    "tools/r38/latent_train38.py": "0b4677299aaadd33921b9e8fb266bdcaa54f8c45cdc8d36796fee08019c2d0f5",
+    "tools/r39/exclusion39.py": "86d5e245eb1580deb48e582808281056a71eb3ab2393df0faf03d8e925b0c005",
+    "tools/r39/exclusion_score39.py": "9c6e0ad71fdf62e320877987aab996723c568403046320a4dfa42927990b2b73",
+    "tools/r39/free_data39.py": "350e9fb659d09d31861271fed637994770b0b08fca84af3a01778bcf48d97c90",
+    "tools/r39/free_fit39.py": "baf1fe58d89c7df2a9dfff3586bdb36f6bc5360f7e0ffba1c96499e5be7ec066",
+    "tools/r39/free_score39.py": "11337f09d16f903dc27e928448127e2ffa6f60b5c3a52c433ac754bb4867cc5a",
+    "tools/r39/omx39.py": "0220deb4996f489877926e43571eb8ebd56f00f0aac21c962a819541b2aaa67e",
+    "tools/r39/paired_decompose39.py": "16efeef2622b6544141d2291bc525d7ca14e1aaba2c33a65605ef398734055b4",
+    "tools/r39/paired_fit39.py": "65c736782c26595c1d11921bb3af2723c2d85539d31edd184f752ef614b5798b",
+    "tools/r39/quiet39.py": "939816053fedf0e6fca78068cae823d7c72ae3dd96085c5e736de80ffa5d28ef"
+  }
+}

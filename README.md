@@ -1,6 +1,6 @@
 # ActuatorScope
 
-**AS-R39AB4 · 2026-12-27**　7,798,784 条完整候选。主动相对同样读包的直接法仅 45/4,096 个父换前缀，五项主判均未满足。最大互信息使估力更准却增加负担。 [本项依据](experiments/r39/preparation_result.md) · [当前进度](experiments/r39/README.md)
+**AS-R39R18 · 2026-12-27**　270 份 Transformer 已完成。保持命令、遮住末六行状态使接触误差 1.74424 降到 1.59951 N，42/48 条改善。空载误激活增大，仍不及 R6。 [本项依据](experiments/r39/exclusion_result.md) · [当前进度](experiments/r39/README.md)
 
 见 [ABC 目标与执行顺序](experiments/r39/README.md)、[历史与原始分母](experiments/r39/history.md) 和 [R38 同前缀勘误](experiments/r38/prefix_u.md)。原始 U12 与 M 递归表须按更正值解释。正式封存、实物接入及新采集仍关闭。旧版的计划与暂停只对应当时批次。
 
