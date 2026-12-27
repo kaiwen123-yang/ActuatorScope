@@ -1,6 +1,6 @@
 # ActuatorScope 协作约定
 
-**AS-R39C7 · 2026-12-27**　延后八拍在独立 4,096 父上通过 16/16 项。较同等等待的屏蔽版增负担率低 4.68 个百分点，合格改善多 0.01746 mrad；较立即 strict03 损失约 79%。 [本项依据](experiments/r39/delay_result.md) · [当前进度](experiments/r39/README.md)
+**AS-R39Q1 · 2026-12-27**　保留等待八拍的原策略，按首次决策选择是否早动。旧 C7 只作开发训练，新设 16,384 个父，选择、复查和四驱动分别核验。 [本项依据](experiments/r39/early_plan.md) · [当前进度](experiments/r39/README.md)
 
 见 [ABC 目标与执行顺序](experiments/r39/README.md)、[历史与原始分母](experiments/r39/history.md) 和 [R38 同前缀勘误](experiments/r38/prefix_u.md)。原始 U12 与 M 递归表须按更正值解释。正式封存、实物接入及新采集仍关闭。旧版的计划与暂停只对应当时批次。
 
