@@ -1,0 +1,13 @@
+{
+  "blocked": [],
+  "bytes": 88623,
+  "edges": 0,
+  "failed": [],
+  "files": 4,
+  "graph": "noisetotals",
+  "sha": "6aed0c5e9e44531976ebc1d1024977d898325d611c8c8e5f6c3a314c25f18b09",
+  "success": 1,
+  "tickets": {
+    "results": "72d8ab4e347c3e072c82d82d469242e0e851665a87710941e1663da0df58ba72"
+  }
+}

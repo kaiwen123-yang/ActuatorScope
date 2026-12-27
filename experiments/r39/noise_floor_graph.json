@@ -1,0 +1,21 @@
+{
+  "blocked": [],
+  "bytes": 198902635,
+  "edges": 8,
+  "failed": [],
+  "files": 17,
+  "graph": "noisefloor",
+  "sha": "fa1b1b6384a1485caa3a31333e85e976f7cf40f0b5c883836b1bf8d917080eb2",
+  "success": 9,
+  "tickets": {
+    "loop0": "77f256d97b76cf97aeee21e60a097e926b4b23ea045f09d70c02f535943b9a17",
+    "loop1": "b1d5a6dbfca202c8833975a7561bd20847b0c1d3b4417b152cb9151f7826a191",
+    "loop2": "26b3aab271ab9d5642cbea054ce0020122c5b2c5256bdec14bde7932ba1c3b42",
+    "loop3": "ad3f25a64acf0e671c0401bad44637df4bace67c354fb6b9a3943d641458668f",
+    "loop4": "0239dd7d88619c3dbdb83d60344da8698b0a4e07dd67cd3c6f280893065ef82c",
+    "loop5": "3a7c4c833775347c38d73f3b979672618ecac5d453a1ac702fce5bffacba987f",
+    "loop6": "f1068e84e4d0ef0f724479cd79375c8b4cb48c523ac2a7eb32bfed25a50d0039",
+    "loop7": "348b922bbd757322d9a3017cb36186661dd9e5225dee0cb679aca7af157ee8cf",
+    "seal": "95893aeb8bb456908e6350fe39f7c4eff7c5b6221a27f0918a3be2b7ac5bedf0"
+  }
+}
