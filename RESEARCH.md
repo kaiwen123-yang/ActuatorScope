@@ -1,6 +1,6 @@
 # 在发指令以前，预报电机会怎样带动负载
 
-**AS-R39Q2 · 2026-12-27**　新增 16,384 个正式开发父和 64 个先导。九个估计器共 13,824 次更新，先锁 41 项，再按父实际发令。 [本项依据](experiments/r39/early_run.md) · [当前进度](experiments/r39/README.md)
+**AS-R39W3 · 2026-12-27**　过去总作用和当前轴矩的时间与物理量都不同。固定 P19 过去 100 行，六种同宽时序估计器、保持和线性回归分别核验。 [本项依据](experiments/r39/instant_plan.md) · [当前进度](experiments/r39/README.md)
 
 见 [ABC 目标与执行顺序](experiments/r39/README.md)、[历史与原始分母](experiments/r39/history.md) 和 [R38 同前缀勘误](experiments/r38/prefix_u.md)。原始 U12 与 M 递归表须按更正值解释。正式封存、实物接入及新采集仍关闭。旧版的计划与暂停只对应当时批次。
 
