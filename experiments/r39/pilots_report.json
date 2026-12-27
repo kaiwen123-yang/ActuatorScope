@@ -1,0 +1,23 @@
+{
+  "blocked": [],
+  "bytes": 25204,
+  "edges": 0,
+  "failed": [
+    "single"
+  ],
+  "files": 9,
+  "graph": "pilots",
+  "sha": "a974f46d2e8d53ea5ae62ca77aacc0976a90a4b00e52d4494e3c5ea922c7dcf9",
+  "success": 9,
+  "tickets": {
+    "direct": "99ce1c74fc9d24b089d2b8e94631b90c2a0ff7fd284177fda47036ce4694ac8d",
+    "joint": "e13f8fa550cc25b6a31d611b3eeb5601d200c563664d846c881537d0b218e74a",
+    "neural": "e152ebf2f25c63ebabddb4cd9b0e99cf826b81a4e986b725fc2aced5053fceea",
+    "never": "8ebecc51ad5e4228882c27d8db977a54433894093b246effa4d01b5aa3a038dc",
+    "nodiff": "cf5f5b655e3671faf42abe7d20e283d47a72706d723072d3447256e0294089b2",
+    "origin": "3ca2da3194a113202bbcfac9bc70e561c4680938b5cba88f812b9ee1bf5e698c",
+    "reset": "2cb6a24e798c5a078e1c0d765826e716e4d96f50b1c7cd442145ba127dca2548",
+    "separate": "909cc76cce23a2a1ef60e4732895f6134bc81e9d0762d4417de479209a17a1d0",
+    "uncond": "4cc50204ab80d3898def62d5362a3de892cef4a8ba35f950381fda5593963e12"
+  }
+}

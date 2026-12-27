@@ -1,0 +1,22 @@
+{
+  "blocked": [],
+  "bytes": 28133,
+  "edges": 0,
+  "failed": [],
+  "files": 10,
+  "graph": "pilots2",
+  "sha": "62e6cf41f0c059a42b255fafe5f958847aca39653878ae08c2315455099e69ae",
+  "success": 10,
+  "tickets": {
+    "direct": "4b296de307c4c2c8ccc5e1a4909f697891f35afd6c80bca87dc111028c72a731",
+    "joint": "8061aed17d10433534dc6d8619bef7a7516b434ad4349a3bc6c886d028f96a10",
+    "neural": "e585f6e773b71b755865cfdb7454a3ee271905802747d7420f05355e8c4923a2",
+    "never": "98029ddd06c8d3b9239891cd50ac1c453b9ca31455f14b1eebddac8c0dc812f4",
+    "nodiff": "63ce78836400c367b6ee69de3dd2b24c91908b7ff09e1f8598b4e58b6232e8da",
+    "origin": "c6f73e07afeca8d9bea4501e4d9d33b7b6f9ebad701425cdfedcb249b35ec92e",
+    "reset": "24c6094c8af4793e11c040db53161b9421a5bf21deb27a397a5e13ebd3b537d0",
+    "separate": "326cec6bd22a0af73c65bfc9b140f67f512fb27bc662b03f4a53453ff7abce1f",
+    "single": "b4e5a52baf61943f2b4b01f14d003e424c82ff764ea3a0f5ae19c9d6ec29e8aa",
+    "uncond": "2167f090e248547645e526bbf95ce4f45ad654d58b152047149d21d9989f773c"
+  }
+}

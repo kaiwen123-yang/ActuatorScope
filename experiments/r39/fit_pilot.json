@@ -1,0 +1,632 @@
+[
+  {
+    "capture": {
+      "160": [
+        1.2200325727462769e-07,
+        0.0,
+        0.0
+      ],
+      "224": [
+        4.470348358154297e-08,
+        0.0,
+        0.0
+      ]
+    },
+    "mib": [
+      3285,
+      9512
+    ],
+    "parameters": 1199217,
+    "recipe": {
+      "batch": 512,
+      "clip": 3.0,
+      "epochs": 12,
+      "graph": true,
+      "labels": "5d26cc459333dbd2d1c5da8e693899bac89805fd0eb47ae4ec1f287112029c68",
+      "method": "direct",
+      "model": "memory",
+      "order_start": 44,
+      "peak": [
+        0.00012,
+        0.0007
+      ],
+      "seed": 6101,
+      "start": "3dcb47d4e077737071a01dc48782b80a87c5da70775886ac80e2d8fe146f8027",
+      "steps": 256,
+      "tf32": false,
+      "warm": 256,
+      "weight_decay": 0.006
+    },
+    "resume_max": 2.9802322387695312e-08,
+    "seconds": 2.618356015533209,
+    "source": {
+      "tools/r37/laws37.py": "c9c8ed3001301d9b96eb7cf03bfe09621f7dd89da9fc91ec611eec29c82cf895",
+      "tools/r38/latent38.cu": "89ae741189a5c8a5b7d640a7ff4be6aa0ccf50f9c598533a619e60df9771a9c9",
+      "tools/r38/latent_observer38.py": "c7f3c49495779d99c0f8d5bc2e8fb1754477f22d15979b811d2909176963938e",
+      "tools/r38/latent_train38.py": "0b4677299aaadd33921b9e8fb266bdcaa54f8c45cdc8d36796fee08019c2d0f5",
+      "tools/r38/memory_check38.py": "c7d176d53d1063ba77e3718b247211e86346221cdb3d4e5f54bbd6a6fed71ed3",
+      "tools/r38/memory_interface38.py": "da2d9b205b523ed5cababcd237dacd0447fd6a746634fd55e8140fc28de7f2ff",
+      "tools/r38/memory_observer38.py": "d5415f520b27b8b8f62955e4ac8f2df6d087b09cdf33f0d07d43a25fd6d6e404",
+      "tools/r38/memory_physics38.py": "3446e81697c461a9a01809a624699e203e69444b7930d25ff232ef6ad6edd875",
+      "tools/r38/memory_train38.py": "c8cc8214641c4cb1669edc5395187a8899ac08671669dc970775658c3f812e69",
+      "tools/r38/program_check38.py": "c2eae2895f2f69a69978602eff646f56a30cc21172b8f6d748d0f95822af68c4",
+      "tools/r38/program_data38.py": "f9842a60e3eb0dc57c2d01caf576ada1d3613d85d0cda2413560cc811df15b66",
+      "tools/r38/program_mechanics38.py": "c04126c3dd3a544c81742996507fe86fe3b8f965c68b7a3f23d85d070616d80c",
+      "tools/r38/program_observer38.py": "cc1c797d3aa19a75fc21d7923b2931d7e661120ad6963b8fff783a9b39de2a7c",
+      "tools/r38/program_train38.py": "9751394ecaf61ff804043363a99e96057d31095ee33f2cd0c4b20fa4b5afe1cd",
+      "tools/r39/base39.py": "8b2e325db26e3430bbcfac34717ca01ce2d6c12e4294a46992e64355309cd187",
+      "tools/r39/joint39.py": "b313191c05c051cffc92549a5331d32fa6ff80d9abf7712b82cb0528bfab80fa",
+      "tools/r39/objective39.py": "e5f85575bb9dd61c9876f76691ba1dfe4e6b6ada89b7a310f0e558218a3358ae",
+      "tools/r39/servo39.py": "3a405154578dd8ab7125c0f063315dfb43973776feb4b73eaae7f58c181a8671",
+      "tools/r39/teacher39.py": "14f48112861761fb6380544293c0f71d9c668f240abf9fe6111d5f74df8ed464",
+      "tools/r39/train39.py": "dabb164213c0dc2ad751982f346ced47458dd223c42703365a54ec6874317eb5"
+    }
+  },
+  {
+    "capture": {
+      "160": [
+        8.009374141693115e-08,
+        0.0,
+        0.0
+      ],
+      "224": [
+        5.960464477539063e-08,
+        0.0,
+        0.0
+      ]
+    },
+    "mib": [
+      3285,
+      9512
+    ],
+    "parameters": 1199217,
+    "recipe": {
+      "batch": 512,
+      "clip": 3.0,
+      "epochs": 12,
+      "graph": true,
+      "labels": "5d26cc459333dbd2d1c5da8e693899bac89805fd0eb47ae4ec1f287112029c68",
+      "method": "joint",
+      "model": "memory",
+      "order_start": 44,
+      "peak": [
+        0.00012,
+        0.0007
+      ],
+      "seed": 6101,
+      "start": "3dcb47d4e077737071a01dc48782b80a87c5da70775886ac80e2d8fe146f8027",
+      "steps": 256,
+      "tf32": false,
+      "warm": 256,
+      "weight_decay": 0.006
+    },
+    "resume_max": 2.9802322387695312e-08,
+    "seconds": 2.176455579698086,
+    "source": {
+      "tools/r37/laws37.py": "c9c8ed3001301d9b96eb7cf03bfe09621f7dd89da9fc91ec611eec29c82cf895",
+      "tools/r38/latent38.cu": "89ae741189a5c8a5b7d640a7ff4be6aa0ccf50f9c598533a619e60df9771a9c9",
+      "tools/r38/latent_observer38.py": "c7f3c49495779d99c0f8d5bc2e8fb1754477f22d15979b811d2909176963938e",
+      "tools/r38/latent_train38.py": "0b4677299aaadd33921b9e8fb266bdcaa54f8c45cdc8d36796fee08019c2d0f5",
+      "tools/r38/memory_check38.py": "c7d176d53d1063ba77e3718b247211e86346221cdb3d4e5f54bbd6a6fed71ed3",
+      "tools/r38/memory_interface38.py": "da2d9b205b523ed5cababcd237dacd0447fd6a746634fd55e8140fc28de7f2ff",
+      "tools/r38/memory_observer38.py": "d5415f520b27b8b8f62955e4ac8f2df6d087b09cdf33f0d07d43a25fd6d6e404",
+      "tools/r38/memory_physics38.py": "3446e81697c461a9a01809a624699e203e69444b7930d25ff232ef6ad6edd875",
+      "tools/r38/memory_train38.py": "c8cc8214641c4cb1669edc5395187a8899ac08671669dc970775658c3f812e69",
+      "tools/r38/program_check38.py": "c2eae2895f2f69a69978602eff646f56a30cc21172b8f6d748d0f95822af68c4",
+      "tools/r38/program_data38.py": "f9842a60e3eb0dc57c2d01caf576ada1d3613d85d0cda2413560cc811df15b66",
+      "tools/r38/program_mechanics38.py": "c04126c3dd3a544c81742996507fe86fe3b8f965c68b7a3f23d85d070616d80c",
+      "tools/r38/program_observer38.py": "cc1c797d3aa19a75fc21d7923b2931d7e661120ad6963b8fff783a9b39de2a7c",
+      "tools/r38/program_train38.py": "9751394ecaf61ff804043363a99e96057d31095ee33f2cd0c4b20fa4b5afe1cd",
+      "tools/r39/base39.py": "8b2e325db26e3430bbcfac34717ca01ce2d6c12e4294a46992e64355309cd187",
+      "tools/r39/joint39.py": "b313191c05c051cffc92549a5331d32fa6ff80d9abf7712b82cb0528bfab80fa",
+      "tools/r39/objective39.py": "e5f85575bb9dd61c9876f76691ba1dfe4e6b6ada89b7a310f0e558218a3358ae",
+      "tools/r39/servo39.py": "3a405154578dd8ab7125c0f063315dfb43973776feb4b73eaae7f58c181a8671",
+      "tools/r39/teacher39.py": "14f48112861761fb6380544293c0f71d9c668f240abf9fe6111d5f74df8ed464",
+      "tools/r39/train39.py": "dabb164213c0dc2ad751982f346ced47458dd223c42703365a54ec6874317eb5"
+    }
+  },
+  {
+    "capture": {
+      "160": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "224": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "mib": [
+      4598,
+      14254
+    ],
+    "parameters": 1301824,
+    "recipe": {
+      "batch": 512,
+      "clip": 3.0,
+      "epochs": 12,
+      "graph": true,
+      "labels": "5d26cc459333dbd2d1c5da8e693899bac89805fd0eb47ae4ec1f287112029c68",
+      "method": "neural",
+      "model": "neural",
+      "order_start": 44,
+      "peak": [
+        0.00012,
+        0.0007
+      ],
+      "seed": 6101,
+      "start": "3f640ef6f7468825862132b439eef46fe0252f961526984d68637a1711878dcd",
+      "steps": 256,
+      "tf32": false,
+      "warm": 256,
+      "weight_decay": 0.006
+    },
+    "resume_max": 0.0,
+    "seconds": 2.670242227613926,
+    "source": {
+      "tools/r37/laws37.py": "c9c8ed3001301d9b96eb7cf03bfe09621f7dd89da9fc91ec611eec29c82cf895",
+      "tools/r38/latent38.cu": "89ae741189a5c8a5b7d640a7ff4be6aa0ccf50f9c598533a619e60df9771a9c9",
+      "tools/r38/latent_observer38.py": "c7f3c49495779d99c0f8d5bc2e8fb1754477f22d15979b811d2909176963938e",
+      "tools/r38/latent_train38.py": "0b4677299aaadd33921b9e8fb266bdcaa54f8c45cdc8d36796fee08019c2d0f5",
+      "tools/r38/memory_check38.py": "c7d176d53d1063ba77e3718b247211e86346221cdb3d4e5f54bbd6a6fed71ed3",
+      "tools/r38/memory_interface38.py": "da2d9b205b523ed5cababcd237dacd0447fd6a746634fd55e8140fc28de7f2ff",
+      "tools/r38/memory_observer38.py": "d5415f520b27b8b8f62955e4ac8f2df6d087b09cdf33f0d07d43a25fd6d6e404",
+      "tools/r38/memory_physics38.py": "3446e81697c461a9a01809a624699e203e69444b7930d25ff232ef6ad6edd875",
+      "tools/r38/memory_train38.py": "c8cc8214641c4cb1669edc5395187a8899ac08671669dc970775658c3f812e69",
+      "tools/r38/program_check38.py": "c2eae2895f2f69a69978602eff646f56a30cc21172b8f6d748d0f95822af68c4",
+      "tools/r38/program_data38.py": "f9842a60e3eb0dc57c2d01caf576ada1d3613d85d0cda2413560cc811df15b66",
+      "tools/r38/program_mechanics38.py": "c04126c3dd3a544c81742996507fe86fe3b8f965c68b7a3f23d85d070616d80c",
+      "tools/r38/program_observer38.py": "cc1c797d3aa19a75fc21d7923b2931d7e661120ad6963b8fff783a9b39de2a7c",
+      "tools/r38/program_train38.py": "9751394ecaf61ff804043363a99e96057d31095ee33f2cd0c4b20fa4b5afe1cd",
+      "tools/r39/base39.py": "8b2e325db26e3430bbcfac34717ca01ce2d6c12e4294a46992e64355309cd187",
+      "tools/r39/joint39.py": "b313191c05c051cffc92549a5331d32fa6ff80d9abf7712b82cb0528bfab80fa",
+      "tools/r39/objective39.py": "e5f85575bb9dd61c9876f76691ba1dfe4e6b6ada89b7a310f0e558218a3358ae",
+      "tools/r39/servo39.py": "3a405154578dd8ab7125c0f063315dfb43973776feb4b73eaae7f58c181a8671",
+      "tools/r39/teacher39.py": "14f48112861761fb6380544293c0f71d9c668f240abf9fe6111d5f74df8ed464",
+      "tools/r39/train39.py": "dabb164213c0dc2ad751982f346ced47458dd223c42703365a54ec6874317eb5"
+    }
+  },
+  {
+    "capture": {
+      "160": [
+        7.078051567077637e-08,
+        0.0,
+        2.384185791015625e-07
+      ],
+      "224": [
+        5.960464477539063e-08,
+        0.0,
+        0.0
+      ]
+    },
+    "mib": [
+      3285,
+      9556
+    ],
+    "parameters": 1199217,
+    "recipe": {
+      "batch": 512,
+      "clip": 3.0,
+      "epochs": 12,
+      "graph": true,
+      "labels": "5d26cc459333dbd2d1c5da8e693899bac89805fd0eb47ae4ec1f287112029c68",
+      "method": "never",
+      "model": "nodiff",
+      "order_start": 44,
+      "peak": [
+        0.00012,
+        0.0007
+      ],
+      "seed": 6101,
+      "start": "67f300bcbc38b12cc7bc8db0bbb9aefdc3c4ec079b2ccb9fd5b7506e6ebbc4b6",
+      "steps": 256,
+      "tf32": false,
+      "warm": 256,
+      "weight_decay": 0.006
+    },
+    "resume_max": 1.4901161193847656e-08,
+    "seconds": 3.2136667165905237,
+    "source": {
+      "tools/r37/laws37.py": "c9c8ed3001301d9b96eb7cf03bfe09621f7dd89da9fc91ec611eec29c82cf895",
+      "tools/r38/latent38.cu": "89ae741189a5c8a5b7d640a7ff4be6aa0ccf50f9c598533a619e60df9771a9c9",
+      "tools/r38/latent_observer38.py": "c7f3c49495779d99c0f8d5bc2e8fb1754477f22d15979b811d2909176963938e",
+      "tools/r38/latent_train38.py": "0b4677299aaadd33921b9e8fb266bdcaa54f8c45cdc8d36796fee08019c2d0f5",
+      "tools/r38/memory_check38.py": "c7d176d53d1063ba77e3718b247211e86346221cdb3d4e5f54bbd6a6fed71ed3",
+      "tools/r38/memory_interface38.py": "da2d9b205b523ed5cababcd237dacd0447fd6a746634fd55e8140fc28de7f2ff",
+      "tools/r38/memory_observer38.py": "d5415f520b27b8b8f62955e4ac8f2df6d087b09cdf33f0d07d43a25fd6d6e404",
+      "tools/r38/memory_physics38.py": "3446e81697c461a9a01809a624699e203e69444b7930d25ff232ef6ad6edd875",
+      "tools/r38/memory_train38.py": "c8cc8214641c4cb1669edc5395187a8899ac08671669dc970775658c3f812e69",
+      "tools/r38/program_check38.py": "c2eae2895f2f69a69978602eff646f56a30cc21172b8f6d748d0f95822af68c4",
+      "tools/r38/program_data38.py": "f9842a60e3eb0dc57c2d01caf576ada1d3613d85d0cda2413560cc811df15b66",
+      "tools/r38/program_mechanics38.py": "c04126c3dd3a544c81742996507fe86fe3b8f965c68b7a3f23d85d070616d80c",
+      "tools/r38/program_observer38.py": "cc1c797d3aa19a75fc21d7923b2931d7e661120ad6963b8fff783a9b39de2a7c",
+      "tools/r38/program_train38.py": "9751394ecaf61ff804043363a99e96057d31095ee33f2cd0c4b20fa4b5afe1cd",
+      "tools/r39/base39.py": "8b2e325db26e3430bbcfac34717ca01ce2d6c12e4294a46992e64355309cd187",
+      "tools/r39/joint39.py": "b313191c05c051cffc92549a5331d32fa6ff80d9abf7712b82cb0528bfab80fa",
+      "tools/r39/objective39.py": "e5f85575bb9dd61c9876f76691ba1dfe4e6b6ada89b7a310f0e558218a3358ae",
+      "tools/r39/servo39.py": "3a405154578dd8ab7125c0f063315dfb43973776feb4b73eaae7f58c181a8671",
+      "tools/r39/teacher39.py": "14f48112861761fb6380544293c0f71d9c668f240abf9fe6111d5f74df8ed464",
+      "tools/r39/train39.py": "dabb164213c0dc2ad751982f346ced47458dd223c42703365a54ec6874317eb5"
+    }
+  },
+  {
+    "capture": {
+      "160": [
+        8.195638656616211e-08,
+        0.0,
+        0.0
+      ],
+      "224": [
+        3.725290298461914e-08,
+        0.0,
+        0.0
+      ]
+    },
+    "mib": [
+      3285,
+      9556
+    ],
+    "parameters": 1199217,
+    "recipe": {
+      "batch": 512,
+      "clip": 3.0,
+      "epochs": 12,
+      "graph": true,
+      "labels": "5d26cc459333dbd2d1c5da8e693899bac89805fd0eb47ae4ec1f287112029c68",
+      "method": "nodiff",
+      "model": "memory",
+      "order_start": 44,
+      "peak": [
+        0.00012,
+        0.0007
+      ],
+      "seed": 6101,
+      "start": "3dcb47d4e077737071a01dc48782b80a87c5da70775886ac80e2d8fe146f8027",
+      "steps": 256,
+      "tf32": false,
+      "warm": 256,
+      "weight_decay": 0.006
+    },
+    "resume_max": 1.4901161193847656e-08,
+    "seconds": 2.800283519551158,
+    "source": {
+      "tools/r37/laws37.py": "c9c8ed3001301d9b96eb7cf03bfe09621f7dd89da9fc91ec611eec29c82cf895",
+      "tools/r38/latent38.cu": "89ae741189a5c8a5b7d640a7ff4be6aa0ccf50f9c598533a619e60df9771a9c9",
+      "tools/r38/latent_observer38.py": "c7f3c49495779d99c0f8d5bc2e8fb1754477f22d15979b811d2909176963938e",
+      "tools/r38/latent_train38.py": "0b4677299aaadd33921b9e8fb266bdcaa54f8c45cdc8d36796fee08019c2d0f5",
+      "tools/r38/memory_check38.py": "c7d176d53d1063ba77e3718b247211e86346221cdb3d4e5f54bbd6a6fed71ed3",
+      "tools/r38/memory_interface38.py": "da2d9b205b523ed5cababcd237dacd0447fd6a746634fd55e8140fc28de7f2ff",
+      "tools/r38/memory_observer38.py": "d5415f520b27b8b8f62955e4ac8f2df6d087b09cdf33f0d07d43a25fd6d6e404",
+      "tools/r38/memory_physics38.py": "3446e81697c461a9a01809a624699e203e69444b7930d25ff232ef6ad6edd875",
+      "tools/r38/memory_train38.py": "c8cc8214641c4cb1669edc5395187a8899ac08671669dc970775658c3f812e69",
+      "tools/r38/program_check38.py": "c2eae2895f2f69a69978602eff646f56a30cc21172b8f6d748d0f95822af68c4",
+      "tools/r38/program_data38.py": "f9842a60e3eb0dc57c2d01caf576ada1d3613d85d0cda2413560cc811df15b66",
+      "tools/r38/program_mechanics38.py": "c04126c3dd3a544c81742996507fe86fe3b8f965c68b7a3f23d85d070616d80c",
+      "tools/r38/program_observer38.py": "cc1c797d3aa19a75fc21d7923b2931d7e661120ad6963b8fff783a9b39de2a7c",
+      "tools/r38/program_train38.py": "9751394ecaf61ff804043363a99e96057d31095ee33f2cd0c4b20fa4b5afe1cd",
+      "tools/r39/base39.py": "8b2e325db26e3430bbcfac34717ca01ce2d6c12e4294a46992e64355309cd187",
+      "tools/r39/joint39.py": "b313191c05c051cffc92549a5331d32fa6ff80d9abf7712b82cb0528bfab80fa",
+      "tools/r39/objective39.py": "e5f85575bb9dd61c9876f76691ba1dfe4e6b6ada89b7a310f0e558218a3358ae",
+      "tools/r39/servo39.py": "3a405154578dd8ab7125c0f063315dfb43973776feb4b73eaae7f58c181a8671",
+      "tools/r39/teacher39.py": "14f48112861761fb6380544293c0f71d9c668f240abf9fe6111d5f74df8ed464",
+      "tools/r39/train39.py": "dabb164213c0dc2ad751982f346ced47458dd223c42703365a54ec6874317eb5"
+    }
+  },
+  {
+    "capture": {
+      "160": [
+        7.078051567077637e-08,
+        0.0,
+        0.0
+      ],
+      "224": [
+        5.960464477539063e-08,
+        0.0,
+        0.0
+      ]
+    },
+    "mib": [
+      3285,
+      9524
+    ],
+    "parameters": 1199217,
+    "recipe": {
+      "batch": 512,
+      "clip": 3.0,
+      "epochs": 12,
+      "graph": true,
+      "labels": "5d26cc459333dbd2d1c5da8e693899bac89805fd0eb47ae4ec1f287112029c68",
+      "method": "origin",
+      "model": "memory",
+      "order_start": 44,
+      "peak": [
+        0.00012,
+        0.0007
+      ],
+      "seed": 6101,
+      "start": "3dcb47d4e077737071a01dc48782b80a87c5da70775886ac80e2d8fe146f8027",
+      "steps": 256,
+      "tf32": false,
+      "warm": 256,
+      "weight_decay": 0.006
+    },
+    "resume_max": 1.4901161193847656e-08,
+    "seconds": 3.8896696772426367,
+    "source": {
+      "tools/r37/laws37.py": "c9c8ed3001301d9b96eb7cf03bfe09621f7dd89da9fc91ec611eec29c82cf895",
+      "tools/r38/latent38.cu": "89ae741189a5c8a5b7d640a7ff4be6aa0ccf50f9c598533a619e60df9771a9c9",
+      "tools/r38/latent_observer38.py": "c7f3c49495779d99c0f8d5bc2e8fb1754477f22d15979b811d2909176963938e",
+      "tools/r38/latent_train38.py": "0b4677299aaadd33921b9e8fb266bdcaa54f8c45cdc8d36796fee08019c2d0f5",
+      "tools/r38/memory_check38.py": "c7d176d53d1063ba77e3718b247211e86346221cdb3d4e5f54bbd6a6fed71ed3",
+      "tools/r38/memory_interface38.py": "da2d9b205b523ed5cababcd237dacd0447fd6a746634fd55e8140fc28de7f2ff",
+      "tools/r38/memory_observer38.py": "d5415f520b27b8b8f62955e4ac8f2df6d087b09cdf33f0d07d43a25fd6d6e404",
+      "tools/r38/memory_physics38.py": "3446e81697c461a9a01809a624699e203e69444b7930d25ff232ef6ad6edd875",
+      "tools/r38/memory_train38.py": "c8cc8214641c4cb1669edc5395187a8899ac08671669dc970775658c3f812e69",
+      "tools/r38/program_check38.py": "c2eae2895f2f69a69978602eff646f56a30cc21172b8f6d748d0f95822af68c4",
+      "tools/r38/program_data38.py": "f9842a60e3eb0dc57c2d01caf576ada1d3613d85d0cda2413560cc811df15b66",
+      "tools/r38/program_mechanics38.py": "c04126c3dd3a544c81742996507fe86fe3b8f965c68b7a3f23d85d070616d80c",
+      "tools/r38/program_observer38.py": "cc1c797d3aa19a75fc21d7923b2931d7e661120ad6963b8fff783a9b39de2a7c",
+      "tools/r38/program_train38.py": "9751394ecaf61ff804043363a99e96057d31095ee33f2cd0c4b20fa4b5afe1cd",
+      "tools/r39/base39.py": "8b2e325db26e3430bbcfac34717ca01ce2d6c12e4294a46992e64355309cd187",
+      "tools/r39/joint39.py": "b313191c05c051cffc92549a5331d32fa6ff80d9abf7712b82cb0528bfab80fa",
+      "tools/r39/objective39.py": "e5f85575bb9dd61c9876f76691ba1dfe4e6b6ada89b7a310f0e558218a3358ae",
+      "tools/r39/servo39.py": "3a405154578dd8ab7125c0f063315dfb43973776feb4b73eaae7f58c181a8671",
+      "tools/r39/teacher39.py": "14f48112861761fb6380544293c0f71d9c668f240abf9fe6111d5f74df8ed464",
+      "tools/r39/train39.py": "dabb164213c0dc2ad751982f346ced47458dd223c42703365a54ec6874317eb5"
+    }
+  },
+  {
+    "capture": {
+      "160": [
+        8.568167686462402e-08,
+        0.0,
+        0.0
+      ],
+      "224": [
+        4.470348358154297e-08,
+        0.0,
+        0.0
+      ]
+    },
+    "mib": [
+      3285,
+      9512
+    ],
+    "parameters": 1199217,
+    "recipe": {
+      "batch": 512,
+      "clip": 3.0,
+      "epochs": 12,
+      "graph": true,
+      "labels": "5d26cc459333dbd2d1c5da8e693899bac89805fd0eb47ae4ec1f287112029c68",
+      "method": "reset",
+      "model": "memory",
+      "order_start": 44,
+      "peak": [
+        0.00012,
+        0.0007
+      ],
+      "seed": 6101,
+      "start": "3dcb47d4e077737071a01dc48782b80a87c5da70775886ac80e2d8fe146f8027",
+      "steps": 256,
+      "tf32": false,
+      "warm": 256,
+      "weight_decay": 0.006
+    },
+    "resume_max": 1.4901161193847656e-08,
+    "seconds": 2.11645345762372,
+    "source": {
+      "tools/r37/laws37.py": "c9c8ed3001301d9b96eb7cf03bfe09621f7dd89da9fc91ec611eec29c82cf895",
+      "tools/r38/latent38.cu": "89ae741189a5c8a5b7d640a7ff4be6aa0ccf50f9c598533a619e60df9771a9c9",
+      "tools/r38/latent_observer38.py": "c7f3c49495779d99c0f8d5bc2e8fb1754477f22d15979b811d2909176963938e",
+      "tools/r38/latent_train38.py": "0b4677299aaadd33921b9e8fb266bdcaa54f8c45cdc8d36796fee08019c2d0f5",
+      "tools/r38/memory_check38.py": "c7d176d53d1063ba77e3718b247211e86346221cdb3d4e5f54bbd6a6fed71ed3",
+      "tools/r38/memory_interface38.py": "da2d9b205b523ed5cababcd237dacd0447fd6a746634fd55e8140fc28de7f2ff",
+      "tools/r38/memory_observer38.py": "d5415f520b27b8b8f62955e4ac8f2df6d087b09cdf33f0d07d43a25fd6d6e404",
+      "tools/r38/memory_physics38.py": "3446e81697c461a9a01809a624699e203e69444b7930d25ff232ef6ad6edd875",
+      "tools/r38/memory_train38.py": "c8cc8214641c4cb1669edc5395187a8899ac08671669dc970775658c3f812e69",
+      "tools/r38/program_check38.py": "c2eae2895f2f69a69978602eff646f56a30cc21172b8f6d748d0f95822af68c4",
+      "tools/r38/program_data38.py": "f9842a60e3eb0dc57c2d01caf576ada1d3613d85d0cda2413560cc811df15b66",
+      "tools/r38/program_mechanics38.py": "c04126c3dd3a544c81742996507fe86fe3b8f965c68b7a3f23d85d070616d80c",
+      "tools/r38/program_observer38.py": "cc1c797d3aa19a75fc21d7923b2931d7e661120ad6963b8fff783a9b39de2a7c",
+      "tools/r38/program_train38.py": "9751394ecaf61ff804043363a99e96057d31095ee33f2cd0c4b20fa4b5afe1cd",
+      "tools/r39/base39.py": "8b2e325db26e3430bbcfac34717ca01ce2d6c12e4294a46992e64355309cd187",
+      "tools/r39/joint39.py": "b313191c05c051cffc92549a5331d32fa6ff80d9abf7712b82cb0528bfab80fa",
+      "tools/r39/objective39.py": "e5f85575bb9dd61c9876f76691ba1dfe4e6b6ada89b7a310f0e558218a3358ae",
+      "tools/r39/servo39.py": "3a405154578dd8ab7125c0f063315dfb43973776feb4b73eaae7f58c181a8671",
+      "tools/r39/teacher39.py": "14f48112861761fb6380544293c0f71d9c668f240abf9fe6111d5f74df8ed464",
+      "tools/r39/train39.py": "dabb164213c0dc2ad751982f346ced47458dd223c42703365a54ec6874317eb5"
+    }
+  },
+  {
+    "capture": {
+      "160": [
+        6.891787052154541e-08,
+        0.0,
+        0.0
+      ],
+      "224": [
+        3.3527612686157227e-08,
+        0.0,
+        0.0
+      ]
+    },
+    "mib": [
+      3286,
+      9020
+    ],
+    "parameters": 1199217,
+    "recipe": {
+      "batch": 512,
+      "clip": 3.0,
+      "epochs": 12,
+      "graph": true,
+      "labels": "5d26cc459333dbd2d1c5da8e693899bac89805fd0eb47ae4ec1f287112029c68",
+      "method": "separate",
+      "model": "memory",
+      "order_start": 44,
+      "peak": [
+        0.00012,
+        0.0007
+      ],
+      "seed": 6101,
+      "start": "3dcb47d4e077737071a01dc48782b80a87c5da70775886ac80e2d8fe146f8027",
+      "steps": 256,
+      "tf32": false,
+      "warm": 256,
+      "weight_decay": 0.006
+    },
+    "resume_max": 1.4901161193847656e-08,
+    "seconds": 3.4647812489420176,
+    "source": {
+      "tools/r37/laws37.py": "c9c8ed3001301d9b96eb7cf03bfe09621f7dd89da9fc91ec611eec29c82cf895",
+      "tools/r38/latent38.cu": "89ae741189a5c8a5b7d640a7ff4be6aa0ccf50f9c598533a619e60df9771a9c9",
+      "tools/r38/latent_observer38.py": "c7f3c49495779d99c0f8d5bc2e8fb1754477f22d15979b811d2909176963938e",
+      "tools/r38/latent_train38.py": "0b4677299aaadd33921b9e8fb266bdcaa54f8c45cdc8d36796fee08019c2d0f5",
+      "tools/r38/memory_check38.py": "c7d176d53d1063ba77e3718b247211e86346221cdb3d4e5f54bbd6a6fed71ed3",
+      "tools/r38/memory_interface38.py": "da2d9b205b523ed5cababcd237dacd0447fd6a746634fd55e8140fc28de7f2ff",
+      "tools/r38/memory_observer38.py": "d5415f520b27b8b8f62955e4ac8f2df6d087b09cdf33f0d07d43a25fd6d6e404",
+      "tools/r38/memory_physics38.py": "3446e81697c461a9a01809a624699e203e69444b7930d25ff232ef6ad6edd875",
+      "tools/r38/memory_train38.py": "c8cc8214641c4cb1669edc5395187a8899ac08671669dc970775658c3f812e69",
+      "tools/r38/program_check38.py": "c2eae2895f2f69a69978602eff646f56a30cc21172b8f6d748d0f95822af68c4",
+      "tools/r38/program_data38.py": "f9842a60e3eb0dc57c2d01caf576ada1d3613d85d0cda2413560cc811df15b66",
+      "tools/r38/program_mechanics38.py": "c04126c3dd3a544c81742996507fe86fe3b8f965c68b7a3f23d85d070616d80c",
+      "tools/r38/program_observer38.py": "cc1c797d3aa19a75fc21d7923b2931d7e661120ad6963b8fff783a9b39de2a7c",
+      "tools/r38/program_train38.py": "9751394ecaf61ff804043363a99e96057d31095ee33f2cd0c4b20fa4b5afe1cd",
+      "tools/r39/base39.py": "8b2e325db26e3430bbcfac34717ca01ce2d6c12e4294a46992e64355309cd187",
+      "tools/r39/joint39.py": "b313191c05c051cffc92549a5331d32fa6ff80d9abf7712b82cb0528bfab80fa",
+      "tools/r39/objective39.py": "e5f85575bb9dd61c9876f76691ba1dfe4e6b6ada89b7a310f0e558218a3358ae",
+      "tools/r39/servo39.py": "3a405154578dd8ab7125c0f063315dfb43973776feb4b73eaae7f58c181a8671",
+      "tools/r39/teacher39.py": "14f48112861761fb6380544293c0f71d9c668f240abf9fe6111d5f74df8ed464",
+      "tools/r39/train39.py": "dabb164213c0dc2ad751982f346ced47458dd223c42703365a54ec6874317eb5"
+    }
+  },
+  {
+    "capture": {
+      "160": [
+        7.264316082000732e-08,
+        0.0,
+        2.384185791015625e-07
+      ],
+      "224": [
+        5.21540641784668e-08,
+        0.0,
+        0.0
+      ]
+    },
+    "mib": [
+      3286,
+      9108
+    ],
+    "parameters": 1199217,
+    "recipe": {
+      "batch": 512,
+      "clip": 3.0,
+      "epochs": 12,
+      "graph": true,
+      "labels": "5d26cc459333dbd2d1c5da8e693899bac89805fd0eb47ae4ec1f287112029c68",
+      "method": "single",
+      "model": "memory",
+      "order_start": 44,
+      "peak": [
+        0.00012,
+        0.0007
+      ],
+      "seed": 6101,
+      "start": "3dcb47d4e077737071a01dc48782b80a87c5da70775886ac80e2d8fe146f8027",
+      "steps": 256,
+      "tf32": false,
+      "warm": 256,
+      "weight_decay": 0.006
+    },
+    "resume_max": 1.4901161193847656e-08,
+    "seconds": 2.728552233427763,
+    "source": {
+      "tools/r37/laws37.py": "c9c8ed3001301d9b96eb7cf03bfe09621f7dd89da9fc91ec611eec29c82cf895",
+      "tools/r38/latent38.cu": "89ae741189a5c8a5b7d640a7ff4be6aa0ccf50f9c598533a619e60df9771a9c9",
+      "tools/r38/latent_observer38.py": "c7f3c49495779d99c0f8d5bc2e8fb1754477f22d15979b811d2909176963938e",
+      "tools/r38/latent_train38.py": "0b4677299aaadd33921b9e8fb266bdcaa54f8c45cdc8d36796fee08019c2d0f5",
+      "tools/r38/memory_check38.py": "c7d176d53d1063ba77e3718b247211e86346221cdb3d4e5f54bbd6a6fed71ed3",
+      "tools/r38/memory_interface38.py": "da2d9b205b523ed5cababcd237dacd0447fd6a746634fd55e8140fc28de7f2ff",
+      "tools/r38/memory_observer38.py": "d5415f520b27b8b8f62955e4ac8f2df6d087b09cdf33f0d07d43a25fd6d6e404",
+      "tools/r38/memory_physics38.py": "3446e81697c461a9a01809a624699e203e69444b7930d25ff232ef6ad6edd875",
+      "tools/r38/memory_train38.py": "c8cc8214641c4cb1669edc5395187a8899ac08671669dc970775658c3f812e69",
+      "tools/r38/program_check38.py": "c2eae2895f2f69a69978602eff646f56a30cc21172b8f6d748d0f95822af68c4",
+      "tools/r38/program_data38.py": "f9842a60e3eb0dc57c2d01caf576ada1d3613d85d0cda2413560cc811df15b66",
+      "tools/r38/program_mechanics38.py": "c04126c3dd3a544c81742996507fe86fe3b8f965c68b7a3f23d85d070616d80c",
+      "tools/r38/program_observer38.py": "cc1c797d3aa19a75fc21d7923b2931d7e661120ad6963b8fff783a9b39de2a7c",
+      "tools/r38/program_train38.py": "9751394ecaf61ff804043363a99e96057d31095ee33f2cd0c4b20fa4b5afe1cd",
+      "tools/r39/base39.py": "8b2e325db26e3430bbcfac34717ca01ce2d6c12e4294a46992e64355309cd187",
+      "tools/r39/joint39.py": "b313191c05c051cffc92549a5331d32fa6ff80d9abf7712b82cb0528bfab80fa",
+      "tools/r39/objective39.py": "e5f85575bb9dd61c9876f76691ba1dfe4e6b6ada89b7a310f0e558218a3358ae",
+      "tools/r39/servo39.py": "3a405154578dd8ab7125c0f063315dfb43973776feb4b73eaae7f58c181a8671",
+      "tools/r39/teacher39.py": "14f48112861761fb6380544293c0f71d9c668f240abf9fe6111d5f74df8ed464",
+      "tools/r39/train39.py": "dabb164213c0dc2ad751982f346ced47458dd223c42703365a54ec6874317eb5"
+    }
+  },
+  {
+    "capture": {
+      "160": [
+        1.043081283569336e-07,
+        0.0,
+        0.0
+      ],
+      "224": [
+        5.21540641784668e-08,
+        0.0,
+        0.0
+      ]
+    },
+    "mib": [
+      3285,
+      9516
+    ],
+    "parameters": 1199217,
+    "recipe": {
+      "batch": 512,
+      "clip": 3.0,
+      "epochs": 12,
+      "graph": true,
+      "labels": "5d26cc459333dbd2d1c5da8e693899bac89805fd0eb47ae4ec1f287112029c68",
+      "method": "uncond",
+      "model": "memory",
+      "order_start": 44,
+      "peak": [
+        0.00012,
+        0.0007
+      ],
+      "seed": 6101,
+      "start": "3dcb47d4e077737071a01dc48782b80a87c5da70775886ac80e2d8fe146f8027",
+      "steps": 256,
+      "tf32": false,
+      "warm": 256,
+      "weight_decay": 0.006
+    },
+    "resume_max": 7.450580596923828e-09,
+    "seconds": 2.0492844749242067,
+    "source": {
+      "tools/r37/laws37.py": "c9c8ed3001301d9b96eb7cf03bfe09621f7dd89da9fc91ec611eec29c82cf895",
+      "tools/r38/latent38.cu": "89ae741189a5c8a5b7d640a7ff4be6aa0ccf50f9c598533a619e60df9771a9c9",
+      "tools/r38/latent_observer38.py": "c7f3c49495779d99c0f8d5bc2e8fb1754477f22d15979b811d2909176963938e",
+      "tools/r38/latent_train38.py": "0b4677299aaadd33921b9e8fb266bdcaa54f8c45cdc8d36796fee08019c2d0f5",
+      "tools/r38/memory_check38.py": "c7d176d53d1063ba77e3718b247211e86346221cdb3d4e5f54bbd6a6fed71ed3",
+      "tools/r38/memory_interface38.py": "da2d9b205b523ed5cababcd237dacd0447fd6a746634fd55e8140fc28de7f2ff",
+      "tools/r38/memory_observer38.py": "d5415f520b27b8b8f62955e4ac8f2df6d087b09cdf33f0d07d43a25fd6d6e404",
+      "tools/r38/memory_physics38.py": "3446e81697c461a9a01809a624699e203e69444b7930d25ff232ef6ad6edd875",
+      "tools/r38/memory_train38.py": "c8cc8214641c4cb1669edc5395187a8899ac08671669dc970775658c3f812e69",
+      "tools/r38/program_check38.py": "c2eae2895f2f69a69978602eff646f56a30cc21172b8f6d748d0f95822af68c4",
+      "tools/r38/program_data38.py": "f9842a60e3eb0dc57c2d01caf576ada1d3613d85d0cda2413560cc811df15b66",
+      "tools/r38/program_mechanics38.py": "c04126c3dd3a544c81742996507fe86fe3b8f965c68b7a3f23d85d070616d80c",
+      "tools/r38/program_observer38.py": "cc1c797d3aa19a75fc21d7923b2931d7e661120ad6963b8fff783a9b39de2a7c",
+      "tools/r38/program_train38.py": "9751394ecaf61ff804043363a99e96057d31095ee33f2cd0c4b20fa4b5afe1cd",
+      "tools/r39/base39.py": "8b2e325db26e3430bbcfac34717ca01ce2d6c12e4294a46992e64355309cd187",
+      "tools/r39/joint39.py": "b313191c05c051cffc92549a5331d32fa6ff80d9abf7712b82cb0528bfab80fa",
+      "tools/r39/objective39.py": "e5f85575bb9dd61c9876f76691ba1dfe4e6b6ada89b7a310f0e558218a3358ae",
+      "tools/r39/servo39.py": "3a405154578dd8ab7125c0f063315dfb43973776feb4b73eaae7f58c181a8671",
+      "tools/r39/teacher39.py": "14f48112861761fb6380544293c0f71d9c668f240abf9fe6111d5f74df8ed464",
+      "tools/r39/train39.py": "dabb164213c0dc2ad751982f346ced47458dd223c42703365a54ec6874317eb5"
+    }
+  }
+]
