@@ -1,0 +1,25 @@
+{
+  "rows": 4,
+  "source": {
+    "input": "f1ed79f1fcd1bc3aee7832daf32aecc38b33bf9a260319b7eec5f7500c8cc3df",
+    "tools/r37/laws37.py": "c9c8ed3001301d9b96eb7cf03bfe09621f7dd89da9fc91ec611eec29c82cf895",
+    "tools/r38/direction38.py": "8ca80f8ca2aa63162b493ac13faa43f814193feb72852a8f9b5f871afbe6fc4a",
+    "tools/r38/latent38.cu": "89ae741189a5c8a5b7d640a7ff4be6aa0ccf50f9c598533a619e60df9771a9c9",
+    "tools/r38/memory_observer38.py": "d5415f520b27b8b8f62955e4ac8f2df6d087b09cdf33f0d07d43a25fd6d6e404",
+    "tools/r38/memory_physics38.py": "3446e81697c461a9a01809a624699e203e69444b7930d25ff232ef6ad6edd875",
+    "tools/r38/program_mechanics38.py": "c04126c3dd3a544c81742996507fe86fe3b8f965c68b7a3f23d85d070616d80c",
+    "tools/r38/program_observer38.py": "cc1c797d3aa19a75fc21d7923b2931d7e661120ad6963b8fff783a9b39de2a7c",
+    "tools/r38/program_replay38.py": "03447e9b8981bf0e948fd123cd60f05f6f05119ed70ecb6d589767b797bd1fff",
+    "tools/r39/clock_data39.py": "6825559c4dc7defb50ec221ea6d376402b4b1c45c48e808fea12d16249de00da",
+    "tools/r39/device39.py": "222a578ebb9568d24d7a0896f5903ceffa6c17c72a702cefabc3195051788689",
+    "tools/r39/joint39.py": "b313191c05c051cffc92549a5331d32fa6ff80d9abf7712b82cb0528bfab80fa",
+    "tools/r39/loop39.py": "d569537704207c6dbcec67db820e6ce59b357c83693cfb48c54b4fa13d96f514",
+    "tools/r39/online39.py": "f04c64fe135de4a4b504aae3a4e0946f37ea048885707a41f9b8e976af25d4c1",
+    "tools/r39/service39.py": "345813bd77cd6fad2794b3df7de827750236dd5ff98d148a24624db733705d47",
+    "weights": {
+      "joint": "6877ed63ff22fe1982a833052a9d2091d8ef641e7906c7a8f8bc264e09ac8ff0",
+      "neural": "8b0be8d0ccb1a35e7d7c79a82d337c5c59117865b3ae7e477d1def83fb2220bf",
+      "single": "c47b51419b3964b72e2b9e72d54c6fb0e9276c7558c67c94cd7969d35a71ba6f"
+    }
+  }
+}

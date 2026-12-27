@@ -1,0 +1,18 @@
+{
+  "added": 256,
+  "pilot": 8,
+  "prior": 57536,
+  "profiles": [
+    "standard",
+    "variable",
+    "unknown",
+    "jitter"
+  ],
+  "sources": {
+    "timing_0": "a8f3f13aa3ba83bd3e187dd6b25f4a86125f6e7af84c7f598f57a224e70d60d0",
+    "timing_1": "d241234bc4ab145c2f5eeb25b7cd745a4a711218bad466c6984b5d38016f17ca",
+    "timing_2": "83860c865aff6ea0d698cd321946697da9742f8bd9452662adc2ddc465cbacaa",
+    "timing_3": "98fa277b3f3251ba60b1ddc04264c227ca68cf4d8d0ad9d4a313a7073d8794de"
+  },
+  "timed": 48
+}
