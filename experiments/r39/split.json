@@ -1,0 +1,199 @@
+{
+  "added": 12352,
+  "inputs": {
+    "cal0": "5e92f11ef089ccf0a75317397b5f0519db9e0266b4c45f50a39856c2b7421243",
+    "cal1": "06c4df362209d8b523b750f09078e1d9f2cb39a6a220561f80d0c45322d937c7",
+    "cal2": "2f0da6201f82f0e0507c31a9776ef6e5ccc882096162d14eeb8f59651273a29c",
+    "cal3": "d488c05b1839e2690e36022bae857eb5e0911fa8aeb7b2d14da69756739394ef",
+    "cal4": "ca0d63d41f819fee4db734c6cfe95b45a0801ccdf5a03f82ded99fa87de1284e",
+    "cal5": "1e328c058cac7a1a493c183a9db65c5239d5148c6b6984f562f034ec35459acf",
+    "cal6": "fbcc867a76dd19e789c69f131d543089415e70d6c6c8b71531e6a03a5064c82d",
+    "cal7": "a454f40dde9af95b7908ceae87a318ea722ba32d1c62f6e5cc343f090a52d708",
+    "loop0": "55c41e06d5c9938c3f4e798042c1fad2d2c7d7e20e9349e35843bb5f9274bc2a",
+    "loop1": "1c06f3cab563d62d0becc6530622d2a6c4e0e49bbe0b89d94eb20b6544054a36",
+    "loop2": "c6ade2fcc7431a5853df8e6b3200ebca24fdd1e90199a03a7a043d84f00ec520",
+    "loop3": "b0b9d71c88b6314aed14fcf13163084c9ddd2b13113d0f038d8f3ae071846548",
+    "loop4": "e595c1d45580c2b9bff9f9d3e19d562fa50a232f088c635a911363b1027b11dc",
+    "loop5": "b89bcf8875d3456b747120cddd71807ceb70083b288cff214786965cae962e21",
+    "loop6": "063fa3e126f665ab5a1e2ba29ae163f756210fdd63a04fa701aa458d920e8d43",
+    "loop7": "bfc25f5008859f1878de8feff66e9f1a4ddeffd2a4f66d20e5433360d3527b64",
+    "new_external": "af0e87e55207d95e2a523694d920cfc94769bd14a32381aaf1aa668ac9138ee8",
+    "new_external_mix": "cff8a1fe0b73e8762ccc61d375b743aa837ac9f0e24aa9f093c1bab51d629895",
+    "new_heavy": "0d61f1b5097b7a095e71c31674cf16f35845257afad67ece4168b01f6fc4a2a3",
+    "new_inertia": "a6a04d19f54689ed8c0d6d55c6db86a78afa458da3e0134dc5dc4756be94890e",
+    "new_long": "2d07799161d747d3c01b31c8f62b0c251277b75e1733ae5acee383624675ee92",
+    "new_move": "f2acee63fdfccbf8f6e0a9b4de3482eaaa6132a5ca12ccb61ff993518d81341c",
+    "new_ordinary": "210149e173870b5ca1b18985bbe4e8d4d6f99c262fba9cd42fb9bec1c96e28c5",
+    "new_rest": "bac02558abd68ac9f80b182f394a9c1083ef793f72dbf176b75c269c1da440d1",
+    "newpilot": "21ffd761e3877291fe8ce6d59394be1d4e48038c7beea13f2b50517c7587d674"
+  },
+  "prior": 185120,
+  "spec": {
+    "cal0": [
+      3901000,
+      512,
+      160,
+      "train"
+    ],
+    "cal1": [
+      3901001,
+      512,
+      160,
+      "external_mix"
+    ],
+    "cal2": [
+      3901002,
+      512,
+      160,
+      "future"
+    ],
+    "cal3": [
+      3901003,
+      512,
+      160,
+      "external"
+    ],
+    "cal4": [
+      3901004,
+      512,
+      160,
+      "train"
+    ],
+    "cal5": [
+      3901005,
+      512,
+      160,
+      "external_mix"
+    ],
+    "cal6": [
+      3901006,
+      512,
+      160,
+      "future"
+    ],
+    "cal7": [
+      3901007,
+      512,
+      160,
+      "external"
+    ],
+    "loop0": [
+      3903000,
+      512,
+      160,
+      "train"
+    ],
+    "loop1": [
+      3903001,
+      512,
+      160,
+      "external_mix"
+    ],
+    "loop2": [
+      3903002,
+      512,
+      160,
+      "future"
+    ],
+    "loop3": [
+      3903003,
+      512,
+      160,
+      "external"
+    ],
+    "loop4": [
+      3903004,
+      512,
+      160,
+      "train"
+    ],
+    "loop5": [
+      3903005,
+      512,
+      160,
+      "external_mix"
+    ],
+    "loop6": [
+      3903006,
+      512,
+      160,
+      "future"
+    ],
+    "loop7": [
+      3903007,
+      512,
+      160,
+      "external"
+    ],
+    "new_external": [
+      3902006,
+      512,
+      160,
+      "external"
+    ],
+    "new_external_mix": [
+      3902007,
+      512,
+      160,
+      "external_mix"
+    ],
+    "new_heavy": [
+      3902001,
+      512,
+      160,
+      "heavy"
+    ],
+    "new_inertia": [
+      3902005,
+      512,
+      160,
+      "inertia"
+    ],
+    "new_long": [
+      3902004,
+      512,
+      224,
+      "long"
+    ],
+    "new_move": [
+      3902003,
+      512,
+      160,
+      "move"
+    ],
+    "new_ordinary": [
+      3902000,
+      512,
+      160,
+      "ordinary"
+    ],
+    "new_rest": [
+      3902002,
+      512,
+      160,
+      "rest"
+    ],
+    "newpilot": [
+      3900001,
+      64,
+      160,
+      "train"
+    ]
+  },
+  "version": {
+    "tools/r36/p1s_acqworld.py": "a9ed5e48b66852536bc2eecfece8170f7dcdffe00077622cf82815aef27c626c",
+    "tools/r36/p1t_fit.py": "1ec5cce37ee1b5365983abf4950541d126f13267b9339292a3f5da07dcdad5db",
+    "tools/r36/p1t_motor.py": "18a605109d1b4f12d122580da876f31ef2e9ce12622fcfe01f0d1019fc281ddb",
+    "tools/r37/draw37.py": "4279fb427fa0b5d6d4af3507cc71fb23115e74e5f567dbd94a504235e44541c7",
+    "tools/r37/fit37.py": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a",
+    "tools/r37/plant37.py": "89749114ab38ddb1dc1d66de5dd8d702a37809c28321cd842e8507df62d469af",
+    "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+    "tools/r38/core38.py": "d88df37a04f95a3cdef33aea1b33aa1de3fb4579d4261b674e10af08b53da162",
+    "tools/r38/horizon_data38.py": "9b16bf0c2461f046c5c7fbfa3c4e71b39b790d70deac6bfdf34d2371ea9027b7",
+    "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+    "tools/r38/memory_data38.py": "d262e8febc2b49f73771bea7c3a11af6afc8b0d3159b4be6bdd0ac608a07e390",
+    "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609",
+    "tools/r38/program_data38.py": "f9842a60e3eb0dc57c2d01caf576ada1d3613d85d0cda2413560cc811df15b66",
+    "tools/r39/sample39.py": "4429365d06c730f57afd1df38ecaa723a324f994a40144dd6d962719cdf910d1"
+  }
+}
