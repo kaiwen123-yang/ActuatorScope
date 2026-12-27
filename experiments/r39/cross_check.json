@@ -1,0 +1,41 @@
+{
+  "interval": {
+    "03_effort": {
+      "median_change_ms": 19.9878315,
+      "median_unchanged": 0.959100693613968,
+      "n": 17
+    },
+    "03_position": {
+      "median_change_ms": 19.993564,
+      "median_unchanged": 0.9012707722385142,
+      "n": 17
+    },
+    "04_effort": {
+      "median_change_ms": 2.110195,
+      "median_unchanged": 0.4800536202659782,
+      "n": 38
+    },
+    "04_position": {
+      "median_change_ms": 2.1189915,
+      "median_unchanged": 0.028573282104742213,
+      "n": 38
+    }
+  },
+  "locked_arrays": 912,
+  "max_gap_N": 6.821210263296962e-13,
+  "means": {
+    "common_fraction": 0.5239150246556213,
+    "early_fraction": 0.7315789473684211,
+    "unavailable_floor_N": 114.30799243949255,
+    "uncovered_energy_fraction": 0.7699834601246699
+  },
+  "members": 57,
+  "prefix_checks": 76,
+  "rmse_checks": 3648,
+  "sha256_original": "834677799ab37009ac7467409cdfae05a252344355758e914ad158adfeb0e532",
+  "source": {
+    "tools/r39/base39.py": "8b2e325db26e3430bbcfac34717ca01ce2d6c12e4294a46992e64355309cd187",
+    "tools/r39/contact39.py": "6acc71e53f30e71ff63af9131912767fd805f368ceef3713997940c32d0f3892"
+  },
+  "source_bytes": 3385852308
+}

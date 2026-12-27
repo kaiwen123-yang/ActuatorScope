@@ -1,0 +1,28 @@
+{
+  "after": "a4d466f2b8c9178909f9b3a770d4d181c349145728af8a412e59b9582ed49655",
+  "distinct": 38,
+  "evaluated": 38,
+  "full_repeats": {},
+  "held_day": 38,
+  "predictions": 76,
+  "seeds": [
+    6101,
+    6102,
+    6103
+  ],
+  "source": {
+    "tools/r38/contact_bag38.py": "f39c1bc6220c23da1ab2f36741244fb93d99316d720541e59426446d49f7eafe",
+    "tools/r38/contact_clock38.py": "6afc038cac6ac5736fdbe82b3fb7b1ac04cf44d07183e7c2d5b849b524fd2233",
+    "tools/r38/contact_fit38.py": "97a8e727116e4b7b97c5cba2a6e7055d118dee153bee1aa755abe333e5eab40a",
+    "tools/r38/contact_score38.py": "9020a6fb4978af15f19cd0f0e7cb497933c88d6a3947f20be1f31710164656ee",
+    "tools/r38/contact_source38.py": "4828001beea3029f4b477eb4df1dbfaae3ab4fbfac84ee9a22196246058f2fe1"
+  },
+  "tables": {
+    "contact_coverage.csv": "dec6bbb32700987bad585af49ec065734a3be406dbe67dc4f70b60030023e7eb",
+    "contact_overlap.csv": "ee04d9c61f7dbe2ab4e42acd81f65c384f0430eeb9d712ec0154768030d43448",
+    "contact_phases.csv": "a104b966410ed1ba898a9a73afa161996a9a1d0a178c269011049902e2ba9380",
+    "contact_scores.csv": "d2bb54cf1b086e038fd8c52cb4ef26f495bcc8e61bdd7a9b2a9e8a0b3b9dec04",
+    "contact_summary.csv": "f4143a2be45ce0cc52b3e6877d3ba18b6b9b078bec213e9cfb380d87e4d4cea8"
+  },
+  "training": 17
+}
