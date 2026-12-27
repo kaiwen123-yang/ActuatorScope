@@ -1,0 +1,12 @@
+{
+  "cases": 4096,
+  "common_best": 313,
+  "derivative_cases": 4092,
+  "derivative_error": 1.3813711563503972e-08,
+  "derivative_step": 1e-05,
+  "direct_cases": 256,
+  "direct_error": 1.7763568394002505e-15,
+  "high_information_error": 4.440892098500626e-16,
+  "max_switches": 5,
+  "seed": 390712
+}
