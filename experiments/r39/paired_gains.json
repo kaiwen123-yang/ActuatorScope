@@ -1,0 +1,505 @@
+{
+  "inputs": "41160f8c1ee08efba655be6e5492722a3fe5ab996fefdcf02d090c89b49c6caa",
+  "records": [
+    {
+      "axis": "x",
+      "coefficient": -1.537462707857253,
+      "count": 19400,
+      "files": 32,
+      "identity": "c4ef5fba8f0de82572afc7ea7d5dc3a3ac4c7815b9b5fe63774e1624e4387945",
+      "method": "command",
+      "seed": 6101
+    },
+    {
+      "axis": "x",
+      "coefficient": -1.5389257695542968,
+      "count": 19400,
+      "files": 32,
+      "identity": "c4ef5fba8f0de82572afc7ea7d5dc3a3ac4c7815b9b5fe63774e1624e4387945",
+      "method": "command",
+      "seed": 6102
+    },
+    {
+      "axis": "x",
+      "coefficient": -1.5380881127201576,
+      "count": 19400,
+      "files": 32,
+      "identity": "c4ef5fba8f0de82572afc7ea7d5dc3a3ac4c7815b9b5fe63774e1624e4387945",
+      "method": "command",
+      "seed": 6103
+    },
+    {
+      "axis": "x",
+      "coefficient": -1.6842330891418247,
+      "count": 19400,
+      "files": 32,
+      "identity": "c4ef5fba8f0de82572afc7ea7d5dc3a3ac4c7815b9b5fe63774e1624e4387945",
+      "method": "pose",
+      "seed": 6101
+    },
+    {
+      "axis": "x",
+      "coefficient": -1.6640382347052558,
+      "count": 19400,
+      "files": 32,
+      "identity": "c4ef5fba8f0de82572afc7ea7d5dc3a3ac4c7815b9b5fe63774e1624e4387945",
+      "method": "pose",
+      "seed": 6102
+    },
+    {
+      "axis": "x",
+      "coefficient": -1.679606427410989,
+      "count": 19400,
+      "files": 32,
+      "identity": "c4ef5fba8f0de82572afc7ea7d5dc3a3ac4c7815b9b5fe63774e1624e4387945",
+      "method": "pose",
+      "seed": 6103
+    },
+    {
+      "axis": "x",
+      "coefficient": -1.469336555840062,
+      "count": 19400,
+      "files": 32,
+      "identity": "c4ef5fba8f0de82572afc7ea7d5dc3a3ac4c7815b9b5fe63774e1624e4387945",
+      "method": "pair_motion",
+      "seed": 6101
+    },
+    {
+      "axis": "x",
+      "coefficient": -1.4612901773831963,
+      "count": 19400,
+      "files": 32,
+      "identity": "c4ef5fba8f0de82572afc7ea7d5dc3a3ac4c7815b9b5fe63774e1624e4387945",
+      "method": "pair_motion",
+      "seed": 6102
+    },
+    {
+      "axis": "x",
+      "coefficient": -1.4775817260805926,
+      "count": 19400,
+      "files": 32,
+      "identity": "c4ef5fba8f0de82572afc7ea7d5dc3a3ac4c7815b9b5fe63774e1624e4387945",
+      "method": "pair_motion",
+      "seed": 6103
+    },
+    {
+      "axis": "x",
+      "coefficient": -1.608263174740771,
+      "count": 19400,
+      "files": 32,
+      "identity": "c4ef5fba8f0de82572afc7ea7d5dc3a3ac4c7815b9b5fe63774e1624e4387945",
+      "method": "pair_error",
+      "seed": 6101
+    },
+    {
+      "axis": "x",
+      "coefficient": -1.6014445450768777,
+      "count": 19400,
+      "files": 32,
+      "identity": "c4ef5fba8f0de82572afc7ea7d5dc3a3ac4c7815b9b5fe63774e1624e4387945",
+      "method": "pair_error",
+      "seed": 6102
+    },
+    {
+      "axis": "x",
+      "coefficient": -1.594406228280629,
+      "count": 19400,
+      "files": 32,
+      "identity": "c4ef5fba8f0de82572afc7ea7d5dc3a3ac4c7815b9b5fe63774e1624e4387945",
+      "method": "pair_error",
+      "seed": 6103
+    },
+    {
+      "axis": "x",
+      "coefficient": -1.6031029853046503,
+      "count": 19400,
+      "files": 32,
+      "identity": "c4ef5fba8f0de82572afc7ea7d5dc3a3ac4c7815b9b5fe63774e1624e4387945",
+      "method": "pair_past",
+      "seed": 6101
+    },
+    {
+      "axis": "x",
+      "coefficient": -1.5958042128229966,
+      "count": 19400,
+      "files": 32,
+      "identity": "c4ef5fba8f0de82572afc7ea7d5dc3a3ac4c7815b9b5fe63774e1624e4387945",
+      "method": "pair_past",
+      "seed": 6102
+    },
+    {
+      "axis": "x",
+      "coefficient": -1.592211031331454,
+      "count": 19400,
+      "files": 32,
+      "identity": "c4ef5fba8f0de82572afc7ea7d5dc3a3ac4c7815b9b5fe63774e1624e4387945",
+      "method": "pair_past",
+      "seed": 6103
+    },
+    {
+      "axis": "x",
+      "coefficient": -1.6999502902695751,
+      "count": 19400,
+      "files": 32,
+      "identity": "c4ef5fba8f0de82572afc7ea7d5dc3a3ac4c7815b9b5fe63774e1624e4387945",
+      "method": "self_error",
+      "seed": 6101
+    },
+    {
+      "axis": "x",
+      "coefficient": -1.6701658584075003,
+      "count": 19400,
+      "files": 32,
+      "identity": "c4ef5fba8f0de82572afc7ea7d5dc3a3ac4c7815b9b5fe63774e1624e4387945",
+      "method": "self_error",
+      "seed": 6102
+    },
+    {
+      "axis": "x",
+      "coefficient": -1.6907920061741921,
+      "count": 19400,
+      "files": 32,
+      "identity": "c4ef5fba8f0de82572afc7ea7d5dc3a3ac4c7815b9b5fe63774e1624e4387945",
+      "method": "self_error",
+      "seed": 6103
+    },
+    {
+      "axis": "y",
+      "coefficient": -1.7673282707476732,
+      "count": 16146,
+      "files": 32,
+      "identity": "2af0f91369fcba07e812c9907ac27c14df5bf5c7f815b3db47cfbb8e8215db5d",
+      "method": "command",
+      "seed": 6101
+    },
+    {
+      "axis": "y",
+      "coefficient": -1.7502617101200315,
+      "count": 16146,
+      "files": 32,
+      "identity": "2af0f91369fcba07e812c9907ac27c14df5bf5c7f815b3db47cfbb8e8215db5d",
+      "method": "command",
+      "seed": 6102
+    },
+    {
+      "axis": "y",
+      "coefficient": -1.7567029934544158,
+      "count": 16146,
+      "files": 32,
+      "identity": "2af0f91369fcba07e812c9907ac27c14df5bf5c7f815b3db47cfbb8e8215db5d",
+      "method": "command",
+      "seed": 6103
+    },
+    {
+      "axis": "y",
+      "coefficient": -1.6965168364913692,
+      "count": 16146,
+      "files": 32,
+      "identity": "2af0f91369fcba07e812c9907ac27c14df5bf5c7f815b3db47cfbb8e8215db5d",
+      "method": "pose",
+      "seed": 6101
+    },
+    {
+      "axis": "y",
+      "coefficient": -1.6956804444162317,
+      "count": 16146,
+      "files": 32,
+      "identity": "2af0f91369fcba07e812c9907ac27c14df5bf5c7f815b3db47cfbb8e8215db5d",
+      "method": "pose",
+      "seed": 6102
+    },
+    {
+      "axis": "y",
+      "coefficient": -1.6791605718322682,
+      "count": 16146,
+      "files": 32,
+      "identity": "2af0f91369fcba07e812c9907ac27c14df5bf5c7f815b3db47cfbb8e8215db5d",
+      "method": "pose",
+      "seed": 6103
+    },
+    {
+      "axis": "y",
+      "coefficient": -1.6906468903219503,
+      "count": 16146,
+      "files": 32,
+      "identity": "2af0f91369fcba07e812c9907ac27c14df5bf5c7f815b3db47cfbb8e8215db5d",
+      "method": "pair_motion",
+      "seed": 6101
+    },
+    {
+      "axis": "y",
+      "coefficient": -1.6679578657014449,
+      "count": 16146,
+      "files": 32,
+      "identity": "2af0f91369fcba07e812c9907ac27c14df5bf5c7f815b3db47cfbb8e8215db5d",
+      "method": "pair_motion",
+      "seed": 6102
+    },
+    {
+      "axis": "y",
+      "coefficient": -1.7056563460952958,
+      "count": 16146,
+      "files": 32,
+      "identity": "2af0f91369fcba07e812c9907ac27c14df5bf5c7f815b3db47cfbb8e8215db5d",
+      "method": "pair_motion",
+      "seed": 6103
+    },
+    {
+      "axis": "y",
+      "coefficient": -1.8683392611621383,
+      "count": 16146,
+      "files": 32,
+      "identity": "2af0f91369fcba07e812c9907ac27c14df5bf5c7f815b3db47cfbb8e8215db5d",
+      "method": "pair_error",
+      "seed": 6101
+    },
+    {
+      "axis": "y",
+      "coefficient": -1.84647765707879,
+      "count": 16146,
+      "files": 32,
+      "identity": "2af0f91369fcba07e812c9907ac27c14df5bf5c7f815b3db47cfbb8e8215db5d",
+      "method": "pair_error",
+      "seed": 6102
+    },
+    {
+      "axis": "y",
+      "coefficient": -1.870220574740379,
+      "count": 16146,
+      "files": 32,
+      "identity": "2af0f91369fcba07e812c9907ac27c14df5bf5c7f815b3db47cfbb8e8215db5d",
+      "method": "pair_error",
+      "seed": 6103
+    },
+    {
+      "axis": "y",
+      "coefficient": -1.8405049346767508,
+      "count": 16146,
+      "files": 32,
+      "identity": "2af0f91369fcba07e812c9907ac27c14df5bf5c7f815b3db47cfbb8e8215db5d",
+      "method": "pair_past",
+      "seed": 6101
+    },
+    {
+      "axis": "y",
+      "coefficient": -1.8531260406068908,
+      "count": 16146,
+      "files": 32,
+      "identity": "2af0f91369fcba07e812c9907ac27c14df5bf5c7f815b3db47cfbb8e8215db5d",
+      "method": "pair_past",
+      "seed": 6102
+    },
+    {
+      "axis": "y",
+      "coefficient": -1.8576526464656904,
+      "count": 16146,
+      "files": 32,
+      "identity": "2af0f91369fcba07e812c9907ac27c14df5bf5c7f815b3db47cfbb8e8215db5d",
+      "method": "pair_past",
+      "seed": 6103
+    },
+    {
+      "axis": "y",
+      "coefficient": -2.135852229515546,
+      "count": 16146,
+      "files": 32,
+      "identity": "2af0f91369fcba07e812c9907ac27c14df5bf5c7f815b3db47cfbb8e8215db5d",
+      "method": "self_error",
+      "seed": 6101
+    },
+    {
+      "axis": "y",
+      "coefficient": -2.1557939277885754,
+      "count": 16146,
+      "files": 32,
+      "identity": "2af0f91369fcba07e812c9907ac27c14df5bf5c7f815b3db47cfbb8e8215db5d",
+      "method": "self_error",
+      "seed": 6102
+    },
+    {
+      "axis": "y",
+      "coefficient": -2.1849662549802096,
+      "count": 16146,
+      "files": 32,
+      "identity": "2af0f91369fcba07e812c9907ac27c14df5bf5c7f815b3db47cfbb8e8215db5d",
+      "method": "self_error",
+      "seed": 6103
+    },
+    {
+      "axis": "z",
+      "coefficient": -1.4869652282358798,
+      "count": 17528,
+      "files": 32,
+      "identity": "68aee97ae63e2e260182f5c063726072aaab21b0a4ca14180b876298b20b1aad",
+      "method": "command",
+      "seed": 6101
+    },
+    {
+      "axis": "z",
+      "coefficient": -1.47920635896882,
+      "count": 17528,
+      "files": 32,
+      "identity": "68aee97ae63e2e260182f5c063726072aaab21b0a4ca14180b876298b20b1aad",
+      "method": "command",
+      "seed": 6102
+    },
+    {
+      "axis": "z",
+      "coefficient": -1.475558235098667,
+      "count": 17528,
+      "files": 32,
+      "identity": "68aee97ae63e2e260182f5c063726072aaab21b0a4ca14180b876298b20b1aad",
+      "method": "command",
+      "seed": 6103
+    },
+    {
+      "axis": "z",
+      "coefficient": -1.4553100206856695,
+      "count": 17528,
+      "files": 32,
+      "identity": "68aee97ae63e2e260182f5c063726072aaab21b0a4ca14180b876298b20b1aad",
+      "method": "pose",
+      "seed": 6101
+    },
+    {
+      "axis": "z",
+      "coefficient": -1.4565085641047224,
+      "count": 17528,
+      "files": 32,
+      "identity": "68aee97ae63e2e260182f5c063726072aaab21b0a4ca14180b876298b20b1aad",
+      "method": "pose",
+      "seed": 6102
+    },
+    {
+      "axis": "z",
+      "coefficient": -1.4544052580491538,
+      "count": 17528,
+      "files": 32,
+      "identity": "68aee97ae63e2e260182f5c063726072aaab21b0a4ca14180b876298b20b1aad",
+      "method": "pose",
+      "seed": 6103
+    },
+    {
+      "axis": "z",
+      "coefficient": -1.4613122522848676,
+      "count": 17528,
+      "files": 32,
+      "identity": "68aee97ae63e2e260182f5c063726072aaab21b0a4ca14180b876298b20b1aad",
+      "method": "pair_motion",
+      "seed": 6101
+    },
+    {
+      "axis": "z",
+      "coefficient": -1.468723034592038,
+      "count": 17528,
+      "files": 32,
+      "identity": "68aee97ae63e2e260182f5c063726072aaab21b0a4ca14180b876298b20b1aad",
+      "method": "pair_motion",
+      "seed": 6102
+    },
+    {
+      "axis": "z",
+      "coefficient": -1.4674904110259592,
+      "count": 17528,
+      "files": 32,
+      "identity": "68aee97ae63e2e260182f5c063726072aaab21b0a4ca14180b876298b20b1aad",
+      "method": "pair_motion",
+      "seed": 6103
+    },
+    {
+      "axis": "z",
+      "coefficient": -1.562371204481704,
+      "count": 17528,
+      "files": 32,
+      "identity": "68aee97ae63e2e260182f5c063726072aaab21b0a4ca14180b876298b20b1aad",
+      "method": "pair_error",
+      "seed": 6101
+    },
+    {
+      "axis": "z",
+      "coefficient": -1.5588370207867785,
+      "count": 17528,
+      "files": 32,
+      "identity": "68aee97ae63e2e260182f5c063726072aaab21b0a4ca14180b876298b20b1aad",
+      "method": "pair_error",
+      "seed": 6102
+    },
+    {
+      "axis": "z",
+      "coefficient": -1.5636119337486283,
+      "count": 17528,
+      "files": 32,
+      "identity": "68aee97ae63e2e260182f5c063726072aaab21b0a4ca14180b876298b20b1aad",
+      "method": "pair_error",
+      "seed": 6103
+    },
+    {
+      "axis": "z",
+      "coefficient": -1.5612140325510369,
+      "count": 17528,
+      "files": 32,
+      "identity": "68aee97ae63e2e260182f5c063726072aaab21b0a4ca14180b876298b20b1aad",
+      "method": "pair_past",
+      "seed": 6101
+    },
+    {
+      "axis": "z",
+      "coefficient": -1.565653567519829,
+      "count": 17528,
+      "files": 32,
+      "identity": "68aee97ae63e2e260182f5c063726072aaab21b0a4ca14180b876298b20b1aad",
+      "method": "pair_past",
+      "seed": 6102
+    },
+    {
+      "axis": "z",
+      "coefficient": -1.561083798512909,
+      "count": 17528,
+      "files": 32,
+      "identity": "68aee97ae63e2e260182f5c063726072aaab21b0a4ca14180b876298b20b1aad",
+      "method": "pair_past",
+      "seed": 6103
+    },
+    {
+      "axis": "z",
+      "coefficient": -1.5404686319958145,
+      "count": 17528,
+      "files": 32,
+      "identity": "68aee97ae63e2e260182f5c063726072aaab21b0a4ca14180b876298b20b1aad",
+      "method": "self_error",
+      "seed": 6101
+    },
+    {
+      "axis": "z",
+      "coefficient": -1.5204541338895008,
+      "count": 17528,
+      "files": 32,
+      "identity": "68aee97ae63e2e260182f5c063726072aaab21b0a4ca14180b876298b20b1aad",
+      "method": "self_error",
+      "seed": 6102
+    },
+    {
+      "axis": "z",
+      "coefficient": -1.5273242811410028,
+      "count": 17528,
+      "files": 32,
+      "identity": "68aee97ae63e2e260182f5c063726072aaab21b0a4ca14180b876298b20b1aad",
+      "method": "self_error",
+      "seed": 6103
+    }
+  ],
+  "signature": {
+    "tools/r38/force38.py": "3eebc3c762cf2a083e3334b6a1597258f8b94699ecf7b4a375a659a135769f88",
+    "tools/r38/force_offset38.py": "fdd9d35772ea080a2fe1c35b03f0dcc78bcbb407f15aff932c9d0153299916f1",
+    "tools/r38/force_oof38.py": "e30e98014309c1b0deb245491ed5b9b7d6a4939dc971a89be1abddd417c60505",
+    "tools/r38/latent_train38.py": "0b4677299aaadd33921b9e8fb266bdcaa54f8c45cdc8d36796fee08019c2d0f5",
+    "tools/r39/free_data39.py": "350e9fb659d09d31861271fed637994770b0b08fca84af3a01778bcf48d97c90",
+    "tools/r39/free_fit39.py": "baf1fe58d89c7df2a9dfff3586bdb36f6bc5360f7e0ffba1c96499e5be7ec066",
+    "tools/r39/free_score39.py": "11337f09d16f903dc27e928448127e2ffa6f60b5c3a52c433ac754bb4867cc5a",
+    "tools/r39/omx39.py": "0220deb4996f489877926e43571eb8ebd56f00f0aac21c962a819541b2aaa67e",
+    "tools/r39/paired_decompose39.py": "16efeef2622b6544141d2291bc525d7ca14e1aaba2c33a65605ef398734055b4",
+    "tools/r39/paired_fit39.py": "65c736782c26595c1d11921bb3af2723c2d85539d31edd184f752ef614b5798b",
+    "tools/r39/paired_score39.py": "f1d05f68e4004ebc1d3cdc5da0a10df698a00d65f3187610dfdc95f211fca657",
+    "tools/r39/quiet39.py": "939816053fedf0e6fca78068cae823d7c72ae3dd96085c5e736de80ffa5d28ef"
+  }
+}

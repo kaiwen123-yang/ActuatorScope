@@ -1,0 +1,14 @@
+{
+  "blocked": [],
+  "bytes": 459765,
+  "edges": 1,
+  "failed": [],
+  "files": 6,
+  "graph": "pairedscore",
+  "sha": "70b789503d7fe2013287f5b18a506628932b7ab417af41b94b0409f1f17ea3cc",
+  "success": 2,
+  "tickets": {
+    "gain": "888e880ba2f92da46db33581e2420082d74d98598f79a7694be206b7afcc6f79",
+    "report": "3adf7c6252ea47da53982d0223319fa97cc051f5f7a7503b9bc0f54867751ec1"
+  }
+}
