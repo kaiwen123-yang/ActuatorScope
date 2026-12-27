@@ -1,0 +1,160 @@
+{
+  "groups": {
+    "timelag_cal0": {
+      "sha": "f049a41e7e631df17a2db7e135363424269fc38472e71aa0219639029e4278ba",
+      "spec": [
+        3916100,
+        512,
+        160,
+        "train"
+      ]
+    },
+    "timelag_cal1": {
+      "sha": "ea3024284171ba93f54402bb4c19093208e8e91afcccc6fbc89228c22354ed40",
+      "spec": [
+        3916101,
+        512,
+        160,
+        "external_mix"
+      ]
+    },
+    "timelag_cal2": {
+      "sha": "0830d8dc56470420209607ec1c13abc4fe07ff48c1e423e2ad1382c4efacecec",
+      "spec": [
+        3916102,
+        512,
+        160,
+        "future"
+      ]
+    },
+    "timelag_cal3": {
+      "sha": "702a194db07741b0a58399f35c90cc7fec5db4a89f2c0498e27ce813b1735d2b",
+      "spec": [
+        3916103,
+        512,
+        160,
+        "external"
+      ]
+    },
+    "timelag_cal4": {
+      "sha": "2d0d3e26a99101f8a8ddb0fb7f29e7ccb3dc05f3fdca803aef810255ea9259d8",
+      "spec": [
+        3916104,
+        512,
+        160,
+        "train"
+      ]
+    },
+    "timelag_cal5": {
+      "sha": "a7deec27f81007c61186c3327dc147b920911840d2841b9023e0e79d9201e4b6",
+      "spec": [
+        3916105,
+        512,
+        160,
+        "external_mix"
+      ]
+    },
+    "timelag_cal6": {
+      "sha": "7bad42d56ae58940a98cfde394133109558f29f86ffc4293c4e12ce08e0f80ed",
+      "spec": [
+        3916106,
+        512,
+        160,
+        "future"
+      ]
+    },
+    "timelag_cal7": {
+      "sha": "54ca1644e91ca31c71bea77d707698e05e62073f858d3bfab9f97aef5207c841",
+      "spec": [
+        3916107,
+        512,
+        160,
+        "external"
+      ]
+    },
+    "timelag_pre": {
+      "sha": "48d600643587a1049b21855f4a8650e4e93e8af8f5bd58638a00bcc70d765de7",
+      "spec": [
+        3916099,
+        64,
+        160,
+        "future"
+      ]
+    },
+    "timelag_test0": {
+      "sha": "38d1f50e8360e05e40338b62d1365950451a45384b136e1d042d814c3977e352",
+      "spec": [
+        3916200,
+        512,
+        160,
+        "train"
+      ]
+    },
+    "timelag_test1": {
+      "sha": "6f8b30a05b1f41c7cb8b53c6d66b6134ae1265d3cdb3dd5b5ce23ddbfe973e83",
+      "spec": [
+        3916201,
+        512,
+        160,
+        "external_mix"
+      ]
+    },
+    "timelag_test2": {
+      "sha": "03552bade0cf906a37762cab0629939742b592d56ea3a2343838ba810779beec",
+      "spec": [
+        3916202,
+        512,
+        160,
+        "future"
+      ]
+    },
+    "timelag_test3": {
+      "sha": "6808ad1422d58b4ee589a23bf3b98df29eb78e52d895cd8200464ef8172b63ee",
+      "spec": [
+        3916203,
+        512,
+        160,
+        "external"
+      ]
+    },
+    "timelag_test4": {
+      "sha": "39f91bcb2506418a27d1c3e710316fc3fa3e2135b961bf5ca5fd584f2e9e9401",
+      "spec": [
+        3916204,
+        512,
+        160,
+        "train"
+      ]
+    },
+    "timelag_test5": {
+      "sha": "706de10ffe236b68d47dff283173be016ae05814cfe1a1d400337f6789c97eb4",
+      "spec": [
+        3916205,
+        512,
+        160,
+        "external_mix"
+      ]
+    },
+    "timelag_test6": {
+      "sha": "705e59b7448a2dc7a703342f583a7b70e4785da8423c03d4f03cb378d18cd9b7",
+      "spec": [
+        3916206,
+        512,
+        160,
+        "future"
+      ]
+    },
+    "timelag_test7": {
+      "sha": "5cc384f9ad478170801499a4587438cab973159fb823b7e0112e235d2cc1b691",
+      "spec": [
+        3916207,
+        512,
+        160,
+        "external"
+      ]
+    }
+  },
+  "new": 8256,
+  "parents": 247328,
+  "prior": 239072
+}
