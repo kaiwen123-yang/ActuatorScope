@@ -1,6 +1,6 @@
 # ActuatorScope 协作约定
 
-**AS-R39R12 · 2026-12-27**　225 个时序网络已完成。past50 空载电流 RMS 0.01749 A，接触外力误差却有 1.92229 N，旧均值 1.56381 N。持续电流输入会被部分吸收。 [本项依据](experiments/r39/free_result.md) · [当前进度](experiments/r39/README.md)
+**AS-R39A3 · 2026-12-27**　4,096 个仿真父中，主动前缀降低六个可变化情景的理想辨识误差。两种判据均未稳定提高合格改善，16/16 组相对自然动作增负担。 [本项依据](experiments/r39/probe_result.md) · [当前进度](experiments/r39/README.md)
 
 见 [ABC 目标与执行顺序](experiments/r39/README.md)、[历史与原始分母](experiments/r39/history.md) 和 [R38 同前缀勘误](experiments/r38/prefix_u.md)。原始 U12 与 M 递归表须按更正值解释。正式封存、实物接入及新采集仍关闭。旧版的计划与暂停只对应当时批次。
 

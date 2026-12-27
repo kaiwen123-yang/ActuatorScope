@@ -1,0 +1,25 @@
+{
+  "approval": 0,
+  "arms": 16384,
+  "choices": {
+    "native": "native",
+    "selected": "review40"
+  },
+  "counts": [
+    576,
+    480,
+    576,
+    1152,
+    288
+  ],
+  "first": "350b7ac9c68c8e2b1e3b25c582350fd2008c85afd264b9c368b0bdcc99488337",
+  "n": 4096,
+  "second": "c648d311fdee871b8466edc6c789d64da61b5199be9e42e45904bda018b587f0",
+  "sha": {
+    "probe_cells.csv": "1a74e87dee1213f49195c548101d98d49539e047a5142d8fb8d83f2919b51ce0",
+    "probe_changes.csv": "b5d7fd3be687184953a3ee99bef41a7d6d66e8995d0bc9768951eaffed7ae415",
+    "probe_comparisons.csv": "ba3f4da4261bad787cea8bdaa5c0ea49bae041c8029e3cfe13a4836d6953b617",
+    "probe_delays.csv": "98fa068b636d6a26eaf0237e34456dc0a32ec9527017bb8229984544649543cc",
+    "probe_evidence.csv": "f07ef48cbe13515e7ae28971e45f0a6eef75ab98f32326615da692c6ad619d74"
+  }
+}
