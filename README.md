@@ -1,6 +1,6 @@
 # ActuatorScope
 
-**AS-R39Q3 · 2026-12-27**　新 8,192 仿真父上，压力预演 16/16 组通过。合格改善 2.27489 mrad，较等八拍多 1.86105，较本地选择多 0.06037，仍有增负担与单臂受损。 [本项依据](experiments/r39/early_result.md) · [当前进度](experiments/r39/README.md)
+**AS-R39W4 · 2026-12-27**　40 个片共 819,200 个过去窗口均能从允许历史重算。最远实际回溯 52 ms，训练与预测按先后锁定。 [本项依据](experiments/r39/instant_run.md) · [当前进度](experiments/r39/README.md)
 
 见 [ABC 目标与执行顺序](experiments/r39/README.md)、[历史与原始分母](experiments/r39/history.md) 和 [R38 同前缀勘误](experiments/r38/prefix_u.md)。原始 U12 与 M 递归表须按更正值解释。正式封存、实物接入及新采集仍关闭。旧版的计划与暂停只对应当时批次。
 

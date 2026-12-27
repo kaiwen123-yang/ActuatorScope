@@ -1,0 +1,50 @@
+{
+  "parameters": 30220,
+  "permutation_max": 0.0,
+  "project": {
+    "auxiliary": 0.7737860083580017,
+    "current": 1.8012170791625977,
+    "drive": 1.0686572790145874,
+    "epoch": 1,
+    "gradient": 0.44928213953971863,
+    "load": 1.6583441495895386,
+    "lr": 0.0019999920517721316,
+    "method": "project",
+    "order": "4ee3988b0fd0fe0721b57299b3bfa795b8e6eea9a347964b840fc43b73069880",
+    "seed": 6101,
+    "shaft": 0.9127779006958008,
+    "updates": 10
+  },
+  "repeat": true,
+  "rows": 5120,
+  "source": {
+    "results/p19_manifest.csv": "282414098324702ee9ccfe2b33f17eeedc2aea5154d3236bcb1fcdc3c6cf2ebd",
+    "substeps": 64,
+    "tools/p11_step.cpp": "d70b5a4c7c1bc8ca4537f7f61a1ed4b08627b10355207b4dcaff4c4ee1d70937",
+    "tools/p19_axis.cpp": "5232adc642181067f438636d53b861cb7363f65dea85b5bb7be1a5dcab40afc0",
+    "tools/p19_bench.py": "ea4d8e9eac6173d21b49464b8eb3d52b0d56916dcf0f21b3a358c4a13bc2b3dd",
+    "tools/p19_inputs.py": "c9a9cf0f8b119a04cb2d282c120cdaf99f00f0c55f76754c1af3a4a70554f87d",
+    "tools/p19_reference.cpp": "09b153518a985f8de5502397dc84725500f1520b8293d93c671e421ec92bc8b5",
+    "tools/p19_reference.py": "9a4767dcdfe20f3a6e94585d071541d6c43133fce699bfafd6cc7547272e7c2b",
+    "tools/r38/core38.py": "d88df37a04f95a3cdef33aea1b33aa1de3fb4579d4261b674e10af08b53da162",
+    "tools/r39/balance39.py": "578d4074fc878e6329eeed73ef5e46be8173a63f0ca804e6680065f7f9438e32",
+    "tools/r39/base39.py": "8b2e325db26e3430bbcfac34717ca01ce2d6c12e4294a46992e64355309cd187",
+    "tools/r39/instant_data39.py": "4954f24f537e10a48daf918800cb1e889ef6663a02e54b9c0e3166f2c5fac23a",
+    "tools/r39/instant_fit39.py": "b46bc1a152f6c8326834ce9751c52063183cd53b625829bfd1ff7b1008a46dca"
+  },
+  "train": {
+    "auxiliary": 0.0,
+    "current": 1.8100353479385376,
+    "drive": 1.0651262998580933,
+    "epoch": 1,
+    "gradient": 0.4336964786052704,
+    "load": 1.658471941947937,
+    "lr": 0.0019999920517721316,
+    "method": "weak",
+    "order": "4ee3988b0fd0fe0721b57299b3bfa795b8e6eea9a347964b840fc43b73069880",
+    "seed": 6101,
+    "shaft": 0.904745876789093,
+    "updates": 10
+  },
+  "trained_steps": 10
+}
