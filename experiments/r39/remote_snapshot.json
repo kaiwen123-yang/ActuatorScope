@@ -1,0 +1,107 @@
+{
+  "branches": [
+    {
+      "name": "archive/d57-20261221",
+      "sha": "fe7524a834facdf109115a587a2c31daa91179ac"
+    },
+    {
+      "name": "archive/d57-20261224",
+      "sha": "e708cccd907a0d3748ec565c01453a868e2985fc"
+    },
+    {
+      "name": "archive/d57-20261227",
+      "sha": "31e2cbbbb10d2dc7c194891d97dd5beee80faa4b"
+    },
+    {
+      "name": "archive/d57-deep-20261224",
+      "sha": "e5b6c4107a27efa5b7ec27df57b377689aefb9c0"
+    },
+    {
+      "name": "codex/p16-design",
+      "sha": "a31c6f3eba3c5f43e2c08140f28c7c04925cc3bb"
+    },
+    {
+      "name": "codex/single-motor-design",
+      "sha": "a3064045b165c0f7aab334ebceea024590f065b5"
+    },
+    {
+      "name": "main",
+      "sha": "8ff065c67d177fc3fe9ffacc78bc90133f256809"
+    }
+  ],
+  "tags": [
+    {
+      "name": "refs/tags/d54-archive-20261224",
+      "sha": "1ebace14a0712071d2cf143a84be0cc1e48fa230"
+    },
+    {
+      "name": "refs/tags/d57-archive-20261224",
+      "sha": "b102935b68e50201032b66bc899e302b59be458e"
+    },
+    {
+      "name": "refs/tags/d57-check-20261227",
+      "sha": "97ca4dae55739a261ef9af15210fb7bebb6a1953"
+    },
+    {
+      "name": "refs/tags/d57-history-20261221",
+      "sha": "17b656da018ad22073fa1e45f7bb12de4ce5126a"
+    }
+  ],
+  "releases": [
+    {
+      "name": "d57-check-20261227",
+      "assets": [
+        {
+          "name": "r38-registered-outputs.csv.gz",
+          "size": 261914,
+          "sha": "sha256:2ce460aeb524743cdd61012e9c3582f4c0295501fb67af870d5264801bbb2e91"
+        }
+      ]
+    },
+    {
+      "name": "d57-archive-20261224",
+      "assets": [
+        {
+          "name": "r36-p1s-score-receipts.zip",
+          "size": 1356852,
+          "sha": "sha256:0ad0bf89c3a43d040e74c1625bef1e5b85453da18790307cee8c18930993a9d1"
+        },
+        {
+          "name": "r36-p1t-score-receipts.zip",
+          "size": 2657465,
+          "sha": "sha256:fbf521563f8bba67632ab1321200a387e2b3e5be3e8c3e4a84191770084fc21b"
+        }
+      ]
+    },
+    {
+      "name": "d54-archive-20261224",
+      "assets": [
+        {
+          "name": "ActuatorScope-d54-20261224.zip",
+          "size": 2456778,
+          "sha": "sha256:55995b99db15bbe59010f5e7204afb79544c4e7e893e1dd6e94f4c2385da173e"
+        }
+      ]
+    },
+    {
+      "name": "d57-history-20261221",
+      "assets": [
+        {
+          "name": "p15-simulation-dev.zip",
+          "size": 45218637,
+          "sha": "sha256:68ded0a12feb1dbbb4b7be1d433480e81d7cd1674cf3709f5ee0c36114257453"
+        },
+        {
+          "name": "p15-simulation-repeat.zip",
+          "size": 94292197,
+          "sha": "sha256:cd218ee3f0f935c096799b829d827561d828f2b9dda42d187de2bd174b2f8cc0"
+        },
+        {
+          "name": "p15-simulation-shift.zip",
+          "size": 47023627,
+          "sha": "sha256:361cf732d2fcca03406a53a022d20a1758c839f605bb75fe3e07eb9d8228b670"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "archive_branch_delta": [
+    "logs/daily/2026-12-27.md"
+  ],
+  "asset_bytes": 193267470,
+  "assets": 7,
+  "branches": 7,
+  "contents": {
+    "bytes": {
+      "blob": 510848109,
+      "commit": 237074,
+      "tree": 25719803
+    },
+    "counts": {
+      "blob": 7718,
+      "commit": 772,
+      "tree": 5302
+    },
+    "objects": 13792
+  },
+  "events": {
+    "count": 37,
+    "first": "AS-R39H1",
+    "latest": "AS-R39T3"
+  },
+  "exports": {
+    "allocated_before": 2785280,
+    "bytes": 2721478,
+    "copies": 33
+  },
+  "head": "8ff065c67d177fc3fe9ffacc78bc90133f256809",
+  "main_commits": 765,
+  "paths": 4831,
+  "reference": "8ff065c67d177fc3fe9ffacc78bc90133f256809",
+  "releases": 4,
+  "selected_commits": 772,
+  "snapshot_paths": 4831,
+  "tags": 4,
+  "tree": "267d775fcc4aa76f674c93d38d177561214443e4"
+}
