@@ -1,6 +1,6 @@
 # ActuatorScope 协作约定
 
-**AS-R39Z8 · 2026-12-27**　内环比 pair 少拿的合格收益主要在负担筛选。原族换筛选损失 0.07824 mrad，换排序反而多 0.02418，网格轴矩峰值分摊约七成筛选损失。 [本项依据](experiments/r39/choice.md) · [当前进度](experiments/r39/README.md)
+**AS-R39Q4 · 2026-12-27**　压力预演比 local 的合格改善多 0.06037 mrad，其中同次数排序约 0.01799，次数与构成约 0.04239。批量指派只用于解释。 [本项依据](experiments/r39/quota.md) · [当前进度](experiments/r39/README.md)
 
 见 [ABC 目标与执行顺序](experiments/r39/README.md)、[历史与原始分母](experiments/r39/history.md) 和 [R38 同前缀勘误](experiments/r38/prefix_u.md)。原始 U12 与 M 递归表须按更正值解释。正式封存、实物接入及新采集仍关闭。旧版的计划与暂停只对应当时批次。
 
