@@ -1,6 +1,6 @@
 # 在发指令以前，预报电机会怎样带动负载
 
-**AS-R39Y1 · 2026-12-27**　T5 菜单的事后知情差仅 0.053–0.094 mrad。追加按实际八拍续算、在旧 T 上学习第一决策后果，另留 6,144 个新父。 [本项依据](experiments/r39/active_branch.md) · [当前进度](experiments/r39/README.md)
+**AS-R39Y2 · 2026-12-27**　六法先导 86 列拟合可对账，旧运动 12/12 项签收。201 作业与 444 条依赖已核验，完整控制图等待全部输入。 [本项依据](experiments/r39/active_execution.md) · [当前进度](experiments/r39/README.md)
 
 见 [ABC 目标与执行顺序](experiments/r39/README.md)、[历史与原始分母](experiments/r39/history.md) 和 [R38 同前缀勘误](experiments/r38/prefix_u.md)。原始 U12 与 M 递归表须按更正值解释。正式封存、实物接入及新采集仍关闭。旧版的计划与暂停只对应当时批次。
 

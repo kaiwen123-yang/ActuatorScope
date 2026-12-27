@@ -1,0 +1,220 @@
+{
+  "groups": {
+    "rehearsal": {
+      "count": 64,
+      "inputs": "b70079ea053c531e3bf2ec5081990f7ad5f883dde92e55b209df383785db3e19",
+      "program": "jitter",
+      "seed": 3915099,
+      "task": "hold",
+      "tier": "mixed"
+    },
+    "retest00": {
+      "count": 256,
+      "inputs": "52035f3fab2b67f2a5df7d472b7f1aea3fd0a9a78a714fef64aa125af5b67945",
+      "program": "standard",
+      "seed": 3915100,
+      "task": "advance",
+      "tier": "original"
+    },
+    "retest01": {
+      "count": 256,
+      "inputs": "29d68a75e579ed61daa3427227592398c811f864657536061233e423647d0eab",
+      "program": "variable",
+      "seed": 3915101,
+      "task": "advance",
+      "tier": "original"
+    },
+    "retest02": {
+      "count": 256,
+      "inputs": "d6605c605465195dc9719729048496be7c032a2fcfaa268cceb275fb7aa414e9",
+      "program": "unknown",
+      "seed": 3915102,
+      "task": "advance",
+      "tier": "original"
+    },
+    "retest03": {
+      "count": 256,
+      "inputs": "bbcf53eb0184b079542a27d1eff5d39c35055efe0256ac62f7584b0044a9e920",
+      "program": "jitter",
+      "seed": 3915103,
+      "task": "advance",
+      "tier": "original"
+    },
+    "retest04": {
+      "count": 256,
+      "inputs": "33885e92e7eddc1820d068a7dd8426349ce488cf0735174795cd65904c7bca9d",
+      "program": "standard",
+      "seed": 3915104,
+      "task": "hold",
+      "tier": "original"
+    },
+    "retest05": {
+      "count": 256,
+      "inputs": "d2bc2da4e21801957bc6eb540159d1bc3af45b9a58600b87906dcae26d99cc1d",
+      "program": "variable",
+      "seed": 3915105,
+      "task": "hold",
+      "tier": "original"
+    },
+    "retest06": {
+      "count": 256,
+      "inputs": "802d30e3440c0d02c7ed84d3d3a147a4f7cc52c03fc0e97241ab68ee9409b71e",
+      "program": "unknown",
+      "seed": 3915106,
+      "task": "hold",
+      "tier": "original"
+    },
+    "retest07": {
+      "count": 256,
+      "inputs": "473d62248328b96db05e2f56f4c83198f7427520f94ca6d2fc7bf0084b253807",
+      "program": "jitter",
+      "seed": 3915107,
+      "task": "hold",
+      "tier": "original"
+    },
+    "retest08": {
+      "count": 256,
+      "inputs": "63330e707b77af49d403de615915225a144b0fdc3f5759a14d428edc0bcda677",
+      "program": "standard",
+      "seed": 3915108,
+      "task": "reverse",
+      "tier": "original"
+    },
+    "retest09": {
+      "count": 256,
+      "inputs": "fdec2c834a343ec40db151f166a74c190090e424186640f2f5bbc64e7c0e3706",
+      "program": "variable",
+      "seed": 3915109,
+      "task": "reverse",
+      "tier": "original"
+    },
+    "retest10": {
+      "count": 256,
+      "inputs": "812d6407f2c9664435dcbf215340a3eff10c1aff8edd72631c53c8a356870691",
+      "program": "unknown",
+      "seed": 3915110,
+      "task": "reverse",
+      "tier": "original"
+    },
+    "retest11": {
+      "count": 256,
+      "inputs": "4ec54bb0a007e8624f5c54df0a6e471f4a3190bad116ba1ef7e78680c0fd09a6",
+      "program": "jitter",
+      "seed": 3915111,
+      "task": "reverse",
+      "tier": "original"
+    },
+    "retest12": {
+      "count": 256,
+      "inputs": "dc9037519af422065f13941b81b1b4b7c84f0c8a319f269f1c15567c0a233235",
+      "program": "standard",
+      "seed": 3915112,
+      "task": "advance",
+      "tier": "mixed"
+    },
+    "retest13": {
+      "count": 256,
+      "inputs": "b5374f03523af0974768401d7e50aa169f5f585714b02abde660df740af8d9be",
+      "program": "variable",
+      "seed": 3915113,
+      "task": "advance",
+      "tier": "mixed"
+    },
+    "retest14": {
+      "count": 256,
+      "inputs": "43bcf3c64cac8229195e392823cbb829053cec7c2549b6dc1a938bd4b5759750",
+      "program": "unknown",
+      "seed": 3915114,
+      "task": "advance",
+      "tier": "mixed"
+    },
+    "retest15": {
+      "count": 256,
+      "inputs": "c954208a100770d96681735bbee2d26dcd30ca9ef642bdb0060443f76e017d85",
+      "program": "jitter",
+      "seed": 3915115,
+      "task": "advance",
+      "tier": "mixed"
+    },
+    "retest16": {
+      "count": 256,
+      "inputs": "97228e80b60f5dec61af96d90ce315679f5a8d114d9c4ea2f47bb963dba2e32f",
+      "program": "standard",
+      "seed": 3915116,
+      "task": "hold",
+      "tier": "mixed"
+    },
+    "retest17": {
+      "count": 256,
+      "inputs": "d36a03857ed71f9274bd79559b5377911268227052fa31d756443a5241f1942e",
+      "program": "variable",
+      "seed": 3915117,
+      "task": "hold",
+      "tier": "mixed"
+    },
+    "retest18": {
+      "count": 256,
+      "inputs": "134bbfe5c516794f2f80064a2861f1b12eca0314cb6f50b784b5704c8237b17b",
+      "program": "unknown",
+      "seed": 3915118,
+      "task": "hold",
+      "tier": "mixed"
+    },
+    "retest19": {
+      "count": 256,
+      "inputs": "830b1441c6232b05764bf2481273dbe4a65aa614951db1c2a3bf06b6d49d76d0",
+      "program": "jitter",
+      "seed": 3915119,
+      "task": "hold",
+      "tier": "mixed"
+    },
+    "retest20": {
+      "count": 256,
+      "inputs": "a5636de654f9f64a795ce481614e001ed2370f9291775f64d20d7a96340f2f13",
+      "program": "standard",
+      "seed": 3915120,
+      "task": "reverse",
+      "tier": "mixed"
+    },
+    "retest21": {
+      "count": 256,
+      "inputs": "67f79a9afa8f444c70f5547f9dedb0ecb06eac5cd1d825bb31a058980e6f2617",
+      "program": "variable",
+      "seed": 3915121,
+      "task": "reverse",
+      "tier": "mixed"
+    },
+    "retest22": {
+      "count": 256,
+      "inputs": "4aead10b6af50a6076a823b500f09931b74bb6b4ef7bb5affeeed6113f9dc1ca",
+      "program": "unknown",
+      "seed": 3915122,
+      "task": "reverse",
+      "tier": "mixed"
+    },
+    "retest23": {
+      "count": 256,
+      "inputs": "46a18067e458c98633bed94b9389407555b199175ebef19d7e3452212440296d",
+      "program": "jitter",
+      "seed": 3915123,
+      "task": "reverse",
+      "tier": "mixed"
+    }
+  },
+  "new": 6208,
+  "prior": 232864,
+  "training": {
+    "dual_eval00": "d8920a7bc9e6dd4398a43c7b752fd0b1f36f98702c6ba33d04a136f96ca56f2d",
+    "dual_eval01": "a0e8e3d5fe2dfbb145edbee06324112e81ece29e01c739723f449ff922cd2fcc",
+    "dual_eval02": "3546a948ff0ba05adb7118ce93c03150dbd3eac57124403f9ea0e09d28338831",
+    "dual_eval03": "52eac4828bd53b3bf8746bf53de9e9a3d8445e8bb42f4a3df8b14a21cb951546",
+    "dual_eval04": "cad8e96b2262ac5a6fff6e69f7f489fea1ae05869a325e39e1227cfd342e8562",
+    "dual_eval05": "a2d646ca79d9b36095534328c675e11d1a2aa7eb9ce0d8e6e4f719a0b0644b66",
+    "dual_eval06": "1d31cb9a3b721e8774548fea88267b3d1e50d012e772d4a412b4e775916fcd91",
+    "dual_eval07": "eb3eaada64be87f9d7239c717798ff57e7cf1f134a0dced4ec68c596e02eacc3",
+    "dual_eval08": "d19eae933724fb482fb7abe6e4d16390f9342b09d94ec5183410e477ee2c278e",
+    "dual_eval09": "72cb692efb610e96cc5e3c6862b59634d64a4ea132d9be93beb6f37b97a271b2",
+    "dual_eval10": "fae91b43577a0515a8f59add43a1bcd6331d2be1f8bc82b867fa907c6985805b",
+    "dual_eval11": "c313630ae18def126c4ba780bfd965874d40d33199df3aeda64e6d75fbe38049"
+  }
+}
