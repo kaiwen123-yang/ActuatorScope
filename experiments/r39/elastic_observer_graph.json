@@ -1,0 +1,20 @@
+{
+  "blocked": [],
+  "bytes": 6571096,
+  "edges": 7,
+  "failed": [],
+  "files": 22,
+  "graph": "elasticobserver",
+  "sha": "9f27ca600ead39273a68822c942b4a103dcd69b069f3a12328f7238fd8a5c4d3",
+  "success": 8,
+  "tickets": {
+    "arrival_6101": "ba894a0b069d24d96ff8dde9af5847c07c9a720641d24c872983c8b978678911",
+    "arrival_6102": "f98d2cba47c8384fd1219e372a53cbdfb8ff71b09bb287c2bf071b6f1699d723",
+    "arrival_6103": "c7e25e77e7d63fac317700296e46c564075b47e9091a70f64eca7b0c3dfe8b88",
+    "channel": "9b49611f3a338333fccfcbaf0a46483e6799d43e2206f497f0f39af640800279",
+    "seal": "96d02de39d8ae4eb65f1d73821c587c121ad959993c686fb6560f71e7fa7a813",
+    "static_6101": "18b5f95e9eedc7bda9f3dafb7c7702f5502c7ce7ade6b4980d4347d9b946478f",
+    "static_6102": "7af848c63198085eab38c75113561d2b41cee5e4c7a5226bd6b8552e33f9feb6",
+    "static_6103": "84c260d546badc151c37b85645fcaf0fbaecfd3ebf733752f211b1c9f291137e"
+  }
+}
