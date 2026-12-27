@@ -1,0 +1,36 @@
+{
+  "counts": [
+    576,
+    1664,
+    18,
+    3360,
+    105,
+    720,
+    448,
+    1792,
+    64
+  ],
+  "groups": {
+    "new_external": "fa2d86a84a556afb4d819be6daa902978b5b53fb3426b83f96a046c3ac62daa9",
+    "new_external_mix": "82c8dbe75cfe54f75fa4f68ecb55536446199d47ccb6d732ba234793d45e00c1",
+    "new_heavy": "4a9fb22bc3cc3674df0b888320afe564f6ba0c269f361e8ba7ca114af9a759df",
+    "new_inertia": "53da612d9c777731ce478a10f0d3bffa82480b472e3b906bd52fd8b70ce73cb1",
+    "new_long": "233609c88a2ca2b3c710cb973c6c83e5546b9aff7fd6db224f46dd1e80983bd2",
+    "new_move": "3532465fc896d912567188efe42341300cbbeca38f0e9c2e1a599526e46dcd10",
+    "new_ordinary": "3ef080de627b60c12c992ac9011aa6b7770815758b7b811a8d9497f27c1bfb16",
+    "new_rest": "53cb04726bc8da1f5dba673eacde1f838174e65ddd895adcabcdf59bc75944da"
+  },
+  "largest_difference": 2.842170943040401e-14,
+  "lock": "58832f98d1206ef813bc9d9a91389d7f7b44f81939ee48caba2f2063df5b9d39",
+  "tables": {
+    "predict_cells.csv": "2e2477ff2a232f6cd098b129396d3cfa2d772855fc0a5c2853e3c91999f72782",
+    "predict_force.csv": "e467f373862053c1ac26452e301ce2d6b2d8baba252de2b6fee5ea4a382b09d2",
+    "predict_main.csv": "95ba57967a4cb6a6c2ebcadcb12f3dc163a34e5013be7b35e04379d078af1a18",
+    "predict_means.csv": "97089e126dd79365923cf8df6ff948b31e1540681a5893945209510ecfa5c3b2",
+    "predict_mechanism.csv": "1ce061ce505b4eecbfdd5ab9075ec6c60d1d304121479efc63c11b9d9b539c6a",
+    "predict_null.csv": "6ce505b1ec960b518569d4b7995cd56db9f59777b93ecd9032920d914c132454",
+    "predict_pairs.csv": "1eaec25f2329a9a768588608e26a2398ac885670394acb1578ee77d583b8f0f6",
+    "predict_seeds.csv": "98d4bfa8725bb0ead4a250759984c59a369a2090f8812855c8edf74ae15a4f69",
+    "predict_state.csv": "c8ce3bb301df41c6d0719dbe0ec5ad28e887732b9d103df58e115a89ed225b84"
+  }
+}

@@ -1,6 +1,6 @@
 # ActuatorScope
 
-**AS-R39W2 · 2026-12-27**　40 份原输入逐字节相同。256 个开发父，24 ms 弱平衡在已知源时钟下把过去总作用误差降到 0.01313 N·m，直接代作当前轴矩反而更差。 [本项依据](experiments/r39/balance_result.md) · [当前进度](experiments/r39/README.md)
+**AS-R39V3 · 2026-12-27**　4,096 模拟父全部外矩 MAE 为 4.91 mN·m，实际施加外矩的 1,024 父为 29.16 mN·m。轨迹改善没有消除静置重启的交互失败。 [本项依据](experiments/r39/forecast_results.md) · [当前进度](experiments/r39/README.md)
 
 见 [ABC 目标与执行顺序](experiments/r39/README.md)、[历史与原始分母](experiments/r39/history.md) 和 [R38 同前缀勘误](experiments/r38/prefix_u.md)。原始 U12 与 M 递归表须按更正值解释。正式封存、实物接入及新采集仍关闭。旧版的计划与暂停只对应当时批次。
 

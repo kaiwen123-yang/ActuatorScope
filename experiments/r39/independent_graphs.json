@@ -1,0 +1,80 @@
+{
+  "bytes": 18792801050,
+  "contents": true,
+  "edges": 204,
+  "errors": {},
+  "explicit_cross_inputs": 0,
+  "failed_attempts": 17,
+  "files": 1258,
+  "graphs": {
+    "balance": {
+      "bytes": 796768198,
+      "edges": 41,
+      "expected": 42,
+      "files": 126,
+      "signature": "d78082889b7a0880e7ea75c1d13c68ac9a00bf692ca3c6bb074855f5f550eb23",
+      "signed": 42,
+      "status": "signed"
+    },
+    "brancheval": {
+      "bytes": 6010666012,
+      "edges": 69,
+      "expected": 63,
+      "files": 452,
+      "signature": "168a9cc5e8612142945a735d5924881ad6f6eda1b99e2c2ea0c926cf882d7b69",
+      "signed": 63,
+      "status": "signed"
+    },
+    "delaydata": {
+      "bytes": 495554124,
+      "edges": 17,
+      "expected": 18,
+      "files": 52,
+      "signature": "4117d2fa7e7e0f4b26b5782b0707ecb638ae5bdb9c32c748ff9797a2ea7703ee",
+      "signed": 18,
+      "status": "signed"
+    },
+    "forecast": {
+      "bytes": 11489812716,
+      "edges": 77,
+      "expected": 71,
+      "files": 628,
+      "signature": "9690e5cc04bf59b31df4aaf29a748387fd53f4cac9e228e9c52dd32c9aab1d6e",
+      "signed": 71,
+      "status": "signed"
+    }
+  },
+  "jobs": 194,
+  "nonzero_commands": {
+    "clock-timed": 1,
+    "disks": 1,
+    "fit-pre-n": 1,
+    "gradient-actor": 1,
+    "loss-smoke": 1,
+    "loss-smoke2": 1,
+    "pilots": 1,
+    "pub-p2": 1,
+    "ray-check": 1,
+    "ray-clock": 1,
+    "reveal": 1
+  },
+  "registered": 4,
+  "retired": {
+    "pilots": {
+      "blocked": 0,
+      "failed": 1,
+      "replacement": "pilots2",
+      "report": "fecccb6b03ba137491694a0fbd77426c21064ed142cf697c7751e160b9005e25",
+      "signed": 9
+    },
+    "reveal": {
+      "blocked": 0,
+      "failed": 16,
+      "replacement": "reveal2",
+      "report": "3767ab81980f5593f5bd5f7fe1eb6fe39a7452913709dc0d4a251ab6a4a76eef",
+      "signed": 0
+    }
+  },
+  "signed_graphs": 4,
+  "status": "signed"
+}
