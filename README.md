@@ -1,6 +1,6 @@
 # ActuatorScope
 
-**AS-R39AB16 · 2026-12-28**　原位置任务维持同一候选库。前缀决策增加后续所有动作不可行的概率估计，并另设 4,096 父检验。 [本项依据](experiments/r39/risk_protocol.md) · [当前进度](experiments/r39/README.md)
+**AS-R39E9 · 2026-12-28**　外载联合任务固定四种估价器和十六个对照。位置与外矩单独记，早晚和持续分离分层。 [本项依据](experiments/r39/elastic_value_plan.md) · [当前进度](experiments/r39/README.md)
 
 见 [ABC 目标与执行顺序](experiments/r39/README.md)、[历史与原始分母](experiments/r39/history.md) 和 [R38 同前缀勘误](experiments/r38/prefix_u.md)。原始 U12 与 M 递归表须按更正值解释。正式封存、实物接入及新采集仍关闭。旧版的计划与暂停只对应当时批次。
 
