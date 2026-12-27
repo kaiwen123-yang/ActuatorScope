@@ -1,0 +1,33 @@
+{
+  "blocked": [],
+  "bytes": 251363762,
+  "edges": 20,
+  "failed": [],
+  "files": 41,
+  "graph": "elasticobservation",
+  "sha": "fd1ece4d9d5f93e60a4eda7170e6721f2a0236ae6770debb56c9d6fcdb1ca69a",
+  "success": 21,
+  "tickets": {
+    "elastic_fit0_nominal": "cf5764fdabdda6360398cd00faf1887f30efaedc9c8111bd62d52350bcd28eb6",
+    "elastic_fit1_nominal": "6f1e7ed58b93f657105ed5f0fa23155740a7ec17b33beaedf63ba88481dd57c7",
+    "elastic_fit2_nominal": "828c2b031664857617260bcd45ff509a25057bdcc8262088c33790223469aef1",
+    "elastic_fit3_nominal": "92118ca47eef59ada532924c00895e3c28f78800bacf13e5906320304c71d46f",
+    "elastic_fit4_nominal": "8a15e5f305437fd387556a4986cb8ff76a9bfe5531eb87a6fa79df3e13df2bf4",
+    "elastic_fit5_nominal": "a60ed396bb0be8e76430cc804061eee58e3151b0c1dfe97c58e50bdb9f2c3a7a",
+    "elastic_fit6_nominal": "ef9abf912b4a50d82c29b09ab0675d135387c3d53daee062d22fc4aca98f63d7",
+    "elastic_fit7_nominal": "f902bd0f031702776510a048b35f1a5b1718978230ffffb184453d6eebecbcf0",
+    "prep_bin0_nominal": "4cd5dab3b0f9a4064b1d9d8fe3339996f045ed835e37fd279e2f222c1e76f6a4",
+    "prep_bin1_nominal": "5cd5879693a28f02c67457532408da9dc52b43e81194326ad76e82948d416dbb",
+    "prep_bin2_nominal": "033db4910a905a7138782db0509ead007b52977ac26c45258e5f832ab2bc635a",
+    "prep_bin3_nominal": "b047513c4aa0241229c2bd227b0cb73aa31d15bb2aec598fed719bcedd45292d",
+    "prep_fit0_nominal": "e6a206f652905b5277f487d8061169cf246f49e8888977cb95eae5e35fe6192e",
+    "prep_fit1_nominal": "8b832bf8a650e827a3d40e1ee77f983c276881faf5d3db1b0a37d5a392a7d3c1",
+    "prep_fit2_nominal": "e37b88a5d0a456118b81b16df96802fd93f1d4869cfa0be1a27bce1ec2f94a7f",
+    "prep_fit3_nominal": "41efa2596fe5b575c69b1217eee99461bcb85d8d6f5a15fc99d9f2cb158f12e9",
+    "prep_fit4_nominal": "90e82a5678625ea295bab8e45a6256e61f76ec579f9b84cfb13170bfdf7c77f2",
+    "prep_fit5_nominal": "ee83fb451ebface52164bf898dd7762cbd33206c162dbc82a46464b35138be58",
+    "prep_fit6_nominal": "69b33260c7e9b3cfee07188750242c33398acbead602acc9fd4cecb200c8c488",
+    "prep_fit7_nominal": "c888aaab7e596383057fea264b4171161af30a23cea2328e2cc3844c385275bb",
+    "seal": "e54337cab2ac05f1e00b6a2ec291432e4ba6f2c5012e955d936a6ae39f1c095e"
+  }
+}
