@@ -1,6 +1,6 @@
 # 在发指令以前，预报电机会怎样带动负载
 
-**AS-R39V1 · 2026-12-27**　主预测与实际发令分开。先按四个校准组选择一条规则，冻结后在另四组复查，不用检查组回调。 [本项依据](experiments/r39/evaluation.md) · [当前进度](experiments/r39/README.md)
+**AS-R39V2 · 2026-12-27**　18 种预报路径在先导根通过，真实与模拟评分等全部训练末轮锁定后自动接续。 [本项依据](experiments/r39/forecast.md) · [当前进度](experiments/r39/README.md)
 
 见 [ABC 目标与执行顺序](experiments/r39/README.md)、[历史与原始分母](experiments/r39/history.md) 和 [R38 同前缀勘误](experiments/r38/prefix_u.md)。原始 U12 与 M 递归表须按更正值解释。正式封存、实物接入及新采集仍关闭。旧版的计划与暂停只对应当时批次。
 
