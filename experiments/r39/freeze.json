@@ -1,0 +1,120 @@
+{
+  "base": "a830f4fb97734d8161b723b4553c2e2bd67a8d2e",
+  "bytes": {
+    "blob": 499187853,
+    "commit": 225740,
+    "tree": 24766305
+  },
+  "files": 4615,
+  "files_in_check": 600,
+  "frozen_R36B_blob": "c3e58c612654c434ad5f7aa4ea9180cb56d459e0",
+  "graphs": {
+    "data": [
+      106,
+      262
+    ],
+    "firmware_forecast": [
+      53,
+      602
+    ],
+    "forecast": [
+      45,
+      329
+    ],
+    "horizon_data": [
+      74,
+      171
+    ],
+    "horizon_prediction": [
+      56,
+      428
+    ],
+    "horizon_train": [
+      28,
+      76
+    ],
+    "latent_data": [
+      103,
+      256
+    ],
+    "latent_forecast": [
+      78,
+      629
+    ],
+    "latent_targets": [
+      68,
+      135
+    ],
+    "latent_train": [
+      24,
+      60
+    ],
+    "memory_control": [
+      35,
+      569
+    ],
+    "memory_forecast": [
+      36,
+      296
+    ],
+    "memory_training": [
+      26,
+      62
+    ],
+    "program_control": [
+      48,
+      967
+    ],
+    "program_cpu": [
+      23,
+      55
+    ],
+    "program_data": [
+      80,
+      236
+    ],
+    "program_forecast": [
+      50,
+      378
+    ],
+    "program_training": [
+      25,
+      61
+    ],
+    "training": [
+      29,
+      71
+    ]
+  },
+  "historical_checks": 850,
+  "local_links": 1954,
+  "log_events": 134,
+  "object_list": "813d399233f2d7db05aa2e59b89ea9efbddad1dbd3aaacb17e86cbd471a3abce",
+  "objects": {
+    "blob": 7231,
+    "commit": 734,
+    "tree": 5029
+  },
+  "objects_full": true,
+  "r38_bytes": {
+    ".csv": 15216999,
+    ".cu": 6933,
+    ".json": 3200077,
+    ".md": 514614,
+    ".py": 1009895,
+    ".svg": 82155
+  },
+  "r38_extensions": {
+    ".csv": 202,
+    ".cu": 2,
+    ".json": 135,
+    ".md": 97,
+    ".py": 149,
+    ".svg": 9
+  },
+  "release_assets": 6,
+  "releases": 3,
+  "round_commits": 134,
+  "snapshot": "537a160c3273c4f89dfa8258226f84771eba2d82",
+  "tree": "982da183de8a4991b5fc399e2c6085ea2928b41d"
+}

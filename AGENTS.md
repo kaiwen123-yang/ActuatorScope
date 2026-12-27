@@ -1,14 +1,12 @@
 # ActuatorScope 协作约定
 
-**AS-R38H7 · D57 合成开发**　19 张作业图核对 987/987、5,643 件、1,955 条依赖，U 与 M 含更正重建 15,400,960 个发令值。跨日测力另行验收。 [本项依据](experiments/r38/reproduction.md) · [进度与权限](experiments/r38/README.md) · [全历史与 Release](experiments/r38/history.md)。正式封存、实物接入和新采集保持关闭。
+**AS-R39H1 · 2026-12-27**　恢复 D57 离线研究。完整性复核覆盖 734 次提交及 R38 的 987 个当前有效任务。A 的主动净收益和 M 的独立控制优势仍未证实。 [本项依据](experiments/r39/history.md) · [当前进度](experiments/r39/README.md)
 
-**本轮收口。** 只完成[已登记三项](experiments/r38/close_scope.md)与同会话科学自审。结束即暂停，等用户单独检查。历史计划不构成追加实验权限。
+见 [ABC 目标与执行顺序](experiments/r39/README.md)、[历史与原始分母](experiments/r39/history.md) 和 [R38 同前缀勘误](experiments/r38/prefix_u.md)。原始 U12 与 M 递归表须按更正值解释。正式封存、实物接入及新采集仍关闭。旧版的计划与暂停只对应当时批次。
 
-**控制勘误。** [U15 同前缀复算](experiments/r38/prefix_u.md)撤回 U12 方向搜索对同训练递归的八项优势。同一电机同一起点、已发命令前缀逐值相同的候选，必须复用等价状态和输出。原始执行表只用于追溯。
+在原受控 RUN 中隔离 r39，使用 tools/r39 与 experiments/r39。R38 输入与已签收产物只读，跨日后台结果在 R39 验收。R37 历史只读，1 项签收报错、3 项受阻，已做[跨波次核验](experiments/r38/r37_ledger.json)。不要重启旧队列。每项工作同步现行入口和当日日志。
 
-只用现有受控 RUN 的 r38 目录和 tools/r38、experiments/r38。R37 历史只读，1 项签收报错、3 项受阻，已做[跨波次核验](experiments/r38/r37_ledger.json)。不要重启旧队列。每项工作同步现行入口和当日日志。
-
-## 当前数据与权限
+## R37 数据与更正
 
 [主结果](experiments/r37/primary.md)、[A 时序](experiments/r37/evidence.md)、[独立复算与更正](experiments/r37/validation.md)、[C 代价](experiments/r37/control_main.md) 已经完成。不能用三种子内部重复扩大父数。新增 [B6 区间转移](experiments/r37/physics.md)、[与 B4 的组合](experiments/r37/fresh.md)、[新控制交叉](experiments/r37/fresh_control.md)、[单实例](experiments/r37/online.md) 和 [计算延迟](experiments/r37/two_rate.md) 按独立表判读。R37 中 full 是 B1 转移加 B4 状态，composed 用 B6 预演且仍用 B1 恢复历史。不能把主动探测、B2、C15、等待实验以及不同外环的结果拼成已验证的一套控制器。单实例 CPU 的第一版两份 6101 报告作废，改查 wave78。旧的进程成功状态不能替代数值核验。
 
@@ -18,7 +16,7 @@
 
 1. 仅用 SSH 在 D57 工作，保持 CODEX_HOOK=0。先对齐远端 main、受控 RUN 的 base/tree、独立索引与现有进程。局部检出中未展开的路径不属于待删文件。按本次明确路径暂存，对发布树检查差异，禁止整树提交。
 2. R36 S/T/U 的暂停已结束其研究批次。[结果](experiments/r36/p1_final_review/README.md)、[联合方法](experiments/r36/p1_joint.md)与[旧协议](experiments/r36/abc3_protocol.md)保留，旧作业不重启。五项旧 E26 未跟踪文件已单独复算并发布，见 [AS-R37H1](experiments/r37/legacy26.md)。
-3. 在既有 RUN 下使用 r38 隔离新数据、检查点和回执。先查状态，再续现有任务。让 tmux 按真实依赖和成功回执推进，失败保留日志并隔离受影响的后项。主机 25 核是总配额，与其他项目共享。没有后台完成时限。严禁停止其他项目。
+3. 在既有 RUN 下使用 r39 隔离新数据、检查点和回执。先查状态，再续现有任务。让 tmux 按真实依赖和成功回执推进，失败保留日志并隔离受影响的后项。主机 25 核是总配额，与其他项目共享。没有后台完成时限。严禁停止其他项目。
 4. 每批先列假设、机理和动作、测量与监督、分组、控制权限、基线和反例。把固定计划、只改变第一拍、反馈预报与真实独立闭环收益分开。先存预报，再核对真实轨迹。原负结果和追加结果分开。按北京时间记日志、同步状态并推送核验，下一次事件记录已完成的远端核对。
 
 ## 三项研究假设与顺序

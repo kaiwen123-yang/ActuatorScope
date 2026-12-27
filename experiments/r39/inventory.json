@@ -1,0 +1,69 @@
+{
+  "bytes": {
+    "blob": 499187853,
+    "commit": 225740,
+    "tree": 24766305
+  },
+  "exceptions": [],
+  "files_by_extension": {
+    "": 2,
+    ".cpp": 39,
+    ".csv": 1389,
+    ".cu": 2,
+    ".html": 12,
+    ".in": 5,
+    ".json": 813,
+    ".log": 4,
+    ".m": 111,
+    ".md": 746,
+    ".npz": 151,
+    ".png": 12,
+    ".ps1": 1,
+    ".py": 1290,
+    ".sh": 5,
+    ".slx": 2,
+    ".svg": 30,
+    ".txt": 1
+  },
+  "main_bytes": {
+    ".gitattributes": 1487,
+    ".gitignore": 271,
+    "AGENTS.md": 10104,
+    "README.md": 103125,
+    "RESEARCH.R36B.md": 3466,
+    "RESEARCH.md": 15188,
+    "config": 1574,
+    "docs": 3039485,
+    "experiments": 64967141,
+    "logs": 693258,
+    "matlab": 801513,
+    "results": 339279010,
+    "tools": 7657542
+  },
+  "main_commits": 728,
+  "main_files": 4615,
+  "object_set": "2f290cf0874da48bd58c3f26b2c220d7d5fb8947c51e1e9046532e87d4a85532",
+  "refs": {
+    "archive/d57-20261221": "fe7524a834facdf109115a587a2c31daa91179ac",
+    "archive/d57-20261224": "e708cccd907a0d3748ec565c01453a868e2985fc",
+    "archive/d57-deep-20261224": "e5b6c4107a27efa5b7ec27df57b377689aefb9c0",
+    "codex/p16-design": "a31c6f3eba3c5f43e2c08140f28c7c04925cc3bb",
+    "codex/single-motor-design": "a3064045b165c0f7aab334ebceea024590f065b5",
+    "d54-archive-20261224": "1ebace14a0712071d2cf143a84be0cc1e48fa230",
+    "d57-archive-20261224": "b102935b68e50201032b66bc899e302b59be458e",
+    "d57-history-20261221": "17b656da018ad22073fa1e45f7bb12de4ce5126a",
+    "main": "537a160c3273c4f89dfa8258226f84771eba2d82"
+  },
+  "structural_checks": {
+    "archive_members": 1603,
+    "json": 813,
+    "markdown_lines": 41975,
+    "python": 1290,
+    "tabular_rows_incl_header": 729932
+  },
+  "unique_objects": {
+    "blob": 7231,
+    "commit": 734,
+    "tree": 5029
+  }
+}
