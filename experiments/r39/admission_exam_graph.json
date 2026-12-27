@@ -1,0 +1,21 @@
+{
+  "blocked": [],
+  "bytes": 65133141,
+  "edges": 8,
+  "failed": [],
+  "files": 32,
+  "graph": "admissionscoreexam",
+  "sha": "8ef3b0f18c85c4e6a6233bfe7ca238be5b55ad445ece8e12573dc226ad944909",
+  "success": 9,
+  "tickets": {
+    "at_exam0": "a438f992a3a64f64943f65c230149020a674dcf3b989dbc9027a9c45e3c4e186",
+    "at_exam1": "ff918a7023a40048e3d65244b4974774d80a4ff42ee122bd28fde2fdad6e857b",
+    "at_exam2": "5bb8c351acaf1e680002d83522031445f84146b34bd82b7f4391cbb1f0fafaa5",
+    "at_exam3": "ee8f41775d44bf8205f925a2e22893eec030285b7942fc27ce44fea78737a924",
+    "at_exam4": "ec9bd8f3caca60614f774ec8f4cba52d538d51f734fed82bfd202cdf99a1a122",
+    "at_exam5": "576167aa83ac1866ec965baa9c52c0a3130a73eb3597f33b0f9ab48721e216b5",
+    "at_exam6": "b83a27f08238e5aaedd405303d7f2639635f2a11ef6305bc420969700226be16",
+    "at_exam7": "96eccc3b604178ac064db53f2ca4e3ad9f9607d34a2e3477098168046ad8a8d8",
+    "summary": "8cde35214b462643727c651b58015721391bdc9fcffab14473a5aad9f8a85315"
+  }
+}
