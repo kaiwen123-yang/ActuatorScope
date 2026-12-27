@@ -1,6 +1,6 @@
 # 在发指令以前，预报电机会怎样带动负载
 
-**AS-R39R19 · 2026-12-27**　OMX 同命令配对使接触误差从 1.94482 降到 1.76054 N，仍高于同切点 R6 的 1.52725 N。 [本项依据](experiments/r39/paired_result.md) · [当前进度](experiments/r39/README.md)
+**AS-R39R20 · 2026-12-27**　OMX 研究转向权重、局部作用变化和空载的交叉控制，仍以 R6 同切点结果检验。 [本项依据](experiments/r39/metric_force_plan.md) · [当前进度](experiments/r39/README.md)
 
 见 [ABC 目标与执行顺序](experiments/r39/README.md)、[历史与原始分母](experiments/r39/history.md) 和 [R38 同前缀勘误](experiments/r38/prefix_u.md)。原始 U12 与 M 递归表须按更正值解释。正式封存、实物接入及新采集仍关闭。旧版的计划与暂停只对应当时批次。
 
