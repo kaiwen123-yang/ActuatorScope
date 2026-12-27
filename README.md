@@ -1,6 +1,6 @@
 # ActuatorScope
 
-**AS-R39R18 · 2026-12-27**　270 份 Transformer 已完成。保持命令、遮住末六行状态使接触误差 1.74424 降到 1.59951 N，42/48 条改善。空载误激活增大，仍不及 R6。 [本项依据](experiments/r39/exclusion_result.md) · [当前进度](experiments/r39/README.md)
+**AS-R39S6 · 2026-12-27**　两个版本各 298 个父和 1,192 条完整结果，前后选择和后验与批量一致。主组第一决定 CPU 256/256、GPU 图 161/256 超过 20 ms。 [本项依据](experiments/r39/single_result.md) · [当前进度](experiments/r39/README.md)
 
 见 [ABC 目标与执行顺序](experiments/r39/README.md)、[历史与原始分母](experiments/r39/history.md) 和 [R38 同前缀勘误](experiments/r38/prefix_u.md)。原始 U12 与 M 递归表须按更正值解释。正式封存、实物接入及新采集仍关闭。旧版的计划与暂停只对应当时批次。
 
