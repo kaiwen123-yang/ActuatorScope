@@ -1,0 +1,33 @@
+{
+  "blocked": [],
+  "bytes": 536143378,
+  "edges": 36,
+  "failed": [],
+  "files": 65,
+  "graph": "riskcalibration",
+  "sha": "35af234fe4c1bc857ea2948a7758487c884d784901af1703b33690ac85cc8700",
+  "success": 21,
+  "tickets": {
+    "risk_cal0": "7932b66f75efa0dbf511044b544f9ee7d20a08c3fcbf4e0eae811f1199959674",
+    "risk_cal0_early": "1990a83dbc09659cad1b52467028bcaf28f99efd40b758134765be3b759844eb",
+    "risk_cal0_late": "fc41654143662c5732e19b33e49b51143028c1547029f2c72245352abbf8fa03",
+    "risk_cal0_none": "72e29a47de5cea1ff63fbeb1172c2abfc220dd075eb4b5a0a4e85223e5f49ee8",
+    "risk_cal0_shift": "00e59cb433b36f985aa4754fa4754e70f477a1f06a7675d13d2deaf2b4eb199d",
+    "risk_cal1": "b8e2d8f54a914b9a1c9b4dd3b7872cabe52623407f0ee571ce6d9e71662f9bdd",
+    "risk_cal1_early": "e3c902db01514ca4e522061d819bdc8d65bcd4096d4b31bdd22389df812e523c",
+    "risk_cal1_late": "87d091528163ef1be3aae8d02b0ecb78c3ae2a1d256d9ff43793b7cb460a8d60",
+    "risk_cal1_none": "6129a3d5142a08852c680fc6a1c4d0ca16dec2a4debb963e89b9218d187a3631",
+    "risk_cal1_shift": "c2f23af1654e0dc64e0c47734eb2bcfda1ee4bb9093f6c47fde25fe304e97ccc",
+    "risk_cal2": "cf82af2abe6f1593e25d61207ee36e3ef9f5b199c1a16cf1ed2e8bff24328256",
+    "risk_cal2_early": "911849492d0d548faff853447b850c8ccb6fbc849b0a0f5718227d02f7b67c01",
+    "risk_cal2_late": "5fcb618826b4b7f649309e57ef27c230e280bb9b49ea44b5158b0f3b3e84eea9",
+    "risk_cal2_none": "faacdd9032d24cd48657b52b6d78ba3cb2748c6477850c00413c5228b8a9db15",
+    "risk_cal2_shift": "15b8cc32a760710f1a1d16269cc1a4be440364c9abe432839d489277ea954d74",
+    "risk_cal3": "119b01ad567be6cc5cdb48b7f9cc448e3df6c7aa1e53c2f319d65c5f3ce0fe8b",
+    "risk_cal3_early": "917845ef89341691d71b83ceb852611364a2bfbf27102b7388d312e2f79cb13e",
+    "risk_cal3_late": "cffc343c2dfcbed49a3e691856549e22a865c056cdb74b25ab9ac4abb0b95589",
+    "risk_cal3_none": "e1b65d5eaaccfeabf1aeaf1e98d9e1585fc55f4834defc5a794207a4d02b8796",
+    "risk_cal3_shift": "8006768de72a179a9a83d144fae59b61ebb14ec48c9c44a6c38de9252fc76e54",
+    "seal": "cbbaac418c2e087d87a918a2dca639d8fb8653b1fba186c2ab2dc3ead6868a9f"
+  }
+}

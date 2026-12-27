@@ -1,0 +1,25 @@
+{
+  "blocked": [],
+  "bytes": 846577298,
+  "edges": 12,
+  "failed": [],
+  "files": 25,
+  "graph": "riskpreview",
+  "sha": "6e110292089acf3a735c260a459534313f5178ae158c5485c7d5654715c4b2a7",
+  "success": 13,
+  "tickets": {
+    "risk_cal0": "95974a5953e13550907f28f06354008e260a2972591a770a2f2bfe55a341b69b",
+    "risk_cal1": "8b4160da5cc1956937b04b171f14196fd2c02639dba9fc2ecb3edd1261bd8fbc",
+    "risk_cal2": "67bccaaf3ea5e796f08f65e56ec238ae4074f63275e17346c4f45d08d8a77078",
+    "risk_cal3": "07dd3e5a6304f13814175149748ee2b061880b7ae33dcbe45bbad57064c8c73a",
+    "risk_check0": "ecfa5d7b0cfad925092db4ac55362a97b5015d575b96ad716e2ae92eb1201d4f",
+    "risk_check1": "73fa8de7b44c49d6e9914f15176607eea34d9ff9988188f261c5ac9467c48ae5",
+    "risk_check2": "dd43cf745f6ba0862fc80dfd5647973133252d27536f0595f4fbd2771b436614",
+    "risk_check3": "8bb4eb095b1f09f3fcd2ba7040bc77658aaccc091612265bf540f809bb12309b",
+    "risk_check4": "5f81a9ad2057de6cd4244ace57b5f663d76bab22701391bcc60f55e7dd0a4665",
+    "risk_check5": "26d929b6b6dc7a4cefea0b8f0aff1e36923ff321d84f86de51562063fdc96c26",
+    "risk_check6": "752868c0c628b0ddf958f042f4bf2def4d4c721eaa8fc372124392218f284527",
+    "risk_check7": "cbc756639298f3c6514396cad8d3a632fb8e795c92af908d5ab08a4eed3d385d",
+    "seal": "654b02a9ce4e1190831a192812aa9fdcdf2e611a1ab461667bf117c7299fe99c"
+  }
+}
