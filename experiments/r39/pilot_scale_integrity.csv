@@ -1,0 +1,4 @@
+group,driver,family,parents,scale,max_delta,price_delta,repeat_error,same_command
+unit_pilot,jitter,external_mix,64,1.0,0.0,0.0,1.4210854715202004e-14,64
+unit_pilot,jitter,external_mix,64,2.0,0.0,0.0,1.4210854715202004e-14,64
+unit_pilot,jitter,external_mix,64,1.35,3.952393967665557e-14,3.552713678800501e-14,1.4210854715202004e-14,64

@@ -1,0 +1,109 @@
+{
+  "cases": [
+    {
+      "distinct": 64,
+      "error": 0.0,
+      "newton_balance": 0.0,
+      "program": "standard",
+      "root_count": 64,
+      "scale": 1.0
+    },
+    {
+      "distinct": 64,
+      "error": 0.0,
+      "newton_balance": 0.0,
+      "program": "standard",
+      "root_count": 64,
+      "scale": 2.0
+    },
+    {
+      "distinct": 64,
+      "error": 5.440092820663267e-14,
+      "newton_balance": 1.226935220088876e-13,
+      "program": "standard",
+      "root_count": 64,
+      "scale": 1.35
+    },
+    {
+      "distinct": 64,
+      "error": 0.0,
+      "newton_balance": 0.0,
+      "program": "variable",
+      "root_count": 64,
+      "scale": 1.0
+    },
+    {
+      "distinct": 64,
+      "error": 0.0,
+      "newton_balance": 0.0,
+      "program": "variable",
+      "root_count": 64,
+      "scale": 2.0
+    },
+    {
+      "distinct": 64,
+      "error": 5.440092820663267e-14,
+      "newton_balance": 1.226935220088876e-13,
+      "program": "variable",
+      "root_count": 64,
+      "scale": 1.35
+    },
+    {
+      "distinct": 64,
+      "error": 0.0,
+      "newton_balance": 0.0,
+      "program": "unknown",
+      "root_count": 64,
+      "scale": 1.0
+    },
+    {
+      "distinct": 64,
+      "error": 0.0,
+      "newton_balance": 0.0,
+      "program": "unknown",
+      "root_count": 64,
+      "scale": 2.0
+    },
+    {
+      "distinct": 64,
+      "error": 1.0835776720341528e-13,
+      "newton_balance": 7.971401316808624e-14,
+      "program": "unknown",
+      "root_count": 64,
+      "scale": 1.35
+    },
+    {
+      "distinct": 64,
+      "error": 0.0,
+      "newton_balance": 0.0,
+      "program": "jitter",
+      "root_count": 64,
+      "scale": 1.0
+    },
+    {
+      "distinct": 64,
+      "error": 0.0,
+      "newton_balance": 0.0,
+      "program": "jitter",
+      "root_count": 64,
+      "scale": 2.0
+    },
+    {
+      "distinct": 64,
+      "error": 5.917488721252084e-14,
+      "newton_balance": 4.135580766728708e-14,
+      "program": "jitter",
+      "root_count": 64,
+      "scale": 1.35
+    }
+  ],
+  "changed": 0,
+  "estimates": 288,
+  "maximum_gap": 0.0,
+  "mean_gap": 0.0,
+  "smaller_step_roots": 16,
+  "sources": {
+    "tools/r39/scale_data39.py": "3596b87ae2ed9102c9da4e610ba35611a724fcec2935f403f8df9d1afe86cd99",
+    "tools/r39/scale_input39.py": "d031b57adbd2d5edf84cc884e7db15599ff94c4448ba6aebbd23166d089d5239"
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "groups": {
+    "unit0": {
+      "anchors": "66328dddfeefccd9446bc5eeb040a7bd564c993a43eb0eed3cb7f5d9f7224b01",
+      "contacts": "5ec8230053c4b12647180282de2040bd366b9b01fd0c44e16fdf7448e686d2a9",
+      "driver": "standard",
+      "initial": "01a306742b194fd5634f1afa7543495fea0e73339c63f55d337c9b9e090bb2db",
+      "spec": [
+        3912100,
+        512,
+        160,
+        "external"
+      ]
+    },
+    "unit1": {
+      "anchors": "9fa1b15555437e06b2ec6318e447df49a6b78209a7e7d5b013c4670040e65ca1",
+      "contacts": "787523285574b8c915df43166069198e8706af2208ce1839acc8825a52fe81d1",
+      "driver": "variable",
+      "initial": "206d936d0fd0244a5fc934272d212762c28acedbf6d5569443d7707c85bf0b86",
+      "spec": [
+        3912101,
+        512,
+        160,
+        "external"
+      ]
+    },
+    "unit2": {
+      "anchors": "cca7bba17f69efaf630960148bd2e71e3abc7d04e54941842d89a766b78c1919",
+      "contacts": "0d4d7e2281f416061591628ad5c579c368fd97c4b1021acd1831f3b7c010426c",
+      "driver": "unknown",
+      "initial": "820b6ea8d2b53b62b631351f352698f2311a20dcc0f5d8962744f472b257cbe5",
+      "spec": [
+        3912102,
+        512,
+        160,
+        "external"
+      ]
+    },
+    "unit3": {
+      "anchors": "e42244cbc63b08cb4e58bdb8634b08addfea0f0d4746c4ebd4ca7a43ce2aeb3c",
+      "contacts": "2840c684adcf142486c32df552779bb712572349081ae883c6ba19968a746d7e",
+      "driver": "jitter",
+      "initial": "9534fe43ccdeba05d5b0635594d646d92784fcfc3d61a852b80e3f23d9c43299",
+      "spec": [
+        3912103,
+        512,
+        160,
+        "external"
+      ]
+    },
+    "unit4": {
+      "anchors": "0c101980c29e19a70104e7b1e310074641fb41a96495a3fceb7e91f09cde2080",
+      "contacts": "141e4b17537b9d0550c544c1b4668eec2dc98e5372dd37d90f6a28377bc17a71",
+      "driver": "standard",
+      "initial": "053389f2daf13cca9139731337b5588a039acd664d1b488cd88d3a96b07af195",
+      "spec": [
+        3912104,
+        512,
+        160,
+        "external_mix"
+      ]
+    },
+    "unit5": {
+      "anchors": "c2c46b01e5c8dab82a92cc62d3b615b3993ffae39d9ad8e0d748dec4fb39922d",
+      "contacts": "8684d0f13f538c9894b18fa589a328c336add514badba09bb5870e584e14ed61",
+      "driver": "variable",
+      "initial": "1c1fe4359df407679c9ec21ca8d9917e8a1038dc9c93d0f6883a53d3f71bede6",
+      "spec": [
+        3912105,
+        512,
+        160,
+        "external_mix"
+      ]
+    },
+    "unit6": {
+      "anchors": "066f2932bbb74389dc1b916f9746327d04ff5bad8627d59918bbd43b69949cc2",
+      "contacts": "e946eb2a9e7338404c3e5001e3db344f4c9d9c3afbd6a31efddd5fc2701573a9",
+      "driver": "unknown",
+      "initial": "5df45af412817c2b18e0baf4423df7bab65ce8de9032aadc14f7f0a8715d6fb0",
+      "spec": [
+        3912106,
+        512,
+        160,
+        "external_mix"
+      ]
+    },
+    "unit7": {
+      "anchors": "95b74b7c2ebe9c89b638760a430ba71ae7ce4c4f6fd33eb88bbf3ba1387c9526",
+      "contacts": "ca7ebaadabdf21a3b7b75dead11949672305c968d1abf2346a9f9b83d622fd9e",
+      "driver": "jitter",
+      "initial": "cb5556957761642c3d82ae8f0af9f82aa26f92d3110a27254bf4e59d334119aa",
+      "spec": [
+        3912107,
+        512,
+        160,
+        "external_mix"
+      ]
+    },
+    "unit_pilot": {
+      "anchors": "7fda8b0131b24d2508e967f4c0fec112f2233b53fb6df2946c23ce4ce8aa26e3",
+      "contacts": "db0f94e60b37f479b79a9701582a648b2d81361f0b2fa54b7bacbeed4cef1f65",
+      "driver": "jitter",
+      "initial": "edd769bdd5a4b0c349faba28b737427e562a2bcb58ae4bce1606f05f7672f453",
+      "spec": [
+        3912099,
+        64,
+        160,
+        "external_mix"
+      ]
+    }
+  },
+  "new": 4160,
+  "prior": 224544,
+  "source": {
+    "tools/r39/scale_data39.py": "3596b87ae2ed9102c9da4e610ba35611a724fcec2935f403f8df9d1afe86cd99",
+    "tools/r39/scale_input39.py": "d031b57adbd2d5edf84cc884e7db15599ff94c4448ba6aebbd23166d089d5239"
+  }
+}
