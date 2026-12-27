@@ -1,0 +1,30 @@
+{
+  "actual_gradient": {
+    "conditional": {
+      "active": 96521,
+      "loss": 0.11438827961683273,
+      "norm": 0.09472440190269793,
+      "paths": 16
+    },
+    "mean": {
+      "active": 0,
+      "loss": 0.1280713975429535,
+      "norm": 0.0,
+      "paths": 16
+    }
+  },
+  "counterfactuals": 17,
+  "parents": 128,
+  "rows": 96,
+  "seed": 6101,
+  "source": {
+    "tools/r39/alias_data39.py": "ccf134cb5169de3b4a7f1252f07cf8f0968bf5be548ae02a2a0edb0e5665778e",
+    "tools/r39/alias_features39.py": "2d95abe76142e218ab718c2589643240b0fa9f8bc79fa5ac1b08c14cb9c5f851",
+    "tools/r39/alias_labels39.py": "139221d7ff5c2ff901b36c943d5db6cae1908df9fe87a914905421e4c24e2f90",
+    "tools/r39/alias_model39.py": "9c0d6b641ad7ca7d90c06ba05060a042b00e440f9b0c519da9a1f897f6879628",
+    "tools/r39/contrast39.py": "bc3faa0aa221253d7c0a8a27faa5ef1c12b2ad7cd4c147491e40162b72850a5d"
+  },
+  "table": "d84dd338225ef9183028698737bd346bf122fa5f4d7aed4056619e8162da0d95",
+  "training_group": "force_train00",
+  "weights": "ad620d5e574706eae505539bd527a39bd25dac5d5a91e69431d69db91f306a03"
+}
