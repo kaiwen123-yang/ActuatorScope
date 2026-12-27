@@ -1,0 +1,26 @@
+{
+  "counts": [
+    378,
+    324,
+    99,
+    168,
+    672
+  ],
+  "inputs": {
+    "force_jitter": "70103605b45c61e0e4292325ff7622712854179bf523512e2078dc8266ca6061",
+    "force_standard": "3083a03c9bd39ee92fae24622457291e4efc64267812520b0f9daef910ba4133",
+    "force_unknown": "9d8dee66db7dcb212a58b3310ba0fdeb7b3c22f5056edac0c7abd9a1e22444fe",
+    "force_variable": "51a6c5b6f18af33f201d457877628a79ec4f24451178ebb13aaf217b70589e61"
+  },
+  "pre": "e4d0d98d3054ecf2ade086c64445bbc9e75c48a61aeb354216a68e95f9ce288f",
+  "source": "e1e2efde1667c4e0823df8b753df850a811672a9be8ef07631f9a0e8007d1a2a",
+  "tables": {
+    "alias_cases.csv": "3718521880da5f032e0484d7502373956133b683cc2aeaaecd20553d0bb3444d",
+    "alias_paired.csv": "55cbf429cb39068e5f884a41e88382c5a9b800b3b6ce657254a31b6d6a80047b",
+    "alias_scores.csv": "34e6971cd1804264a284ad7ed40d7b0c6fbdd5abfd2e2a2d1b5a6faec2444f2c",
+    "alias_seeds.csv": "d4020a5c9df6c4ab884e115087444e9b2b8d0c01fc09ceab98f22d70e954176f",
+    "alias_strata.csv": "9b5c5a9560b578e46cd3d23fc77421339367024fe2829cc9a05180d21c42cbd5",
+    "alias_test_clock.csv": "01bef71e16fa753a7456114f75bdfd5c4c2209f0b41fcf59d0c80792f4e10451",
+    "alias_test_decision.csv": "eefa6270c9364d973154d6602723a1459af395c57336c2f3965887870adcc36b"
+  }
+}
