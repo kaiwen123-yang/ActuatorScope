@@ -1,0 +1,102 @@
+{
+  "checks": [
+    {
+      "entries": 896,
+      "model": "pair",
+      "ratio_max_error": 7.105427357601002e-14,
+      "scale": "pilot"
+    },
+    {
+      "entries": 896,
+      "model": "pair",
+      "ratio_max_error": 1.8189894035458565e-12,
+      "scale": "sensor"
+    },
+    {
+      "entries": 896,
+      "model": "direct",
+      "ratio_max_error": 8.970602038971265e-14,
+      "scale": "pilot"
+    },
+    {
+      "entries": 896,
+      "model": "direct",
+      "ratio_max_error": 1.1368683772161603e-12,
+      "scale": "sensor"
+    },
+    {
+      "entries": 896,
+      "model": "nodiff",
+      "ratio_max_error": 5.684341886080802e-14,
+      "scale": "pilot"
+    },
+    {
+      "entries": 896,
+      "model": "nodiff",
+      "ratio_max_error": 1.8189894035458565e-12,
+      "scale": "sensor"
+    },
+    {
+      "entries": 896,
+      "model": "equal",
+      "ratio_max_error": 6.88338275267597e-14,
+      "scale": "pilot"
+    },
+    {
+      "entries": 896,
+      "model": "equal",
+      "ratio_max_error": 1.8189894035458565e-12,
+      "scale": "sensor"
+    },
+    {
+      "entries": 896,
+      "model": "single",
+      "ratio_max_error": 0.0,
+      "scale": "pilot"
+    },
+    {
+      "entries": 896,
+      "model": "single",
+      "ratio_max_error": 0.0,
+      "scale": "sensor"
+    }
+  ],
+  "source": {
+    "dual_kernel": "16f0c38c483f5d9acd8721e6ba71af5cf3da002d9aad84dac6cfa52da5f93d3b",
+    "tools/r36/p1s_acqworld.py": "a9ed5e48b66852536bc2eecfece8170f7dcdffe00077622cf82815aef27c626c",
+    "tools/r36/p1t_fit.py": "1ec5cce37ee1b5365983abf4950541d126f13267b9339292a3f5da07dcdad5db",
+    "tools/r36/p1t_motor.py": "18a605109d1b4f12d122580da876f31ef2e9ce12622fcfe01f0d1019fc281ddb",
+    "tools/r37/draw37.py": "4279fb427fa0b5d6d4af3507cc71fb23115e74e5f567dbd94a504235e44541c7",
+    "tools/r37/fit37.py": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a",
+    "tools/r37/laws37.py": "c9c8ed3001301d9b96eb7cf03bfe09621f7dd89da9fc91ec611eec29c82cf895",
+    "tools/r37/plant37.py": "89749114ab38ddb1dc1d66de5dd8d702a37809c28321cd842e8507df62d469af",
+    "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+    "tools/r38/closed38.py": "6172d6d46574359043bff42ea7589aa7540c329d0a3c5db3d76ed56b88ca2ffc",
+    "tools/r38/control_audit38.py": "0f451282f6497aee75ce586985fe250f7c3c387bef332d22c71a5d0f396977f4",
+    "tools/r38/core38.py": "d88df37a04f95a3cdef33aea1b33aa1de3fb4579d4261b674e10af08b53da162",
+    "tools/r38/horizon_data38.py": "9b16bf0c2461f046c5c7fbfa3c4e71b39b790d70deac6bfdf34d2371ea9027b7",
+    "tools/r38/latent38.cu": "89ae741189a5c8a5b7d640a7ff4be6aa0ccf50f9c598533a619e60df9771a9c9",
+    "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+    "tools/r38/memory_data38.py": "d262e8febc2b49f73771bea7c3a11af6afc8b0d3159b4be6bdd0ac608a07e390",
+    "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609",
+    "tools/r38/program_data38.py": "f9842a60e3eb0dc57c2d01caf576ada1d3613d85d0cda2413560cc811df15b66",
+    "tools/r38/program_mechanics38.py": "c04126c3dd3a544c81742996507fe86fe3b8f965c68b7a3f23d85d070616d80c",
+    "tools/r39/alias_data39.py": "ccf134cb5169de3b4a7f1252f07cf8f0968bf5be548ae02a2a0edb0e5665778e",
+    "tools/r39/alias_features39.py": "2d95abe76142e218ab718c2589643240b0fa9f8bc79fa5ac1b08c14cb9c5f851",
+    "tools/r39/alias_flow39.py": "81779b152152601a760b2c7e40e6b8e877b7e3ca89399c4aa8a314d4330655f2",
+    "tools/r39/alias_labels39.py": "139221d7ff5c2ff901b36c943d5db6cae1908df9fe87a914905421e4c24e2f90",
+    "tools/r39/alias_model39.py": "9c0d6b641ad7ca7d90c06ba05060a042b00e440f9b0c519da9a1f897f6879628",
+    "tools/r39/clock_data39.py": "6825559c4dc7defb50ec221ea6d376402b4b1c45c48e808fea12d16249de00da",
+    "tools/r39/dual_data39.py": "4e6835120a292ca5c716dc674233cb18284889dc827b01affb75fbfeae9a9e89",
+    "tools/r39/dual_policy39.py": "da24b10bc24ee4a829e3cfa970129d2f1383c547d219d1c3d6b8f71b9d83447a",
+    "tools/r39/dual_truth39.py": "7849227111c90b1fd29b2f2436a20d439027bea069130fb0cacfecb433b9d747",
+    "tools/r39/dual_value39.py": "07cf366b32e93056e32c962ea0dfde96d1772d55de4971a6ce64835cd3113ce0",
+    "tools/r39/dual_world39.py": "25b8fbdeea625b893d53dae71aa4ec4218354e47b2423786474c0b9a918c43af",
+    "tools/r39/joint39.py": "b313191c05c051cffc92549a5331d32fa6ff80d9abf7712b82cb0528bfab80fa",
+    "tools/r39/probe_data39.py": "d1685d5bba2a25ab5dfedcd36fad3728ea51db75266bfb808da9aac2868d12e1",
+    "tools/r39/probe_screen39.py": "c72815f0c4c66cb27ab213948431ca0d6cd7ff36aceed9659fc232e0780fd272",
+    "tools/r39/ray_data39.py": "af0b0a0b5f8cb01e6188664deab199dec023bf8ca4e91e96c2cf2a681e519567",
+    "tools/r39/sample39.py": "4429365d06c730f57afd1df38ecaa723a324f994a40144dd6d962719cdf910d1",
+    "tools/r39/servo39.py": "3a405154578dd8ab7125c0f063315dfb43973776feb4b73eaae7f58c181a8671"
+  }
+}

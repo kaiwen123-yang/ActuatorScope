@@ -1,0 +1,161 @@
+{
+  "calibration": 3072,
+  "check": 6144,
+  "groups": {
+    "dual_cal0": {
+      "calibration": "480eb9e2e5c7dada088317a3c7ce9881cf0325b492927e5912286692c477ccd9",
+      "data": "a8ba2c4dafc863ec15960bbf1f6db53bbf1bf0b3d6f3298bb6f2c853ab100199",
+      "driver": "standard",
+      "parents": 512,
+      "seed": 3909100,
+      "task": "advance"
+    },
+    "dual_cal1": {
+      "calibration": "a593184b05bdc0518d55af17f4912ae94b2264af3cae15de30e25ad1d7895b10",
+      "data": "fc350719ddc46240d8d34992dfa85e443feb4635fe1ae0d5a9f50709669395c5",
+      "driver": "variable",
+      "parents": 512,
+      "seed": 3909101,
+      "task": "advance"
+    },
+    "dual_cal2": {
+      "calibration": "fe612abc648bf997ce6a769772f8df03726e32a2568e79b10e0f6651747d390d",
+      "data": "3604deb767adfb444149ccee3d12def2b82ccd06443e8847c73cf41839d71a02",
+      "driver": "standard",
+      "parents": 512,
+      "seed": 3909102,
+      "task": "hold"
+    },
+    "dual_cal3": {
+      "calibration": "c63484248f6bef68a5815d08461ecc208b69810b6dcc3fb1cbd0b635d7a37a8c",
+      "data": "bcad6c3e59ce3fff5f7a5daf1109c61024375a8c37a32b8d85d0703ddfe93a9a",
+      "driver": "variable",
+      "parents": 512,
+      "seed": 3909103,
+      "task": "hold"
+    },
+    "dual_cal4": {
+      "calibration": "0d7bd652ecb4768e974ff9a1ff98edcd3d7f46d398dce0407702385fdb7cfde8",
+      "data": "f0fa222b0f4555a6f8c4718503e6175b4c38d4d563e9db5e0acfefa689d90ea0",
+      "driver": "standard",
+      "parents": 512,
+      "seed": 3909104,
+      "task": "reverse"
+    },
+    "dual_cal5": {
+      "calibration": "471256f6695ddb6432be246eec99903477324f2831a79c998d3457658ff13b0c",
+      "data": "453e88774b1539e3cfd73bbd3f6a5e129467497bae734c7a77fed60b604d2d23",
+      "driver": "variable",
+      "parents": 512,
+      "seed": 3909105,
+      "task": "reverse"
+    },
+    "dual_eval00": {
+      "calibration": "68c828fcf15628897f9724d240366079827aa9521d4e34b314c346813c8bf336",
+      "data": "d8920a7bc9e6dd4398a43c7b752fd0b1f36f98702c6ba33d04a136f96ca56f2d",
+      "driver": "standard",
+      "parents": 512,
+      "seed": 3909200,
+      "task": "advance"
+    },
+    "dual_eval01": {
+      "calibration": "017dd753d2615769825d4c70869cc2bda1832d4557461b124ee4bc6f42d5648a",
+      "data": "a0e8e3d5fe2dfbb145edbee06324112e81ece29e01c739723f449ff922cd2fcc",
+      "driver": "variable",
+      "parents": 512,
+      "seed": 3909201,
+      "task": "advance"
+    },
+    "dual_eval02": {
+      "calibration": "dbb7950252b7b9ae30b3701e05bf427a8f2cdd3c05663e983341808af8350082",
+      "data": "3546a948ff0ba05adb7118ce93c03150dbd3eac57124403f9ea0e09d28338831",
+      "driver": "unknown",
+      "parents": 512,
+      "seed": 3909202,
+      "task": "advance"
+    },
+    "dual_eval03": {
+      "calibration": "f28b71bc0bddc3e64b54155723b201f9204e6905997af301e78dbdbfb093973d",
+      "data": "52eac4828bd53b3bf8746bf53de9e9a3d8445e8bb42f4a3df8b14a21cb951546",
+      "driver": "jitter",
+      "parents": 512,
+      "seed": 3909203,
+      "task": "advance"
+    },
+    "dual_eval04": {
+      "calibration": "e086429be97ec7a87cb567233840bc2ceb2c8d735d98fbf093989dfb434fafae",
+      "data": "cad8e96b2262ac5a6fff6e69f7f489fea1ae05869a325e39e1227cfd342e8562",
+      "driver": "standard",
+      "parents": 512,
+      "seed": 3909204,
+      "task": "hold"
+    },
+    "dual_eval05": {
+      "calibration": "2379966190e330938c6c499c0dd0ebe4d5035e3b6b32e079984b452b60d2f013",
+      "data": "a2d646ca79d9b36095534328c675e11d1a2aa7eb9ce0d8e6e4f719a0b0644b66",
+      "driver": "variable",
+      "parents": 512,
+      "seed": 3909205,
+      "task": "hold"
+    },
+    "dual_eval06": {
+      "calibration": "d18b6619541c56b4bddf91c5f5321c7b8bface492921f8494652504ad150f401",
+      "data": "1d31cb9a3b721e8774548fea88267b3d1e50d012e772d4a412b4e775916fcd91",
+      "driver": "unknown",
+      "parents": 512,
+      "seed": 3909206,
+      "task": "hold"
+    },
+    "dual_eval07": {
+      "calibration": "6f9c036cf9e63cf3a503fffcfe33f5d95560e196d69fe9119763e46ef35648d8",
+      "data": "eb3eaada64be87f9d7239c717798ff57e7cf1f134a0dced4ec68c596e02eacc3",
+      "driver": "jitter",
+      "parents": 512,
+      "seed": 3909207,
+      "task": "hold"
+    },
+    "dual_eval08": {
+      "calibration": "80ad71fe92890901eef9c1bf849a0bea4698f02830bcd1c3cad7003495927b3e",
+      "data": "d19eae933724fb482fb7abe6e4d16390f9342b09d94ec5183410e477ee2c278e",
+      "driver": "standard",
+      "parents": 512,
+      "seed": 3909208,
+      "task": "reverse"
+    },
+    "dual_eval09": {
+      "calibration": "4242a4efc16e495c91445ccf6ddc7ed8f672752d207f2ffc32165b6f90ca9625",
+      "data": "72cb692efb610e96cc5e3c6862b59634d64a4ea132d9be93beb6f37b97a271b2",
+      "driver": "variable",
+      "parents": 512,
+      "seed": 3909209,
+      "task": "reverse"
+    },
+    "dual_eval10": {
+      "calibration": "fe68c63fac7483c5e517d6a0a3180113dd79bd2dc2ae706ae104a8c0f3e2ff5c",
+      "data": "fae91b43577a0515a8f59add43a1bcd6331d2be1f8bc82b867fa907c6985805b",
+      "driver": "unknown",
+      "parents": 512,
+      "seed": 3909210,
+      "task": "reverse"
+    },
+    "dual_eval11": {
+      "calibration": "046c1a66b2a7e0bb1b01424fd9f8b4552c8e67f6be68453c67699af95a5a1dde",
+      "data": "c313630ae18def126c4ba780bfd965874d40d33199df3aeda64e6d75fbe38049",
+      "driver": "jitter",
+      "parents": 512,
+      "seed": 3909211,
+      "task": "reverse"
+    },
+    "dual_pilot": {
+      "calibration": "15be644ecfcf2c91e727e05ae8c2e0459812f8d080deb62b35e68d70bdbed06c",
+      "data": "80d2f40a35c781fcbed3d05f8c2038af04c2733eff297264de8e9b737c813a6a",
+      "driver": "unknown",
+      "parents": 64,
+      "seed": 3909099,
+      "task": "hold"
+    }
+  },
+  "new": 9280,
+  "pilot": 64,
+  "prior": 215264
+}
