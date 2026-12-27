@@ -1,0 +1,20 @@
+{
+  "blocked": [],
+  "bytes": 13692861,
+  "edges": 0,
+  "failed": [],
+  "files": 24,
+  "graph": "forcefit6103",
+  "sha": "c943710fbccec4e319401d58e32491531704cc7bec77ebdf28951181f116e7f0",
+  "success": 8,
+  "tickets": {
+    "constant": "95b980d308edd7f075858aabc20a4a0efcb8a8f9decc51e9fe454e61ea878c8f",
+    "direct": "01b7f5e2791044ac675e423a2a0777fd5d4392a603e83677892b703205ca3504",
+    "equal": "54458e4208cc41d1411ceb419e01984618aa7bfeed53bbb7ff2c7e627df090a3",
+    "nodiff": "dc9bc9547781f724d7c7da3a6a0d70e89f9e60c430c00e03f62ecf0f6f9ec4f9",
+    "pair": "f05219035684d2603cf48d3fd5b27c2b2089163f787bf8e2a86a2efc68032a4e",
+    "single": "512d25e6b233524919af3927afef57981c93aa561059f8ffdb91904b9eb862fb",
+    "temporal": "94b093191a4d1d28ac378d67d2a41815a3446437adf821be360036a2512aacee",
+    "ungated": "5f4c308d7bf6bb81ba47d82816194d9882fbbc54dae453ec45c433bba39b2408"
+  }
+}

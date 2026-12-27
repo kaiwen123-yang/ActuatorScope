@@ -1,6 +1,6 @@
 # ActuatorScope 协作约定
 
-**AS-R39G4 · 2026-12-27**　同一位置任务上追加正负轴矩目标，固定相同候选及反馈。先存八法选择后共用 G2 真实执行，不替换原位置结论。 [本项依据](experiments/r39/torque_goal.md) · [当前进度](experiments/r39/README.md)
+**AS-R39F6 · 2026-12-27**　24/24 末轮与续点逐参数核对，36,864 次更新。监测组轴矩 RMS 为 temporal 0.0763、pair 0.0942 N·m，外矩读出接近。 [本项依据](experiments/r39/law_learned.md) · [当前进度](experiments/r39/README.md)
 
 见 [ABC 目标与执行顺序](experiments/r39/README.md)、[历史与原始分母](experiments/r39/history.md) 和 [R38 同前缀勘误](experiments/r38/prefix_u.md)。原始 U12 与 M 递归表须按更正值解释。正式封存、实物接入及新采集仍关闭。旧版的计划与暂停只对应当时批次。
 
