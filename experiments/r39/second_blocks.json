@@ -1,0 +1,26 @@
+{
+  "applied": true,
+  "by_destination_blocks": {
+    "arrival": 31,
+    "delay": 104,
+    "dual": 128,
+    "loop": 632,
+    "phase": 5264,
+    "preparation": 284,
+    "ramp": 26,
+    "replay": 22
+  },
+  "bytes": 8932728576,
+  "counts_blocks": {
+    "shared": 6491
+  },
+  "execution": "043bab8ae47aa474f8034d8582131910d5ece2cdc8b45e7fa046da81dd9b8a8f",
+  "index": "0b6123745dce08f56fcec71d42eb3d9feea103e7751430f1c4de5a6b84685f9e",
+  "matched_blocks": 6491,
+  "objects": 1012,
+  "pairs": 963,
+  "scanned": 2790,
+  "scanned_bytes": 53142128783,
+  "touched": 1012,
+  "verified": 2024
+}

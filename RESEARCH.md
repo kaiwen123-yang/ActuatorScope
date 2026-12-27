@@ -1,6 +1,6 @@
 # 在发指令以前，预报电机会怎样带动负载
 
-**AS-R39AB19 · 2026-12-28**　新主动对本版直接 Q 多 0.01417 mrad，增负担多 2.25 个百分点。对原直接 Q 差不能排除零。 [本项依据](experiments/r39/risk_result.md) · [当前进度](experiments/r39/README.md)
+**AS-R39H6 · 2026-12-28**　两份已公开重复导出核销，1,012 份旧仿真结果保持逐字节一致，新共享约 1.585 GiB。 [本项依据](experiments/r39/storage_follow.md) · [当前进度](experiments/r39/README.md)
 
 见 [ABC 目标与执行顺序](experiments/r39/README.md)、[历史与原始分母](experiments/r39/history.md) 和 [R38 同前缀勘误](experiments/r38/prefix_u.md)。原始 U12 与 M 递归表须按更正值解释。正式封存、实物接入及新采集仍关闭。旧版的计划与暂停只对应当时批次。
 
