@@ -1,0 +1,31 @@
+{
+  "counts": [
+    576,
+    4608,
+    36,
+    288
+  ],
+  "inputs": {
+    "mm_loop_late_jitter.npz": "43bf126f9cefec56f7f2e12bd59d8552ca3ef032797fa88120b7d62fa369b149",
+    "mm_loop_late_standard.npz": "66401c0e2ab3c5ee8177e317a03f2aff6081fec1035c27924147c5a0fb0f8f3e",
+    "mm_loop_late_unknown.npz": "013b78162bb7c39a2ee206adcefc6d4c3144e6643cdd1c655763311e70ee3e7a",
+    "mm_loop_late_variable.npz": "1def81f76eff293ca2946c076b6ac6f285a7f962ea6a7d87981d1f735acaee6c",
+    "mm_loop_mix_jitter.npz": "9525524aff625e60559a2122dea6b4fc3bfa3b87b2857d0e738ef8767f40ea28",
+    "mm_loop_mix_standard.npz": "1f55c64abafba6e6d8242a1954778f6962379a9efa4fda5373e116599ff3f3a3",
+    "mm_loop_mix_unknown.npz": "e799dea7e3e7f197ea1d85c217833f11754bb4e1ba68447c83c0406d413c5d83",
+    "mm_loop_mix_variable.npz": "4a721404aecd3c4b2b91880a03746ecdc1f76e1609cc594bd52ebf459c2b102c",
+    "mm_loop_moment_jitter.npz": "f351eb1dfc824bd143d4714e9edf6f50b9da9ce7ecc90ba6bfd76b2d46083b68",
+    "mm_loop_moment_standard.npz": "32c74e9766585692ef3eedbaf359d0d55b72d5b0439302efbbbf8f6e98c8a060",
+    "mm_loop_moment_unknown.npz": "194690d233034548e38fc8cb6eb95b1a3352b6623df5ebf40dfb816e6476d79f",
+    "mm_loop_moment_variable.npz": "c02e6c8895244ab6aa70f5770b2bc13ce5070f7791f0c9ad9bc1c205e99f0e39",
+    "mm_loop_ordinary_jitter.npz": "ef8775c2a11176f00dd49dc2ad579f60b3ac1625ec8fc8d519f146b54bfd1732",
+    "mm_loop_ordinary_standard.npz": "04f3b078bb8bfad473d7d83f04b95f2c246b2104b2771eb98610ada7702034db",
+    "mm_loop_ordinary_unknown.npz": "01e26cea832150fb5a54f5f075ed31c814a866c19d6a68f96a94b957cb73410e",
+    "mm_loop_ordinary_variable.npz": "0caa92e93d83961817a21eb6f6d82bfa6a7cc3e99a27439e2c63aece2cdbecd1"
+  },
+  "locked": "162b5ae5734b9995cc0f40e8ef4dca14889a63f4887b4a0e058639fd93dd1ec5",
+  "replayed_plan_slots": 1425408,
+  "script": {
+    "tools/r39/regret39.py": "f0890a326d7324d0a0e02489eaa14ea86fa60a4c3c9177dc2bda03d9e3d25e4a"
+  }
+}

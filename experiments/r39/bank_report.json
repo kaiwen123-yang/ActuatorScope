@@ -1,0 +1,23 @@
+{
+  "blocked": [],
+  "bytes": 650834030,
+  "edges": 10,
+  "failed": [],
+  "files": 171,
+  "graph": "bank",
+  "sha": "43597bc8b3b1d39381244b69e36776820ade175c936fb2699d25e44bac6c9b43",
+  "success": 11,
+  "tickets": {
+    "U_drive": "943a558d1751eef68245d4a748c9ccef790aebc6650c61ca04c4951e7391a566",
+    "U_worlds": "a63a762371b120ed4154b7ed878d801df275d2583b02c939525b3b77d5742565",
+    "anchor": "dd104874506e95a2beadd20cbe12a6b8fc49cd1de778de74f194c85a753007ab",
+    "average": "f209311631625071bf511ba8678c51a217cd3e8e867ecce7a3680966526e03cf",
+    "direct": "93700e9e40d0c4b8def50990402d1768ed5b88dc13ad15b73b711728641c44d2",
+    "hot": "f1684fcd3681588d35a61fcd571bd77bb85c516b87b4f13d01d04d8d51fd8e10",
+    "lock": "55ac9bae84c8db34dd70da38b2df8ed4d39aa3100bac2da50dc07209beae071a",
+    "memory": "b533a57735e323c3b701d449bd95f8be42d5b3522759cd1e65490a9acbdedb70",
+    "neural": "9beef31e77e92768b8196f609935ca11675c66482d23e097b31550b60fe21f9f",
+    "nodiff": "4e8eedda0ea2e089530a484cf9d264897c3563cbefd950c818e91088ba5434bc",
+    "reset": "cc0e44463dd09b9e4fa0d64006fc786c1c4a8f05c8368319cfd9d4478d7f79f7"
+  }
+}

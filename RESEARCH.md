@@ -1,6 +1,6 @@
 # 在发指令以前，预报电机会怎样带动负载
 
-**AS-R39L1 · 2026-12-27**　自主机电预报、主动探测和配对学习各有先例。重点检验同一持续状态能否改善实际可行的动作。 [本项依据](experiments/r39/literature.md) · [当前进度](experiments/r39/README.md)
+**AS-R39D2 · 2026-12-27**　2,048 个旧模拟父上，M 首次方向选案损失为 0.3621 mrad，误拒与误放净后果占约 90.3%。同权重平均状态是强对照。 [本项依据](experiments/r39/decision.md) · [当前进度](experiments/r39/README.md)
 
 见 [ABC 目标与执行顺序](experiments/r39/README.md)、[历史与原始分母](experiments/r39/history.md) 和 [R38 同前缀勘误](experiments/r38/prefix_u.md)。原始 U12 与 M 递归表须按更正值解释。正式封存、实物接入及新采集仍关闭。旧版的计划与暂停只对应当时批次。
 
