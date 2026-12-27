@@ -1,0 +1,20 @@
+{
+  "blocked": [],
+  "bytes": 11843979,
+  "edges": 7,
+  "failed": [],
+  "files": 65,
+  "graph": "motionlearn",
+  "sha": "178e7f15cfa7052b3ef6d7554fff950b5d9fb50542f140eb9961f86731f1807e",
+  "success": 8,
+  "tickets": {
+    "balanced": "89d74b85db823ccefe4765384355a09f5777f1723668080946dbb55a1667c2a5",
+    "blind": "69ca229f1abf1b9fc1de34cc72d2aa0a13077717c4a5940af207483699ec9377",
+    "nodiff": "058f36b697aaa98f637875b6722c2318001ddbd104118781191479b03e16841a",
+    "original": "abc4fffa0f2dcfbcc24fb52c6001db025664689c573884cd7afdecc1a8e1cfaf",
+    "robust": "4fe94a320167400ceac0ca33f00e17875606536c73db46b04cd11cdcab85d5e5",
+    "seal": "350136c261a8134c83a0ce332a6561aa0b3693401fb322850f6e4110528cf4ea",
+    "static": "7d043fd9bf0126c00cd660081dc4d0485f567cb6a4a7985fe7fb6acb2c0a47bc",
+    "unweighted": "7228289db9997402aff20466dac018bb5da38973a60cad42ae8c85ec6091f903"
+  }
+}

@@ -1,8 +1,14 @@
 # ActuatorScope 协作约定
 
-**AS-R39M7 · 2026-12-28**　D57 后台链已接通。先看 status 与实际退出码，预计北京时间 00:52 至 01:05 完成评分报告，无定时停止。 [本项依据](experiments/r39/menu_handoff.md) · [当前进度](experiments/r39/README.md)
+**AS-R39H8 · 2026-12-28**　21 份估价器于北京时间 00:43:03 训练验收。闭环与评分由 D57 自动接续。科学结论、实际状态和交接入口已统一。 [本项依据](experiments/r39/closeout.md) · [当前进度](experiments/r39/README.md)
 
 见 [ABC 目标与执行顺序](experiments/r39/README.md)、[历史与原始分母](experiments/r39/history.md) 和 [R38 同前缀勘误](experiments/r38/prefix_u.md)。原始 U12 与 M 递归表须按更正值解释。正式封存、实物接入及新采集仍关闭。旧版的计划与暂停只对应当时批次。
+
+## 当前交接优先级
+
+1. 先读 [科学自审](experiments/r39/research_review.md)、[后台交接](experiments/r39/menu_handoff.md) 和 [版本复核](experiments/r39/closeout.md)。在受控 D57 目录执行 `bash tools/r39/menu_pipeline39.sh status`，再判断是否已经完成。聊天结束不影响 tmux，不能按预估时间停止或重启进程。
+2. M5 是固定 17 次查询的纯位置开发试验。同预算库的三条、同库主动辨识的五条分别判断。E 系列为弹性外矩和角度任务。E 的仿真结果不得充当独立实物轴矩，未见程序、未来接合、无作用条件均分栏。M5 另留的 4,096 个外载历史没有自动启动后续控制。
+3. 以门槛和完整性检查为准。若 `motion_closed.json` 已形成，读取报告、实际完成时间和明细，复核后只发布代码、去标识聚合与回执。受控原始数据、单帧输出和权重不能因仓库公开就上传。历史图 phasefirst 的首次失败由 phasefirst2 代替，部署推断使用 prepare_learn39.estimate，保留历史签收和错误证据。
 
 在原受控 RUN 中隔离 r39，使用 tools/r39 与 experiments/r39。R38 输入与已签收产物只读，跨日后台结果在 R39 验收。R37 历史只读，1 项签收报错、3 项受阻，已做[跨波次核验](experiments/r38/r37_ledger.json)。不要重启旧队列。每项工作同步现行入口和当日日志。
 

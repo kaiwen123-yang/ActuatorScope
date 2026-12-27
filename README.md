@@ -1,8 +1,18 @@
 # ActuatorScope
 
-**AS-R39M7 · 2026-12-28**　D57 后台链已接通。先看 status 与实际退出码，预计北京时间 00:52 至 01:05 完成评分报告，无定时停止。 [本项依据](experiments/r39/menu_handoff.md) · [当前进度](experiments/r39/README.md)
+**AS-R39H8 · 2026-12-28**　21 份估价器于北京时间 00:43:03 训练验收。闭环与评分由 D57 自动接续。科学结论、实际状态和交接入口已统一。 [本项依据](experiments/r39/closeout.md) · [当前进度](experiments/r39/README.md)
 
 见 [ABC 目标与执行顺序](experiments/r39/README.md)、[历史与原始分母](experiments/r39/history.md) 和 [R38 同前缀勘误](experiments/r38/prefix_u.md)。原始 U12 与 M 递归表须按更正值解释。正式封存、实物接入及新采集仍关闭。旧版的计划与暂停只对应当时批次。
+
+## 当前研究入口
+
+[联合算法与科学自审](experiments/r39/research_review.md) · [D57 后台交接](experiments/r39/menu_handoff.md) · [签收与历史](experiments/r39/closeout.md) · [当日日志](logs/daily/2026-12-28.md)
+
+目标是从已发命令和已收低频报文恢复未知电机的可持续机电状态，预报传动与外载作用，改善真实执行后的控制。A 研究为控制付费获得信息的价值，B 是部分可观测的神经物理机电世界模型，C 用机理和动作的交叉干预学习闭环后果。三者必须共享同一条实际历史。
+
+- [外载联合原型](experiments/r39/elastic_result.md)已在相同策略下改善仿真角度和外矩预报。[拆开软硬载荷](experiments/r39/elastic_feasibility.md)后看到跟踪之间的冲突。主动辨识未通过联合验收。
+- [原位置任务复核](experiments/r39/phase_recheck.md)发现前缀之后可能再无合格动作。[同预算新检验](experiments/r39/menu_trial.md)单列候选改进和主动信息两项主张。完成情况查实际签收。
+- [历史实测](experiments/r39/ak_stream.md)支持提前准备与最新回包快速修正。实际轴矩、跨设备控制和六轴迁移仍缺验证。旧版暂停标记只按原日期追溯。
 
 ## R37 及更早记录，按原日期理解
 

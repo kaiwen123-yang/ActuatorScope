@@ -2,6 +2,8 @@
 
 AS-R39M7 · [两项预定判断](menu_trial.md) · [训练输入和复算](menu_run.md) · [时间口径](timeline.md) · [运行入口](../../tools/r39/menu_pipeline39.sh)
 
+**更新。** 训练复核已于 00:43:03 成功退出。后续主判、实际时间与核对说明见 [交接截面](closeout.md)。以下保留原始调度截面。
+
 ## 已核与在跑
 
 北京时间 2026 年 12 月 28 日。生成与前窗核验于 00:34:05 完成，动作教学侧 00:35:37，预报端 00:37:02，均包含队列复核。20,480 个新父的 [81 项生成](motionroots_graph.json)、[17 项教学](motionteach_graph.json)、[33 项预报](motionpred_graph.json)通过。四库只需实际运行 39 个不同后缀，教学组 [8,945,664 个真实仿真标签](motion_labels.json)。[预报锁](motion_predict.json)只含起点可见的五路模拟预报。

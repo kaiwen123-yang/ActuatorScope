@@ -4,6 +4,19 @@
 
 [证据和版本](history.md) · [原联合定义](../r36/abc3_joint.md) · [现有 M 更新](../r38/memory_plan.md) · [M 控制勘误后结论](../r38/memory_control_result.md) · [R38 总表](../r38/README.md) · [日志](../../logs/daily/)
 
+## 先看判定，再查事件
+
+[联合研究总审](research_review.md) · [项目与版本核验](closeout.md) · [当前队列交接](menu_handoff.md) · [按北京时间查询实际结果](timeline.md)
+
+|需要回答的问题|首读证据|
+|---|---|
+|目标与三个创新点有没有变|[原定义](../r36/abc3_joint.md) · [历史与冲突](history.md) · [原文比较](literature.md) · [时钟](reading_timing.md)|
+|世界模型到底改正了什么|[因果反例](arrival_result.md) · [最新回包修订](elastic_revise.md) · [同控制策略下的力与状态](elastic_result.md)|
+|主动动作值不值得付费|[原型失败](preparation_result.md) · [有条件改善](phase_result.md) · [密积分复核](phase_recheck.md) · [另一批独立父](risk_result.md)|
+|从机理和动作到闭环是否有收益|[干预复验](repeat_result.md) · [可行方向](ray_result.md) · [相同 17 次查询](menu_trial.md) · [力与位置冲突](elastic_feasibility.md)|
+|实测与运行时能支持什么|[自采 AK60](ak_stream.md) · [六轴](arm_result.md) · [公开作用参照](metric_force_result.md) · [单次时限](pinned_result.md)|
+|如何继续与复查|[D57 状态](menu_handoff.md) · [本轮证据](completed_graphs.json) · [存储核销](storage_follow.md) · [每日记录](../../logs/daily/)|
+
 ## 一次控制只能有一份历史
 
 |固定的科学假设|必须由同一次运行交付的量|决定保留或否决的方法|
@@ -15,6 +28,8 @@
 收到一条新报文后只同化一次。A 与 B 更新的是接下来 C 分叉的那份状态。C 的每条分支从已发前缀和队列开始，后续命令由该分支的外环与虚拟反馈产生。只有实际承诺的命令和新到反馈能改变下一次决策。模拟器真值只用于训练监督、评分或明示的上界。给未来指令的 P1、给控制律的 P2、各自执行的 P3、平台实证 P4 各自验收。
 
 ## 本轮记录
+
+**AS-R39H8**　[汇总原始证据、三项研究自审、训练终态与后续交接](closeout.md)。21 份估价器于北京时间 00:43:03 训练验收。闭环与评分由 D57 自动接续。科学结论、实际状态和交接入口已统一。
 
 **AS-R39M7**　[交接同预算估价训练、双锁控制、评分和实际时间报告](menu_handoff.md)。D57 后台链已接通。先看 status 与实际退出码，预计北京时间 00:52 至 01:05 完成评分报告，无定时停止。
 
