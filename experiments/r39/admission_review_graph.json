@@ -1,0 +1,13 @@
+{
+  "blocked": [],
+  "bytes": 52001,
+  "edges": 0,
+  "failed": [],
+  "files": 2,
+  "graph": "admissionscorereview",
+  "sha": "3a69d6f0bfda1c651b2f06d0c9ca47227a345ba931c878f72b18365e2cb1a3f0",
+  "success": 1,
+  "tickets": {
+    "calibrate": "619db71291e65f38d7bb037f100410ac3cf6b36e1a5e417a13a3c0be2aa6bc7a"
+  }
+}

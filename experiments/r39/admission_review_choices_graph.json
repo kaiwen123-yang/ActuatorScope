@@ -1,0 +1,21 @@
+{
+  "blocked": [],
+  "bytes": 113115048,
+  "edges": 8,
+  "failed": [],
+  "files": 17,
+  "graph": "admissionactreview",
+  "sha": "eb80f564f7d5e7e288dc6798273562d91e3e073173257a34f713a883c4b71984",
+  "success": 9,
+  "tickets": {
+    "at_review0_base": "445c3a3ed7fb96aadf38d81a548b940d5c5eaa37c81acfc8e41a8f52d99be2e1",
+    "at_review1_base": "620e5c11940031c94792fb7fe1af9d75616ec0c1b084a15ac29df84d7337317f",
+    "at_review2_mix": "329146bbe6e00eef486cbdd8c314f3f605a8e9aefc71caf76f4b355c7bba33de",
+    "at_review3_mix": "b66b154a2e611dbff988473abc595e5f884b8550ef0a123b8d121e218079fbcf",
+    "at_review4_onset": "9d7128a78d264b8086241887265a22dd250b046fe12d0c93c3bd8b813c65a872",
+    "at_review5_onset": "f0f98dda58ed9c552d15deac9e115b1d75a51343f3657f52a43d7a76eb4f9475",
+    "at_review6_both": "906a3321592d60d510c9cc4cda16750f21a7a9ca7919e857bbb5672137842a06",
+    "at_review7_both": "9ce9bcf92d3c3f8a78ac922f9e0e371e39935cc14a6aa2620f1a40e639f1f833",
+    "freeze": "e9e5d8245356eeb9198393c32d19535df2a77ab50dd96edb2f745129b9970556"
+  }
+}

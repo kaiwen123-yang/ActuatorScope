@@ -1,0 +1,21 @@
+{
+  "blocked": [],
+  "bytes": 144615692,
+  "edges": 8,
+  "failed": [],
+  "files": 17,
+  "graph": "arrivallabelreview",
+  "sha": "e28ec1a44f1a3b4a150f29a5295587338622d0a013681bcc05f7cab4034cb8a7",
+  "success": 9,
+  "tickets": {
+    "at_review0_base": "38c63fc7202891bb6a493e4ed49afcc31702c32f3e5123f8554ff5420b27f6e0",
+    "at_review1_base": "ae30b4bdb82bfda318858c30ff6441e2928ac9526bb883ec10fd5afd2c060b9f",
+    "at_review2_mix": "d074fa5bba3462e8a3afe4e3bfd03d65f236b06f7b331d47754fc859b9400053",
+    "at_review3_mix": "5d27765f45d2f8c75a304fa0f8c2b1aa158f8f4d25991a01dd38cf29cf15fc31",
+    "at_review4_onset": "6d119aa4ba876ace4128e06cfaf9b9875f461df9f99957f7cf8bfd3ca501acd0",
+    "at_review5_onset": "0b63142adebcb5511999b3ce17d019d8dd781f443d8510329f67c0d3b14b3fba",
+    "at_review6_both": "3b8fd6b2fc9c91d7667f9615df38d51765e590ae97a333e6e70adb0872848285",
+    "at_review7_both": "37f1ff98124865b278653d320f2f74560b73eb28f1c80002a246d69154eb51c1",
+    "lock": "8cf3111c4c437aadbf74bc7f14cd854da4267d36771c54ca76b0b3b7b4de2174"
+  }
+}

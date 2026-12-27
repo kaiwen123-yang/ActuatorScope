@@ -1,6 +1,6 @@
 # ActuatorScope
 
-**AS-R39N7 · 2026-12-27**　保留未来突变的 1,024 个原父，刚度和间隙分别在 0、5、20、60 ms 过渡。对照四个基础控制和两条冻结早动选择，按同噪声重新发令。 [本项依据](experiments/r39/ramp_plan.md) · [当前进度](experiments/r39/README.md)
+**AS-R39K3 · 2026-12-27**　控制读出 291,840 次更新。条件风险和触发检查在选择 1,920 行、复查 160 行全部通过，所有版本均选 0.20，尚不能按原组证明方法优势。 [本项依据](experiments/r39/decision_fitted.md) · [当前进度](experiments/r39/README.md)
 
 见 [ABC 目标与执行顺序](experiments/r39/README.md)、[历史与原始分母](experiments/r39/history.md) 和 [R38 同前缀勘误](experiments/r38/prefix_u.md)。原始 U12 与 M 递归表须按更正值解释。正式封存、实物接入及新采集仍关闭。旧版的计划与暂停只对应当时批次。
 

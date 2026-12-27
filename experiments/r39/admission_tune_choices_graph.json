@@ -1,0 +1,21 @@
+{
+  "blocked": [],
+  "bytes": 123941870,
+  "edges": 8,
+  "failed": [],
+  "files": 17,
+  "graph": "admissionacttune",
+  "sha": "b8df0c1263dbb8941dcb1f4b853566566a60b6f38c91ae0d5ece57ea81d284d1",
+  "success": 9,
+  "tickets": {
+    "at_tune0_base": "447b035186345d3fe11db05d4087b4f723d3f61ab0681885cda54a335fd88e4a",
+    "at_tune1_base": "3eed1daf305db2ee22fb1c119a085bcbb1670aa6d0fd317c1fee4ecfea040319",
+    "at_tune2_mix": "a5ea59d5b16832d70df60529ae726d8acb0f47b105592d44930cf9a8c2ec37c7",
+    "at_tune3_mix": "063a075125d3a467eb6c6654ab3bd249c9859ce5d0dfc5aa7f962d3534a008f6",
+    "at_tune4_onset": "05d5407c1106e8a98f710abd150fa106060f98521410fcdfe30fa5ff6341780e",
+    "at_tune5_onset": "187784b6c5f0b8415dca796cd484e404dfae32677584929d0ce0d384caa16489",
+    "at_tune6_both": "80f0fbd37d69671d007b243b26f856482be6f34ce91cd638321dd827a3d16294",
+    "at_tune7_both": "6b8425662f1f2d960b7d05efdc72f80dd2440d50a9321719cabce22c552e0922",
+    "freeze": "c8851bbf3646f91a6c305b3150d3de23f7aa8f5ecd152b7787a362c0ae42ed69"
+  }
+}
