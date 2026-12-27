@@ -1,0 +1,29 @@
+{
+  "blocked": [],
+  "bytes": 143296508,
+  "edges": 16,
+  "failed": [],
+  "files": 33,
+  "graph": "motionteach",
+  "sha": "1c8ef40d02a43c0f48b6b5308f44c14a989a5e6bdda07511b9699910718ce130",
+  "success": 17,
+  "tickets": {
+    "motion_fit00": "353f3c4feff42877f212a6aaf3f3500fb0c9acd22739e1a8c38ff7666c5fd020",
+    "motion_fit01": "c935e5f88bf32ab33d13a6bf17d9041e7de59caf13e339661f5338787862cbac",
+    "motion_fit02": "884e3650a27bbfa9ce18a5b7b62d6a781635a96b1bc3f2b5b614a5f8133289b4",
+    "motion_fit03": "947b8485c1bd087cd3a0bd98b55d0ecd6eac3766b63107c42c1049d2cf6c808c",
+    "motion_fit04": "2bfb60d0336cfb3db16b7ba6fe91a098b83b077509b4c6e6013ed3087788baf9",
+    "motion_fit05": "c02aca1160476ab7a40e0d10bb399401cc400517ed661edacae480eab17e81d4",
+    "motion_fit06": "79e72eeef8e5532b75ff0d93b0103df5cc81baeb77a9be8a8dd5eefc2958d100",
+    "motion_fit07": "58bec45ac9cd6d9273c6aae714d3d72866811c53807d89e6ea9cc29164d2081a",
+    "motion_fit08": "cd9310e8acda96e4d6509345a06d9d543bb93224bfa80ebe889cb9ff108a6ce3",
+    "motion_fit09": "4fff07e5bffb4a6efe47b4f5acf5937e8211834c8cde8ca4ee804a3b19dc54ae",
+    "motion_fit10": "509e5b2592d3b252553b3b408ffcb7375d74543487e3bb07292bac8b9a519b31",
+    "motion_fit11": "a1f75d2b2d888baa6e32a012781029cbeefe6ac9878fb2ec3d6a45451b3b1d87",
+    "motion_fit12": "93e9c0bac15cde3a9464d6b27fb6e368bd6cbcef3592a999959bcfd42e73c46d",
+    "motion_fit13": "4e5843cccfc70803bdd9b3064ac2699db8e8a1c74c086609a1b0e3990a2eaf72",
+    "motion_fit14": "661a808988f164f7b4209e2eb6049fec1e6cdb9efc4a50a9e847b14362f43699",
+    "motion_fit15": "b4af41d7cacd9c503fb09b264797dbdebf7376269dcb32fb571407778708cb34",
+    "seal": "726d432f430eff5f477f709482549622c4683c73ba239afcb458525d575a57b2"
+  }
+}
