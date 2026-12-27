@@ -1,6 +1,6 @@
 # ActuatorScope
 
-**AS-R39Z1 · 2026-12-27**　共同切点 7,145 对同史正例全部有真实轴矩交互。实取 128 父，原平均响应双差梯度为零，条件分支的梯度范数 0.0947。 [本项依据](experiments/r39/conditional_gradient.md) · [当前进度](experiments/r39/README.md)
+**AS-R39T5 · 2026-12-27**　5,376 个非零模拟父的主动净合格改善差为 +0.17033 mrad，额外信息双差仅 +0.00329，区间跨零。负担增加率高 6.94 个百分点。 [本项依据](experiments/r39/dual_result.md) · [当前进度](experiments/r39/README.md)
 
 见 [ABC 目标与执行顺序](experiments/r39/README.md)、[历史与原始分母](experiments/r39/history.md) 和 [R38 同前缀勘误](experiments/r38/prefix_u.md)。原始 U12 与 M 递归表须按更正值解释。正式封存、实物接入及新采集仍关闭。旧版的计划与暂停只对应当时批次。
 

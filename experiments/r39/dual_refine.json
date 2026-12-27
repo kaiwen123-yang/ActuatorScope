@@ -1,0 +1,34 @@
+{
+  "outputs": {
+    "dual_refine.csv": "80cffecda97b8489d5cb13715c0a9cb163093863194726a64e30085b23a0bc78",
+    "dual_refine_cells.csv": "5b460541cba7237b099b50b0133a93732a7006e5ffca5b0f1539188553ff52d7",
+    "dual_refine_groups.csv": "4f4e4a0fc973daafd18376f777e18e889cd40139cf8a8dd6e67033ff52a1593d"
+  },
+  "profiles": 288,
+  "records": {
+    "dual_eval00": "9b115b975880ae4b20fefcf77af52b11ebed73b2f3e6ac9095fed93ce2f7344b",
+    "dual_eval01": "f46428b83ddc1bcedb5ca46ad7b360e4da6f11219cf0b39b914dacfcc6886bab",
+    "dual_eval02": "d6a0c0e399374a0ce1274e891d6a5ae3cbdd8f07aa5fb94b48c496a581593ad4",
+    "dual_eval03": "eddd6bbdc7de1424a015c0d551855de59f3275a60a60fabd5542aa79d7a8c927",
+    "dual_eval04": "42b0a5627bdf2b952d328c5f6a77a306dad6a558fd9aece5af8763c746051f92",
+    "dual_eval05": "28217f8eaa05f0b8686a2d8280ed02602f1df8046cda3b207fef368c40167cf8",
+    "dual_eval06": "78a0292e1a398940ac94c4506de3d5d55a6e9ffe3978e4a6ecc8ff7171fae663",
+    "dual_eval07": "9bff45e0b60a7581d29ae72b8f42ac74d8fbc9df55bdc6801f14d97ca2951357",
+    "dual_eval08": "671390e6486807553a9ac0fd79e841658d167c80dec945ace942ebf45129ef16",
+    "dual_eval09": "9fa3304e3e509ed3fa9ee21c934678b21b7541936f96ca42b8b905ab4d7cbf3f",
+    "dual_eval10": "7826717782d7af80417dfb37cd4c4ffbe384f645801ead7e582ea9cd99f489a3",
+    "dual_eval11": "23c89729c8e35b21069c1edee7eda5da14a27239bb24a7651b679dd360c4cc15"
+  },
+  "simulations": 1462272,
+  "source": {
+    "tools/r39/dual_data39.py": "4e6835120a292ca5c716dc674233cb18284889dc827b01affb75fbfeae9a9e89",
+    "tools/r39/dual_metric39.py": "54f635665de824ce1eca2569f964d1513834ede0c2b80c8fb700e71e237ed6f3",
+    "tools/r39/dual_policy39.py": "da24b10bc24ee4a829e3cfa970129d2f1383c547d219d1c3d6b8f71b9d83447a",
+    "tools/r39/dual_precise39.py": "d157672c163981399b751c22d1d9fcc9cb66715e897fca27921b560030effe54",
+    "tools/r39/dual_queue39.py": "d29b976672e2d4374ac73a86d3afe3d1023dc6fef742325de910abfa2a9d06a4",
+    "tools/r39/dual_score39.py": "b0a381b0d7757efdb8d5af62c492ec5357fb22b2090423b0935cc3e03b01b1d3",
+    "tools/r39/dual_truth39.py": "7849227111c90b1fd29b2f2436a20d439027bea069130fb0cacfecb433b9d747",
+    "tools/r39/dual_value39.py": "07cf366b32e93056e32c962ea0dfde96d1772d55de4971a6ce64835cd3113ce0",
+    "tools/r39/dual_world39.py": "25b8fbdeea625b893d53dae71aa4ec4218354e47b2423786474c0b9a918c43af"
+  }
+}
