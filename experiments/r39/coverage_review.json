@@ -1,0 +1,13 @@
+{
+  "checks": 608,
+  "gap_N": 4.547473508864641e-13,
+  "history": {
+    "tools/r38/contact_score38.py": "9020a6fb4978af15f19cd0f0e7cb497933c88d6a3947f20be1f31710164656ee",
+    "tools/r39/contact39.py": "6acc71e53f30e71ff63af9131912767fd805f368ceef3713997940c32d0f3892",
+    "tools/r39/coverage_score39.py": "77ef8ee9b73047a3fbbb19ff88de22eaa16967ad7c9dd7f5fb99ce41d480c3e7"
+  },
+  "lock": "b3dc4cadd65af4b47deafaccd7976c3cce617a5fe02b89ad719138c53b538743",
+  "record_rows": 1786,
+  "rows": 4978,
+  "rules": 47
+}

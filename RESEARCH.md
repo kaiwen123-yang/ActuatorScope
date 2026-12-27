@@ -1,6 +1,6 @@
 # 在发指令以前，预报电机会怎样带动负载
 
-**AS-R39S3 · 2026-12-27**　30,720 次单台计时，完整与预筛 joint 的 P95 为 7.48、6.15 ms，预筛有 1 次读入已超期。另保留风险和受损。 [本项依据](experiments/r39/clock_result.md) · [当前进度](experiments/r39/README.md)
+**AS-R39R8 · 2026-12-27**　同一天 38 条检查，联合变化保持的全段误差为 113.98 N，共同可用区间输给比例法。114 个记录与种子组合有 104 个事前越线。 [本项依据](experiments/r39/coverage.md) · [当前进度](experiments/r39/README.md)
 
 见 [ABC 目标与执行顺序](experiments/r39/README.md)、[历史与原始分母](experiments/r39/history.md) 和 [R38 同前缀勘误](experiments/r38/prefix_u.md)。原始 U12 与 M 递归表须按更正值解释。正式封存、实物接入及新采集仍关闭。旧版的计划与暂停只对应当时批次。
 

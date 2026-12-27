@@ -1,0 +1,32 @@
+{
+  "blocked": [],
+  "bytes": 143167362,
+  "edges": 36,
+  "failed": [],
+  "files": 111,
+  "graph": "coverage",
+  "sha": "5f91c398898493c4cfe0cb6dac18e6123d19751d43757743fe9646a0817f996b",
+  "success": 20,
+  "tickets": {
+    "angle_balanced_6101": "1534a1d2349368a2e5066901f5680d6882db2dd06fb48830b6960298bf984091",
+    "angle_balanced_6102": "2c04e451717fffe5a03997538f8064acdc8d75c6c31d215a2f4075ae46b857c0",
+    "angle_balanced_6103": "819fa91900680260b1292c54843d574f3aa2242f09d8f3e29c61106cbaa4bb95",
+    "angle_uniform_6101": "6033d7f7d9ea0f477064d6cf8cad2f919056a0ce52780f4240efa9f7638cfde1",
+    "angle_uniform_6102": "2830c9d583eda57db86aafe2ee402f1145e58ee488eaefd1043cb6ac493f35c1",
+    "angle_uniform_6103": "00c7cfff815dbc4450cf1aa141e7805755b11e20c9d403c3ecde75891a330a1b",
+    "combined_balanced_6101": "c32aa63f7da84526a2f5596069596445df4419777647f3b3e789fa7c3532defc",
+    "combined_balanced_6102": "58de58ad9b66c7798a441a143ea0ca8189f99dd17fcd882dbfd7747024b03851",
+    "combined_balanced_6103": "376fba302fc78c46bd34d483c64f75a21b89974ba4b32b5a9ad04cba30e4dc99",
+    "combined_uniform_6101": "75c09faaaf01115a17d0124bbb559a8a9cf5563cd744f7d5dfda40151a1d1f38",
+    "combined_uniform_6102": "80810b728ba3ea92159caf79ad09fb21070366dd739b6e879b35dc58123a983b",
+    "combined_uniform_6103": "83fa2a27a1160af7425385121bf6ba3f5c49ef873502d783e9b88161c926512e",
+    "effort_balanced_6101": "d998e1f8f84e0dc434cc561fbdb06ec67b95fa38e8cc16bb3ab42625d5c0a9ae",
+    "effort_balanced_6102": "69fa6e05b53e8944f1d61e15875ada96452a88ed78951200d34e138e11c88f2c",
+    "effort_balanced_6103": "d9ca5e993f2da60f6c21a196955c05c960ead64847e16a433215a17479bca505",
+    "effort_uniform_6101": "60c05227be43a6f382b56d8ffbc514a91bdc33063fcf4a7cc89e6ebadbddf2c2",
+    "effort_uniform_6102": "595e2624a356540295ab26528e3478c0a4356cc465c6427d18d38c7bc5dc400b",
+    "effort_uniform_6103": "fee553f9e055ddccdf445e88c2fc1a53f316486752cd841fdba89e77a73b87b9",
+    "read": "795589f37983f7157870bd75326ea4c25734123d8ffae8b342765637d4ca0ef7",
+    "seal": "82d26e33dc1e8b8a5db6517d3ae5141ed1c77dfffeab08dc1b8abba02369c2ba"
+  }
+}
