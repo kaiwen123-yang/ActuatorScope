@@ -1,0 +1,13 @@
+{
+  "blocked": [],
+  "bytes": 421220,
+  "edges": 0,
+  "failed": [],
+  "files": 5,
+  "graph": "shocktail",
+  "sha": "12f6feaa16d575019a0675f081c7df1d7d5a0b3b3a1abb51c0140221afa7dffb",
+  "success": 1,
+  "tickets": {
+    "check": "52cf6309401f48930168733c5ae3f69d5933d2796ca7b58600094fe5b3157379"
+  }
+}

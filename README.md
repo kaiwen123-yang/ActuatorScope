@@ -1,6 +1,6 @@
 # ActuatorScope
 
-**AS-R39R15 · 2026-12-27**　32,781 个逐行位置核对通过。六种时序路径通过中断恢复，原 error50 的 45 份末轮复用，新增 225 份拟合进入八路 CPU 队列。 [本项依据](experiments/r39/paired_run.md) · [当前进度](experiments/r39/README.md)
+**AS-R39N6 · 2026-12-27**　262,144 条轨迹中有 88 条轴矩峰值增量大于 0.25 N·m，集中于八个父。纠正列号后核出 64 条在传动切换边界达到峰值。 [本项依据](experiments/r39/shock_tail.md) · [当前进度](experiments/r39/README.md)
 
 见 [ABC 目标与执行顺序](experiments/r39/README.md)、[历史与原始分母](experiments/r39/history.md) 和 [R38 同前缀勘误](experiments/r38/prefix_u.md)。原始 U12 与 M 递归表须按更正值解释。正式封存、实物接入及新采集仍关闭。旧版的计划与暂停只对应当时批次。
 

@@ -1,0 +1,13 @@
+{
+  "blocked": [],
+  "bytes": 428745,
+  "edges": 0,
+  "failed": [],
+  "files": 3,
+  "graph": "shocktime",
+  "sha": "f1e9232f3edebd9e1c12c79f29d505f98eef2f01f8fd27a98b5d2522a82d05ca",
+  "success": 1,
+  "tickets": {
+    "time": "41d1fdb43a72e21be2e7f76dd1924d0143946890d32a519576f277c6391473af"
+  }
+}
