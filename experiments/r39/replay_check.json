@@ -1,0 +1,46 @@
+{
+  "max_gap": 0.0,
+  "originals": 48,
+  "signature": "7ec4d4a34da956c0ab2ba77b741a35cfc320def12cdd351d35512b79e1435990",
+  "source": {
+    "tools/r37/laws37.py": "c9c8ed3001301d9b96eb7cf03bfe09621f7dd89da9fc91ec611eec29c82cf895",
+    "tools/r38/latent38.cu": "89ae741189a5c8a5b7d640a7ff4be6aa0ccf50f9c598533a619e60df9771a9c9",
+    "tools/r38/program_mechanics38.py": "c04126c3dd3a544c81742996507fe86fe3b8f965c68b7a3f23d85d070616d80c",
+    "tools/r39/alias_features39.py": "2d95abe76142e218ab718c2589643240b0fa9f8bc79fa5ac1b08c14cb9c5f851",
+    "tools/r39/alias_flow39.py": "81779b152152601a760b2c7e40e6b8e877b7e3ca89399c4aa8a314d4330655f2",
+    "tools/r39/alias_model39.py": "9c0d6b641ad7ca7d90c06ba05060a042b00e440f9b0c519da9a1f897f6879628",
+    "tools/r39/alias_predict39.py": "5ab0b79814c248fa1f0f5548a85b2171c6a78adbd3b2a3e77d03324b898f177a",
+    "tools/r39/alias_score39.py": "e1e2efde1667c4e0823df8b753df850a811672a9be8ef07631f9a0e8007d1a2a",
+    "tools/r39/joint39.py": "b313191c05c051cffc92549a5331d32fa6ff80d9abf7712b82cb0528bfab80fa",
+    "tools/r39/replay_path39.py": "e0953156d55f3eb0f09d3577708be836b7568e5104e84167ac29bf4d5265fdec",
+    "tools/r39/replay_score39.py": "735a0cb783dadc6e9c21c3db7addb94b9ec9ac321fd4559403a02f9374728349",
+    "tools/r39/servo39.py": "3a405154578dd8ab7125c0f063315dfb43973776feb4b73eaae7f58c181a8671",
+    "tools/r39/step_layer39.py": "6c129648c0ede0bf7dd3a3718f5b1ed30cf89bf18625a87214a4fa26639baece"
+  },
+  "tables": {
+    "details": {
+      "count": 504,
+      "sha": "bea786840fa4a060118a1c135f7b6f9766552170cb67d45f93e023c26f122d4a"
+    },
+    "diagnosis": {
+      "count": 42,
+      "sha": "36c5c1c64685cc88969c443ace8be986fc39be4b1c65e891103030b79d454824"
+    },
+    "means": {
+      "count": 9,
+      "sha": "1129cf997346e002b57daffe3969eda18d85b4d65147df6a70abf5a3aa044c0b"
+    },
+    "pairs": {
+      "count": 42,
+      "sha": "5a2f1d7ad2caed0dac82ab16b5710900e125d7ac1ee322508bedc11922acf118"
+    },
+    "scores": {
+      "count": 72,
+      "sha": "ac65bf2794a56e9a897ec39dc4cc3bfe729cd666cecdea875a7c676c7f3d1a3c"
+    },
+    "splits": {
+      "count": 72,
+      "sha": "0b74b3fb27cbd259c266dad8dfc5ab13fb2f24ee1d53f7ab92e4d6fd9199454f"
+    }
+  }
+}

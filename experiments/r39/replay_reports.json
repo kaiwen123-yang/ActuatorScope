@@ -1,0 +1,13 @@
+{
+  "blocked": [],
+  "bytes": 119666,
+  "edges": 0,
+  "failed": [],
+  "files": 7,
+  "graph": "replayscore",
+  "sha": "e57d322e70916bea0d3ad13996c864f4f2b5cb24bc334600cd9d72fd74aac499",
+  "success": 1,
+  "tickets": {
+    "scores": "714044537512bd772b4325dde5d0a5991c56c5c4e01ff1cfb92b778e7cbafdd9"
+  }
+}

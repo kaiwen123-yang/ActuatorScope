@@ -1,6 +1,6 @@
 # 在发指令以前，预报电机会怎样带动负载
 
-**AS-R39F8 · 2026-12-27**　1,792 个非零开发父上，换向后 pair 的外矩 MAE 为 3.146 mN·m，轴矩双差仍差于报零。相对递归合格改善更大，但负担增加多 3.68 个百分点。 [本项依据](experiments/r39/law_results.md) · [当前进度](experiments/r39/README.md)
+**AS-R39F9 · 2026-12-27**　原递归的 626,688 个候选都出现两条内部命令分离。同权重对齐后重演一致，换向后轴矩更准，合格改善仍比 pair 少 0.04645 mrad。 [本项依据](experiments/r39/replay.md) · [当前进度](experiments/r39/README.md)
 
 见 [ABC 目标与执行顺序](experiments/r39/README.md)、[历史与原始分母](experiments/r39/history.md) 和 [R38 同前缀勘误](experiments/r38/prefix_u.md)。原始 U12 与 M 递归表须按更正值解释。正式封存、实物接入及新采集仍关闭。旧版的计划与暂停只对应当时批次。
 
