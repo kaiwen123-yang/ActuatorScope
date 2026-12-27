@@ -1,0 +1,17 @@
+{
+  "blocked": [],
+  "bytes": 9700491,
+  "edges": 4,
+  "failed": [],
+  "files": 11,
+  "graph": "akfast",
+  "sha": "db242ba96cf8c98a26b30472878e6871c375d6e20956a951ff78d15f5515e102",
+  "success": 5,
+  "tickets": {
+    "chirp": "1390115af6fb41efb54a1c29a8ee6d135bda291682f1ed036f6d2da5be85c4cb",
+    "lock": "85792a95b1cbb794cfd7202328a4a1b40abf96cd292a2bca862bf04c9314bb45",
+    "multisine": "29d4f93ad578388cfa342660315b33cf1ab15b3134f1c034d72e78dddb36ed6a",
+    "test": "6a91175f5e95893830d3d05b6405131d8b0d7502562a87e2d4b85acc16090388",
+    "time": "ab1cf9801722153511e8dcefca7beab88f87dfa097e6ef7493433ad1d4fc33b6"
+  }
+}
