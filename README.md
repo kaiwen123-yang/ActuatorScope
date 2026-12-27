@@ -1,6 +1,6 @@
 # ActuatorScope
 
-**AS-R39A2 · 2026-12-27**　4,096 个主动开发父及 64 个先导的输入核验完成。两层锁存和完整 400 ms 计分已接入 tmux。 [本项依据](experiments/r39/active.md) · [当前进度](experiments/r39/README.md)
+**AS-R39R2 · 2026-12-27**　在已有 OMX 与 TMotor 开发记录上检验标定目标、几何共享和已到传感器的增量。 [本项依据](experiments/r39/force_plan.md) · [当前进度](experiments/r39/README.md)
 
 见 [ABC 目标与执行顺序](experiments/r39/README.md)、[历史与原始分母](experiments/r39/history.md) 和 [R38 同前缀勘误](experiments/r38/prefix_u.md)。原始 U12 与 M 递归表须按更正值解释。正式封存、实物接入及新采集仍关闭。旧版的计划与暂停只对应当时批次。
 
