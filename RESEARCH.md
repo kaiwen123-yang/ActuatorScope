@@ -1,6 +1,6 @@
 # 在发指令以前，预报电机会怎样带动负载
 
-**AS-R39A3 · 2026-12-27**　4,096 个仿真父中，主动前缀降低六个可变化情景的理想辨识误差。两种判据均未稳定提高合格改善，16/16 组相对自然动作增负担。 [本项依据](experiments/r39/probe_result.md) · [当前进度](experiments/r39/README.md)
+**AS-R39I6 · 2026-12-27**　24/24 份末轮与 81 个分片均通过。旧监测组轴矩误差 arrival 为 83.476 mN·m，比原 inside 低约 0.47，outside 仍更准。 [本项依据](experiments/r39/arrival_fitted.md) · [当前进度](experiments/r39/README.md)
 
 见 [ABC 目标与执行顺序](experiments/r39/README.md)、[历史与原始分母](experiments/r39/history.md) 和 [R38 同前缀勘误](experiments/r38/prefix_u.md)。原始 U12 与 M 递归表须按更正值解释。正式封存、实物接入及新采集仍关闭。旧版的计划与暂停只对应当时批次。
 
