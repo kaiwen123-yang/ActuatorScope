@@ -1,6 +1,6 @@
 # 在发指令以前，预报电机会怎样带动负载
 
-**AS-R39AB3 · 2026-12-27**　4,096 个训练父和 2,048 个标定父，24 个网络共 79,872 次更新。较强激励在标定折易分轻重，尚未证明主动动作有净收益。 [本项依据](experiments/r39/preparation_fitted.md) · [当前进度](experiments/r39/README.md)
+**AS-R39S4 · 2026-12-27**　从已到历史和标定开始，在单实例中依次给出准备动作、后验和反馈后缀。两次时限单测，禁止跨不同算法合并最好时间和收益。 [本项依据](experiments/r39/runtime_plan.md) · [当前进度](experiments/r39/README.md)
 
 见 [ABC 目标与执行顺序](experiments/r39/README.md)、[历史与原始分母](experiments/r39/history.md) 和 [R38 同前缀勘误](experiments/r38/prefix_u.md)。原始 U12 与 M 递归表须按更正值解释。正式封存、实物接入及新采集仍关闭。旧版的计划与暂停只对应当时批次。
 
