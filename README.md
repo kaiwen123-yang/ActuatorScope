@@ -1,6 +1,6 @@
 # ActuatorScope
 
-**AS-R39K4 · 2026-12-27**　换向后，同一个 B 用学习选案时六条件平均增负担 16.70% 降到 6.02%，Q 0.85083 到 0.87059 mrad。预定主法 47/48，整套未通过。 [本项依据](experiments/r39/decision_result.md) · [当前进度](experiments/r39/README.md)
+**AS-R39I7 · 2026-12-27**　六种条件上，分段法均优于原 inside 的固定规则合格改善，整拍旧令却又都优于分段法。只换向时外矩大幅改善，延迟突变和混合机理仍有难点。 [本项依据](experiments/r39/arrival_exam.md) · [当前进度](experiments/r39/README.md)
 
 见 [ABC 目标与执行顺序](experiments/r39/README.md)、[历史与原始分母](experiments/r39/history.md) 和 [R38 同前缀勘误](experiments/r38/prefix_u.md)。原始 U12 与 M 递归表须按更正值解释。正式封存、实物接入及新采集仍关闭。旧版的计划与暂停只对应当时批次。
 

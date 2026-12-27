@@ -1,0 +1,21 @@
+{
+  "blocked": [],
+  "bytes": 232545569,
+  "edges": 8,
+  "failed": [],
+  "files": 26,
+  "graph": "arrivalscore",
+  "sha": "3b9de92d8d643d99d6fd0d63d0f55a7bc579375d98b1b0519c04e9af51ea59e1",
+  "success": 9,
+  "tickets": {
+    "at_exam0": "43ed2152da94f71f5c7d3be1ee11e6ad23e583b8f1c90181020d519abfed8154",
+    "at_exam1": "16798c66beaa67cf676fbe16e27cf590165eb04ab3e8f3b5e5ac4b44497b218d",
+    "at_exam2": "e8270e535d972d661cbc7a50b7c3175a250d3f83a9dd37c38234c8772e6731c7",
+    "at_exam3": "ba8e40fc0f37d066a56c62bd21fdc9132bbecc5ab825ec768533be85ddbbbcd7",
+    "at_exam4": "3d5fb9601abcefff8ad4d42dd94644466496d1c59988ab20bb9b32decab6644b",
+    "at_exam5": "1d195c078d6fba8df4f26fec583369207dcfe4d6d3fb989b18c16a055389629e",
+    "at_exam6": "e90ab78ae67a7730abcb863287fa8c3784331028a6fae91d53ecfaff8408b6e1",
+    "at_exam7": "28fd9de2a42a7b42231d7c8ffab9eb3d9a3bddb1294c4a08c0a869db297553b7",
+    "summary": "87ed785ebcf9a38f301b2a3eb3984b1cde3880040fe941aea1083e6d71d0d2da"
+  }
+}
