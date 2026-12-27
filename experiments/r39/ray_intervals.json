@@ -1,0 +1,40 @@
+{
+  "rows": [
+    {
+      "bisection_max": 4.656612873077393e-10,
+      "horizon": 8,
+      "minimum_mass": 0.9999999403953552,
+      "objective_max": 4.593547764386585e-15,
+      "positive": 960,
+      "rays": 4096
+    },
+    {
+      "bisection_max": 4.656612873077393e-10,
+      "horizon": 12,
+      "minimum_mass": 0.9999999403953552,
+      "objective_max": 5.551115123125783e-15,
+      "positive": 962,
+      "rays": 4096
+    },
+    {
+      "bisection_max": 4.656612873077393e-10,
+      "horizon": 16,
+      "minimum_mass": 0.9999999403953552,
+      "objective_max": 7.882583474838611e-15,
+      "positive": 956,
+      "rays": 4096
+    },
+    {
+      "bisection_max": 4.656612873077393e-10,
+      "horizon": 20,
+      "minimum_mass": 0.9999999403953552,
+      "objective_max": 8.878314750049299e-15,
+      "positive": 937,
+      "rays": 4096
+    }
+  ],
+  "source": {
+    "tools/r39/ray_check39.py": "68ca330f5308881693797a7c7c5179755874245db7cbf55f9fae95567269bedd",
+    "tools/r39/rays39.py": "89a40163a208460df2cff9ae42be798bc83a81216fbef3a977cd4db0bcb31b2c"
+  }
+}

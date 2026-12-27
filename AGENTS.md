@@ -1,6 +1,6 @@
 # ActuatorScope 协作约定
 
-**AS-R39C2 · 2026-12-27**　同样 17 案，加入逐拍约束的幅度计算。另设 2,048 个模拟父和 28 个执行配置。 [本项依据](experiments/r39/rays.md) · [当前进度](experiments/r39/README.md)
+**AS-R39C3 · 2026-12-27**　逐时刻约束与二分交集相符。修正 80% 权重恰在边界时的误拒，28 条控制路径已通过接口试验。 [本项依据](experiments/r39/ray_implementation.md) · [当前进度](experiments/r39/README.md)
 
 见 [ABC 目标与执行顺序](experiments/r39/README.md)、[历史与原始分母](experiments/r39/history.md) 和 [R38 同前缀勘误](experiments/r38/prefix_u.md)。原始 U12 与 M 递归表须按更正值解释。正式封存、实物接入及新采集仍关闭。旧版的计划与暂停只对应当时批次。
 

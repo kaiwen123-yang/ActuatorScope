@@ -1,0 +1,36 @@
+{
+  "hashes": {
+    "bank0": "369743df6cc8fe289b44315a4ffbc1480925298946b50d3386811206b292a683",
+    "bank1": "e23bfafdb55b8b445ed7aca173b60b98ad8ec57aa6d2121db2736f6c61e43522",
+    "bank2": "6e77e0f234f8aaf3c0343672f9f9fa69c1bd661229eea96911a786fd6e5e30ed",
+    "bank3": "508a17f510ded30b522cd788bf7d9508e7e91db53243f209076db6e9eac3e6b0"
+  },
+  "new": 2048,
+  "prior": 74240,
+  "spec": {
+    "bank0": [
+      3908100,
+      512,
+      160,
+      "train"
+    ],
+    "bank1": [
+      3908101,
+      512,
+      160,
+      "external_mix"
+    ],
+    "bank2": [
+      3908102,
+      512,
+      160,
+      "future"
+    ],
+    "bank3": [
+      3908103,
+      512,
+      160,
+      "external"
+    ]
+  }
+}

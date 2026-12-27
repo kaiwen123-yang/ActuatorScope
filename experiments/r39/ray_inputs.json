@@ -1,0 +1,17 @@
+{
+  "blocked": [],
+  "bytes": 163468108,
+  "edges": 4,
+  "failed": [],
+  "files": 13,
+  "graph": "raydata",
+  "sha": "e8224f2ad2a890074b4aa6ad1157073e64a87adbbea1f14ae7aa548b292638a6",
+  "success": 5,
+  "tickets": {
+    "bank0": "f9eda7be1235180cb2cb422e0ebfd087b8e688099d3d50ff0b1b4907451c5059",
+    "bank1": "b09530d8b63ae0c42f3ec99ac8cd65026ed138808fd1db9fa170252dd5c2421f",
+    "bank2": "dbc260f5f8a5520f78b28ae700092340a454c01011b14c55fc4b8aac6507e7e8",
+    "bank3": "cb755a22c431397726bf5851d003fee4af9e9cf0372487e1baf3048c6474e877",
+    "split": "d6fa985075d3ab059697dc739b6c19692b8f5b7f8d5dc89557c0bcd3d91ad5e1"
+  }
+}
