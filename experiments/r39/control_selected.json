@@ -1,0 +1,30 @@
+{
+  "cal": "22d26cb1790307a045b5bf70ac7f73d626683424cd11eec3e232dfced5b68e79",
+  "groups": [
+    "cal0",
+    "cal1",
+    "cal2",
+    "cal3"
+  ],
+  "levels": [
+    "strict03",
+    "strict08",
+    "strict15",
+    "strict25",
+    "strict40",
+    "review03",
+    "review08",
+    "review15",
+    "review25",
+    "review40"
+  ],
+  "lowest": 3.5012833201614075,
+  "mean": 3.798222425755675,
+  "meets": 0,
+  "n": 2048,
+  "rule": "review40",
+  "source": {
+    "tools/r39/control_score39.py": "b0644cf5d01498480829bd2ca9323643f8b92c11d58f5a157a08e45d6455f74a"
+  },
+  "trained": "5b6746a5b100991cc6296a1ef2f9bfe8a83590534ed7d019e36abdbd0ff34b45"
+}

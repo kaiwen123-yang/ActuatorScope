@@ -1,0 +1,11 @@
+{
+  "both": 0,
+  "check": "a26e09f3a61e00604290e364621585258ed79906f90405e395b26670d6925eb3",
+  "choice": "370caea52a2d9b049a082108992bb9f6fe81ac8b0fefd670e641f01af66d9237",
+  "meets": 0,
+  "n": 2048,
+  "rule": "review40",
+  "source": {
+    "tools/r39/control_score39.py": "b0644cf5d01498480829bd2ca9323643f8b92c11d58f5a157a08e45d6455f74a"
+  }
+}
