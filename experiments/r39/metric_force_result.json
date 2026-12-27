@@ -1,0 +1,54 @@
+{
+  "baseline": 324,
+  "consistent": false,
+  "error": 0.0,
+  "inputs": "3393796696f837a36b10e239dbea2b5d7b45148603a40959911a50ff605f214b",
+  "max_rebuilt": 5.505747611378453e-06,
+  "solves": 216,
+  "source": {
+    "batch": 512,
+    "code": {
+      "tools/r38/force38.py": "3eebc3c762cf2a083e3334b6a1597258f8b94699ecf7b4a375a659a135769f88",
+      "tools/r38/force_offset38.py": "fdd9d35772ea080a2fe1c35b03f0dcc78bcbb407f15aff932c9d0153299916f1",
+      "tools/r38/force_oof38.py": "e30e98014309c1b0deb245491ed5b9b7d6a4939dc971a89be1abddd417c60505",
+      "tools/r38/force_pair38.py": "0720670576b4da19b148f661940c33ab0b24ac4db25f12185b6edc243dd0364b",
+      "tools/r39/base39.py": "8b2e325db26e3430bbcfac34717ca01ce2d6c12e4294a46992e64355309cd187",
+      "tools/r39/free_score39.py": "11337f09d16f903dc27e928448127e2ffa6f60b5c3a52c433ac754bb4867cc5a",
+      "tools/r39/metric_force39.py": "a4b94b2e285ef398f5de01b34a8255df07d13b3295603bcaed3a632a5e176942",
+      "tools/r39/omx39.py": "0220deb4996f489877926e43571eb8ebd56f00f0aac21c962a819541b2aaa67e",
+      "tools/r39/quiet39.py": "939816053fedf0e6fca78068cae823d7c72ae3dd96085c5e736de80ffa5d28ef"
+    },
+    "data": "b246013f44dc0628680e7395e7a3e86dce178279582d800836f432bb1aeeab84",
+    "evaluation": {
+      "tools/r38/force38.py": "3eebc3c762cf2a083e3334b6a1597258f8b94699ecf7b4a375a659a135769f88",
+      "tools/r38/force_offset38.py": "fdd9d35772ea080a2fe1c35b03f0dcc78bcbb407f15aff932c9d0153299916f1",
+      "tools/r38/force_oof38.py": "e30e98014309c1b0deb245491ed5b9b7d6a4939dc971a89be1abddd417c60505",
+      "tools/r38/force_pair38.py": "0720670576b4da19b148f661940c33ab0b24ac4db25f12185b6edc243dd0364b",
+      "tools/r39/free_score39.py": "11337f09d16f903dc27e928448127e2ffa6f60b5c3a52c433ac754bb4867cc5a",
+      "tools/r39/metric_force39.py": "a4b94b2e285ef398f5de01b34a8255df07d13b3295603bcaed3a632a5e176942",
+      "tools/r39/metric_score39.py": "17860db610144a532b9f20a046e11b3ae6d699899547af10dea17ecab8414342",
+      "tools/r39/omx39.py": "0220deb4996f489877926e43571eb8ebd56f00f0aac21c962a819541b2aaa67e",
+      "tools/r39/quiet39.py": "939816053fedf0e6fca78068cae823d7c72ae3dd96085c5e736de80ffa5d28ef"
+    },
+    "original": "0e28750dbf93a125fa64f097517ffa718054b99de7ca3e221632b928d5a1cca0",
+    "same_rows": "158f10046cb5c81fbb4345aee711c34bbd6bff34e605a6a8e10f4238b5001c6c",
+    "split": "e914b04377a9d7b57a23bb8f9fd8ca58d1424374fb487bffc0918015964ed718",
+    "steps": 1200
+  },
+  "tests": {
+    "training_oof": {
+      "axes": false,
+      "contact_N": false,
+      "free_N": false,
+      "over1": true,
+      "peak_error_N": false
+    },
+    "validation": {
+      "axes": false,
+      "contact_N": false,
+      "free_N": false,
+      "over1": false,
+      "peak_error_N": false
+    }
+  }
+}
