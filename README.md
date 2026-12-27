@@ -1,6 +1,6 @@
 # ActuatorScope
 
-**AS-R39F5 · 2026-12-27**　9 个方法的 17 案先导通过，正式评估在全部 24 个附加模型锁定后接续。 [本项依据](experiments/r39/law_eval.md) · [当前进度](experiments/r39/README.md)
+**AS-R39S1 · 2026-12-27**　单实例时延另测，先保留 17 条名义路径，再按需计算条件分支。预筛只在同一精度和决策条件下可等价。 [本项依据](experiments/r39/clock_plan.md) · [当前进度](experiments/r39/README.md)
 
 见 [ABC 目标与执行顺序](experiments/r39/README.md)、[历史与原始分母](experiments/r39/history.md) 和 [R38 同前缀勘误](experiments/r38/prefix_u.md)。原始 U12 与 M 递归表须按更正值解释。正式封存、实物接入及新采集仍关闭。旧版的计划与暂停只对应当时批次。
 
