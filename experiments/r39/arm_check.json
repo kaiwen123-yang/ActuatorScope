@@ -1,0 +1,14 @@
+{
+  "axes": 4032,
+  "geometry": "ec3b4b1b9d54a338e821b94038da4157c72b3a7f4b3e597b166ae4b0889a306b",
+  "local_cpu_replay": 2.850532560272345e-07,
+  "locked": "86cee56a66141a655ab64f0e00cbced74f3cef9e2f58b77213d7b681ded7c784",
+  "matches": 72,
+  "maximum_gap": 6.938893903907228e-18,
+  "records": 672,
+  "scores": 56,
+  "version": {
+    "tools/r39/arm_read39.py": "a731b319017672d42dfdb3e98a92372849fc7ae4f3f78c1af1a642ba9c8b6f14",
+    "tools/r39/arm_score39.py": "9f19584fc4fccf56b372e253f319a10dbbe77d0a96c6fd856f34eb9567ca9df1"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "assets": {
+    "piper_h_description.urdf": "e4a25bf410c2ec9529abeeb11df7e2e95fccf6e52d3224bf318c6c5763a409a8",
+    "piper_h_with_gripper_description.xacro": "b8b6a18a99d0991c78164a6c587a59c22012354828107e1af1bdc42d684429ec"
+  },
+  "code": {
+    "tools/p11_arm_sim.py": "4bf5462bc2257ecd34e1fa7aa9e925924f5da44e1576c8f48db5e6f969b3b215",
+    "tools/r36/sixplant.py": "1bfdb1b2433664e556e9826c57be27cbc84c59d0aa84457b2a80babc06a70a14",
+    "tools/r38/coupling38.py": "148fa937685dd3b95f658171b46d06b05b0f7eb39877919124a22425328c9faf",
+    "tools/r38/records38.py": "6b4efa759371c27fc3d1334ac069b025f7af2757def3b1e457cb40eff5673848",
+    "tools/r39/arm_data39.py": "b25d0953c1147ae39b17555e986fc34cc4d249c89b215119feb808903f45ac88"
+  },
+  "mujoco": "3.3.0",
+  "old": {
+    "code": {
+      "tools/r38/coupling38.py": "148fa937685dd3b95f658171b46d06b05b0f7eb39877919124a22425328c9faf"
+    },
+    "inputs": [
+      "caa89ae5e746c091cb0eed39fc5ddd6885853c8f2d4454fd7c492eda808a0440",
+      "5cd71c9bf74d8e256ff79d5f177e503785c041a7a8c6744c4715f482e84a5bd4"
+    ],
+    "source": "a470742b3e67e587d5ee6bbf9c51a4bc34c742e296ba96b84747a61ae49b5198",
+    "split": "83ba641493fb2fffc31f2fdc9440bf7c92d3dfdcf5dcfd180b5e3a1e807fcf4a"
+  },
+  "records": {
+    "train": {
+      "check_sources": 42,
+      "omitted": 114,
+      "output": "f003d4e439b580618ce10f94633d0e45487dcbebb731d915089587a31e7f341b",
+      "raw": {
+        "axes": 6,
+        "records": 96,
+        "sha256": "caa89ae5e746c091cb0eed39fc5ddd6885853c8f2d4454fd7c492eda808a0440",
+        "windows": 45812
+      },
+      "rne_residual_Nm": 2.185751579730777e-15,
+      "smallest_eigen": 0.00013642939018174426
+    },
+    "validation": {
+      "check_sources": 14,
+      "omitted": 13,
+      "output": "74d4188eb41117216a0e8ab58e63fffd7d9bad8b68bf4cc4f5f56e096a1d20e9",
+      "raw": {
+        "axes": 6,
+        "records": 12,
+        "sha256": "5cd71c9bf74d8e256ff79d5f177e503785c041a7a8c6744c4715f482e84a5bd4",
+        "windows": 5946
+      },
+      "rne_residual_Nm": 1.547373340571312e-15,
+      "smallest_eigen": 0.0001364290099462676
+    }
+  },
+  "signals": [
+    "q",
+    "gravity",
+    "gravity_change",
+    "inertial",
+    "command",
+    "cross_bias",
+    "previous_mass",
+    "wrong_kinetic",
+    "wrong_command",
+    "wrong_bias",
+    "wrong_gravity",
+    "speed",
+    "accel",
+    "effective_command"
+  ],
+  "times": "4d9def33355efd1035493ca26f27976016fb519a0bd0423faa5eaf922b32bd2e"
+}

@@ -1,6 +1,6 @@
 # 在发指令以前，预报电机会怎样带动负载
 
-**AS-R39J1 · 2026-12-27**　PiPER-H 保持原开发划分，检验绝对姿态、名义惯性耦合、自身偏置与错轴对照。 [本项依据](experiments/r39/arm_plan.md) · [当前进度](experiments/r39/README.md)
+**AS-R39J2 · 2026-12-27**　去同族 12 条 PiPER-H 记录的电流平均少 0.320 mA，约 73% 的总减少量来自一条。仅重力相近。 [本项依据](experiments/r39/arm_result.md) · [当前进度](experiments/r39/README.md)
 
 见 [ABC 目标与执行顺序](experiments/r39/README.md)、[历史与原始分母](experiments/r39/history.md) 和 [R38 同前缀勘误](experiments/r38/prefix_u.md)。原始 U12 与 M 递归表须按更正值解释。正式封存、实物接入及新采集仍关闭。旧版的计划与暂停只对应当时批次。
 
