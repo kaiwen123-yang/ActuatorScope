@@ -1,0 +1,21 @@
+{
+  "blocked": [],
+  "bytes": 125579455,
+  "edges": 8,
+  "failed": [],
+  "files": 22,
+  "graph": "choice",
+  "sha": "07c9987f0ef0317f6c1ded85510577d3b707ad21f01046175701bea910567956",
+  "success": 9,
+  "tickets": {
+    "summary": "2d5be63b85ee9b724ae852255425e24d09156f2d4a0ad0e177085b279d20a8ed",
+    "z_0": "2472656ef293bddd75f8b7e6c6d5008b3c0e2b54fde9e69645f53e6ba2dbd80c",
+    "z_1": "1c9dc89f9383bcd0b35d6a4b0b1edfc637c43c411f3c83725cb94f0354326ec3",
+    "z_2": "72829aca450b2edb8e31cb408b7444825e393941c71136db89f99d3b9b3bdfde",
+    "z_3": "633fa73984e66249b0e2bebb6bb8169b4a5a5f3b93c6ee564c3b954da13cce93",
+    "z_4": "784ade6ccd3ac5dbed44af5130e57cfeaedc84121eb140379750d3fffabd4bb7",
+    "z_5": "c3b4d2fb791a792554df1cca21a560c994fba766145ef53795cd842817959629",
+    "z_6": "1732350375734734e77d4fbfe31594a0dd7086ae725dd293ec3472c84e595516",
+    "z_7": "eaa376477bab166908b0e3adb73c7195e2d836a496a429c787bc16ec0fe43f5f"
+  }
+}

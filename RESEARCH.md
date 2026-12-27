@@ -1,6 +1,6 @@
 # 在发指令以前，预报电机会怎样带动负载
 
-**AS-R39W5 · 2026-12-27**　18 个模型共 138,240 步。时钟已知时同历史 GRU 轴矩误差 0.13442 N·m，弱平衡 0.13447，当前没有额外优势。 [本项依据](experiments/r39/instant_result.md) · [当前进度](experiments/r39/README.md)
+**AS-R39Z8 · 2026-12-27**　内环比 pair 少拿的合格收益主要在负担筛选。原族换筛选损失 0.07824 mrad，换排序反而多 0.02418，网格轴矩峰值分摊约七成筛选损失。 [本项依据](experiments/r39/choice.md) · [当前进度](experiments/r39/README.md)
 
 见 [ABC 目标与执行顺序](experiments/r39/README.md)、[历史与原始分母](experiments/r39/history.md) 和 [R38 同前缀勘误](experiments/r38/prefix_u.md)。原始 U12 与 M 递归表须按更正值解释。正式封存、实物接入及新采集仍关闭。旧版的计划与暂停只对应当时批次。
 
