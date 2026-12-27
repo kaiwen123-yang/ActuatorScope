@@ -1,0 +1,22 @@
+{
+  "blocked": [],
+  "bytes": 187014830,
+  "edges": 17,
+  "failed": [],
+  "files": 28,
+  "graph": "probe_inputs",
+  "sha": "ec69ac593dd4e4ccc4389249afc850d33b0392b75dc6badea7271e804ce159e8",
+  "success": 10,
+  "tickets": {
+    "distinct": "9384984ef1eadbdeb7b78f430e15677cd7b7c1bfbf45a9f7cf58cafbf38c2fad",
+    "probe0": "54913cee45ff2e5caf6c36531368b2826507806af24f58e6c395642eebd15079",
+    "probe_clock": "04e2235089197decd63b3121706e5a31c6643e9cc8c18a0461acf21bc1cef2d5",
+    "probe_dry": "c63abac056136ea07da65cc7faa2b777b33c6893fcefd68e9fd253f063d6a279",
+    "probe_external": "736dc5c46a088d3ee79ebe2d7ba4049932d9e68b0ae38e2dad2c790795e7da41",
+    "probe_gear": "3c2bad5c9ad6e16e2479a9bba6b2e762e9094ae960b74a34bf4c06699b1ab0b8",
+    "probe_late": "983108d2dd8a2b45b7b51e6ceec15963c5ade4f6723ef29d7cc60ef261594331",
+    "probe_load": "22ed92a753739b89491351e43f1176da94315d277445993ebf2b48509005dd06",
+    "probe_mix": "2f81bb3f3c9f51fdcb53c3727e245d72c0d2a56208c91280514e53987ea254d9",
+    "probe_stationary": "a623834d82c835c9dedcd7a38fe08a08b6b7c058ed1595cd8a9836a49c6925c6"
+  }
+}
