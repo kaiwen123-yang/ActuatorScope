@@ -1,6 +1,6 @@
 # 在发指令以前，预报电机会怎样带动负载
 
-**AS-R39G7 · 2026-12-27**　正弦标定版有 2,788/8,192 个父与尺度组合响应目标翻转。相对只跟踪位置，轴矩少 0.01137 N·m，角度多 0.742 mrad，增负担多 1.83 个百分点。 [本项依据](experiments/r39/torque_result.md) · [当前进度](experiments/r39/README.md)
+**AS-R39Z6 · 2026-12-27**　36 个模型全部末轮和续点通过，共 55,296 次更新。监测中的轴矩 RMS 为静态 0.09344、内部修正 0.08395、输出修正 0.07289 N·m。 [本项依据](experiments/r39/branch_fitted.md) · [当前进度](experiments/r39/README.md)
 
 见 [ABC 目标与执行顺序](experiments/r39/README.md)、[历史与原始分母](experiments/r39/history.md) 和 [R38 同前缀勘误](experiments/r38/prefix_u.md)。原始 U12 与 M 递归表须按更正值解释。正式封存、实物接入及新采集仍关闭。旧版的计划与暂停只对应当时批次。
 
