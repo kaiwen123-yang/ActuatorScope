@@ -1,0 +1,149 @@
+{
+  "burden": {
+    "bytes": 4207346,
+    "parts": [
+      {
+        "bytes": 589909,
+        "file": "control_burden_01.csv",
+        "first": 1,
+        "last": 4402,
+        "sha256": "cc5885c8db742b901d219c81707cdfebd1df9f3ec558fe133440a054e4b24099"
+      },
+      {
+        "bytes": 589999,
+        "file": "control_burden_02.csv",
+        "first": 4403,
+        "last": 8587,
+        "sha256": "0c4de4c27c72725eda79a76692e65cce47fa55380c7205635024d4db5a3a0ec7"
+      },
+      {
+        "bytes": 589878,
+        "file": "control_burden_03.csv",
+        "first": 8588,
+        "last": 12874,
+        "sha256": "4d923d585efb7505934b86151dde9f086fd81523f40b96f4691d13fa594360a9"
+      },
+      {
+        "bytes": 589920,
+        "file": "control_burden_04.csv",
+        "first": 12875,
+        "last": 17245,
+        "sha256": "b56dc0476533cf7f2bc8048ad13e2c1f0e8b984f6e58dc190f9d053f69761ca0"
+      },
+      {
+        "bytes": 589963,
+        "file": "control_burden_05.csv",
+        "first": 17246,
+        "last": 21542,
+        "sha256": "95974528a72e406c9746b2606d3f138f47cac548e741847af0ff848009566ddc"
+      },
+      {
+        "bytes": 589917,
+        "file": "control_burden_06.csv",
+        "first": 21543,
+        "last": 25824,
+        "sha256": "87d852c9a53f7067d024d2373f87ceea6458b9bfaa87d932f5a87375091cad9d"
+      },
+      {
+        "bytes": 589871,
+        "file": "control_burden_07.csv",
+        "first": 25825,
+        "last": 30152,
+        "sha256": "80eac447cdec895ab16df8732979674c5769fb9977231e4663a6a65735bfbc49"
+      },
+      {
+        "bytes": 78540,
+        "file": "control_burden_08.csv",
+        "first": 30153,
+        "last": 30720,
+        "sha256": "c738e0278be8b3b9f29891a77974832292ef046b46939f9ef931c236a35c6c9d"
+      }
+    ],
+    "rows": 30720,
+    "sha256": "b3e80383480d0291654b3abaa9af120630c3dcbbb75fd828a0add45468b944ba"
+  },
+  "cells": {
+    "bytes": 1343240,
+    "parts": [
+      {
+        "bytes": 589860,
+        "file": "control_cells_01.csv",
+        "first": 1,
+        "last": 2248,
+        "sha256": "cf534d3e80faa1e91094674b4c0981454cb6b6d523d826b390ac01dd20f5876f"
+      },
+      {
+        "bytes": 589802,
+        "file": "control_cells_02.csv",
+        "first": 2249,
+        "last": 4496,
+        "sha256": "ed758146b889aabc4ca462734fc60a48170ce1054ee14e773d9683a7f42f271b"
+      },
+      {
+        "bytes": 163978,
+        "file": "control_cells_03.csv",
+        "first": 4497,
+        "last": 5120,
+        "sha256": "65d1acb2b9145eedd591298f48a9dc084ef4f82f1513923f5f0bab3509a8fccf"
+      }
+    ],
+    "rows": 5120,
+    "sha256": "b19d5d46d1adaa4b38c1abab746b7f0ee27caa3fb0b2f90a0610e8d0ae065c80"
+  },
+  "requests": {
+    "bytes": 1088632,
+    "parts": [
+      {
+        "bytes": 589939,
+        "file": "control_requests_01.csv",
+        "first": 1,
+        "last": 5590,
+        "sha256": "b0cc4b0e9d6d1d98e8578bf25a42f5cd9eedce0a3585a42d6bb9a49aed37ae1f"
+      },
+      {
+        "bytes": 498813,
+        "file": "control_requests_02.csv",
+        "first": 5591,
+        "last": 10240,
+        "sha256": "7d2fd10cf8996ef4e694e8250ac6c715aa855f0852dd82531829a44af3113864"
+      }
+    ],
+    "rows": 10240,
+    "sha256": "14460f36fcd84f1bebaf184cf1b4cbafa9585292b86e557a4ba3682938bb70d2"
+  },
+  "stress": {
+    "bytes": 1784618,
+    "parts": [
+      {
+        "bytes": 589842,
+        "file": "control_stress_01.csv",
+        "first": 1,
+        "last": 3324,
+        "sha256": "825e1bd5767229e07ae0b829581d43e60c90207e4f14bfcd9083f67ae09ca85f"
+      },
+      {
+        "bytes": 589908,
+        "file": "control_stress_02.csv",
+        "first": 3325,
+        "last": 6573,
+        "sha256": "40ee1367746f0765377b6a3b40c0cf785efac639286291b987c2f865c078426f"
+      },
+      {
+        "bytes": 589905,
+        "file": "control_stress_03.csv",
+        "first": 6574,
+        "last": 9836,
+        "sha256": "1f268515cf195ca9e8f4453b71c6c6bfda7eb431df3b7c57c1ff4bbd28762def"
+      },
+      {
+        "bytes": 15311,
+        "file": "control_stress_04.csv",
+        "first": 9837,
+        "last": 9920,
+        "sha256": "adbf9748ba3570bc04002cc9449ae91900435b0a0b619726a5321fb8910cf376"
+      }
+    ],
+    "rows": 9920,
+    "sha256": "df695a1da7c8ca2211f7a7b2ac8233926824a12b06482f394949a21b1a5771f8"
+  }
+}

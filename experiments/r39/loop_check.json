@@ -1,0 +1,66 @@
+{
+  "cells": 80,
+  "hashes": {
+    "control_burden.csv": "b3e80383480d0291654b3abaa9af120630c3dcbbb75fd828a0add45468b944ba",
+    "control_cells.csv": "b19d5d46d1adaa4b38c1abab746b7f0ee27caa3fb0b2f90a0610e8d0ae065c80",
+    "control_means.csv": "04acc948866326baa68e21c2b1ed298f4a6cd6b82fae70291fa8533e738a66d0",
+    "control_pairs.csv": "65660d73e5de3207e43877e6be9ca948aa27cab71a8985f3bd8a3020134e8745",
+    "control_requests.csv": "14460f36fcd84f1bebaf184cf1b4cbafa9585292b86e557a4ba3682938bb70d2",
+    "control_stress.csv": "df695a1da7c8ca2211f7a7b2ac8233926824a12b06482f394949a21b1a5771f8"
+  },
+  "models": 74,
+  "parents": 4096,
+  "review": {
+    "both": 0,
+    "check": "a26e09f3a61e00604290e364621585258ed79906f90405e395b26670d6925eb3",
+    "choice": "370caea52a2d9b049a082108992bb9f6fe81ac8b0fefd670e641f01af66d9237",
+    "meets": 0,
+    "n": 2048,
+    "rule": "review40",
+    "source": {
+      "tools/r39/control_score39.py": "b0644cf5d01498480829bd2ca9323643f8b92c11d58f5a157a08e45d6455f74a"
+    }
+  },
+  "rows": [
+    5120,
+    160,
+    1240,
+    30720,
+    10240,
+    9920
+  ],
+  "rules": 50,
+  "selection": {
+    "cal": "22d26cb1790307a045b5bf70ac7f73d626683424cd11eec3e232dfced5b68e79",
+    "groups": [
+      "cal0",
+      "cal1",
+      "cal2",
+      "cal3"
+    ],
+    "levels": [
+      "strict03",
+      "strict08",
+      "strict15",
+      "strict25",
+      "strict40",
+      "review03",
+      "review08",
+      "review15",
+      "review25",
+      "review40"
+    ],
+    "lowest": 3.5012833201614075,
+    "mean": 3.798222425755675,
+    "meets": 0,
+    "n": 2048,
+    "rule": "review40",
+    "source": {
+      "tools/r39/control_score39.py": "b0644cf5d01498480829bd2ca9323643f8b92c11d58f5a157a08e45d6455f74a"
+    },
+    "trained": "5b6746a5b100991cc6296a1ef2f9bfe8a83590534ed7d019e36abdbd0ff34b45"
+  },
+  "version": {
+    "tools/r39/control_score39.py": "b0644cf5d01498480829bd2ca9323643f8b92c11d58f5a157a08e45d6455f74a"
+  }
+}
