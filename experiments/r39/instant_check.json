@@ -1,0 +1,59 @@
+{
+  "files": {
+    "clock": "5496abe3baf9e4fc07fd16ab4f241ef5b51398d6705fbd7020e718963b9318fd",
+    "parents_a": "66c6898de43829640aaf8200f531b9c13103d623f0a486f4fa56f3efc498fce5",
+    "parents_b": "8ec0563fa342cee959ec0af96e7b9fb7392e081e468b23675d4515d9261a7c06",
+    "seeds": "4d6da70ffa6f3b88920a70ca66df309b2c4788e4d9294408ea9b8dc215b452c8",
+    "summary": "59984713a6cb147ed51b34231f6e0528ea3a5cb8d120f31350887ed7c10fe01b",
+    "tests": "dc2e4da99ea4e876d6b703139b04bf65b284253b460de1d02cf8aea209077866"
+  },
+  "labels": "ef5357b6a681f4daeff33b735f5f74844a8fc27d58fe822268637e2bf76c13f7",
+  "parents": 256,
+  "predictions": "49c42a6f02528f2c0b5ef991406503281337eed366889c132beb3918e87b98b9",
+  "query_rows": 40960,
+  "regression": [
+    {
+      "cache": 0.32022084542260126,
+      "prior": 0.32022086447931264,
+      "view": "rotor"
+    },
+    {
+      "cache": 0.32022084542260126,
+      "prior": 0.32022086447931264,
+      "view": "clock"
+    },
+    {
+      "cache": 0.32022084542260126,
+      "prior": 0.32022086447931264,
+      "view": "direct"
+    },
+    {
+      "cache": 0.32022084542260126,
+      "prior": 0.32022086447931264,
+      "view": "fine"
+    },
+    {
+      "cache": 0.6068911367559635,
+      "prior": 0.606891156977843,
+      "view": "slow"
+    }
+  ],
+  "source": {
+    "results/p19_manifest.csv": "282414098324702ee9ccfe2b33f17eeedc2aea5154d3236bcb1fcdc3c6cf2ebd",
+    "substeps": 64,
+    "tools/p11_step.cpp": "d70b5a4c7c1bc8ca4537f7f61a1ed4b08627b10355207b4dcaff4c4ee1d70937",
+    "tools/p19_axis.cpp": "5232adc642181067f438636d53b861cb7363f65dea85b5bb7be1a5dcab40afc0",
+    "tools/p19_bench.py": "ea4d8e9eac6173d21b49464b8eb3d52b0d56916dcf0f21b3a358c4a13bc2b3dd",
+    "tools/p19_inputs.py": "c9a9cf0f8b119a04cb2d282c120cdaf99f00f0c55f76754c1af3a4a70554f87d",
+    "tools/p19_reference.cpp": "09b153518a985f8de5502397dc84725500f1520b8293d93c671e421ec92bc8b5",
+    "tools/p19_reference.py": "9a4767dcdfe20f3a6e94585d071541d6c43133fce699bfafd6cc7547272e7c2b",
+    "tools/r38/core38.py": "d88df37a04f95a3cdef33aea1b33aa1de3fb4579d4261b674e10af08b53da162",
+    "tools/r39/balance39.py": "578d4074fc878e6329eeed73ef5e46be8173a63f0ca804e6680065f7f9438e32",
+    "tools/r39/base39.py": "8b2e325db26e3430bbcfac34717ca01ce2d6c12e4294a46992e64355309cd187",
+    "tools/r39/instant_data39.py": "4954f24f537e10a48daf918800cb1e889ef6663a02e54b9c0e3166f2c5fac23a",
+    "tools/r39/instant_fit39.py": "b46bc1a152f6c8326834ce9751c52063183cd53b625829bfd1ff7b1008a46dca",
+    "tools/r39/instant_score39.py": "81ddc03579b2b0a89102170b10af87bfd040716b1ed922eae455bfc761886abd"
+  },
+  "tests": 140,
+  "timing": 32
+}
