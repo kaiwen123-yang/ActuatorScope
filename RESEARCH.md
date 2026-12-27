@@ -1,6 +1,6 @@
 # 在发指令以前，预报电机会怎样带动负载
 
-**AS-R39Z2 · 2026-12-27**　新联合方案保留两个负载解释，先监督条件后果，再按合法质量计价。固定 12 法、三种子、同一 8,192 训练父与末轮规则。 [本项依据](experiments/r39/branch_plan.md) · [当前进度](experiments/r39/README.md)
+**AS-R39Z3 · 2026-12-27**　先导 13/13 项通过，12 个网络初始参数一致。正式 36 份末轮接续，保留内环、输出层、记忆、监督与单解对照。 [本项依据](experiments/r39/branch_implementation.md) · [当前进度](experiments/r39/README.md)
 
 见 [ABC 目标与执行顺序](experiments/r39/README.md)、[历史与原始分母](experiments/r39/history.md) 和 [R38 同前缀勘误](experiments/r38/prefix_u.md)。原始 U12 与 M 递归表须按更正值解释。正式封存、实物接入及新采集仍关闭。旧版的计划与暂停只对应当时批次。
 

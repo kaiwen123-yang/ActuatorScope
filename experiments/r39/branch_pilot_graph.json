@@ -1,0 +1,25 @@
+{
+  "blocked": [],
+  "bytes": 26995,
+  "edges": 12,
+  "failed": [],
+  "files": 14,
+  "graph": "branchpilot",
+  "sha": "4dd7828434884af1bdc2524ea951fb730fa2cd33ecbc89d084947f7f2d72f231",
+  "success": 13,
+  "tickets": {
+    "check": "a95e0904e12671c3515a056f72e35c6fb81da415a89502292c2ac150f322c918",
+    "direct": "d62f0094ee38c706f3a510b4916cdcd46580a89a7bef70db8ef372f6eb21245d",
+    "gru": "7313bdc2fc22c271c4da0293e8c8d01b739361819814fa36d605cfea312e15a4",
+    "individual": "f85ecc91507a654d62d2a890012a0efc9ab5f32768fde33c59c3cbfc91576a0b",
+    "inside": "0bd4c58943c3225a0f887f496c4141b01e7f0be716266a44ca9200500112e0d4",
+    "mixed": "dfd377129bbedadbcf2612397ce6460b01f59898c29844a5eb9153d59e9c738d",
+    "nodiff": "87c725b2582db28179987cde96d1eb603e3b01c349ea04c32e163f78585085af",
+    "outside": "68d948e4300fa1425272838c52823d4de38757bf57d98e9f5e303da45dd7ef87",
+    "outside_mix": "5c1940b64150df72ae15c43a6f27ce23dffb7ee3d59f68f9702f68bf81f9747f",
+    "reset": "b4f0924ad24d2a152c06119db55ad1d5047d4ee9b9493f30a832c62e3208ddff",
+    "short": "c2e8158bd6a197d9c6ccb98d8b09508b69eb55c348c4411d5dfb11968c23de8e",
+    "single": "cdcabc6a60d04a1a4f9900f11c9cc28e23d5974bed61a3b9f9328d8f97f524c8",
+    "static": "c178dc8f65ec85e8b72510b16361d81dff40a2d4452e30a332a7cb849a446bca"
+  }
+}
