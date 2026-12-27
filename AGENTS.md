@@ -1,6 +1,6 @@
 # ActuatorScope 协作约定
 
-**AS-R39H2 · 2026-12-27**　新增 Release 仅含清单。6,138 份历史数值已在内存验证恢复，R38 登记产物复验一致。 [本项依据](experiments/r39/storage.md) · [当前进度](experiments/r39/README.md)
+**AS-R39C1 · 2026-12-27**　12 条先导历史、80 路、960 次执行通过重演。另列 182 个任务的校准、复查和控制图，等待训练签收。 [本项依据](experiments/r39/loop.md) · [当前进度](experiments/r39/README.md)
 
 见 [ABC 目标与执行顺序](experiments/r39/README.md)、[历史与原始分母](experiments/r39/history.md) 和 [R38 同前缀勘误](experiments/r38/prefix_u.md)。原始 U12 与 M 递归表须按更正值解释。正式封存、实物接入及新采集仍关闭。旧版的计划与暂停只对应当时批次。
 
