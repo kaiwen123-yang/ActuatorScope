@@ -1,0 +1,298 @@
+{
+  "bytes": 6465087108,
+  "contents": true,
+  "edges": 448,
+  "errors": {},
+  "explicit_cross_inputs": 127,
+  "failed_attempts": 17,
+  "files": 1305,
+  "graphs": {
+    "active": {
+      "bytes": 0,
+      "edges": 0,
+      "expected": 0,
+      "files": 0,
+      "signed": 0,
+      "status": "waiting"
+    },
+    "active_scores": {
+      "bytes": 0,
+      "edges": 0,
+      "expected": 0,
+      "files": 0,
+      "signed": 0,
+      "status": "waiting"
+    },
+    "arm39": {
+      "bytes": 96014441,
+      "edges": 13,
+      "expected": 14,
+      "files": 27,
+      "signature": "02e3d88ba0a68198d4c5f326c2922ccb08eb7fd5435fe1247331fed4d658355a",
+      "signed": 14,
+      "status": "signed"
+    },
+    "bank": {
+      "bytes": 650834030,
+      "edges": 10,
+      "expected": 11,
+      "files": 171,
+      "signature": "5e5517c20197b9c660017aecba5b6e3fc60669631a88b846a12e0ea77ea30014",
+      "signed": 11,
+      "status": "signed"
+    },
+    "closed": {
+      "bytes": 0,
+      "edges": 0,
+      "expected": 0,
+      "files": 0,
+      "signed": 0,
+      "status": "waiting"
+    },
+    "coupling": {
+      "bytes": 0,
+      "edges": 0,
+      "expected": 0,
+      "files": 0,
+      "signed": 0,
+      "status": "waiting"
+    },
+    "coverage": {
+      "bytes": 143167362,
+      "edges": 36,
+      "expected": 20,
+      "files": 111,
+      "signature": "aeae48ee26e3934d7e4f1c864c62871e478ab87e4b0ef108dc6e3a28d6dcc60b",
+      "signed": 20,
+      "status": "signed"
+    },
+    "dualsplit": {
+      "bytes": 271213349,
+      "edges": 38,
+      "expected": 39,
+      "files": 96,
+      "signature": "17492def4b3ab8bdf959b2aa085ed11cda2b072b23857aa2f0a650ec977e1217",
+      "signed": 39,
+      "status": "signed"
+    },
+    "dualtotals": {
+      "bytes": 0,
+      "edges": 0,
+      "expected": 0,
+      "files": 0,
+      "signed": 0,
+      "status": "waiting"
+    },
+    "dualtree": {
+      "bytes": 0,
+      "edges": 0,
+      "expected": 0,
+      "files": 0,
+      "signed": 0,
+      "status": "waiting"
+    },
+    "forcefit6101": {
+      "bytes": 13692841,
+      "edges": 0,
+      "expected": 8,
+      "files": 24,
+      "signature": "b7e6200437c8d9dcaa9b008d2846ef5be0fad375e8f3e2ecb8609b2ae0f57155",
+      "signed": 8,
+      "status": "signed"
+    },
+    "forcefit6102": {
+      "bytes": 13692866,
+      "edges": 0,
+      "expected": 8,
+      "files": 24,
+      "signature": "7c4acbe602e5b238a89ae1e810026b21c77b818e4e50d70ffb1ee99d71f65bd4",
+      "signed": 8,
+      "status": "signed"
+    },
+    "forcefit6103": {
+      "bytes": 0,
+      "edges": 0,
+      "expected": 0,
+      "files": 0,
+      "signed": 0,
+      "status": "waiting"
+    },
+    "forecast": {
+      "bytes": 0,
+      "edges": 0,
+      "expected": 0,
+      "files": 0,
+      "signed": 0,
+      "status": "waiting"
+    },
+    "freeeval": {
+      "bytes": 0,
+      "edges": 0,
+      "expected": 0,
+      "files": 0,
+      "signed": 0,
+      "status": "waiting"
+    },
+    "freefit": {
+      "bytes": 100659438,
+      "edges": 270,
+      "expected": 271,
+      "files": 108,
+      "signed": 39,
+      "status": "running"
+    },
+    "lawdata": {
+      "bytes": 1899806860,
+      "edges": 65,
+      "expected": 66,
+      "files": 154,
+      "signature": "8c8a53f099ffb9547e32dec35f6d8bad374004fd23c800496c001f42aa41c350",
+      "signed": 66,
+      "status": "signed"
+    },
+    "lawtest": {
+      "bytes": 0,
+      "edges": 0,
+      "expected": 0,
+      "files": 0,
+      "signed": 0,
+      "status": "waiting"
+    },
+    "learning": {
+      "bytes": 390724548,
+      "edges": 30,
+      "expected": 31,
+      "files": 60,
+      "signed": 20,
+      "status": "running"
+    },
+    "noisefloor": {
+      "bytes": 0,
+      "edges": 0,
+      "expected": 0,
+      "files": 0,
+      "signed": 0,
+      "status": "waiting"
+    },
+    "noisetotals": {
+      "bytes": 0,
+      "edges": 0,
+      "expected": 0,
+      "files": 0,
+      "signed": 0,
+      "status": "waiting"
+    },
+    "omx": {
+      "bytes": 30800240,
+      "edges": 39,
+      "expected": 40,
+      "files": 115,
+      "signature": "b17b090c04ce159629da7188a52babb67e61339a2037a7390dc494e52e78b88f",
+      "signed": 40,
+      "status": "signed"
+    },
+    "pilots2": {
+      "bytes": 28133,
+      "edges": 0,
+      "expected": 10,
+      "files": 10,
+      "signature": "603cedd5636ae8026784e030e96597ce9236e994f7acb81784d3cad832ed8113",
+      "signed": 10,
+      "status": "signed"
+    },
+    "probe_inputs": {
+      "bytes": 187014830,
+      "edges": 17,
+      "expected": 10,
+      "files": 28,
+      "signature": "04f6f0b7997a6a30ffb24f26322491c32495cb7fb89dd1eb15aa7ce39e290d66",
+      "signed": 10,
+      "status": "signed"
+    },
+    "quiet": {
+      "bytes": 12402569,
+      "edges": 46,
+      "expected": 47,
+      "files": 139,
+      "signature": "6a6493e34fe7c22927d01cdd14ca2ae9d0bfedc16e2b9e3de6e1c456a5776a86",
+      "signed": 47,
+      "status": "signed"
+    },
+    "raydata": {
+      "bytes": 163468108,
+      "edges": 4,
+      "expected": 5,
+      "files": 13,
+      "signature": "154f9e33185fbfd7caf44ce16144bf1487931f2ec600f4b1c9eef3268e7ee72e",
+      "signed": 5,
+      "status": "signed"
+    },
+    "rays": {
+      "bytes": 0,
+      "edges": 0,
+      "expected": 0,
+      "files": 0,
+      "signed": 0,
+      "status": "waiting"
+    },
+    "reveal2": {
+      "bytes": 149959200,
+      "edges": 0,
+      "expected": 16,
+      "files": 16,
+      "signature": "2fd7909f2f2e5fc86730590614046230066f569084162dc8b1aba76077a56943",
+      "signed": 16,
+      "status": "signed"
+    },
+    "sample": {
+      "bytes": 971461384,
+      "edges": 49,
+      "expected": 26,
+      "files": 76,
+      "signature": "7a3e32d65d925af6de07e5c17c403e1da8a988d70668376290951b86ce87ec77",
+      "signed": 26,
+      "status": "signed"
+    },
+    "teacher": {
+      "bytes": 1370146909,
+      "edges": 131,
+      "expected": 67,
+      "files": 133,
+      "signature": "3dfb416b44bac8c7d19d7d2fec34653595f2ff34efd2ec51adacc1377f83425e",
+      "signed": 67,
+      "status": "signed"
+    }
+  },
+  "jobs": 446,
+  "nonzero_commands": {
+    "clock-timed": 1,
+    "disks": 1,
+    "fit-pre-n": 1,
+    "loss-smoke": 1,
+    "loss-smoke2": 1,
+    "pilots": 1,
+    "pub-p2": 1,
+    "ray-check": 1,
+    "ray-clock": 1,
+    "reveal": 1
+  },
+  "registered": 30,
+  "retired": {
+    "pilots": {
+      "blocked": 0,
+      "failed": 1,
+      "replacement": "pilots2",
+      "report": "fecccb6b03ba137491694a0fbd77426c21064ed142cf697c7751e160b9005e25",
+      "signed": 9
+    },
+    "reveal": {
+      "blocked": 0,
+      "failed": 16,
+      "replacement": "reveal2",
+      "report": "3767ab81980f5593f5bd5f7fe1eb6fe39a7452913709dc0d4a251ab6a4a76eef",
+      "signed": 0
+    }
+  },
+  "signed_graphs": 15,
+  "status": "pending"
+}

@@ -1,6 +1,6 @@
 # ActuatorScope
 
-**AS-R39N3 · 2026-12-27**　72 个测试矩阵的穷举与指派差小于 1.85×10⁻¹⁴。原控制律波动先导另用 2,640 条模拟，9/192 个重复组合超出秩界。 [本项依据](experiments/r39/coupling_run.md) · [当前进度](experiments/r39/README.md)
+**AS-R39H5 · 2026-12-27**　新增只读状态检查和临时微型图的破坏性反例。19:17 截面共核对 446 项已完成作业、1,305 件内容，历史失败分列。 [本项依据](experiments/r39/jobs.md) · [当前进度](experiments/r39/README.md)
 
 见 [ABC 目标与执行顺序](experiments/r39/README.md)、[历史与原始分母](experiments/r39/history.md) 和 [R38 同前缀勘误](experiments/r38/prefix_u.md)。原始 U12 与 M 递归表须按更正值解释。正式封存、实物接入及新采集仍关闭。旧版的计划与暂停只对应当时批次。
 
