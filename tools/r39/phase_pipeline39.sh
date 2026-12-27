@@ -38,6 +38,9 @@ queue39() {
 pilot39() {
     local path="$here/phase/policy/report/phase_${1}_pilot.json"
     local module="$1" cmd=pilot
+    if [[ "$module" == policy || "$module" == score ]]; then
+        path="$here/phase/policy/report/phase_${module}_v2_pilot.json"
+    fi
     [[ "$module" != fit ]] || module=learn
     [[ "$module" != policy ]] || cmd=test
     if [[ ! -s "$path" && "$mode" == run ]]; then

@@ -8,7 +8,7 @@ from phase_policy39 import pred,train,d,sim,TEST,PILOT,CONDITIONS,CASES,MEMBERS,
 from prepare_score39 import actual_cost,limit,KEYS
 
 FINAL=R/"phase_results.json"
-PILOT_FILE=R/"phase_score_pilot.json"
+PILOT_FILE=R/"phase_score_v2_pilot.json"
 STATIC=[Path(a.__file__)for a in (rule,train,sim,pred,d,data,old)]
 HANDS={name:(*CHOICES,*MEMBERS[name][1:])for name in CASES}
 CHECKS={name:(*h[1:],"masked","DID_direct")for name,h in HANDS.items()}

@@ -1,0 +1,27 @@
+{
+  "blocked": [],
+  "bytes": 24483433,
+  "edges": 14,
+  "failed": [],
+  "files": 128,
+  "graph": "phasefit",
+  "sha": "dabd1837ca977aaabc89cd2314eb37219c9bafdb49b105ebbc254a6b38e79e65",
+  "success": 15,
+  "tickets": {
+    "seal": "6ba90c198e1f26802bfe09248d4fea637c3f3328695f3bb85b79816cec9e9928",
+    "signal_delay_arrival": "f98ad7c0db81d8a586ac00d31bb28d984a7cff06af2105c4a9c3700c0159a85a",
+    "signal_lead_arrival": "29769a8a7374db7d7c7e713815822b13711615a75be459d92c163eb3c6c72d94",
+    "signal_lead_before": "1583ac09b273f153962bd7517a3a6a1bbfc75f9f1f3ac008dcd580c3208d9fa4",
+    "signal_lead_static": "206ffa5d3d7802e80129753c05457dcf56ecc48acb5609256065cd2148d69da0",
+    "signal_local_arrival": "2dba2fc6e56ffa7d177aa74c94784cd8335d24b42afb24ca9dbc96a9283ef872",
+    "signal_pulse_arrival": "5f9e88bf05774a4b271cbb5fe874a199f058283143f7beacb94c366c94c9a643",
+    "value_delay_arrival": "8c03cef5bad18167bbf1ec097091f57e490430d81954274ed94c72324b7567bd",
+    "value_lead_arrival": "6c951b1c1a93a10ef03a7b240dc905cd35aec0e4fd366da1fdd2cf05a92cfa2a",
+    "value_lead_before": "edabdb978fd56a52e60add7f9818bc1d7f5c51a9e68c429190156d91a66d7bf3",
+    "value_lead_blindphysics": "da13e361b0d28bc854030117b7f8e0541810d308f7c6381de4d64fbb3afa2280",
+    "value_lead_nodiff": "6c0b542fc1c6429c32d5e6c61aae6501c3abe5ebd45efc66087305a5663804ef",
+    "value_lead_static": "a7ae47727b708612201ea18f98760c6f1560f7896861b398964ddb9aca96be77",
+    "value_local_arrival": "8aa85e9dafdee3a0e1140a9540c9df5d850068ca88201e4f658c266f21da277f",
+    "value_pulse_arrival": "8de2d5be70944d352089ff0f08ceed4ecbbcb6945c4129cf452dce690288f0a2"
+  }
+}

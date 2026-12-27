@@ -2,6 +2,7 @@
 from base39 import *
 import phase_learn39 as train
 import prepare_choice39 as policy
+from prepare_learn39 import estimate as apply
 from phase_learn39 import pred,d,sim,TRAIN,CAL,PILOT,ROOT,R,ROUTES,VARIANTS,data
 from phase_data39 import CASES,TEST,MEMBERS,FIRST,AFTER,CONDITIONS
 from prepare_choice39 import BINS,information,channel,value_matrix,response,LIMIT
@@ -9,7 +10,7 @@ from jobs39 import job,run
 
 CHOICES=policy.FIRST
 PRIOR=ROOT/"before/channel.json"
-MATH=R/"phase_policy_pilot.json"
+MATH=R/"phase_policy_v2_pilot.json"
 STATIC=[Path(q.__file__)for q in (train,pred,d,sim,policy,data)]
 
 
@@ -18,7 +19,7 @@ def source():
 
 
 def estimates(v,q,sensor,nets,name):
-    return train.estimate(nets,train.evidence(v,q,sensor,name),"signal")[...,0]
+    return apply(nets,train.evidence(v,q,sensor,name),"signal")[...,0]
 
 
 def models(kind,name,m):
@@ -84,7 +85,7 @@ def decision(k,name):
     for m in MEMBERS[name]:
         pred0=pred.get(k,name,train.parent(m))
         x=train.value(v,pred0,m,name)
-        scores=train.estimate(models("value",name,m),x,"value")
+        scores=apply(models("value",name,m),x,"value")
         obj=plan(scores,name,calibrated(name,m))
         out.update({m+"_"+p:u for p,u in obj.items()})
     f,r=files(k,name)
@@ -198,7 +199,18 @@ def test():
         assert (obj["masked"][:,0]==1).all()and(obj["answer"][:,0]==1).all()
     v[:,0,:,:,0,1]=3.
     assert not plan(v,"local",law)["informed"].any()
-    write(MATH,dict(source=source(),parents=64,posterior_choices=64*7*2*2,
+    # Partial final tiles use the signed original readout, including its explicit functional.pad import.
+    train.setup()
+    for kind,width in (("signal",185),("value",152)):
+        t=train.t
+        f=train.build(kind).cuda().eval()
+        sample=rng.standard_normal((4097,width)).astype("f")
+        single=[(f,t.zeros(width,device="cuda"),t.ones(width,device="cuda"))]
+        a=apply(single,sample,kind)
+        b=np.concatenate([apply(single,sample[:4096],kind),apply(single,sample[4096:],kind)])
+        np.testing.assert_array_equal(a,b)
+        assert np.isfinite(a).all()
+    write(MATH,dict(source=source(),partial_tiles=[4096,1],parents=64,posterior_choices=64*7*2*2,
           error=float(abs(expected-x["informed"]).max()),hidden_sign=True))
     print("posterior decisions",64*7*2*2,flush=True)
 
@@ -226,7 +238,7 @@ if __name__=="__main__":
     if op=="queue":
         stage=sys.argv[2]
         assert stage in ("first","second")and read(MATH)["source"]==source()
-        run("phase"+stage,graph(stage),dict(cpu=2,gpu=4),reserve=20300,check="--check"in sys.argv)
+        run("phasefirst2"if stage=="first"else"phasesecond",graph(stage),dict(cpu=2,gpu=4),reserve=20300,check="--check"in sys.argv)
     elif op=="decision":
         decision(sys.argv[2],sys.argv[3])
     elif op=="respond":

@@ -9,7 +9,7 @@ import sys
 import collections
 
 CODE=Path(__file__).resolve().parents[2]
-OLDER={"pilots":"pilots2","reveal":"reveal2"}
+OLDER={"pilots":"pilots2","reveal":"reveal2","phasefirst":"phasefirst2"}
 EXPECTED=("bank","reveal2","sample","teacher","pilots2","learning","forecast","closed","probe_inputs",
     "active","active_scores","lawdata","forcefit6101","forcefit6102","forcefit6103","lawtest",
     "arm39","omx","quiet","coverage","raydata","rays","dualsplit","dualtree","dualtotals",
@@ -161,7 +161,9 @@ def main():
     args=ap.parse_args()
     assert args.run
     base=args.run.resolve()/"r39"
-    selected=args.graphs or list(dict.fromkeys([*EXPECTED,*sorted(q.name[:-11]for q in (base/"state").glob("*.graph.json")
+    # A failed graph cannot be silently dropped before its designated successor has run.
+    replacements=[v for k,v in OLDER.items() if (base/"state"/(k+".report.json")).is_file()]
+    selected=args.graphs or list(dict.fromkeys([*EXPECTED,*replacements,*sorted(q.name[:-11]for q in (base/"state").glob("*.graph.json")
                                                  if q.name[:-11]not in OLDER)]))
     assert len(set(selected))==len(selected) and all(re.fullmatch("[a-zA-Z0-9_]+",g)and g not in OLDER for g in selected)
     x=snapshot(base,selected,args.contents)
