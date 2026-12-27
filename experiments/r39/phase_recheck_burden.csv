@@ -1,0 +1,9 @@
+case,choice,arms,events,prefix,all_suffix,can_change,common_admissible,parent_directions
+early,active_read,16384,6003,76,2280,3647,5828,8192
+early,direct_read,16384,5634,88,1806,3740,6316,8192
+late,active_read,16384,6612,112,2283,4217,5956,8192
+late,direct_read,16384,6025,122,1764,4139,6426,8192
+none,active_read,16384,6084,58,1772,4254,7277,8192
+none,direct_read,16384,5628,80,1308,4240,7498,8192
+shift,active_read,16384,5821,103,2163,3555,5931,8192
+shift,direct_read,16384,5405,91,1717,3597,6405,8192
