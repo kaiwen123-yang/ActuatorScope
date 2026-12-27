@@ -1,0 +1,68 @@
+{
+  "checks": [
+    7.105427357601002e-15,
+    7.105427357601002e-15,
+    7.105427357601002e-15,
+    7.105427357601002e-15,
+    7.105427357601002e-15,
+    7.105427357601002e-15,
+    7.105427357601002e-15,
+    7.105427357601002e-15
+  ],
+  "groups": {
+    "loop0": "0c42a29e2cb68eee42093044fd32f681ea7b78cea8101488b0abdd3a21906703",
+    "loop1": "db87fac711c26ef64a0f0f80bc7e6f7a37f4d6545d5f532613f1d7e0d2371d27",
+    "loop2": "29f8e6269ee07bce733fd4676da2f1ef6e3c6114336d1e9792e389f11c0330fc",
+    "loop3": "a9936dbb6bc74e45ec6a4b753e46081482e562e2142a9f26e641493c4b9fc92b",
+    "loop4": "de04a0c8dd8f3f3aca8372226ef01be2453bd1e5dfa6a9b98eb68af762577e4e",
+    "loop5": "cbb1192ab5e1fd056f35b43812f171f08bf1c9135a3e51df92bf8c7c8b777782",
+    "loop6": "bb890bc650c0f3699c1eb6a90f9f5fdcc711280764eca83edb2a5d643384c953",
+    "loop7": "ad211763c1e1cdeaee1c67e4575a20138eb01b400a15bded1c858147f0f6624d"
+  },
+  "main": "main",
+  "methods": {
+    "M_average": [
+      "M_average",
+      "native"
+    ],
+    "U_drive": [
+      "U_drive",
+      "native"
+    ],
+    "dev": [
+      null,
+      null
+    ],
+    "direct": [
+      "direct",
+      "strict15"
+    ],
+    "main": [
+      "joint",
+      "strict15"
+    ],
+    "native": [
+      "joint",
+      "native"
+    ],
+    "neural": [
+      "neural",
+      "strict15"
+    ],
+    "selected": [
+      "joint",
+      "selected"
+    ],
+    "single": [
+      "single",
+      "strict15"
+    ]
+  },
+  "rows": 2304,
+  "selection": "review40",
+  "source": {
+    "tools/r39/coupling39.py": "e246247ae210d3efb95ec76aec6f62298ba427742f663ff78a5700a645114fdf",
+    "tools/r39/coupling_score39.py": "46ce3aff62b86502b9472f560742ad1105a517b9cf5d9d20c57fe74b5aa59f8a"
+  },
+  "tolerance": 1e-07
+}

@@ -1,6 +1,6 @@
 # 在发指令以前，预报电机会怎样带动负载
 
-**AS-R39K2 · 2026-12-27**　17 案先导重演 6,528 条，4,320 组选择边界检查通过。I 与 K 的学习、选择、复查和检验在 tmux 中按签收自动衔接。 [本项依据](experiments/r39/decision_run.md) · [当前进度](experiments/r39/README.md)
+**AS-R39N4 · 2026-12-27**　4,096 个仿真父各八次重复。strict15 同扰动条件事件率 13.43%，不同扰动为 26.39%。原始跟踪改善不随配对改变。 [本项依据](experiments/r39/coupling_result.md) · [当前进度](experiments/r39/README.md)
 
 见 [ABC 目标与执行顺序](experiments/r39/README.md)、[历史与原始分母](experiments/r39/history.md) 和 [R38 同前缀勘误](experiments/r38/prefix_u.md)。原始 U12 与 M 递归表须按更正值解释。正式封存、实物接入及新采集仍关闭。旧版的计划与暂停只对应当时批次。
 
