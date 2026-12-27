@@ -1,0 +1,140 @@
+{
+  "results": [
+    {
+      "hash": "d9cbbcb213fa53caafc00e785a95774703ace17e309ec5afb9930a707bc4b59a",
+      "model": "inside",
+      "outputs": 282,
+      "profiles": 384
+    },
+    {
+      "hash": "7cec921885a12a87ee0fa5e40023a509200a3cd012eb0d0508cad5fdbed51d4f",
+      "model": "outside",
+      "outputs": 282,
+      "profiles": 384
+    },
+    {
+      "hash": "d9cbbcb213fa53caafc00e785a95774703ace17e309ec5afb9930a707bc4b59a",
+      "model": "mixed",
+      "outputs": 282,
+      "profiles": 384
+    },
+    {
+      "hash": "d9cbbcb213fa53caafc00e785a95774703ace17e309ec5afb9930a707bc4b59a",
+      "model": "individual",
+      "outputs": 282,
+      "profiles": 384
+    },
+    {
+      "hash": "d9cbbcb213fa53caafc00e785a95774703ace17e309ec5afb9930a707bc4b59a",
+      "model": "nodiff",
+      "outputs": 282,
+      "profiles": 384
+    },
+    {
+      "hash": "d9b2b71c9087ddbf80183b16f6ccba7ee7a7403159944ecff78c75bf5c0e51b9",
+      "model": "direct",
+      "outputs": 282,
+      "profiles": 384
+    },
+    {
+      "hash": "304f3b5b0da6589bde652046ebf92bfd51d605638b45f47d247911e279159894",
+      "model": "reset",
+      "outputs": 282,
+      "profiles": 384
+    },
+    {
+      "hash": "40a8571059ccfcee52f8186a2728ac9c73b806440703c210f8d3302ff3da745e",
+      "model": "short",
+      "outputs": 282,
+      "profiles": 384
+    },
+    {
+      "hash": "9baa79924e02b5176edf000cbe90b17e1d2b080a306a88851721238bf65139b7",
+      "model": "static",
+      "outputs": 282,
+      "profiles": 384
+    },
+    {
+      "hash": "7cec921885a12a87ee0fa5e40023a509200a3cd012eb0d0508cad5fdbed51d4f",
+      "model": "outside_mix",
+      "outputs": 282,
+      "profiles": 384
+    },
+    {
+      "hash": "e90b2cc419564a01c4408257e8f316d8c0c75626acb58b52eb9634795a303f9b",
+      "model": "gru",
+      "outputs": 282,
+      "profiles": 384
+    },
+    {
+      "hash": "d87a12dec3b58def1b154350d5243b744eb47d5c68675cb089a2103595d07601",
+      "model": "single",
+      "outputs": 282,
+      "profiles": 384
+    },
+    {
+      "hash": "3c2a3d5893d3ca2cafa5deddbdacac056bcc5b091ca0defc7244d6a2dae7fff4",
+      "model": "pair",
+      "outputs": 282,
+      "profiles": 384
+    },
+    {
+      "hash": "38b1f45dde8035e2782deb03927c8ef442887531643b7cf66b061a0f749ecdbf",
+      "model": "aligned",
+      "outputs": 282,
+      "profiles": 384
+    },
+    {
+      "hash": "2127d8d6c10e18dbc7621c87328ee22434fe93bdb595567791697752046a394d",
+      "model": "original",
+      "outputs": 282,
+      "profiles": 384
+    }
+  ],
+  "source": {
+    "mix_programs": {
+      "jitter": "72e7ddd0906bb12bf75e26bf54685bcf191c252dd58d2d411ad09307551a515d",
+      "standard": "d64a9f6e154974741fbf467c626291ac762a14b5237686c1474fce59c3cf9df7",
+      "unknown": "45c00c11552557be2a8b15f78eba53158b5730ca9c3e259592b717e8f8babeb9",
+      "variable": "d64a9f6e154974741fbf467c626291ac762a14b5237686c1474fce59c3cf9df7"
+    },
+    "tools/r36/p1s_acqworld.py": "a9ed5e48b66852536bc2eecfece8170f7dcdffe00077622cf82815aef27c626c",
+    "tools/r36/p1t_fit.py": "1ec5cce37ee1b5365983abf4950541d126f13267b9339292a3f5da07dcdad5db",
+    "tools/r36/p1t_motor.py": "18a605109d1b4f12d122580da876f31ef2e9ce12622fcfe01f0d1019fc281ddb",
+    "tools/r37/draw37.py": "4279fb427fa0b5d6d4af3507cc71fb23115e74e5f567dbd94a504235e44541c7",
+    "tools/r37/fit37.py": "b075531d91881f641b0503603d545000571c0276fe5f9a4389d24abda5cd607a",
+    "tools/r37/laws37.py": "c9c8ed3001301d9b96eb7cf03bfe09621f7dd89da9fc91ec611eec29c82cf895",
+    "tools/r37/plant37.py": "89749114ab38ddb1dc1d66de5dd8d702a37809c28321cd842e8507df62d469af",
+    "tools/r38/adapt_data38.py": "5a37b1e3bfc0b192351a9afb7f9fa2192319d5cd0fbb38bf9229ee4bf0d33919",
+    "tools/r38/closed38.py": "6172d6d46574359043bff42ea7589aa7540c329d0a3c5db3d76ed56b88ca2ffc",
+    "tools/r38/control_audit38.py": "0f451282f6497aee75ce586985fe250f7c3c387bef332d22c71a5d0f396977f4",
+    "tools/r38/core38.py": "d88df37a04f95a3cdef33aea1b33aa1de3fb4579d4261b674e10af08b53da162",
+    "tools/r38/horizon_data38.py": "9b16bf0c2461f046c5c7fbfa3c4e71b39b790d70deac6bfdf34d2371ea9027b7",
+    "tools/r38/latent38.cu": "89ae741189a5c8a5b7d640a7ff4be6aa0ccf50f9c598533a619e60df9771a9c9",
+    "tools/r38/latent_teacher38.py": "ce16df5e2278d88bb0d3df1d8e0c73428e3f90a5d25e44d6dfa39d9de8c17e1d",
+    "tools/r38/memory_data38.py": "d262e8febc2b49f73771bea7c3a11af6afc8b0d3159b4be6bdd0ac608a07e390",
+    "tools/r38/plant38.py": "8e741e59cd0dd3518d4744965a87e23574f2983181566df52d699c36ebbac609",
+    "tools/r38/program_data38.py": "f9842a60e3eb0dc57c2d01caf576ada1d3613d85d0cda2413560cc811df15b66",
+    "tools/r38/program_mechanics38.py": "c04126c3dd3a544c81742996507fe86fe3b8f965c68b7a3f23d85d070616d80c",
+    "tools/r39/alias_data39.py": "ccf134cb5169de3b4a7f1252f07cf8f0968bf5be548ae02a2a0edb0e5665778e",
+    "tools/r39/alias_features39.py": "2d95abe76142e218ab718c2589643240b0fa9f8bc79fa5ac1b08c14cb9c5f851",
+    "tools/r39/alias_flow39.py": "81779b152152601a760b2c7e40e6b8e877b7e3ca89399c4aa8a314d4330655f2",
+    "tools/r39/alias_labels39.py": "139221d7ff5c2ff901b36c943d5db6cae1908df9fe87a914905421e4c24e2f90",
+    "tools/r39/alias_model39.py": "9c0d6b641ad7ca7d90c06ba05060a042b00e440f9b0c519da9a1f897f6879628",
+    "tools/r39/alias_predict39.py": "5ab0b79814c248fa1f0f5548a85b2171c6a78adbd3b2a3e77d03324b898f177a",
+    "tools/r39/alias_train39.py": "e45349e3bcdad3e09e45b6c5da0eda1455e2e93fcd0610f11851a12a4aa765ff",
+    "tools/r39/base39.py": "8b2e325db26e3430bbcfac34717ca01ce2d6c12e4294a46992e64355309cd187",
+    "tools/r39/branch39.py": "294a00c8c4ddce0630f1fd93f6c70b441a14ff01e081df1b0c3ec4a85405913a",
+    "tools/r39/branch_data39.py": "303f4af74345716863537b5eb3b82b8adbdde1ab26d17fed2e5ac0904e581322",
+    "tools/r39/branch_predict39.py": "6cb84d0824f327d9f6fa5264d4c14d950d518049bcad09eff52e54ecd81fdd36",
+    "tools/r39/branch_train39.py": "17e5e38ff0ba1ff665a7980531cf611548204e5a113cb204505c96e0c4ba7a91",
+    "tools/r39/joint39.py": "b313191c05c051cffc92549a5331d32fa6ff80d9abf7712b82cb0528bfab80fa",
+    "tools/r39/probe_data39.py": "d1685d5bba2a25ab5dfedcd36fad3728ea51db75266bfb808da9aac2868d12e1",
+    "tools/r39/probe_screen39.py": "c72815f0c4c66cb27ab213948431ca0d6cd7ff36aceed9659fc232e0780fd272",
+    "tools/r39/replay_path39.py": "e0953156d55f3eb0f09d3577708be836b7568e5104e84167ac29bf4d5265fdec",
+    "tools/r39/sample39.py": "4429365d06c730f57afd1df38ecaa723a324f994a40144dd6d962719cdf910d1",
+    "tools/r39/scale_input39.py": "d031b57adbd2d5edf84cc884e7db15599ff94c4448ba6aebbd23166d089d5239",
+    "tools/r39/servo39.py": "3a405154578dd8ab7125c0f063315dfb43973776feb4b73eaae7f58c181a8671",
+    "tools/r39/step_layer39.py": "6c129648c0ede0bf7dd3a3718f5b1ed30cf89bf18625a87214a4fa26639baece"
+  }
+}

@@ -1,6 +1,6 @@
 # 在发指令以前，预报电机会怎样带动负载
 
-**AS-R39Z4 · 2026-12-27**　新增两层各 2,048 个父、15 种方法。把给定机理解释的交互学习与未知条件下真实发令分表，先锁预报再执行。 [本项依据](experiments/r39/branch_test.md) · [当前进度](experiments/r39/README.md)
+**AS-R39Z5 · 2026-12-27**　20/20 项输入完成，先导 15 法均能重演。新父与历史初标共 232,864 份不同起点。正式 63 项等 Z3 全部末轮。 [本项依据](experiments/r39/branch_inputs.md) · [当前进度](experiments/r39/README.md)
 
 见 [ABC 目标与执行顺序](experiments/r39/README.md)、[历史与原始分母](experiments/r39/history.md) 和 [R38 同前缀勘误](experiments/r38/prefix_u.md)。原始 U12 与 M 递归表须按更正值解释。正式封存、实物接入及新采集仍关闭。旧版的计划与暂停只对应当时批次。
 
