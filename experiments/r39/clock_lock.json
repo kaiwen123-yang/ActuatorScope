@@ -1,0 +1,85 @@
+{
+  "end": 1798367355.8538637,
+  "fields": [
+    "update_ms",
+    "plan_ms",
+    "return_ms",
+    "lateness_ms",
+    "expired",
+    "skipped",
+    "nonzero_plan",
+    "changed",
+    "branches"
+  ],
+  "files": {
+    "run_timing_0_jitter.npz": "1cc13bc03c4e0d40e7fc428357e0543f73c3f5494433ec604aef28d46f0971d3",
+    "run_timing_0_standard.npz": "c6928a3e0d90783548b01b38074beeca0b3e76124b370aaf3913525712e4946f",
+    "run_timing_0_unknown.npz": "9c221e27f1e05f444ae385a3ace82e65f491ea26ec2480c1ed26974b9e55a00e",
+    "run_timing_0_variable.npz": "72e57861bf35c8f42a39f85620bd92ec665d1ed8f6d1911e96c3dd12fdf9f17a",
+    "run_timing_1_jitter.npz": "3b462dacb6ab2021ec93afb0c77107728e3db1d5fd0ed2b61bd625a9f3a4952b",
+    "run_timing_1_standard.npz": "e4053d6cb816fc3a8dc90d82b5ffff847709a187a3dfeb06b580ef8b72e74fc9",
+    "run_timing_1_unknown.npz": "a2a24edf1887c5b55a029baa9f1758be762aa99f04d7bef2e71eb855c3b0bf9e",
+    "run_timing_1_variable.npz": "8489e8d25b410282b1e155e0cf8031e90583843f981e0b4d2dcfab97c4c846fa",
+    "run_timing_2_jitter.npz": "d14e2dfd982e8835d9481656d79af2b1cdeba11cd37e28c01e7363c82cc6c208",
+    "run_timing_2_standard.npz": "f24eb033093ae0a6216d66c2d2927bbb000169f64100532d33b86a7d901f6443",
+    "run_timing_2_unknown.npz": "ba24d58fb6cdd3231a2d589ac7a908e3d13393217faeb40b46f92773af1c8f69",
+    "run_timing_2_variable.npz": "fe03caaefbf53ec91292ec222c07aeb6050385ff44592087c8168029ed008a4b",
+    "run_timing_3_jitter.npz": "9fe35c1bf9d244ed6ebdee0cb2f5efc8a3aeba2fd569efd6d67b17abb364976f",
+    "run_timing_3_standard.npz": "c94ef254661f3336235bb2bf7e3610d024e4ad70f09dc4f1c6f0813321a56ff0",
+    "run_timing_3_unknown.npz": "dc8c819bfaf2afcd84bc60b43b84469867a71354c46cafd00017f17496c4d87e",
+    "run_timing_3_variable.npz": "65035b810ecd5aca6e27cda2fc21ffaf0dee66fdce5a25ce83257b47ae2ad471"
+  },
+  "machine": "x86_64",
+  "models": [
+    [
+      "joint",
+      "strict15",
+      false
+    ],
+    [
+      "joint",
+      "strict15",
+      true
+    ],
+    [
+      "joint",
+      "native",
+      true
+    ],
+    [
+      "single",
+      "strict15",
+      false
+    ],
+    [
+      "neural",
+      "strict15",
+      false
+    ]
+  ],
+  "seed": 6101,
+  "source": {
+    "input": "f1ed79f1fcd1bc3aee7832daf32aecc38b33bf9a260319b7eec5f7500c8cc3df",
+    "tools/r37/laws37.py": "c9c8ed3001301d9b96eb7cf03bfe09621f7dd89da9fc91ec611eec29c82cf895",
+    "tools/r38/direction38.py": "8ca80f8ca2aa63162b493ac13faa43f814193feb72852a8f9b5f871afbe6fc4a",
+    "tools/r38/latent38.cu": "89ae741189a5c8a5b7d640a7ff4be6aa0ccf50f9c598533a619e60df9771a9c9",
+    "tools/r38/memory_observer38.py": "d5415f520b27b8b8f62955e4ac8f2df6d087b09cdf33f0d07d43a25fd6d6e404",
+    "tools/r38/memory_physics38.py": "3446e81697c461a9a01809a624699e203e69444b7930d25ff232ef6ad6edd875",
+    "tools/r38/program_mechanics38.py": "c04126c3dd3a544c81742996507fe86fe3b8f965c68b7a3f23d85d070616d80c",
+    "tools/r38/program_observer38.py": "cc1c797d3aa19a75fc21d7923b2931d7e661120ad6963b8fff783a9b39de2a7c",
+    "tools/r38/program_replay38.py": "03447e9b8981bf0e948fd123cd60f05f6f05119ed70ecb6d589767b797bd1fff",
+    "tools/r39/clock_data39.py": "6825559c4dc7defb50ec221ea6d376402b4b1c45c48e808fea12d16249de00da",
+    "tools/r39/device39.py": "222a578ebb9568d24d7a0896f5903ceffa6c17c72a702cefabc3195051788689",
+    "tools/r39/joint39.py": "b313191c05c051cffc92549a5331d32fa6ff80d9abf7712b82cb0528bfab80fa",
+    "tools/r39/loop39.py": "d569537704207c6dbcec67db820e6ce59b357c83693cfb48c54b4fa13d96f514",
+    "tools/r39/online39.py": "f04c64fe135de4a4b504aae3a4e0946f37ea048885707a41f9b8e976af25d4c1",
+    "tools/r39/service39.py": "345813bd77cd6fad2794b3df7de827750236dd5ff98d148a24624db733705d47",
+    "weights": {
+      "joint": "6877ed63ff22fe1982a833052a9d2091d8ef641e7906c7a8f8bc264e09ac8ff0",
+      "neural": "8b0be8d0ccb1a35e7d7c79a82d337c5c59117865b3ae7e477d1def83fb2220bf",
+      "single": "c47b51419b3964b72e2b9e72d54c6fb0e9276c7558c67c94cd7969d35a71ba6f"
+    }
+  },
+  "start": 1798366466.6123672,
+  "torch": "2.8.0+cu128"
+}

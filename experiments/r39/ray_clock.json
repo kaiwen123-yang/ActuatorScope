@@ -1,0 +1,11 @@
+{
+  "code": {
+    "tools/r39/device39.py": "222a578ebb9568d24d7a0896f5903ceffa6c17c72a702cefabc3195051788689",
+    "tools/r39/ray_time39.py": "3a85b1c0bbf42dce3c874b0f4861422a9b3b16698ec4d72dade6d307395e2800",
+    "tools/r39/rays39.py": "89a40163a208460df2cff9ae42be798bc83a81216fbef3a977cd4db0bcb31b2c"
+  },
+  "inputs": "f1ed79f1fcd1bc3aee7832daf32aecc38b33bf9a260319b7eec5f7500c8cc3df",
+  "model": "6877ed63ff22fe1982a833052a9d2091d8ef641e7906c7a8f8bc264e09ac8ff0",
+  "raw": "5b77faa41af97567775a84f1b80702f97c72336ebd0ad6e5a8686c456e728081",
+  "summary": "3ae181d05a940e3e429109f64b9d96befa5b53a012b89a49c039859703f99fb3"
+}

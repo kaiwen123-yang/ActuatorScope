@@ -1,0 +1,40 @@
+{
+  "files": {
+    "clock_control.csv": "53cdfb8b505beeb4a617a70e72c9925bf93b338e1008ca1d141048de0d536cd8",
+    "clock_equivalence.csv": "02be4e73f8a3661203d45910b625bca25d60b4a7532d5bf5995a9c20675a19d3",
+    "clock_loads.csv": "1a61dc726044c913a1b8e5fb5f4ace342a8bf300ca3b9db058fb6821be5f533c",
+    "clock_per_tag.csv": "7021f283ec1421fbdae623ad0a4339889c31fd2c9c1a509a9e93a605f93f96ef",
+    "clock_time.csv": "03cdd75e3b5e6f829e11aabd703b4075af5cae17af91ab5182ab5226e79178b5"
+  },
+  "max_gap_mrad": 0.0,
+  "parity": "2ddeaa54a29c1ecc43f3a411c2ebfc4741f26cc8456013ef710397f741c9d898",
+  "source": "76b751251f353a34aecbcec8ae309396e9de4d5ccfa7f0ab9c96222120871ae0",
+  "strategy": [
+    [
+      "joint",
+      "strict15",
+      false
+    ],
+    [
+      "joint",
+      "strict15",
+      true
+    ],
+    [
+      "joint",
+      "native",
+      true
+    ],
+    [
+      "single",
+      "strict15",
+      false
+    ],
+    [
+      "neural",
+      "strict15",
+      false
+    ]
+  ],
+  "timing": "6e1c656cfe7d78b89fed8128f90882251f8082f1e295122c50be91f3e3ce5879"
+}

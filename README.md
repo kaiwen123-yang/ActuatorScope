@@ -1,6 +1,6 @@
 # ActuatorScope
 
-**AS-R39R7 · 2026-12-27**　在旧两日 17/38 条公开记录上，分离有效信号、掉报后的状态保持和可用性捷径。 [本项依据](experiments/r39/coverage_plan.md) · [当前进度](experiments/r39/README.md)
+**AS-R39S3 · 2026-12-27**　30,720 次单台计时，完整与预筛 joint 的 P95 为 7.48、6.15 ms，预筛有 1 次读入已超期。另保留风险和受损。 [本项依据](experiments/r39/clock_result.md) · [当前进度](experiments/r39/README.md)
 
 见 [ABC 目标与执行顺序](experiments/r39/README.md)、[历史与原始分母](experiments/r39/history.md) 和 [R38 同前缀勘误](experiments/r38/prefix_u.md)。原始 U12 与 M 递归表须按更正值解释。正式封存、实物接入及新采集仍关闭。旧版的计划与暂停只对应当时批次。
 

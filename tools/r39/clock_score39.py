@@ -1,6 +1,6 @@
 """Read signed time series, verify backlog arithmetic, keep measured and no-expiry control separate."""
 from base39 import *
-from service39 import ROOT, NAMES, CASES, MODELS, s, version, DUE, file, TIMED
+from service39 import ROOT, NAMES, CASES, s, version, DUE, file, TIMED, get
 import closed38 as sim
 
 
@@ -28,13 +28,16 @@ def timing(t):
     skip=full[:,5].astype(bool)
     late=full[:,4].astype(bool)
     used=full[~skip]
-    value=used[:,2]
+    value=full[:,2]+full[:,3]
     np.testing.assert_allclose(full[:,0]+full[:,1],full[:,2],atol=1.e-9,rtol=0.)
     np.testing.assert_array_equal(late,(full[:,2]+full[:,3])>DUE)
     assert not (skip&~late).any()
-    return dict(requests=len(full),skipped=int(skip.sum()),late=int(late.sum()),too_long=int((value>DUE).sum()),
+    np.testing.assert_allclose(t[...,0,3],0.,rtol=0.,atol=1.e-7)
+    np.testing.assert_allclose(t[...,1:,3],np.maximum(0.,t[...,:-1,3]+t[...,:-1,2]-4*DUE),rtol=0.,atol=1.e-7)
+    return dict(requests=len(full),skipped=int(skip.sum()),late=int(late.sum()),too_long=int((full[:,2]>DUE).sum()),
        p50_ms=np.median(value),p95_ms=np.quantile(value,.95),p99_ms=np.quantile(value,.99),max_ms=value.max(),
-       update95_ms=np.quantile(used[:,0],.95),plan95_ms=np.quantile(used[:,1],.95),mean_paths=used[:,8].mean(),
+       update95_ms=np.quantile(full[:,0],.95),plan95_ms=np.quantile(used[:,1],.95),mean_paths=used[:,8].mean(),
+       completed_max_ms=used[:,2].max(),update_max_ms=full[:,0].max(),
        offered=int(full[:,6].sum()),changed=int(full[:,7].sum()))
 
 
