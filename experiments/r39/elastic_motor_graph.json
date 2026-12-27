@@ -1,0 +1,13 @@
+{
+  "blocked": [],
+  "bytes": 2873,
+  "edges": 0,
+  "failed": [],
+  "files": 1,
+  "graph": "elasticmotor",
+  "sha": "82b00a1e3ae325a139e113843c15c59d3efb7f39ba4b4b1ce1e3a7e2482669e2",
+  "success": 1,
+  "tickets": {
+    "mechanics": "23abe20b6fecaca02fdaf7e2449182472206d29aef193383d06c6181fe52400e"
+  }
+}
