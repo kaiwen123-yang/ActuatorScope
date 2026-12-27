@@ -1,6 +1,6 @@
 # ActuatorScope 协作约定
 
-**AS-R39R2 · 2026-12-27**　在已有 OMX 与 TMotor 开发记录上检验标定目标、几何共享和已到传感器的增量。 [本项依据](experiments/r39/force_plan.md) · [当前进度](experiments/r39/README.md)
+**AS-R39R3 · 2026-12-27**　TMotor 四文件当前读出 RMS 降至 0.9302 N·m。新包直接条件化在 trial8 阶跃严重外推，不能用于控制。 [本项依据](experiments/r39/motor.md) · [当前进度](experiments/r39/README.md)
 
 见 [ABC 目标与执行顺序](experiments/r39/README.md)、[历史与原始分母](experiments/r39/history.md) 和 [R38 同前缀勘误](experiments/r38/prefix_u.md)。原始 U12 与 M 递归表须按更正值解释。正式封存、实物接入及新采集仍关闭。旧版的计划与暂停只对应当时批次。
 

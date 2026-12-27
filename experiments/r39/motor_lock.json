@@ -1,0 +1,93 @@
+{
+  "folds": [
+    {
+      "delay": 2,
+      "file": "loo_trial5.npz",
+      "fold": "loo",
+      "held": "trial5",
+      "sha": "ee7c907961200fba2c6602af18839d45fea3df6938c16d8a8ebd6d2e2442db31",
+      "train": [
+        "trial6",
+        "trial8",
+        "trial9-compensation"
+      ]
+    },
+    {
+      "delay": 2,
+      "file": "loo_trial6.npz",
+      "fold": "loo",
+      "held": "trial6",
+      "sha": "2c77ffacd847c8467e19819859815d69f084be12dce1aada5d6837d747f2a0d3",
+      "train": [
+        "trial5",
+        "trial8",
+        "trial9-compensation"
+      ]
+    },
+    {
+      "delay": 2,
+      "file": "trial5_trial6.npz",
+      "fold": "trial5",
+      "held": "trial6",
+      "sha": "db5eae3913d3ac9dfc1f30abe3c7883f27a1ea8bbcc64562f9a80fec00162b04",
+      "train": [
+        "trial5"
+      ]
+    },
+    {
+      "delay": 2,
+      "file": "loo_trial8.npz",
+      "fold": "loo",
+      "held": "trial8",
+      "sha": "46c46f329b509ff27c7921a1cecd028a08d11032c427eb0bb38ec002e0c417c8",
+      "train": [
+        "trial5",
+        "trial6",
+        "trial9-compensation"
+      ]
+    },
+    {
+      "delay": 2,
+      "file": "trial5_trial8.npz",
+      "fold": "trial5",
+      "held": "trial8",
+      "sha": "55f66a771f4b1655db4ae39c193577721c44ba151de8f0c33643d44971491dd3",
+      "train": [
+        "trial5"
+      ]
+    },
+    {
+      "delay": 2,
+      "file": "loo_trial9-compensation.npz",
+      "fold": "loo",
+      "held": "trial9-compensation",
+      "sha": "d93e31d1ad563ec36f64ce407917ce9a69052da2c9d1296013f22f81fe870885",
+      "train": [
+        "trial5",
+        "trial6",
+        "trial8"
+      ]
+    },
+    {
+      "delay": 2,
+      "file": "trial5_trial9-compensation.npz",
+      "fold": "trial5",
+      "held": "trial9-compensation",
+      "sha": "d9565b04efabec35315216f59f1907016f6de5bc314bf245a432e294771b628f",
+      "train": [
+        "trial5"
+      ]
+    }
+  ],
+  "input": {
+    "trial5.csv": "94e7e228c32aa361e318473fd1ed9d62d03376b5",
+    "trial6.csv": "5bf4e77fc2907a46fce3f890bb2ecf82965d80bf",
+    "trial8.csv": "13328abf7d1ea8364beece1ec9aa5426f30e4637",
+    "trial9-compensation.csv": "6badaeaf3ff2dae5e44e5b0f64f40331b42b581b"
+  },
+  "source": {
+    "tools/p09_external/motor_check.py": "d2cacab049add48c47db1d0d9bf392ab33ca68678b765695c68daa4c44e2269e",
+    "tools/r38/timing_records38.py": "a9ab2b3fc23cc48b81178895e1497ed07d6f709fd62378f399305b8b46095883",
+    "tools/r39/motor39.py": "bacef7fe1a21c0efadc8a3be6d04563f97b6686b54eeae4097a14a5143c3f751"
+  }
+}
