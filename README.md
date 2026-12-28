@@ -1,6 +1,6 @@
 # ActuatorScope
 
-**AS-R39B5 · 2026-12-28**　[为什么换向前可能需要旧记忆](experiments/r39/b_necessity.md) · [B4 十拍算例](experiments/r39/b_reversal.md) · [ABC 设计](experiments/r39/b_design.md)。解析反例不能证明网络必要。暂停开发与新实验。[M5](experiments/r39/menu_verdict.md) 两项联合判据均未通过。
+**AS-R39B6 · 2026-12-28**　[从自采和公开实测反推 B](experiments/r39/real_evidence.md)。当前只审查已见开发记录，暂停开发和新实验。AK60 与 PiPER-H 仍缺独立带载力参照。专用网络优势未确立。[M5 两项均未过](experiments/r39/menu_verdict.md)。
 
 见 [ABC 目标与执行顺序](experiments/r39/README.md)、[历史与原始分母](experiments/r39/history.md) 和 [R38 同前缀勘误](experiments/r38/prefix_u.md)。原始 U12 与 M 递归表须按更正值解释。正式封存、实物接入及新采集仍关闭。旧版的计划与暂停只对应当时批次。
 
@@ -8,7 +8,9 @@
 
 [两条换向前史](experiments/r39/b_necessity.md)解释何时必须在第一条新反馈到达之前行动。将同一教学任务放宽一拍，控制器就有机会通过共同起步再判断。给出带记忆的传统解和 GRU 反例。专用神经结构的独立收益仍待检验。
 
-第一次阅读建议先看[一条回包怎样改变换向制动](experiments/r39/b_reversal.md)。同一制动下，两个假定惯量在 20 ms 时角度几乎相同，40 ms 时已位于零点两侧。再读[神经网络应该学什么](experiments/r39/b_design.md)。带载数字来自已知线性方程，当前 AK60-6 自采证据是空载报文。
+先看[从旧数据识别实际短板](experiments/r39/real_evidence.md)。自采 AK 的旧电流预测在切点已经偏离，PiPER-H 的全轴输入出现明显的训练范围外推，公开测力中沿向与横向误差出现相反的变化。普通 GRU 仍是单轴强参照。
+
+理解原理可看[一条回包怎样改变换向制动](experiments/r39/b_reversal.md)。同一制动下，两个假定惯量在 20 ms 时角度几乎相同，40 ms 时已位于零点两侧。再读[神经网络应该学什么](experiments/r39/b_design.md)。带载数字来自已知线性方程，当前 AK60-6 自采证据是空载报文。
 
 从已发命令和已收的低频报文估计未知驱动下的机电状态，预报传动轴矩、外部作用和负载运动，用实际执行后的控制效果检验预测。**B 是核心。** A 研究控制相关的可辨识性与主动辨识，B 维护部分可观测的神经物理机电世界模型，C 学习机制与动作的双重干预并实施约束闭环控制。三者共用同一条实际历史。
 

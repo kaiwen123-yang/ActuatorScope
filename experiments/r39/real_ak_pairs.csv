@@ -1,0 +1,4 @@
+setting_erpm,pairs,negative_peak_mA,positive_peak_mA,paired_peak_delta_mA,paired_crossing_delta_ms,paired_speed_arrival_delta_ms,positive_higher_peak,positive_later_crossing,target_travel_extra_deg,negative_more_requests,same_requests,positive_more_requests
+40,12,260.0000,325.0000,60.0000,79.9145,-0.0450,12,12,0.100,0,0,12
+50,12,265.0000,320.0000,50.0000,59.9770,-0.0075,12,12,0.100,0,12,0
+70,12,265.0000,330.0000,60.0000,80.0390,0.0350,12,12,0.100,0,9,3

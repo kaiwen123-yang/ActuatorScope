@@ -1,8 +1,12 @@
 # 在发指令以前，预报电机会怎样带动负载
 
-**AS-R39B5 · 2026-12-28**　[为什么换向前可能需要旧记忆](experiments/r39/b_necessity.md) · [B4 十拍算例](experiments/r39/b_reversal.md) · [ABC 设计](experiments/r39/b_design.md)。解析反例不能证明网络必要。暂停开发与新实验。[M5](experiments/r39/menu_verdict.md) 两项联合判据均未通过。
+**AS-R39B6 · 2026-12-28**　[从自采和公开实测反推 B](experiments/r39/real_evidence.md)。当前只审查已见开发记录，暂停开发和新实验。AK60 与 PiPER-H 仍缺独立带载力参照。专用网络优势未确立。[M5 两项均未过](experiments/r39/menu_verdict.md)。
 
 见 [ABC 目标与执行顺序](experiments/r39/README.md)、[历史与原始分母](experiments/r39/history.md) 和 [R38 同前缀勘误](experiments/r38/prefix_u.md)。原始 U12 与 M 递归表须按更正值解释。正式封存、实物接入及新采集仍关闭。旧版的计划与暂停只对应当时批次。
+
+## B6 实测优先
+
+[真实记录的分解和九份汇总](experiments/r39/real_evidence.md)优先于解析假设。先定位切点偏差、响应增量、时钟和测点失配，核对传统标定与普通 GRU 可解释的部分。负载估计分开总响应与自身作用，按物理方向检查估力误差。尚未证明哪种内部摩擦规律、注意力或状态数为必需。A、B、C 的定义和实物边界不变。
 
 ## B5 的方法边界
 

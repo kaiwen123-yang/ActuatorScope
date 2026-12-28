@@ -1,10 +1,12 @@
 # ActuatorScope 协作约定
 
-**AS-R39B5 · 2026-12-28**　[为什么换向前可能需要旧记忆](experiments/r39/b_necessity.md) · [B4 十拍算例](experiments/r39/b_reversal.md) · [ABC 设计](experiments/r39/b_design.md)。解析反例不能证明网络必要。暂停开发与新实验。[M5](experiments/r39/menu_verdict.md) 两项联合判据均未通过。
+**AS-R39B6 · 2026-12-28**　[从自采和公开实测反推 B](experiments/r39/real_evidence.md)。当前只审查已见开发记录，暂停开发和新实验。AK60 与 PiPER-H 仍缺独立带载力参照。专用网络优势未确立。[M5 两项均未过](experiments/r39/menu_verdict.md)。
 
 见 [ABC 目标与执行顺序](experiments/r39/README.md)、[历史与原始分母](experiments/r39/history.md) 和 [R38 同前缀勘误](experiments/r38/prefix_u.md)。原始 U12 与 M 递归表须按更正值解释。正式封存、实物接入及新采集仍关闭。旧版的计划与暂停只对应当时批次。
 
 ## 当前交接优先级
+
+B6 以实测证据为先。[逐平台误差](experiments/r39/real_evidence.md)限定于已有自采和公开开发数据。先分开传感报文、内部驱动作用、轴矩及外力。AK 旧八分支电流范围不足，PiPER-H 注意训练恒零列外推，OMX 需分别核对沿向和横向误差。保留同信息普通 GRU、普通 Transformer、校准灰箱和本轴基准。不得以 B4/B5 的假设规律代替实测或据此启动新开发。
 
 B5 只给分析对象和对照。区分需要旧信息、需要估计未知规律和需要神经网络。给所有方法同一完整历史、标定和信息权限。保留解析记忆更新、传统摩擦观察器、全历史 GRU 与普通 Transformer。200/220 ms 的通过率界是特定假设下的解析结论，不能充作设备结果，不能据此恢复开发。
 
