@@ -1,8 +1,12 @@
 # 在发指令以前，预报电机会怎样带动负载
 
-**AS-R39B6 · 2026-12-28**　[从自采和公开实测反推 B](experiments/r39/real_evidence.md)。当前只审查已见开发记录，暂停开发和新实验。AK60 与 PiPER-H 仍缺独立带载力参照。专用网络优势未确立。[M5 两项均未过](experiments/r39/menu_verdict.md)。
+**AS-R39B7 · 2026-12-28**　[登记本批 D57 离线实测开发](experiments/r39/field_plan.md)。先检验 AK 电流响应，平行检查跨轴外推与独立测力。仅限既有开发折，[B6 依据](experiments/r39/real_evidence.md)。未开实物和正式外检。
 
 见 [ABC 目标与执行顺序](experiments/r39/README.md)、[历史与原始分母](experiments/r39/history.md) 和 [R38 同前缀勘误](experiments/r38/prefix_u.md)。原始 U12 与 M 递归表须按更正值解释。正式封存、实物接入及新采集仍关闭。旧版的计划与暂停只对应当时批次。
+
+## 本次要区分的贡献
+
+[B7 对照](experiments/r39/field_plan.md)区分切点同步、随命令的增量、灰箱特征与增加模型容量；分开处理跨轴外推与横向力误差。尚无新结论。
 
 ## B6 实测优先
 
