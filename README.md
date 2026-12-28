@@ -1,12 +1,12 @@
 # ActuatorScope
 
-**AS-R39B12 · 2026-12-28**　[比较双侧观测与双惯量并验证 50 Hz 负载摩擦辨识](experiments/r39/classical_results.md) · [原始双侧与停靠证据](experiments/r39/pace_bam_50hz.md)。已完成 B11 离线传统对照，未形成唯一机理归因或闭环收益结论。B7、神经训练、实物及正式外检未启动。
+**AS-R39B13 · 2026-12-28**　[登记 BAM 二次停靠与三类动态摩擦对照](experiments/r39/stop_plan.md) · [原始双侧与停靠证据](experiments/r39/pace_bam_50hz.md)。只做 D57 既有开发折。未开新实物、正式外检或神经训练。
 
 见 [ABC 目标与执行顺序](experiments/r39/README.md)、[历史与原始分母](experiments/r39/history.md) 和 [R38 同前缀勘误](experiments/r38/prefix_u.md)。原始 U12 与 M 递归表须按更正值解释。正式封存、实物接入及新采集仍关闭。旧版的计划与暂停只对应当时批次。
 
 ## 当前研究入口
 
-[PACE 侧间辨识](experiments/r39/pace_relative.csv)在整负载留出时，刚性加两路观测的带内相对速度误差 7.42%，双惯量加相同观测结构 7.71%。[BAM 滑动辨识](experiments/r39/bam_shape.csv)给已标定摩擦形状，质量与强度联合估计的质量绝对误差中位数在阶跃为 26.22 g，加入同夹具正弦标定为 4.77 g。见 [50 Hz 预报](experiments/r39/pace_causal.csv)与[原范围](experiments/r39/classical_plan.md)。这是已见记录上的条件结果。
+沿 [B12 物理反例](experiments/r39/classical_results.md)比较 Dahl、LuGre、广义 Maxwell 滑块和简单停住规则。不能拿最后一次反馈解释提前预测。
 
 [BAM 停靠前史](experiments/r39/bam_return.csv)中，已知载荷与标定时，利用第一次平衡余量的解析对照可将第二次停靠绝对误差中位数从 43.30 降至 17.53 mrad。仅用单个先前平台估重力比时未见同等收益。
 
