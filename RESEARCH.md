@@ -1,8 +1,12 @@
 # 在发指令以前，预报电机会怎样带动负载
 
-**AS-R39B4 · 2026-12-28**　[用一次 AK60-6 换向算十拍](experiments/r39/b_reversal.md) · [B 的状态、学习与 ABC 联合控制](experiments/r39/b_design.md)。仅为解析算例与设计，未启动开发或新实验。[M5 实得结果](experiments/r39/menu_verdict.md)两项联合判据均未通过。当前暂停。
+**AS-R39B5 · 2026-12-28**　[为什么换向前可能需要旧记忆](experiments/r39/b_necessity.md) · [B4 十拍算例](experiments/r39/b_reversal.md) · [ABC 设计](experiments/r39/b_design.md)。解析反例不能证明网络必要。暂停开发与新实验。[M5](experiments/r39/menu_verdict.md) 两项联合判据均未通过。
 
 见 [ABC 目标与执行顺序](experiments/r39/README.md)、[历史与原始分母](experiments/r39/history.md) 和 [R38 同前缀勘误](experiments/r38/prefix_u.md)。原始 U12 与 M 递归表须按更正值解释。正式封存、实物接入及新采集仍关闭。旧版的计划与暂停只对应当时批次。
+
+## B5 的方法边界
+
+旧历史是否值得保存，要与下一条能区分机理的报文何时到达、以及最晚何时仍可改令一起判断。[首拍分离的解析例子](experiments/r39/b_necessity.md)给出了物理与时序对手可解及失效的条件。先固定可用信息，再比较状态结构和学习方法。可辨反向起步门槛与可辨绝对外矩分别验证。ABC 三项定义与 M8 原判保持不变。
 
 ## B4 的研究建议
 

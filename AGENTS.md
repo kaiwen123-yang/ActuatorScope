@@ -1,10 +1,12 @@
 # ActuatorScope 协作约定
 
-**AS-R39B4 · 2026-12-28**　[用一次 AK60-6 换向算十拍](experiments/r39/b_reversal.md) · [B 的状态、学习与 ABC 联合控制](experiments/r39/b_design.md)。仅为解析算例与设计，未启动开发或新实验。[M5 实得结果](experiments/r39/menu_verdict.md)两项联合判据均未通过。当前暂停。
+**AS-R39B5 · 2026-12-28**　[为什么换向前可能需要旧记忆](experiments/r39/b_necessity.md) · [B4 十拍算例](experiments/r39/b_reversal.md) · [ABC 设计](experiments/r39/b_design.md)。解析反例不能证明网络必要。暂停开发与新实验。[M5](experiments/r39/menu_verdict.md) 两项联合判据均未通过。
 
 见 [ABC 目标与执行顺序](experiments/r39/README.md)、[历史与原始分母](experiments/r39/history.md) 和 [R38 同前缀勘误](experiments/r38/prefix_u.md)。原始 U12 与 M 递归表须按更正值解释。正式封存、实物接入及新采集仍关闭。旧版的计划与暂停只对应当时批次。
 
 ## 当前交接优先级
+
+B5 只给分析对象和对照。区分需要旧信息、需要估计未知规律和需要神经网络。给所有方法同一完整历史、标定和信息权限。保留解析记忆更新、传统摩擦观察器、全历史 GRU 与普通 Transformer。200/220 ms 的通过率界是特定假设下的解析结论，不能充作设备结果，不能据此恢复开发。
 
 B4 细化 M8 设计，不替换已执行协议。先按原指令、到达时钟、实收报文、负载状态、预演分支和最终发令解释。保持 A 控制相关的可辨识性与主动辨识、B 部分可观测的神经物理机电世界模型、C 机制与动作双重干预学习及约束闭环控制。分开电磁作用、传动轴矩、外矩及帧内量。0.09 A、4.42 mrad 和其他解析数值均为教学假设，不能作为实物参数或模型成绩。逐事件修订、松弛速率学习和预演同一观察器仍属提案。
 
