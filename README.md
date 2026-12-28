@@ -1,12 +1,14 @@
 # ActuatorScope
 
-**AS-R39B9 · 2026-12-28**　[先核对传统物理和真实控制的能力边界](experiments/r39/physics_limits.md) · [B8 联合推导](experiments/r39/control_first.md) · [实测依据](experiments/r39/control_sources.md)。制动超调本身不足以证明需要神经网络。保持 ABC 定义，B7 和开发暂停。未运行新控制器。
+**AS-R39B10 · 2026-12-28**　[PACE 双侧速度与 BAM 50 Hz 停靠前史](experiments/r39/pace_bam_50hz.md) · [B9 物理核算](experiments/r39/physics_limits.md) · [B8 联合推导](experiments/r39/control_first.md)。B9 速度 P99 的 6/15 限于关节侧，折算电机侧为 15/15。保持 ABC，暂停 B7 和开发。
 
 见 [ABC 目标与执行顺序](experiments/r39/README.md)、[历史与原始分母](experiments/r39/history.md) 和 [R38 同前缀勘误](experiments/r38/prefix_u.md)。原始 U12 与 M 递归表须按更正值解释。正式封存、实物接入及新采集仍关闭。旧版的计划与暂停只对应当时批次。
 
 ## 当前研究入口
 
-[PACE 15 条](experiments/r39/physics_pace.csv)的已存模拟在全程跟踪误差上对了 15/15 个增益配对，速度绝对值 P99 只对 6/15。[BAM 60 条](experiments/r39/physics_bam.csv)的二阶近似已能预告 12/12 组从 200 到 300 档超调增大的方向。以上为既有开发记录的回顾，不能给 MPC 或神经控制器下结论。
+[PACE 15 条](experiments/r39/physics_pace.csv)的已存模拟在全程跟踪误差上对了 15/15 个增益配对，关节侧速度绝对值 P99 只对 6/15。[电机侧排序与时钟核对](experiments/r39/pace_sides.csv)和[分开提前时间的对照](experiments/r39/pace_lookahead.csv)限制了这个结论。[BAM 60 条](experiments/r39/physics_bam.csv)的二阶近似已能预告 12/12 组从 200 到 300 档超调增大的方向。以上为既有开发记录的回顾，不能给 MPC 或神经控制器下结论。
+
+[BAM 停靠前史](experiments/r39/bam_return.csv)中，已知载荷与标定时，利用第一次平衡余量的解析对照可将第二次停靠绝对误差中位数从 43.30 降至 17.53 mrad。仅用单个先前平台估重力比时未见同等收益。
 
 在时间、跟踪、超调和负担约束下，下一条位置参考究竟该提前、减小还是保持？[一条真实回零与一对仿真实发指令](experiments/r39/control_sources.md)展示问题。[原 B7 诊断](experiments/r39/field_plan.md)保留，未启动。
 

@@ -6,7 +6,9 @@
 
 ## 先看判定，再查事件
 
-**B9 当前仅作研究讨论，B7 暂停。** [传统模型能解释和会误判的内容](physics_limits.md) · [PACE](physics_pace.csv) · [BAM](physics_bam.csv)。
+**B10 当前仅作研究讨论，B7 暂停。** [两侧速度和 50 Hz 的提前辨别能力](pace_bam_50hz.md) · [PACE 侧别](pace_sides.csv) · [前瞻](pace_lookahead.csv) · [BAM 停靠](bam_return.csv)。
+
+**B9** [传统模型能解释和会误判的内容](physics_limits.md) · [PACE](physics_pace.csv) · [BAM](physics_bam.csv)。
 
 **B8** [从控制目标反推联合算法](control_first.md) · [自采与公开实测、既有仿真按实际指令核算](control_sources.md)。尚无新增训练、试验或实物结论。
 
@@ -38,6 +40,8 @@
 收到一条新报文后只同化一次。A 与 B 更新的是接下来 C 分叉的那份状态。C 的每条分支从已发前缀和队列开始，后续命令由该分支的外环与虚拟反馈产生。只有实际承诺的命令和新到反馈能改变下一次决策。模拟器真值只用于训练监督、评分或明示的上界。给未来指令的 P1、给控制律的 P2、各自执行的 P3、平台实证 P4 各自验收。
 
 ## 本轮记录
+
+**AS-R39B10**　[分离 PACE 两侧速度与时序误差并核算 BAM 停靠前史](pace_bam_50hz.md)。固定错位解释不全，实际测量与传动的来源仍待区分。无新训练、控制运行或实物。
 
 **AS-R39B9**　[核对 PACE 与 BAM 的传统物理能力和控制判断边界](physics_limits.md)。载荷增益下的跟踪、速度分位、制动和停靠分别判读。无新训练或控制运行。
 
