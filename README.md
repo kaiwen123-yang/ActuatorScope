@@ -1,12 +1,12 @@
 # ActuatorScope
 
-**AS-R39B13 · 2026-12-28**　[登记 BAM 二次停靠与三类动态摩擦对照](experiments/r39/stop_plan.md) · [原始双侧与停靠证据](experiments/r39/pace_bam_50hz.md)。只做 D57 既有开发折。未开新实物、正式外检或神经训练。
+**AS-R39B14 · 2026-12-28**　[复核等幅反号与三类动态摩擦的提前停靠预测](experiments/r39/stop_results.md) · [原始双侧与停靠证据](experiments/r39/pace_bam_50hz.md)。完成单轴传统对照。按用户补充核查多关节与开源数据，不开神经训练、实物或正式测试。
 
 见 [ABC 目标与执行顺序](experiments/r39/README.md)、[历史与原始分母](experiments/r39/history.md) 和 [R38 同前缀勘误](experiments/r38/prefix_u.md)。原始 U12 与 M 递归表须按更正值解释。正式封存、实物接入及新采集仍关闭。旧版的计划与暂停只对应当时批次。
 
 ## 当前研究入口
 
-沿 [B12 物理反例](experiments/r39/classical_results.md)比较 Dahl、LuGre、广义 Maxwell 滑块和简单停住规则。不能拿最后一次反馈解释提前预测。
+第一次停靠的余量能提示方向，但强制等幅会引入偏差。BAM 的当次历史线性回归在整质量留出已达 9.05 mrad。[机械臂与单轴配套核查](experiments/r39/arm_stop_plan.md)是下一项。
 
 [BAM 停靠前史](experiments/r39/bam_return.csv)中，已知载荷与标定时，利用第一次平衡余量的解析对照可将第二次停靠绝对误差中位数从 43.30 降至 17.53 mrad。仅用单个先前平台估重力比时未见同等收益。
 
