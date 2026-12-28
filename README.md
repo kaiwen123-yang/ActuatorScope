@@ -1,12 +1,12 @@
 # ActuatorScope
 
-**AS-R39B7 · 2026-12-28**　[登记本批 D57 离线实测开发](experiments/r39/field_plan.md)。先检验 AK 电流响应，平行检查跨轴外推与独立测力。仅限既有开发折，[B6 依据](experiments/r39/real_evidence.md)。未开实物和正式外检。
+**AS-R39B8 · 2026-12-28**　[从负载与实发指令推导神经物理控制器](experiments/r39/control_first.md) · [真实带载回零、已有仿真发令与公开数据](experiments/r39/control_sources.md)。A、B、C 定义不变。暂停 B7 和开发，仅作研究讨论。没有新的闭环验证。
 
 见 [ABC 目标与执行顺序](experiments/r39/README.md)、[历史与原始分母](experiments/r39/history.md) 和 [R38 同前缀勘误](experiments/r38/prefix_u.md)。原始 U12 与 M 递归表须按更正值解释。正式封存、实物接入及新采集仍关闭。旧版的计划与暂停只对应当时批次。
 
 ## 当前研究入口
 
-[当前离线开发范围与事前主判](experiments/r39/field_plan.md)。真实数据的预报、作用估计和完整闭环分别验收。
+在时间、跟踪、超调和负担约束下，下一条位置参考究竟该提前、减小还是保持？[一条真实回零与一对仿真实发指令](experiments/r39/control_sources.md)展示问题。[原 B7 诊断](experiments/r39/field_plan.md)保留，未启动。
 
 [两条换向前史](experiments/r39/b_necessity.md)解释何时必须在第一条新反馈到达之前行动。将同一教学任务放宽一拍，控制器就有机会通过共同起步再判断。给出带记忆的传统解和 GRU 反例。专用神经结构的独立收益仍待检验。
 
