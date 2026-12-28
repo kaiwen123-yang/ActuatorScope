@@ -1,10 +1,16 @@
 # 在发指令以前，预报电机会怎样带动负载
 
-**AS-R39H8 · 2026-12-28**　21 份估价器于北京时间 00:43:03 训练验收。闭环与评分由 D57 自动接续。科学结论、实际状态和交接入口已统一。 [本项依据](experiments/r39/closeout.md) · [当前进度](experiments/r39/README.md)
+**AS-R39M8 · 2026-12-28**　M5 已完成，两项联合判据均未通过。当前仅审查与规划，暂停开发及新实验。[实得结果](experiments/r39/menu_verdict.md) · [科学审查](experiments/r39/joint_review.md) · [下一阶段草案](experiments/r39/next_design.md)
 
 见 [ABC 目标与执行顺序](experiments/r39/README.md)、[历史与原始分母](experiments/r39/history.md) 和 [R38 同前缀勘误](experiments/r38/prefix_u.md)。原始 U12 与 M 递归表须按更正值解释。正式封存、实物接入及新采集仍关闭。旧版的计划与暂停只对应当时批次。
 
-## R39 联合算法与当前结论
+## R39 终态及尚未解决的问题
+
+[同预算闭环和事后分解](experiments/r39/menu_verdict.md) 已验收。早换载时，主动相对直接新增 255 个增负担事件，其中至少一载荷已无合格后缀的事件多 875 个，其余少 620 个。单位为 16,384 个父方向，独立分母 8,192 个父。相对旧库，减少无解仍未减少总事件。优先检验准备前可行性、接合后及时反馈和估价目标。不能用多试候选代替 B 的独立贡献。
+
+从 [三个原始假设](experiments/r36/abc3_joint.md) 出发的[下一阶段草案](experiments/r39/next_design.md)尚未执行。保留单轴、六轴、闭环理论、跨系统适配和更长期的物理机制推广目标。
+
+## R39 在 M5 出结果前的判断
 
 [研究总审](experiments/r39/research_review.md) · [主问题与独立计分](experiments/r39/menu_trial.md) · [实际数据的边界](experiments/r39/paired_result.md)
 

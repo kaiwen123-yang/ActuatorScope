@@ -1,0 +1,25 @@
+{
+  "bytes": 12275948153,
+  "control": "802a2c01dbaf0cc6633e2f3a710335359de3e52ce0c8c3288f70e1193989637f",
+  "final_job_BJT": "2026-12-28 00:53:41",
+  "graphs": 9,
+  "jobs": 320,
+  "registered": 1113,
+  "report": "fe7abc7a9ed2ffd2c0ab111ae09e3049eaaf49c24d787475010b451d983e9cb3",
+  "summary_BJT": "2026-12-28 00:53:52",
+  "tests": {
+    "direct": {
+      "D": false,
+      "H": true,
+      "Q": true,
+      "changed": true,
+      "information": true
+    },
+    "original": {
+      "D": false,
+      "H": false,
+      "Q": true
+    }
+  },
+  "timing": "9c3628449c6edfff6b3a21dbdc078b01cdfdbaa2c2d046cfbd589b140dec6c71"
+}

@@ -1,18 +1,18 @@
 # ActuatorScope
 
-**AS-R39H8 · 2026-12-28**　21 份估价器于北京时间 00:43:03 训练验收。闭环与评分由 D57 自动接续。科学结论、实际状态和交接入口已统一。 [本项依据](experiments/r39/closeout.md) · [当前进度](experiments/r39/README.md)
+**AS-R39M8 · 2026-12-28**　M5 已完成，两项联合判据均未通过。当前仅审查与规划，暂停开发及新实验。[实得结果](experiments/r39/menu_verdict.md) · [科学审查](experiments/r39/joint_review.md) · [下一阶段草案](experiments/r39/next_design.md)
 
 见 [ABC 目标与执行顺序](experiments/r39/README.md)、[历史与原始分母](experiments/r39/history.md) 和 [R38 同前缀勘误](experiments/r38/prefix_u.md)。原始 U12 与 M 递归表须按更正值解释。正式封存、实物接入及新采集仍关闭。旧版的计划与暂停只对应当时批次。
 
 ## 当前研究入口
 
-[联合算法与科学自审](experiments/r39/research_review.md) · [D57 后台交接](experiments/r39/menu_handoff.md) · [签收与历史](experiments/r39/closeout.md) · [当日日志](logs/daily/2026-12-28.md)
+从已发命令和已收的低频报文估计未知驱动下的机电状态，预报传动轴矩、外部作用和负载运动，用实际执行后的控制效果检验预测。**B 是核心。** A 研究控制相关的可辨识性与主动辨识，B 维护部分可观测的神经物理机电世界模型，C 学习机制与动作的双重干预并实施约束闭环控制。三者共用同一条实际历史。
 
-目标是从已发命令和已收低频报文恢复未知电机的可持续机电状态，预报传动与外载作用，改善真实执行后的控制。A 研究为控制付费获得信息的价值，B 是部分可观测的神经物理机电世界模型，C 用机理和动作的交叉干预学习闭环后果。三者必须共享同一条实际历史。
+- **力与状态。** [弹性外载 E11](experiments/r39/elastic_result.md) 在同一实际策略的 4,096 个仿真父上，将当前负载角误差从 1.871 降到 1.105 mrad，未来外矩 RMS 从 65.53 降到 57.57 mN·m。概率修订与连续状态修订的作用不同。[有载时的位置损失](experiments/r39/elastic_feasibility.md)仍在。
+- **控制。** [M5 的 8,192 个独立仿真父](experiments/r39/menu_verdict.md)中，早换载主动相对同库直接的合格跟踪改善多 0.02491 mrad，增负担多 1.556 个百分点。晚换载该改善差为 −0.06689 mrad。换库 1/3、主动 4/5，均未过关。后台已于 00:53:52 读取[最终签收](experiments/r39/motion_closed.json)。
+- **下一步仅为提案。** 接合后让同一控制器利用真正到达的报文更新状态，先检查还有哪些合格控制，再分离 B 的独立收益。第一部分保留 AK60-6 与 PiPER-H。实物独立估力、六轴控制收益和正式外检未完成。T-RO 是研究深度目标，尚无投稿决定。
 
-- [外载联合原型](experiments/r39/elastic_result.md)已在相同策略下改善仿真角度和外矩预报。[拆开软硬载荷](experiments/r39/elastic_feasibility.md)后看到跟踪之间的冲突。主动辨识未通过联合验收。
-- [原位置任务复核](experiments/r39/phase_recheck.md)发现前缀之后可能再无合格动作。[同预算新检验](experiments/r39/menu_trial.md)单列候选改进和主动信息两项主张。完成情况查实际签收。
-- [历史实测](experiments/r39/ak_stream.md)支持提前准备与最新回包快速修正。实际轴矩、跨设备控制和六轴迁移仍缺验证。旧版暂停标记只按原日期追溯。
+[本轮逐项记录](experiments/r39/README.md) · [代码](tools/r39/) · [当日日志](logs/daily/2026-12-28.md) · [长期规划](docs/09_研究主线与执行计划.md) · [接续规则](AGENTS.md)
 
 ## R37 及更早记录，按原日期理解
 
@@ -20,7 +20,7 @@
 
 [P1/P2 配对差图](experiments/r37/b1_paired.svg) · [帧内筛选的收益和负担图](experiments/r37/c6_tradeoff.svg) · [单轴联合接口](experiments/r37/online.md) · [计算期间的控制](experiments/r37/two_rate.md)
 
-## 本轮要回答的问题
+## R37 当时要回答的问题
 
 能否从低频历史恢复驱动、传动与负载的多种可信状态，由模型自行生成反馈，让未参与辨识的控制律接续运行？同时比较首拍、延后动作和完整回合代价，检验电流与轴矩。R37 在五组无额外等待的开发任务中，full 相对 GRU 的跟踪改善成立。固定 80 ms 生效时刻，跟踪未超过同样预演等待段的强物理。负担不增加和实机有效性仍待验证。
 
@@ -474,7 +474,7 @@ P11B 的离线工作已按新协议执行。继续研究先读上方汇总和最
 | 3 · 跨系统学习 | 同一方法能否适应新硬件和不同传动机理？ | 整类硬件留出，零样本、短时校准、全量重训分别评价 |
 | 4 · 长期研究 | 学习规则能否跨不同物理机制推广？ | 额外动力系统上的独立复现和适用边界 |
 
-机电辨识、闭环验证和跨系统适配按一项联合研究组织，保留原有长期问题。按核心贡献从 IEEE/ASME Transactions on Mechatronics、IEEE Transactions on Industrial Electronics、Mechanical Systems and Signal Processing 中择一投稿。目前只考虑中科院大类一区目标。其他分区论文仍是学术对照。不会将相同成果并行投给多刊。
+机电辨识、闭环验证和跨系统适配按一项联合研究组织，保留原有长期问题。当前以 T-RO 为研究深度目标，投稿由作者另定。以下为早期选刊记录。按核心贡献从 IEEE/ASME Transactions on Mechatronics、IEEE Transactions on Industrial Electronics、Mechanical Systems and Signal Processing 中择一投稿。目前只考虑中科院大类一区目标。其他分区论文仍是学术对照。不会将相同成果并行投给多刊。
 
 ## 历史阶段记录（P15 及以前）
 

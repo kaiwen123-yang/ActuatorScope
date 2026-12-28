@@ -1,0 +1,10 @@
+kind,name,status,success,expected,started_BJT,finished_BJT,estimate_BJT,elapsed_sec,details
+graph,motionroots,complete,81,81,2026-12-28 00:32:29,2026-12-28 00:34:01,,92.21,
+graph,motionteach,complete,17,17,2026-12-28 00:34:31,2026-12-28 00:35:34,,63.13,
+graph,motionpred,complete,33,33,2026-12-28 00:34:10,2026-12-28 00:36:53,,162.64,
+graph,motionlearn,complete,8,8,2026-12-28 00:37:07,2026-12-28 00:43:00,,353.62,
+graph,motionfirst,complete,17,17,2026-12-28 00:43:26,2026-12-28 00:44:18,,52.08,
+graph,motionreceive,complete,17,17,2026-12-28 00:44:23,2026-12-28 00:44:50,,26.59,
+graph,motionsecond,complete,17,17,2026-12-28 00:44:56,2026-12-28 00:46:13,,77.61,
+graph,motionfinal,complete,65,65,2026-12-28 00:46:19,2026-12-28 00:51:24,,304.66,
+graph,motionscore,complete,65,65,2026-12-28 00:51:39,2026-12-28 00:53:41,,122.68,

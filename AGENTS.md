@@ -1,16 +1,15 @@
 # ActuatorScope 协作约定
 
-**AS-R39H8 · 2026-12-28**　21 份估价器于北京时间 00:43:03 训练验收。闭环与评分由 D57 自动接续。科学结论、实际状态和交接入口已统一。 [本项依据](experiments/r39/closeout.md) · [当前进度](experiments/r39/README.md)
+**AS-R39M8 · 2026-12-28**　M5 已完成，两项联合判据均未通过。当前仅审查与规划，暂停开发及新实验。[实得结果](experiments/r39/menu_verdict.md) · [科学审查](experiments/r39/joint_review.md) · [下一阶段草案](experiments/r39/next_design.md)
 
 见 [ABC 目标与执行顺序](experiments/r39/README.md)、[历史与原始分母](experiments/r39/history.md) 和 [R38 同前缀勘误](experiments/r38/prefix_u.md)。原始 U12 与 M 递归表须按更正值解释。正式封存、实物接入及新采集仍关闭。旧版的计划与暂停只对应当时批次。
 
 ## 当前交接优先级
 
-1. 先读 [科学自审](experiments/r39/research_review.md)、[后台交接](experiments/r39/menu_handoff.md) 和 [版本复核](experiments/r39/closeout.md)。在受控 D57 目录执行 `bash tools/r39/menu_pipeline39.sh status`，再判断是否已经完成。聊天结束不影响 tmux，不能按预估时间停止或重启进程。
-2. M5 是固定 17 次查询的纯位置开发试验。同预算库的三条、同库主动辨识的五条分别判断。E 系列为弹性外矩和角度任务。E 的仿真结果不得充当独立实物轴矩，未见程序、未来接合、无作用条件均分栏。M5 另留的 4,096 个外载历史没有自动启动后续控制。
-3. 以门槛和完整性检查为准。若 `motion_closed.json` 已形成，读取报告、实际完成时间和明细，复核后只发布代码、去标识聚合与回执。受控原始数据、单帧输出和权重不能因仓库公开就上传。历史图 phasefirst 的首次失败由 phasefirst2 代替，部署推断使用 prepare_learn39.estimate，保留历史签收和错误证据。
-
-在原受控 RUN 中隔离 r39，使用 tools/r39 与 experiments/r39。R38 输入与已签收产物只读，跨日后台结果在 R39 验收。R37 历史只读，1 项签收报错、3 项受阻，已做[跨波次核验](experiments/r38/r37_ledger.json)。不要重启旧队列。每项工作同步现行入口和当日日志。
+1. 按最近指示先梳理并给出科学方案。仅完成了已结束的 M5 结果核验、文档及聚合发布准备。用户明确恢复开发前，不启动实验、训练、设备、批量清理或旧队列，不把计划页当作启动授权。正式外检、实物接入和投稿仍关闭。
+2. 先读 [M8 核算](experiments/r39/menu_verdict.md)、[科学审查](experiments/r39/joint_review.md) 和 [下一阶段草案](experiments/r39/next_design.md)。H8 是训练完成、后台未结束时的旧截面。M5 九图 320 项已经签收，换库 1/3、主动 4/5，均未通过。只读查询用 `bash tools/r39/menu_pipeline39.sh status`。不要把汇总成功解释为联合算法过关。
+3. 先区分 M5 纯位置、E 系列弹性外矩、单轴历史回放与六轴实测回放。保持 B 为核心，A 限制证据写入并决定是否需要主动辨识，C 检验机理动作交互、约束与真实控制后果。固定控制器换 B，再固定 B 换 C。区分预期读包与实收后的连续状态修订。相同可见信息须同决策。报告强物理、同历史时序、固定系数和去交互对照。
+4. 已预留 4,096 个 follow_check 历史，仅有输入，未用于后续选时刻或调参。若恢复，先在学习侧查接合后、命令仍可改变时的行动空间。保留 R38、R39 有效回执和失败记录。服务器受控原始测量、逐帧输出、模型与恢复依赖不得因发布摘要而删除。R38 的 Release 是清单。R37 的 1 项失败与 3 项受阻见[跨波次核验](experiments/r38/r37_ledger.json)。
 
 ## R37 数据与更正
 

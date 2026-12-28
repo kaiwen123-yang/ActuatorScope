@@ -1,5 +1,7 @@
 # R39 研究自审与后台交接的核对边界
 
+> **2026-12-28 · AS-R39M8 后续记录。** 下文为交接当时的状态。M5 九图已签收，换库 1/3、主动 4/5，均未通过联合判据。请先读[核算与反例](menu_verdict.md)、[联合审查](joint_review.md)和[方案草案](next_design.md)。目前暂停开发及新实验。
+
 AS-R39H8 · [研究结论与下一步](research_review.md) · [运行状态](menu_handoff.md) · [原始事件索引](events.csv) · [分阶段证据](history.md) · [12 月 27 日](../../logs/daily/2026-12-27.md) · [12 月 28 日](../../logs/daily/2026-12-28.md)
 
 ## 已核对的范围
