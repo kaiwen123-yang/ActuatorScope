@@ -1,10 +1,12 @@
 # ActuatorScope
 
-**AS-R39M8 · 2026-12-28**　M5 已完成，两项联合判据均未通过。当前仅审查与规划，暂停开发及新实验。[实得结果](experiments/r39/menu_verdict.md) · [科学审查](experiments/r39/joint_review.md) · [下一阶段草案](experiments/r39/next_design.md)
+**AS-R39B4 · 2026-12-28**　[用一次 AK60-6 换向算十拍](experiments/r39/b_reversal.md) · [B 的状态、学习与 ABC 联合控制](experiments/r39/b_design.md)。仅为解析算例与设计，未启动开发或新实验。[M5 实得结果](experiments/r39/menu_verdict.md)两项联合判据均未通过。当前暂停。
 
 见 [ABC 目标与执行顺序](experiments/r39/README.md)、[历史与原始分母](experiments/r39/history.md) 和 [R38 同前缀勘误](experiments/r38/prefix_u.md)。原始 U12 与 M 递归表须按更正值解释。正式封存、实物接入及新采集仍关闭。旧版的计划与暂停只对应当时批次。
 
 ## 当前研究入口
+
+第一次阅读建议先看[一条回包怎样改变换向制动](experiments/r39/b_reversal.md)。同一制动下，两个假定惯量在 20 ms 时角度几乎相同，40 ms 时已位于零点两侧。再读[神经网络应该学什么](experiments/r39/b_design.md)。带载数字来自已知线性方程，当前 AK60-6 自采证据是空载报文。
 
 从已发命令和已收的低频报文估计未知驱动下的机电状态，预报传动轴矩、外部作用和负载运动，用实际执行后的控制效果检验预测。**B 是核心。** A 研究控制相关的可辨识性与主动辨识，B 维护部分可观测的神经物理机电世界模型，C 学习机制与动作的双重干预并实施约束闭环控制。三者共用同一条实际历史。
 

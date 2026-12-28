@@ -1,8 +1,12 @@
 # 在发指令以前，预报电机会怎样带动负载
 
-**AS-R39M8 · 2026-12-28**　M5 已完成，两项联合判据均未通过。当前仅审查与规划，暂停开发及新实验。[实得结果](experiments/r39/menu_verdict.md) · [科学审查](experiments/r39/joint_review.md) · [下一阶段草案](experiments/r39/next_design.md)
+**AS-R39B4 · 2026-12-28**　[用一次 AK60-6 换向算十拍](experiments/r39/b_reversal.md) · [B 的状态、学习与 ABC 联合控制](experiments/r39/b_design.md)。仅为解析算例与设计，未启动开发或新实验。[M5 实得结果](experiments/r39/menu_verdict.md)两项联合判据均未通过。当前暂停。
 
 见 [ABC 目标与执行顺序](experiments/r39/README.md)、[历史与原始分母](experiments/r39/history.md) 和 [R38 同前缀勘误](experiments/r38/prefix_u.md)。原始 U12 与 M 递归表须按更正值解释。正式封存、实物接入及新采集仍关闭。旧版的计划与暂停只对应当时批次。
+
+## B4 的研究建议
+
+先以已标定的等效内环与双惯量为物理基准。单独检验分支概率、连续状态修订、摩擦记忆保持和内环系数更新。A 在发令前预演 B 收到新包时实际执行的修订，C 估计真实作用差与可行余量。局部耗散推导只适用于给定连续机械模型，不是控制稳定性或安全保证。详见[十拍实例](experiments/r39/b_reversal.md)和[算法、训练标签与反证](experiments/r39/b_design.md)。
 
 ## R39 终态及尚未解决的问题
 
