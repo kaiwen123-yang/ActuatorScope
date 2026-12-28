@@ -1,12 +1,12 @@
 # ActuatorScope 协作约定
 
-**AS-R39B14 · 2026-12-28**　[复核等幅反号与三类动态摩擦的提前停靠预测](experiments/r39/stop_results.md) · [原始双侧与停靠证据](experiments/r39/pace_bam_50hz.md)。完成单轴传统对照。按用户补充核查多关节与开源数据，不开神经训练、实物或正式测试。
+**AS-R39B15 · 2026-12-28**　[把停靠与载荷辨识带回六轴机械臂并核验公开标尺](experiments/r39/arm_stop_results.md) · [单轴动态摩擦与反例](experiments/r39/stop_results.md)。单轴是机理检验，机械臂任务是主验收。本轮为离线开发，未执行新控制器、实物或正式测试。
 
 见 [ABC 目标与执行顺序](experiments/r39/README.md)、[历史与原始分母](experiments/r39/history.md) 和 [R38 同前缀勘误](experiments/r38/prefix_u.md)。原始 U12 与 M 递归表须按更正值解释。正式封存、实物接入及新采集仍关闭。旧版的计划与暂停只对应当时批次。
 
 ## 当前交接优先级
 
-交接按 B14。单电机与六轴机械臂同时验收。BAM 仅用作物理假设检验。按 [机械臂登记](experiments/r39/arm_stop_plan.md)继续 D57 旧开发折与公开测量的离线工作。A 控制相关可辨识性与主动辨识、B 部分可观测神经物理机电世界模型、C 机制与动作双重干预学习及约束闭环控制不变。B7、正式外检、实物、神经训练和清理未开。
+交接按 B15。单电机和六轴机械臂共同验收。先读 [机械臂核查](experiments/r39/arm_stop_results.md)、[公开数据清单](experiments/r39/arm_sources.md)与 [BAM](experiments/r39/stop_results.md)。后续单轴项须对应机械臂的可辨变量、真实输入、任务后果和同条件对照。A 控制相关的可辨识性与主动辨识、B 部分可观测的神经物理机电世界模型、C 机制与动作双重干预学习及约束闭环控制不变。区分形状标定、整臂可见输入、端点回归、反馈律自主推演及实际改令收益。不能用 FK 冒充独立末端测量。B7、正式外检、实物、神经训练和清理未开启。
 
 1. 先读 [M8 核算](experiments/r39/menu_verdict.md)、[科学审查](experiments/r39/joint_review.md) 和 [下一阶段草案](experiments/r39/next_design.md)。H8 是训练完成、后台未结束时的旧截面。M5 九图 320 项已经签收，换库 1/3、主动 4/5，均未通过。只读查询用 `bash tools/r39/menu_pipeline39.sh status`。不要把汇总成功解释为联合算法过关。
 2. 先区分 M5 纯位置、E 系列弹性外矩、单轴历史回放与六轴实测回放。保持 B 为核心，A 限制证据写入并决定是否需要主动辨识，C 检验机理动作交互、约束与真实控制后果。固定控制器换 B，再固定 B 换 C。区分预期读包与实收后的连续状态修订。相同可见信息须同决策。报告强物理、同历史时序、固定系数和去交互对照。
