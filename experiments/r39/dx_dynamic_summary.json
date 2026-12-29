@@ -1,0 +1,36 @@
+{
+  "candidates": [
+    "static",
+    "joint_ls",
+    "joint_ls3",
+    "blind_40601",
+    "blind_40602",
+    "blind_40603",
+    "observed_40601",
+    "observed_40602",
+    "observed_40603",
+    "paired_40601",
+    "paired_40602",
+    "paired_40603",
+    "extra_40601",
+    "extra_40602",
+    "extra_40603",
+    "linear_40601",
+    "linear_40602",
+    "linear_40603"
+  ],
+  "causal": true,
+  "n": 192,
+  "paired": 544,
+  "programs": [
+    "rate",
+    "play",
+    "reversal",
+    "loaded"
+  ],
+  "seed": 4016103,
+  "times": [
+    14,
+    32
+  ]
+}
