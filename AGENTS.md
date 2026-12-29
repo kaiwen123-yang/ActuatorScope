@@ -1,6 +1,6 @@
 # ActuatorScope 协作约定
 
-**AS-R39DX78 · 2026-12-30**　[围绕强反馈本身规划并检查合格动作机会](experiments/r39/dx_replan.md)。保留强反馈的前段与持续修订后，局部辨识和单向反馈的选令分别有 10/288、6/288 项严格符合。明显幅度与可重复性仍不足。
+**AS-R39DX79 · 2026-12-30**　[分清动作方向、步幅与未来噪声带来的失效](experiments/r39/dx_directional.md)。后验局部差分在同次报文中可使 70/72 合格，保持动作只更换后续噪声后剩 5/72。这是特权仿真诊断，不能计作上线结果。
 
 **研究约定**　[三项科学问题与实验分工](experiments/r39/research_questions.md) · [前期诊断](experiments/r39/arm_review.md) · [联合算法提案](experiments/r39/arm_protocol.md) · [文献对照](experiments/r39/arm_prior.md)
 

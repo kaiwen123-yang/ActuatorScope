@@ -1,0 +1,4 @@
+source,n,direction,force_descent,motion_descent,all_descent,any_same,any_new,same_scale_both,large_same,large_new,large_both
+inferred,72,72,49,41,3,5,5,2,0,0,0
+gain_given,72,72,49,41,3,5,4,2,0,0,0
+observed_trajectory,72,72,72,72,72,70,16,15,8,1,1
