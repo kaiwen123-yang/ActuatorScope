@@ -1,6 +1,6 @@
 # 先看当前问题，再查历史资料
 
-**AS-R39DX31 · 2026-12-30**　[按外力与驱动的不同响应拆分同一包误差](../experiments/r39/dx_split_plan.md)。已完成局部消元、双条件机电轨迹及三动作生成器先导。主图在软件计时后自动衔接，暂未给出训练或闭环结论。
+**AS-R39DX32 · 2026-12-30**　[锁定同一观察器的状态、动作与双重干预检验](../experiments/r39/dx_duonet_plan.md)。完成 15 种等预算读出的因果隔离和交互梯度先导。45 次训练与盲于真实机制的评分已按依赖排队，尚无主批结论。
 
 **研究约定**　[三项科学问题与实验分工](../experiments/r39/research_questions.md) · [前期诊断](../experiments/r39/arm_review.md) · [联合算法提案](../experiments/r39/arm_protocol.md) · [文献对照](../experiments/r39/arm_prior.md)
 
