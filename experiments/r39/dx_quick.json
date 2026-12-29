@@ -1,0 +1,23 @@
+{
+  "cases": [
+    "steady",
+    "servo",
+    "meter",
+    "varying"
+  ],
+  "coefficient_max": 2.0816681711721685e-09,
+  "mean_anchor_rebuilds": [
+    7.09375,
+    4.536458333333333
+  ],
+  "n": 48,
+  "ref_max": 2.7200464103316335e-15,
+  "ref_median_ms": 0.882263295352459,
+  "ref_slowest_ms": 35.590263083577156,
+  "root": 4019260,
+  "solvers": [
+    "original",
+    "local",
+    "coarse"
+  ]
+}

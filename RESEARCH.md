@@ -1,6 +1,6 @@
 # 在未知驱动与负载下改善运动和作用控制
 
-**AS-R39DX51 · 2026-12-30**　[把探测动作的可行范围和可观测选择分开](experiments/r39/dx_probe_bound.md)。保留同一后续控制时，两种额外脉冲在 288 项条件中都增加了至少一项负担。纵使事后挑选，平均力仍最多降低 0.00276 N。
+**AS-R39DX52 · 2026-12-30**　[以相同报文核对局部步进与原始预演](experiments/r39/dx_quick.md)。细版内部重演在线程时间上快约 38%，12,096 个切点有一次候选变化。独立闭环时钟另行检验。
 
 **研究约定**　[三项科学问题与实验分工](experiments/r39/research_questions.md) · [前期诊断](experiments/r39/arm_review.md) · [联合算法提案](experiments/r39/arm_protocol.md) · [文献对照](experiments/r39/arm_prior.md)
 
