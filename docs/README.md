@@ -1,6 +1,6 @@
 # 先看当前问题，再查历史资料
 
-**AS-R39DX25 · 2026-12-29**　[分离一拍延迟下的参考提前收益与估力收益](../experiments/r39/dx_servo_cal.md)。六种估计器各 36 组同预算调参。60 ms 参考提前对多种方法都有效，校准集逐轴严格联合仍全为零。
+**AS-R39DX26 · 2026-12-29**　[复验机电平衡公式并冻结十一种状态读出](../experiments/r39/dx_balance_fit.md)。33 次同预算训练中，观察器修订比单看任务更准，末层投影暂未获得额外优势。新驱动和新反馈另用开发根检验。
 
 **研究约定**　[三项科学问题与实验分工](../experiments/r39/research_questions.md) · [前期诊断](../experiments/r39/arm_review.md) · [联合算法提案](../experiments/r39/arm_protocol.md) · [文献对照](../experiments/r39/arm_prior.md)
 
