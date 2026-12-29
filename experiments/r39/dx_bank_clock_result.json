@@ -1,0 +1,44 @@
+{
+  "disagreements": 0,
+  "groups": [
+    24,
+    24,
+    24
+  ],
+  "guard_ms": 2.0,
+  "max_replay": 0.0,
+  "methods": [
+    "reserved",
+    "local",
+    "positive",
+    "common",
+    "mask",
+    "read",
+    "pulse_mask",
+    "pulse_read"
+  ],
+  "n": 72,
+  "period_ms": 50,
+  "seed": 4019621,
+  "tests": 156,
+  "timed": {
+    "methods": [
+      "reserved",
+      "local",
+      "positive",
+      "common",
+      "mask",
+      "read",
+      "pulse_mask",
+      "pulse_read"
+    ],
+    "n": 72,
+    "pilot": {
+      "discard_checks": 8,
+      "maximum_command_gap": 0.0,
+      "startup_variants": 4
+    },
+    "seed": 4019621
+  },
+  "verified_prefix": 288
+}

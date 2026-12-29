@@ -1,0 +1,9 @@
+method,n,packets,late,complete,correct,false_alarm,changed_choice,changed_unpaced,available,accepted,any_edit,applied,discarded,cancelled
+reserved,72,4608,8,64,61,8,0,0,0,0,0,0,0,0
+local,72,4608,5,67,60,9,0,0,0,0,0,0,0,0
+positive,72,4608,8,64,60,9,0,0,0,0,0,0,0,0
+common,72,4608,7,65,61,8,0,0,60,56,34,21,13,0
+mask,72,4608,5,67,61,8,0,0,68,65,61,54,7,1
+read,72,4608,6,67,61,8,47,52,71,66,66,60,6,0
+pulse_mask,72,4608,3,69,60,11,0,0,70,67,71,66,5,0
+pulse_read,72,4608,5,67,60,11,51,58,69,65,71,64,7,0

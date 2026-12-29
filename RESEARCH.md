@@ -1,6 +1,6 @@
 # 在未知驱动与负载下改善运动和作用控制
 
-**AS-R39DX80 · 2026-12-30**　[以机械臂实际目标复核三项主张和公开统计](experiments/r39/dx_research.md)。把历史测量、同预算模型和独立控制三类证据分开。复算 1836 个配对差、2504 条控制汇总的层级与 1040 行历史下界。
+**AS-R39DX81 · 2026-12-30**　[在连续软件时钟中联测 A、B 和 C 的实际发令](experiments/r39/dx_bank_clock.md)。自然运动读取四包的版本在 72 个新系统中有 67 个内环全按时，任务与时限 22 个，计入全部负担剩 2 个。两个强参照下均为 0。
 
 **研究约定**　[三项科学问题与实验分工](experiments/r39/research_questions.md) · [前期诊断](experiments/r39/arm_review.md) · [联合算法提案](experiments/r39/arm_protocol.md) · [文献对照](experiments/r39/arm_prior.md)
 
