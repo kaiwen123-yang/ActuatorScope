@@ -1,0 +1,45 @@
+{
+  "check": [
+    "memory",
+    "rate",
+    "play",
+    "reversal",
+    "switch"
+  ],
+  "folds": {
+    "cal": {
+      "branches": 4608,
+      "parents": 192,
+      "records": 576,
+      "root": 4014103,
+      "saturated": 0
+    },
+    "check": {
+      "branches": 7680,
+      "parents": 192,
+      "records": 960,
+      "root": 4014104,
+      "saturated": 0
+    },
+    "train": {
+      "branches": 49152,
+      "parents": 3072,
+      "records": 6144,
+      "root": 4014101,
+      "saturated": 0
+    },
+    "tune": {
+      "branches": 4608,
+      "parents": 192,
+      "records": 576,
+      "root": 4014102,
+      "saturated": 0
+    }
+  },
+  "programs": [
+    "memory",
+    "round",
+    "compress"
+  ],
+  "tests": 64
+}

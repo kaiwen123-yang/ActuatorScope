@@ -1,6 +1,6 @@
 # ActuatorScope
 
-**AS-R39DX6 · 2026-12-29**　[同一反馈历史下比较 GRU、物理辨识和神经物理修订](experiments/r39/dx_prediction.md)。192 父、七种程序、17 法。联合训练对 GRU 和机电递推均有效。小网络对已知方程有增量，未解决未知驱动的形状失配。
+**AS-R39DX7 · 2026-12-29**　[让 B 表达未建模的指令整形](experiments/r39/dx_shape.md)。第二轮 66048 条合成分支已签收，平滑整形与硬方程对照已登记。重训和响应检验进行中，无实物。
 
 **研究约定**　[三项科学问题与实验分工](experiments/r39/research_questions.md) · [前期诊断](experiments/r39/arm_review.md) · [联合算法提案](experiments/r39/arm_protocol.md) · [文献对照](experiments/r39/arm_prior.md)
 
