@@ -1,0 +1,74 @@
+{
+  "test_gate_features": {
+    "kind": "gate_features",
+    "parents": 192,
+    "parity": 0.0,
+    "seed": 41101,
+    "split": "test",
+    "width": 152
+  },
+  "test_gate_linked": {
+    "kind": "gate_linked",
+    "parents": 192,
+    "parity": 0.0,
+    "seed": 41101,
+    "split": "test",
+    "width": 152
+  },
+  "test_physical": {
+    "kind": "physical",
+    "parents": 192,
+    "parity": 0.0,
+    "seed": 41101,
+    "split": "test",
+    "width": 152
+  },
+  "train_gate_features": {
+    "kind": "gate_features",
+    "parents": 2048,
+    "parity": 0.0,
+    "seed": 41101,
+    "split": "train",
+    "width": 152
+  },
+  "train_gate_linked": {
+    "kind": "gate_linked",
+    "parents": 2048,
+    "parity": 0.0,
+    "seed": 41101,
+    "split": "train",
+    "width": 152
+  },
+  "train_physical": {
+    "kind": "physical",
+    "parents": 2048,
+    "parity": 0.0,
+    "seed": 41101,
+    "split": "train",
+    "width": 152
+  },
+  "tune_gate_features": {
+    "kind": "gate_features",
+    "parents": 160,
+    "parity": 0.0,
+    "seed": 41101,
+    "split": "tune",
+    "width": 152
+  },
+  "tune_gate_linked": {
+    "kind": "gate_linked",
+    "parents": 160,
+    "parity": 0.0,
+    "seed": 41101,
+    "split": "tune",
+    "width": 152
+  },
+  "tune_physical": {
+    "kind": "physical",
+    "parents": 160,
+    "parity": 0.0,
+    "seed": 41101,
+    "split": "tune",
+    "width": 152
+  }
+}

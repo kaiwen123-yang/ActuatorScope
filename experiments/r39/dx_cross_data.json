@@ -1,0 +1,50 @@
+{
+  "test": {
+    "cases": {
+      "meter": 192,
+      "missing": 192,
+      "mixture": 192,
+      "movement": 192,
+      "rough": 192,
+      "servo": 192,
+      "steady": 192,
+      "torque": 192,
+      "varying": 192
+    },
+    "n": 192,
+    "packets": 108864,
+    "seed": 4018803
+  },
+  "train": {
+    "cases": {
+      "meter": 282,
+      "missing": 294,
+      "mixture": 269,
+      "movement": 291,
+      "rough": 293,
+      "servo": 320,
+      "steady": 2048,
+      "torque": 299,
+      "varying": 0
+    },
+    "n": 2048,
+    "packets": 258048,
+    "seed": 4018801
+  },
+  "tune": {
+    "cases": {
+      "meter": 17,
+      "missing": 17,
+      "mixture": 22,
+      "movement": 27,
+      "rough": 17,
+      "servo": 30,
+      "steady": 160,
+      "torque": 30,
+      "varying": 0
+    },
+    "n": 160,
+    "packets": 20160,
+    "seed": 4018802
+  }
+}

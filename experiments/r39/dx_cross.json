@@ -1,0 +1,16 @@
+{
+  "comparisons": 690,
+  "maximum_error": 8.58306884765625e-08,
+  "parents": 192,
+  "seed": 4018803,
+  "variants": [
+    "direct",
+    "delta",
+    "paired"
+  ],
+  "worlds": [
+    "physical",
+    "gate_features",
+    "gate_linked"
+  ]
+}
