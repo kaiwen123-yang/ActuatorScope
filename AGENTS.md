@@ -1,6 +1,6 @@
 # ActuatorScope 协作约定
 
-**AS-R39DX30 · 2026-12-29**　[分解驱动失配的相反排序与无接触误报](experiments/r39/dx_balance_transfer.md)。机电读出在两种电流换算失配下均胜普通网络 256/256 父，位置增益骤降则是 0/256。后续要由报文区分原因。
+**AS-R39DX31 · 2026-12-30**　[按外力与驱动的不同响应拆分同一包误差](experiments/r39/dx_split_plan.md)。已完成局部消元、双条件机电轨迹及三动作生成器先导。主图在软件计时后自动衔接，暂未给出训练或闭环结论。
 
 **研究约定**　[三项科学问题与实验分工](experiments/r39/research_questions.md) · [前期诊断](experiments/r39/arm_review.md) · [联合算法提案](experiments/r39/arm_protocol.md) · [文献对照](experiments/r39/arm_prior.md)
 
