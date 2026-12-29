@@ -1,12 +1,12 @@
 # 在未知驱动与负载下改善运动和作用控制
 
-**AS-R39B16 · 2026-12-29**　[登记机械臂承重辨识与末端作用对照](experiments/r39/support_plan.md) · [六轴任务与独立测量](experiments/r39/arm_stop_results.md)。Franka 查承重阶段，PiPER-H 查末端响应，公开多轴测量查独立作用。只开本轮离线辨别对照。
+**AS-R39B17 · 2026-12-29**　[分离 Franka 承重与姿态并核验多轴运动和力预报](experiments/r39/support_results.md) · [六轴任务与独立测量](experiments/r39/arm_stop_results.md)。测量、预测与实际控制分开验收。下一项限六轴离线仿真。
 
 见 [ABC 目标与执行顺序](experiments/r39/README.md)、[历史与原始分母](experiments/r39/history.md) 和 [R38 同前缀勘误](experiments/r38/prefix_u.md)。原始 U12 与 M 递归表须按更正值解释。正式封存、实物接入及新采集仍关闭。旧版的计划与暂停只对应当时批次。
 
 ## 本次要区分的贡献
 
-载荷属性、实际传给手部的力和接触约束分开。比较应明确有无未来计划以及使用的实际关节反馈时钟。
+归档目标、夹爪开度、名义重量均不等于实际传力。[B17 机械臂推导](experiments/r39/handover_plan.md)保留传感权限、支撑条件和动作后果，禁止从同一轨迹直接下改令结论。
 
 第三层面向控制的神经物理世界模型包含执行器建模与状态辨识。A 根据可行动作的冲突和证据到达时间判断辨识价值，B 预演基准与修改后的反馈律，C 用机制与动作的交互改变实际指令并核对约束。[原 B7 对照](experiments/r39/field_plan.md)只作辅助，尚未证明专用神经结构与主动辨识的闭环必要性。
 
