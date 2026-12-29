@@ -1,6 +1,6 @@
 # ActuatorScope
 
-**AS-R39DX65 · 2026-12-30**　[分开局部表面辨识、完整合格与计算错期](experiments/r39/dx_surfplan.md)。950 ms 的曲线读出与物理网格同为 48/288 严格合格，曲线方案的 48 项均已在动作筛选阶段超出 50 ms。未通过实时联合。
+**AS-R39DX66 · 2026-12-30**　[交叉改变驱动、接触面与已发命令来训练 B](experiments/r39/dx_octet_plan.md)。用独立历史分开自身动作、驱动变化和外载。固定八种网络训练方式，逐项比较机电特征、显式反演、成对效应和控制误差。
 
 **研究约定**　[三项科学问题与实验分工](experiments/r39/research_questions.md) · [前期诊断](experiments/r39/arm_review.md) · [联合算法提案](experiments/r39/arm_protocol.md) · [文献对照](experiments/r39/arm_prior.md)
 
