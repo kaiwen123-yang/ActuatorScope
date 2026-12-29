@@ -1,0 +1,35 @@
+{
+  "branches": 6,
+  "contrasts": 336,
+  "estimates": 23040,
+  "first_tick": 750,
+  "fits": [
+    "linear",
+    "hard",
+    "hard_more",
+    "route_40401",
+    "route_40402",
+    "route_40403",
+    "telemetry_40401",
+    "telemetry_40402",
+    "telemetry_40403",
+    "paired_40401",
+    "paired_40402",
+    "paired_40403",
+    "privileged_40401",
+    "privileged_40402",
+    "privileged_40403"
+  ],
+  "parents": 192,
+  "programs": [
+    "memory",
+    "rate",
+    "play",
+    "reversal"
+  ],
+  "references": [
+    "standard",
+    "changed"
+  ],
+  "root": 4015601
+}

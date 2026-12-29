@@ -1,6 +1,6 @@
 # 在未知驱动与负载下改善运动和作用控制
 
-**AS-R39DX10 · 2026-12-29**　[核算主动探测代价与突变后的实际修订](experiments/r39/dx_active.md)。额外脉冲计入全程后五组各 0/96 合格。双向预防能改善突变损失，单模型后续重算又可能破坏收益。
+**AS-R39DX11 · 2026-12-29**　[在相同硬方程下重训并检验新动作](experiments/r39/dx_shift.md)。192 父双参考迁移。三轮额外物理校正可追平限速和死区组的学习修订，速度相关反向响应仍是反例。
 
 **研究约定**　[三项科学问题与实验分工](experiments/r39/research_questions.md) · [前期诊断](experiments/r39/arm_review.md) · [联合算法提案](experiments/r39/arm_protocol.md) · [文献对照](experiments/r39/arm_prior.md)
 
