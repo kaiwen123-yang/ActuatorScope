@@ -1,6 +1,6 @@
 # ActuatorScope
 
-**AS-R39DX1 · 2026-12-29**　[拆分 GRU 的历史与物理输入并核对未知驱动对象](experiments/r39/dx_why.md)。复演原 128 父的 8 法和三种子，另 128 姿态检查新仿真对象。保留短历史与强普通时序的反例。
+**AS-R39DX2 · 2026-12-29**　[按真实反馈分支建立未知驱动比较](experiments/r39/dx_data.md)。仿真 4672 父、88576 条轨迹已签收。六种 B × 三种子训练中。没有电机请求饱和，无实物。
 
 **研究约定**　[三项科学问题与实验分工](experiments/r39/research_questions.md) · [前期诊断](experiments/r39/arm_review.md) · [联合算法提案](experiments/r39/arm_protocol.md) · [文献对照](experiments/r39/arm_prior.md)
 

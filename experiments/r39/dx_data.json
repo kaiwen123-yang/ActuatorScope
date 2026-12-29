@@ -1,0 +1,60 @@
+{
+  "branches": 8,
+  "changed_from_ms": 750,
+  "check_identical_prefix": true,
+  "classes": [
+    "nominal",
+    "affine",
+    "lag",
+    "memory",
+    "rate",
+    "play",
+    "switch"
+  ],
+  "development": true,
+  "labels": "q,i,w,tau,F,peak_i,peak_tau,rms_i,rms_tau,xyz",
+  "real": false,
+  "splits": {
+    "cal": {
+      "blocks": 6,
+      "clipped": 5759,
+      "n": 768,
+      "parents": 192,
+      "saturated": 0,
+      "seed": 4011103,
+      "split": "cal",
+      "trajectories": 6144
+    },
+    "check": {
+      "blocks": 6,
+      "clipped": 7592,
+      "n": 1344,
+      "parents": 192,
+      "saturated": 0,
+      "seed": 4011104,
+      "split": "check",
+      "trajectories": 10752
+    },
+    "train": {
+      "blocks": 128,
+      "clipped": 56899,
+      "n": 8192,
+      "parents": 4096,
+      "saturated": 0,
+      "seed": 4011101,
+      "split": "train",
+      "trajectories": 65536
+    },
+    "tune": {
+      "blocks": 6,
+      "clipped": 4547,
+      "n": 768,
+      "parents": 192,
+      "saturated": 0,
+      "seed": 4011102,
+      "split": "tune",
+      "trajectories": 6144
+    }
+  },
+  "tick_ms": 50
+}
