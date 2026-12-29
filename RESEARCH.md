@@ -1,6 +1,6 @@
 # 在未知驱动与负载下改善运动和作用控制
 
-**AS-R39DX0 · 2026-12-29**　[登记未知驱动下 B 的结构对照与 C 的全程时限](experiments/r39/dx_plan.md)。已恢复 D57 离线研究。固定 A、B、C，B 为核心。MX 为上一批，DX 以新签收为准。
+**AS-R39DX1 · 2026-12-29**　[拆分 GRU 的历史与物理输入并核对未知驱动对象](experiments/r39/dx_why.md)。复演原 128 父的 8 法和三种子，另 128 姿态检查新仿真对象。保留短历史与强普通时序的反例。
 
 **研究约定**　[三项科学问题与实验分工](experiments/r39/research_questions.md) · [前期诊断](experiments/r39/arm_review.md) · [联合算法提案](experiments/r39/arm_protocol.md) · [文献对照](experiments/r39/arm_prior.md)
 

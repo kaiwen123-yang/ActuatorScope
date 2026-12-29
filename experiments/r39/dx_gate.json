@@ -1,0 +1,17 @@
+{
+  "after_min": 0.1005719183683178,
+  "families": [
+    "nominal",
+    "affine",
+    "lag",
+    "memory",
+    "rate",
+    "switch",
+    "play"
+  ],
+  "kernel": "523e5e61e9aff1c083e20e8c2a0917059f96f14c60de1abc9fa092ca85f28966",
+  "max_fd_N": 3.919370179694681e-05,
+  "max_jac_N": 1.981292907515808e-11,
+  "max_power_W": 6.938893903907228e-18,
+  "n": 128
+}
