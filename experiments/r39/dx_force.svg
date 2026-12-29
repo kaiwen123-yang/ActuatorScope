@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="762" viewBox="0 0 1240 762" role="img" aria-labelledby="title desc">
+<title id="title">What changes under matched calibration?</title><desc id="desc">Mean paired error differences and simultaneous intervals for current force and the drive by command effect.</desc>
+<g font-family="DejaVu Sans,Arial,sans-serif">
+<rect x="0.00" y="0.00" width="1240.00" height="762.00" rx="0" fill="#FFFFFF"/>
+<rect x="0.00" y="0.00" width="1240.00" height="6.00" rx="0" fill="#007469"/>
+<text x="48.00" y="45.00" font-size="16" text-anchor="start" font-weight="700" fill="#007469">01    /    B    ·    STATE ESTIMATION</text>
+<text x="1192.00" y="45.00" font-size="16" text-anchor="end" font-weight="700" fill="#4F6270">ACTUATORSCOPE   /   R39</text>
+<text x="48.00" y="94.00" font-size="34" text-anchor="start" font-weight="700" fill="#112C3B">What changes under matched calibration?</text>
+<text x="48.00" y="131.00" font-size="19" text-anchor="start" font-weight="400" fill="#4F6270">B with high-pass correction minus each comparator. Negative values mean smaller errors for B.</text>
+<text x="48.00" y="195.00" font-size="20" text-anchor="start" font-weight="700" fill="#112C3B">Comparator</text>
+<text x="346.00" y="195.00" font-size="19" text-anchor="start" font-weight="700" fill="#112C3B">Force error   /   mN</text>
+<text x="787.00" y="195.00" font-size="19" text-anchor="start" font-weight="700" fill="#112C3B">Drive × command error   /   mN</text>
+<rect x="36.00" y="244.00" width="1168.00" height="50.00" rx="5" fill="#F1F5F6"/>
+<rect x="36.00" y="299.00" width="1168.00" height="50.00" rx="5" fill="#F1F5F6"/>
+<rect x="36.00" y="354.00" width="1168.00" height="50.00" rx="5" fill="#F1F5F6"/>
+<line x1="48.00" y1="415.00" x2="1192.00" y2="415.00" stroke="#D8E0E4" stroke-width="1"/>
+<text x="48.00" y="275.00" font-size="17" text-anchor="start" font-weight="400" fill="#112C3B">GRU + same correction</text>
+<text x="48.00" y="330.00" font-size="17" text-anchor="start" font-weight="400" fill="#112C3B">Linear + same correction</text>
+<text x="48.00" y="385.00" font-size="17" text-anchor="start" font-weight="400" fill="#112C3B">Features + same correction</text>
+<text x="48.00" y="457.00" font-size="17" text-anchor="start" font-weight="400" fill="#112C3B">B without correction</text>
+<text x="48.00" y="512.00" font-size="17" text-anchor="start" font-weight="400" fill="#112C3B">B with full correction</text>
+<text x="48.00" y="567.00" font-size="17" text-anchor="start" font-weight="400" fill="#112C3B">B with half correction</text>
+<text x="48.00" y="622.00" font-size="17" text-anchor="start" font-weight="400" fill="#112C3B">Equal B / GRU blend</text>
+<line x1="346.00" y1="238.00" x2="346.00" y2="643.00" stroke="#D8E0E4" stroke-width="1"/>
+<text x="346.00" y="227.00" font-size="15" text-anchor="middle" font-weight="400" fill="#4F6270">-30</text>
+<line x1="424.00" y1="238.00" x2="424.00" y2="643.00" stroke="#D8E0E4" stroke-width="1"/>
+<text x="424.00" y="227.00" font-size="15" text-anchor="middle" font-weight="400" fill="#4F6270">-20</text>
+<line x1="502.00" y1="238.00" x2="502.00" y2="643.00" stroke="#D8E0E4" stroke-width="1"/>
+<text x="502.00" y="227.00" font-size="15" text-anchor="middle" font-weight="400" fill="#4F6270">-10</text>
+<line x1="580.00" y1="238.00" x2="580.00" y2="643.00" stroke="#112C3B" stroke-width="1.6"/>
+<text x="580.00" y="227.00" font-size="15" text-anchor="middle" font-weight="400" fill="#4F6270">0</text>
+<line x1="658.00" y1="238.00" x2="658.00" y2="643.00" stroke="#D8E0E4" stroke-width="1"/>
+<text x="658.00" y="227.00" font-size="15" text-anchor="middle" font-weight="400" fill="#4F6270">10</text>
+<line x1="386.45" y1="269.00" x2="451.94" y2="269.00" stroke="#007469" stroke-width="3"/>
+<line x1="386.45" y1="263.00" x2="386.45" y2="275.00" stroke="#007469" stroke-width="2"/>
+<line x1="451.94" y1="263.00" x2="451.94" y2="275.00" stroke="#007469" stroke-width="2"/>
+<circle cx="419.20" cy="269.00" r="6" fill="#007469"/>
+<text x="748.00" y="275.00" font-size="17" text-anchor="end" font-weight="700" fill="#007469">-20.62</text>
+<line x1="456.65" y1="324.00" x2="520.45" y2="324.00" stroke="#007469" stroke-width="3"/>
+<line x1="456.65" y1="318.00" x2="456.65" y2="330.00" stroke="#007469" stroke-width="2"/>
+<line x1="520.45" y1="318.00" x2="520.45" y2="330.00" stroke="#007469" stroke-width="2"/>
+<circle cx="488.55" cy="324.00" r="6" fill="#007469"/>
+<text x="748.00" y="330.00" font-size="17" text-anchor="end" font-weight="700" fill="#007469">-11.72</text>
+<line x1="559.20" y1="379.00" x2="585.29" y2="379.00" stroke="#4F6270" stroke-width="3"/>
+<line x1="559.20" y1="373.00" x2="559.20" y2="385.00" stroke="#4F6270" stroke-width="2"/>
+<line x1="585.29" y1="373.00" x2="585.29" y2="385.00" stroke="#4F6270" stroke-width="2"/>
+<circle cx="572.25" cy="379.00" r="6" fill="#4F6270"/>
+<text x="748.00" y="385.00" font-size="17" text-anchor="end" font-weight="700" fill="#4F6270">-0.99</text>
+<line x1="590.46" y1="451.00" x2="607.10" y2="451.00" stroke="#A34423" stroke-width="3"/>
+<line x1="590.46" y1="445.00" x2="590.46" y2="457.00" stroke="#A34423" stroke-width="2"/>
+<line x1="607.10" y1="445.00" x2="607.10" y2="457.00" stroke="#A34423" stroke-width="2"/>
+<circle cx="598.78" cy="451.00" r="6" fill="#A34423"/>
+<text x="748.00" y="457.00" font-size="17" text-anchor="end" font-weight="700" fill="#A34423">+2.41</text>
+<line x1="545.97" y1="506.00" x2="564.86" y2="506.00" stroke="#007469" stroke-width="3"/>
+<line x1="545.97" y1="500.00" x2="545.97" y2="512.00" stroke="#007469" stroke-width="2"/>
+<line x1="564.86" y1="500.00" x2="564.86" y2="512.00" stroke="#007469" stroke-width="2"/>
+<circle cx="555.41" cy="506.00" r="6" fill="#007469"/>
+<text x="748.00" y="512.00" font-size="17" text-anchor="end" font-weight="700" fill="#007469">-3.15</text>
+<line x1="584.72" y1="561.00" x2="596.00" y2="561.00" stroke="#A34423" stroke-width="3"/>
+<line x1="584.72" y1="555.00" x2="584.72" y2="567.00" stroke="#A34423" stroke-width="2"/>
+<line x1="596.00" y1="555.00" x2="596.00" y2="567.00" stroke="#A34423" stroke-width="2"/>
+<circle cx="590.36" cy="561.00" r="6" fill="#A34423"/>
+<text x="748.00" y="567.00" font-size="17" text-anchor="end" font-weight="700" fill="#A34423">+1.33</text>
+<line x1="544.60" y1="616.00" x2="575.39" y2="616.00" stroke="#007469" stroke-width="3"/>
+<line x1="544.60" y1="610.00" x2="544.60" y2="622.00" stroke="#007469" stroke-width="2"/>
+<line x1="575.39" y1="610.00" x2="575.39" y2="622.00" stroke="#007469" stroke-width="2"/>
+<circle cx="559.99" cy="616.00" r="6" fill="#007469"/>
+<text x="748.00" y="622.00" font-size="17" text-anchor="end" font-weight="700" fill="#007469">-2.56</text>
+<line x1="787.00" y1="238.00" x2="787.00" y2="643.00" stroke="#D8E0E4" stroke-width="1"/>
+<text x="787.00" y="227.00" font-size="15" text-anchor="middle" font-weight="400" fill="#4F6270">-10</text>
+<line x1="839.00" y1="238.00" x2="839.00" y2="643.00" stroke="#D8E0E4" stroke-width="1"/>
+<text x="839.00" y="227.00" font-size="15" text-anchor="middle" font-weight="400" fill="#4F6270">-7.5</text>
+<line x1="891.00" y1="238.00" x2="891.00" y2="643.00" stroke="#D8E0E4" stroke-width="1"/>
+<text x="891.00" y="227.00" font-size="15" text-anchor="middle" font-weight="400" fill="#4F6270">-5</text>
+<line x1="943.00" y1="238.00" x2="943.00" y2="643.00" stroke="#D8E0E4" stroke-width="1"/>
+<text x="943.00" y="227.00" font-size="15" text-anchor="middle" font-weight="400" fill="#4F6270">-2.5</text>
+<line x1="995.00" y1="238.00" x2="995.00" y2="643.00" stroke="#112C3B" stroke-width="1.6"/>
+<text x="995.00" y="227.00" font-size="15" text-anchor="middle" font-weight="400" fill="#4F6270">0</text>
+<line x1="1047.00" y1="238.00" x2="1047.00" y2="643.00" stroke="#D8E0E4" stroke-width="1"/>
+<text x="1047.00" y="227.00" font-size="15" text-anchor="middle" font-weight="400" fill="#4F6270">2.5</text>
+<line x1="1099.00" y1="238.00" x2="1099.00" y2="643.00" stroke="#D8E0E4" stroke-width="1"/>
+<text x="1099.00" y="227.00" font-size="15" text-anchor="middle" font-weight="400" fill="#4F6270">5</text>
+<line x1="967.53" y1="269.00" x2="1038.45" y2="269.00" stroke="#4F6270" stroke-width="3"/>
+<line x1="967.53" y1="263.00" x2="967.53" y2="275.00" stroke="#4F6270" stroke-width="2"/>
+<line x1="1038.45" y1="263.00" x2="1038.45" y2="275.00" stroke="#4F6270" stroke-width="2"/>
+<circle cx="1002.99" cy="269.00" r="6" fill="#4F6270"/>
+<text x="1189.00" y="275.00" font-size="17" text-anchor="end" font-weight="700" fill="#4F6270">+0.38</text>
+<line x1="970.82" y1="324.00" x2="1034.22" y2="324.00" stroke="#4F6270" stroke-width="3"/>
+<line x1="970.82" y1="318.00" x2="970.82" y2="330.00" stroke="#4F6270" stroke-width="2"/>
+<line x1="1034.22" y1="318.00" x2="1034.22" y2="330.00" stroke="#4F6270" stroke-width="2"/>
+<circle cx="1002.52" cy="324.00" r="6" fill="#4F6270"/>
+<text x="1189.00" y="330.00" font-size="17" text-anchor="end" font-weight="700" fill="#4F6270">+0.36</text>
+<line x1="982.77" y1="379.00" x2="1026.03" y2="379.00" stroke="#4F6270" stroke-width="3"/>
+<line x1="982.77" y1="373.00" x2="982.77" y2="385.00" stroke="#4F6270" stroke-width="2"/>
+<line x1="1026.03" y1="373.00" x2="1026.03" y2="385.00" stroke="#4F6270" stroke-width="2"/>
+<circle cx="1004.40" cy="379.00" r="6" fill="#4F6270"/>
+<text x="1189.00" y="385.00" font-size="17" text-anchor="end" font-weight="700" fill="#4F6270">+0.45</text>
+<line x1="830.69" y1="451.00" x2="880.48" y2="451.00" stroke="#007469" stroke-width="3"/>
+<line x1="830.69" y1="445.00" x2="830.69" y2="457.00" stroke="#007469" stroke-width="2"/>
+<line x1="880.48" y1="445.00" x2="880.48" y2="457.00" stroke="#007469" stroke-width="2"/>
+<circle cx="855.59" cy="451.00" r="6" fill="#007469"/>
+<text x="1189.00" y="457.00" font-size="17" text-anchor="end" font-weight="700" fill="#007469">-6.70</text>
+<line x1="1022.16" y1="506.00" x2="1038.55" y2="506.00" stroke="#A34423" stroke-width="3"/>
+<line x1="1022.16" y1="500.00" x2="1022.16" y2="512.00" stroke="#A34423" stroke-width="2"/>
+<line x1="1038.55" y1="500.00" x2="1038.55" y2="512.00" stroke="#A34423" stroke-width="2"/>
+<circle cx="1030.35" cy="506.00" r="6" fill="#A34423"/>
+<text x="1189.00" y="512.00" font-size="17" text-anchor="end" font-weight="700" fill="#A34423">+1.70</text>
+<line x1="958.41" y1="561.00" x2="978.03" y2="561.00" stroke="#007469" stroke-width="3"/>
+<line x1="958.41" y1="555.00" x2="958.41" y2="567.00" stroke="#007469" stroke-width="2"/>
+<line x1="978.03" y1="555.00" x2="978.03" y2="567.00" stroke="#007469" stroke-width="2"/>
+<circle cx="968.22" cy="561.00" r="6" fill="#007469"/>
+<text x="1189.00" y="567.00" font-size="17" text-anchor="end" font-weight="700" fill="#007469">-1.29</text>
+<line x1="976.10" y1="616.00" x2="1014.73" y2="616.00" stroke="#4F6270" stroke-width="3"/>
+<line x1="976.10" y1="610.00" x2="976.10" y2="622.00" stroke="#4F6270" stroke-width="2"/>
+<line x1="1014.73" y1="610.00" x2="1014.73" y2="622.00" stroke="#4F6270" stroke-width="2"/>
+<circle cx="995.41" cy="616.00" r="6" fill="#4F6270"/>
+<text x="1189.00" y="622.00" font-size="17" text-anchor="end" font-weight="700" fill="#4F6270">+0.02</text>
+<circle cx="54.00" cy="671.00" r="6" fill="#007469"/>
+<text x="70.00" y="677.00" font-size="16" text-anchor="start" font-weight="400" fill="#4F6270">Lower for B</text>
+<circle cx="270.00" cy="671.00" r="6" fill="#A34423"/>
+<text x="286.00" y="677.00" font-size="16" text-anchor="start" font-weight="400" fill="#4F6270">Higher for B</text>
+<circle cx="489.00" cy="671.00" r="6" fill="#4F6270"/>
+<text x="505.00" y="677.00" font-size="16" text-anchor="start" font-weight="400" fill="#4F6270">Interval includes zero</text>
+<text x="1192.00" y="677.00" font-size="16" text-anchor="end" font-weight="400" fill="#4F6270">Mean and adjusted 95% interval</text>
+<line x1="48.00" y1="701.00" x2="1192.00" y2="701.00" stroke="#D8E0E4" stroke-width="1"/>
+<text x="48.00" y="736.00" font-size="15" text-anchor="start" font-weight="400" fill="#4F6270">DX71   /   Simulation   ·   384 independent systems   ·   456 paired comparisons   ·   1 mN = 0.001 N   ·   dx_head_pairs.csv</text>
+</g>
+</svg>

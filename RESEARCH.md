@@ -1,6 +1,6 @@
 # 在未知驱动与负载下改善运动和作用控制
 
-**AS-R39DX76 · 2026-12-30**　[推导首改时刻之前已不可挽回的负担下界](experiments/r39/dx_prefixbarrier.md)。新 96 父三种未来中，1250 ms 改令前已有 229/288 无法严格追平局部辨识，对单向反馈为 241/288。下界仅用于离线归因。
+**AS-R39DX77 · 2026-12-30**　[用四张可复算图分开估力、动作、时钟和历史下界](experiments/r39/dx_evidence.md)。四批独立仿真分别显示 B 的估力差、逐层失去的可选动作、规划耗时和不可挽回的前段代价。
 
 **研究约定**　[三项科学问题与实验分工](experiments/r39/research_questions.md) · [前期诊断](experiments/r39/arm_review.md) · [联合算法提案](experiments/r39/arm_protocol.md) · [文献对照](experiments/r39/arm_prior.md)
 
