@@ -1,0 +1,35 @@
+{
+  "max_pilot_error": [
+    0.0008199543757872589,
+    0.0010702803535712862,
+    0.0008070152510489937,
+    0.0007770902354004794,
+    0.0007498937378293219
+  ],
+  "methods": [
+    "base",
+    "early_single",
+    "early_peaks",
+    "dots",
+    "linear",
+    "hinge",
+    "wide",
+    "hinge_single",
+    "hinge_guard",
+    "hinge_low",
+    "hinge_margin",
+    "hinge_strict"
+  ],
+  "n": 48,
+  "programs": [
+    "catalog",
+    "rate",
+    "play",
+    "switch"
+  ],
+  "repeat_densities": [
+    2,
+    4
+  ],
+  "seed": 4013101
+}
