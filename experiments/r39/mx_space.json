@@ -1,0 +1,16 @@
+{
+  "branches": {
+    "dev": {
+      "roots": 128,
+      "trials": 20480
+    },
+    "fit": {
+      "roots": 768,
+      "trials": 122880
+    }
+  },
+  "upper": {
+    "calls": 78971,
+    "samples": 1024
+  }
+}
