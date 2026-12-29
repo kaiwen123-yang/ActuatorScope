@@ -1,5 +1,7 @@
 # ActuatorScope
 
+**AS-R39B20 · 2026-12-29**　[按三个科学问题组织联合验证](experiments/r39/research_questions.md)。以 B 为核心，单轴验证机理，整臂分别检验运动、承重、接触和受限牵引。对拉调姿只承担一项应用验证。本次为规划，未启动新实验。
+
 **AS-R39B19 · 2026-12-29**　[整臂研究复核与持续承重反例](experiments/r39/arm_review.md) · [联合算法及六路实验提案](experiments/r39/arm_protocol.md) · [论文与测量边界](experiments/r39/arm_prior.md)。本次只复算既有结果，未启动开发。最近的闭环试验仍是 [B18 传统控制仿真](experiments/r39/handover_results.md)，未过联合验收。
 
 见 [ABC 目标与执行顺序](experiments/r39/README.md)、[历史与原始分母](experiments/r39/history.md) 和 [R38 同前缀勘误](experiments/r38/prefix_u.md)。原始 U12 与 M 递归表须按更正值解释。正式封存、实物接入及新采集仍关闭。旧版的计划与暂停只对应当时批次。

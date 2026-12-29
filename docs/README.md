@@ -1,5 +1,7 @@
 # 先看当前问题，再查历史资料
 
+**AS-R39B20 · 2026-12-29**　[按三个科学问题组织联合验证](../experiments/r39/research_questions.md)。以 B 为核心，单轴验证机理，整臂分别检验运动、承重、接触和受限牵引。对拉调姿只承担一项应用验证。本次为规划，未启动新实验。
+
 **AS-R39B19 · 2026-12-29**　[整臂审查](../experiments/r39/arm_review.md) · [算法与实验提案](../experiments/r39/arm_protocol.md) · [文献对照](../experiments/r39/arm_prior.md)。本次没有启动开发。
 
 **现行入口**　[R39 联合研究与权限](../experiments/r39/README.md) · [AS-001 至 R37 证据及附件](../experiments/r38/history.md)。下文中的暂停、运行和计划按原日期理解，不据此启动旧任务。
