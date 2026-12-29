@@ -1,6 +1,6 @@
 # ActuatorScope
 
-**AS-R39DX48 · 2026-12-30**　[登记真值替换、测量时序与独立反馈调参](experiments/r39/dx_phase_plan.md)。验证估计误差与控制误差反转的原因。两种真值干预只用于诊断，另检验 local 快响应与神经低频修订。
+**AS-R39DX49 · 2026-12-30**　[重建延迟反馈的整段关节参考灵敏度](experiments/r39/dx_delayed_plan.md)。36 个独立父和三个动作时刻已完成数值检验。沿原指令零修正完全一致，单独求传播导数就已有错期风险。
 
 **研究约定**　[三项科学问题与实验分工](experiments/r39/research_questions.md) · [前期诊断](experiments/r39/arm_review.md) · [联合算法提案](experiments/r39/arm_protocol.md) · [文献对照](experiments/r39/arm_prior.md)
 
