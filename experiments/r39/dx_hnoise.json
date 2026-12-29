@@ -1,0 +1,24 @@
+{
+  "bank_ms_median": 2192.6112323999405,
+  "forecasts": 4019117,
+  "methods": [
+    "none",
+    "known_one",
+    "known9",
+    "inferred_one",
+    "inferred3",
+    "inferred9",
+    "inferred17",
+    "whiten9",
+    "whiten17",
+    "smaller9",
+    "multiple",
+    "local9",
+    "static9"
+  ],
+  "n": 120,
+  "seed": 4019121,
+  "slot": 15,
+  "tests": 198,
+  "trials": 12480
+}

@@ -1,6 +1,6 @@
 # ActuatorScope
 
-**AS-R39DX55 · 2026-12-30**　[隔离未来反馈噪声对整段严格通过率的影响](experiments/r39/dx_delayed_control.md)。750 ms 时提前知道真实噪声可达 90/96，拿掉未来噪声只剩 9/96。仅用实际报文的线性注意力方案通过 10/96，耗时仍超期。
+**AS-R39DX56 · 2026-12-30**　[把同一计划交给三条未见过的噪声后续](experiments/r39/dx_hnoise.md)。相同信息下九假设使严格通过从 19 增到 69/360。三条后续都过的只有 12/120，平均沿面力改善缩小。
 
 **研究约定**　[三项科学问题与实验分工](experiments/r39/research_questions.md) · [前期诊断](experiments/r39/arm_review.md) · [联合算法提案](experiments/r39/arm_protocol.md) · [文献对照](experiments/r39/arm_prior.md)
 
