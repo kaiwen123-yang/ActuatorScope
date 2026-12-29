@@ -1,0 +1,37 @@
+{
+  "lengths": [
+    15,
+    32
+  ],
+  "runs": {
+    "inverse": {
+      "first_truth": "2026-12-29T18:29:58+08:00",
+      "last_plan": "2026-12-29T18:29:58+08:00",
+      "summary": {
+        "legs": 512,
+        "methods": [
+          "prior",
+          "single",
+          "direct",
+          "response",
+          "iter3",
+          "response1",
+          "full3"
+        ],
+        "records": 3584,
+        "roots": 128
+      }
+    },
+    "longid": {
+      "first_truth": "2026-12-29T18:32:57+08:00",
+      "last_plan": "2026-12-29T18:32:57+08:00",
+      "summary": {
+        "calls": 105052,
+        "duplicate": 512,
+        "legs": 2048,
+        "prior_rows": 3584
+      }
+    }
+  },
+  "ten_duplicate": 512
+}
