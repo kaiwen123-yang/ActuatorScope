@@ -1,0 +1,17 @@
+{
+  "design_runs": 13068,
+  "logical_test": 1008,
+  "n": 36,
+  "policies": [
+    "nominal",
+    "nominal_screen",
+    "mean",
+    "mean_screen",
+    "stacked",
+    "stacked_screen"
+  ],
+  "seed": 4019681,
+  "step": 1e-07,
+  "test_runs": 700,
+  "tests": 40
+}

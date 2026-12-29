@@ -1,6 +1,6 @@
 # ActuatorScope
 
-**AS-R39DX81 · 2026-12-30**　[在连续软件时钟中联测 A、B 和 C 的实际发令](experiments/r39/dx_bank_clock.md)。自然运动读取四包的版本在 72 个新系统中有 67 个内环全按时，任务与时限 22 个，计入全部负担剩 2 个。两个强参照下均为 0。
+**AS-R39DX82 · 2026-12-30**　[锁定动作后用未见未来报文检验共同方向](experiments/r39/dx_multinoise.md)。已知仿真对象的诊断中，三情景共同约束的严格通过从标称的 21/72 到 40/72。两次都过且沿面改善超 0.01 N 只有 2/36 父。
 
 **研究约定**　[三项科学问题与实验分工](experiments/r39/research_questions.md) · [前期诊断](experiments/r39/arm_review.md) · [联合算法提案](experiments/r39/arm_protocol.md) · [文献对照](experiments/r39/arm_prior.md)
 
