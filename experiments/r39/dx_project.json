@@ -1,0 +1,14 @@
+{
+  "checks": 32,
+  "methods": [
+    "lp_neural",
+    "qp_neural",
+    "lp_split",
+    "qp_split",
+    "qp_multi",
+    "qp_split_physics"
+  ],
+  "n": 96,
+  "paired": 36,
+  "seed": 4015901
+}
