@@ -1,0 +1,20 @@
+{
+  "cases": [
+    "reference",
+    "lagged",
+    "weak",
+    "strong",
+    "spatial",
+    "absent",
+    "higher",
+    "lower",
+    "gain",
+    "conversion",
+    "sensor",
+    "rough"
+  ],
+  "n": 256,
+  "packets": 196608,
+  "root": 4018421,
+  "same_float32": 26345472
+}

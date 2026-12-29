@@ -1,0 +1,36 @@
+{
+  "comparisons": 1512,
+  "max_gap": 0.0,
+  "max_stream": 0.0,
+  "models": [
+    "earlier_plain_blind",
+    "earlier_gravity_blind",
+    "earlier_observer_blind",
+    "earlier_project_blind",
+    "earlier_old_observer_pair",
+    "ridge",
+    "observer_physics",
+    "plain",
+    "bias",
+    "filter",
+    "roll",
+    "features",
+    "latent",
+    "project",
+    "interaction",
+    "linked",
+    "linked_free",
+    "gate_roll",
+    "gate_features",
+    "gate_pair",
+    "gate_linked",
+    "gate_free"
+  ],
+  "n": 256,
+  "seed": 4018421,
+  "seeds": [
+    41101,
+    41102,
+    41103
+  ]
+}
