@@ -1,6 +1,6 @@
 # ActuatorScope
 
-**AS-R39MX19 · 2026-12-29**　[核验第一批六路结果与 tmux 自动执行链](experiments/r39/mx_summary.md)。32 个阶段已完成，1,764 项有效任务。B 为核心，三项主张仍需联合约束验证。设备与正式留出未开。
+**AS-R39DX0 · 2026-12-29**　[登记未知驱动下 B 的结构对照与 C 的全程时限](experiments/r39/dx_plan.md)。已恢复 D57 离线研究。固定 A、B、C，B 为核心。MX 为上一批，DX 以新签收为准。
 
 **研究约定**　[三项科学问题与实验分工](experiments/r39/research_questions.md) · [前期诊断](experiments/r39/arm_review.md) · [联合算法提案](experiments/r39/arm_protocol.md) · [文献对照](experiments/r39/arm_prior.md)
 

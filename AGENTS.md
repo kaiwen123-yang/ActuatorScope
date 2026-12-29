@@ -1,6 +1,6 @@
 # ActuatorScope 协作约定
 
-**AS-R39MX19 · 2026-12-29**　[核验第一批六路结果与 tmux 自动执行链](experiments/r39/mx_summary.md)。32 个阶段已完成，1,764 项有效任务。B 为核心，三项主张仍需联合约束验证。设备与正式留出未开。
+**AS-R39DX0 · 2026-12-29**　[登记未知驱动下 B 的结构对照与 C 的全程时限](experiments/r39/dx_plan.md)。已恢复 D57 离线研究。固定 A、B、C，B 为核心。MX 为上一批，DX 以新签收为准。
 
 **研究约定**　[三项科学问题与实验分工](experiments/r39/research_questions.md) · [前期诊断](experiments/r39/arm_review.md) · [联合算法提案](experiments/r39/arm_protocol.md) · [文献对照](experiments/r39/arm_prior.md)
 
@@ -10,7 +10,9 @@
 
 ## 当前交接优先级
 
-先看 [MX 首批结论](experiments/r39/mx_summary.md)、[完整运行与纠错路径](experiments/r39/mx_runbook.md)及 [日志](logs/daily/2026-12-29.md)。本批程序已结束。只查进度用 `bash tools/r39/mx_suite.sh status`。MX7 原 feedback 汇总失败，用 recheck 签收，新副本走 dualcheck。MX11 原 full3 实际重复十包，采用 full3_corrected。MX11 的 411/512 只对应 200 ms 仿真，不可替代 MX13–17 的恢复、失配及单流证据。公开文档核验用 `python -B tools/r39/mx_public.py`。不要用完成数签收算法，不自动重开旧任务。
+DX 已获准在 D57 离线并行推进。比较传统物理、普通时序和神经物理状态修订时，必须对齐可用历史、监督、控制律、预算和时钟。完整控制计至交还反馈与任务结束。旧 MX 签收不代表新任务或实物通过。
+
+先看 [MX 首批结论](experiments/r39/mx_summary.md)、[完整运行与纠错路径](experiments/r39/mx_runbook.md)及 [日志](logs/daily/2026-12-29.md)。MX 旧批程序已结束。只查进度用 `bash tools/r39/mx_suite.sh status`。MX7 原 feedback 汇总失败，用 recheck 签收，新副本走 dualcheck。MX11 原 full3 实际重复十包，采用 full3_corrected。MX11 的 411/512 只对应 200 ms 仿真，不可替代 MX13–17 的恢复、失配及单流证据。公开文档核验用 `python -B tools/r39/mx_public.py`。不要用完成数签收算法，不自动重开旧任务。
 
 先按 B20 区分三项科学主张与各任务的证明范围。B19 先导规模只适用于接触分项。MX 系列获准在 D57 开展并行离线仿真、既有开发数据核验、训练与联合算法开发。按最新登记和实际签收接续，实物与正式留出另行决定。保留无交接持续承重、名义接触刚度失配和峰值反例。区分位置指令约 20 Hz 的 PiPER-H 与 50 Hz 单轴示例。传感器作为输入或只作评分须声明。不得用记录中的未来目标、努力量或仿真真值代替反馈预演。在给定计划的条件回放中才可按约定提供目标。每项控制结论查同一算法在同一信息、预算和约束下的实发结果。
 
