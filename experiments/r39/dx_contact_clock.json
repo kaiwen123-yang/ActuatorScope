@@ -1,0 +1,15 @@
+{
+  "driver_count": 4,
+  "material_count": 3,
+  "methods": [
+    "physics",
+    "neural",
+    "noisy",
+    "early",
+    "early_noise"
+  ],
+  "n": 96,
+  "requests": 480,
+  "seed": 4017501,
+  "sensor": "joint position and current only"
+}

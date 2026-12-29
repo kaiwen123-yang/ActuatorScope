@@ -1,6 +1,6 @@
 # 在未知驱动与负载下改善运动和作用控制
 
-**AS-R39DX16 · 2026-12-29**　[重演接触控制并分离表面失配与反馈扰动](experiments/r39/dx_touch_control.md)。27648 次完整仿真。估力改善没有兑现为严格全程收益。已知物理参数而未知未来噪声时，先知机会诊断仍大量失败。
+**AS-R39DX17 · 2026-12-29**　[将压力、切向和逐轴负担纳入同一规划](experiments/r39/dx_press.md)。576 条件离线最保守组合严格通过 135，负担增加 423。另一 96 父提前一拍的接触求解超期 5、严格通过 15，仍非实物或硬实时。
 
 **研究约定**　[三项科学问题与实验分工](experiments/r39/research_questions.md) · [前期诊断](experiments/r39/arm_review.md) · [联合算法提案](experiments/r39/arm_protocol.md) · [文献对照](experiments/r39/arm_prior.md)
 
