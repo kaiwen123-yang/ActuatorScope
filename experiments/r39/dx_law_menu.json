@@ -1,0 +1,20 @@
+{
+  "checks": 211968,
+  "complete_cases": 0,
+  "known_materials": [
+    "linear",
+    "stiffen",
+    "spatial"
+  ],
+  "leaves": 92160,
+  "nonzero": 82944,
+  "seed": 4018104,
+  "shape": [
+    256,
+    3,
+    12,
+    10,
+    29
+  ],
+  "unavailable": 9216
+}
