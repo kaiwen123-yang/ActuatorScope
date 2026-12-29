@@ -1,12 +1,12 @@
 # ActuatorScope
 
-**AS-R39B17 · 2026-12-29**　[分离 Franka 承重与姿态并核验多轴运动和力预报](experiments/r39/support_results.md) · [六轴任务与独立测量](experiments/r39/arm_stop_results.md)。测量、预测与实际控制分开验收。下一项限六轴离线仿真。
+**AS-R39B18 · 2026-12-29**　[核验六轴承重交接后的实际发令与压力代价](experiments/r39/handover_results.md) · [Franka 承重诊断](experiments/r39/support_results.md)。实际发令仅在仿真对象上。压力跟踪改善伴随峰值与关节负担，未通过联合验收。
 
 见 [ABC 目标与执行顺序](experiments/r39/README.md)、[历史与原始分母](experiments/r39/history.md) 和 [R38 同前缀勘误](experiments/r38/prefix_u.md)。原始 U12 与 M 递归表须按更正值解释。正式封存、实物接入及新采集仍关闭。旧版的计划与暂停只对应当时批次。
 
 ## 当前研究入口
 
-[多轴运动与力的结果](experiments/r39/wholearm_results.md) · [ABC 与交接控制](experiments/r39/handover_plan.md)。固定质量和实际传力应单独更新。单电机用于机理与算法早期验证，控制收益由机械臂同条件验证。
+[多轴实测与小网络](experiments/r39/wholearm_results.md) · [目标与 ABC 方程](experiments/r39/handover_plan.md)。Franka 的质量标签不能代替实际作用。用相同控制器和感知权限检验不同 B，单列法向压力、峰值与逐轴代价。
 
 [BAM 停靠前史](experiments/r39/bam_return.csv)中，已知载荷与标定时，利用第一次平衡余量的解析对照可将第二次停靠绝对误差中位数从 43.30 降至 17.53 mrad。仅用单个先前平台估重力比时未见同等收益。
 

@@ -1,12 +1,12 @@
 # ActuatorScope 协作约定
 
-**AS-R39B17 · 2026-12-29**　[分离 Franka 承重与姿态并核验多轴运动和力预报](experiments/r39/support_results.md) · [六轴任务与独立测量](experiments/r39/arm_stop_results.md)。测量、预测与实际控制分开验收。下一项限六轴离线仿真。
+**AS-R39B18 · 2026-12-29**　[核验六轴承重交接后的实际发令与压力代价](experiments/r39/handover_results.md) · [Franka 承重诊断](experiments/r39/support_results.md)。实际发令仅在仿真对象上。压力跟踪改善伴随峰值与关节负担，未通过联合验收。
 
 见 [ABC 目标与执行顺序](experiments/r39/README.md)、[历史与原始分母](experiments/r39/history.md) 和 [R38 同前缀勘误](experiments/r38/prefix_u.md)。原始 U12 与 M 递归表须按更正值解释。正式封存、实物接入及新采集仍关闭。旧版的计划与暂停只对应当时批次。
 
 ## 当前交接优先级
 
-接续按 B17。物体质量与手部承担的作用必须分开。文件标签不代表全程承重，Franka 与 PiPER-H 不共享传感器权限。A 保留控制相关可辨识性和主动辨识，B 为部分可观测神经物理机电世界模型，C 为机制与动作双重干预及约束闭环。当前下一项限 [六轴离线仿真](experiments/r39/handover_plan.md)，未开实物、正式外检、预留历史、B7 或清理。
+按 B18、[Franka 实测](experiments/r39/support_results.md)、[多轴条件预报](experiments/r39/wholearm_results.md)与 [ABC 推导](experiments/r39/handover_plan.md)接续。物体参数和当前传力分开。A 控制相关的可辨识性与主动辨识，B 部分可观测的神经物理机电世界模型，C 机制与动作双重干预学习及约束闭环控制。以机械臂主验证，单轴作先验机理。B18 仅为传统物理六轴仿真，有负结果。设备、官方留出、主动试探、清理和旧电流任务均未开启。
 
 1. 先读 [M8 核算](experiments/r39/menu_verdict.md)、[科学审查](experiments/r39/joint_review.md) 和 [下一阶段草案](experiments/r39/next_design.md)。H8 是训练完成、后台未结束时的旧截面。M5 九图 320 项已经签收，换库 1/3、主动 4/5，均未通过。只读查询用 `bash tools/r39/menu_pipeline39.sh status`。不要把汇总成功解释为联合算法过关。
 2. 先区分 M5 纯位置、E 系列弹性外矩、单轴历史回放与六轴实测回放。保持 B 为核心，A 限制证据写入并决定是否需要主动辨识，C 检验机理动作交互、约束与真实控制后果。固定控制器换 B，再固定 B 换 C。区分预期读包与实收后的连续状态修订。相同可见信息须同决策。报告强物理、同历史时序、固定系数和去交互对照。
