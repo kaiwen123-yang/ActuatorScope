@@ -1,6 +1,6 @@
 # ActuatorScope
 
-**AS-R39DX28 · 2026-12-29**　[核对同预算调参后全程跟踪和估力的相反排序](experiments/r39/dx_servo_test.md)。新 256 父独立闭环中，observer_pair 的全段力 RMS 低于 raw_pair，高于纯物理双端点和 ridge。调参静力基准下严格联合仍为零。
+**AS-R39DX29 · 2026-12-29**　[成对检验切向控制的逐轴负担转移](experiments/r39/dx_spread.md)。撤掉第一轴的额外切向纠偏，可降低该轴轴矩。245 个原先仅第一轴增幅超过 5% 的条件中，34 个转移到其他轴。严格联合未过。
 
 **研究约定**　[三项科学问题与实验分工](experiments/r39/research_questions.md) · [前期诊断](experiments/r39/arm_review.md) · [联合算法提案](experiments/r39/arm_protocol.md) · [文献对照](experiments/r39/arm_prior.md)
 

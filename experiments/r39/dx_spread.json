@@ -1,0 +1,21 @@
+{
+  "checks": 16,
+  "comparisons": 448,
+  "decisions": 44928,
+  "flips": 45,
+  "maxerr": 0.0,
+  "n": 96,
+  "profiles": [
+    "linear",
+    "stiffen",
+    "spatial"
+  ],
+  "programs": [
+    "memory",
+    "rate",
+    "play",
+    "reversal"
+  ],
+  "runs": 7488,
+  "seed": 4018341
+}

@@ -1,0 +1,17 @@
+before,after,tolerance,n,first_only,retained_first,new_other,first_replaced,clear,also_task,to_J2,to_J3,to_J4,to_J5,to_J6
+boost,yaw,0.0,288,0,0,0,0,0,0,0,0,0,0,0
+boost,yaw,0.05,288,245,178,102,34,33,3,0,0,17,0,25
+boost,ends,0.0,288,0,0,0,0,0,0,0,0,0,0,0
+boost,ends,0.05,288,245,191,52,16,38,2,0,0,15,0,4
+boost,weighted,0.0,288,0,0,0,0,0,0,0,0,0,0,0
+boost,weighted,0.05,288,245,212,2,1,32,1,0,0,0,0,1
+physical,physical_yaw,0.0,288,0,0,0,0,0,0,0,0,0,0,0
+physical,physical_yaw,0.05,288,220,181,91,24,15,9,1,0,16,0,13
+physical,physical_all,0.0,288,0,0,0,0,0,0,0,0,0,0,0
+physical,physical_all,0.05,288,220,220,55,0,0,0,0,0,0,0,0
+neural,neural_all,0.0,288,0,0,0,0,0,0,0,0,0,0,0
+neural,neural_all,0.05,288,211,209,76,0,2,1,0,0,0,0,0
+neural_all,neural_cost,0.0,288,0,0,0,0,0,0,0,0,0,0,0
+neural_all,neural_cost,0.05,288,144,88,7,3,53,11,0,0,2,0,1
+neural_all,neural_limit,0.0,288,0,0,0,0,0,0,0,0,0,0,0
+neural_all,neural_limit,0.05,288,144,38,4,1,105,8,0,0,0,0,1
