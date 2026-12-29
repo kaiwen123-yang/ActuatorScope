@@ -1,0 +1,13 @@
+{
+  "groups": 48,
+  "joint_any": 0,
+  "n": 96,
+  "options": [
+    0.0,
+    -0.35,
+    0.35
+  ],
+  "root": 4018851,
+  "same_decisions": true,
+  "training_per_fold": 94
+}

@@ -1,6 +1,6 @@
 # 先看当前问题，再查历史资料
 
-**AS-R39DX50 · 2026-12-30**　[在同一批时变训练中对照报文与机电注意力](../experiments/r39/dx_temporal_attention.md)。新 192 父中相同注意力模型加机电信息后误差低 0.02776 N。和相同机电输入的 GRU 差值区间仍含零。
+**AS-R39DX51 · 2026-12-30**　[把探测动作的可行范围和可观测选择分开](../experiments/r39/dx_probe_bound.md)。保留同一后续控制时，两种额外脉冲在 288 项条件中都增加了至少一项负担。纵使事后挑选，平均力仍最多降低 0.00276 N。
 
 **研究约定**　[三项科学问题与实验分工](../experiments/r39/research_questions.md) · [前期诊断](../experiments/r39/arm_review.md) · [联合算法提案](../experiments/r39/arm_protocol.md) · [文献对照](../experiments/r39/arm_prior.md)
 
