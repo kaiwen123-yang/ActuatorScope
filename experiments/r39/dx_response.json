@@ -1,0 +1,11 @@
+{
+  "clipped_parents": 0,
+  "clipped_pulses": 0,
+  "comparisons": 105,
+  "finite_difference": 0.015,
+  "identity": 1.50938289644742e-14,
+  "n": 96,
+  "nonlinear_checks": 384,
+  "pulse_sweeps": 4992,
+  "seed": 4019311
+}
