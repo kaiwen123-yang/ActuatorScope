@@ -1,0 +1,45 @@
+{
+  "best_in_set": 0.058647721196390744,
+  "choices": [
+    0.0,
+    0.4,
+    -0.4
+  ],
+  "fixed_mean_error": 0.08738264170883665,
+  "goal": [
+    1.7021013807840881,
+    2.0,
+    2.0,
+    1.94609140625
+  ],
+  "materials": [
+    "linear",
+    "stiffen",
+    "spatial"
+  ],
+  "methods": [
+    "nominal",
+    "static",
+    "damped",
+    "balance",
+    "admittance",
+    "ridge",
+    "raw",
+    "gravity",
+    "full",
+    "observer",
+    "raw_pair",
+    "observer_pair"
+  ],
+  "paired": 420,
+  "parents": 256,
+  "programs": [
+    "memory",
+    "rate",
+    "play",
+    "reversal"
+  ],
+  "seed": 4017104,
+  "stream_max": 0.0,
+  "tries": 9216
+}

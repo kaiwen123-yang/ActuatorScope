@@ -1,0 +1,74 @@
+{
+  "checks": 48,
+  "cuts": [
+    15,
+    24,
+    34,
+    43
+  ],
+  "drivers": [
+    "memory",
+    "rate",
+    "play",
+    "reversal"
+  ],
+  "force_rms_between_densities": [
+    5.3348799392728314e-05,
+    0.00029059798785098967,
+    0.00031095135478928694
+  ],
+  "materials": [
+    "linear",
+    "stiffen",
+    "spatial"
+  ],
+  "replay_max": 0.0,
+  "rows": {
+    "cal": {
+      "clipped": 71,
+      "n": 384,
+      "no_contact": 0,
+      "parents": 192,
+      "saturated": 0
+    },
+    "check": {
+      "clipped": 57,
+      "n": 768,
+      "no_contact": 0,
+      "parents": 256,
+      "saturated": 0
+    },
+    "train": {
+      "clipped": 674,
+      "n": 8192,
+      "no_contact": 0,
+      "parents": 4096,
+      "saturated": 0
+    },
+    "tune": {
+      "clipped": 44,
+      "n": 384,
+      "no_contact": 0,
+      "parents": 192,
+      "saturated": 0
+    }
+  },
+  "seeds": {
+    "cal": [
+      4017103,
+      192
+    ],
+    "check": [
+      4017104,
+      256
+    ],
+    "train": [
+      4017101,
+      4096
+    ],
+    "tune": [
+      4017102,
+      192
+    ]
+  }
+}

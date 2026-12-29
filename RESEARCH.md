@@ -1,6 +1,6 @@
 # 在未知驱动与负载下改善运动和作用控制
 
-**AS-R39DX14 · 2026-12-29**　[在动作中查询驱动变化并核对自然取证](experiments/r39/dx_dynamics.md)。晚切点新增反馈显著降低作用误差，普通物理更新也受益。动态神经修订未稳定胜出。下一项为接触力与沿面运动。
+**AS-R39DX15 · 2026-12-29**　[从已辨识驱动转到未知表面接触力和分支后果](experiments/r39/dx_touch.md)。新 256 父，全段接触估力 0.0414 N，同损失 GRU 0.0578 N，物理观察器 0.0812 N。双未见沿面段仍输线性对照。待验完整控制。
 
 **研究约定**　[三项科学问题与实验分工](experiments/r39/research_questions.md) · [前期诊断](experiments/r39/arm_review.md) · [联合算法提案](experiments/r39/arm_protocol.md) · [文献对照](experiments/r39/arm_prior.md)
 
