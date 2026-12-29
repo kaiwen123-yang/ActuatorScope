@@ -1,0 +1,141 @@
+{
+  "errors": [
+    {
+      "mechanism": 0.0,
+      "method": "physical",
+      "response": 0.0,
+      "state": 0.0
+    },
+    {
+      "mechanism": 0.0,
+      "method": "local",
+      "response": 0.0,
+      "state": 0.0
+    },
+    {
+      "mechanism": 0.0,
+      "method": "ridge",
+      "response": 5.839773109528323e-14,
+      "state": 1.0658141036401503e-14
+    },
+    {
+      "mechanism": 0.0,
+      "method": "ridge_split",
+      "response": 6.650235917504688e-14,
+      "state": 8.18789480661053e-15
+    },
+    {
+      "mechanism": 1.1324882507324219e-06,
+      "method": "plain",
+      "response": 1.33514404296875e-05,
+      "state": 1.1920928955078125e-06
+    },
+    {
+      "mechanism": 9.5367431640625e-07,
+      "method": "bias",
+      "response": 7.62939453125e-06,
+      "state": 4.76837158203125e-07
+    },
+    {
+      "mechanism": 1.2516975402832031e-06,
+      "method": "filter",
+      "response": 7.62939453125e-06,
+      "state": 4.76837158203125e-07
+    },
+    {
+      "mechanism": 1.735985279083252e-06,
+      "method": "roll",
+      "response": 1.9073486328125e-05,
+      "state": 4.76837158203125e-07
+    },
+    {
+      "mechanism": 1.9073486328125e-06,
+      "method": "features",
+      "response": 1.9073486328125e-05,
+      "state": 7.152557373046875e-07
+    },
+    {
+      "mechanism": 1.017018803395331e-06,
+      "method": "latent",
+      "response": 2.288818359375e-05,
+      "state": 5.960464477539062e-07
+    },
+    {
+      "mechanism": 9.08970832824707e-07,
+      "method": "project",
+      "response": 1.9073486328125e-05,
+      "state": 5.364418029785156e-07
+    },
+    {
+      "mechanism": 1.862645149230957e-06,
+      "method": "interaction",
+      "response": 1.52587890625e-05,
+      "state": 5.960464477539062e-07
+    },
+    {
+      "mechanism": 9.685754776000977e-07,
+      "method": "linked",
+      "response": 1.9073486328125e-05,
+      "state": 5.960464477539062e-07
+    },
+    {
+      "mechanism": 1.9073486328125e-06,
+      "method": "linked_free",
+      "response": 2.6702880859375e-05,
+      "state": 4.76837158203125e-07
+    },
+    {
+      "mechanism": 3.0994415283203125e-06,
+      "method": "gate_roll",
+      "response": 9.5367431640625e-06,
+      "state": 5.364418029785156e-07
+    },
+    {
+      "mechanism": 4.500150680541992e-06,
+      "method": "gate_features",
+      "response": 7.62939453125e-06,
+      "state": 7.152557373046875e-07
+    },
+    {
+      "mechanism": 2.0489096641540527e-06,
+      "method": "gate_pair",
+      "response": 7.62939453125e-06,
+      "state": 5.960464477539062e-07
+    },
+    {
+      "mechanism": 9.5367431640625e-07,
+      "method": "gate_linked",
+      "response": 7.62939453125e-06,
+      "state": 4.76837158203125e-07
+    },
+    {
+      "mechanism": 1.4901161193847656e-06,
+      "method": "gate_free",
+      "response": 5.7220458984375e-06,
+      "state": 6.556510925292969e-07
+    }
+  ],
+  "packets": 1134,
+  "readers": [
+    "physical",
+    "local",
+    "ridge",
+    "ridge_split",
+    "plain",
+    "bias",
+    "filter",
+    "roll",
+    "features",
+    "latent",
+    "project",
+    "interaction",
+    "linked",
+    "linked_free",
+    "gate_roll",
+    "gate_features",
+    "gate_pair",
+    "gate_linked",
+    "gate_free"
+  ],
+  "seed": 41101
+}
