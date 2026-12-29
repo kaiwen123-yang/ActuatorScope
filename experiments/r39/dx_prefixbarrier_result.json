@@ -1,0 +1,9 @@
+{
+  "comparisons": 1040,
+  "episodes": 2304,
+  "grid_ms": 50,
+  "max_error": 1.687538997430238e-14,
+  "n": 96,
+  "seed": 4019641,
+  "tolerance": 1e-07
+}

@@ -1,6 +1,6 @@
 # ActuatorScope
 
-**AS-R39DX75 · 2026-12-30**　[核对提前规划的实时时钟并恢复完整汇总](experiments/r39/dx_issue.md)。九情景规划下一拍改令 0/72 赶上，改为 400 ms 提前量后全部按时计算，但内环还有 3 条错期。两个强对照均无严格改善。
+**AS-R39DX76 · 2026-12-30**　[推导首改时刻之前已不可挽回的负担下界](experiments/r39/dx_prefixbarrier.md)。新 96 父三种未来中，1250 ms 改令前已有 229/288 无法严格追平局部辨识，对单向反馈为 241/288。下界仅用于离线归因。
 
 **研究约定**　[三项科学问题与实验分工](experiments/r39/research_questions.md) · [前期诊断](experiments/r39/arm_review.md) · [联合算法提案](experiments/r39/arm_protocol.md) · [文献对照](experiments/r39/arm_prior.md)
 

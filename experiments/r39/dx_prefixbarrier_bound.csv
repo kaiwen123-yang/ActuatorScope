@@ -1,0 +1,17 @@
+method,reference,n,conditions,by_700,by_950,by_1000,by_1250,by_1350,by_2300,final_possible
+reserved,reserved,96,288,0,0,0,0,0,288,0
+reserved,pulse,96,288,0,0,0,91,114,215,0
+reserved,local,96,288,9,81,98,229,245,283,0
+reserved,positive,96,288,7,79,99,241,254,288,0
+pulse,reserved,96,288,0,0,0,227,241,279,0
+pulse,pulse,96,288,0,0,0,0,0,288,0
+pulse,local,96,288,9,81,98,257,263,288,0
+pulse,positive,96,288,7,79,99,260,266,288,0
+local,reserved,96,288,39,73,79,164,184,280,0
+local,pulse,96,288,39,62,64,137,153,266,0
+local,local,96,288,0,0,0,0,0,288,0
+local,positive,96,288,0,19,24,77,90,273,0
+positive,reserved,96,288,39,73,79,155,176,275,0
+positive,pulse,96,288,39,62,64,137,153,260,0
+positive,local,96,288,0,3,4,48,75,260,0
+positive,positive,96,288,0,0,0,0,0,288,0
