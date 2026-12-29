@@ -1,0 +1,24 @@
+{
+  "contrast_start_ms": 1000,
+  "contrast_stop_exclusive_ms": 2500,
+  "input_steps": 96768,
+  "maximum_prefix": 2.384185791015625e-07,
+  "methods": [
+    "physical",
+    "local",
+    "ridge_split",
+    "previous_smooth",
+    "plain",
+    "plain_pair",
+    "feature",
+    "feature_pair",
+    "coupled",
+    "coupled_pair",
+    "coupled_band",
+    "feature_band"
+  ],
+  "n": 192,
+  "test": 4019432,
+  "tests": 780,
+  "trials": 1536
+}

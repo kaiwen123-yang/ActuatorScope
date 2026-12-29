@@ -1,0 +1,76 @@
+{
+  "cells": [
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      1,
+      1
+    ],
+    [
+      1,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      1
+    ],
+    [
+      1,
+      1,
+      0
+    ],
+    [
+      1,
+      1,
+      1
+    ]
+  ],
+  "folds": {
+    "test": {
+      "clips": 88,
+      "integrator_pairs": 16,
+      "max_density_rms_N": 0.0001550127557362446,
+      "max_peak_N": 4.913689196410166,
+      "min_max_act_rad": 0.0011406916950542634,
+      "n": 192,
+      "rows": 96768,
+      "seed": 4019432,
+      "tracks": 1536
+    },
+    "train": {
+      "clips": 963,
+      "integrator_pairs": 16,
+      "max_density_rms_N": 0.00018217449103715718,
+      "max_peak_N": 4.311317274033733,
+      "min_max_act_rad": 0.001600602611160351,
+      "n": 1024,
+      "rows": 516096,
+      "seed": 4019431,
+      "tracks": 8192
+    }
+  },
+  "locked_prefixes": true,
+  "test_driver": [
+    "plateau",
+    "feedback_sensor",
+    "feedback",
+    "shifted"
+  ],
+  "train_driver": "smooth"
+}

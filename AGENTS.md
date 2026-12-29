@@ -1,6 +1,6 @@
 # ActuatorScope 协作约定
 
-**AS-R39DX67 · 2026-12-30**　[拆开压力修订方向、逐轴余量和材料信息](experiments/r39/dx_direction.md)。单向修订相对局部辨识同时降低平均力误差和峰值，严格联合 0/672。提前一拍可改善位置，不能据此认定主动辨识有益。
+**AS-R39DX68 · 2026-12-30**　[确认 B 的估力优势并找出持续动作效应反例](experiments/r39/dx_octet.md)。同训练对照 192 父，神经物理估力 RMS 0.08577 N，普通 GRU 0.11028 N，但持续驱动与命令交互误差更大。追加交叉平衡的开发检验。
 
 **研究约定**　[三项科学问题与实验分工](experiments/r39/research_questions.md) · [前期诊断](experiments/r39/arm_review.md) · [联合算法提案](experiments/r39/arm_protocol.md) · [文献对照](experiments/r39/arm_prior.md)
 
