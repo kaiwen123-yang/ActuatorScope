@@ -1,0 +1,29 @@
+{
+  "comparisons": 2304,
+  "min_identical_ms": 1357,
+  "n": 96,
+  "profiles": [
+    "level",
+    "softer",
+    "harder"
+  ],
+  "runs": 8064,
+  "seed": 4019390,
+  "tests": 595,
+  "variants": [
+    "balanced_fixed_0",
+    "local_fixed_0",
+    "local_fixed_1",
+    "balanced_fixed_1",
+    "balanced_fixed_2",
+    "balanced_fixed_-1",
+    "balanced_curve_0",
+    "balanced_curve_1",
+    "balanced_delay_0",
+    "balanced_delay_1",
+    "balanced_grid_0",
+    "balanced_packet_0",
+    "balanced_oracle_0",
+    "balanced_oracle_1"
+  ]
+}

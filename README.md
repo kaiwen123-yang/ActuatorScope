@@ -1,6 +1,6 @@
 # ActuatorScope
 
-**AS-R39DX66 · 2026-12-30**　[交叉改变驱动、接触面与已发命令来训练 B](experiments/r39/dx_octet_plan.md)。用独立历史分开自身动作、驱动变化和外载。固定八种网络训练方式，逐项比较机电特征、显式反演、成对效应和控制误差。
+**AS-R39DX67 · 2026-12-30**　[拆开压力修订方向、逐轴余量和材料信息](experiments/r39/dx_direction.md)。单向修订相对局部辨识同时降低平均力误差和峰值，严格联合 0/672。提前一拍可改善位置，不能据此认定主动辨识有益。
 
 **研究约定**　[三项科学问题与实验分工](experiments/r39/research_questions.md) · [前期诊断](experiments/r39/arm_review.md) · [联合算法提案](experiments/r39/arm_protocol.md) · [文献对照](experiments/r39/arm_prior.md)
 

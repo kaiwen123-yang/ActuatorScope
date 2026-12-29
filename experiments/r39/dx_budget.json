@@ -1,0 +1,42 @@
+{
+  "checks": {
+    "commands": 1.0186296250935811e-14,
+    "metrics": 2.1804780203638074e-13,
+    "n": 8
+  },
+  "n": 96,
+  "parameters": [
+    1.2,
+    0.46,
+    0.6,
+    0.0
+  ],
+  "scenes": [
+    "steady",
+    "servo",
+    "meter",
+    "torque",
+    "mixture",
+    "varying",
+    "feedback_sensor"
+  ],
+  "seed": 4019381,
+  "tests": 810,
+  "trials": 18816,
+  "versions": [
+    "base",
+    "unrestricted",
+    "slow05",
+    "late",
+    "positive",
+    "deadband",
+    "fixed",
+    "confidence",
+    "force_cap",
+    "point_clip",
+    "point",
+    "cumulative",
+    "cumulative_cap",
+    "cumulative_late"
+  ]
+}
