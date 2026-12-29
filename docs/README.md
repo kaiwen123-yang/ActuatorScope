@@ -1,6 +1,6 @@
 # 先看当前问题，再查历史资料
 
-**AS-R39DX49 · 2026-12-30**　[重建延迟反馈的整段关节参考灵敏度](../experiments/r39/dx_delayed_plan.md)。36 个独立父和三个动作时刻已完成数值检验。沿原指令零修正完全一致，单独求传播导数就已有错期风险。
+**AS-R39DX50 · 2026-12-30**　[在同一批时变训练中对照报文与机电注意力](../experiments/r39/dx_temporal_attention.md)。新 192 父中相同注意力模型加机电信息后误差低 0.02776 N。和相同机电输入的 GRU 差值区间仍含零。
 
 **研究约定**　[三项科学问题与实验分工](../experiments/r39/research_questions.md) · [前期诊断](../experiments/r39/arm_review.md) · [联合算法提案](../experiments/r39/arm_protocol.md) · [文献对照](../experiments/r39/arm_prior.md)
 
