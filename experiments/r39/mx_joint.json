@@ -1,0 +1,18 @@
+{
+  "decision_lock": "2026-12-29T19:04:39+08:00",
+  "first_execution": "2026-12-29T19:04:39+08:00",
+  "first_prefix": "2026-12-29T19:04:21+08:00",
+  "pre_lock": "2026-12-29T19:04:21+08:00",
+  "replay_items": 6144,
+  "summary": {
+    "branches": 16384,
+    "combinations": 12,
+    "inputs": [
+      0.5,
+      1.5
+    ],
+    "pairs": 24,
+    "roots": 128,
+    "seed": 3996201
+  }
+}
