@@ -1,6 +1,6 @@
 # 先看当前问题，再查历史资料
 
-**AS-R39DX7 · 2026-12-29**　[让 B 表达未建模的指令整形](../experiments/r39/dx_shape.md)。第二轮 66048 条合成分支已签收，平滑整形与硬方程对照已登记。重训和响应检验进行中，无实物。
+**AS-R39DX8 · 2026-12-29**　[分开验证多模型控制与提前一拍求解](../experiments/r39/dx_clock.md)。64 父的软件计时中提前一拍无超期，严格通过 29。另一批死区控制多模型通过 25/48，不合并成一次成绩。
 
 **研究约定**　[三项科学问题与实验分工](../experiments/r39/research_questions.md) · [前期诊断](../experiments/r39/arm_review.md) · [联合算法提案](../experiments/r39/arm_protocol.md) · [文献对照](../experiments/r39/arm_prior.md)
 

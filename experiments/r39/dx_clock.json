@@ -1,0 +1,14 @@
+{
+  "cadence_ms": 50,
+  "excluded": "sensor transport and low-level communication",
+  "method": "paired",
+  "parents": 64,
+  "seed": 4015131,
+  "training_seed": 40401,
+  "versions": [
+    "serial",
+    "latest",
+    "lead13",
+    "lead12"
+  ]
+}

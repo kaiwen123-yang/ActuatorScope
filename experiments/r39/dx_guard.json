@@ -1,0 +1,29 @@
+{
+  "code_check": "known excludes reversal; switch only sees pre-change gains",
+  "controllers": [
+    "memory",
+    "smooth",
+    "hard",
+    "route",
+    "telemetry",
+    "paired",
+    "privileged",
+    "two",
+    "three",
+    "start12",
+    "start13",
+    "last1",
+    "known"
+  ],
+  "feedback": 0.18,
+  "parents": 48,
+  "prep_packets": 9,
+  "programs": [
+    "memory",
+    "rate",
+    "play",
+    "reversal",
+    "switch"
+  ],
+  "seed": 4015111
+}
