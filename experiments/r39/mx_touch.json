@@ -1,0 +1,23 @@
+{
+  "count": 90,
+  "first_execution": "2026-12-29T18:35:23+08:00",
+  "locked": "2026-12-29T18:35:23+08:00",
+  "probe": [
+    288,
+    0,
+    0
+  ],
+  "risk": [
+    288,
+    0,
+    0
+  ],
+  "selected": {
+    "comparisons": 378,
+    "legs": 31104,
+    "policies": 43,
+    "readings": 6,
+    "select": 384,
+    "test_parents": 96
+  }
+}
