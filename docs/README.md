@@ -1,6 +1,6 @@
 # 先看当前问题，再查历史资料
 
-**AS-R39DX9 · 2026-12-29**　[新驱动上的等数据重训与强物理对照](../experiments/r39/dx_shaperesults.md)。192 父五程序。限速和死区组作用电流误差原物理 10.27、平滑物理 4.08、神经修订 3.76、硬方程物理 3.42 mA。保留反向速度失配。
+**AS-R39DX10 · 2026-12-29**　[核算主动探测代价与突变后的实际修订](../experiments/r39/dx_active.md)。额外脉冲计入全程后五组各 0/96 合格。双向预防能改善突变损失，单模型后续重算又可能破坏收益。
 
 **研究约定**　[三项科学问题与实验分工](../experiments/r39/research_questions.md) · [前期诊断](../experiments/r39/arm_review.md) · [联合算法提案](../experiments/r39/arm_protocol.md) · [文献对照](../experiments/r39/arm_prior.md)
 

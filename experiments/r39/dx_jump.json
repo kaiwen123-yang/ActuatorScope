@@ -1,0 +1,52 @@
+{
+  "calibration": {
+    "n": 96,
+    "over": 1,
+    "rank": 93,
+    "seed": 4015401,
+    "threshold": 0.0
+  },
+  "events": [
+    "unchanged",
+    "early_drop",
+    "early_rise",
+    "too_late"
+  ],
+  "evidence_at": 1000,
+  "first_new": 1050,
+  "guard": [
+    [
+      0,
+      1.0
+    ],
+    [
+      850,
+      0.76
+    ],
+    [
+      950,
+      0.83
+    ],
+    [
+      900,
+      1.17
+    ]
+  ],
+  "n": 96,
+  "policies": [
+    "stable_only_fixed",
+    "stable_only_cancel",
+    "stable_only_recompute",
+    "drop_conservative_fixed",
+    "drop_conservative_cancel",
+    "drop_conservative_recompute",
+    "both_signs_fixed",
+    "both_signs_cancel",
+    "both_signs_recompute"
+  ],
+  "programs": [
+    "memory",
+    "play"
+  ],
+  "seed": 4015403
+}

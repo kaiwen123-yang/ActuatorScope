@@ -1,0 +1,38 @@
+{
+  "arms": [
+    "natural",
+    "pulse",
+    "mute"
+  ],
+  "controls": [
+    "smooth",
+    "hard",
+    "paired",
+    "physics2",
+    "mixed2",
+    "mixed3",
+    "sensor2",
+    "early2"
+  ],
+  "density": [
+    2,
+    4
+  ],
+  "masking_ms": [
+    250,
+    300,
+    350,
+    400
+  ],
+  "n": 96,
+  "pairs": 140,
+  "programs": [
+    "memory",
+    "rate",
+    "play",
+    "reversal",
+    "switch"
+  ],
+  "seed": 4015201,
+  "training": 40401
+}

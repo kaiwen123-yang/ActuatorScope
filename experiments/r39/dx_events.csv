@@ -1,0 +1,13 @@
+law,plan,n,fired,right_sign,gain_error_if_observed,changed,rescued,lost,early_failed
+unchanged,stable_only,96,0,0,,0,0,0,20
+unchanged,drop_conservative,96,0,0,,0,0,0,26
+unchanged,both_signs,96,0,0,,0,0,0,24
+early_drop,stable_only,96,96,96,0.026821122456090706,80,12,2,43
+early_drop,drop_conservative,96,96,96,0.026821122456090706,77,7,14,32
+early_drop,both_signs,96,96,96,0.026821122456090706,79,1,15,36
+early_rise,stable_only,96,96,96,0.03383235707233854,82,14,3,47
+early_rise,drop_conservative,96,96,96,0.03383235707233854,83,12,1,54
+early_rise,both_signs,96,96,96,0.03400768215333838,78,6,10,47
+too_late,stable_only,96,0,0,,0,0,0,20
+too_late,drop_conservative,96,0,0,,0,0,0,26
+too_late,both_signs,96,0,0,,0,0,0,24
