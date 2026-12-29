@@ -1,6 +1,6 @@
 # 在未知驱动与负载下改善运动和作用控制
 
-**AS-R39DX73 · 2026-12-30**　[核查联合控制的可行空间并让新增报文参与选令](experiments/r39/dx_jointmodel.md)。七条计划中仅 36/288 场景存在严格改善，对两种强反馈为零。自然追加四包能辨 244/288，主动动作未确认提高识别率。
+**AS-R39DX74 · 2026-12-30**　[把新增证据的收益拆成获得和失去的实际动作](experiments/r39/dx_banktest.md)。追加四包改变 213/288 次方案，新增 5 次严格合格、丢失 4 次。相对同 B 在三个候选内事后穷举仅有 14/288 个机会。
 
 **研究约定**　[三项科学问题与实验分工](experiments/r39/research_questions.md) · [前期诊断](experiments/r39/arm_review.md) · [联合算法提案](experiments/r39/arm_protocol.md) · [文献对照](experiments/r39/arm_prior.md)
 

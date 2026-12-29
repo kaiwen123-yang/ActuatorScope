@@ -1,0 +1,13 @@
+menu,reference,n,conditions,options,force,motion,task,joint,above01,no_force,lost_position,lost_contact,lost_load,all_three,best_fixed,perfect_information,possible_increment,parents_with_increment,conditions_one_channel,conditions_one_axis,min_channel_median,min_axis_median
+plans,reserved,96,288,7,196,173,164,36,4,92,23,9,128,1,30,36,6,6,32,42,3.0,2.0
+plans,adaptive,96,288,7,145,75,71,18,1,143,70,4,53,0,18,18,0,0,13,16,3.0,2.0
+plans,local,96,288,7,128,19,5,0,0,160,109,14,5,0,0,0,0,0,0,0,8.0,4.0
+plans,positive,96,288,7,121,17,0,0,0,167,104,17,0,0,0,0,0,0,0,0,,
+natural,reserved,96,288,3,235,201,188,14,1,53,34,13,174,0,13,14,1,1,27,50,3.0,2.0
+pulse,reserved,96,288,3,66,52,47,1,1,222,14,5,46,0,1,1,0,0,0,3,8.0,4.0
+natural,pulse_only,96,288,3,247,181,166,0,0,41,66,15,166,0,0,0,0,0,5,7,7.0,4.0
+pulse,pulse_only,96,288,3,237,211,201,19,1,51,26,10,182,0,16,19,3,3,31,49,3.0,2.0
+natural,local,96,288,3,132,29,7,0,0,156,103,22,7,0,0,0,0,0,0,0,9.0,4.0
+pulse,local,96,288,3,96,14,3,0,0,192,82,11,3,0,0,0,0,0,0,0,12.0,5.0
+natural,positive,96,288,3,119,22,2,0,0,169,97,20,2,0,0,0,0,0,0,0,9.5,5.0
+pulse,positive,96,288,3,87,10,0,0,0,201,77,10,0,0,0,0,0,0,0,0,,

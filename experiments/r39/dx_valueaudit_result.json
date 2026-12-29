@@ -1,0 +1,11 @@
+{
+  "parents_per_study": 96,
+  "registries": 2,
+  "scenarios": [
+    0.0,
+    -0.16,
+    0.16
+  ],
+  "threshold": 1e-07,
+  "verified": 12
+}

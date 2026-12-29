@@ -1,0 +1,25 @@
+{
+  "conditions": [
+    0.0,
+    -0.16,
+    0.16
+  ],
+  "interventions": 3378,
+  "logical": 5760,
+  "methods": [
+    "reserved",
+    "mask",
+    "read",
+    "known",
+    "pulse_only",
+    "pulse_mask",
+    "pulse_read",
+    "pulse_known",
+    "local",
+    "positive"
+  ],
+  "n": 96,
+  "physical_simulations": 5682,
+  "seed": 4019611,
+  "tests": 77
+}

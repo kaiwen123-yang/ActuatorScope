@@ -1,0 +1,13 @@
+preparation,reference,group,conditions,switched,masked,read,gained,lost,retained,known
+natural,reserved,all,288,213,9,10,5,4,5,13
+natural,reserved,correct,241,178,5,9,5,1,4,9
+natural,reserved,wrong,47,35,4,1,0,3,1,4
+natural,pulse_only,all,288,213,0,0,0,0,0,0
+natural,pulse_only,correct,241,178,0,0,0,0,0,0
+natural,pulse_only,wrong,47,35,0,0,0,0,0,0
+pulse,reserved,all,288,221,0,1,1,0,0,1
+pulse,reserved,correct,243,183,0,1,1,0,0,1
+pulse,reserved,wrong,45,38,0,0,0,0,0,0
+pulse,pulse_only,all,288,221,9,11,7,5,4,15
+pulse,pulse_only,correct,243,183,5,9,5,1,4,9
+pulse,pulse_only,wrong,45,38,4,2,2,4,0,6

@@ -1,0 +1,9 @@
+reference,preparation,n,conditions,any,all_three,large
+reserved,natural,96,288,14,0,1
+reserved,pulse,96,288,1,0,1
+pulse_only,natural,96,288,0,0,0
+pulse_only,pulse,96,288,19,0,1
+local,natural,96,288,0,0,0
+local,pulse,96,288,0,0,0
+positive,natural,96,288,0,0,0
+positive,pulse,96,288,0,0,0
