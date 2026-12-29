@@ -1,0 +1,70 @@
+{
+  "counts_columns": [
+    "legs",
+    "reference_limited",
+    "overrequest",
+    "joint_limit"
+  ],
+  "hardware": false,
+  "sensitivity": {
+    "additional": 2304,
+    "axes": {
+      "different_suffix": 0,
+      "maximum": [
+        0.0008780736397988598,
+        0.0025494575668396635,
+        0.0001687689713701923,
+        0.001595071193787545
+      ],
+      "n": 256
+    },
+    "refined": 1504,
+    "unique_cells": 4608
+  },
+  "simulation": true,
+  "totals": {
+    "brake": [
+      2304,
+      1352,
+      0,
+      0
+    ],
+    "lift": [
+      7680,
+      4578,
+      0,
+      0
+    ],
+    "pad": [
+      5760,
+      41,
+      0,
+      0
+    ],
+    "pull": [
+      2560,
+      178,
+      0,
+      0
+    ]
+  },
+  "wave": {
+    "parents": {
+      "axis": 4096,
+      "brake": 64,
+      "lift": 64,
+      "pad": 32,
+      "pull": 64,
+      "train": 512
+    },
+    "records": {
+      "axis": 204800,
+      "brake": 2304,
+      "lift": 7680,
+      "pad": 5760,
+      "pull": 2560,
+      "train": 12288
+    },
+    "units": "axis: policy rows; others: complete trajectories"
+  }
+}
