@@ -1,0 +1,25 @@
+{
+  "fits": 27,
+  "groups": [
+    "memory",
+    "rate",
+    "play",
+    "reversal",
+    "switch"
+  ],
+  "models": [
+    "memory",
+    "smooth",
+    "hard",
+    "route",
+    "telemetry",
+    "paired",
+    "privileged",
+    "gru_joint",
+    "joint",
+    "gru",
+    "raw"
+  ],
+  "paired": 480,
+  "parents": 192
+}

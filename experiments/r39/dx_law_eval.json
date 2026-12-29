@@ -1,0 +1,30 @@
+{
+  "n": 192,
+  "order": [
+    "memory",
+    "smooth",
+    "hard",
+    "route_40401",
+    "route_40402",
+    "route_40403",
+    "telemetry_40401",
+    "telemetry_40402",
+    "telemetry_40403",
+    "paired_40401",
+    "paired_40402",
+    "paired_40403",
+    "privileged_40401",
+    "privileged_40402",
+    "privileged_40403"
+  ],
+  "programs": [
+    "memory",
+    "rate",
+    "play",
+    "reversal",
+    "switch"
+  ],
+  "replay_error": 1.0613732115416497e-13,
+  "root": 4014104,
+  "tests": 32
+}

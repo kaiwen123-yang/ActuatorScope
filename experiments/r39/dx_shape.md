@@ -33,6 +33,8 @@ $$
 
 ## 复算
 
+DX9 更正。下面保留 DX7 的历史启动记录。旧 dxshapefit 汇总字段名有误，新复算跳过该图及其连接，在 dxlearnrate 后按 [新评分和训练入口](dx_shaperesults.md) 使用 dxnewfit。
+
 先按 DX1 准备数值对象。使用 [前置检查与切线生成](../../tools/r39/mx_dxmixture.py) 和 [训练任务](../../tools/r39/mx_dxlearnrate.py)。先启动 dxshape，再创建前两个连接。待 dxmixture 包装出现后再建最后一个连接。后一图只在前置图签收且包装成功后开放，无固定完成时间。验收命令在各图终止后执行。
 
 ```bash
