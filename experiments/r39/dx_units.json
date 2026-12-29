@@ -1,0 +1,27 @@
+{
+  "command_gap": 1.5543122344752192e-15,
+  "max_peak_current_difference_A": 1.6092351033994774,
+  "min_peak_current_difference_A": 0.5713476483814697,
+  "motion_force_gap": 2.4584778657299466e-12,
+  "n": 240,
+  "nominal_peak_gap": 0.0,
+  "packet_gap": 3.743672039036028e-13,
+  "replayed": 480,
+  "rescaled_current_gap": 4.1888714719107156e-13,
+  "rescaled_load_gap": 7.66053886991358e-15,
+  "scales": [
+    1.0,
+    0.9,
+    1.1
+  ],
+  "scored_until_ms": 3100,
+  "seed": 4019201,
+  "signed_replays": 80,
+  "simulation_ms": 2900,
+  "start_ms": 1500,
+  "sub": [
+    2,
+    4
+  ],
+  "tolerance": 0.85
+}

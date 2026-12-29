@@ -1,6 +1,6 @@
 # ActuatorScope
 
-**AS-R39DX26 · 2026-12-29**　[复验机电平衡公式并冻结十一种状态读出](experiments/r39/dx_balance_fit.md)。33 次同预算训练中，观察器修订比单看任务更准，末层投影暂未获得额外优势。新驱动和新反馈另用开发根检验。
+**AS-R39DX27 · 2026-12-29**　[给出未知电流标尺下的观测等价反例](experiments/r39/dx_units.md)。限定在电流标尺等三项都未知的仿真，运动与力可完全相同，真实安培数仍不同。原有已知标尺的试验保留。
 
 **研究约定**　[三项科学问题与实验分工](experiments/r39/research_questions.md) · [前期诊断](experiments/r39/arm_review.md) · [联合算法提案](experiments/r39/arm_protocol.md) · [文献对照](experiments/r39/arm_prior.md)
 
