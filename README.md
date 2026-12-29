@@ -1,6 +1,6 @@
 # ActuatorScope
 
-**AS-R39DX5 · 2026-12-29**　[把回程和竞争峰值同时纳入控制](experiments/r39/dx_control.md)。48 个先导父中，已知程序严格通过 39，未见限速 26，非对称死区 0，晚突变 1。没有证明未知驱动下的完整收益。
+**AS-R39DX6 · 2026-12-29**　[同一反馈历史下比较 GRU、物理辨识和神经物理修订](experiments/r39/dx_prediction.md)。192 父、七种程序、17 法。联合训练对 GRU 和机电递推均有效。小网络对已知方程有增量，未解决未知驱动的形状失配。
 
 **研究约定**　[三项科学问题与实验分工](experiments/r39/research_questions.md) · [前期诊断](experiments/r39/arm_review.md) · [联合算法提案](experiments/r39/arm_protocol.md) · [文献对照](experiments/r39/arm_prior.md)
 

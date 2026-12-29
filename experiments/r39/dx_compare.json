@@ -1,0 +1,60 @@
+{
+  "contrasts": 540,
+  "families": [
+    "nominal",
+    "affine",
+    "lag",
+    "memory",
+    "rate",
+    "play",
+    "switch"
+  ],
+  "fits": 41,
+  "methods": [
+    "m0",
+    "gn3",
+    "wide",
+    "raw",
+    "gru",
+    "residual",
+    "structured",
+    "joint",
+    "gru_joint",
+    "online",
+    "integer",
+    "readings",
+    "effects",
+    "diagonal",
+    "multitask",
+    "shared",
+    "weak"
+  ],
+  "norm": "component RMS per parent then arithmetic mean",
+  "parents": 192,
+  "rows": 2448,
+  "seed": 4011104,
+  "supervised": "development only",
+  "units": [
+    "angle_mrad",
+    "current_A",
+    "velocity_rad_s",
+    "shaft_Nm",
+    "load_N",
+    "loadZ_N",
+    "peak_A",
+    "peak_Nm",
+    "rms_A",
+    "rms_Nm",
+    "tip_mm"
+  ],
+  "unknown": [
+    "rate",
+    "play",
+    "switch"
+  ],
+  "windows": [
+    200,
+    550,
+    1650
+  ]
+}
