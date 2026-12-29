@@ -1,0 +1,26 @@
+{
+  "comparisons": 150,
+  "from_existing_receipts": true,
+  "methods": [
+    "unchanged",
+    "true_linear",
+    "true_cone",
+    "blind_noise",
+    "static",
+    "local",
+    "attention_linear",
+    "attention",
+    "reserve",
+    "readouts",
+    "sensors",
+    "all"
+  ],
+  "n": 96,
+  "seed": 4019104,
+  "starts": [
+    10,
+    15,
+    20
+  ],
+  "trials": 6912
+}

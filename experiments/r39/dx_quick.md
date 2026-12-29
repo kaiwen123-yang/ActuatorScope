@@ -33,7 +33,7 @@ AS-R39DX52 · [接触前向内核](../../tools/r39/dx_stepread.cpp) · [局部�
 
 ```bash
 bash tools/r39/mx_tmux.sh dxquickcheck --workers 1 --gpus 0
-python -B tools/r39/dx_after.py start dxquickcheck,dxphasecal,dxphasetest,dxhcontrol dxrateclock 8 0
+python -B tools/r39/dx_after.py start dxquickcheck,dxphasecal,dxphasetest,dxhfixed dxrateclock 8 0
 for g in dxquickcheck dxrateclock
 do
   python -B tools/r39/mx_flow.py verify "$g"

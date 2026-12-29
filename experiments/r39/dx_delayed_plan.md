@@ -38,12 +38,14 @@ $$
 
 ## 复算
 
+DX55 更正，使用 [dxhfixed 汇总入口](dx_delayed_control.md) 保留仿真程序并显式引入统计分布。
+
 完成 dxpress、dxcache、dxduocontrol 后执行。实际 D57 为减少计时争用还等待 dxstreamclock。
 
 ```bash
 bash tools/r39/mx_tmux.sh dxhcheck --workers 1 --gpus 0
-python -B tools/r39/dx_after.py start dxhcheck,dxstreamclock dxhcontrol 7 0
-for g in dxhcheck dxhcontrol
+python -B tools/r39/dx_after.py start dxhcheck,dxstreamclock dxhfixed 7 0
+for g in dxhcheck dxhfixed
 do
   python -B tools/r39/mx_flow.py verify "$g"
 done
