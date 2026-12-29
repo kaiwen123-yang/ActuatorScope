@@ -1,5 +1,7 @@
 # 先看当前问题，再查历史资料
 
+**AS-R39B19 · 2026-12-29**　[整臂审查](../experiments/r39/arm_review.md) · [算法与实验提案](../experiments/r39/arm_protocol.md) · [文献对照](../experiments/r39/arm_prior.md)。本次没有启动开发。
+
 **现行入口**　[R39 联合研究与权限](../experiments/r39/README.md) · [AS-001 至 R37 证据及附件](../experiments/r38/history.md)。下文中的暂停、运行和计划按原日期理解，不据此启动旧任务。
 
 

@@ -1,10 +1,12 @@
 # ActuatorScope
 
-**AS-R39B18 · 2026-12-29**　[核验六轴承重交接后的实际发令与压力代价](experiments/r39/handover_results.md) · [Franka 承重诊断](experiments/r39/support_results.md)。实际发令仅在仿真对象上。压力跟踪改善伴随峰值与关节负担，未通过联合验收。
+**AS-R39B19 · 2026-12-29**　[整臂研究复核与持续承重反例](experiments/r39/arm_review.md) · [联合算法及六路实验提案](experiments/r39/arm_protocol.md) · [论文与测量边界](experiments/r39/arm_prior.md)。本次只复算既有结果，未启动开发。最近的闭环试验仍是 [B18 传统控制仿真](experiments/r39/handover_results.md)，未过联合验收。
 
 见 [ABC 目标与执行顺序](experiments/r39/README.md)、[历史与原始分母](experiments/r39/history.md) 和 [R38 同前缀勘误](experiments/r38/prefix_u.md)。原始 U12 与 M 递归表须按更正值解释。正式封存、实物接入及新采集仍关闭。旧版的计划与暂停只对应当时批次。
 
 ## 当前研究入口
+
+**先看一条失败记录。** 保持载荷、没有交接时，B18 的名义接触模型在增益 0.90 的父 15 上，持续更新将后段峰值由 1.34 N 推到 4.77 N。交接时，同一增益、名义观测下，900 N/m 组 8/8 改善压力 RMS，1,200 N/m 组 0/8 改善。分组仅作诊断。下一步先把接触标尺、驱动误差和反馈动态分开，再验证 B 能否在相同强控制下改善力、运动及负担。单电机用于机理与前验，机械臂承担主要验证。
 
 [多轴实测与小网络](experiments/r39/wholearm_results.md) · [目标与 ABC 方程](experiments/r39/handover_plan.md)。Franka 的质量标签不能代替实际作用。用相同控制器和感知权限检验不同 B，单列法向压力、峰值与逐轴代价。
 
@@ -24,7 +26,7 @@
 - **控制。** [M5 的 8,192 个独立仿真父](experiments/r39/menu_verdict.md)中，早换载主动相对同库直接的合格跟踪改善多 0.02491 mrad，增负担多 1.556 个百分点。晚换载该改善差为 −0.06689 mrad。换库 1/3、主动 4/5，均未过关。后台已于 00:53:52 读取[最终签收](experiments/r39/motion_closed.json)。
 - **下一步仅为提案。** 接合后让同一控制器利用真正到达的报文更新状态，先检查还有哪些合格控制，再分离 B 的独立收益。第一部分保留 AK60-6 与 PiPER-H。实物独立估力、六轴控制收益和正式外检未完成。T-RO 是研究深度目标，尚无投稿决定。
 
-[本轮逐项记录](experiments/r39/README.md) · [代码](tools/r39/) · [当日日志](logs/daily/2026-12-28.md) · [长期规划](docs/09_研究主线与执行计划.md) · [接续规则](AGENTS.md)
+[本轮逐项记录](experiments/r39/README.md) · [代码](tools/r39/) · [当日日志](logs/daily/2026-12-29.md) · [长期规划](docs/09_研究主线与执行计划.md) · [接续规则](AGENTS.md)
 
 ## R37 及更早记录，按原日期理解
 
