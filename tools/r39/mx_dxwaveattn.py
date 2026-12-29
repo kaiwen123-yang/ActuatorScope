@@ -1,10 +1,10 @@
 """Two causal attention baselines under the identical paired-data substitution.
 Select neither model nor checkpoint from test data. Use both settings and all three seeds.
 """
-from mx_dxwavescore import *
+from mx_dxwavecheck import *
 from mx_dxattention import AttentionControl
-WA_FILES=W_SCORE+("mx_dxwavescore.py","mx_dxattention.py",
-    DIR/"dxattention/summary/done.json",DIR/"dxwavescore/summary/done.json")
+WA_FILES=CHECK_F+("mx_dxwavecheck.py","mx_dxattention.py",
+    DIR/"dxattention/summary/done.json",DIR/"dxwavecheck/summary/done.json")
 WA_KINDS=("plain","gate_features")
 
 def attention_name(style,kind,seed):
@@ -37,7 +37,7 @@ def analyse_attention(out):
         goal=d["act"][...,32]*2.
         del d
         values={}
-        with np.load(verify(DIR/"dxwavescore/summary")/(label+"_parent_metrics.npz"))as table:
+        with np.load(verify(DIR/"dxwavecheck/summary")/(label+"_parent_metrics.npz"))as table:
             for k in table:values[k]=table[k]
         for (style,k),directory in jobs.items():
             metrics=[]
@@ -78,7 +78,7 @@ def analyse_attention(out):
            fits={k:json.loads((dep(k)/"result.json").read_text())for k in json.loads(os.environ["MX_DEPS"])if k.startswith("fit_")}))
 
 def plan():
-    verify_graph("dxattention",True);verify_graph("dxwavescore",True)
+    verify_graph("dxattention",True);verify_graph("dxwavecheck",True)
     jobs={}
     for s in PSEED:
         for k in WA_KINDS:

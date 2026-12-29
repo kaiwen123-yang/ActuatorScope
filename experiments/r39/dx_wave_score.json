@@ -1,0 +1,31 @@
+{
+  "maximum_prefix_error": 4.76837158203125e-07,
+  "models": [
+    "plain",
+    "filter",
+    "gate_features",
+    "gate_pair",
+    "gate_linked",
+    "gate_free",
+    "ridge_split"
+  ],
+  "origins": [
+    4018513,
+    4018902
+  ],
+  "parents": [
+    256,
+    192
+  ],
+  "seeds": [
+    41101,
+    41102,
+    41103
+  ],
+  "tests": 1620,
+  "variants": [
+    "previous",
+    "plateau",
+    "smooth"
+  ]
+}

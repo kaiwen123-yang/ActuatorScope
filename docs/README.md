@@ -1,6 +1,6 @@
 # 先看当前问题，再查历史资料
 
-**AS-R39DX46 · 2026-12-30**　[核对注意力逐包缓存并启用七种整段计时](../experiments/r39/dx_cache_clock.md)。每种注意力核对 4536 包，三种版本均未改变候选选择。主线另按真实墙钟计入完整流程、错期保持及反馈恢复。
+**AS-R39DX47 · 2026-12-30**　[控制训练规模后复验时变驱动与状态依赖迁移](../experiments/r39/dx_waves_result.md)。原联动时变组从 0.17195 降到 0.09042 N。新 192 父中持续变化训练比平台训练低 0.01453 N，但状态联动单组差异仍跨零。
 
 **研究约定**　[三项科学问题与实验分工](../experiments/r39/research_questions.md) · [前期诊断](../experiments/r39/arm_review.md) · [联合算法提案](../experiments/r39/arm_protocol.md) · [文献对照](../experiments/r39/arm_prior.md)
 

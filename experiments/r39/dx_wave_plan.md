@@ -2,7 +2,7 @@
 
 AS-R39DX43 · [原失配条件](dx_duo_results.md) · [强线性与注意力](dx_memory_test.md) · [新数据签收](dx_waves.json)
 
-[时变对象](../../tools/r39/dx_temporal.py) · [配对生成](../../tools/r39/mx_dxwaves.py) · [只替换一个干预分支](../../tools/r39/dx_wavefit.py) · [再训练](../../tools/r39/mx_dxwavefit.py) · [两套开发检验](../../tools/r39/mx_dxwavescore.py) · [注意力对照](../../tools/r39/mx_dxwaveattn.py)
+[时变对象](../../tools/r39/dx_temporal.py) · [配对生成](../../tools/r39/mx_dxwaves.py) · [只替换一个干预分支](../../tools/r39/dx_wavefit.py) · [再训练](../../tools/r39/mx_dxwavefit.py) · [两套开发检验，更正后的入口](../../tools/r39/mx_dxwavecheck.py) · [注意力对照](../../tools/r39/mx_dxwaveattn.py)
 
 ## 动机与匹配方式
 
@@ -39,14 +39,16 @@ dxwaves 已完成 89/89，包装为 0。生成两种替换共 2048 条轨迹、1
 
 ## 复算
 
+DX47 更正了首版中的线性列名和后续依赖。见[更正与循环读出成绩](dx_waves_result.md)。
+
 完成 DX38 的 dxduoscore 和 DX42 的 dxlongridge、dxattention 后执行。线上为分配算力在另一组复核完成后再发出 dxwaves。
 
 ```bash
 bash tools/r39/mx_tmux.sh dxwaves --workers 5 --gpus 0
 python -B tools/r39/dx_after.py start dxwaves dxwavefit 5 4
-python -B tools/r39/dx_after.py start dxwavefit dxwavescore 6 0
-python -B tools/r39/dx_after.py start dxwavescore dxwaveattn 5 3
-for g in dxwaves dxwavefit dxwavescore dxwaveattn
+python -B tools/r39/dx_after.py start dxwavefit dxwavecheck 6 0
+python -B tools/r39/dx_after.py start dxwavecheck dxwaveattn 5 3
+for g in dxwaves dxwavefit dxwavecheck dxwaveattn
 do
   python -B tools/r39/mx_flow.py verify "$g"
 done
