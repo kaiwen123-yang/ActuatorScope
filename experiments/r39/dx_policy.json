@@ -1,0 +1,51 @@
+{
+  "calibration": {
+    "fixed": 0,
+    "gate": 0.33400818705558777,
+    "max_error": 1.1324882507324219e-06,
+    "mean_cost": [
+      0.14902178943157196,
+      0.15861545503139496,
+      0.16261225938796997,
+      0.20475971698760986,
+      0.23390550911426544,
+      0.1595948487520218,
+      0.16720055043697357,
+      0.1718870997428894,
+      0.20928806066513062,
+      0.23906026780605316
+    ],
+    "parents": 256,
+    "rank": 245,
+    "seed": 40801
+  },
+  "density_cases": 147456,
+  "flips": 58,
+  "methods": [
+    "fixed",
+    "boost",
+    "rule",
+    "physical",
+    "ridge",
+    "raw",
+    "sensed",
+    "rollout_input",
+    "rollout",
+    "raw_joint",
+    "rollout_joint",
+    "sensed_joint",
+    "limit5",
+    "noload",
+    "calibrated",
+    "benefit"
+  ],
+  "n": 256,
+  "pairs": 360,
+  "parity": {
+    "execution": 2.3833580886645223e-07,
+    "n": 8,
+    "physical": 2.3835424389773152e-07
+  },
+  "seed": 4018104,
+  "trials": 24576
+}
