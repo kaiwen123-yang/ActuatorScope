@@ -1,0 +1,34 @@
+{
+  "cap_N": 48.0,
+  "changed_neural_vs_physical": 9,
+  "distinct": 240,
+  "draws": 423,
+  "grid": 1024,
+  "max_screen": 9,
+  "n": 240,
+  "poses": 3120,
+  "prior_coverage": {
+    "available": [
+      482,
+      248,
+      705,
+      240,
+      768,
+      0
+    ],
+    "prior_only": 768,
+    "seed": 4019203
+  },
+  "programs": [
+    "memory",
+    "rate",
+    "play",
+    "reversal"
+  ],
+  "root": 4019201,
+  "target_N": [
+    6.58919902393847,
+    37.09076570591432,
+    53.727055982779106
+  ]
+}

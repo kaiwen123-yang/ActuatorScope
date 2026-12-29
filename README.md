@@ -1,6 +1,6 @@
 # ActuatorScope
 
-**AS-R39DX20 · 2026-12-29**　[十种反馈的选择收益与局部不可行性](experiments/r39/dx_lawresult.md)。9216 个切点中 3548 个有任务改善动作，再要求所有逐轴负担不增加后为 0。物理预演改善排序，选案不能补齐缺失的动作。
+**AS-R39DX21 · 2026-12-29**　[牵引中预报瓶颈并保持同一握点换姿](experiments/r39/dx_tether.md)。五轴定向仿真 149 个触线父中，神经修订预警 148，报对轴 143，减负且保持张力与握点 32，含退出 21。无人体或热保护结论。
 
 **研究约定**　[三项科学问题与实验分工](experiments/r39/research_questions.md) · [前期诊断](experiments/r39/arm_review.md) · [联合算法提案](experiments/r39/arm_protocol.md) · [文献对照](experiments/r39/arm_prior.md)
 

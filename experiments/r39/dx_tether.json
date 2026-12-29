@@ -1,0 +1,18 @@
+{
+  "action_ms": 1500,
+  "all_models_and_paths_seconds": [
+    5.086041694507003,
+    6.476701578218489
+  ],
+  "already_above": 0,
+  "decision_ms": 1000,
+  "level": 0.85,
+  "low_achieved": 0,
+  "opportunity": 102,
+  "pair_count": 42,
+  "parents": 192,
+  "pose_trials": 2496,
+  "preload_rms_N": 0.0770713829003056,
+  "root": 4019101,
+  "with_release": 46
+}
