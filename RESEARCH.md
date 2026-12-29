@@ -1,6 +1,6 @@
 # 在未知驱动与负载下改善运动和作用控制
 
-**AS-R39DX15 · 2026-12-29**　[从已辨识驱动转到未知表面接触力和分支后果](experiments/r39/dx_touch.md)。新 256 父，全段接触估力 0.0414 N，同损失 GRU 0.0578 N，物理观察器 0.0812 N。双未见沿面段仍输线性对照。待验完整控制。
+**AS-R39DX16 · 2026-12-29**　[重演接触控制并分离表面失配与反馈扰动](experiments/r39/dx_touch_control.md)。27648 次完整仿真。估力改善没有兑现为严格全程收益。已知物理参数而未知未来噪声时，先知机会诊断仍大量失败。
 
 **研究约定**　[三项科学问题与实验分工](experiments/r39/research_questions.md) · [前期诊断](experiments/r39/arm_review.md) · [联合算法提案](experiments/r39/arm_protocol.md) · [文献对照](experiments/r39/arm_prior.md)
 

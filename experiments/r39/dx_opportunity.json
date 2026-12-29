@@ -1,0 +1,33 @@
+{
+  "conditions": [
+    {
+      "curved_solver_success": [
+        87,
+        83
+      ],
+      "median_seconds": 7.7075498616322875,
+      "noise": 0,
+      "zero_margin": 0
+    },
+    {
+      "curved_solver_success": [
+        93,
+        88
+      ],
+      "median_seconds": 7.318487908691168,
+      "noise": 1,
+      "zero_margin": 0
+    }
+  ],
+  "n": 96,
+  "observed": false,
+  "policies": [
+    "basic",
+    "weighted",
+    "minnorm",
+    "curved",
+    "reserve"
+  ],
+  "privileged": "true dynamics and material; future disturbances explicitly separated",
+  "root": 4017251
+}

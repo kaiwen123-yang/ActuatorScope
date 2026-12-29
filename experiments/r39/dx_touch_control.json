@@ -1,0 +1,36 @@
+{
+  "action_disagreements": 0,
+  "comparisons": 420,
+  "controllers": [
+    "none",
+    "static",
+    "angle",
+    "impulse",
+    "filter",
+    "raw_pair",
+    "gravity",
+    "observer",
+    "observer_pair",
+    "ridge",
+    "choose_raw",
+    "choose_neural",
+    "choose_guard",
+    "choose_ridge",
+    "delay_static",
+    "delay_impulse",
+    "delay_neural",
+    "delay_raw"
+  ],
+  "max_density_error_N": 0.000465620918465387,
+  "n": 256,
+  "seed": 4017104,
+  "shape": [
+    256,
+    3,
+    2,
+    18,
+    40
+  ],
+  "training": 40701,
+  "trials": 27648
+}
