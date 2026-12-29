@@ -1,6 +1,6 @@
 # 先看当前问题，再查历史资料
 
-**AS-R39DX53 · 2026-12-30**　[复核重复预测并在保留证据的前提下共享数据块](../experiments/r39/dx_storage.md)。105 对受控仿真预测文件已逐项复核，约 3.36 GiB 相同内容改为共享区段。路径、独立文件和签收摘要均保留。
+**AS-R39DX54 · 2026-12-30**　[统计七种控制器的真实墙钟错期与保持后果](../experiments/r39/dx_stream_result.md)。43,008 包中有 444 次超过 50 ms。注意力直接反馈降低平均力误差，96 条中只有 3 条同时完成任务且每包及时。
 
 **研究约定**　[三项科学问题与实验分工](../experiments/r39/research_questions.md) · [前期诊断](../experiments/r39/arm_review.md) · [联合算法提案](../experiments/r39/arm_protocol.md) · [文献对照](../experiments/r39/arm_prior.md)
 

@@ -1,0 +1,39 @@
+{
+  "clock": {
+    "episodes": 672,
+    "methods": [
+      "static",
+      "physical",
+      "plain",
+      "gate_features",
+      "attention_feedback",
+      "attention_action",
+      "abc"
+    ],
+    "packets": 43008
+  },
+  "comparisons": 196,
+  "conditions": [
+    "steady",
+    "servo",
+    "meter",
+    "torque",
+    "rough",
+    "mixture",
+    "movement",
+    "varying"
+  ],
+  "max_replay": 0.0,
+  "methods": [
+    "static",
+    "physical",
+    "plain",
+    "gate_features",
+    "attention_feedback",
+    "attention_action",
+    "abc"
+  ],
+  "n": 96,
+  "period_ms": 50,
+  "root": 4018881
+}
