@@ -1,0 +1,60 @@
+{
+  "configs": [
+    {
+      "grid": 54,
+      "index": 45,
+      "memory_MB": 702.54592,
+      "previous_error": 0.0,
+      "selected": {
+        "alpha": 1e-10,
+        "force_N": 0.15549866071708868,
+        "previous_N": 0.13413487139458294,
+        "shaft_Nm": 0.020826625242266007,
+        "speed_rad_s": 0.0027662967267936874,
+        "taps": 12,
+        "type": "plain_lag"
+      },
+      "training": 516096,
+      "tune": 32256,
+      "width": 79
+    },
+    {
+      "grid": 54,
+      "index": 45,
+      "memory_MB": 973.078528,
+      "previous_error": 1.2100302989338607e-09,
+      "selected": {
+        "alpha": 1e-10,
+        "force_N": 0.09627781655788979,
+        "previous_N": 0.06114036434079166,
+        "shaft_Nm": 0.01195201196253423,
+        "speed_rad_s": 0.0022927540278328638,
+        "taps": 12,
+        "type": "filter_lag"
+      },
+      "training": 516096,
+      "tune": 32256,
+      "width": 126
+    },
+    {
+      "grid": 54,
+      "index": 45,
+      "memory_MB": 1595.932672,
+      "previous_error": 2.0623967864788933e-09,
+      "selected": {
+        "alpha": 1e-10,
+        "force_N": 0.086435286768931,
+        "previous_N": 0.048051692416516585,
+        "shaft_Nm": 0.009466807858062984,
+        "speed_rad_s": 0.0021853408076160006,
+        "taps": 12,
+        "type": "split_lag"
+      },
+      "training": 516096,
+      "tune": 32256,
+      "width": 198
+    }
+  ],
+  "contrasts": 84,
+  "seed": 4018513
+}

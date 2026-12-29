@@ -1,6 +1,6 @@
 # 先看当前问题，再查历史资料
 
-**AS-R39DX41 · 2026-12-30**　[登记自然取证与主动辨识的联合八格闭环](../experiments/r39/dx_joint_plan.md)。冻结 B 和 C，分别交叉是否主动辨识、机电读出、干预学习。保留保守策略不出手的先导，完整闭环正在仿真。
+**AS-R39DX42 · 2026-12-30**　[增加因果注意力和十二拍线性对照](../experiments/r39/dx_memory_test.md)。同参数规模的注意力保留机电读出优势，九条件估力 RMS 为 0.07940 N。时变联动单组仍由三拍增强线性略低。
 
 **研究约定**　[三项科学问题与实验分工](../experiments/r39/research_questions.md) · [前期诊断](../experiments/r39/arm_review.md) · [联合算法提案](../experiments/r39/arm_protocol.md) · [文献对照](../experiments/r39/arm_prior.md)
 
