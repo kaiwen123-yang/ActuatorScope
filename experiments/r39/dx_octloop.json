@@ -1,0 +1,42 @@
+{
+  "checks": {
+    "count": 16,
+    "max_command_difference": 2.426491230167471e-10
+  },
+  "conditions": [
+    "stable",
+    "external",
+    "drive",
+    "both"
+  ],
+  "methods": [
+    "local_direct",
+    "attention_mixed",
+    "attention_positive",
+    "attention_deadband",
+    "ridge_split_mixed",
+    "plain_mixed",
+    "plain_pair_mixed",
+    "feature_mixed",
+    "feature_pair_mixed",
+    "coupled_mixed",
+    "coupled_pair_mixed",
+    "feature_band_mixed",
+    "coupled_band_mixed",
+    "coupled_band_direct",
+    "feature_band_direct",
+    "coupled_pair_direct",
+    "coupled_band_positive",
+    "feature_band_positive",
+    "coupled_band_deadband",
+    "coupled_pair_positive",
+    "feature_pair_positive",
+    "ridge_split_positive",
+    "plain_pair_positive"
+  ],
+  "model_seed": 41601,
+  "n": 96,
+  "seed": 4019451,
+  "tests": 954,
+  "trajectories": 17664
+}

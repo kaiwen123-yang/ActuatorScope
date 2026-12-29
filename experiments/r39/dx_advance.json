@@ -1,0 +1,110 @@
+{
+  "arms": [
+    [
+      "none",
+      0,
+      "plain",
+      1
+    ],
+    [
+      "curve_950",
+      0,
+      "plain",
+      1
+    ],
+    [
+      "curve_950",
+      3,
+      "plain",
+      1
+    ],
+    [
+      "curve_950",
+      5,
+      "plain",
+      1
+    ],
+    [
+      "curve_950",
+      0,
+      "plain",
+      3
+    ],
+    [
+      "curve_950",
+      3,
+      "plain",
+      3
+    ],
+    [
+      "curve_950",
+      5,
+      "plain",
+      3
+    ],
+    [
+      "curve_950",
+      0,
+      "plain",
+      9
+    ],
+    [
+      "curve_950",
+      3,
+      "plain",
+      9
+    ],
+    [
+      "curve_950",
+      5,
+      "plain",
+      9
+    ],
+    [
+      "curve_950",
+      7,
+      "plain",
+      9
+    ],
+    [
+      "curve_950",
+      5,
+      "small",
+      9
+    ],
+    [
+      "curve_950",
+      5,
+      "spatial",
+      9
+    ],
+    [
+      "mean_950",
+      5,
+      "plain",
+      9
+    ],
+    [
+      "curve_700",
+      5,
+      "plain",
+      9
+    ],
+    [
+      "known",
+      5,
+      "plain",
+      9
+    ]
+  ],
+  "comparisons": 180,
+  "n": 96,
+  "planner": {
+    "maximum_action_difference": 0.0,
+    "old_policy": 3,
+    "serial_parallel": 12
+  },
+  "prefix_checks": 480,
+  "seed": 4019461,
+  "trajectories": 9216
+}
