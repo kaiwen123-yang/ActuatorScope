@@ -1,0 +1,17 @@
+{
+  "blocks": 48,
+  "id_calls": 706944,
+  "methods": [
+    "m0",
+    "gn3",
+    "wide"
+  ],
+  "modes": [
+    "nominal",
+    "affine",
+    "lag",
+    "memory"
+  ],
+  "rows": 1344,
+  "unknown_switch_replay": true
+}

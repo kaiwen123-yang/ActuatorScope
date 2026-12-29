@@ -1,6 +1,6 @@
 # ActuatorScope 协作约定
 
-**AS-R39DX2 · 2026-12-29**　[按真实反馈分支建立未知驱动比较](experiments/r39/dx_data.md)。仿真 4672 父、88576 条轨迹已签收。六种 B × 三种子训练中。没有电机请求饱和，无实物。
+**AS-R39DX3 · 2026-12-29**　[完整历史物理辨识与控制导数双峰反例](experiments/r39/dx_fast.md)。大预算物理对照已出预测。局部模型核对 128 父，峰值方向最坏相对误差 24.92%，需多峰复核。B 训练仍在运行。
 
 **研究约定**　[三项科学问题与实验分工](experiments/r39/research_questions.md) · [前期诊断](experiments/r39/arm_review.md) · [联合算法提案](experiments/r39/arm_protocol.md) · [文献对照](experiments/r39/arm_prior.md)
 
