@@ -1,6 +1,6 @@
 # ActuatorScope 协作约定
 
-**AS-R39DX59 · 2026-12-30**　[复验互补反馈的跟踪收益与峰值代价](experiments/r39/dx_phase_test.md)。相同补偿下，互补反馈把全程压力 RMS 从 0.14624 降到 0.13656 N，70/96 父改善。平均峰压增加 0.04183 N，严格联合 0/864。
+**AS-R39DX60 · 2026-12-30**　[直接学习局部压力响应并检查移到新位置后的失效](experiments/r39/dx_surface_read.md)。同一网格和机电证据下，曲线监督将 950 ms 的 2 N 位置误差降到 0.1363 mm。对未接触的空间变刚度外推仍有 2.6745 mm 误差。
 
 **研究约定**　[三项科学问题与实验分工](experiments/r39/research_questions.md) · [前期诊断](experiments/r39/arm_review.md) · [联合算法提案](experiments/r39/arm_protocol.md) · [文献对照](experiments/r39/arm_prior.md)
 

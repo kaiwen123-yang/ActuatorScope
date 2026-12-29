@@ -1,0 +1,30 @@
+{
+  "methods": [
+    {
+      "estimates": 960,
+      "method": "packet_label",
+      "relative": 1.986821492513021e-06
+    },
+    {
+      "estimates": 960,
+      "method": "packet_curve",
+      "relative": 5.298190646701389e-07
+    },
+    {
+      "estimates": 960,
+      "method": "observer_label",
+      "relative": 1.5894571940104165e-06
+    },
+    {
+      "estimates": 960,
+      "method": "grid_label",
+      "relative": 5.231963263617621e-06
+    },
+    {
+      "estimates": 960,
+      "method": "grid_curve",
+      "relative": 1.1641532182693481e-06
+    }
+  ],
+  "seed": 41401
+}
