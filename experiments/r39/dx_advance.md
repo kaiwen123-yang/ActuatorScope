@@ -57,11 +57,11 @@ AS-R39DX69 · [新 B](dx_octet.md) · [强反馈全表](dx_octloop.csv) · [配�
 
 陈旧计划、无可行动作、实际改了命令、内环错期分别核对。对照自身发生错期时不能据此把候选列入双方均按时的成功。除共同静力内环，还比较局部辨识与单向强反馈。九组不等价于同一套完整算法的九项优点。未接入设备。
 
-按 DX60、DX65、DX68 完成上游，再使用
+后续更正见[实际时钟与汇总修订](dx_issue.md)。原计时任务有效，旧汇总缺少导入。按 DX60、DX65、DX68 完成上游，新复算使用
 
 ```bash
 bash tools/r39/mx_tmux.sh dxadvance --workers 7 --gpus 0
 python -B tools/r39/mx_flow.py verify dxadvance
-python -B tools/r39/dx_after.py start dxoctloop,dxfactordata dxissueclock 10 0
-python -B tools/r39/mx_flow.py verify dxissueclock
+python -B tools/r39/dx_after.py start dxoctloop,dxfactordata dxissuegrade 10 0
+python -B tools/r39/mx_flow.py verify dxissuegrade
 ```

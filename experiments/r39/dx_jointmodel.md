@@ -66,7 +66,7 @@ python -B tools/r39/mx_flow.py verify dxjointmodel
 bash tools/r39/mx_tmux.sh dxswitch --workers 7 --gpus 0
 python -B tools/r39/mx_flow.py verify dxswitch
 bash tools/r39/mx_tmux.sh dxbanktest --workers 8 --gpus 0
-python -B tools/r39/dx_after.py start dxissueclock dxbankclock 14 0
+bash tools/r39/dx_link.sh dxissuegrade dxbankclock --workers 14 --gpus 0
 ```
 
-先按 DX72 准备可微内环模型，按 DX69 准备 dxissueclock。所有边界和参考值仅用于当前合成开发任务。
+先按 DX72 准备可微内环模型，按 [后续修订](dx_issue.md)准备 dxissuegrade。所有边界和参考值仅用于当前合成开发任务。
