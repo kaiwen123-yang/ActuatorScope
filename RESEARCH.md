@@ -1,6 +1,6 @@
 # 在未知驱动与负载下改善运动和作用控制
 
-**AS-R39DX77 · 2026-12-30**　[用四张可复算图分开估力、动作、时钟和历史下界](experiments/r39/dx_evidence.md)。四批独立仿真分别显示 B 的估力差、逐层失去的可选动作、规划耗时和不可挽回的前段代价。
+**AS-R39DX78 · 2026-12-30**　[围绕强反馈本身规划并检查合格动作机会](experiments/r39/dx_replan.md)。保留强反馈的前段与持续修订后，局部辨识和单向反馈的选令分别有 10/288、6/288 项严格符合。明显幅度与可重复性仍不足。
 
 **研究约定**　[三项科学问题与实验分工](experiments/r39/research_questions.md) · [前期诊断](experiments/r39/arm_review.md) · [联合算法提案](experiments/r39/arm_protocol.md) · [文献对照](experiments/r39/arm_prior.md)
 

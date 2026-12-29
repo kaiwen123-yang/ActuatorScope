@@ -1,0 +1,13 @@
+controller,reference,n,conditions,indices,force,motion,task,joint,best_fixed,all_three,large
+local,local,96,288,1_2_3,217,175,158,14,14,0,1
+local,local,96,288,1_5_6,216,175,161,15,15,0,1
+local,local,96,288,1_2_3_4_5_6_7,232,195,183,28,25,0,2
+local,positive,96,288,1_2_3,149,83,66,7,7,0,0
+local,positive,96,288,1_5_6,155,91,69,6,6,0,0
+local,positive,96,288,1_2_3_4_5_6_7,160,100,79,10,9,0,0
+positive,local,96,288,1_2_3,165,125,112,2,2,0,0
+positive,local,96,288,1_5_6,162,124,110,2,2,0,0
+positive,local,96,288,1_2_3_4_5_6_7,175,135,121,5,5,0,0
+positive,positive,96,288,1_2_3,208,178,166,12,12,0,1
+positive,positive,96,288,1_5_6,206,172,159,11,10,0,0
+positive,positive,96,288,1_2_3_4_5_6_7,229,196,185,23,20,0,1
