@@ -1,6 +1,6 @@
 # ActuatorScope
 
-**AS-R39DX34 · 2026-12-30**　[锁定单包执行接口和六种闭环用途](experiments/r39/dx_duocontrol_plan.md)。已用额外先导核对延迟指令、GRU 和线性回归逐包实现。32 种实际闭环配置排在训练与评分之后。
+**AS-R39DX35 · 2026-12-30**　[从完整候选和轴矩预算解释压力控制的收益上限](experiments/r39/dx_geometry.md)。DX25 的 192 个条件各有 216 个实跑候选，事后最优也无严格联合解。固定运动的压力修正明显受整段轴矩 RMS 限制。
 
 **研究约定**　[三项科学问题与实验分工](experiments/r39/research_questions.md) · [前期诊断](experiments/r39/arm_review.md) · [联合算法提案](experiments/r39/arm_protocol.md) · [文献对照](experiments/r39/arm_prior.md)
 

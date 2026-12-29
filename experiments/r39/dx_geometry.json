@@ -1,0 +1,18 @@
+{
+  "earlier_runs": 41472,
+  "geometry_trials": 384,
+  "holds": 26,
+  "indices": [
+    [
+      "static",
+      34
+    ],
+    [
+      "impulse",
+      32
+    ]
+  ],
+  "max_parity": 0.0,
+  "n": 96,
+  "seed": 4018311
+}
