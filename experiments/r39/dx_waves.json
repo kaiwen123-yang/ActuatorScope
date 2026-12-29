@@ -1,0 +1,35 @@
+{
+  "dynamic_restore_checks": 16,
+  "folds": {
+    "test": {
+      "cases": [
+        "steady",
+        "plateau",
+        "chirp",
+        "shifted",
+        "feedback",
+        "feedback_sensor"
+      ],
+      "clipped": 103,
+      "n": 192,
+      "peak_coord": 1.8245571537274285,
+      "root": 4018902,
+      "sessions": 1152,
+      "ticks": 72576
+    },
+    "train": {
+      "cases": [
+        "plateau",
+        "smooth"
+      ],
+      "clipped": 326,
+      "n": 1024,
+      "peak_coord": 1.9056647568941951,
+      "root": 4018511,
+      "sessions": 2048,
+      "ticks": 129024
+    }
+  },
+  "rows_identical_up_to_onset": 1024,
+  "selection": 4018901
+}
