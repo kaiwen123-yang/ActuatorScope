@@ -1,0 +1,60 @@
+{
+  "comparisons": 91,
+  "error": 0.0,
+  "methods": [
+    [
+      "static",
+      false
+    ],
+    [
+      "local",
+      false
+    ],
+    [
+      "local",
+      true
+    ],
+    [
+      "dynamic",
+      false
+    ],
+    [
+      "dynamic",
+      true
+    ],
+    [
+      "mixed",
+      false
+    ],
+    [
+      "mixed",
+      true
+    ]
+  ],
+  "modes": [
+    "steady",
+    "servo",
+    "torque",
+    "meter",
+    "mixture",
+    "varying"
+  ],
+  "n": 72,
+  "period_ms": 50,
+  "pilot": {
+    "forced_masks": 7,
+    "max_pilot": 0.0,
+    "methods": [
+      "static_full_step",
+      "local_full_step",
+      "local_local_step",
+      "dynamic_full_step",
+      "dynamic_local_step",
+      "mixed_full_step",
+      "mixed_local_step"
+    ],
+    "n": 72,
+    "seed": 4019270
+  },
+  "seed": 4019270
+}

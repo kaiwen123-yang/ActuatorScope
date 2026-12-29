@@ -1,6 +1,6 @@
 # ActuatorScope 协作约定
 
-**AS-R39DX62 · 2026-12-30**　[按原文核对神经物理控制的贡献边界](experiments/r39/dx_novelty.md)。频段分工、物理加时序残差以及自适应导纳均有先例。对照同输入和同预算下的驱动失配、动作效应与完整闭环，A/B/C 定义不变。
+**AS-R39DX63 · 2026-12-30**　[在连续软件时钟中检验快慢反馈和完整负担](experiments/r39/dx_rate.md)。互补快速版 0/4608 包错期，单拍中位 5.91 ms。相对原步进局部辨识，任务通过 5/72，逐轴与任务联合 0/72。尚未验证设备时限。
 
 **研究约定**　[三项科学问题与实验分工](experiments/r39/research_questions.md) · [前期诊断](experiments/r39/arm_review.md) · [联合算法提案](experiments/r39/arm_protocol.md) · [文献对照](experiments/r39/arm_prior.md)
 

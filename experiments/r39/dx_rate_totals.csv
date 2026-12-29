@@ -1,0 +1,8 @@
+method,n,packets,late,complete,first_late,commands_held,nontrivial_hold,thread_over50,starts_over1,mean_group_cpu
+static_full_step,72,4608,1,71,0,1,1,0,1,21.88595787824286
+local_full_step,72,4608,1,71,1,1,1,0,1,21.81721428326143
+local_local_step,72,4608,3,71,0,3,3,0,3,21.931216988928142
+dynamic_full_step,72,4608,3,71,0,3,3,0,4,22.032071930472657
+dynamic_local_step,72,4608,5,70,0,5,5,0,5,21.990820238153255
+mixed_full_step,72,4608,0,72,0,0,0,0,0,21.91206515918431
+mixed_local_step,72,4608,0,72,0,0,0,0,0,21.75855419435763
