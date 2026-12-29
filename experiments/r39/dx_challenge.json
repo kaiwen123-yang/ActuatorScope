@@ -1,0 +1,39 @@
+{
+  "alternative": [
+    0.6,
+    0.46,
+    0.6,
+    0.22
+  ],
+  "cases": [
+    "reference",
+    "lagged",
+    "weak",
+    "strong",
+    "spatial",
+    "absent",
+    "higher",
+    "lower",
+    "gain",
+    "conversion",
+    "sensor",
+    "rough"
+  ],
+  "indistinguishable_pairs": 256,
+  "mae_lower_bound": 1.4394752526195589,
+  "n": 256,
+  "nonzero": 256,
+  "packet_ms": 1500,
+  "prefix_tests": 1024,
+  "programs": [
+    "memory",
+    "rate",
+    "play",
+    "reversal"
+  ],
+  "reference_verified": 16,
+  "rms_lower_bound": 1.5174391345490919,
+  "samples": 196608,
+  "seed": 4018421,
+  "surface_jump_mm": 1.5
+}

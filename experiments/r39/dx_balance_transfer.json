@@ -1,0 +1,51 @@
+{
+  "cases": [
+    "reference",
+    "lagged",
+    "weak",
+    "strong",
+    "spatial",
+    "absent",
+    "higher",
+    "lower",
+    "gain",
+    "conversion",
+    "sensor",
+    "rough"
+  ],
+  "conditions": 3072,
+  "earlier": [
+    40701,
+    40702,
+    40703
+  ],
+  "intervals": 2184,
+  "max_prefix_gap": 0.0,
+  "max_stream": 0.0,
+  "methods": [
+    "static",
+    "observer_physics",
+    "ridge",
+    "old_raw_pair",
+    "old_observer_pair",
+    "old_gravity",
+    "plain_goal",
+    "plain",
+    "plain_blind",
+    "gravity",
+    "gravity_blind",
+    "observer",
+    "observer_blind",
+    "aux",
+    "aux_blind",
+    "project",
+    "project_blind"
+  ],
+  "n": 256,
+  "net_seeds": [
+    41001,
+    41002,
+    41003
+  ],
+  "seed": 4018421
+}

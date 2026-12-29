@@ -1,6 +1,6 @@
 # ActuatorScope
 
-**AS-R39DX29 · 2026-12-29**　[成对检验切向控制的逐轴负担转移](experiments/r39/dx_spread.md)。撤掉第一轴的额外切向纠偏，可降低该轴轴矩。245 个原先仅第一轴增幅超过 5% 的条件中，34 个转移到其他轴。严格联合未过。
+**AS-R39DX30 · 2026-12-29**　[分解驱动失配的相反排序与无接触误报](experiments/r39/dx_balance_transfer.md)。机电读出在两种电流换算失配下均胜普通网络 256/256 父，位置增益骤降则是 0/256。后续要由报文区分原因。
 
 **研究约定**　[三项科学问题与实验分工](experiments/r39/research_questions.md) · [前期诊断](experiments/r39/arm_review.md) · [联合算法提案](experiments/r39/arm_protocol.md) · [文献对照](experiments/r39/arm_prior.md)
 
