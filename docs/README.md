@@ -1,6 +1,6 @@
 # 先看当前问题，再查历史资料
 
-**AS-R39DX32 · 2026-12-30**　[锁定同一观察器的状态、动作与双重干预检验](../experiments/r39/dx_duonet_plan.md)。完成 15 种等预算读出的因果隔离和交互梯度先导。45 次训练与盲于真实机制的评分已按依赖排队，尚无主批结论。
+**AS-R39DX33 · 2026-12-30**　[按每个实际到期时刻核对晚到动作与整段收益](../experiments/r39/dx_signal.md)。旧反馈选择器串行 696/1152 次晚到，四路并行降至 25 次，简化后 11 次。简化版 91/96 个父所有包及时，严格联合未通过。
 
 **研究约定**　[三项科学问题与实验分工](../experiments/r39/research_questions.md) · [前期诊断](../experiments/r39/arm_review.md) · [联合算法提案](../experiments/r39/arm_protocol.md) · [文献对照](../experiments/r39/arm_prior.md)
 
