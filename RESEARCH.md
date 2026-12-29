@@ -1,6 +1,6 @@
 # 在未知驱动与负载下改善运动和作用控制
 
-**AS-R39DX56 · 2026-12-30**　[把同一计划交给三条未见过的噪声后续](experiments/r39/dx_hnoise.md)。相同信息下九假设使严格通过从 19 增到 69/360。三条后续都过的只有 12/120，平均沿面力改善缩小。
+**AS-R39DX57 · 2026-12-30**　[以真实压力诊断反馈增益并冻结互补修订](experiments/r39/dx_phase_cal.md)。校准组上真实压力也会因增加积分而恶化。用局部机电读出快速响应、神经读出修订慢偏差，全程误差 0.09295 N。等待独立验证。
 
 **研究约定**　[三项科学问题与实验分工](experiments/r39/research_questions.md) · [前期诊断](experiments/r39/arm_review.md) · [联合算法提案](experiments/r39/arm_protocol.md) · [文献对照](experiments/r39/arm_prior.md)
 

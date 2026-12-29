@@ -1,0 +1,148 @@
+{
+  "grid": 18,
+  "methods": [
+    "static",
+    "truth",
+    "future",
+    "physical",
+    "local",
+    "plain",
+    "ridge_split",
+    "gate_linked",
+    "attention",
+    "dynamic",
+    "mixed"
+  ],
+  "parents": 48,
+  "parity": {
+    "cache": {
+      "cache_bytes": 65536,
+      "changes": 0,
+      "mechanism": 1.9669532775878906e-06,
+      "median_ms": 0.2659885212779045,
+      "n": 48,
+      "name": "gate_features",
+      "p99_ms": 0.29992567375302315,
+      "packets": 3024,
+      "response": 3.814697265625e-06,
+      "state": 5.960464477539062e-07
+    },
+    "checked": 24,
+    "parity": 0.0,
+    "unchanged": 12
+  },
+  "seed": 4019001,
+  "settings": {
+    "attention": {
+      "cost": 0.23552314480699899,
+      "gains": [
+        1.2,
+        0.28,
+        0.6,
+        0.0
+      ],
+      "index": 8
+    },
+    "dynamic": {
+      "cost": 0.23721125636759868,
+      "gains": [
+        1.2,
+        0.28,
+        0.6,
+        0.0
+      ],
+      "index": 8
+    },
+    "future": {
+      "cost": 0.23005163688683122,
+      "gains": [
+        1.2,
+        0.28,
+        0.6,
+        0.0
+      ],
+      "index": 8
+    },
+    "gate_linked": {
+      "cost": 0.2368413233552029,
+      "gains": [
+        1.2,
+        0.28,
+        0.6,
+        0.0
+      ],
+      "index": 8
+    },
+    "local": {
+      "cost": 0.2282852873638864,
+      "gains": [
+        1.2,
+        0.46,
+        0.6,
+        0.0
+      ],
+      "index": 10
+    },
+    "mixed": {
+      "cost": 0.20660521363236134,
+      "gains": [
+        1.2,
+        0.46,
+        0.6,
+        0.0
+      ],
+      "index": 10
+    },
+    "physical": {
+      "cost": 0.23940222190976712,
+      "gains": [
+        1.2,
+        0.46,
+        0.6,
+        0.0
+      ],
+      "index": 10
+    },
+    "plain": {
+      "cost": 0.24855646418150557,
+      "gains": [
+        1.2,
+        0.28,
+        0.6,
+        0.0
+      ],
+      "index": 8
+    },
+    "ridge_split": {
+      "cost": 0.23556683720349017,
+      "gains": [
+        1.2,
+        0.28,
+        0.6,
+        0.0
+      ],
+      "index": 8
+    },
+    "static": {
+      "cost": 0.26049428061506635,
+      "gains": [
+        1.2,
+        0.28,
+        0.6,
+        0.22
+      ],
+      "index": 9
+    },
+    "truth": {
+      "cost": 0.23398866416749609,
+      "gains": [
+        1.2,
+        0.28,
+        0.6,
+        0.0
+      ],
+      "index": 8
+    }
+  },
+  "trials": 28512
+}
