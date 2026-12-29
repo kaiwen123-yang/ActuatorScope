@@ -1,0 +1,23 @@
+{
+  "audit": {
+    "check": {
+      "checks": 576,
+      "gap": 9.5367431640625e-07,
+      "n": 384
+    },
+    "fit": {
+      "checks": 768,
+      "gap": 9.5367431640625e-07,
+      "n": 512
+    }
+  },
+  "branches": [
+    "plain_pair",
+    "feature_pair",
+    "coupled_pair",
+    "coupled_band",
+    "ridge_split"
+  ],
+  "model_seed": 41601,
+  "width": 109
+}

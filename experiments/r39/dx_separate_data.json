@@ -1,0 +1,56 @@
+{
+  "cells": 96,
+  "driver": [
+    "memory",
+    "rate",
+    "play",
+    "reversal"
+  ],
+  "laws": [
+    "plateau",
+    "feedback_sensor",
+    "feedback",
+    "shifted"
+  ],
+  "materials": [
+    "linear",
+    "stiffen",
+    "spatial"
+  ],
+  "observations_only": true,
+  "parts": {
+    "check": {
+      "checked": 4,
+      "identical_onset": 31,
+      "n": 384,
+      "peak_N": 4.3505078073409855,
+      "rows": 193536,
+      "seed": 4019472,
+      "tracks": 3072
+    },
+    "fit": {
+      "checked": 4,
+      "identical_onset": 47,
+      "n": 512,
+      "peak_N": 5.282019361444164,
+      "rows": 258048,
+      "seed": 4019471,
+      "tracks": 4096
+    }
+  },
+  "per_cell": 4,
+  "policies": [
+    [
+      0.9,
+      0.36,
+      0.34,
+      0.09
+    ],
+    [
+      1.2,
+      0.46,
+      0.2,
+      0.0
+    ]
+  ]
+}

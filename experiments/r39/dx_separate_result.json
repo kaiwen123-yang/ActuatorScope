@@ -1,0 +1,48 @@
+{
+  "base_order": [
+    "local",
+    "linear",
+    "gru",
+    "features",
+    "frozen",
+    "old_band",
+    "blend"
+  ],
+  "heads": [
+    "state",
+    "state_raw",
+    "interaction",
+    "interaction_raw",
+    "track",
+    "track_raw",
+    "filtered",
+    "filtered_raw"
+  ],
+  "max_prefix": 0.0,
+  "methods": [
+    "local",
+    "linear",
+    "gru",
+    "features",
+    "frozen",
+    "old_band",
+    "blend",
+    "state",
+    "state_raw",
+    "interaction",
+    "interaction_raw",
+    "track",
+    "track_raw",
+    "filtered",
+    "filtered_raw"
+  ],
+  "n": 384,
+  "pairs": 600,
+  "rows": 193536,
+  "seed": 4019472,
+  "trained_seeds": [
+    41701,
+    41702,
+    41703
+  ]
+}

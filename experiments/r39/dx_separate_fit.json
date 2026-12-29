@@ -1,0 +1,247 @@
+{
+  "fits": [
+    {
+      "gap": 9.79006290410811e-08,
+      "method": "state",
+      "minimum": 0.1243056058883667,
+      "parameters": 21793,
+      "parents": 512,
+      "seed": 41701,
+      "tail": 0.16508668661117554,
+      "updates": 1792
+    },
+    {
+      "gap": 2.1502375602971968e-07,
+      "method": "state_raw",
+      "minimum": 0.12327446043491364,
+      "parameters": 21793,
+      "parents": 512,
+      "seed": 41701,
+      "tail": 0.16312378644943237,
+      "updates": 1792
+    },
+    {
+      "gap": 1.1071562767278609e-07,
+      "method": "interaction",
+      "minimum": 0.19123989343643188,
+      "parameters": 21793,
+      "parents": 512,
+      "seed": 41701,
+      "tail": 0.25757908821105957,
+      "updates": 1792
+    },
+    {
+      "gap": 1.2010335922324478e-07,
+      "method": "interaction_raw",
+      "minimum": 0.18787240982055664,
+      "parameters": 21793,
+      "parents": 512,
+      "seed": 41701,
+      "tail": 0.2533586621284485,
+      "updates": 1792
+    },
+    {
+      "gap": 8.046627042457288e-08,
+      "method": "track",
+      "minimum": 0.158620685338974,
+      "parameters": 21793,
+      "parents": 512,
+      "seed": 41701,
+      "tail": 0.23578551411628723,
+      "updates": 1792
+    },
+    {
+      "gap": 6.642192602185348e-08,
+      "method": "track_raw",
+      "minimum": 0.1578321009874344,
+      "parameters": 21793,
+      "parents": 512,
+      "seed": 41701,
+      "tail": 0.23544225096702576,
+      "updates": 1792
+    },
+    {
+      "gap": 8.046627043845067e-08,
+      "method": "filtered",
+      "minimum": 0.039433322846889496,
+      "parameters": 21793,
+      "parents": 512,
+      "seed": 41701,
+      "tail": 0.05712812393903732,
+      "updates": 1792
+    },
+    {
+      "gap": 5.990266799260624e-08,
+      "method": "filtered_raw",
+      "minimum": 0.0372253842651844,
+      "parameters": 21793,
+      "parents": 512,
+      "seed": 41701,
+      "tail": 0.05572022870182991,
+      "updates": 1792
+    },
+    {
+      "gap": 1.1622905730923616e-07,
+      "method": "state",
+      "minimum": 0.1281856745481491,
+      "parameters": 21793,
+      "parents": 512,
+      "seed": 41702,
+      "tail": 0.16629719734191895,
+      "updates": 1792
+    },
+    {
+      "gap": 5.6326389302752133e-08,
+      "method": "state_raw",
+      "minimum": 0.12337938696146011,
+      "parameters": 21793,
+      "parents": 512,
+      "seed": 41702,
+      "tail": 0.166168212890625,
+      "updates": 1792
+    },
+    {
+      "gap": 1.2516975403387143e-07,
+      "method": "interaction",
+      "minimum": 0.18959330022335052,
+      "parameters": 21793,
+      "parents": 512,
+      "seed": 41702,
+      "tail": 0.26148372888565063,
+      "updates": 1792
+    },
+    {
+      "gap": 1.079216599454702e-07,
+      "method": "interaction_raw",
+      "minimum": 0.1847551316022873,
+      "parameters": 21793,
+      "parents": 512,
+      "seed": 41702,
+      "tail": 0.2576492726802826,
+      "updates": 1792
+    },
+    {
+      "gap": 4.887580873358388e-08,
+      "method": "track",
+      "minimum": 0.1566128134727478,
+      "parameters": 21793,
+      "parents": 512,
+      "seed": 41702,
+      "tail": 0.24032878875732422,
+      "updates": 1792
+    },
+    {
+      "gap": 7.331371307262025e-08,
+      "method": "track_raw",
+      "minimum": 0.15396758913993835,
+      "parameters": 21793,
+      "parents": 512,
+      "seed": 41702,
+      "tail": 0.2379920482635498,
+      "updates": 1792
+    },
+    {
+      "gap": 4.2766332621069214e-08,
+      "method": "filtered",
+      "minimum": 0.03607822209596634,
+      "parameters": 21793,
+      "parents": 512,
+      "seed": 41702,
+      "tail": 0.05834595113992691,
+      "updates": 1792
+    },
+    {
+      "gap": 6.608664989207758e-08,
+      "method": "filtered_raw",
+      "minimum": 0.036317940801382065,
+      "parameters": 21793,
+      "parents": 512,
+      "seed": 41702,
+      "tail": 0.054680705070495605,
+      "updates": 1792
+    },
+    {
+      "gap": 1.3321638107910427e-07,
+      "method": "state",
+      "minimum": 0.12686604261398315,
+      "parameters": 21793,
+      "parents": 512,
+      "seed": 41703,
+      "tail": 0.1684730499982834,
+      "updates": 1792
+    },
+    {
+      "gap": 1.0281801224309994e-07,
+      "method": "state_raw",
+      "minimum": 0.12928451597690582,
+      "parameters": 21793,
+      "parents": 512,
+      "seed": 41703,
+      "tail": 0.16825862228870392,
+      "updates": 1792
+    },
+    {
+      "gap": 1.3265758752600831e-07,
+      "method": "interaction",
+      "minimum": 0.19541938602924347,
+      "parameters": 21793,
+      "parents": 512,
+      "seed": 41703,
+      "tail": 0.2583999037742615,
+      "updates": 1792
+    },
+    {
+      "gap": 9.059906005623453e-08,
+      "method": "interaction_raw",
+      "minimum": 0.19821584224700928,
+      "parameters": 21793,
+      "parents": 512,
+      "seed": 41703,
+      "tail": 0.2588818073272705,
+      "updates": 1792
+    },
+    {
+      "gap": 5.796551705294917e-08,
+      "method": "track",
+      "minimum": 0.1589934378862381,
+      "parameters": 21793,
+      "parents": 512,
+      "seed": 41703,
+      "tail": 0.23641973733901978,
+      "updates": 1792
+    },
+    {
+      "gap": 5.7816505416585784e-08,
+      "method": "track_raw",
+      "minimum": 0.15943355858325958,
+      "parameters": 21793,
+      "parents": 512,
+      "seed": 41703,
+      "tail": 0.23541894555091858,
+      "updates": 1792
+    },
+    {
+      "gap": 3.6954879762199355e-08,
+      "method": "filtered",
+      "minimum": 0.037103623151779175,
+      "parameters": 21793,
+      "parents": 512,
+      "seed": 41703,
+      "tail": 0.059431131929159164,
+      "updates": 1792
+    },
+    {
+      "gap": 5.058653187008447e-08,
+      "method": "filtered_raw",
+      "minimum": 0.034776974469423294,
+      "parameters": 21793,
+      "parents": 512,
+      "seed": 41703,
+      "tail": 0.05606408044695854,
+      "updates": 1792
+    }
+  ],
+  "max_error": 2.1502375602971968e-07,
+  "original_seed": 41601,
+  "original_state": "coupled_pair"
+}
