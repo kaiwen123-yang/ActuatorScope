@@ -1,0 +1,66 @@
+{
+  "cases": [
+    "steady",
+    "servo",
+    "torque",
+    "meter",
+    "movement",
+    "missing",
+    "mixture",
+    "rough",
+    "varying"
+  ],
+  "comparisons": 1400,
+  "integrations": [
+    2,
+    4
+  ],
+  "methods": [
+    "static__static",
+    "physical__feedback",
+    "local__feedback",
+    "ridge__feedback",
+    "ridge_split__feedback",
+    "plain__feedback",
+    "bias__feedback",
+    "filter__feedback",
+    "roll__feedback",
+    "features__feedback",
+    "gate_features__feedback",
+    "gate_pair__feedback",
+    "gate_linked__feedback",
+    "gate_free__feedback",
+    "physical__action",
+    "ridge_split__action",
+    "plain__action",
+    "filter__action",
+    "roll__action",
+    "gate_roll__action",
+    "gate_features__action",
+    "gate_pair__action",
+    "gate_linked__action",
+    "gate_free__action",
+    "physical__preview",
+    "gate_linked__preview",
+    "gate_linked__guard",
+    "physical__slope",
+    "gate_linked__slope",
+    "local__scale",
+    "latent__scale",
+    "gate_linked__scale"
+  ],
+  "n": 96,
+  "parity": {
+    "checks": 16,
+    "maxerr": 0.0,
+    "prefix": 24
+  },
+  "seed": 4018611,
+  "shared_gains": [
+    1.2,
+    0.46,
+    0.6,
+    0.0
+  ],
+  "tests": 55296
+}
