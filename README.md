@@ -1,6 +1,6 @@
 # ActuatorScope
 
-**AS-R39DX3 · 2026-12-29**　[完整历史物理辨识与控制导数双峰反例](experiments/r39/dx_fast.md)。大预算物理对照已出预测。局部模型核对 128 父，峰值方向最坏相对误差 24.92%，需多峰复核。B 训练仍在运行。
+**AS-R39DX4 · 2026-12-29**　[从已收报文修订物理状态并学习动作响应](experiments/r39/dx_observer.md)。六种修订法、三种子训练完成。大网络调试误差反弹，保留终点和小网络对照。非线性重演仍在进行。
 
 **研究约定**　[三项科学问题与实验分工](experiments/r39/research_questions.md) · [前期诊断](experiments/r39/arm_review.md) · [联合算法提案](experiments/r39/arm_protocol.md) · [文献对照](experiments/r39/arm_prior.md)
 

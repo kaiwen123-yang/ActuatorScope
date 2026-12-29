@@ -1,0 +1,18 @@
+{
+  "candidates": [
+    "nominal",
+    "affine",
+    "lag",
+    "memory"
+  ],
+  "histories": 11072,
+  "mechanical_refresh": 5,
+  "packets": 14,
+  "roots": [
+    "train",
+    "tune",
+    "cal",
+    "check"
+  ],
+  "updates": 5
+}
