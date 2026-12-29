@@ -1,12 +1,12 @@
 # ActuatorScope
 
-**AS-R39B15 · 2026-12-28**　[把停靠与载荷辨识带回六轴机械臂并核验公开标尺](experiments/r39/arm_stop_results.md) · [单轴动态摩擦与反例](experiments/r39/stop_results.md)。单轴是机理检验，机械臂任务是主验收。本轮为离线开发，未执行新控制器、实物或正式测试。
+**AS-R39B16 · 2026-12-29**　[登记机械臂承重辨识与末端作用对照](experiments/r39/support_plan.md) · [六轴任务与独立测量](experiments/r39/arm_stop_results.md)。Franka 查承重阶段，PiPER-H 查末端响应，公开多轴测量查独立作用。只开本轮离线辨别对照。
 
 见 [ABC 目标与执行顺序](experiments/r39/README.md)、[历史与原始分母](experiments/r39/history.md) 和 [R38 同前缀勘误](experiments/r38/prefix_u.md)。原始 U12 与 M 递归表须按更正值解释。正式封存、实物接入及新采集仍关闭。旧版的计划与暂停只对应当时批次。
 
 ## 当前研究入口
 
-[机械臂公开数据与独立标尺](experiments/r39/arm_sources.md)。自采 PiPER-H 在 37 个停靠事件中，临近停靠时保持上次角度的名义 TCP 误差已低至 0.130 mm，不能据此推断实物定位精度。Franka 的可辨能力随任务阶段变化。BAM 表明强制等幅反号有偏差，普通历史回归是强对照。
+沿 [B15](experiments/r39/arm_stop_results.md)的记录和 [B14](experiments/r39/stop_results.md)的反例，先区分几何灵敏度和实际承重。机械臂承担联合算法与控制验证，单轴用于机理和前期验证。
 
 [BAM 停靠前史](experiments/r39/bam_return.csv)中，已知载荷与标定时，利用第一次平衡余量的解析对照可将第二次停靠绝对误差中位数从 43.30 降至 17.53 mrad。仅用单个先前平台估重力比时未见同等收益。
 
