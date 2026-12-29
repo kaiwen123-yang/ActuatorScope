@@ -1,0 +1,38 @@
+{
+  "actual_trajectories": 5190,
+  "checks": 3462,
+  "control_tests": 32,
+  "logical": 6912,
+  "models": [
+    "static",
+    "virtual",
+    "level",
+    "effects"
+  ],
+  "modes": [
+    0.0,
+    -0.16,
+    0.16
+  ],
+  "n": 96,
+  "prediction_tests": 72,
+  "procedures": [
+    "reserved",
+    "static",
+    "virtual",
+    "level",
+    "effects",
+    "static_robust",
+    "level_robust",
+    "effects_robust",
+    "pulse",
+    "adaptive",
+    "local",
+    "positive",
+    "select_static",
+    "select_virtual",
+    "select_level",
+    "select_effects"
+  ],
+  "seed": 4019581
+}

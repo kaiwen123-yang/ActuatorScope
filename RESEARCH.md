@@ -1,6 +1,6 @@
 # 在未知驱动与负载下改善运动和作用控制
 
-**AS-R39DX72 · 2026-12-30**　[在 B 的自身闭环上校验 C 的反馈模型](experiments/r39/dx_bstream.md)。16,128 次控制证实交互修订未通过完整负担要求。新增可微内环近似，分开校验反馈值、命令差和实际控制效果。
+**AS-R39DX73 · 2026-12-30**　[核查联合控制的可行空间并让新增报文参与选令](experiments/r39/dx_jointmodel.md)。七条计划中仅 36/288 场景存在严格改善，对两种强反馈为零。自然追加四包能辨 244/288，主动动作未确认提高识别率。
 
 **研究约定**　[三项科学问题与实验分工](experiments/r39/research_questions.md) · [前期诊断](experiments/r39/arm_review.md) · [联合算法提案](experiments/r39/arm_protocol.md) · [文献对照](experiments/r39/arm_prior.md)
 

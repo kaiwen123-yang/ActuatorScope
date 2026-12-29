@@ -1,0 +1,12 @@
+{
+  "cells": 6,
+  "check": 4019592,
+  "exposures": 2304,
+  "n": {
+    "fit": 288,
+    "test": 96
+  },
+  "pulse_N": 0.18,
+  "tests": 17,
+  "train": 4019591
+}
