@@ -1,6 +1,6 @@
 # ActuatorScope
 
-**AS-R39DX24 · 2026-12-29**　[登记目标提示消融与机电平衡读出](experiments/r39/dx_balance_plan.md)。B 的新假设将用同父换反馈、换工况与去任务提示复核。投影有唯一解，真实接触力仍可能不可辨。
+**AS-R39DX25 · 2026-12-29**　[分离一拍延迟下的参考提前收益与估力收益](experiments/r39/dx_servo_cal.md)。六种估计器各 36 组同预算调参。60 ms 参考提前对多种方法都有效，校准集逐轴严格联合仍全为零。
 
 **研究约定**　[三项科学问题与实验分工](experiments/r39/research_questions.md) · [前期诊断](experiments/r39/arm_review.md) · [联合算法提案](experiments/r39/arm_protocol.md) · [文献对照](experiments/r39/arm_prior.md)
 

@@ -1,0 +1,83 @@
+{
+  "conditions": 192,
+  "normalizer": [
+    "anticipation",
+    "integral",
+    "lateral",
+    "difference"
+  ],
+  "parents": 96,
+  "profiles": [
+    "linear",
+    "stiffen"
+  ],
+  "programs": [
+    "memory",
+    "rate"
+  ],
+  "seed": 4018311,
+  "selected": {
+    "gravity": {
+      "index": 32,
+      "loss": 0.14199510228633608,
+      "parameters": [
+        1.2,
+        0.46,
+        0.2,
+        0.0
+      ]
+    },
+    "impulse": {
+      "index": 32,
+      "loss": 0.15625024328063195,
+      "parameters": [
+        1.2,
+        0.46,
+        0.2,
+        0.0
+      ]
+    },
+    "observer_pair": {
+      "index": 28,
+      "loss": 0.14475962552280547,
+      "parameters": [
+        1.2,
+        0.28,
+        0.2,
+        0.0
+      ]
+    },
+    "raw_pair": {
+      "index": 24,
+      "loss": 0.22764663557919948,
+      "parameters": [
+        1.2,
+        0.18,
+        0.2,
+        0.0
+      ]
+    },
+    "ridge": {
+      "index": 32,
+      "loss": 0.1381919854421858,
+      "parameters": [
+        1.2,
+        0.46,
+        0.2,
+        0.0
+      ]
+    },
+    "static": {
+      "index": 34,
+      "loss": 0.17678258274867323,
+      "parameters": [
+        1.2,
+        0.46,
+        0.6,
+        0.0
+      ]
+    }
+  },
+  "settings": 36,
+  "trials": 41472
+}
