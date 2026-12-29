@@ -1,0 +1,35 @@
+{
+  "eps": 1e-07,
+  "fit": {
+    "check": 384,
+    "comparisons": 12,
+    "fields": [
+      "intercept",
+      "static",
+      "contact",
+      "lag_static",
+      "lag_contact"
+    ],
+    "penalty": 1e-05,
+    "targets": "causal force feedback after B, labels in calibration only",
+    "train": 512,
+    "weights": [
+      1,
+      2,
+      6,
+      6
+    ]
+  },
+  "methods": [
+    "static",
+    "virtual",
+    "level",
+    "effects"
+  ],
+  "n": 24,
+  "parity": [
+    0.0,
+    0.0
+  ],
+  "seed": 4019561
+}
