@@ -1,0 +1,10 @@
+{
+  "fit": {
+    "observations": 829440,
+    "trajectories": 12288
+  },
+  "study": {
+    "observations": 682240,
+    "trajectories": 9920
+  }
+}
