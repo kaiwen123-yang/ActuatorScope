@@ -1,0 +1,27 @@
+{
+  "actual_commands": "software reference table only",
+  "environments": [
+    "steady",
+    "drop",
+    "rise"
+  ],
+  "methods": [
+    "physics",
+    "neural",
+    "split_physics",
+    "split",
+    "multi",
+    "last"
+  ],
+  "n": 128,
+  "pairs": 60,
+  "programs": [
+    "memory",
+    "rate",
+    "play",
+    "reversal"
+  ],
+  "seed": 4015801,
+  "training_seed": 40401,
+  "window_ms": 50
+}

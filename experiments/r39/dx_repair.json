@@ -1,0 +1,21 @@
+{
+  "events": [
+    "unchanged",
+    "early_drop",
+    "early_rise",
+    "too_late"
+  ],
+  "n": 96,
+  "plans": [
+    "stable_only",
+    "both_signs"
+  ],
+  "seed": 4015701,
+  "signs": "same signed rise or drop",
+  "suffix": [
+    "retain",
+    "coarse",
+    "single_fine",
+    "protected"
+  ]
+}
