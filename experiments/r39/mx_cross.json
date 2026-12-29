@@ -1,0 +1,19 @@
+{
+  "episodes": 2048,
+  "fields": {
+    "control": 216,
+    "effects": 72,
+    "phase": 432,
+    "prediction": 144
+  },
+  "first_truth": "2026-12-29T17:51:01+08:00",
+  "forecasters": 9,
+  "lock": "2026-12-29T17:51:01+08:00",
+  "paired_columns": 210,
+  "replay_parents": [
+    0,
+    64
+  ],
+  "roots": 128,
+  "trials": 20480
+}
