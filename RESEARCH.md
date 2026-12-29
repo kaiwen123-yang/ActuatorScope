@@ -1,12 +1,16 @@
 # 在未知驱动与负载下改善运动和作用控制
 
-**AS-R39MX18 · 2026-12-29**　[解析复核单轴信息价值与可行动作边界](experiments/r39/mx_bound.md)。标准噪声四包下，按期望跟踪选案时 76/4,096 改准备，加入双机制驱动负担限制后 25 个。
+**AS-R39MX19 · 2026-12-29**　[核验第一批六路结果与 tmux 自动执行链](experiments/r39/mx_summary.md)。32 个阶段已完成，1,764 项有效任务。B 为核心，三项主张仍需联合约束验证。设备与正式留出未开。
 
-**AS-R39B20 · 2026-12-29**　[按三个科学问题组织联合验证](experiments/r39/research_questions.md)。以 B 为核心，单轴验证机理，整臂分别检验运动、承重、接触和受限牵引。对拉调姿只承担一项应用验证。本次为规划，未启动新实验。
+**研究约定**　[三项科学问题与实验分工](experiments/r39/research_questions.md) · [前期诊断](experiments/r39/arm_review.md) · [联合算法提案](experiments/r39/arm_protocol.md) · [文献对照](experiments/r39/arm_prior.md)
 
-**AS-R39B19 · 2026-12-29**　[整臂研究复核与持续承重反例](experiments/r39/arm_review.md) · [联合算法及六路实验提案](experiments/r39/arm_protocol.md) · [论文与测量边界](experiments/r39/arm_prior.md)。本次只复算既有结果，未启动开发。最近的闭环试验仍是 [B18 传统控制仿真](experiments/r39/handover_results.md)，未过联合验收。
+[本轮运行与恢复](experiments/r39/mx_runbook.md) · [阶段回执](experiments/r39/mx_receipts.csv) · [公开结果索引](experiments/r39/mx_public_index.csv)
 
 见 [ABC 目标与执行顺序](experiments/r39/README.md)、[历史与原始分母](experiments/r39/history.md) 和 [R38 同前缀勘误](experiments/r38/prefix_u.md)。原始 U12 与 M 递归表须按更正值解释。正式封存、实物接入及新采集仍关闭。旧版的计划与暂停只对应当时批次。
+
+## MX 六路研究后的判断
+
+A 的增量取决于可辨性和付出的代价，B 要区分可观测的净作用与有歧义的分力，C 必须对改令和交还反馈负责。[完整联合替换](experiments/r39/mx_factor.md)中，信息有用而控制律几乎无切换空间。[全程负担](experiments/r39/mx_tail.md)还有模型失配问题。下一批先检查不同机制是否需要不同的合格动作，再用相同预算比较可执行控制。T-RO 仍为深度目标。
 
 ## B19 接触分项要区分的贡献
 

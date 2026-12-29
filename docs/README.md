@@ -1,10 +1,10 @@
 # 先看当前问题，再查历史资料
 
-**AS-R39MX18 · 2026-12-29**　[解析复核单轴信息价值与可行动作边界](../experiments/r39/mx_bound.md)。标准噪声四包下，按期望跟踪选案时 76/4,096 改准备，加入双机制驱动负担限制后 25 个。
+**AS-R39MX19 · 2026-12-29**　[核验第一批六路结果与 tmux 自动执行链](../experiments/r39/mx_summary.md)。32 个阶段已完成，1,764 项有效任务。B 为核心，三项主张仍需联合约束验证。设备与正式留出未开。
 
-**AS-R39B20 · 2026-12-29**　[按三个科学问题组织联合验证](../experiments/r39/research_questions.md)。以 B 为核心，单轴验证机理，整臂分别检验运动、承重、接触和受限牵引。对拉调姿只承担一项应用验证。本次为规划，未启动新实验。
+**研究约定**　[三项科学问题与实验分工](../experiments/r39/research_questions.md) · [前期诊断](../experiments/r39/arm_review.md) · [联合算法提案](../experiments/r39/arm_protocol.md) · [文献对照](../experiments/r39/arm_prior.md)
 
-**AS-R39B19 · 2026-12-29**　[整臂审查](../experiments/r39/arm_review.md) · [算法与实验提案](../experiments/r39/arm_protocol.md) · [文献对照](../experiments/r39/arm_prior.md)。本次没有启动开发。
+[本轮运行与恢复](../experiments/r39/mx_runbook.md) · [阶段回执](../experiments/r39/mx_receipts.csv) · [公开结果索引](../experiments/r39/mx_public_index.csv)
 
 **现行入口**　[R39 联合研究与权限](../experiments/r39/README.md) · [AS-001 至 R37 证据及附件](../experiments/r38/history.md)。下文中的暂停、运行和计划按原日期理解，不据此启动旧任务。
 

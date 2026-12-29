@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc" viewBox="0 0 1140 722">
+<title id="title">制动与接触两个仿真结果</title>
+<desc id="desc">同一组制动试验，加入剩余运动验收会减少合格改善。接触试验中小减压全程力误差更低，但有失压代价。</desc>
+<g font-family="system-ui, Microsoft YaHei, Noto Sans CJK SC, sans-serif">
+<rect x="0" y="0" width="1140" height="722" rx="0" fill="#f5f8fa"/>
+<rect x="0" y="0" width="1140" height="80" rx="0" fill="#112839"/>
+<text x="32" y="50" font-size="27" font-weight="650" fill="#ffffff" text-anchor="start">关节预报改善后，控制还能保留多少收益？</text>
+<text x="1106" y="49" font-size="18" font-weight="600" fill="#d1e9ea" text-anchor="end">MX    /    六轴开发仿真</text>
+<rect x="24" y="99" width="1092" height="302" rx="12" fill="#ffffff"/>
+<text x="48" y="139" font-size="23" font-weight="650" fill="#112839" text-anchor="start">01     制动时，动作要在交还反馈后仍然合格</text>
+<text x="48" y="171" font-size="17" font-weight="400" fill="#405c70" text-anchor="start">96 个姿态与驱动组合，各取两个决策点。模型匹配、无噪声。每格分母均为 192。</text>
+<text x="367" y="211" font-size="18" font-weight="600" fill="#405c70" text-anchor="middle">200 ms</text>
+<text x="639" y="211" font-size="18" font-weight="600" fill="#405c70" text-anchor="middle">再查 550 ms</text>
+<text x="921" y="211" font-size="18" font-weight="600" fill="#405c70" text-anchor="middle">再查至任务结束</text>
+<text x="48" y="248" font-size="19" font-weight="550" fill="#112839" text-anchor="start">仅优化首段</text>
+<rect x="263" y="235" width="159" height="14" rx="3" fill="#e4edf2"/>
+<rect x="263" y="235" width="112.62" height="14" rx="2" fill="#345983"/>
+<text x="466" y="249" font-size="20" font-weight="700" fill="#345983" text-anchor="end">136</text>
+<rect x="535" y="235" width="159" height="14" rx="3" fill="#e4edf2"/>
+<rect x="535" y="235" width="4.14" height="14" rx="2" fill="#345983"/>
+<text x="738" y="249" font-size="20" font-weight="700" fill="#345983" text-anchor="end">5</text>
+<rect x="817" y="235" width="159" height="14" rx="3" fill="#e4edf2"/>
+<text x="1020" y="249" font-size="20" font-weight="700" fill="#345983" text-anchor="end">0</text>
+<text x="48" y="294" font-size="19" font-weight="550" fill="#112839" text-anchor="start">联合优化前两窗</text>
+<rect x="263" y="281" width="159" height="14" rx="3" fill="#e4edf2"/>
+<rect x="263" y="281" width="122.56" height="14" rx="2" fill="#b64824"/>
+<text x="466" y="295" font-size="20" font-weight="700" fill="#b64824" text-anchor="end">148</text>
+<rect x="535" y="281" width="159" height="14" rx="3" fill="#e4edf2"/>
+<rect x="535" y="281" width="117.59" height="14" rx="2" fill="#b64824"/>
+<text x="738" y="295" font-size="20" font-weight="700" fill="#b64824" text-anchor="end">142</text>
+<rect x="817" y="281" width="159" height="14" rx="3" fill="#e4edf2"/>
+<rect x="817" y="281" width="10.77" height="14" rx="2" fill="#b64824"/>
+<text x="1020" y="295" font-size="20" font-weight="700" fill="#b64824" text-anchor="end">13</text>
+<text x="48" y="340" font-size="19" font-weight="550" fill="#112839" text-anchor="start">加入剩余全程</text>
+<rect x="263" y="327" width="159" height="14" rx="3" fill="#e4edf2"/>
+<rect x="263" y="327" width="110.97" height="14" rx="2" fill="#057b72"/>
+<text x="466" y="341" font-size="20" font-weight="700" fill="#057b72" text-anchor="end">134</text>
+<rect x="535" y="327" width="159" height="14" rx="3" fill="#e4edf2"/>
+<rect x="535" y="327" width="105.17" height="14" rx="2" fill="#057b72"/>
+<text x="738" y="341" font-size="20" font-weight="700" fill="#057b72" text-anchor="end">127</text>
+<rect x="817" y="327" width="159" height="14" rx="3" fill="#e4edf2"/>
+<rect x="817" y="327" width="98.55" height="14" rx="2" fill="#057b72"/>
+<text x="1020" y="341" font-size="20" font-weight="700" fill="#057b72" text-anchor="end">119</text>
+<text x="48" y="378" font-size="16" font-weight="400" fill="#405c70" text-anchor="start">合格要求跟踪改善、每轴电流与轴矩不增加，两种积分步长都须通过。各行计算预算不同。</text>
+<rect x="24" y="419" width="1092" height="277" rx="12" fill="#ffffff"/>
+<text x="48" y="458" font-size="23" font-weight="650" fill="#112839" text-anchor="start">02     接触时，最准确的辨识未必带来最好的整段控制</text>
+<text x="48" y="488" font-size="17" font-weight="400" fill="#405c70" text-anchor="start">另一组 96 个仿真父，三档刚度，成对预载。物理修订网络与持续载荷更新。</text>
+<text x="302" y="527" font-size="18" font-weight="600" fill="#405c70" text-anchor="middle">预载误差 N</text>
+<text x="646" y="527" font-size="18" font-weight="600" fill="#405c70" text-anchor="middle">全程力 RMS N</text>
+<text x="942" y="527" font-size="18" font-weight="600" fill="#405c70" text-anchor="middle">近零力累计 ms</text>
+<text x="48" y="564" font-size="19" font-weight="550" fill="#112839" text-anchor="start">常规建压</text>
+<rect x="187" y="550" width="155" height="14" rx="3" fill="#e4edf2"/>
+<rect x="187" y="550" width="132.86" height="14" rx="2" fill="#345983"/>
+<text x="419" y="563" font-size="19" font-weight="700" fill="#345983" text-anchor="end">0.600</text>
+<rect x="531" y="550" width="155" height="14" rx="3" fill="#e4edf2"/>
+<rect x="531" y="550" width="138.82" height="14" rx="2" fill="#345983"/>
+<text x="763" y="563" font-size="19" font-weight="700" fill="#345983" text-anchor="end">0.717</text>
+<rect x="827" y="550" width="155" height="14" rx="3" fill="#e4edf2"/>
+<text x="1059" y="563" font-size="19" font-weight="700" fill="#345983" text-anchor="end">0.0</text>
+<text x="48" y="603" font-size="19" font-weight="550" fill="#112839" text-anchor="start">小减压</text>
+<rect x="187" y="589" width="155" height="14" rx="3" fill="#e4edf2"/>
+<rect x="187" y="589" width="40.94" height="14" rx="2" fill="#057b72"/>
+<text x="419" y="602" font-size="19" font-weight="700" fill="#057b72" text-anchor="end">0.185</text>
+<rect x="531" y="589" width="155" height="14" rx="3" fill="#e4edf2"/>
+<rect x="531" y="589" width="117.69" height="14" rx="2" fill="#057b72"/>
+<text x="763" y="602" font-size="19" font-weight="700" fill="#057b72" text-anchor="end">0.607</text>
+<rect x="827" y="589" width="155" height="14" rx="3" fill="#e4edf2"/>
+<rect x="827" y="589" width="45.08" height="14" rx="2" fill="#057b72"/>
+<text x="1059" y="602" font-size="19" font-weight="700" fill="#057b72" text-anchor="end">87.2</text>
+<text x="48" y="642" font-size="19" font-weight="550" fill="#112839" text-anchor="start">大减压</text>
+<rect x="187" y="628" width="155" height="14" rx="3" fill="#e4edf2"/>
+<rect x="187" y="628" width="5.89" height="14" rx="2" fill="#b64824"/>
+<text x="419" y="641" font-size="19" font-weight="700" fill="#b64824" text-anchor="end">0.027</text>
+<rect x="531" y="628" width="155" height="14" rx="3" fill="#e4edf2"/>
+<rect x="531" y="628" width="140.51" height="14" rx="2" fill="#b64824"/>
+<text x="763" y="641" font-size="19" font-weight="700" fill="#b64824" text-anchor="end">0.725</text>
+<rect x="827" y="628" width="155" height="14" rx="3" fill="#e4edf2"/>
+<rect x="827" y="628" width="144.97" height="14" rx="2" fill="#b64824"/>
+<text x="1059" y="641" font-size="19" font-weight="700" fill="#b64824" text-anchor="end">280.6</text>
+<text x="48" y="675" font-size="16" font-weight="400" fill="#405c70" text-anchor="start">各列从零起、量纲独立。小减压仍有峰值和关节负担代价。两组实验都不代表实物验证。</text>
+</g>
+</svg>

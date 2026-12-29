@@ -1,14 +1,26 @@
 # ActuatorScope
 
-**AS-R39MX18 · 2026-12-29**　[解析复核单轴信息价值与可行动作边界](experiments/r39/mx_bound.md)。标准噪声四包下，按期望跟踪选案时 76/4,096 改准备，加入双机制驱动负担限制后 25 个。
+**AS-R39MX19 · 2026-12-29**　[核验第一批六路结果与 tmux 自动执行链](experiments/r39/mx_summary.md)。32 个阶段已完成，1,764 项有效任务。B 为核心，三项主张仍需联合约束验证。设备与正式留出未开。
 
-**AS-R39B20 · 2026-12-29**　[按三个科学问题组织联合验证](experiments/r39/research_questions.md)。以 B 为核心，单轴验证机理，整臂分别检验运动、承重、接触和受限牵引。对拉调姿只承担一项应用验证。本次为规划，未启动新实验。
+**研究约定**　[三项科学问题与实验分工](experiments/r39/research_questions.md) · [前期诊断](experiments/r39/arm_review.md) · [联合算法提案](experiments/r39/arm_protocol.md) · [文献对照](experiments/r39/arm_prior.md)
 
-**AS-R39B19 · 2026-12-29**　[整臂研究复核与持续承重反例](experiments/r39/arm_review.md) · [联合算法及六路实验提案](experiments/r39/arm_protocol.md) · [论文与测量边界](experiments/r39/arm_prior.md)。本次只复算既有结果，未启动开发。最近的闭环试验仍是 [B18 传统控制仿真](experiments/r39/handover_results.md)，未过联合验收。
+[本轮运行与恢复](experiments/r39/mx_runbook.md) · [阶段回执](experiments/r39/mx_receipts.csv) · [公开结果索引](experiments/r39/mx_public_index.csv)
 
 见 [ABC 目标与执行顺序](experiments/r39/README.md)、[历史与原始分母](experiments/r39/history.md) 和 [R38 同前缀勘误](experiments/r38/prefix_u.md)。原始 U12 与 M 递归表须按更正值解释。正式封存、实物接入及新采集仍关闭。旧版的计划与暂停只对应当时批次。
 
-## 当前研究入口
+## 现在要解决的问题
+
+电机内部驱动与外载不完全已知，哪些已经到达的关节报文足以改变下一条控制命令？以 **B 的持续机电状态和预演**为核心，A 判断是否值得额外取证，C 学习机制和动作对后果的共同影响，在约束下发令。单电机验证机理和理论，机械臂验证整套控制。带载制动、承重交接、压靠与牵引各自提供部分证据。
+
+- [接触时多问一次是否值得](experiments/r39/mx_factor.md)。按信息价值选小减压，128 个新仿真父中 125 个全程力误差改善，峰值和负担仍有代价。普通 GRU 很强，机制计价未改变选案。
+- [制动以后还能否保持改善](experiments/r39/mx_tail.md)。同一组 96 父、两个时刻，把剩余运动也纳入求解，匹配组的三窗合格数从 13 提高到 119/192。库外只有 34/192。另见 [独立新父与拒判](experiments/r39/mx_timing.md)。
+- [空载实测](experiments/r39/mx_piper.md)只支持离线预报。没有实物带载闭环、过载预警或真人对拉结论。正式留出未开。
+
+![制动与接触的两个控制反例](experiments/r39/mx_panel.svg)
+
+[完整结果、限制与下一步](experiments/r39/mx_summary.md) · [当日日志](logs/daily/2026-12-29.md) · [研究顺序](docs/09_研究主线与执行计划.md) · [协作与边界](AGENTS.md)
+
+## B20 及更早研究记录，按原日期理解
 
 **先看一条失败记录。** 保持载荷、没有交接时，B18 的名义接触模型在增益 0.90 的父 15 上，持续更新将后段峰值由 1.34 N 推到 4.77 N。交接时，同一增益、名义观测下，900 N/m 组 8/8 改善压力 RMS，1,200 N/m 组 0/8 改善。分组仅作诊断。下一步先把接触标尺、驱动误差和反馈动态分开，再验证 B 能否在相同强控制下改善力、运动及负担。单电机用于机理与前验，机械臂承担主要验证。
 

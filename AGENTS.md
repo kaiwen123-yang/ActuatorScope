@@ -1,20 +1,22 @@
 # ActuatorScope 协作约定
 
-**AS-R39MX18 · 2026-12-29**　[解析复核单轴信息价值与可行动作边界](experiments/r39/mx_bound.md)。标准噪声四包下，按期望跟踪选案时 76/4,096 改准备，加入双机制驱动负担限制后 25 个。
+**AS-R39MX19 · 2026-12-29**　[核验第一批六路结果与 tmux 自动执行链](experiments/r39/mx_summary.md)。32 个阶段已完成，1,764 项有效任务。B 为核心，三项主张仍需联合约束验证。设备与正式留出未开。
 
-**AS-R39B20 · 2026-12-29**　[按三个科学问题组织联合验证](experiments/r39/research_questions.md)。以 B 为核心，单轴验证机理，整臂分别检验运动、承重、接触和受限牵引。对拉调姿只承担一项应用验证。本次为规划，未启动新实验。
+**研究约定**　[三项科学问题与实验分工](experiments/r39/research_questions.md) · [前期诊断](experiments/r39/arm_review.md) · [联合算法提案](experiments/r39/arm_protocol.md) · [文献对照](experiments/r39/arm_prior.md)
 
-**AS-R39B19 · 2026-12-29**　[整臂研究复核与持续承重反例](experiments/r39/arm_review.md) · [联合算法及六路实验提案](experiments/r39/arm_protocol.md) · [论文与测量边界](experiments/r39/arm_prior.md)。本次只复算既有结果，未启动开发。最近的闭环试验仍是 [B18 传统控制仿真](experiments/r39/handover_results.md)，未过联合验收。
+[本轮运行与恢复](experiments/r39/mx_runbook.md) · [阶段回执](experiments/r39/mx_receipts.csv) · [公开结果索引](experiments/r39/mx_public_index.csv)
 
 见 [ABC 目标与执行顺序](experiments/r39/README.md)、[历史与原始分母](experiments/r39/history.md) 和 [R38 同前缀勘误](experiments/r38/prefix_u.md)。原始 U12 与 M 递归表须按更正值解释。正式封存、实物接入及新采集仍关闭。旧版的计划与暂停只对应当时批次。
 
 ## 当前交接优先级
 
+先看 [MX 首批结论](experiments/r39/mx_summary.md)、[完整运行与纠错路径](experiments/r39/mx_runbook.md)及 [日志](logs/daily/2026-12-29.md)。本批程序已结束。只查进度用 `bash tools/r39/mx_suite.sh status`。MX7 原 feedback 汇总失败，用 recheck 签收，新副本走 dualcheck。MX11 原 full3 实际重复十包，采用 full3_corrected。MX11 的 411/512 只对应 200 ms 仿真，不可替代 MX13–17 的恢复、失配及单流证据。公开文档核验用 `python -B tools/r39/mx_public.py`。不要用完成数签收算法，不自动重开旧任务。
+
 先按 B20 区分三项科学主张与各任务的证明范围。B19 先导规模只适用于接触分项。MX 系列获准在 D57 开展并行离线仿真、既有开发数据核验、训练与联合算法开发。按最新登记和实际签收接续，实物与正式留出另行决定。保留无交接持续承重、名义接触刚度失配和峰值反例。区分位置指令约 20 Hz 的 PiPER-H 与 50 Hz 单轴示例。传感器作为输入或只作评分须声明。不得用记录中的未来目标、努力量或仿真真值代替反馈预演。在给定计划的条件回放中才可按约定提供目标。每项控制结论查同一算法在同一信息、预算和约束下的实发结果。
 
 历史基线按 B18、[Franka 实测](experiments/r39/support_results.md)、[多轴条件预报](experiments/r39/wholearm_results.md)与 [ABC 推导](experiments/r39/handover_plan.md)接续。物体参数和当前传力分开。A 控制相关的可辨识性与主动辨识，B 部分可观测的神经物理机电世界模型，C 机制与动作双重干预学习及约束闭环控制。以机械臂主验证，单轴作先验机理。B18 仅为传统物理六轴仿真，有负结果。B18 未验证主动辨识。MX 允许仿真探测，未接入设备或开封正式留出。
 
-1. 先读 [M8 核算](experiments/r39/menu_verdict.md)、[科学审查](experiments/r39/joint_review.md) 和 [下一阶段草案](experiments/r39/next_design.md)。H8 是训练完成、后台未结束时的旧截面。M5 九图 320 项已经签收，换库 1/3、主动 4/5，均未通过。只读查询用 `bash tools/r39/menu_pipeline39.sh status`。不要把汇总成功解释为联合算法过关。
+1. 查旧任务时读 [M8 核算](experiments/r39/menu_verdict.md)、[科学审查](experiments/r39/joint_review.md) 和 [下一阶段草案](experiments/r39/next_design.md)。H8 是训练完成、后台未结束时的旧截面。M5 九图 320 项已经签收，换库 1/3、主动 4/5，均未通过。只读查询用 `bash tools/r39/menu_pipeline39.sh status`。不要把汇总成功解释为联合算法过关。
 2. 先区分 M5 纯位置、E 系列弹性外矩、单轴历史回放与六轴实测回放。保持 B 为核心，A 限制证据写入并决定是否需要主动辨识，C 检验机理动作交互、约束与真实控制后果。固定控制器换 B，再固定 B 换 C。区分预期读包与实收后的连续状态修订。相同可见信息须同决策。报告强物理、同历史时序、固定系数和去交互对照。
 3. 已预留 4,096 个 follow_check 历史，仅有输入，未用于后续选时刻或调参。若恢复，先在学习侧查接合后、命令仍可改变时的行动空间。保留 R38、R39 有效回执和失败记录。服务器受控原始测量、逐帧输出、模型与恢复依赖不得因发布摘要而删除。R38 的 Release 是清单。R37 的 1 项失败与 3 项受阻见[跨波次核验](experiments/r38/r37_ledger.json)。
 
