@@ -1,0 +1,16 @@
+{
+  "earliest": 3150,
+  "latest": 3150,
+  "n": 240,
+  "peak_in_first50_ratio": 0.8606397428680591,
+  "programs": [
+    "lateral",
+    "geometry",
+    "neural13",
+    "physical_plus",
+    "neural_plus",
+    "exit_plus"
+  ],
+  "retroactive": false,
+  "root": 4019301
+}

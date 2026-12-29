@@ -1,0 +1,5 @@
+group,n,any_prior,any_new,exit_prior,exit_new
+all,240,43,96,23,40
+above28,185,23,56,10,16
+up_to28,55,20,40,13,24
+risk,112,19,44,11,21

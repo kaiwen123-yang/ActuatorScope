@@ -1,0 +1,15 @@
+{
+  "first_pose_ms": 1500,
+  "methods": [
+    "phys4",
+    "neural4",
+    "neural_full",
+    "neural_coarse"
+  ],
+  "n": 240,
+  "parity": 7.110423361211815e-13,
+  "seed": 4019201,
+  "signal_ms": 1000,
+  "threads": 4,
+  "warnings_use_measured_compute": true
+}

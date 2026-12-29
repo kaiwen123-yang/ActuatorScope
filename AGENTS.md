@@ -1,6 +1,6 @@
 # ActuatorScope 协作约定
 
-**AS-R39DX22 · 2026-12-29**　[改变后的反馈独立执行，并复核第一轴负担](experiments/r39/dx_lawcontrol.md)。全段跟踪力误差从 0.1455 降到 0.1207 N，纯物理达到 0.1203 N。负担仍使严格联合改善为零。下一项查切向分配。
+**AS-R39DX23 · 2026-12-29**　[复核牵引的量程、预警时限和卸力恢复](experiments/r39/dx_authority.md)。原协议 240 个场景四姿选择最慢 176 ms 内，单包预警仍超期。另批扩大候选使风险组维持对抗从 17 到 36，恢复仍有损失。
 
 **研究约定**　[三项科学问题与实验分工](experiments/r39/research_questions.md) · [前期诊断](experiments/r39/arm_review.md) · [联合算法提案](experiments/r39/arm_protocol.md) · [文献对照](experiments/r39/arm_prior.md)
 
