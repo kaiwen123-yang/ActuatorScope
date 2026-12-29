@@ -1,0 +1,93 @@
+{
+  "arms": [
+    0.0,
+    -0.35,
+    0.35
+  ],
+  "density_max": 0.0002797650660582693,
+  "density_p95": 0.00019034564730271045,
+  "folds": {
+    "test": {
+      "clipped": 544,
+      "counts": {
+        "meter": 256,
+        "missing": 256,
+        "mixture": 256,
+        "movement": 256,
+        "rough": 256,
+        "servo": 256,
+        "steady": 256,
+        "torque": 256,
+        "varying": 256
+      },
+      "interventions": 435456,
+      "n": 256,
+      "packets": 145152,
+      "peak": 4.838297868007332,
+      "seed": 4018513,
+      "sessions": 2304
+    },
+    "train": {
+      "clipped": 750,
+      "counts": {
+        "meter": 571,
+        "missing": 590,
+        "mixture": 600,
+        "movement": 580,
+        "rough": 582,
+        "servo": 603,
+        "steady": 4096,
+        "torque": 570,
+        "varying": 0
+      },
+      "interventions": 1548288,
+      "n": 4096,
+      "packets": 516096,
+      "peak": 10.870035403906831,
+      "seed": 4018511,
+      "sessions": 8192
+    },
+    "tune": {
+      "clipped": 58,
+      "counts": {
+        "meter": 35,
+        "missing": 43,
+        "mixture": 42,
+        "movement": 30,
+        "rough": 33,
+        "servo": 35,
+        "steady": 256,
+        "torque": 38,
+        "varying": 0
+      },
+      "interventions": 96768,
+      "n": 256,
+      "packets": 32256,
+      "peak": 5.104068054798372,
+      "seed": 4018512,
+      "sessions": 512
+    }
+  },
+  "future_changes": 29,
+  "labels": [
+    "state",
+    "theta",
+    "response",
+    "amp",
+    "clip"
+  ],
+  "packets": [
+    "x",
+    "prior",
+    "static",
+    "signal",
+    "tare",
+    "split",
+    "aux",
+    "act",
+    "forecast"
+  ],
+  "parity": 0.0,
+  "solve": 5.440092820663267e-15,
+  "tests": 32
+}
