@@ -1,6 +1,6 @@
 # ActuatorScope
 
-**AS-R39DX52 · 2026-12-30**　[以相同报文核对局部步进与原始预演](experiments/r39/dx_quick.md)。细版内部重演在线程时间上快约 38%，12,096 个切点有一次候选变化。独立闭环时钟另行检验。
+**AS-R39DX53 · 2026-12-30**　[复核重复预测并在保留证据的前提下共享数据块](experiments/r39/dx_storage.md)。105 对受控仿真预测文件已逐项复核，约 3.36 GiB 相同内容改为共享区段。路径、独立文件和签收摘要均保留。
 
 **研究约定**　[三项科学问题与实验分工](experiments/r39/research_questions.md) · [前期诊断](experiments/r39/arm_review.md) · [联合算法提案](experiments/r39/arm_protocol.md) · [文献对照](experiments/r39/arm_prior.md)
 
