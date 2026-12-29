@@ -1,0 +1,23 @@
+{
+  "aggregate_files": 350,
+  "blocked_tasks": 50,
+  "completed": 136,
+  "failed_tasks": 9,
+  "failures": {
+    "dxbalscore": "dxbalfix",
+    "dxguard": "dxguard2",
+    "dxhcontrol": "dxhfixed",
+    "dxissueclock": "dxissuegrade",
+    "dxshapefit": "dxshapeaudit",
+    "dxsurfcpu": "dxsurfacecpu",
+    "dxwavescore": "dxwavecheck"
+  },
+  "figures": 4,
+  "index_rows": 621,
+  "logical_bytes_completed": 31175339676,
+  "outputs_completed": 17225,
+  "programs": 267,
+  "registered": 143,
+  "signed_completed": 6697,
+  "signed_on_failed": 112
+}

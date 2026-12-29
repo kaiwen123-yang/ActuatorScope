@@ -1,14 +1,18 @@
 # 在未知驱动与负载下改善运动和作用控制
 
-**AS-R39DX82 · 2026-12-30**　[锁定动作后用未见未来报文检验共同方向](experiments/r39/dx_multinoise.md)。已知仿真对象的诊断中，三情景共同约束的严格通过从标称的 21/72 到 40/72。两次都过且沿面改善超 0.01 N 只有 2/36 父。
+**AS-R39DX83 · 2026-12-30**　[核对本轮全部签收并更新研究结论与接续入口](experiments/r39/dx_summary.md)。B 估力优势得到同预算支持。联合时钟对两个强反馈均无完整改善。下一步检验未知驱动下多个未来是否有共同可行方向。本批队列已结束。
 
 **研究约定**　[三项科学问题与实验分工](experiments/r39/research_questions.md) · [前期诊断](experiments/r39/arm_review.md) · [联合算法提案](experiments/r39/arm_protocol.md) · [文献对照](experiments/r39/arm_prior.md)
 
-[本轮运行与恢复](experiments/r39/mx_runbook.md) · [阶段回执](experiments/r39/mx_receipts.csv) · [公开结果索引](experiments/r39/mx_public_index.csv)
+[DX 结论与下一批](experiments/r39/dx_summary.md) · [四张证据图](experiments/r39/dx_evidence.md) · [原始研究问题](experiments/r39/dx_research.md) · [复算与恢复](experiments/r39/dx_runbook.md) · [阶段签收](experiments/r39/dx_stages.csv) · [公开文件索引](experiments/r39/dx_public_index.csv)
 
 见 [ABC 目标与执行顺序](experiments/r39/README.md)、[历史与原始分母](experiments/r39/history.md) 和 [R38 同前缀勘误](experiments/r38/prefix_u.md)。原始 U12 与 M 递归表须按更正值解释。正式封存、实物接入及新采集仍关闭。旧版的计划与暂停只对应当时批次。
 
-## MX 六路研究后的判断
+## 目前需要检验的控制贡献
+
+[DX 证据](experiments/r39/dx_summary.md)把状态恢复、执行前的动作差、分支选择和按时执行分开。后续优先检验候选动作对逐轴峰值的方向和在未知未来报文下的持续效果。单电机验证机理，机械臂承担跨任务主验证。强对照和现有反例继续保留。
+
+## MX 六路研究后的历史判断
 
 A 的增量取决于可辨性和付出的代价，B 要区分可观测的净作用与有歧义的分力，C 必须对改令和交还反馈负责。[完整联合替换](experiments/r39/mx_factor.md)中，信息有用而控制律几乎无切换空间。[全程负担](experiments/r39/mx_tail.md)还有模型失配问题。下一批先检查不同机制是否需要不同的合格动作，再用相同预算比较可执行控制。T-RO 仍为深度目标。
 

@@ -1,10 +1,10 @@
 # ActuatorScope
 
-**AS-R39DX82 · 2026-12-30**　[锁定动作后用未见未来报文检验共同方向](experiments/r39/dx_multinoise.md)。已知仿真对象的诊断中，三情景共同约束的严格通过从标称的 21/72 到 40/72。两次都过且沿面改善超 0.01 N 只有 2/36 父。
+**AS-R39DX83 · 2026-12-30**　[核对本轮全部签收并更新研究结论与接续入口](experiments/r39/dx_summary.md)。B 估力优势得到同预算支持。联合时钟对两个强反馈均无完整改善。下一步检验未知驱动下多个未来是否有共同可行方向。本批队列已结束。
 
 **研究约定**　[三项科学问题与实验分工](experiments/r39/research_questions.md) · [前期诊断](experiments/r39/arm_review.md) · [联合算法提案](experiments/r39/arm_protocol.md) · [文献对照](experiments/r39/arm_prior.md)
 
-[本轮运行与恢复](experiments/r39/mx_runbook.md) · [阶段回执](experiments/r39/mx_receipts.csv) · [公开结果索引](experiments/r39/mx_public_index.csv)
+[DX 结论与下一批](experiments/r39/dx_summary.md) · [四张证据图](experiments/r39/dx_evidence.md) · [原始研究问题](experiments/r39/dx_research.md) · [复算与恢复](experiments/r39/dx_runbook.md) · [阶段签收](experiments/r39/dx_stages.csv) · [公开文件索引](experiments/r39/dx_public_index.csv)
 
 见 [ABC 目标与执行顺序](experiments/r39/README.md)、[历史与原始分母](experiments/r39/history.md) 和 [R38 同前缀勘误](experiments/r38/prefix_u.md)。原始 U12 与 M 递归表须按更正值解释。正式封存、实物接入及新采集仍关闭。旧版的计划与暂停只对应当时批次。
 
@@ -12,13 +12,26 @@
 
 电机内部驱动与外载不完全已知，哪些已经到达的关节报文足以改变下一条控制命令？以 **B 的持续机电状态和预演**为核心，A 判断是否值得额外取证，C 学习机制和动作对后果的共同影响，在约束下发令。单电机验证机理和理论，机械臂验证整套控制。带载制动、承重交接、压靠与牵引各自提供部分证据。
 
+## 本轮证据和边界
+
+- [同预算校正](experiments/r39/dx_head.md)。384 个新仿真系统，神经物理模型的瞬时力误差为 0.08718 N，普通 GRU 为 0.10780 N。驱动与动作交互未证明更准。
+- [识别和选令](experiments/r39/dx_banktest.md)。四包新证据使 213/288 个条件改变了方案。严格合格从 9 到 10，两个强反馈参照下仍缺少合格动作。
+- [实际可改时间](experiments/r39/dx_prefixbarrier.md)。另一批 96 个系统、三种未来中，等到 1250 ms 才改令，已有 229/288 无法全面追平局部辨识。先保持原强反馈再修订可找到少量合格动作。
+- [当前联合时钟](experiments/r39/dx_bank_clock.md)与[未来噪声检验](experiments/r39/dx_multinoise.md)独立验收。所有 DX 新控制均为合成开发仿真，未启动实机闭环或正式外检。
+
+![首条可修改命令之前的历史代价下界](experiments/r39/dx_prefix.svg)
+
+[当日记录](logs/daily/2026-12-30.md) · [前一工作日](logs/daily/2026-12-29.md) · [执行顺序](docs/09_研究主线与执行计划.md) · [协作与边界](AGENTS.md)
+
+## 上一批 MX 的历史对照
+
 - [接触时多问一次是否值得](experiments/r39/mx_factor.md)。按信息价值选小减压，128 个新仿真父中 125 个全程力误差改善，峰值和负担仍有代价。普通 GRU 很强，机制计价未改变选案。
 - [制动以后还能否保持改善](experiments/r39/mx_tail.md)。同一组 96 父、两个时刻，把剩余运动也纳入求解，匹配组的三窗合格数从 13 提高到 119/192。库外只有 34/192。另见 [独立新父与拒判](experiments/r39/mx_timing.md)。
 - [空载实测](experiments/r39/mx_piper.md)只支持离线预报。没有实物带载闭环、过载预警或真人对拉结论。正式留出未开。
 
 ![制动与接触的两个控制反例](experiments/r39/mx_panel.svg)
 
-[完整结果、限制与下一步](experiments/r39/mx_summary.md) · [当日日志](logs/daily/2026-12-29.md) · [研究顺序](docs/09_研究主线与执行计划.md) · [协作与边界](AGENTS.md)
+[MX 阶段结果和当时的计划](experiments/r39/mx_summary.md) · [当时的日志](logs/daily/2026-12-29.md) · [研究顺序](docs/09_研究主线与执行计划.md) · [协作与边界](AGENTS.md)
 
 ## B20 及更早研究记录，按原日期理解
 

@@ -1,10 +1,10 @@
 # 先看当前问题，再查历史资料
 
-**AS-R39DX82 · 2026-12-30**　[锁定动作后用未见未来报文检验共同方向](../experiments/r39/dx_multinoise.md)。已知仿真对象的诊断中，三情景共同约束的严格通过从标称的 21/72 到 40/72。两次都过且沿面改善超 0.01 N 只有 2/36 父。
+**AS-R39DX83 · 2026-12-30**　[核对本轮全部签收并更新研究结论与接续入口](../experiments/r39/dx_summary.md)。B 估力优势得到同预算支持。联合时钟对两个强反馈均无完整改善。下一步检验未知驱动下多个未来是否有共同可行方向。本批队列已结束。
 
 **研究约定**　[三项科学问题与实验分工](../experiments/r39/research_questions.md) · [前期诊断](../experiments/r39/arm_review.md) · [联合算法提案](../experiments/r39/arm_protocol.md) · [文献对照](../experiments/r39/arm_prior.md)
 
-[本轮运行与恢复](../experiments/r39/mx_runbook.md) · [阶段回执](../experiments/r39/mx_receipts.csv) · [公开结果索引](../experiments/r39/mx_public_index.csv)
+[DX 结论与下一批](../experiments/r39/dx_summary.md) · [四张证据图](../experiments/r39/dx_evidence.md) · [原始研究问题](../experiments/r39/dx_research.md) · [复算与恢复](../experiments/r39/dx_runbook.md) · [阶段签收](../experiments/r39/dx_stages.csv) · [公开文件索引](../experiments/r39/dx_public_index.csv)
 
 **现行入口**　[R39 联合研究与权限](../experiments/r39/README.md) · [AS-001 至 R37 证据及附件](../experiments/r38/history.md)。下文中的暂停、运行和计划按原日期理解，不据此启动旧任务。
 
