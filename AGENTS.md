@@ -1,6 +1,6 @@
 # ActuatorScope 协作约定
 
-**AS-R39DX45 · 2026-12-30**　[把三十二种实际执行与强局部辨识对照](experiments/r39/dx_duocontrol.md)。有表面的八条件中，局部消元加增益补偿跟踪误差为 0.15443 N。神经版估计更准，实际跟踪为 0.19850 N，逐轴联合仍未通过。
+**AS-R39DX46 · 2026-12-30**　[核对注意力逐包缓存并启用七种整段计时](experiments/r39/dx_cache_clock.md)。每种注意力核对 4536 包，三种版本均未改变候选选择。主线另按真实墙钟计入完整流程、错期保持及反馈恢复。
 
 **研究约定**　[三项科学问题与实验分工](experiments/r39/research_questions.md) · [前期诊断](experiments/r39/arm_review.md) · [联合算法提案](experiments/r39/arm_protocol.md) · [文献对照](experiments/r39/arm_prior.md)
 
