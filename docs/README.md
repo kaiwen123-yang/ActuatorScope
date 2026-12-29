@@ -1,5 +1,7 @@
 # 先看当前问题，再查历史资料
 
+**AS-R39MX0 · 2026-12-29**　[登记六路离线研究和共同验收范围](../experiments/r39/mx_plan.md)。B 为核心。六路获准离线推进，实物和封存关闭。当前为登记，按后续实际签收判定。
+
 **AS-R39B20 · 2026-12-29**　[按三个科学问题组织联合验证](../experiments/r39/research_questions.md)。以 B 为核心，单轴验证机理，整臂分别检验运动、承重、接触和受限牵引。对拉调姿只承担一项应用验证。本次为规划，未启动新实验。
 
 **AS-R39B19 · 2026-12-29**　[整臂审查](../experiments/r39/arm_review.md) · [算法与实验提案](../experiments/r39/arm_protocol.md) · [文献对照](../experiments/r39/arm_prior.md)。本次没有启动开发。
