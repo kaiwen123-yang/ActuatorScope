@@ -1,0 +1,40 @@
+{
+  "comparisons": 640,
+  "conditions": 27648,
+  "evaluations": 26112,
+  "materials": [
+    "linear",
+    "stiffen",
+    "spatial"
+  ],
+  "max_density_gap": 0.0011140435152867667,
+  "n": 256,
+  "programs": [
+    "memory",
+    "rate",
+    "play",
+    "reversal"
+  ],
+  "protocols": [
+    "default_static",
+    "default_impulse",
+    "default_ridge",
+    "default_raw_pair",
+    "default_gravity",
+    "default_observer_pair",
+    "matched_static",
+    "matched_impulse",
+    "matched_ridge",
+    "matched_raw_pair",
+    "matched_gravity",
+    "matched_observer_pair",
+    "tuned_static",
+    "tuned_impulse",
+    "tuned_ridge",
+    "tuned_raw_pair",
+    "tuned_gravity",
+    "tuned_observer_pair"
+  ],
+  "seed": 4018312,
+  "shared_results": 1536
+}
