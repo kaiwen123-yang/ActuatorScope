@@ -1,0 +1,36 @@
+{
+  "cases": [
+    "steady",
+    "servo",
+    "meter",
+    "varying"
+  ],
+  "controllers": [
+    "static",
+    "local",
+    "dynamic",
+    "correct05",
+    "correct20",
+    "correct50",
+    "reverse",
+    "low_neural",
+    "low_local",
+    "fixed20",
+    "fixed80",
+    "fast_static",
+    "slow_gru",
+    "slow_linear",
+    "current_truth",
+    "slow_truth"
+  ],
+  "n": 72,
+  "parameters": [
+    1.2,
+    0.46,
+    0.6,
+    0.0
+  ],
+  "seed": 4019301,
+  "simulations": 9216,
+  "tests": 600
+}

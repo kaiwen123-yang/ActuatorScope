@@ -1,6 +1,6 @@
 # ActuatorScope
 
-**AS-R39DX58 · 2026-12-30**　[交叉定位接触面、机电参数和初态造成的控制损失](experiments/r39/dx_hparts.md)。在同一九假设控制中，表面的特权替换主效应约 25.07 个百分点。只换一项不够，表面和初态存在显著交互。
+**AS-R39DX59 · 2026-12-30**　[复验互补反馈的跟踪收益与峰值代价](experiments/r39/dx_phase_test.md)。相同补偿下，互补反馈把全程压力 RMS 从 0.14624 降到 0.13656 N，70/96 父改善。平均峰压增加 0.04183 N，严格联合 0/864。
 
 **研究约定**　[三项科学问题与实验分工](experiments/r39/research_questions.md) · [前期诊断](experiments/r39/arm_review.md) · [联合算法提案](experiments/r39/arm_protocol.md) · [文献对照](experiments/r39/arm_prior.md)
 
