@@ -1,0 +1,16 @@
+{
+  "comparisons": 294,
+  "estimates": [
+    "masked",
+    "algebra",
+    "plain",
+    "structured",
+    "true"
+  ],
+  "policy": [
+    "integral",
+    "memory"
+  ],
+  "roots": 96,
+  "scored": 46080
+}
