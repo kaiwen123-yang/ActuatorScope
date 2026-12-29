@@ -1,0 +1,24 @@
+{
+  "centres": [
+    "gru",
+    "features",
+    "linear",
+    "frozen"
+  ],
+  "source": 41601,
+  "summary": {
+    "confirm": {
+      "forks": 4,
+      "max_difference": 0.0,
+      "parents": 384,
+      "raw_test": 1
+    },
+    "fit": {
+      "forks": 0,
+      "max_difference": 0.0,
+      "parents": 512,
+      "raw_test": 1
+    }
+  },
+  "test_seed": 4019531
+}

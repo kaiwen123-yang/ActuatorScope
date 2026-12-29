@@ -1,6 +1,6 @@
 # 在未知驱动与负载下改善运动和作用控制
 
-**AS-R39DX70 · 2026-12-30**　[平衡失配条件后分开状态、作用误差和控制读出](experiments/r39/dx_separate.md)。新 384 父中估力优势与交互反例重现。单列交互修订将 D×U 误差从 0.03422 降至 0.02567 N，估力误差升高。追加同预算对照。
+**AS-R39DX71 · 2026-12-30**　[给普通 GRU 和混合对照相同后续训练](experiments/r39/dx_head.md)。机电代回加高通修订估力 0.08718 N，普通 GRU 加同修订 0.10780 N。驱动与命令交互误差的区间跨零，保留强对照。
 
 **研究约定**　[三项科学问题与实验分工](experiments/r39/research_questions.md) · [前期诊断](experiments/r39/arm_review.md) · [联合算法提案](experiments/r39/arm_protocol.md) · [文献对照](experiments/r39/arm_prior.md)
 

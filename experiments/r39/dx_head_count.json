@@ -1,0 +1,49 @@
+{
+  "checks": [
+    {
+      "base": "gru",
+      "causal": 4.470348358154297e-08,
+      "n": 384,
+      "prefix": 0.0
+    },
+    {
+      "base": "features",
+      "causal": 5.960464477539063e-08,
+      "n": 384,
+      "prefix": 0.0
+    },
+    {
+      "base": "linear",
+      "causal": 5.960464477539063e-08,
+      "n": 384,
+      "prefix": 0.0
+    },
+    {
+      "base": "frozen",
+      "causal": 5.960464477539063e-08,
+      "n": 384,
+      "prefix": 0.0
+    }
+  ],
+  "families": [
+    "gru",
+    "features",
+    "linear",
+    "frozen"
+  ],
+  "n": 384,
+  "primary": 0.2,
+  "root": 4019531,
+  "rows": 193536,
+  "tests": 456,
+  "versions": [
+    "original",
+    "state",
+    "interaction",
+    "half",
+    "high05",
+    "high20",
+    "high50",
+    "low20"
+  ]
+}

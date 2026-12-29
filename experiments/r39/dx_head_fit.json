@@ -1,0 +1,204 @@
+{
+  "fits": [
+    {
+      "gap": 1.2814998626847762e-07,
+      "method": "state",
+      "minimum": 0.23759755492210388,
+      "parameters": 21793,
+      "parents": 512,
+      "seed": 41701,
+      "tail": 0.3032255470752716,
+      "teacher": "gru",
+      "updates": 1792
+    },
+    {
+      "gap": 9.34489071376457e-08,
+      "method": "interaction",
+      "minimum": 0.3122870922088623,
+      "parameters": 21793,
+      "parents": 512,
+      "seed": 41701,
+      "tail": 0.40269848704338074,
+      "teacher": "gru",
+      "updates": 1792
+    },
+    {
+      "gap": 1.0997056960893037e-07,
+      "method": "state",
+      "minimum": 0.12948553264141083,
+      "parameters": 21793,
+      "parents": 512,
+      "seed": 41701,
+      "tail": 0.17078393697738647,
+      "teacher": "features",
+      "updates": 1792
+    },
+    {
+      "gap": 1.0646879672858434e-07,
+      "method": "interaction",
+      "minimum": 0.1964033991098404,
+      "parameters": 21793,
+      "parents": 512,
+      "seed": 41701,
+      "tail": 0.2605186700820923,
+      "teacher": "features",
+      "updates": 1792
+    },
+    {
+      "gap": 1.1011958121753818e-07,
+      "method": "state",
+      "minimum": 0.1501350849866867,
+      "parameters": 21793,
+      "parents": 512,
+      "seed": 41701,
+      "tail": 0.19502250850200653,
+      "teacher": "linear",
+      "updates": 1792
+    },
+    {
+      "gap": 1.370906829792351e-07,
+      "method": "interaction",
+      "minimum": 0.22314469516277313,
+      "parameters": 21793,
+      "parents": 512,
+      "seed": 41701,
+      "tail": 0.2924000322818756,
+      "teacher": "linear",
+      "updates": 1792
+    },
+    {
+      "gap": 9.298324583906226e-08,
+      "method": "state",
+      "minimum": 0.22481532394886017,
+      "parameters": 21793,
+      "parents": 512,
+      "seed": 41702,
+      "tail": 0.3006914258003235,
+      "teacher": "gru",
+      "updates": 1792
+    },
+    {
+      "gap": 5.871057510986599e-08,
+      "method": "interaction",
+      "minimum": 0.2813381254673004,
+      "parameters": 21793,
+      "parents": 512,
+      "seed": 41702,
+      "tail": 0.4099421501159668,
+      "teacher": "gru",
+      "updates": 1792
+    },
+    {
+      "gap": 7.722526788726293e-08,
+      "method": "state",
+      "minimum": 0.12737569212913513,
+      "parameters": 21793,
+      "parents": 512,
+      "seed": 41702,
+      "tail": 0.17511552572250366,
+      "teacher": "features",
+      "updates": 1792
+    },
+    {
+      "gap": 1.0907649994340574e-07,
+      "method": "interaction",
+      "minimum": 0.1915731430053711,
+      "parameters": 21793,
+      "parents": 512,
+      "seed": 41702,
+      "tail": 0.26442867517471313,
+      "teacher": "features",
+      "updates": 1792
+    },
+    {
+      "gap": 1.2207776308153367e-07,
+      "method": "state",
+      "minimum": 0.14704512059688568,
+      "parameters": 21793,
+      "parents": 512,
+      "seed": 41702,
+      "tail": 0.19548842310905457,
+      "teacher": "linear",
+      "updates": 1792
+    },
+    {
+      "gap": 1.4169141650168665e-07,
+      "method": "interaction",
+      "minimum": 0.22318555414676666,
+      "parameters": 21793,
+      "parents": 512,
+      "seed": 41702,
+      "tail": 0.30393150448799133,
+      "teacher": "linear",
+      "updates": 1792
+    },
+    {
+      "gap": 7.182359695444979e-08,
+      "method": "state",
+      "minimum": 0.22762718796730042,
+      "parameters": 21793,
+      "parents": 512,
+      "seed": 41703,
+      "tail": 0.31078237295150757,
+      "teacher": "gru",
+      "updates": 1792
+    },
+    {
+      "gap": 8.888542652255027e-08,
+      "method": "interaction",
+      "minimum": 0.3197384476661682,
+      "parameters": 21793,
+      "parents": 512,
+      "seed": 41703,
+      "tail": 0.4250686764717102,
+      "teacher": "gru",
+      "updates": 1792
+    },
+    {
+      "gap": 9.463168680699102e-08,
+      "method": "state",
+      "minimum": 0.13292503356933594,
+      "parameters": 21793,
+      "parents": 512,
+      "seed": 41703,
+      "tail": 0.17078277468681335,
+      "teacher": "features",
+      "updates": 1792
+    },
+    {
+      "gap": 2.2456049918878618e-07,
+      "method": "interaction",
+      "minimum": 0.19508548080921173,
+      "parameters": 21793,
+      "parents": 512,
+      "seed": 41703,
+      "tail": 0.26457464694976807,
+      "teacher": "features",
+      "updates": 1792
+    },
+    {
+      "gap": 1.5169382095586714e-07,
+      "method": "state",
+      "minimum": 0.1415313482284546,
+      "parameters": 21793,
+      "parents": 512,
+      "seed": 41703,
+      "tail": 0.189314067363739,
+      "teacher": "linear",
+      "updates": 1792
+    },
+    {
+      "gap": 1.4029443263716135e-07,
+      "method": "interaction",
+      "minimum": 0.2209233194589615,
+      "parameters": 21793,
+      "parents": 512,
+      "seed": 41703,
+      "tail": 0.29286813735961914,
+      "teacher": "linear",
+      "updates": 1792
+    }
+  ],
+  "maximum_packet_gap": 2.2456049918878618e-07,
+  "teacher_seed": 41601
+}
