@@ -1,0 +1,104 @@
+{
+  "all_five": 192,
+  "choices": [
+    [
+      false,
+      0.0,
+      "early",
+      false
+    ],
+    [
+      false,
+      0.004,
+      "early",
+      false
+    ],
+    [
+      false,
+      0.012,
+      "early",
+      false
+    ],
+    [
+      false,
+      0.04,
+      "early",
+      false
+    ],
+    [
+      false,
+      0.09,
+      "early",
+      false
+    ],
+    [
+      false,
+      0.04,
+      "early",
+      true
+    ],
+    [
+      false,
+      0.04,
+      "late",
+      false
+    ],
+    [
+      true,
+      0.004,
+      "early",
+      false
+    ],
+    [
+      true,
+      0.012,
+      "early",
+      false
+    ],
+    [
+      true,
+      0.04,
+      "early",
+      false
+    ],
+    [
+      true,
+      0.09,
+      "early",
+      false
+    ],
+    [
+      true,
+      0.04,
+      "early",
+      true
+    ],
+    [
+      true,
+      0.04,
+      "late",
+      false
+    ]
+  ],
+  "comparisons": 72,
+  "max_error": 9.998794696992681e-11,
+  "n": 192,
+  "names": [
+    "base",
+    "free_early4",
+    "free_early12",
+    "free_early40",
+    "free_early90",
+    "free_reverse40",
+    "free_late40",
+    "fixed_early4",
+    "fixed_early12",
+    "fixed_early40",
+    "fixed_early90",
+    "fixed_reverse40",
+    "fixed_late40"
+  ],
+  "seed": 4018711,
+  "strict_possible": 0,
+  "tests": 4992
+}
