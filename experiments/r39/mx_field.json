@@ -1,0 +1,24 @@
+{
+  "networks": 132,
+  "rows": 264,
+  "updates": 168960,
+  "windows": {
+    "files": 108,
+    "groups": [
+      "circle_ccw",
+      "circle_cw",
+      "extend",
+      "j1",
+      "j2",
+      "j3",
+      "j4",
+      "j5",
+      "j6",
+      "lift",
+      "pick_empty"
+    ],
+    "proposed_validation": 5066,
+    "training": 38042,
+    "validation": 5053
+  }
+}
