@@ -1,0 +1,19 @@
+{
+  "command_replay": 928,
+  "first_actual": "2026-12-29T18:08:05+08:00",
+  "last_forecast": "2026-12-29T18:08:05+08:00",
+  "report": {
+    "evaluated_legs": 118784,
+    "models": [
+      "linear",
+      "hybrid_original",
+      "hybrid_trace",
+      "hybrid_pair",
+      "gru_pair",
+      "attention_pair",
+      "residual_pair"
+    ],
+    "roots": 128,
+    "rows": 112
+  }
+}
