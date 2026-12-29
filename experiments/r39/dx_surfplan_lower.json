@@ -1,0 +1,28 @@
+{
+  "budget_ms": 50,
+  "excluded": [
+    "observation",
+    "linearise",
+    "communication",
+    "scheduler"
+  ],
+  "included": [
+    "candidate_plan",
+    "screen_plan"
+  ],
+  "messages": [
+    "nominal",
+    "mean_700",
+    "mean_950",
+    "mode_950",
+    "packet_950",
+    "packet_response",
+    "observed_parameters",
+    "grid_parameters",
+    "curve_700",
+    "curve_950",
+    "combined",
+    "known_after"
+  ],
+  "n": 96
+}

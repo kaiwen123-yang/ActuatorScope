@@ -1,6 +1,6 @@
 # ActuatorScope 协作约定
 
-**AS-R39DX64 · 2026-12-30**　[用正负微扰检验估力误差和闭环增益](experiments/r39/dx_response.md)。96 父的 4992 次扫查表明，互补比神经直接反馈放大白噪声较少，但比局部辨识多。384 次非线性回代保留近似失效。
+**AS-R39DX65 · 2026-12-30**　[分开局部表面辨识、完整合格与计算错期](experiments/r39/dx_surfplan.md)。950 ms 的曲线读出与物理网格同为 48/288 严格合格，曲线方案的 48 项均已在动作筛选阶段超出 50 ms。未通过实时联合。
 
 **研究约定**　[三项科学问题与实验分工](experiments/r39/research_questions.md) · [前期诊断](experiments/r39/arm_review.md) · [联合算法提案](experiments/r39/arm_protocol.md) · [文献对照](experiments/r39/arm_prior.md)
 

@@ -1,0 +1,26 @@
+{
+  "arms": [
+    "no_edit",
+    "nominal",
+    "mean_700",
+    "mean_950",
+    "mode_950",
+    "packet_950",
+    "packet_response",
+    "observed_parameters",
+    "grid_parameters",
+    "curve_700",
+    "curve_950",
+    "combined",
+    "known_after"
+  ],
+  "first_change_ms": 1000,
+  "n": 96,
+  "runs": 7488,
+  "seed": 4019361,
+  "sensing_interval_ms": [
+    700,
+    950
+  ],
+  "tests": 260
+}
