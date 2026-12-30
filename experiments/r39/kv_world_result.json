@@ -1,0 +1,40 @@
+{
+  "first_edit_ms": 1250,
+  "groups": {
+    "check": {
+      "action_prefix_checks": 432,
+      "episodes": 576,
+      "family": [
+        18,
+        18,
+        18,
+        18
+      ],
+      "mechanism_prefix_checks": 72,
+      "n": 72,
+      "seed": 4030012,
+      "ten_ms": 184320
+    },
+    "fit": {
+      "action_prefix_checks": 2160,
+      "episodes": 2880,
+      "family": [
+        180,
+        180,
+        0,
+        0
+      ],
+      "mechanism_prefix_checks": 360,
+      "n": 360,
+      "seed": 4030011,
+      "ten_ms": 921600
+    }
+  },
+  "moves": [
+    "base",
+    "forward",
+    "reverse",
+    "early"
+  ],
+  "period_ms": 50
+}

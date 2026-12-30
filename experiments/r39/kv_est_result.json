@@ -1,0 +1,17 @@
+{
+  "max_packet_gap": 5.960464477539063e-08,
+  "methods": [
+    "hybrid",
+    "local",
+    "identity",
+    "flat"
+  ],
+  "n": 72,
+  "seeds": [
+    43201,
+    43202,
+    43203
+  ],
+  "steps": 1280,
+  "tests": 108
+}
