@@ -1,0 +1,28 @@
+{
+  "calls": 8576,
+  "case48": {
+    "first": 34,
+    "last": 65,
+    "runs": 960
+  },
+  "gap": [
+    3.4533693179378266e-13,
+    0.0
+  ],
+  "groups": {
+    "4060051": {
+      "nonzero": 212,
+      "screened": 199,
+      "screened_all": 61,
+      "total": 216
+    },
+    "4060052": {
+      "nonzero": 211,
+      "screened": 180,
+      "screened_all": 55,
+      "total": 216
+    }
+  },
+  "ratio": 0.25,
+  "witnesses": 44
+}
