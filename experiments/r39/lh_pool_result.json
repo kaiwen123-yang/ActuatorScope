@@ -1,0 +1,55 @@
+{
+  "menu": [
+    "stay",
+    "full",
+    "near",
+    "reserve",
+    "late",
+    "release",
+    "wide",
+    "margin",
+    "shape",
+    "half",
+    "quarter",
+    "unload"
+  ],
+  "rank": 23,
+  "splits": {
+    "cal": {
+      "actual": 860,
+      "family": [
+        36,
+        36,
+        0,
+        0
+      ],
+      "logical": 864,
+      "n": 72,
+      "root": 4040012
+    },
+    "check": {
+      "actual": 844,
+      "family": [
+        18,
+        18,
+        18,
+        18
+      ],
+      "logical": 864,
+      "n": 72,
+      "root": 4040013
+    },
+    "fit": {
+      "actual": 3395,
+      "family": [
+        144,
+        144,
+        0,
+        0
+      ],
+      "logical": 3456,
+      "n": 288,
+      "root": 4040011
+    }
+  }
+}

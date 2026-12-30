@@ -1,6 +1,6 @@
 # 在未知驱动与负载下改善运动和作用控制
 
-**AS-R39LH0 · 2026-12-30**　[登记共同演化、动作增量与多轴可行性检验](experiments/r39/lh_plan.md)。保留原 0/72 的三种子双未来双密度交集。先分别检验增减判断和动作库能否产生合格动作，仿真以外另议。
+**AS-R39LH1 · 2026-12-30**　[分离共同演化和动作增量，核对逐轴风险](experiments/r39/lh_model.md)。新 72 系统中，774 条通过物理筛选的候选有 3388 处逐轴增加。完整历史判别按平衡阈值漏判 1377，另有 5377 个误报，尚不能等同于控制改善。
 
 [关节共享与估力](experiments/r39/kv_observer.md) · [分歧融合](experiments/r39/kv_blend.md) · [反馈与峰值](experiments/r39/kv_preview.md) · [实际选令](experiments/r39/kv_control.md) · [三种子复验](experiments/r39/kv_matched.md) · [实钟](experiments/r39/kv_clock.md) · [下一步](experiments/r39/kv_next.md) · [复核](experiments/r39/kv_runbook.md)
 

@@ -1,0 +1,26 @@
+{
+  "eps": 1e-07,
+  "fields": [
+    "force",
+    "xy",
+    "rms_A",
+    "rms_Nm",
+    "peak_A",
+    "peak_Nm",
+    "peak_N"
+  ],
+  "methods": [
+    "physics",
+    "kv_late",
+    "random_independent",
+    "random_twin",
+    "random_split",
+    "random_signed",
+    "policy_independent",
+    "policy_twin",
+    "policy_split",
+    "policy_signed"
+  ],
+  "n": 72,
+  "tests": 280
+}

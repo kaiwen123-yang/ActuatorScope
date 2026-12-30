@@ -1,0 +1,29 @@
+{
+  "active": 774,
+  "methods": [
+    "physics",
+    "kv_late",
+    "policy_signed",
+    "policy_independent",
+    "base_max",
+    "base_balanced",
+    "base_ten",
+    "base_twenty",
+    "relative_max",
+    "relative_balanced",
+    "relative_ten",
+    "relative_twenty",
+    "aware_max",
+    "aware_balanced",
+    "aware_ten",
+    "aware_twenty"
+  ],
+  "n": 72,
+  "seeds": [
+    44101,
+    44102,
+    44103
+  ],
+  "steps": 1280,
+  "tests": 90
+}

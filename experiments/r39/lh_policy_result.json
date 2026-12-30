@@ -1,0 +1,125 @@
+{
+  "count": 12,
+  "fits": [
+    {
+      "declared": 95987,
+      "key": "independent",
+      "parents": 288,
+      "permutation": 0.0,
+      "seed": 44101,
+      "steps": 1536,
+      "tail": 0.17214222252368927,
+      "zero": 0.0
+    },
+    {
+      "declared": 95987,
+      "key": "independent",
+      "parents": 288,
+      "permutation": 0.0,
+      "seed": 44102,
+      "steps": 1536,
+      "tail": 0.16242840886116028,
+      "zero": 0.0
+    },
+    {
+      "declared": 95987,
+      "key": "independent",
+      "parents": 288,
+      "permutation": 0.0,
+      "seed": 44103,
+      "steps": 1536,
+      "tail": 0.19829179346561432,
+      "zero": 0.0
+    },
+    {
+      "declared": 95987,
+      "key": "twin",
+      "parents": 288,
+      "permutation": 0.0,
+      "seed": 44101,
+      "steps": 1536,
+      "tail": 0.1400032639503479,
+      "zero": 0.0
+    },
+    {
+      "declared": 95987,
+      "key": "twin",
+      "parents": 288,
+      "permutation": 0.0,
+      "seed": 44102,
+      "steps": 1536,
+      "tail": 0.13547639548778534,
+      "zero": 0.0
+    },
+    {
+      "declared": 95987,
+      "key": "twin",
+      "parents": 288,
+      "permutation": 0.0,
+      "seed": 44103,
+      "steps": 1536,
+      "tail": 0.1575736403465271,
+      "zero": 0.0
+    },
+    {
+      "declared": 95987,
+      "key": "split",
+      "parents": 288,
+      "permutation": 0.0,
+      "seed": 44101,
+      "steps": 1536,
+      "tail": 0.13655899465084076,
+      "zero": 0.0
+    },
+    {
+      "declared": 95987,
+      "key": "split",
+      "parents": 288,
+      "permutation": 0.0,
+      "seed": 44102,
+      "steps": 1536,
+      "tail": 0.13241201639175415,
+      "zero": 0.0
+    },
+    {
+      "declared": 95987,
+      "key": "split",
+      "parents": 288,
+      "permutation": 0.0,
+      "seed": 44103,
+      "steps": 1536,
+      "tail": 0.15090437233448029,
+      "zero": 0.0
+    },
+    {
+      "declared": 95987,
+      "key": "signed",
+      "parents": 288,
+      "permutation": 0.0,
+      "seed": 44101,
+      "steps": 1536,
+      "tail": 0.18344439566135406,
+      "zero": 0.0
+    },
+    {
+      "declared": 95987,
+      "key": "signed",
+      "parents": 288,
+      "permutation": 0.0,
+      "seed": 44102,
+      "steps": 1536,
+      "tail": 0.1781049370765686,
+      "zero": 0.0
+    },
+    {
+      "declared": 95987,
+      "key": "signed",
+      "parents": 288,
+      "permutation": 0.0,
+      "seed": 44103,
+      "steps": 1536,
+      "tail": 0.19998079538345337,
+      "zero": 0.0
+    }
+  ]
+}
