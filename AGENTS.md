@@ -1,6 +1,6 @@
 # ActuatorScope 协作约定
 
-**AS-R39OF1 · 2026-12-31**　[复查三轴反例和两组配对执行](experiments/r39/of_cases.md)。J2 原方向 32/32 轴矩 RMS 上升。J3 仅 2/96 电流 RMS 反转。J4 的 38 次轴矩峰值上升全部涉及新峰。三例只供诊断。
+**AS-R39OF2 · 2026-12-31**　[分离报警、幅度与真实漏增量](experiments/r39/of_response.md)。两批均较 LH 少漏报，第二批误报增加。J2 能报警但轴矩中位预测仍反号。对同信息 GRU 未证实稳定优势。
 
 [案例与反例](experiments/r39/nr_revisit.md) · [能量分解](experiments/r39/nr_model.md) · [两批漏报与误报](experiments/r39/nr_trade.md) · [按幅度加权](experiments/r39/nr_cost.md) · [稳定选令](experiments/r39/nr_confirm.md) · [实钟](experiments/r39/nr_clock.md) · [下一步](experiments/r39/nr_next.md) · [复核](experiments/r39/nr_runbook.md)
 
