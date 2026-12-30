@@ -1,0 +1,37 @@
+{
+  "commands": [
+    "stay",
+    "margin",
+    "wide",
+    "free",
+    "smooth",
+    "joint_free",
+    "joint_smooth",
+    "late",
+    "neighbor",
+    "half",
+    "raw",
+    "opposite"
+  ],
+  "futures": 3,
+  "roots": {
+    "4060011": {
+      "active": 621,
+      "calls": 2502,
+      "gap": [
+        3.108252587605276e-13,
+        3.469446951953614e-18
+      ],
+      "n": 72
+    },
+    "4060012": {
+      "active": 622,
+      "calls": 2508,
+      "gap": [
+        2.882407854065683e-13,
+        3.469446951953614e-18
+      ],
+      "n": 72
+    }
+  }
+}
