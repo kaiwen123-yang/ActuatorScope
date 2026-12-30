@@ -1,0 +1,33 @@
+{
+  "executions": 5936,
+  "logical": 6624,
+  "methods": [
+    "local_stay",
+    "local_stack",
+    "linear_stay",
+    "linear_stack",
+    "gru_stay",
+    "gru_stack",
+    "plug_stay",
+    "plug_stack",
+    "fuse_stay",
+    "fuse_stack",
+    "fuse_fx_stay",
+    "fuse_fx_stack",
+    "gru_fx_stay",
+    "gru_fx_stack",
+    "fuse_nominal",
+    "fuse_mean",
+    "fuse_stack_nominal",
+    "fuse_stack_masked",
+    "fuse_stay_probe",
+    "fuse_stack_masked_probe",
+    "fuse_stack_probe",
+    "gru_nominal",
+    "local_nominal"
+  ],
+  "n": 72,
+  "prefix_matches": 3632,
+  "root": 4020031,
+  "tests": 252
+}
