@@ -1,8 +1,10 @@
 # ActuatorScope 协作约定
 
-**AS-R39LH3 · 2026-12-30**　[独立复验角色分离、逐轴排序、漏选与新噪声](experiments/r39/lh_confirm.md)。两批各 72 父上，预先固定的平滑方向均 0，开放时刻对照各 1，联合排序均 0。额外 16 份未来仅一个既有系统的两种策略始终通过。
+**AS-R39LH4 · 2026-12-30**　[核对逐包延迟和实发命令，归纳六路结果与分母](experiments/r39/lh_summary.md)。实验已结束。同电机动作排序 AUC 0.6254。扩大方向后存在可反复合格的单例，固定平滑和联合排序在两批新 72 父仍为 0。最后一轮 4608 拍有 2 拍晚到。
 
-[关节共享与估力](experiments/r39/kv_observer.md) · [分歧融合](experiments/r39/kv_blend.md) · [反馈与峰值](experiments/r39/kv_preview.md) · [实际选令](experiments/r39/kv_control.md) · [三种子复验](experiments/r39/kv_matched.md) · [实钟](experiments/r39/kv_clock.md) · [下一步](experiments/r39/kv_next.md) · [复核](experiments/r39/kv_runbook.md)
+[共同演化与动作增量](experiments/r39/lh_model.md) · [电机增减判别](experiments/r39/lh_risk.md) · [同关节排序](experiments/r39/lh_rank.md) · [扩大动作空间](experiments/r39/lh_move.md) · [独立复验](experiments/r39/lh_confirm.md) · [实钟](experiments/r39/lh_clock.md) · [下一步](experiments/r39/lh_next.md) · [核验](experiments/r39/lh_runbook.md)
+
+[前批 KV 关节共享与估力](experiments/r39/kv_observer.md) · [分歧融合](experiments/r39/kv_blend.md) · [反馈与峰值](experiments/r39/kv_preview.md) · [实际选令](experiments/r39/kv_control.md) · [三种子复验](experiments/r39/kv_matched.md) · [实钟](experiments/r39/kv_clock.md) · [KV 当时计划](experiments/r39/kv_next.md) · [复核](experiments/r39/kv_runbook.md)
 
 [JX 实测力对照](experiments/r39/jx_omx.md) · [方向失效原因](experiments/r39/jx_bridge.md) · [前批 JX 闭环](experiments/r39/jx_fast.md) · [JX 当时计划](experiments/r39/jx_next.md) · [复算与签收](experiments/r39/jx_runbook.md)
 
@@ -14,9 +16,13 @@
 
 ## 当前交接优先级
 
-本轮 [LH 六路计划](experiments/r39/lh_plan.md)已获授权，代码用 lh 新前缀。保留 KV 失败和复算链，设备与外检另议。
+[LH 六路计划](experiments/r39/lh_plan.md)已结束。接续先看 [LH 实际判定](experiments/r39/lh_summary.md)、[下一批建议](experiments/r39/lh_next.md)和当日日志。公开检查用 `python -B tools/r39/lh_registry.py`，原 D57 受控目录加 `--private`，作业状态用 `python -B tools/r39/lh_handoff.py status`。禁止从已签收图重复启动。后续实验另用前缀。
 
-[KV 计划](experiments/r39/kv_plan.md)六路已结束。先查 [KV 总结](experiments/r39/kv_summary.md)和最新日志。公开复核执行 `python -B tools/r39/kv_registry.py`，D57 受控环境可加 `--private`，原图核对用 `python -B tools/r39/kv_handoff.py verify`。kvcauses、kvpaired、kvpairfix 走 kvcounter 有效统计，kvmatch 走 kvmatched 与 kvrepeat。不得从已知失败图直接重启。下一批换新前缀，保留原图与封存索引。
+主判据同一系统在三种训练种子、两种未来和两档积分密度均须合格。分别记录候选上限、实际选择、软件时钟和独立复验。4040031 的平滑 4/72 未在两批新父复现。压力检验是已选个例，不替代整个分母。实物、采集与正式外检另议。
+
+## 前批 KV 记录
+
+[KV 计划](experiments/r39/kv_plan.md)六路已结束。当时参照 [KV 总结](experiments/r39/kv_summary.md)和最新日志。公开复核执行 `python -B tools/r39/kv_registry.py`，D57 受控环境可加 `--private`，原图核对用 `python -B tools/r39/kv_handoff.py verify`。kvcauses、kvpaired、kvpairfix 走 kvcounter 有效统计，kvmatch 走 kvmatched 与 kvrepeat。不得从已知失败图直接重启。下一批换新前缀，保留原图与封存索引。
 
 既有 NAD 验证属于开发，区分单模型与集成。软件提前计划按时和逐包反馈无晚到分开。三个创新点与原逐轴判据不变，设备、真实采集和正式外检单独确认。
 

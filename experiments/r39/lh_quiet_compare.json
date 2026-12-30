@@ -1,0 +1,12 @@
+{
+  "episodes_throttled": 72,
+  "faster": 43,
+  "identical": 64,
+  "late_and_throttled": 1,
+  "lost": 1,
+  "paired": 72,
+  "periods": 2289,
+  "regained": 6,
+  "same_banks": 71,
+  "throttled": 118
+}

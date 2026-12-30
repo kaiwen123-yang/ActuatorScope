@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 664" width="1080" height="664" role="img">
+<title>改变命令后，各电机的负担增加能被识别吗？</title><desc>4040013  ·  72 个独立系统，774 条非零候选  ·  三模型平均，统一阈值 0.32</desc>
+<g font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" fill="#122d43">
+<rect x="0" y="0" width="1080.00" height="664" fill="#f3f7fa" rx="0"/>
+<rect x="0" y="0" width="1080.00" height="7" fill="#007768" rx="0"/>
+<text x="42" y="57" font-size="30" font-weight="700" fill="#122d43" text-anchor="start">改变命令后，各电机的负担增加能被识别吗？</text>
+<text x="43" y="96" font-size="19" font-weight="400" fill="#456171" text-anchor="start">4040013  ·  72 个独立系统，774 条非零候选  ·  三模型平均，统一阈值 0.32</text>
+<rect x="36" y="124" width="1008.00" height="421" fill="#ffffff" rx="14"/>
+<text x="67" y="166" font-size="19" font-weight="700" fill="#122d43" text-anchor="start">关节</text>
+<text x="222" y="166" font-size="19" font-weight="700" fill="#122d43" text-anchor="middle">电流 RMS</text>
+<text x="397" y="166" font-size="19" font-weight="700" fill="#122d43" text-anchor="middle">轴矩 RMS</text>
+<text x="572" y="166" font-size="19" font-weight="700" fill="#122d43" text-anchor="middle">电流峰值</text>
+<text x="747" y="166" font-size="19" font-weight="700" fill="#122d43" text-anchor="middle">轴矩峰值</text>
+<text x="922" y="166" font-size="19" font-weight="700" fill="#122d43" text-anchor="middle">综合误报率</text>
+<text x="68" y="218" font-size="20" font-weight="700" fill="#122d43" text-anchor="start">J1</text>
+<rect x="142" y="187" width="160.00" height="48" fill="#e5f4f0" rx="5"/>
+<text x="222" y="209" font-size="18" font-weight="700" fill="#007768" text-anchor="middle">75%</text>
+<text x="222" y="228" font-size="14" font-weight="400" fill="#456171" text-anchor="middle">90 / 120</text>
+<rect x="317" y="187" width="160.00" height="48" fill="#e5f4f0" rx="5"/>
+<text x="397" y="209" font-size="18" font-weight="700" fill="#007768" text-anchor="middle">71%</text>
+<text x="397" y="228" font-size="14" font-weight="400" fill="#456171" text-anchor="middle">175 / 245</text>
+<rect x="492" y="187" width="160.00" height="48" fill="#e5f4f0" rx="5"/>
+<text x="572" y="209" font-size="18" font-weight="700" fill="#007768" text-anchor="middle">73%</text>
+<text x="572" y="228" font-size="14" font-weight="400" fill="#456171" text-anchor="middle">152 / 207</text>
+<rect x="667" y="187" width="160.00" height="48" fill="#eaf2fb" rx="5"/>
+<text x="747" y="209" font-size="18" font-weight="700" fill="#2466a3" text-anchor="middle">52%</text>
+<text x="747" y="228" font-size="14" font-weight="400" fill="#456171" text-anchor="middle">118 / 226</text>
+<text x="922" y="217" font-size="20" font-weight="600" fill="#a45127" text-anchor="middle">54.7%</text>
+<text x="68" y="276" font-size="20" font-weight="700" fill="#122d43" text-anchor="start">J2</text>
+<rect x="142" y="245" width="160.00" height="48" fill="#f9ebe0" rx="5"/>
+<text x="222" y="267" font-size="18" font-weight="700" fill="#a45127" text-anchor="middle">46%</text>
+<text x="222" y="286" font-size="14" font-weight="400" fill="#456171" text-anchor="middle">63 / 136</text>
+<rect x="317" y="245" width="160.00" height="48" fill="#eaf2fb" rx="5"/>
+<text x="397" y="267" font-size="18" font-weight="700" fill="#2466a3" text-anchor="middle">56%</text>
+<text x="397" y="286" font-size="14" font-weight="400" fill="#456171" text-anchor="middle">80 / 143</text>
+<rect x="492" y="245" width="160.00" height="48" fill="#eaf2fb" rx="5"/>
+<text x="572" y="267" font-size="18" font-weight="700" fill="#2466a3" text-anchor="middle">56%</text>
+<text x="572" y="286" font-size="14" font-weight="400" fill="#456171" text-anchor="middle">83 / 149</text>
+<rect x="667" y="245" width="160.00" height="48" fill="#f9ebe0" rx="5"/>
+<text x="747" y="267" font-size="18" font-weight="700" fill="#a45127" text-anchor="middle">50%</text>
+<text x="747" y="286" font-size="14" font-weight="400" fill="#456171" text-anchor="middle">50 / 101</text>
+<text x="922" y="275" font-size="20" font-weight="600" fill="#a45127" text-anchor="middle">30.2%</text>
+<text x="68" y="334" font-size="20" font-weight="700" fill="#122d43" text-anchor="start">J3</text>
+<rect x="142" y="303" width="160.00" height="48" fill="#f9ebe0" rx="5"/>
+<text x="222" y="325" font-size="18" font-weight="700" fill="#a45127" text-anchor="middle">36%</text>
+<text x="222" y="344" font-size="14" font-weight="400" fill="#456171" text-anchor="middle">30 / 84</text>
+<rect x="317" y="303" width="160.00" height="48" fill="#f9ebe0" rx="5"/>
+<text x="397" y="325" font-size="18" font-weight="700" fill="#a45127" text-anchor="middle">39%</text>
+<text x="397" y="344" font-size="14" font-weight="400" fill="#456171" text-anchor="middle">39 / 99</text>
+<rect x="492" y="303" width="160.00" height="48" fill="#e5f4f0" rx="5"/>
+<text x="572" y="325" font-size="18" font-weight="700" fill="#007768" text-anchor="middle">74%</text>
+<text x="572" y="344" font-size="14" font-weight="400" fill="#456171" text-anchor="middle">142 / 193</text>
+<rect x="667" y="303" width="160.00" height="48" fill="#e5f4f0" rx="5"/>
+<text x="747" y="325" font-size="18" font-weight="700" fill="#007768" text-anchor="middle">76%</text>
+<text x="747" y="344" font-size="14" font-weight="400" fill="#456171" text-anchor="middle">139 / 184</text>
+<text x="922" y="333" font-size="20" font-weight="600" fill="#a45127" text-anchor="middle">38.1%</text>
+<text x="68" y="392" font-size="20" font-weight="700" fill="#122d43" text-anchor="start">J4</text>
+<rect x="142" y="361" width="160.00" height="48" fill="#eaf2fb" rx="5"/>
+<text x="222" y="383" font-size="18" font-weight="700" fill="#2466a3" text-anchor="middle">50%</text>
+<text x="222" y="402" font-size="14" font-weight="400" fill="#456171" text-anchor="middle">81 / 161</text>
+<rect x="317" y="361" width="160.00" height="48" fill="#f9ebe0" rx="5"/>
+<text x="397" y="383" font-size="18" font-weight="700" fill="#a45127" text-anchor="middle">39%</text>
+<text x="397" y="402" font-size="14" font-weight="400" fill="#456171" text-anchor="middle">24 / 62</text>
+<rect x="492" y="361" width="160.00" height="48" fill="#eaf2fb" rx="5"/>
+<text x="572" y="383" font-size="18" font-weight="700" fill="#2466a3" text-anchor="middle">50%</text>
+<text x="572" y="402" font-size="14" font-weight="400" fill="#456171" text-anchor="middle">42 / 84</text>
+<rect x="667" y="361" width="160.00" height="48" fill="#eaf2fb" rx="5"/>
+<text x="747" y="383" font-size="18" font-weight="700" fill="#2466a3" text-anchor="middle">63%</text>
+<text x="747" y="402" font-size="14" font-weight="400" fill="#456171" text-anchor="middle">77 / 122</text>
+<text x="922" y="391" font-size="20" font-weight="600" fill="#a45127" text-anchor="middle">28.1%</text>
+<text x="68" y="450" font-size="20" font-weight="700" fill="#122d43" text-anchor="start">J5</text>
+<rect x="142" y="419" width="160.00" height="48" fill="#f9ebe0" rx="5"/>
+<text x="222" y="441" font-size="18" font-weight="700" fill="#a45127" text-anchor="middle">47%</text>
+<text x="222" y="460" font-size="14" font-weight="400" fill="#456171" text-anchor="middle">53 / 113</text>
+<rect x="317" y="419" width="160.00" height="48" fill="#f9ebe0" rx="5"/>
+<text x="397" y="441" font-size="18" font-weight="700" fill="#a45127" text-anchor="middle">33%</text>
+<text x="397" y="460" font-size="14" font-weight="400" fill="#456171" text-anchor="middle">27 / 82</text>
+<rect x="492" y="419" width="160.00" height="48" fill="#e5f4f0" rx="5"/>
+<text x="572" y="441" font-size="18" font-weight="700" fill="#007768" text-anchor="middle">82%</text>
+<text x="572" y="460" font-size="14" font-weight="400" fill="#456171" text-anchor="middle">158 / 193</text>
+<rect x="667" y="419" width="160.00" height="48" fill="#e5f4f0" rx="5"/>
+<text x="747" y="441" font-size="18" font-weight="700" fill="#007768" text-anchor="middle">79%</text>
+<text x="747" y="460" font-size="14" font-weight="400" fill="#456171" text-anchor="middle">155 / 195</text>
+<text x="922" y="449" font-size="20" font-weight="600" fill="#a45127" text-anchor="middle">39.0%</text>
+<text x="68" y="508" font-size="20" font-weight="700" fill="#122d43" text-anchor="start">J6</text>
+<rect x="142" y="477" width="160.00" height="48" fill="#f9ebe0" rx="5"/>
+<text x="222" y="499" font-size="18" font-weight="700" fill="#a45127" text-anchor="middle">48%</text>
+<text x="222" y="518" font-size="14" font-weight="400" fill="#456171" text-anchor="middle">74 / 155</text>
+<rect x="317" y="477" width="160.00" height="48" fill="#f9ebe0" rx="5"/>
+<text x="397" y="499" font-size="18" font-weight="700" fill="#a45127" text-anchor="middle">44%</text>
+<text x="397" y="518" font-size="14" font-weight="400" fill="#456171" text-anchor="middle">67 / 153</text>
+<rect x="492" y="477" width="160.00" height="48" fill="#f9ebe0" rx="5"/>
+<text x="572" y="499" font-size="18" font-weight="700" fill="#a45127" text-anchor="middle">38%</text>
+<text x="572" y="518" font-size="14" font-weight="400" fill="#456171" text-anchor="middle">20 / 52</text>
+<rect x="667" y="477" width="160.00" height="48" fill="#eaf2fb" rx="5"/>
+<text x="747" y="499" font-size="18" font-weight="700" fill="#2466a3" text-anchor="middle">56%</text>
+<text x="747" y="518" font-size="14" font-weight="400" fill="#456171" text-anchor="middle">72 / 129</text>
+<text x="922" y="507" font-size="20" font-weight="600" fill="#a45127" text-anchor="middle">24.9%</text>
+<text x="44" y="592" font-size="19" font-weight="600" fill="#122d43" text-anchor="start">前四列显示实际升高时的检出比例。末列汇总未增加却报警的比例。</text>
+<text x="44" y="627" font-size="17" font-weight="400" fill="#456171" text-anchor="start">每个格子的分母来自同一批系统，不能视为独立电机数。负担增加不等于超过硬件限值。</text>
+</g></svg>

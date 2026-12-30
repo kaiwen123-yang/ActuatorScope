@@ -1,8 +1,10 @@
 # ActuatorScope
 
-**AS-R39LH3 · 2026-12-30**　[独立复验角色分离、逐轴排序、漏选与新噪声](experiments/r39/lh_confirm.md)。两批各 72 父上，预先固定的平滑方向均 0，开放时刻对照各 1，联合排序均 0。额外 16 份未来仅一个既有系统的两种策略始终通过。
+**AS-R39LH4 · 2026-12-30**　[核对逐包延迟和实发命令，归纳六路结果与分母](experiments/r39/lh_summary.md)。实验已结束。同电机动作排序 AUC 0.6254。扩大方向后存在可反复合格的单例，固定平滑和联合排序在两批新 72 父仍为 0。最后一轮 4608 拍有 2 拍晚到。
 
-[关节共享与估力](experiments/r39/kv_observer.md) · [分歧融合](experiments/r39/kv_blend.md) · [反馈与峰值](experiments/r39/kv_preview.md) · [实际选令](experiments/r39/kv_control.md) · [三种子复验](experiments/r39/kv_matched.md) · [实钟](experiments/r39/kv_clock.md) · [下一步](experiments/r39/kv_next.md) · [复核](experiments/r39/kv_runbook.md)
+[共同演化与动作增量](experiments/r39/lh_model.md) · [电机增减判别](experiments/r39/lh_risk.md) · [同关节排序](experiments/r39/lh_rank.md) · [扩大动作空间](experiments/r39/lh_move.md) · [独立复验](experiments/r39/lh_confirm.md) · [实钟](experiments/r39/lh_clock.md) · [下一步](experiments/r39/lh_next.md) · [核验](experiments/r39/lh_runbook.md)
+
+[前批 KV 关节共享与估力](experiments/r39/kv_observer.md) · [分歧融合](experiments/r39/kv_blend.md) · [反馈与峰值](experiments/r39/kv_preview.md) · [实际选令](experiments/r39/kv_control.md) · [三种子复验](experiments/r39/kv_matched.md) · [实钟](experiments/r39/kv_clock.md) · [KV 当时计划](experiments/r39/kv_next.md) · [复核](experiments/r39/kv_runbook.md)
 
 [JX 实测力对照](experiments/r39/jx_omx.md) · [方向失效原因](experiments/r39/jx_bridge.md) · [前批 JX 闭环](experiments/r39/jx_fast.md) · [JX 当时计划](experiments/r39/jx_next.md) · [复算与签收](experiments/r39/jx_runbook.md)
 
@@ -17,6 +19,12 @@
 电机内部驱动与外载不完全已知，哪些已经到达的关节报文足以改变下一条控制命令？以 **B 的持续机电状态和预演**为核心，A 判断是否值得额外取证，C 学习机制和动作对后果的共同影响，在约束下发令。单电机验证机理和理论，机械臂验证整套控制。带载制动、承重交接、压靠与牵引各自提供部分证据。
 
 ## 当前判断
+
+[LH 总结](experiments/r39/lh_summary.md)。同一电机的候选风险排序 AUC 0.6254。扩大动作空间后有可重复合格的单例，但固定平滑方向和联合排序在两批各 72 个新系统都未重复通过全部要求。应继续研究负担变化方向、峰值切换和可辨识的未来不确定性。
+
+![逐轴上升检出与误报](experiments/r39/lh_motor.svg)
+
+## 前一批 KV 的判断
 
 [KV 六路结果](experiments/r39/kv_summary.md)。六轴同历史估力 0.05369 → 0.04200 N，未来力轨迹 0.08302 → 0.07067 N。复验中同输入普通残差接近共享校正。最后 72 次计划全部接收，但 4608 拍反馈有 2 拍超时。三种子与两个未来下尚无可重复的完整联合改善。
 

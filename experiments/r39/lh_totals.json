@@ -1,0 +1,16 @@
+{
+  "aggregate": 70,
+  "blocked_tasks": 0,
+  "cli_rejected": 0,
+  "completed": 18,
+  "failed_tasks": 0,
+  "failures": {},
+  "figure": 2,
+  "index_rows": 105,
+  "logical_bytes_completed": 648134572,
+  "outputs_completed": 2413,
+  "program": 33,
+  "registered": 18,
+  "signed_completed": 1032,
+  "signed_on_failed": 0
+}
