@@ -1,0 +1,166 @@
+{
+  "cal": [
+    48,
+    71
+  ],
+  "fits": [
+    {
+      "method": "masked",
+      "n": 48,
+      "root": 4060031,
+      "seed": 46601,
+      "steps": 640,
+      "tail": 0.42334213852882385
+    },
+    {
+      "method": "masked",
+      "n": 48,
+      "root": 4060031,
+      "seed": 46602,
+      "steps": 640,
+      "tail": 0.43728581070899963
+    },
+    {
+      "method": "masked",
+      "n": 48,
+      "root": 4060031,
+      "seed": 46603,
+      "steps": 640,
+      "tail": 0.4363475739955902
+    },
+    {
+      "method": "explicit",
+      "n": 48,
+      "root": 4060031,
+      "seed": 46601,
+      "steps": 640,
+      "tail": 0.4208361506462097
+    },
+    {
+      "method": "explicit",
+      "n": 48,
+      "root": 4060031,
+      "seed": 46602,
+      "steps": 640,
+      "tail": 0.43385177850723267
+    },
+    {
+      "method": "explicit",
+      "n": 48,
+      "root": 4060031,
+      "seed": 46603,
+      "steps": 640,
+      "tail": 0.43424344062805176
+    },
+    {
+      "method": "sequence",
+      "n": 48,
+      "root": 4060031,
+      "seed": 46601,
+      "steps": 640,
+      "tail": 0.4185195565223694
+    },
+    {
+      "method": "sequence",
+      "n": 48,
+      "root": 4060031,
+      "seed": 46602,
+      "steps": 640,
+      "tail": 0.43296414613723755
+    },
+    {
+      "method": "sequence",
+      "n": 48,
+      "root": 4060031,
+      "seed": 46603,
+      "steps": 640,
+      "tail": 0.43156832456588745
+    },
+    {
+      "method": "masked",
+      "n": 48,
+      "root": 4060032,
+      "seed": 46601,
+      "steps": 640,
+      "tail": 0.39256829023361206
+    },
+    {
+      "method": "masked",
+      "n": 48,
+      "root": 4060032,
+      "seed": 46602,
+      "steps": 640,
+      "tail": 0.39906448125839233
+    },
+    {
+      "method": "masked",
+      "n": 48,
+      "root": 4060032,
+      "seed": 46603,
+      "steps": 640,
+      "tail": 0.40295466780662537
+    },
+    {
+      "method": "explicit",
+      "n": 48,
+      "root": 4060032,
+      "seed": 46601,
+      "steps": 640,
+      "tail": 0.39158472418785095
+    },
+    {
+      "method": "explicit",
+      "n": 48,
+      "root": 4060032,
+      "seed": 46602,
+      "steps": 640,
+      "tail": 0.39640647172927856
+    },
+    {
+      "method": "explicit",
+      "n": 48,
+      "root": 4060032,
+      "seed": 46603,
+      "steps": 640,
+      "tail": 0.401295006275177
+    },
+    {
+      "method": "sequence",
+      "n": 48,
+      "root": 4060032,
+      "seed": 46601,
+      "steps": 640,
+      "tail": 0.3895072042942047
+    },
+    {
+      "method": "sequence",
+      "n": 48,
+      "root": 4060032,
+      "seed": 46602,
+      "steps": 640,
+      "tail": 0.39555415511131287
+    },
+    {
+      "method": "sequence",
+      "n": 48,
+      "root": 4060032,
+      "seed": 46603,
+      "steps": 640,
+      "tail": 0.4015955924987793
+    }
+  ],
+  "methods": [
+    "masked",
+    "explicit",
+    "sequence"
+  ],
+  "seeds": [
+    46601,
+    46602,
+    46603
+  ],
+  "train": [
+    0,
+    47
+  ]
+}

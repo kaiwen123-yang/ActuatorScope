@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 664" width="1080" height="664" role="img">
+<title>B 在新系统上仍有漏报与误报的取舍</title><desc>固定训练、校准和动作集合。按事件合计，各组 72 个父系统。越低越好。</desc>
+<g font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" fill="#122d43">
+<rect x="0" y="0" width="1080.00" height="664" fill="#f3f7fa" rx="0"/>
+<rect x="0" y="0" width="1080.00" height="7" fill="#007768" rx="0"/>
+<text x="42" y="57" font-size="30" font-weight="700" fill="#122d43" text-anchor="start">B 在新系统上仍有漏报与误报的取舍</text>
+<text x="43" y="96" font-size="19" font-weight="400" fill="#456171" text-anchor="start">固定训练、校准和动作集合。按事件合计，各组 72 个父系统。越低越好。</text>
+<rect x="36" y="126" width="494.00" height="420" fill="#ffffff" rx="14"/>
+<text x="60" y="167" font-size="22" font-weight="700" fill="#122d43" text-anchor="start">漏报率</text>
+<text x="60" y="201" font-size="16" font-weight="400" fill="#456171" text-anchor="start">上升阈值 1e−7，图中条形上限 60%</text>
+<text x="60" y="231" font-size="16" font-weight="700" fill="#456171" text-anchor="start">4060041</text>
+<text x="60" y="257" font-size="16" font-weight="400" fill="#122d43" text-anchor="start">LH</text>
+<rect x="185" y="243" width="242.00" height="14" fill="#edf2f6" rx="3"/>
+<rect x="185" y="243" width="215.67" height="14" fill="#5d7284" rx="3"/>
+<text x="507" y="257" font-size="16" font-weight="700" fill="#5d7284" text-anchor="end">53.47%</text>
+<text x="60" y="285" font-size="16" font-weight="400" fill="#122d43" text-anchor="start">NR 混合</text>
+<rect x="185" y="271" width="242.00" height="14" fill="#edf2f6" rx="3"/>
+<rect x="185" y="271" width="191.67" height="14" fill="#2466a3" rx="3"/>
+<text x="507" y="285" font-size="16" font-weight="700" fill="#2466a3" text-anchor="end">47.52%</text>
+<text x="60" y="313" font-size="16" font-weight="400" fill="#122d43" text-anchor="start">多机理 95%</text>
+<rect x="185" y="299" width="242.00" height="14" fill="#edf2f6" rx="3"/>
+<rect x="185" y="299" width="178.69" height="14" fill="#007768" rx="3"/>
+<text x="507" y="313" font-size="16" font-weight="700" fill="#007768" text-anchor="end">44.30%</text>
+<text x="60" y="341" font-size="16" font-weight="400" fill="#122d43" text-anchor="start">复验 83%</text>
+<rect x="185" y="327" width="242.00" height="14" fill="#edf2f6" rx="3"/>
+<rect x="185" y="327" width="198.73" height="14" fill="#a45127" rx="3"/>
+<text x="507" y="341" font-size="16" font-weight="700" fill="#a45127" text-anchor="end">49.27%</text>
+<text x="60" y="383" font-size="16" font-weight="700" fill="#456171" text-anchor="start">4060042</text>
+<text x="60" y="409" font-size="16" font-weight="400" fill="#122d43" text-anchor="start">LH</text>
+<rect x="185" y="395" width="242.00" height="14" fill="#edf2f6" rx="3"/>
+<rect x="185" y="395" width="194.85" height="14" fill="#5d7284" rx="3"/>
+<text x="507" y="409" font-size="16" font-weight="700" fill="#5d7284" text-anchor="end">48.31%</text>
+<text x="60" y="437" font-size="16" font-weight="400" fill="#122d43" text-anchor="start">NR 混合</text>
+<rect x="185" y="423" width="242.00" height="14" fill="#edf2f6" rx="3"/>
+<rect x="185" y="423" width="208.43" height="14" fill="#2466a3" rx="3"/>
+<text x="507" y="437" font-size="16" font-weight="700" fill="#2466a3" text-anchor="end">51.68%</text>
+<text x="60" y="465" font-size="16" font-weight="400" fill="#122d43" text-anchor="start">多机理 95%</text>
+<rect x="185" y="451" width="242.00" height="14" fill="#edf2f6" rx="3"/>
+<rect x="185" y="451" width="183.56" height="14" fill="#007768" rx="3"/>
+<text x="507" y="465" font-size="16" font-weight="700" fill="#007768" text-anchor="end">45.51%</text>
+<text x="60" y="493" font-size="16" font-weight="400" fill="#122d43" text-anchor="start">复验 83%</text>
+<rect x="185" y="479" width="242.00" height="14" fill="#edf2f6" rx="3"/>
+<rect x="185" y="479" width="199.45" height="14" fill="#a45127" rx="3"/>
+<text x="507" y="493" font-size="16" font-weight="700" fill="#a45127" text-anchor="end">49.45%</text>
+<rect x="550" y="126" width="494.00" height="420" fill="#ffffff" rx="14"/>
+<text x="574" y="167" font-size="22" font-weight="700" fill="#122d43" text-anchor="start">误报率</text>
+<text x="574" y="201" font-size="16" font-weight="400" fill="#456171" text-anchor="start">上升阈值 1e−7，图中条形上限 60%</text>
+<text x="574" y="231" font-size="16" font-weight="700" fill="#456171" text-anchor="start">4060041</text>
+<text x="574" y="257" font-size="16" font-weight="400" fill="#122d43" text-anchor="start">LH</text>
+<rect x="699" y="243" width="242.00" height="14" fill="#edf2f6" rx="3"/>
+<rect x="699" y="243" width="112.42" height="14" fill="#5d7284" rx="3"/>
+<text x="1021" y="257" font-size="16" font-weight="700" fill="#5d7284" text-anchor="end">27.87%</text>
+<text x="574" y="285" font-size="16" font-weight="400" fill="#122d43" text-anchor="start">NR 混合</text>
+<rect x="699" y="271" width="242.00" height="14" fill="#edf2f6" rx="3"/>
+<rect x="699" y="271" width="104.26" height="14" fill="#2466a3" rx="3"/>
+<text x="1021" y="285" font-size="16" font-weight="700" fill="#2466a3" text-anchor="end">25.85%</text>
+<text x="574" y="313" font-size="16" font-weight="400" fill="#122d43" text-anchor="start">多机理 95%</text>
+<rect x="699" y="299" width="242.00" height="14" fill="#edf2f6" rx="3"/>
+<rect x="699" y="299" width="107.36" height="14" fill="#007768" rx="3"/>
+<text x="1021" y="313" font-size="16" font-weight="700" fill="#007768" text-anchor="end">26.62%</text>
+<text x="574" y="341" font-size="16" font-weight="400" fill="#122d43" text-anchor="start">复验 83%</text>
+<rect x="699" y="327" width="242.00" height="14" fill="#edf2f6" rx="3"/>
+<rect x="699" y="327" width="91.63" height="14" fill="#a45127" rx="3"/>
+<text x="1021" y="341" font-size="16" font-weight="700" fill="#a45127" text-anchor="end">22.72%</text>
+<text x="574" y="383" font-size="16" font-weight="700" fill="#456171" text-anchor="start">4060042</text>
+<text x="574" y="409" font-size="16" font-weight="400" fill="#122d43" text-anchor="start">LH</text>
+<rect x="699" y="395" width="242.00" height="14" fill="#edf2f6" rx="3"/>
+<rect x="699" y="395" width="113.79" height="14" fill="#5d7284" rx="3"/>
+<text x="1021" y="409" font-size="16" font-weight="700" fill="#5d7284" text-anchor="end">28.21%</text>
+<text x="574" y="437" font-size="16" font-weight="400" fill="#122d43" text-anchor="start">NR 混合</text>
+<rect x="699" y="423" width="242.00" height="14" fill="#edf2f6" rx="3"/>
+<rect x="699" y="423" width="109.04" height="14" fill="#2466a3" rx="3"/>
+<text x="1021" y="437" font-size="16" font-weight="700" fill="#2466a3" text-anchor="end">27.04%</text>
+<text x="574" y="465" font-size="16" font-weight="400" fill="#122d43" text-anchor="start">多机理 95%</text>
+<rect x="699" y="451" width="242.00" height="14" fill="#edf2f6" rx="3"/>
+<rect x="699" y="451" width="107.83" height="14" fill="#007768" rx="3"/>
+<text x="1021" y="465" font-size="16" font-weight="700" fill="#007768" text-anchor="end">26.73%</text>
+<text x="574" y="493" font-size="16" font-weight="400" fill="#122d43" text-anchor="start">复验 83%</text>
+<rect x="699" y="479" width="242.00" height="14" fill="#edf2f6" rx="3"/>
+<rect x="699" y="479" width="93.96" height="14" fill="#a45127" rx="3"/>
+<text x="1021" y="493" font-size="16" font-weight="700" fill="#a45127" text-anchor="end">23.30%</text>
+<text x="44" y="592" font-size="19" font-weight="600" fill="#122d43" text-anchor="start">83% 预算两组误报均下降。合计漏报在第一组高于 NR，第二组高于 LH。</text>
+<text x="44" y="627" font-size="17" font-weight="400" fill="#456171" text-anchor="start">95% 和 83% 指各通道在校准集上允许的误报数相对 LH 的比例。新系统沿用封存的报警分数阈值。</text>
+</g></svg>

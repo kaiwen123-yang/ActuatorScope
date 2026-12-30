@@ -1,8 +1,10 @@
 # 先看当前问题，再查历史资料
 
-**AS-R39OF7 · 2026-12-31**　[实测两种导数计算并检查新闭环动作的漏报](../experiments/r39/of_speed.md)。16 节点准备中位 237.75 ms，18/24 及时备好，四条件 0/24。多机理 B 在实际八槽菜单的大幅漏报仍多于 NR 混合。
+**AS-R39OF8 · 2026-12-31**　[签收六路结果与第 48 父的真实选令复查](../experiments/r39/of_summary.md)。多机理 B 未稳定同时降低漏报和误报。原主策略两组大幅均零，GRU 时序修正为 0/72、1/72，固定命令另取 32 个未来通过 30 次。仿真，实物另议。
 
-[案例与反例](../experiments/r39/nr_revisit.md) · [能量分解](../experiments/r39/nr_model.md) · [两批漏报与误报](../experiments/r39/nr_trade.md) · [按幅度加权](../experiments/r39/nr_cost.md) · [稳定选令](../experiments/r39/nr_confirm.md) · [实钟](../experiments/r39/nr_clock.md) · [下一步](../experiments/r39/nr_next.md) · [复核](../experiments/r39/nr_runbook.md)
+[反例](../experiments/r39/of_cases.md) · [分布](../experiments/r39/of_response.md) · [多机理](../experiments/r39/of_drive.md) · [新父复验](../experiments/r39/of_rep.md) · [联合控制](../experiments/r39/of_control.md) · [反馈与实钟](../experiments/r39/of_quarter.md) · [时效和迁移](../experiments/r39/of_speed.md) · [时序修正](../experiments/r39/of_swap.md) · [下一步](../experiments/r39/of_next.md) · [复核](../experiments/r39/of_runbook.md)
+
+[前批 NR 案例](../experiments/r39/nr_revisit.md) · [能量分解](../experiments/r39/nr_model.md) · [两批漏报与误报](../experiments/r39/nr_trade.md) · [按幅度加权](../experiments/r39/nr_cost.md) · [稳定选令](../experiments/r39/nr_confirm.md) · [实钟](../experiments/r39/nr_clock.md) · [NR 当时计划](../experiments/r39/nr_next.md) · [复核](../experiments/r39/nr_runbook.md)
 
 [前批 LH 共同演化](../experiments/r39/lh_model.md) · [电机增减判别](../experiments/r39/lh_risk.md) · [同关节排序](../experiments/r39/lh_rank.md) · [扩大动作空间](../experiments/r39/lh_move.md) · [独立复验](../experiments/r39/lh_confirm.md) · [实钟](../experiments/r39/lh_clock.md) · [LH 当时计划](../experiments/r39/lh_next.md) · [核验](../experiments/r39/lh_runbook.md)
 

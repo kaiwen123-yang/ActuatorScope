@@ -1,8 +1,10 @@
 # ActuatorScope
 
-**AS-R39OF7 · 2026-12-31**　[实测两种导数计算并检查新闭环动作的漏报](experiments/r39/of_speed.md)。16 节点准备中位 237.75 ms，18/24 及时备好，四条件 0/24。多机理 B 在实际八槽菜单的大幅漏报仍多于 NR 混合。
+**AS-R39OF8 · 2026-12-31**　[签收六路结果与第 48 父的真实选令复查](experiments/r39/of_summary.md)。多机理 B 未稳定同时降低漏报和误报。原主策略两组大幅均零，GRU 时序修正为 0/72、1/72，固定命令另取 32 个未来通过 30 次。仿真，实物另议。
 
-[案例与反例](experiments/r39/nr_revisit.md) · [能量分解](experiments/r39/nr_model.md) · [两批漏报与误报](experiments/r39/nr_trade.md) · [按幅度加权](experiments/r39/nr_cost.md) · [稳定选令](experiments/r39/nr_confirm.md) · [实钟](experiments/r39/nr_clock.md) · [下一步](experiments/r39/nr_next.md) · [复核](experiments/r39/nr_runbook.md)
+[反例](experiments/r39/of_cases.md) · [分布](experiments/r39/of_response.md) · [多机理](experiments/r39/of_drive.md) · [新父复验](experiments/r39/of_rep.md) · [联合控制](experiments/r39/of_control.md) · [反馈与实钟](experiments/r39/of_quarter.md) · [时效和迁移](experiments/r39/of_speed.md) · [时序修正](experiments/r39/of_swap.md) · [下一步](experiments/r39/of_next.md) · [复核](experiments/r39/of_runbook.md)
+
+[前批 NR 案例](experiments/r39/nr_revisit.md) · [能量分解](experiments/r39/nr_model.md) · [两批漏报与误报](experiments/r39/nr_trade.md) · [按幅度加权](experiments/r39/nr_cost.md) · [稳定选令](experiments/r39/nr_confirm.md) · [实钟](experiments/r39/nr_clock.md) · [NR 当时计划](experiments/r39/nr_next.md) · [复核](experiments/r39/nr_runbook.md)
 
 [前批 LH 共同演化](experiments/r39/lh_model.md) · [电机增减判别](experiments/r39/lh_risk.md) · [同关节排序](experiments/r39/lh_rank.md) · [扩大动作空间](experiments/r39/lh_move.md) · [独立复验](experiments/r39/lh_confirm.md) · [实钟](experiments/r39/lh_clock.md) · [LH 当时计划](experiments/r39/lh_next.md) · [核验](experiments/r39/lh_runbook.md)
 
@@ -21,6 +23,12 @@
 电机内部驱动与外载不完全已知，哪些已经到达的关节报文足以改变下一条控制命令？以 **B 的持续机电状态和预演**为核心，A 判断是否值得额外取证，C 学习机制和动作对后果的共同影响，在约束下发令。单电机验证机理和理论，机械臂验证整套控制。带载制动、承重交接、压靠与牵引各自提供部分证据。
 
 ## 当前判断
+
+[OF 总结](experiments/r39/of_summary.md)与[每日日志](logs/daily/2026-12-31.md)。同一过去下跨机理预演有助于发现反向响应。两批固定误报预算复验中，按父等权和按事件合计的结论不完全一致。GRU 时序修正命中一例，但联合选择器尚不能在原全部约束下稳定降低沿面力误差超过 0.01 N。
+
+![任务可行与真实选令](experiments/r39/of_coverage.svg)
+
+## 前批 NR 的判断
 
 [NR 六项结果](experiments/r39/nr_summary.md)和[最新日志](logs/daily/2026-12-31.md)。旧菜单在两批各 72 父的完整交集为零，新主方案为 2 和 1。另两组固定五情景平滑各 3，全部重复里仍没有一例的沿面改善都超过 0.01 N。漏报次数、漏掉的物理量级和末端任务收益必须分开。
 

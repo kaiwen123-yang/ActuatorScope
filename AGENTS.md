@@ -1,8 +1,10 @@
 # ActuatorScope 协作约定
 
-**AS-R39OF7 · 2026-12-31**　[实测两种导数计算并检查新闭环动作的漏报](experiments/r39/of_speed.md)。16 节点准备中位 237.75 ms，18/24 及时备好，四条件 0/24。多机理 B 在实际八槽菜单的大幅漏报仍多于 NR 混合。
+**AS-R39OF8 · 2026-12-31**　[签收六路结果与第 48 父的真实选令复查](experiments/r39/of_summary.md)。多机理 B 未稳定同时降低漏报和误报。原主策略两组大幅均零，GRU 时序修正为 0/72、1/72，固定命令另取 32 个未来通过 30 次。仿真，实物另议。
 
-[案例与反例](experiments/r39/nr_revisit.md) · [能量分解](experiments/r39/nr_model.md) · [两批漏报与误报](experiments/r39/nr_trade.md) · [按幅度加权](experiments/r39/nr_cost.md) · [稳定选令](experiments/r39/nr_confirm.md) · [实钟](experiments/r39/nr_clock.md) · [下一步](experiments/r39/nr_next.md) · [复核](experiments/r39/nr_runbook.md)
+[反例](experiments/r39/of_cases.md) · [分布](experiments/r39/of_response.md) · [多机理](experiments/r39/of_drive.md) · [新父复验](experiments/r39/of_rep.md) · [联合控制](experiments/r39/of_control.md) · [反馈与实钟](experiments/r39/of_quarter.md) · [时效和迁移](experiments/r39/of_speed.md) · [时序修正](experiments/r39/of_swap.md) · [下一步](experiments/r39/of_next.md) · [复核](experiments/r39/of_runbook.md)
+
+[前批 NR 案例](experiments/r39/nr_revisit.md) · [能量分解](experiments/r39/nr_model.md) · [两批漏报与误报](experiments/r39/nr_trade.md) · [按幅度加权](experiments/r39/nr_cost.md) · [稳定选令](experiments/r39/nr_confirm.md) · [实钟](experiments/r39/nr_clock.md) · [NR 当时计划](experiments/r39/nr_next.md) · [复核](experiments/r39/nr_runbook.md)
 
 [前批 LH 共同演化](experiments/r39/lh_model.md) · [电机增减判别](experiments/r39/lh_risk.md) · [同关节排序](experiments/r39/lh_rank.md) · [扩大动作空间](experiments/r39/lh_move.md) · [独立复验](experiments/r39/lh_confirm.md) · [实钟](experiments/r39/lh_clock.md) · [LH 当时计划](experiments/r39/lh_next.md) · [核验](experiments/r39/lh_runbook.md)
 
@@ -18,11 +20,13 @@
 
 ## 当前交接优先级
 
-已登记 [OF 六路](experiments/r39/of_plan.md)，用 of 前缀延续。保留三项定义。原 nr 图只核验。
+[OF 六路](experiments/r39/of_plan.md)已完成。先看 [OF 总结](experiments/r39/of_summary.md)、[新建议](experiments/r39/of_next.md)和 [12 月 31 日记录](logs/daily/2026-12-31.md)。新任务另起前缀，保留原 A/B/C、1e−7 逐项判据和 12 条件交集。第 48 父和三个早期病例只能作为开发诊断。不要把未来数量、时钟重复或初始化数当作独立系统。
+
+公开核对 `python -B tools/r39/of_registry.py`，受控 D57 加 `--private`。队列查 `python -B tools/r39/of_handoff.py status`。ofworld 已由 ofbranch 更正，不复跑故障图。历史 offset 属其他阶段。继续用 D57 自动衔接，不设任务完成时限。控制器的 50 ms 期限不变。全部系仿真，实物、采集和正式外检另议。
 
 ## 前批 NR 记录
 
-本批 [NR 计划](experiments/r39/nr_plan.md)已结束。先核对 [NR 总结](experiments/r39/nr_summary.md)、[下一步](experiments/r39/nr_next.md)和[12 月 31 日记录](logs/daily/2026-12-31.md)。公开复核 `python -B tools/r39/nr_registry.py`，原 D57 受控目录加 `--private`。原队列查 `python -B tools/r39/nr_handoff.py status`。nrjoint 的两个选择节点由 nrresult 读取，nrrevisit 已由 nrvisit 修正。后续换独立前缀，不重复启动已签收图。
+本批 [NR 计划](experiments/r39/nr_plan.md)已结束。先核对 [NR 总结](experiments/r39/nr_summary.md)、[NR 当时计划](experiments/r39/nr_next.md)和[12 月 31 日记录](logs/daily/2026-12-31.md)。公开复核 `python -B tools/r39/nr_registry.py`，原 D57 受控目录加 `--private`。原队列查 `python -B tools/r39/nr_handoff.py status`。nrjoint 的两个选择节点由 nrresult 读取，nrrevisit 已由 nrvisit 修正。后续换独立前缀，不重复启动已签收图。
 
 保留 ABC 原定义、原逐轴容差和三种子双未来双密度交集。候选上限、实际命中与软件计时分别报告。漏报次数下降不保证漏掉的负担总量下降。四方向计时和紧凑两方向分开。实物、新采集和正式外检另议。
 

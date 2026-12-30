@@ -1,0 +1,18 @@
+{
+  "aggregate": 67,
+  "blocked_tasks": 1,
+  "cli_rejected": 0,
+  "completed": 25,
+  "failed_tasks": 84,
+  "failures": {
+    "ofworld": "ofbranch"
+  },
+  "figure": 2,
+  "index_rows": 111,
+  "logical_bytes_completed": 833741090,
+  "outputs_completed": 2500,
+  "program": 42,
+  "registered": 26,
+  "signed_completed": 1045,
+  "signed_on_failed": 0
+}
