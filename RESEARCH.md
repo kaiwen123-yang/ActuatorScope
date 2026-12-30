@@ -1,6 +1,6 @@
 # 在未知驱动与负载下改善运动和作用控制
 
-**AS-R39OF6 · 2026-12-31**　[固定反馈修正复验与两轮实钟](experiments/r39/of_quarter.md)。第 48 父在另一批未来仍为 30/32。独立新系统各 72 父，固定修正完整 3 和 4，全部条件加 0.01 N 仍为零。实钟 48 次中 24 次采用。
+**AS-R39OF7 · 2026-12-31**　[实测两种导数计算并检查新闭环动作的漏报](experiments/r39/of_speed.md)。16 节点准备中位 237.75 ms，18/24 及时备好，四条件 0/24。多机理 B 在实际八槽菜单的大幅漏报仍多于 NR 混合。
 
 [案例与反例](experiments/r39/nr_revisit.md) · [能量分解](experiments/r39/nr_model.md) · [两批漏报与误报](experiments/r39/nr_trade.md) · [按幅度加权](experiments/r39/nr_cost.md) · [稳定选令](experiments/r39/nr_confirm.md) · [实钟](experiments/r39/nr_clock.md) · [下一步](experiments/r39/nr_next.md) · [复核](experiments/r39/nr_runbook.md)
 

@@ -1,0 +1,9 @@
+{
+  "checks": 47,
+  "conditions": 4,
+  "initialization": 43201,
+  "max_gap": 0.0,
+  "rounds": 1,
+  "systems": 24,
+  "ticks": 3072
+}
