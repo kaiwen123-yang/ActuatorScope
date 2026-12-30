@@ -1,6 +1,6 @@
 # ActuatorScope
 
-**AS-R39JX5 · 2026-12-30**　[核对未知驱动下的逐包时钟、发令和完整控制收益](experiments/r39/jx_clock.md)。D57 仿真 32,256 包零晚到，B 加共同方向实改 69/72。相对 B 只反馈，满足任务 20/72，加逐轴要求 0/72。
+**AS-R39JX6 · 2026-12-30**　[核对关节共享映射在未见施力方向上的作用](experiments/r39/jx_shared.md)。原版 NeuralActuator 与四轴 linked 的同记录向量误差为 1.08786 和 0.90400 N。自研读出另做留轴，关节共享降至 1.45448 N，同时付出已知方向精度代价。
 
 **研究约定**　[三项科学问题与实验分工](experiments/r39/research_questions.md) · [前期诊断](experiments/r39/arm_review.md) · [联合算法提案](experiments/r39/arm_protocol.md) · [文献对照](experiments/r39/arm_prior.md)
 
