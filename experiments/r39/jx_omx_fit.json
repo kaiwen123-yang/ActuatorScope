@@ -1,0 +1,179 @@
+{
+  "batch": 384,
+  "features": 36,
+  "frames": 9,
+  "methods": [
+    "raw",
+    "informed",
+    "project",
+    "linked",
+    "linked_noenv"
+  ],
+  "trials": [
+    {
+      "frames": 58834,
+      "mb": 316.669952,
+      "method": "raw",
+      "n": 96,
+      "parameters": 137001,
+      "seconds": 11.218412894755602,
+      "seed": 42201,
+      "steps": 3200,
+      "tail": 0.037087541073560715
+    },
+    {
+      "frames": 58834,
+      "mb": 316.669952,
+      "method": "informed",
+      "n": 96,
+      "parameters": 137001,
+      "seconds": 11.2612906396389,
+      "seed": 42201,
+      "steps": 3200,
+      "tail": 0.036827705800533295
+    },
+    {
+      "frames": 58834,
+      "mb": 316.669952,
+      "method": "project",
+      "n": 96,
+      "parameters": 137001,
+      "seconds": 11.100078972056508,
+      "seed": 42201,
+      "steps": 3200,
+      "tail": 0.03694602847099304
+    },
+    {
+      "frames": 58834,
+      "mb": 316.669952,
+      "method": "linked",
+      "n": 96,
+      "parameters": 137001,
+      "seconds": 11.386736331507564,
+      "seed": 42201,
+      "steps": 3200,
+      "tail": 0.0368875227868557
+    },
+    {
+      "frames": 58834,
+      "mb": 316.669952,
+      "method": "linked_noenv",
+      "n": 96,
+      "parameters": 137001,
+      "seconds": 10.910689931362867,
+      "seed": 42201,
+      "steps": 3200,
+      "tail": 0.037633854895830154
+    },
+    {
+      "frames": 58834,
+      "mb": 316.669952,
+      "method": "raw",
+      "n": 96,
+      "parameters": 137001,
+      "seconds": 10.651620855554938,
+      "seed": 42202,
+      "steps": 3200,
+      "tail": 0.03755482658743858
+    },
+    {
+      "frames": 58834,
+      "mb": 316.669952,
+      "method": "informed",
+      "n": 96,
+      "parameters": 137001,
+      "seconds": 10.475763898342848,
+      "seed": 42202,
+      "steps": 3200,
+      "tail": 0.03732529282569885
+    },
+    {
+      "frames": 58834,
+      "mb": 316.669952,
+      "method": "project",
+      "n": 96,
+      "parameters": 137001,
+      "seconds": 9.93071230687201,
+      "seed": 42202,
+      "steps": 3200,
+      "tail": 0.03755844011902809
+    },
+    {
+      "frames": 58834,
+      "mb": 316.669952,
+      "method": "linked",
+      "n": 96,
+      "parameters": 137001,
+      "seconds": 7.470053613185883,
+      "seed": 42202,
+      "steps": 3200,
+      "tail": 0.03736795112490654
+    },
+    {
+      "frames": 58834,
+      "mb": 316.669952,
+      "method": "linked_noenv",
+      "n": 96,
+      "parameters": 137001,
+      "seconds": 9.827123001217842,
+      "seed": 42202,
+      "steps": 3200,
+      "tail": 0.03811286762356758
+    },
+    {
+      "frames": 58834,
+      "mb": 316.669952,
+      "method": "raw",
+      "n": 96,
+      "parameters": 137001,
+      "seconds": 9.736942006275058,
+      "seed": 42203,
+      "steps": 3200,
+      "tail": 0.03705691918730736
+    },
+    {
+      "frames": 58834,
+      "mb": 316.669952,
+      "method": "informed",
+      "n": 96,
+      "parameters": 137001,
+      "seconds": 9.759205868467689,
+      "seed": 42203,
+      "steps": 3200,
+      "tail": 0.03693799674510956
+    },
+    {
+      "frames": 58834,
+      "mb": 316.669952,
+      "method": "project",
+      "n": 96,
+      "parameters": 137001,
+      "seconds": 3.965453378856182,
+      "seed": 42203,
+      "steps": 3200,
+      "tail": 0.03709147498011589
+    },
+    {
+      "frames": 58834,
+      "mb": 316.669952,
+      "method": "linked",
+      "n": 96,
+      "parameters": 137001,
+      "seconds": 6.462621072307229,
+      "seed": 42203,
+      "steps": 3200,
+      "tail": 0.03690045326948166
+    },
+    {
+      "frames": 58834,
+      "mb": 316.669952,
+      "method": "linked_noenv",
+      "n": 96,
+      "parameters": 137001,
+      "seconds": 6.443495728075504,
+      "seed": 42203,
+      "steps": 3200,
+      "tail": 0.03769807517528534
+    }
+  ]
+}

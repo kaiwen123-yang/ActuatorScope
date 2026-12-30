@@ -1,0 +1,35 @@
+{
+  "checkpoint_sha256": "edceee654507303227c2247217bf643aa316103e0b8b32b6df45c32c603b3776",
+  "features_gap": 0.0,
+  "files": 12,
+  "future_gap": 0.0,
+  "options": {
+    "force_only": true,
+    "robot": "omx",
+    "use_ema": false
+  },
+  "packet_gap": 0.0,
+  "packets": 7268,
+  "platform": "cpu",
+  "revision": "3926da3d8631fbe7d7f42ac6f6d116608a001d03",
+  "test_files_used": 0,
+  "upstream": {
+    "configs/force_sensor.yaml": "0667fe9399587dfb1f5a87850a976967cee5839c",
+    "evaluate_actuator.py": "77867d02fdcc90c669a624e006d09d8bb8e214db",
+    "infer_actuator.py": "efe622994f04be577cc239b7dd5cbc2ab0f3482c",
+    "models/__init__.py": "61b58f8cfc040baaaaa8031e2b8a902e7700962f",
+    "models/base.py": "0fee71a07884e6457762819e26a1e484688449c2",
+    "models/gru.py": "aeaf2f7a9b99ea52947b834b3591acdf6ef32ea1",
+    "models/lnn.py": "cc8098294b3e433defc65536f651805a1fa149d5",
+    "models/lstm.py": "995e4d1c01166340c1cd148a11933f027dc7b676",
+    "models/mlp.py": "b1fb38f39db6a9f2f5388cb3f653717b6124f6dd",
+    "models/transformer.py": "56789a798f4a52519e2e63a195a33dc3282b9177"
+  },
+  "versions": {
+    "flax": "0.12.12",
+    "jax": "0.12.1",
+    "jaxlib": "0.12.1",
+    "mujoco-mjx": "3.3.0",
+    "pandas": "3.1.2"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "checks_prior": 15,
+  "frames": 3634,
+  "matched": 3538,
+  "max_parameter_deviation": 0.0,
+  "models": [
+    "NeuralActuator",
+    "ridge",
+    "zero",
+    "raw",
+    "informed",
+    "project",
+    "linked",
+    "linked_noenv"
+  ],
+  "records": 6,
+  "ref_frames": 3634,
+  "source": "3926da3d8631fbe7d7f42ac6f6d116608a001d03",
+  "unlabeled_records": 6
+}

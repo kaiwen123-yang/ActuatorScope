@@ -1,0 +1,9 @@
+{
+  "cli_gap": 0.0,
+  "cli_records": 3,
+  "frames": 7268,
+  "max_reproduction": 0.0,
+  "metric": "current force, base coordinates",
+  "swap": "same row of paired trace, counterfactual only",
+  "test_files": 0
+}

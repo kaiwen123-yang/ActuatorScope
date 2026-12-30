@@ -1,6 +1,6 @@
 # 先看当前问题，再查历史资料
 
-**AS-R39JX2 · 2026-12-30**　[把三情景共同方向接入未知驱动的独立软件时钟](../experiments/r39/jx_controller.md)。名义模型、B 和同信息 GRU 只读各自的实际历史。增益变化幅度和时刻均不提供，七种对照按同一时钟执行。
+**AS-R39JX3 · 2026-12-30**　[实跑 NeuralActuator 官方力权重并核对同记录误差](../experiments/r39/jx_omx.md)。六条同批 OMX 开发记录上，官方与自研四轴 linked 三维力误差为 1.08786 和 0.90400 N。官方在力大小上更准，未见施力轴时自研误差明显增加。
 
 **研究约定**　[三项科学问题与实验分工](../experiments/r39/research_questions.md) · [前期诊断](../experiments/r39/arm_review.md) · [联合算法提案](../experiments/r39/arm_protocol.md) · [文献对照](../experiments/r39/arm_prior.md)
 

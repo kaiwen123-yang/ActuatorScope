@@ -1,0 +1,20 @@
+{
+  "held_axes": "xyz",
+  "independent_devices": 1,
+  "methods": [
+    "raw",
+    "informed",
+    "project",
+    "linked",
+    "linked_noenv"
+  ],
+  "original_author_weights_retrained": false,
+  "seeds": [
+    42201,
+    42202,
+    42203
+  ],
+  "train_records": 64,
+  "training_count": 45,
+  "validation_labeled": 6
+}

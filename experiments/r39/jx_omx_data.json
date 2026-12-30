@@ -1,0 +1,24 @@
+{
+  "counts": [
+    {
+      "matched": 28649,
+      "records": 96,
+      "reference": 29417,
+      "rows": 58834,
+      "split": "train",
+      "tagged": 29417
+    },
+    {
+      "matched": 3538,
+      "records": 12,
+      "reference": 3634,
+      "rows": 7268,
+      "split": "dev",
+      "tagged": 3634
+    }
+  ],
+  "force_reference": "unmeasured",
+  "source": "3926da3d8631fbe7d7f42ac6f6d116608a001d03",
+  "test_opened": false,
+  "verified": 108
+}
