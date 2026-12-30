@@ -1,8 +1,10 @@
 # 在未知驱动与负载下改善运动和作用控制
 
-**AS-R39NR5 · 2026-12-31**　[按误判来源和可行集合复核两批结果，再测原案例](experiments/r39/nr_breakdown.md)。两组通道合计漏报净少 1563，误报少 1363。原漏选例换一批未来后通过 2 → 10，但平均改善明显变小。
+**AS-R39NR6 · 2026-12-31**　[汇总六路闭环、幅度加权和四次软件实钟](experiments/r39/nr_summary.md)。两组旧方案均 0/72，主方案 2 和 1，另两组固定共同平滑均 3。实钟紧凑版两组各 8/72，仅一个初始化和一份未来。未证实稳定双降或普遍完整收益。
 
-[共同演化与动作增量](experiments/r39/lh_model.md) · [电机增减判别](experiments/r39/lh_risk.md) · [同关节排序](experiments/r39/lh_rank.md) · [扩大动作空间](experiments/r39/lh_move.md) · [独立复验](experiments/r39/lh_confirm.md) · [实钟](experiments/r39/lh_clock.md) · [下一步](experiments/r39/lh_next.md) · [核验](experiments/r39/lh_runbook.md)
+[案例与反例](experiments/r39/nr_revisit.md) · [能量分解](experiments/r39/nr_model.md) · [两批漏报与误报](experiments/r39/nr_trade.md) · [按幅度加权](experiments/r39/nr_cost.md) · [稳定选令](experiments/r39/nr_confirm.md) · [实钟](experiments/r39/nr_clock.md) · [下一步](experiments/r39/nr_next.md) · [复核](experiments/r39/nr_runbook.md)
+
+[前批 LH 共同演化](experiments/r39/lh_model.md) · [电机增减判别](experiments/r39/lh_risk.md) · [同关节排序](experiments/r39/lh_rank.md) · [扩大动作空间](experiments/r39/lh_move.md) · [独立复验](experiments/r39/lh_confirm.md) · [实钟](experiments/r39/lh_clock.md) · [LH 当时计划](experiments/r39/lh_next.md) · [核验](experiments/r39/lh_runbook.md)
 
 [前批 KV 关节共享与估力](experiments/r39/kv_observer.md) · [分歧融合](experiments/r39/kv_blend.md) · [反馈与峰值](experiments/r39/kv_preview.md) · [实际选令](experiments/r39/kv_control.md) · [三种子复验](experiments/r39/kv_matched.md) · [实钟](experiments/r39/kv_clock.md) · [KV 当时计划](experiments/r39/kv_next.md) · [复核](experiments/r39/kv_runbook.md)
 
@@ -16,7 +18,9 @@
 
 ## 目前需要检验的控制贡献
 
-后续按 [LH 增量、误报与复验](experiments/r39/lh_next.md)分开研究能量交叉项、动作响应能量、峰值切换和未来噪声。对照已校准误报时的检出率及实际控制收益。
+后续按 [NR 可行集合与风险幅度](experiments/r39/nr_next.md)研究多种解释下的共同合格动作及其收益幅度，控制同候选与同训练预算。
+
+前批按 [LH 增量、误报与复验](experiments/r39/lh_next.md)分开研究能量交叉项、动作响应能量、峰值切换和未来噪声。对照已校准误报时的检出率及实际控制收益。
 
 上一批按 [KV 失分与研究问题](experiments/r39/kv_next.md)检验多关节增量和候选可行性。控制条件配平后仍需证明共享结构的独立贡献。
 

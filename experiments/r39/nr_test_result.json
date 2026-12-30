@@ -1,0 +1,12 @@
+{
+  "blend": "motor_75",
+  "bootstrap": 30000,
+  "bootstrap_seed": 45551,
+  "comparisons": 16,
+  "n": 144,
+  "primary": "heavy",
+  "roots": [
+    4050041,
+    4050042
+  ]
+}

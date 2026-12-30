@@ -1,0 +1,19 @@
+{
+  "aggregate": 91,
+  "blocked_tasks": 33,
+  "cli_rejected": 0,
+  "completed": 23,
+  "failed_tasks": 3,
+  "failures": {
+    "nrjoint": "nrresult",
+    "nrrevisit": "nrvisit"
+  },
+  "figure": 2,
+  "index_rows": 135,
+  "logical_bytes_completed": 809408282,
+  "outputs_completed": 3106,
+  "program": 42,
+  "registered": 25,
+  "signed_completed": 1361,
+  "signed_on_failed": 2
+}

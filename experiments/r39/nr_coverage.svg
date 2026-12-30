@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 664" width="1080" height="664" role="img">
+<title>每 72 个系统，哪些能反复找到并选中合格动作？</title><desc>三种子 × 两份未来 × 两档积分密度  ·  参照为同一 B 只反馈，保持原 24 项逐轴判据</desc>
+<g font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" fill="#122d43">
+<rect x="0" y="0" width="1080.00" height="664" fill="#f3f7fa" rx="0"/>
+<rect x="0" y="0" width="1080.00" height="7" fill="#007768" rx="0"/>
+<text x="42" y="57" font-size="30" font-weight="700" fill="#122d43" text-anchor="start">每 72 个系统，哪些能反复找到并选中合格动作？</text>
+<text x="43" y="96" font-size="19" font-weight="400" fill="#456171" text-anchor="start">三种子 × 两份未来 × 两档积分密度  ·  参照为同一 B 只反馈，保持原 24 项逐轴判据</text>
+<rect x="36" y="126" width="494.00" height="420" fill="#ffffff" rx="14"/>
+<text x="60" y="167" font-size="22" font-weight="700" fill="#122d43" text-anchor="start">系统组 4050021</text>
+<text x="60" y="201" font-size="16" font-weight="400" fill="#456171" text-anchor="start">每一步都沿用上一行筛出的系统  ·  分母 72</text>
+<text x="60" y="246" font-size="18" font-weight="400" fill="#122d43" text-anchor="start">全部独立系统</text>
+<text x="506" y="246" font-size="19" font-weight="700" fill="#5d7284" text-anchor="end">72 / 72</text>
+<rect x="60" y="258" width="445.00" height="11" fill="#e9eff4" rx="3"/>
+<rect x="60" y="258" width="445.00" height="11" fill="#5d7284" rx="3"/>
+<text x="60" y="308" font-size="18" font-weight="400" fill="#122d43" text-anchor="start">至少一个条件有解</text>
+<text x="506" y="308" font-size="19" font-weight="700" fill="#2466a3" text-anchor="end">24 / 72</text>
+<rect x="60" y="320" width="445.00" height="11" fill="#e9eff4" rx="3"/>
+<rect x="60" y="320" width="148.33" height="11" fill="#2466a3" rx="3"/>
+<text x="60" y="370" font-size="18" font-weight="400" fill="#122d43" text-anchor="start">每种条件都有解</text>
+<text x="506" y="370" font-size="19" font-weight="700" fill="#2466a3" text-anchor="end">8 / 72</text>
+<rect x="60" y="382" width="445.00" height="11" fill="#e9eff4" rx="3"/>
+<rect x="60" y="382" width="49.44" height="11" fill="#2466a3" rx="3"/>
+<text x="60" y="432" font-size="18" font-weight="400" fill="#122d43" text-anchor="start">每个种子都能跨未来用同一动作</text>
+<text x="506" y="432" font-size="19" font-weight="700" fill="#2466a3" text-anchor="end">7 / 72</text>
+<rect x="60" y="444" width="445.00" height="11" fill="#e9eff4" rx="3"/>
+<rect x="60" y="444" width="43.26" height="11" fill="#2466a3" rx="3"/>
+<text x="60" y="494" font-size="18" font-weight="400" fill="#122d43" text-anchor="start">主策略反复选中</text>
+<text x="506" y="494" font-size="19" font-weight="700" fill="#007768" text-anchor="end">2 / 72</text>
+<rect x="60" y="506" width="445.00" height="11" fill="#e9eff4" rx="3"/>
+<rect x="60" y="506" width="12.36" height="11" fill="#007768" rx="3"/>
+<rect x="550" y="126" width="494.00" height="420" fill="#ffffff" rx="14"/>
+<text x="574" y="167" font-size="22" font-weight="700" fill="#122d43" text-anchor="start">系统组 4050022</text>
+<text x="574" y="201" font-size="16" font-weight="400" fill="#456171" text-anchor="start">每一步都沿用上一行筛出的系统  ·  分母 72</text>
+<text x="574" y="246" font-size="18" font-weight="400" fill="#122d43" text-anchor="start">全部独立系统</text>
+<text x="1020" y="246" font-size="19" font-weight="700" fill="#5d7284" text-anchor="end">72 / 72</text>
+<rect x="574" y="258" width="445.00" height="11" fill="#e9eff4" rx="3"/>
+<rect x="574" y="258" width="445.00" height="11" fill="#5d7284" rx="3"/>
+<text x="574" y="308" font-size="18" font-weight="400" fill="#122d43" text-anchor="start">至少一个条件有解</text>
+<text x="1020" y="308" font-size="19" font-weight="700" fill="#2466a3" text-anchor="end">24 / 72</text>
+<rect x="574" y="320" width="445.00" height="11" fill="#e9eff4" rx="3"/>
+<rect x="574" y="320" width="148.33" height="11" fill="#2466a3" rx="3"/>
+<text x="574" y="370" font-size="18" font-weight="400" fill="#122d43" text-anchor="start">每种条件都有解</text>
+<text x="1020" y="370" font-size="19" font-weight="700" fill="#2466a3" text-anchor="end">5 / 72</text>
+<rect x="574" y="382" width="445.00" height="11" fill="#e9eff4" rx="3"/>
+<rect x="574" y="382" width="30.90" height="11" fill="#2466a3" rx="3"/>
+<text x="574" y="432" font-size="18" font-weight="400" fill="#122d43" text-anchor="start">每个种子都能跨未来用同一动作</text>
+<text x="1020" y="432" font-size="19" font-weight="700" fill="#2466a3" text-anchor="end">4 / 72</text>
+<rect x="574" y="444" width="445.00" height="11" fill="#e9eff4" rx="3"/>
+<rect x="574" y="444" width="24.72" height="11" fill="#2466a3" rx="3"/>
+<text x="574" y="494" font-size="18" font-weight="400" fill="#122d43" text-anchor="start">主策略反复选中</text>
+<text x="1020" y="494" font-size="19" font-weight="700" fill="#007768" text-anchor="end">1 / 72</text>
+<rect x="574" y="506" width="445.00" height="11" fill="#e9eff4" rx="3"/>
+<rect x="574" y="506" width="6.18" height="11" fill="#007768" rx="3"/>
+<text x="44" y="592" font-size="19" font-weight="600" fill="#122d43" text-anchor="start">每组都有 48 个系统在全部条件中从未出现完整合格动作。</text>
+<text x="44" y="627" font-size="17" font-weight="400" fill="#456171" text-anchor="start">能找到但没选中的分别为 5、3 个系统。统计只涵盖已生成的九个方向，未证明其他方向不可行。</text>
+</g></svg>

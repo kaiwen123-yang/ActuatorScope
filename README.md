@@ -1,8 +1,10 @@
 # ActuatorScope
 
-**AS-R39NR5 · 2026-12-31**　[按误判来源和可行集合复核两批结果，再测原案例](experiments/r39/nr_breakdown.md)。两组通道合计漏报净少 1563，误报少 1363。原漏选例换一批未来后通过 2 → 10，但平均改善明显变小。
+**AS-R39NR6 · 2026-12-31**　[汇总六路闭环、幅度加权和四次软件实钟](experiments/r39/nr_summary.md)。两组旧方案均 0/72，主方案 2 和 1，另两组固定共同平滑均 3。实钟紧凑版两组各 8/72，仅一个初始化和一份未来。未证实稳定双降或普遍完整收益。
 
-[共同演化与动作增量](experiments/r39/lh_model.md) · [电机增减判别](experiments/r39/lh_risk.md) · [同关节排序](experiments/r39/lh_rank.md) · [扩大动作空间](experiments/r39/lh_move.md) · [独立复验](experiments/r39/lh_confirm.md) · [实钟](experiments/r39/lh_clock.md) · [下一步](experiments/r39/lh_next.md) · [核验](experiments/r39/lh_runbook.md)
+[案例与反例](experiments/r39/nr_revisit.md) · [能量分解](experiments/r39/nr_model.md) · [两批漏报与误报](experiments/r39/nr_trade.md) · [按幅度加权](experiments/r39/nr_cost.md) · [稳定选令](experiments/r39/nr_confirm.md) · [实钟](experiments/r39/nr_clock.md) · [下一步](experiments/r39/nr_next.md) · [复核](experiments/r39/nr_runbook.md)
+
+[前批 LH 共同演化](experiments/r39/lh_model.md) · [电机增减判别](experiments/r39/lh_risk.md) · [同关节排序](experiments/r39/lh_rank.md) · [扩大动作空间](experiments/r39/lh_move.md) · [独立复验](experiments/r39/lh_confirm.md) · [实钟](experiments/r39/lh_clock.md) · [LH 当时计划](experiments/r39/lh_next.md) · [核验](experiments/r39/lh_runbook.md)
 
 [前批 KV 关节共享与估力](experiments/r39/kv_observer.md) · [分歧融合](experiments/r39/kv_blend.md) · [反馈与峰值](experiments/r39/kv_preview.md) · [实际选令](experiments/r39/kv_control.md) · [三种子复验](experiments/r39/kv_matched.md) · [实钟](experiments/r39/kv_clock.md) · [KV 当时计划](experiments/r39/kv_next.md) · [复核](experiments/r39/kv_runbook.md)
 
@@ -19,6 +21,12 @@
 电机内部驱动与外载不完全已知，哪些已经到达的关节报文足以改变下一条控制命令？以 **B 的持续机电状态和预演**为核心，A 判断是否值得额外取证，C 学习机制和动作对后果的共同影响，在约束下发令。单电机验证机理和理论，机械臂验证整套控制。带载制动、承重交接、压靠与牵引各自提供部分证据。
 
 ## 当前判断
+
+[NR 六项结果](experiments/r39/nr_summary.md)和[最新日志](logs/daily/2026-12-31.md)。旧菜单在两批各 72 父的完整交集为零，新主方案为 2 和 1。另两组固定五情景平滑各 3，全部重复里仍没有一例的沿面改善都超过 0.01 N。漏报次数、漏掉的物理量级和末端任务收益必须分开。
+
+![可行与实际选中的递减关系](experiments/r39/nr_coverage.svg)
+
+## 前一批 LH 的判断
 
 [LH 总结](experiments/r39/lh_summary.md)。同一电机的候选风险排序 AUC 0.6254。扩大动作空间后有可重复合格的单例，但固定平滑方向和联合排序在两批各 72 个新系统都未重复通过全部要求。应继续研究负担变化方向、峰值切换和可辨识的未来不确定性。
 

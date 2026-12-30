@@ -1,0 +1,19 @@
+{
+  "aborted": 2,
+  "accepted": 71,
+  "applied": 71,
+  "choices": [
+    1,
+    0,
+    47,
+    24
+  ],
+  "density_difference": 0,
+  "late": 4,
+  "max_gap": 0.0,
+  "n": 72,
+  "on_time": 69,
+  "packets": 4608,
+  "seed": 4050031,
+  "tests": 25
+}

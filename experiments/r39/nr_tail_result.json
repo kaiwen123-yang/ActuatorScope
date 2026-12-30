@@ -1,0 +1,10 @@
+{
+  "controllers": 1,
+  "densities": 1,
+  "exploratory": true,
+  "futures": 3,
+  "roots": [
+    4050041,
+    4050042
+  ]
+}

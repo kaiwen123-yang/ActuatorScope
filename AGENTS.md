@@ -1,8 +1,10 @@
 # ActuatorScope 协作约定
 
-**AS-R39NR5 · 2026-12-31**　[按误判来源和可行集合复核两批结果，再测原案例](experiments/r39/nr_breakdown.md)。两组通道合计漏报净少 1563，误报少 1363。原漏选例换一批未来后通过 2 → 10，但平均改善明显变小。
+**AS-R39NR6 · 2026-12-31**　[汇总六路闭环、幅度加权和四次软件实钟](experiments/r39/nr_summary.md)。两组旧方案均 0/72，主方案 2 和 1，另两组固定共同平滑均 3。实钟紧凑版两组各 8/72，仅一个初始化和一份未来。未证实稳定双降或普遍完整收益。
 
-[共同演化与动作增量](experiments/r39/lh_model.md) · [电机增减判别](experiments/r39/lh_risk.md) · [同关节排序](experiments/r39/lh_rank.md) · [扩大动作空间](experiments/r39/lh_move.md) · [独立复验](experiments/r39/lh_confirm.md) · [实钟](experiments/r39/lh_clock.md) · [下一步](experiments/r39/lh_next.md) · [核验](experiments/r39/lh_runbook.md)
+[案例与反例](experiments/r39/nr_revisit.md) · [能量分解](experiments/r39/nr_model.md) · [两批漏报与误报](experiments/r39/nr_trade.md) · [按幅度加权](experiments/r39/nr_cost.md) · [稳定选令](experiments/r39/nr_confirm.md) · [实钟](experiments/r39/nr_clock.md) · [下一步](experiments/r39/nr_next.md) · [复核](experiments/r39/nr_runbook.md)
+
+[前批 LH 共同演化](experiments/r39/lh_model.md) · [电机增减判别](experiments/r39/lh_risk.md) · [同关节排序](experiments/r39/lh_rank.md) · [扩大动作空间](experiments/r39/lh_move.md) · [独立复验](experiments/r39/lh_confirm.md) · [实钟](experiments/r39/lh_clock.md) · [LH 当时计划](experiments/r39/lh_next.md) · [核验](experiments/r39/lh_runbook.md)
 
 [前批 KV 关节共享与估力](experiments/r39/kv_observer.md) · [分歧融合](experiments/r39/kv_blend.md) · [反馈与峰值](experiments/r39/kv_preview.md) · [实际选令](experiments/r39/kv_control.md) · [三种子复验](experiments/r39/kv_matched.md) · [实钟](experiments/r39/kv_clock.md) · [KV 当时计划](experiments/r39/kv_next.md) · [复核](experiments/r39/kv_runbook.md)
 
@@ -16,9 +18,13 @@
 
 ## 当前交接优先级
 
-已启动 [NR 计划](experiments/r39/nr_plan.md)。使用 nr 新前缀，原 LH 只核验，不重复派发。保留三项定义，实物和正式外检另议。
+本批 [NR 计划](experiments/r39/nr_plan.md)已结束。先核对 [NR 总结](experiments/r39/nr_summary.md)、[下一步](experiments/r39/nr_next.md)和[12 月 31 日记录](logs/daily/2026-12-31.md)。公开复核 `python -B tools/r39/nr_registry.py`，原 D57 受控目录加 `--private`。原队列查 `python -B tools/r39/nr_handoff.py status`。nrjoint 的两个选择节点由 nrresult 读取，nrrevisit 已由 nrvisit 修正。后续换独立前缀，不重复启动已签收图。
 
-[LH 六路计划](experiments/r39/lh_plan.md)已结束。接续先看 [LH 实际判定](experiments/r39/lh_summary.md)、[下一批建议](experiments/r39/lh_next.md)和当日日志。公开检查用 `python -B tools/r39/lh_registry.py`，原 D57 受控目录加 `--private`，作业状态用 `python -B tools/r39/lh_handoff.py status`。禁止从已签收图重复启动。后续实验另用前缀。
+保留 ABC 原定义、原逐轴容差和三种子双未来双密度交集。候选上限、实际命中与软件计时分别报告。漏报次数下降不保证漏掉的负担总量下降。四方向计时和紧凑两方向分开。实物、新采集和正式外检另议。
+
+## 前批 LH 记录
+
+[LH 六路计划](experiments/r39/lh_plan.md)已结束。当时参照 [LH 实际判定](experiments/r39/lh_summary.md)、[下一批建议](experiments/r39/lh_next.md)和当日日志。公开检查用 `python -B tools/r39/lh_registry.py`，原 D57 受控目录加 `--private`，作业状态用 `python -B tools/r39/lh_handoff.py status`。禁止从已签收图重复启动。后续实验另用前缀。
 
 主判据同一系统在三种训练种子、两种未来和两档积分密度均须合格。分别记录候选上限、实际选择、软件时钟和独立复验。4040031 的平滑 4/72 未在两批新父复现。压力检验是已选个例，不替代整个分母。实物、采集与正式外检另议。
 

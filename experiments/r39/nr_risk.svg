@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 664" width="1080" height="664" role="img">
+<title>逐轴风险判断，漏报和误报有多大变化？</title><desc>同一候选、同一阈值 0.32  ·  各系统等权，越低越好  ·  两个面板尺度相同</desc>
+<g font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" fill="#122d43">
+<rect x="0" y="0" width="1080.00" height="664" fill="#f3f7fa" rx="0"/>
+<rect x="0" y="0" width="1080.00" height="7" fill="#007768" rx="0"/>
+<text x="42" y="57" font-size="30" font-weight="700" fill="#122d43" text-anchor="start">逐轴风险判断，漏报和误报有多大变化？</text>
+<text x="43" y="96" font-size="19" font-weight="400" fill="#456171" text-anchor="start">同一候选、同一阈值 0.32  ·  各系统等权，越低越好  ·  两个面板尺度相同</text>
+<rect x="36" y="126" width="494.00" height="420" fill="#ffffff" rx="14"/>
+<text x="60" y="167" font-size="22" font-weight="700" fill="#122d43" text-anchor="start">实际增加时漏报</text>
+<text x="60" y="201" font-size="16" font-weight="400" fill="#456171" text-anchor="start">每组 72 个系统  ·  0% 至 65%</text>
+<text x="60" y="248" font-size="18" font-weight="600" fill="#122d43" text-anchor="start">开发检验</text>
+<text x="501" y="248" font-size="16" font-weight="600" fill="#007768" text-anchor="end">-1.53 个百分点</text>
+<text x="60" y="274" font-size="15" font-weight="600" fill="#5d7284" text-anchor="start">LH</text>
+<rect x="101" y="261" width="280.62" height="14" fill="#5d7284" rx="3"/>
+<text x="501" y="274" font-size="16" font-weight="600" fill="#5d7284" text-anchor="end">56.12%</text>
+<text x="60" y="299" font-size="15" font-weight="600" fill="#007768" text-anchor="start">NR</text>
+<rect x="101" y="286" width="272.99" height="14" fill="#007768" rx="3"/>
+<text x="501" y="299" font-size="16" font-weight="600" fill="#007768" text-anchor="end">54.60%</text>
+<text x="60" y="348" font-size="18" font-weight="600" fill="#122d43" text-anchor="start">第一批控制</text>
+<text x="501" y="348" font-size="16" font-weight="600" fill="#007768" text-anchor="end">-1.87 个百分点</text>
+<text x="60" y="374" font-size="15" font-weight="600" fill="#5d7284" text-anchor="start">LH</text>
+<rect x="101" y="361" width="295.29" height="14" fill="#5d7284" rx="3"/>
+<text x="501" y="374" font-size="16" font-weight="600" fill="#5d7284" text-anchor="end">59.06%</text>
+<text x="60" y="399" font-size="15" font-weight="600" fill="#007768" text-anchor="start">NR</text>
+<rect x="101" y="386" width="285.94" height="14" fill="#007768" rx="3"/>
+<text x="501" y="399" font-size="16" font-weight="600" fill="#007768" text-anchor="end">57.19%</text>
+<text x="60" y="448" font-size="18" font-weight="600" fill="#122d43" text-anchor="start">第二批控制</text>
+<text x="501" y="448" font-size="16" font-weight="600" fill="#007768" text-anchor="end">-5.30 个百分点</text>
+<text x="60" y="474" font-size="15" font-weight="600" fill="#5d7284" text-anchor="start">LH</text>
+<rect x="101" y="461" width="297.37" height="14" fill="#5d7284" rx="3"/>
+<text x="501" y="474" font-size="16" font-weight="600" fill="#5d7284" text-anchor="end">59.47%</text>
+<text x="60" y="499" font-size="15" font-weight="600" fill="#007768" text-anchor="start">NR</text>
+<rect x="101" y="486" width="270.87" height="14" fill="#007768" rx="3"/>
+<text x="501" y="499" font-size="16" font-weight="600" fill="#007768" text-anchor="end">54.17%</text>
+<rect x="550" y="126" width="494.00" height="420" fill="#ffffff" rx="14"/>
+<text x="574" y="167" font-size="22" font-weight="700" fill="#122d43" text-anchor="start">没有增加时误报</text>
+<text x="574" y="201" font-size="16" font-weight="400" fill="#456171" text-anchor="start">每组 72 个系统  ·  0% 至 65%</text>
+<text x="574" y="248" font-size="18" font-weight="600" fill="#122d43" text-anchor="start">开发检验</text>
+<text x="1015" y="248" font-size="16" font-weight="600" fill="#007768" text-anchor="end">-4.26 个百分点</text>
+<text x="574" y="274" font-size="15" font-weight="600" fill="#5d7284" text-anchor="start">LH</text>
+<rect x="615" y="261" width="160.37" height="14" fill="#5d7284" rx="3"/>
+<text x="1015" y="274" font-size="16" font-weight="600" fill="#5d7284" text-anchor="end">32.07%</text>
+<text x="574" y="299" font-size="15" font-weight="600" fill="#007768" text-anchor="start">NR</text>
+<rect x="615" y="286" width="139.09" height="14" fill="#007768" rx="3"/>
+<text x="1015" y="299" font-size="16" font-weight="600" fill="#007768" text-anchor="end">27.82%</text>
+<text x="574" y="348" font-size="18" font-weight="600" fill="#122d43" text-anchor="start">第一批控制</text>
+<text x="1015" y="348" font-size="16" font-weight="600" fill="#007768" text-anchor="end">-0.81 个百分点</text>
+<text x="574" y="374" font-size="15" font-weight="600" fill="#5d7284" text-anchor="start">LH</text>
+<rect x="615" y="361" width="143.31" height="14" fill="#5d7284" rx="3"/>
+<text x="1015" y="374" font-size="16" font-weight="600" fill="#5d7284" text-anchor="end">28.66%</text>
+<text x="574" y="399" font-size="15" font-weight="600" fill="#007768" text-anchor="start">NR</text>
+<rect x="615" y="386" width="139.25" height="14" fill="#007768" rx="3"/>
+<text x="1015" y="399" font-size="16" font-weight="600" fill="#007768" text-anchor="end">27.85%</text>
+<text x="574" y="448" font-size="18" font-weight="600" fill="#122d43" text-anchor="start">第二批控制</text>
+<text x="1015" y="448" font-size="16" font-weight="600" fill="#007768" text-anchor="end">-0.34 个百分点</text>
+<text x="574" y="474" font-size="15" font-weight="600" fill="#5d7284" text-anchor="start">LH</text>
+<rect x="615" y="461" width="134.12" height="14" fill="#5d7284" rx="3"/>
+<text x="1015" y="474" font-size="16" font-weight="600" fill="#5d7284" text-anchor="end">26.82%</text>
+<text x="574" y="499" font-size="15" font-weight="600" fill="#007768" text-anchor="start">NR</text>
+<rect x="615" y="486" width="132.40" height="14" fill="#007768" rx="3"/>
+<text x="1015" y="499" font-size="16" font-weight="600" fill="#007768" text-anchor="end">26.48%</text>
+<text x="44" y="592" font-size="19" font-weight="600" fill="#122d43" text-anchor="start">两批控制检验中，两种错误率的点估计都降低。配对区间仍包含零。</text>
+<text x="44" y="627" font-size="17" font-weight="400" fill="#456171" text-anchor="start">开发折按系统等权与按通道累计的漏报趋势相反。这里展示的是系统等权结果。</text>
+</g></svg>
