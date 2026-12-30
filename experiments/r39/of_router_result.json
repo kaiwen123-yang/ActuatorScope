@@ -1,0 +1,101 @@
+{
+  "method": "route",
+  "models": [
+    {
+      "key": "route",
+      "loss": 1.4085838794708252,
+      "seed": 46301,
+      "steps": 1480
+    },
+    {
+      "key": "route",
+      "loss": 1.4275274276733398,
+      "seed": 46302,
+      "steps": 1480
+    },
+    {
+      "key": "route",
+      "loss": 1.4474468231201172,
+      "seed": 46303,
+      "steps": 1480
+    },
+    {
+      "key": "uniform",
+      "loss": 0.8883552551269531,
+      "seed": 46301,
+      "steps": 1480
+    },
+    {
+      "key": "uniform",
+      "loss": 0.9096111059188843,
+      "seed": 46302,
+      "steps": 1480
+    },
+    {
+      "key": "uniform",
+      "loss": 0.9260579347610474,
+      "seed": 46303,
+      "steps": 1480
+    },
+    {
+      "key": "single",
+      "loss": 1.0214972496032715,
+      "seed": 46301,
+      "steps": 1480
+    },
+    {
+      "key": "single",
+      "loss": 1.0441631078720093,
+      "seed": 46302,
+      "steps": 1480
+    },
+    {
+      "key": "single",
+      "loss": 1.0515086650848389,
+      "seed": 46303,
+      "steps": 1480
+    },
+    {
+      "key": "memory",
+      "loss": 1.398503065109253,
+      "seed": 46301,
+      "steps": 1480
+    },
+    {
+      "key": "memory",
+      "loss": 1.4143712520599365,
+      "seed": 46302,
+      "steps": 1480
+    },
+    {
+      "key": "memory",
+      "loss": 1.43023681640625,
+      "seed": 46303,
+      "steps": 1480
+    },
+    {
+      "key": "free",
+      "loss": 0.877011775970459,
+      "seed": 46301,
+      "steps": 1480
+    },
+    {
+      "key": "free",
+      "loss": 0.8930701017379761,
+      "seed": 46302,
+      "steps": 1480
+    },
+    {
+      "key": "free",
+      "loss": 0.9007671475410461,
+      "seed": 46303,
+      "steps": 1480
+    }
+  ],
+  "targets": [
+    "tail",
+    "rise",
+    "fall"
+  ],
+  "training": 4050011
+}

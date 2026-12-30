@@ -1,0 +1,11 @@
+{
+  "ncontrasts": 52,
+  "primary": "budget",
+  "repeats": 20000,
+  "rng": 46377,
+  "roots": {
+    "checkA": 4060041,
+    "checkB": 4060042
+  },
+  "systems": 144
+}

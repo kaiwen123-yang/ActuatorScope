@@ -1,6 +1,6 @@
 # 在未知驱动与负载下改善运动和作用控制
 
-**AS-R39OF3 · 2026-12-31**　[核对跨机理响应与两档误报预算](experiments/r39/of_drive.md)。95% 校准预算相对 LH 两组少漏报，第一组误报反增。83% 备查设置两组全体四率同降，J2 幅度仍大幅低估，另取新父复验。
+**AS-R39OF4 · 2026-12-31**　[复验报警预算并核对物理幅度混合](experiments/r39/of_rep.md)。新两组父均漏报和误报下降，事件合计未稳定同降。J2 原动作预测回到 +0.003114 N·m，实际均值 +0.006032 N·m。仍保留强对照。
 
 [案例与反例](experiments/r39/nr_revisit.md) · [能量分解](experiments/r39/nr_model.md) · [两批漏报与误报](experiments/r39/nr_trade.md) · [按幅度加权](experiments/r39/nr_cost.md) · [稳定选令](experiments/r39/nr_confirm.md) · [实钟](experiments/r39/nr_clock.md) · [下一步](experiments/r39/nr_next.md) · [复核](experiments/r39/nr_runbook.md)
 
