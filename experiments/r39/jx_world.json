@@ -1,0 +1,54 @@
+{
+  "candidate_evaluations": 580608,
+  "cells": [
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      1,
+      1
+    ],
+    [
+      1,
+      0,
+      0
+    ],
+    [
+      1,
+      0,
+      1
+    ],
+    [
+      1,
+      1,
+      0
+    ],
+    [
+      1,
+      1,
+      1
+    ]
+  ],
+  "classes": 96,
+  "n": 384,
+  "no_branch_checks": 16,
+  "packets": 193536,
+  "peak_observed_N": 5.125062317145556,
+  "replicates": 4,
+  "seed": 4020011,
+  "separate_onset": 350,
+  "trajectories": 3072
+}

@@ -1,10 +1,10 @@
 # 在未知驱动与负载下改善运动和作用控制
 
-**AS-R39DX83 · 2026-12-30**　[核对本轮全部签收并更新研究结论与接续入口](experiments/r39/dx_summary.md)。B 估力优势得到同预算支持。联合时钟对两个强反馈均无完整改善。下一步检验未知驱动下多个未来是否有共同可行方向。本批队列已结束。
+**AS-R39JX0 · 2026-12-30**　[启动未知驱动共同方向和同预算估力对照](experiments/r39/jx_plan.md)。B 为核心。新 384 个系统的八条件检验数据已生成。前次 40/72 仍是已知仿真对象的诊断，单列 NeuralActuator 的公开测力比较。
 
 **研究约定**　[三项科学问题与实验分工](experiments/r39/research_questions.md) · [前期诊断](experiments/r39/arm_review.md) · [联合算法提案](experiments/r39/arm_protocol.md) · [文献对照](experiments/r39/arm_prior.md)
 
-[DX 结论与下一批](experiments/r39/dx_summary.md) · [四张证据图](experiments/r39/dx_evidence.md) · [原始研究问题](experiments/r39/dx_research.md) · [复算与恢复](experiments/r39/dx_runbook.md) · [阶段签收](experiments/r39/dx_stages.csv) · [公开文件索引](experiments/r39/dx_public_index.csv)
+[前批 DX 结论与原计划](experiments/r39/dx_summary.md) · [四张证据图](experiments/r39/dx_evidence.md) · [原始研究问题](experiments/r39/dx_research.md) · [复算与恢复](experiments/r39/dx_runbook.md) · [阶段签收](experiments/r39/dx_stages.csv) · [公开文件索引](experiments/r39/dx_public_index.csv)
 
 见 [ABC 目标与执行顺序](experiments/r39/README.md)、[历史与原始分母](experiments/r39/history.md) 和 [R38 同前缀勘误](experiments/r38/prefix_u.md)。原始 U12 与 M 递归表须按更正值解释。正式封存、实物接入及新采集仍关闭。旧版的计划与暂停只对应当时批次。
 
