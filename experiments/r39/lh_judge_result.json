@@ -1,0 +1,27 @@
+{
+  "cohorts": {
+    "fresh": 4040021,
+    "same": 4030033
+  },
+  "n": 72,
+  "primary": "robust",
+  "rules": [
+    "stay",
+    "original",
+    "expanded",
+    "signed",
+    "row",
+    "quality",
+    "joint",
+    "robust",
+    "short",
+    "reject",
+    "no_context"
+  ],
+  "seeds": [
+    44101,
+    44102,
+    44103
+  ],
+  "tests": 280
+}

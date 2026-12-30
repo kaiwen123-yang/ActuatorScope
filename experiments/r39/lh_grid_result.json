@@ -1,0 +1,29 @@
+{
+  "checks": 10324,
+  "max_coordinate_difference": 5.499615519932721e-17,
+  "methods": [
+    "stay",
+    "margin",
+    "wide",
+    "margin7",
+    "free",
+    "free7",
+    "free_track",
+    "smooth",
+    "smooth7",
+    "tail",
+    "early",
+    "early7",
+    "blind",
+    "blind7",
+    "robust",
+    "row",
+    "best_gain"
+  ],
+  "n": 72,
+  "parity": 72,
+  "primary": "margin",
+  "runs": 11188,
+  "seed": 4040031,
+  "tests": 66
+}

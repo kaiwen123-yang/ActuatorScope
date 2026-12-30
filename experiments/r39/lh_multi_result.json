@@ -1,0 +1,34 @@
+{
+  "cohorts": {
+    "fresh": {
+      "logical": 10368,
+      "parents": 72,
+      "prefix": 9400,
+      "root": 4040021,
+      "runs": 10264,
+      "switches": 0
+    },
+    "same": {
+      "logical": 10368,
+      "parents": 72,
+      "prefix": 9428,
+      "root": 4030033,
+      "runs": 10292,
+      "switches": 0
+    }
+  },
+  "menu": [
+    "stay",
+    "full",
+    "near",
+    "reserve",
+    "late",
+    "release",
+    "wide",
+    "margin",
+    "shape",
+    "half",
+    "quarter",
+    "unload"
+  ]
+}
