@@ -1,0 +1,25 @@
+{
+  "different_edits": 0,
+  "guard_ms": 2,
+  "maximum_gap": 0.0,
+  "missed": 0,
+  "modes": [
+    "local_stay",
+    "local_stack",
+    "gru_stay",
+    "gru_stack",
+    "fuse_stay",
+    "fuse_nominal",
+    "fuse_stack"
+  ],
+  "n": 72,
+  "packets": 32256,
+  "period_ms": 50,
+  "pilot": {
+    "earlier_miss": 3,
+    "nonreturn": 3,
+    "replay": 0.0
+  },
+  "seed": 4020032,
+  "tests": 165
+}

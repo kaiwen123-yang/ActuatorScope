@@ -1,0 +1,8 @@
+method,n,packets,late,complete,correct,false_alarm,available,accepted,nonzero,applied,cancelled
+local_stay,72,4608,0,72,42,10,0,0,0,0,0
+local_stack,72,4608,0,72,42,10,72,72,71,71,0
+gru_stay,72,4608,0,72,42,10,0,0,0,0,0
+gru_stack,72,4608,0,72,42,10,72,72,70,70,0
+fuse_stay,72,4608,0,72,42,10,0,0,0,0,0
+fuse_nominal,72,4608,0,72,42,10,72,72,70,70,0
+fuse_stack,72,4608,0,72,42,10,72,72,69,69,0

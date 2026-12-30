@@ -1,6 +1,6 @@
 # ActuatorScope
 
-**AS-R39JX4 · 2026-12-30**　[复跑原 40/72 并逐项撤去真实动力学和状态](experiments/r39/jx_bridge.md)。原记录全指标一致。换成估计动力学后共同方向从 40/72 降至 1/72，给真增益仍为 1/72。新增 72 父的独立闭环对强参照暂无稳定改善。
+**AS-R39JX5 · 2026-12-30**　[核对未知驱动下的逐包时钟、发令和完整控制收益](experiments/r39/jx_clock.md)。D57 仿真 32,256 包零晚到，B 加共同方向实改 69/72。相对 B 只反馈，满足任务 20/72，加逐轴要求 0/72。
 
 **研究约定**　[三项科学问题与实验分工](experiments/r39/research_questions.md) · [前期诊断](experiments/r39/arm_review.md) · [联合算法提案](experiments/r39/arm_protocol.md) · [文献对照](experiments/r39/arm_prior.md)
 
