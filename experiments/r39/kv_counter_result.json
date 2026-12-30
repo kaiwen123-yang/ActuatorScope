@@ -1,0 +1,11 @@
+{
+  "actual": 4600,
+  "extra_calls": 840,
+  "extra_checks": 504,
+  "logical": 10080,
+  "methods": 35,
+  "n": 72,
+  "prefix_checks": 3160,
+  "seed": 4030032,
+  "tests": 126
+}

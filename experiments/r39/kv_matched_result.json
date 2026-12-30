@@ -1,0 +1,20 @@
+{
+  "arms": [
+    "shared_stay",
+    "shared_late",
+    "flat_stay",
+    "flat_late",
+    "gru_stack",
+    "local_stack"
+  ],
+  "n": 72,
+  "prefix_checks": 1728,
+  "runs": 4032,
+  "seed": 4030033,
+  "seeds": [
+    43201,
+    43202,
+    43203
+  ],
+  "tests": 60
+}

@@ -1,0 +1,16 @@
+history,other,n,correct,changed
+new,no_class,72,38,40
+new,no_new,72,38,50
+new,early,72,38,21
+new,physical,72,38,30
+new,strict,72,38,63
+probe,no_class,72,33,46
+probe,no_new,72,33,55
+probe,early,72,33,19
+probe,physical,72,33,23
+probe,strict,72,33,61
+old,no_class,72,38,40
+old,no_new,72,38,55
+old,early,72,38,19
+old,physical,72,38,28
+old,strict,72,38,62

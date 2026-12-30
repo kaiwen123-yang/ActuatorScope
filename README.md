@@ -1,6 +1,6 @@
 # ActuatorScope
 
-**AS-R39KV2 · 2026-12-30**　[检验局部关节历史与新到报文能否改善分支预演](experiments/r39/kv_preview.md)。六轴新 72 父的未来力误差从 0.08302 到 0.07067 N，峰值发生时刻未稳定改善。四轴限制历史修正后，留轴向量误差降至 1.33980 N。
+**AS-R39KV3 · 2026-12-30**　[核对实际取证、候选可行性与三种子复验](experiments/r39/kv_control.md)。72 个新系统中沿面跟踪均值比旧 GRU 低，再换一批仍低。固定规划器换同输入校正时差距未确立。六种重复都达成完整改善的为 0/72。
 
 [JX 实测力对照](experiments/r39/jx_omx.md) · [方向失效原因](experiments/r39/jx_bridge.md) · [最新闭环复核](experiments/r39/jx_fast.md) · [下一步](experiments/r39/jx_next.md) · [复算与签收](experiments/r39/jx_runbook.md)
 
