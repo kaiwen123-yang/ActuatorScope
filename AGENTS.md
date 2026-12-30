@@ -1,6 +1,6 @@
 # ActuatorScope 协作约定
 
-**AS-R39LH4 · 2026-12-30**　[核对逐包延迟和实发命令，归纳六路结果与分母](experiments/r39/lh_summary.md)。实验已结束。同电机动作排序 AUC 0.6254。扩大方向后存在可反复合格的单例，固定平滑和联合排序在两批新 72 父仍为 0。最后一轮 4608 拍有 2 拍晚到。
+**AS-R39NR0 · 2026-12-30**　[登记逐轴能量分解、峰值切换与稳定选令](experiments/r39/nr_plan.md)。NR 接续 LH 的成功个例和漏选反例。保留原三项定义与全程判据，旧例和新检验分列。
 
 [共同演化与动作增量](experiments/r39/lh_model.md) · [电机增减判别](experiments/r39/lh_risk.md) · [同关节排序](experiments/r39/lh_rank.md) · [扩大动作空间](experiments/r39/lh_move.md) · [独立复验](experiments/r39/lh_confirm.md) · [实钟](experiments/r39/lh_clock.md) · [下一步](experiments/r39/lh_next.md) · [核验](experiments/r39/lh_runbook.md)
 
@@ -15,6 +15,8 @@
 见 [ABC 目标与执行顺序](experiments/r39/README.md)、[历史与原始分母](experiments/r39/history.md) 和 [R38 同前缀勘误](experiments/r38/prefix_u.md)。原始 U12 与 M 递归表须按更正值解释。正式封存、实物接入及新采集仍关闭。旧版的计划与暂停只对应当时批次。
 
 ## 当前交接优先级
+
+已启动 [NR 计划](experiments/r39/nr_plan.md)。使用 nr 新前缀，原 LH 只核验，不重复派发。保留三项定义，实物和正式外检另议。
 
 [LH 六路计划](experiments/r39/lh_plan.md)已结束。接续先看 [LH 实际判定](experiments/r39/lh_summary.md)、[下一批建议](experiments/r39/lh_next.md)和当日日志。公开检查用 `python -B tools/r39/lh_registry.py`，原 D57 受控目录加 `--private`，作业状态用 `python -B tools/r39/lh_handoff.py status`。禁止从已签收图重复启动。后续实验另用前缀。
 
