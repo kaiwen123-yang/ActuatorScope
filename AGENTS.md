@@ -1,6 +1,6 @@
 # ActuatorScope 协作约定
 
-**AS-R39NR6 · 2026-12-31**　[汇总六路闭环、幅度加权和四次软件实钟](experiments/r39/nr_summary.md)。两组旧方案均 0/72，主方案 2 和 1，另两组固定共同平滑均 3。实钟紧凑版两组各 8/72，仅一个初始化和一份未来。未证实稳定双降或普遍完整收益。
+**AS-R39OF0 · 2026-12-31**　[冻结三例、分布预测和三项联合控制检验](experiments/r39/of_plan.md)。OF 开发仿真只使用 D57。按每通道冻结大幅事件，另查沿面改善严格超过 0.01 N 且全部约束成立。
 
 [案例与反例](experiments/r39/nr_revisit.md) · [能量分解](experiments/r39/nr_model.md) · [两批漏报与误报](experiments/r39/nr_trade.md) · [按幅度加权](experiments/r39/nr_cost.md) · [稳定选令](experiments/r39/nr_confirm.md) · [实钟](experiments/r39/nr_clock.md) · [下一步](experiments/r39/nr_next.md) · [复核](experiments/r39/nr_runbook.md)
 
@@ -17,6 +17,10 @@
 见 [ABC 目标与执行顺序](experiments/r39/README.md)、[历史与原始分母](experiments/r39/history.md) 和 [R38 同前缀勘误](experiments/r38/prefix_u.md)。原始 U12 与 M 递归表须按更正值解释。正式封存、实物接入及新采集仍关闭。旧版的计划与暂停只对应当时批次。
 
 ## 当前交接优先级
+
+已登记 [OF 六路](experiments/r39/of_plan.md)，用 of 前缀延续。保留三项定义。原 nr 图只核验。
+
+## 前批 NR 记录
 
 本批 [NR 计划](experiments/r39/nr_plan.md)已结束。先核对 [NR 总结](experiments/r39/nr_summary.md)、[下一步](experiments/r39/nr_next.md)和[12 月 31 日记录](logs/daily/2026-12-31.md)。公开复核 `python -B tools/r39/nr_registry.py`，原 D57 受控目录加 `--private`。原队列查 `python -B tools/r39/nr_handoff.py status`。nrjoint 的两个选择节点由 nrresult 读取，nrrevisit 已由 nrvisit 修正。后续换独立前缀，不重复启动已签收图。
 

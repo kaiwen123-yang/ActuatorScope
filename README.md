@@ -1,6 +1,6 @@
 # ActuatorScope
 
-**AS-R39NR6 · 2026-12-31**　[汇总六路闭环、幅度加权和四次软件实钟](experiments/r39/nr_summary.md)。两组旧方案均 0/72，主方案 2 和 1，另两组固定共同平滑均 3。实钟紧凑版两组各 8/72，仅一个初始化和一份未来。未证实稳定双降或普遍完整收益。
+**AS-R39OF0 · 2026-12-31**　[冻结三例、分布预测和三项联合控制检验](experiments/r39/of_plan.md)。OF 开发仿真只使用 D57。按每通道冻结大幅事件，另查沿面改善严格超过 0.01 N 且全部约束成立。
 
 [案例与反例](experiments/r39/nr_revisit.md) · [能量分解](experiments/r39/nr_model.md) · [两批漏报与误报](experiments/r39/nr_trade.md) · [按幅度加权](experiments/r39/nr_cost.md) · [稳定选令](experiments/r39/nr_confirm.md) · [实钟](experiments/r39/nr_clock.md) · [下一步](experiments/r39/nr_next.md) · [复核](experiments/r39/nr_runbook.md)
 
