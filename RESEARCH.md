@@ -1,6 +1,6 @@
 # 在未知驱动与负载下改善运动和作用控制
 
-**AS-R39KV4 · 2026-12-30**　[汇总六路反馈实验、重复通过与逐包实钟](experiments/r39/kv_summary.md)。B 当前估力和候选预演变准，独立共享优势尚未确立。相对同一 B 只反馈，三种子两份未来都改善两段力的为 35/72，保持其余任务 15/72，全部逐轴条件 0/72。
+**AS-R39LH0 · 2026-12-30**　[登记共同演化、动作增量与多轴可行性检验](experiments/r39/lh_plan.md)。保留原 0/72 的三种子双未来双密度交集。先分别检验增减判断和动作库能否产生合格动作，仿真以外另议。
 
 [关节共享与估力](experiments/r39/kv_observer.md) · [分歧融合](experiments/r39/kv_blend.md) · [反馈与峰值](experiments/r39/kv_preview.md) · [实际选令](experiments/r39/kv_control.md) · [三种子复验](experiments/r39/kv_matched.md) · [实钟](experiments/r39/kv_clock.md) · [下一步](experiments/r39/kv_next.md) · [复核](experiments/r39/kv_runbook.md)
 

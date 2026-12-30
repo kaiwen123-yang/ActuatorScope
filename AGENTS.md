@@ -1,6 +1,6 @@
 # ActuatorScope 协作约定
 
-**AS-R39KV4 · 2026-12-30**　[汇总六路反馈实验、重复通过与逐包实钟](experiments/r39/kv_summary.md)。B 当前估力和候选预演变准，独立共享优势尚未确立。相对同一 B 只反馈，三种子两份未来都改善两段力的为 35/72，保持其余任务 15/72，全部逐轴条件 0/72。
+**AS-R39LH0 · 2026-12-30**　[登记共同演化、动作增量与多轴可行性检验](experiments/r39/lh_plan.md)。保留原 0/72 的三种子双未来双密度交集。先分别检验增减判断和动作库能否产生合格动作，仿真以外另议。
 
 [关节共享与估力](experiments/r39/kv_observer.md) · [分歧融合](experiments/r39/kv_blend.md) · [反馈与峰值](experiments/r39/kv_preview.md) · [实际选令](experiments/r39/kv_control.md) · [三种子复验](experiments/r39/kv_matched.md) · [实钟](experiments/r39/kv_clock.md) · [下一步](experiments/r39/kv_next.md) · [复核](experiments/r39/kv_runbook.md)
 
@@ -13,6 +13,8 @@
 见 [ABC 目标与执行顺序](experiments/r39/README.md)、[历史与原始分母](experiments/r39/history.md) 和 [R38 同前缀勘误](experiments/r38/prefix_u.md)。原始 U12 与 M 递归表须按更正值解释。正式封存、实物接入及新采集仍关闭。旧版的计划与暂停只对应当时批次。
 
 ## 当前交接优先级
+
+本轮 [LH 六路计划](experiments/r39/lh_plan.md)已获授权，代码用 lh 新前缀。保留 KV 失败和复算链，设备与外检另议。
 
 [KV 计划](experiments/r39/kv_plan.md)六路已结束。先查 [KV 总结](experiments/r39/kv_summary.md)和最新日志。公开复核执行 `python -B tools/r39/kv_registry.py`，D57 受控环境可加 `--private`，原图核对用 `python -B tools/r39/kv_handoff.py verify`。kvcauses、kvpaired、kvpairfix 走 kvcounter 有效统计，kvmatch 走 kvmatched 与 kvrepeat。不得从已知失败图直接重启。下一批换新前缀，保留原图与封存索引。
 
