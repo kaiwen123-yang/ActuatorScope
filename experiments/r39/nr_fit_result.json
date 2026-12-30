@@ -1,0 +1,179 @@
+{
+  "fits": [
+    {
+      "method": "parts",
+      "n": 288,
+      "parameters": 62928,
+      "seed": 45101,
+      "steps": 1480,
+      "tail": 0.688225269317627,
+      "unchanged": 0.0
+    },
+    {
+      "method": "parts",
+      "n": 288,
+      "parameters": 62928,
+      "seed": 45102,
+      "steps": 1480,
+      "tail": 0.6986604928970337,
+      "unchanged": 0.0
+    },
+    {
+      "method": "parts",
+      "n": 288,
+      "parameters": 62928,
+      "seed": 45103,
+      "steps": 1480,
+      "tail": 0.6875396966934204,
+      "unchanged": 0.0
+    },
+    {
+      "method": "direct",
+      "n": 288,
+      "parameters": 62928,
+      "seed": 45101,
+      "steps": 1480,
+      "tail": 0.5825591087341309,
+      "unchanged": 0.0
+    },
+    {
+      "method": "direct",
+      "n": 288,
+      "parameters": 62928,
+      "seed": 45102,
+      "steps": 1480,
+      "tail": 0.5924898982048035,
+      "unchanged": 0.0
+    },
+    {
+      "method": "direct",
+      "n": 288,
+      "parameters": 62928,
+      "seed": 45103,
+      "steps": 1480,
+      "tail": 0.5790154933929443,
+      "unchanged": 0.0
+    },
+    {
+      "method": "energy",
+      "n": 288,
+      "parameters": 62928,
+      "seed": 45101,
+      "steps": 1480,
+      "tail": 0.6126056909561157,
+      "unchanged": 0.0
+    },
+    {
+      "method": "energy",
+      "n": 288,
+      "parameters": 62928,
+      "seed": 45102,
+      "steps": 1480,
+      "tail": 0.6255835294723511,
+      "unchanged": 0.0
+    },
+    {
+      "method": "energy",
+      "n": 288,
+      "parameters": 62928,
+      "seed": 45103,
+      "steps": 1480,
+      "tail": 0.6072027087211609,
+      "unchanged": 0.0
+    },
+    {
+      "method": "peak",
+      "n": 288,
+      "parameters": 62928,
+      "seed": 45101,
+      "steps": 1480,
+      "tail": 0.6582249402999878,
+      "unchanged": 0.0
+    },
+    {
+      "method": "peak",
+      "n": 288,
+      "parameters": 62928,
+      "seed": 45102,
+      "steps": 1480,
+      "tail": 0.666670560836792,
+      "unchanged": 0.0
+    },
+    {
+      "method": "peak",
+      "n": 288,
+      "parameters": 62928,
+      "seed": 45103,
+      "steps": 1480,
+      "tail": 0.6601570248603821,
+      "unchanged": 0.0
+    },
+    {
+      "method": "coarse",
+      "n": 288,
+      "parameters": 62928,
+      "seed": 45101,
+      "steps": 1480,
+      "tail": 0.5927151441574097,
+      "unchanged": 0.0
+    },
+    {
+      "method": "coarse",
+      "n": 288,
+      "parameters": 62928,
+      "seed": 45102,
+      "steps": 1480,
+      "tail": 0.606457531452179,
+      "unchanged": 0.0
+    },
+    {
+      "method": "coarse",
+      "n": 288,
+      "parameters": 62928,
+      "seed": 45103,
+      "steps": 1480,
+      "tail": 0.5939270257949829,
+      "unchanged": 0.0
+    },
+    {
+      "method": "gru",
+      "n": 288,
+      "parameters": 62928,
+      "seed": 45101,
+      "steps": 1480,
+      "tail": 0.6769424676895142,
+      "unchanged": 0.0
+    },
+    {
+      "method": "gru",
+      "n": 288,
+      "parameters": 62928,
+      "seed": 45102,
+      "steps": 1480,
+      "tail": 0.6918944120407104,
+      "unchanged": 0.0
+    },
+    {
+      "method": "gru",
+      "n": 288,
+      "parameters": 62928,
+      "seed": 45103,
+      "steps": 1480,
+      "tail": 0.6693494915962219,
+      "unchanged": 0.0
+    }
+  ],
+  "methods": [
+    "parts",
+    "direct",
+    "energy",
+    "peak",
+    "coarse",
+    "gru"
+  ],
+  "seeds": [
+    45101,
+    45102,
+    45103
+  ]
+}

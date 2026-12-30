@@ -1,0 +1,10 @@
+{
+  "methods": [
+    "cause",
+    "paired",
+    "local",
+    "screened"
+  ],
+  "models": 12,
+  "n": 72
+}

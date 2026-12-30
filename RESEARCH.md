@@ -1,6 +1,6 @@
 # 在未知驱动与负载下改善运动和作用控制
 
-**AS-R39NR1 · 2026-12-30**　[重放成功与漏选案例并分解毫秒能量和峰位置](experiments/r39/nr_cases.md)。原 16/16 在新噪声为 15/16。反例自由方向 7/16，原选择 0/16。自由方向失分集中于 J4，20 次轴矩峰增加都来自峰位置切换。
+**AS-R39NR2 · 2026-12-30**　[训练四项机理监督并复查漏报和误报的分母](experiments/r39/nr_model.md)。开发 72 父中，parts 父级漏报和误报均值更低。全体上升计数漏报反而增加，未见两族和同信息消融未建立稳定优势。
 
 [共同演化与动作增量](experiments/r39/lh_model.md) · [电机增减判别](experiments/r39/lh_risk.md) · [同关节排序](experiments/r39/lh_rank.md) · [扩大动作空间](experiments/r39/lh_move.md) · [独立复验](experiments/r39/lh_confirm.md) · [实钟](experiments/r39/lh_clock.md) · [下一步](experiments/r39/lh_next.md) · [核验](experiments/r39/lh_runbook.md)
 

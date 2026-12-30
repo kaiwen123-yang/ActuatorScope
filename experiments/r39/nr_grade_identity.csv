@@ -1,0 +1,5 @@
+panel,quantity,n,entries,rms_up,peak_up,only_cross,pooled,miss_energy,switch_miss,relocate,sub_switch,coarse_mismatch
+accepted,current,72,11268,2018,1943,1977,2027,41,165,445,2175,29
+accepted,shaft,72,11268,1581,2038,1465,1575,116,230,530,2095,40
+raw,current,72,2592,1145,1378,1061,1140,84,459,700,1636,9
+raw,shaft,72,2592,1518,1538,1314,1515,204,619,855,1754,7

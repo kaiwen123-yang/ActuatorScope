@@ -1,0 +1,70 @@
+{
+  "futures": 3,
+  "groups": {
+    "cal": {
+      "active": 620,
+      "error": [
+        3.460198707422313e-13,
+        1.3877787807814457e-17
+      ],
+      "executed": 2505,
+      "families": [
+        36,
+        36,
+        0,
+        0
+      ],
+      "logical": 2592,
+      "n": 72,
+      "seed": 4050012
+    },
+    "dev": {
+      "active": 626,
+      "error": [
+        3.645820624564866e-13,
+        3.469446951953614e-18
+      ],
+      "executed": 2523,
+      "families": [
+        18,
+        18,
+        18,
+        18
+      ],
+      "logical": 2592,
+      "n": 72,
+      "seed": 4050013
+    },
+    "train": {
+      "active": 2447,
+      "error": [
+        3.9695249040919145e-13,
+        1.3877787807814457e-17
+      ],
+      "executed": 9915,
+      "families": [
+        144,
+        144,
+        0,
+        0
+      ],
+      "logical": 10368,
+      "n": 288,
+      "seed": 4050011
+    }
+  },
+  "names": [
+    "stay",
+    "margin",
+    "wide",
+    "free",
+    "smooth",
+    "joint_free",
+    "joint_smooth",
+    "late",
+    "neighbor",
+    "half",
+    "raw",
+    "opposite"
+  ]
+}

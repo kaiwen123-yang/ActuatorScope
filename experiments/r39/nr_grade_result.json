@@ -1,0 +1,21 @@
+{
+  "eligible": 626,
+  "methods": [
+    "lh",
+    "lh_local",
+    "parts",
+    "direct",
+    "energy",
+    "peak",
+    "coarse",
+    "gru"
+  ],
+  "n": 72,
+  "seed": 4050013,
+  "seeds": [
+    45101,
+    45102,
+    45103
+  ],
+  "tests": 56
+}
