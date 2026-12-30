@@ -1,6 +1,6 @@
 # ActuatorScope 协作约定
 
-**AS-R39JX9 · 2026-12-30**　[核对九路并行的实际命令并汇总 B 的估力和闭环收益](experiments/r39/jx_summary.md)。同历史仿真估力优于局部辨识，未稳定超过同信息 GRU。四轴实测开发记录的向量误差比 NeuralActuator 官方默认低 16.9%，力大小较差。新软件时钟 72/72 计划按期，完整收益仍不足。
+**AS-R39KV0 · 2026-12-30**　[登记关节共享、历史修正与实际控制的六项检验](experiments/r39/kv_plan.md)。在 D57 开启 KV 开发。JX 为已结束的参照，旧实测数据和仿真分开，实物和正式外检仍关闭。
 
 [JX 实测力对照](experiments/r39/jx_omx.md) · [方向失效原因](experiments/r39/jx_bridge.md) · [最新闭环复核](experiments/r39/jx_fast.md) · [下一步](experiments/r39/jx_next.md) · [复算与签收](experiments/r39/jx_runbook.md)
 
@@ -11,6 +11,8 @@
 见 [ABC 目标与执行顺序](experiments/r39/README.md)、[历史与原始分母](experiments/r39/history.md) 和 [R38 同前缀勘误](experiments/r38/prefix_u.md)。原始 U12 与 M 递归表须按更正值解释。正式封存、实物接入及新采集仍关闭。旧版的计划与暂停只对应当时批次。
 
 ## 当前交接优先级
+
+当前执行 [KV 六项开发计划](experiments/r39/kv_plan.md)。新图使用 kv 前缀。以下 JX 图已完成，复核时不要当作待运行列表。
 
 本批公开核验用 `python -B tools/r39/jx_registry.py`，仅在 D57 原受控环境加 `--private`。保留 jxcal 和 jxomxfit 的原失败记录，采用 jxcal2 和 jxomxfit2，jxangles 首次命令行在建图前退出 2，后续有效签收退出 0。完成的任务不重开。后续使用新图名，不覆盖已签收图和本批索引。
 
