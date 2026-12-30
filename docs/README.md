@@ -1,6 +1,6 @@
 # 先看当前问题，再查历史资料
 
-**AS-R39JX1 · 2026-12-30**　[配平物理信息后比较五种 B 读出与动作响应](../experiments/r39/jx_state.md)。新 384 个仿真系统中，fuse 的估力误差 0.08390 N，等信息 GRU 0.08427 N，差值区间跨零。增强线性为 0.11127 N。
+**AS-R39JX2 · 2026-12-30**　[把三情景共同方向接入未知驱动的独立软件时钟](../experiments/r39/jx_controller.md)。名义模型、B 和同信息 GRU 只读各自的实际历史。增益变化幅度和时刻均不提供，七种对照按同一时钟执行。
 
 **研究约定**　[三项科学问题与实验分工](../experiments/r39/research_questions.md) · [前期诊断](../experiments/r39/arm_review.md) · [联合算法提案](../experiments/r39/arm_protocol.md) · [文献对照](../experiments/r39/arm_prior.md)
 
