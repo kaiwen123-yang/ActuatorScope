@@ -1,0 +1,17 @@
+{
+  "methods": [
+    "aware",
+    "relative",
+    "rank",
+    "both",
+    "local_rank"
+  ],
+  "root": 4040013,
+  "seeds": [
+    44101,
+    44102,
+    44103
+  ],
+  "steps": 1280,
+  "tests": 18
+}

@@ -1,0 +1,17 @@
+{
+  "primary": "smooth",
+  "roots": {
+    "4040051": {
+      "n": 72,
+      "runs": 4212,
+      "upper": 1
+    },
+    "4040052": {
+      "n": 72,
+      "runs": 4264,
+      "upper": 3
+    }
+  },
+  "tests": 48,
+  "witnesses": 3
+}

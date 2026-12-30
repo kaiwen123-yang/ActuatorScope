@@ -1,0 +1,5 @@
+contrast,baseline,criterion,n,reads,changed,changed_all,correct,correct_all,improves,lost,all_read,all_hidden
+margin,blind,task,72,216,126,42,90,30,16,15,24,24
+margin,blind,joint,72,216,126,42,90,30,4,5,1,1
+margin7,blind7,task,72,216,126,42,90,30,11,26,20,25
+margin7,blind7,joint,72,216,126,42,90,30,3,2,1,0
