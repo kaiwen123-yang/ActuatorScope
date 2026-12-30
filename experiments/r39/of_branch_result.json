@@ -1,0 +1,33 @@
+{
+  "scenarios": [
+    0.0,
+    -0.16,
+    0.16
+  ],
+  "sets": {
+    "cal": {
+      "executed": 0,
+      "gap": 0.0,
+      "n": 72,
+      "root": 4050012
+    },
+    "check1": {
+      "executed": 2511,
+      "gap": 0.0,
+      "n": 72,
+      "root": 4060021
+    },
+    "check2": {
+      "executed": 2520,
+      "gap": 0.0,
+      "n": 72,
+      "root": 4060022
+    },
+    "train": {
+      "executed": 0,
+      "gap": 0.0,
+      "n": 288,
+      "root": 4050011
+    }
+  }
+}

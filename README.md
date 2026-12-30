@@ -1,6 +1,6 @@
 # ActuatorScope
 
-**AS-R39OF2 · 2026-12-31**　[分离报警、幅度与真实漏增量](experiments/r39/of_response.md)。两批均较 LH 少漏报，第二批误报增加。J2 能报警但轴矩中位预测仍反号。对同信息 GRU 未证实稳定优势。
+**AS-R39OF3 · 2026-12-31**　[核对跨机理响应与两档误报预算](experiments/r39/of_drive.md)。95% 校准预算相对 LH 两组少漏报，第一组误报反增。83% 备查设置两组全体四率同降，J2 幅度仍大幅低估，另取新父复验。
 
 [案例与反例](experiments/r39/nr_revisit.md) · [能量分解](experiments/r39/nr_model.md) · [两批漏报与误报](experiments/r39/nr_trade.md) · [按幅度加权](experiments/r39/nr_cost.md) · [稳定选令](experiments/r39/nr_confirm.md) · [实钟](experiments/r39/nr_clock.md) · [下一步](experiments/r39/nr_next.md) · [复核](experiments/r39/nr_runbook.md)
 
