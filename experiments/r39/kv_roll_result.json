@@ -1,0 +1,18 @@
+{
+  "kinds": [
+    "hybrid",
+    "local",
+    "flat",
+    "nocross",
+    "identity"
+  ],
+  "max_gap": 4.76837158203125e-07,
+  "n": 72,
+  "seeds": [
+    43201,
+    43202,
+    43203
+  ],
+  "steps": 1320,
+  "tests": 540
+}

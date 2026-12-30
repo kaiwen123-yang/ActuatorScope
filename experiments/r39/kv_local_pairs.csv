@@ -1,0 +1,9 @@
+panel,method,reference,n,delta,lower
+represented,pooled,pooled_odd,6,-0.011645035984835739,2
+represented,pooled,limited,6,-0.06831481093124374,6
+represented,pooled,gate_only,6,-0.1128763290404669,6
+represented,pooled,no_environment,6,0.03543724584686984,2
+unseen_axis,pooled,pooled_odd,6,-0.055703123738049455,4
+unseen_axis,pooled,limited,6,0.08287055795540314,2
+unseen_axis,pooled,gate_only,6,0.03462817781382058,3
+unseen_axis,pooled,no_environment,6,-0.16774275751503007,3
