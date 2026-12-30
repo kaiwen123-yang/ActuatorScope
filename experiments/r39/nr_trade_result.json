@@ -1,0 +1,15 @@
+{
+  "methods": [
+    "lh",
+    "parts",
+    "direct",
+    "cause",
+    "mixed"
+  ],
+  "roots": [
+    4050013,
+    4050021,
+    4050022
+  ],
+  "tests": 36
+}

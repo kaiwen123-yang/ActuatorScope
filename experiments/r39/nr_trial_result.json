@@ -1,0 +1,35 @@
+{
+  "groups": {
+    "4050021": {
+      "checks": 11372,
+      "error": 3.8011149674881117e-13,
+      "logical": 17280,
+      "n": 72,
+      "runs": 12236
+    },
+    "4050022": {
+      "checks": 11756,
+      "error": 3.937120811661754e-13,
+      "logical": 17280,
+      "n": 72,
+      "runs": 12620
+    }
+  },
+  "names": [
+    "stay",
+    "margin",
+    "wide",
+    "free",
+    "smooth",
+    "joint_free",
+    "joint_smooth",
+    "late",
+    "neighbor",
+    "half"
+  ],
+  "seeds": [
+    43201,
+    43202,
+    43203
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "n": 72,
+  "policies": [
+    "stay",
+    "old",
+    "old_more",
+    "physical",
+    "common",
+    "direct",
+    "parts",
+    "cause",
+    "confident",
+    "primary",
+    "blind",
+    "reject",
+    "fixed_free",
+    "fixed_smooth",
+    "fixed_joint"
+  ],
+  "primary": "primary",
+  "roots": [
+    4050021,
+    4050022
+  ],
+  "tests": 116,
+  "witness_rows": 21
+}
