@@ -1,6 +1,6 @@
 # ActuatorScope
 
-**AS-R39JX0 · 2026-12-30**　[启动未知驱动共同方向和同预算估力对照](experiments/r39/jx_plan.md)。B 为核心。新 384 个系统的八条件检验数据已生成。前次 40/72 仍是已知仿真对象的诊断，单列 NeuralActuator 的公开测力比较。
+**AS-R39JX1 · 2026-12-30**　[配平物理信息后比较五种 B 读出与动作响应](experiments/r39/jx_state.md)。新 384 个仿真系统中，fuse 的估力误差 0.08390 N，等信息 GRU 0.08427 N，差值区间跨零。增强线性为 0.11127 N。
 
 **研究约定**　[三项科学问题与实验分工](experiments/r39/research_questions.md) · [前期诊断](experiments/r39/arm_review.md) · [联合算法提案](experiments/r39/arm_protocol.md) · [文献对照](experiments/r39/arm_prior.md)
 

@@ -1,0 +1,198 @@
+{
+  "fits": [
+    {
+      "batch": 20,
+      "parameters": 174625,
+      "parents": 1024,
+      "reserved_MB": 1134.559232,
+      "seconds": 26.914450604468584,
+      "seed": 42101,
+      "step_gap": 4.6193599700927734e-07,
+      "tail": 0.05921678990125656,
+      "updates": 3072,
+      "version": "gru"
+    },
+    {
+      "batch": 20,
+      "parameters": 174625,
+      "parents": 1024,
+      "reserved_MB": 1157.627904,
+      "seconds": 27.312744420021772,
+      "seed": 42101,
+      "step_gap": 5.364418029785156e-07,
+      "tail": 0.059901781380176544,
+      "updates": 3072,
+      "version": "plug"
+    },
+    {
+      "batch": 20,
+      "parameters": 174625,
+      "parents": 1024,
+      "reserved_MB": 1157.627904,
+      "seconds": 27.26580082438886,
+      "seed": 42101,
+      "step_gap": 4.76837158203125e-07,
+      "tail": 0.058483392000198364,
+      "updates": 3072,
+      "version": "fuse"
+    },
+    {
+      "batch": 20,
+      "parameters": 174625,
+      "parents": 1024,
+      "reserved_MB": 1136.656384,
+      "seconds": 27.47553705610335,
+      "seed": 42101,
+      "step_gap": 5.960464477539062e-07,
+      "tail": 0.07448264956474304,
+      "updates": 3072,
+      "version": "gru_fx"
+    },
+    {
+      "batch": 20,
+      "parameters": 174625,
+      "parents": 1024,
+      "reserved_MB": 1159.725056,
+      "seconds": 26.597529888153076,
+      "seed": 42101,
+      "step_gap": 4.76837158203125e-07,
+      "tail": 0.0741029679775238,
+      "updates": 3072,
+      "version": "fuse_fx"
+    },
+    {
+      "batch": 20,
+      "parameters": 174625,
+      "parents": 1024,
+      "reserved_MB": 1134.559232,
+      "seconds": 25.937870036810637,
+      "seed": 42102,
+      "step_gap": 4.76837158203125e-07,
+      "tail": 0.05864974111318588,
+      "updates": 3072,
+      "version": "gru"
+    },
+    {
+      "batch": 20,
+      "parameters": 174625,
+      "parents": 1024,
+      "reserved_MB": 1157.627904,
+      "seconds": 26.377042507752776,
+      "seed": 42102,
+      "step_gap": 4.76837158203125e-07,
+      "tail": 0.058968570083379745,
+      "updates": 3072,
+      "version": "plug"
+    },
+    {
+      "batch": 20,
+      "parameters": 174625,
+      "parents": 1024,
+      "reserved_MB": 1157.627904,
+      "seconds": 26.390666848048568,
+      "seed": 42102,
+      "step_gap": 4.76837158203125e-07,
+      "tail": 0.059478599578142166,
+      "updates": 3072,
+      "version": "fuse"
+    },
+    {
+      "batch": 20,
+      "parameters": 174625,
+      "parents": 1024,
+      "reserved_MB": 1136.656384,
+      "seconds": 25.986721478402615,
+      "seed": 42102,
+      "step_gap": 5.364418029785156e-07,
+      "tail": 0.07381825894117355,
+      "updates": 3072,
+      "version": "gru_fx"
+    },
+    {
+      "batch": 20,
+      "parameters": 174625,
+      "parents": 1024,
+      "reserved_MB": 1159.725056,
+      "seconds": 26.35102614760399,
+      "seed": 42102,
+      "step_gap": 4.76837158203125e-07,
+      "tail": 0.0742454081773758,
+      "updates": 3072,
+      "version": "fuse_fx"
+    },
+    {
+      "batch": 20,
+      "parameters": 174625,
+      "parents": 1024,
+      "reserved_MB": 1134.559232,
+      "seconds": 24.774872317910194,
+      "seed": 42103,
+      "step_gap": 5.364418029785156e-07,
+      "tail": 0.06021428108215332,
+      "updates": 3072,
+      "version": "gru"
+    },
+    {
+      "batch": 20,
+      "parameters": 174625,
+      "parents": 1024,
+      "reserved_MB": 1157.627904,
+      "seconds": 25.10160039551556,
+      "seed": 42103,
+      "step_gap": 5.960464477539062e-07,
+      "tail": 0.060358017683029175,
+      "updates": 3072,
+      "version": "plug"
+    },
+    {
+      "batch": 20,
+      "parameters": 174625,
+      "parents": 1024,
+      "reserved_MB": 1157.627904,
+      "seconds": 17.998110737651587,
+      "seed": 42103,
+      "step_gap": 5.364418029785156e-07,
+      "tail": 0.059565283358097076,
+      "updates": 3072,
+      "version": "fuse"
+    },
+    {
+      "batch": 20,
+      "parameters": 174625,
+      "parents": 1024,
+      "reserved_MB": 1136.656384,
+      "seconds": 19.311535444110632,
+      "seed": 42103,
+      "step_gap": 5.960464477539062e-07,
+      "tail": 0.07611604779958725,
+      "updates": 3072,
+      "version": "gru_fx"
+    },
+    {
+      "batch": 20,
+      "parameters": 174625,
+      "parents": 1024,
+      "reserved_MB": 1159.725056,
+      "seconds": 19.48069041594863,
+      "seed": 42103,
+      "step_gap": 4.76837158203125e-07,
+      "tail": 0.07537876814603806,
+      "updates": 3072,
+      "version": "fuse_fx"
+    }
+  ],
+  "max_packet": 5.960464477539062e-07,
+  "methods": [
+    "gru",
+    "plug",
+    "fuse",
+    "gru_fx",
+    "fuse_fx"
+  ],
+  "seeds": [
+    42101,
+    42102,
+    42103
+  ],
+  "train_root": 4019431
+}

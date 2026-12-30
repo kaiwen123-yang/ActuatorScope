@@ -1,0 +1,17 @@
+{
+  "maximum_gap": 4.76837158203125e-07,
+  "methods": [
+    "local",
+    "physical",
+    "ridge_split",
+    "previous",
+    "gru",
+    "plug",
+    "fuse",
+    "gru_fx",
+    "fuse_fx"
+  ],
+  "parents": 384,
+  "seed": 4020011,
+  "tests": 390
+}
