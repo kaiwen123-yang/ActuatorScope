@@ -1,6 +1,6 @@
 # ActuatorScope 协作约定
 
-**AS-R39JX7 · 2026-12-30**　[把动作差的学习接回共同方向并核对事后可行空间](experiments/r39/jx_response.md)。电流和轴矩 RMS 的动作响应误差降低。九种修订事后任选，全部要求也仅 4/144，两份未来同动作 1/72 父。
+**AS-R39JX8 · 2026-12-30**　[从完整反馈矩阵学习动作方向并按真实时钟改令](experiments/r39/jx_tangent.md)。34,920 次差分仿真定位到峰值方向误差。学习修订实钟反馈 4608 包零晚到，但两次规划逾期回退，完整改善 1/72。
 
 **研究约定**　[三项科学问题与实验分工](experiments/r39/research_questions.md) · [前期诊断](experiments/r39/arm_review.md) · [联合算法提案](experiments/r39/arm_protocol.md) · [文献对照](experiments/r39/arm_prior.md)
 

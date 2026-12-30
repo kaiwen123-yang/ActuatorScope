@@ -1,0 +1,29 @@
+{
+  "columns": 48,
+  "groups": {
+    "check": {
+      "calls": 6984,
+      "families": [
+        18,
+        18,
+        18,
+        18
+      ],
+      "parents": 72,
+      "seed": 4020062
+    },
+    "fit": {
+      "calls": 27936,
+      "families": [
+        144,
+        144,
+        0,
+        0
+      ],
+      "parents": 288,
+      "seed": 4020061
+    }
+  },
+  "rows": 30,
+  "step_rad": 1e-07
+}

@@ -1,0 +1,88 @@
+{
+  "parents": 72,
+  "seed": 4020062,
+  "tests": 56,
+  "training": [
+    {
+      "maximum_gap": 5.364418029785156e-07,
+      "method": "direct",
+      "n": 288,
+      "parameters": 53864,
+      "seed": 42401,
+      "steps": 768,
+      "tail": 0.41086894273757935
+    },
+    {
+      "maximum_gap": 7.748603820800781e-07,
+      "method": "direct",
+      "n": 288,
+      "parameters": 53864,
+      "seed": 42402,
+      "steps": 768,
+      "tail": 0.4101642072200775
+    },
+    {
+      "maximum_gap": 4.172325134277344e-07,
+      "method": "direct",
+      "n": 288,
+      "parameters": 53864,
+      "seed": 42403,
+      "steps": 768,
+      "tail": 0.4128662049770355
+    },
+    {
+      "maximum_gap": 1.7881393432617188e-07,
+      "method": "shared",
+      "n": 288,
+      "parameters": 53864,
+      "seed": 42401,
+      "steps": 768,
+      "tail": 0.5098936557769775
+    },
+    {
+      "maximum_gap": 1.1920928955078125e-07,
+      "method": "shared",
+      "n": 288,
+      "parameters": 53864,
+      "seed": 42402,
+      "steps": 768,
+      "tail": 0.5124632120132446
+    },
+    {
+      "maximum_gap": 2.384185791015625e-07,
+      "method": "shared",
+      "n": 288,
+      "parameters": 53864,
+      "seed": 42403,
+      "steps": 768,
+      "tail": 0.5127213597297668
+    },
+    {
+      "maximum_gap": 8.344650268554688e-07,
+      "method": "memory",
+      "n": 288,
+      "parameters": 53864,
+      "seed": 42401,
+      "steps": 768,
+      "tail": 0.42685097455978394
+    },
+    {
+      "maximum_gap": 1.3113021850585938e-06,
+      "method": "memory",
+      "n": 288,
+      "parameters": 53864,
+      "seed": 42402,
+      "steps": 768,
+      "tail": 0.4211903214454651
+    },
+    {
+      "maximum_gap": 9.5367431640625e-07,
+      "method": "memory",
+      "n": 288,
+      "parameters": 53864,
+      "seed": 42403,
+      "steps": 768,
+      "tail": 0.42575448751449585
+    }
+  ]
+}
