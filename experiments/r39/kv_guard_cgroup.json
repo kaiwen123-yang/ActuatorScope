@@ -1,0 +1,11 @@
+{
+  "cgroup_periods": 2295,
+  "cgroup_throttled": 65,
+  "episodes_observing_group_throttle": 46,
+  "max_gc_ms": 68.14124248921871,
+  "median_gc_ms": 56.02024681866169,
+  "n": 72,
+  "passes": 18,
+  "seed": 4030031,
+  "workers": 16
+}

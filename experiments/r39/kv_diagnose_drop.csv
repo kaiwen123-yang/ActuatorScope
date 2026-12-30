@@ -1,0 +1,10 @@
+method,reference,seed,n,conditions,task,rms_only,peak_only,both,neither,over5_with_task,median_failed_rows
+shared_late,shared_stay,43201,72,144,59,5,4,44,6,0,5.0
+shared_late,shared_stay,43202,72,144,56,8,7,38,3,0,4.5
+shared_late,shared_stay,43203,72,144,56,8,7,37,4,0,4.0
+flat_late,flat_stay,43201,72,144,51,8,4,35,4,0,4.0
+flat_late,flat_stay,43202,72,144,56,10,5,38,3,0,4.0
+flat_late,flat_stay,43203,72,144,54,8,8,36,2,0,4.5
+shared_late,gru_stack,43201,72,144,19,0,3,16,0,0,8.0
+shared_late,gru_stack,43202,72,144,19,0,1,18,0,0,10.0
+shared_late,gru_stack,43203,72,144,21,0,1,18,2,0,8.0

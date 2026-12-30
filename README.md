@@ -1,8 +1,10 @@
 # ActuatorScope
 
-**AS-R39KV3 · 2026-12-30**　[核对实际取证、候选可行性与三种子复验](experiments/r39/kv_control.md)。72 个新系统中沿面跟踪均值比旧 GRU 低，再换一批仍低。固定规划器换同输入校正时差距未确立。六种重复都达成完整改善的为 0/72。
+**AS-R39KV4 · 2026-12-30**　[汇总六路反馈实验、重复通过与逐包实钟](experiments/r39/kv_summary.md)。B 当前估力和候选预演变准，独立共享优势尚未确立。相对同一 B 只反馈，三种子两份未来都改善两段力的为 35/72，保持其余任务 15/72，全部逐轴条件 0/72。
 
-[JX 实测力对照](experiments/r39/jx_omx.md) · [方向失效原因](experiments/r39/jx_bridge.md) · [最新闭环复核](experiments/r39/jx_fast.md) · [下一步](experiments/r39/jx_next.md) · [复算与签收](experiments/r39/jx_runbook.md)
+[关节共享与估力](experiments/r39/kv_observer.md) · [分歧融合](experiments/r39/kv_blend.md) · [反馈与峰值](experiments/r39/kv_preview.md) · [实际选令](experiments/r39/kv_control.md) · [三种子复验](experiments/r39/kv_matched.md) · [实钟](experiments/r39/kv_clock.md) · [下一步](experiments/r39/kv_next.md) · [复核](experiments/r39/kv_runbook.md)
+
+[JX 实测力对照](experiments/r39/jx_omx.md) · [方向失效原因](experiments/r39/jx_bridge.md) · [前批 JX 闭环](experiments/r39/jx_fast.md) · [JX 当时计划](experiments/r39/jx_next.md) · [复算与签收](experiments/r39/jx_runbook.md)
 
 **研究约定**　[三项科学问题与实验分工](experiments/r39/research_questions.md) · [前期诊断](experiments/r39/arm_review.md) · [联合算法提案](experiments/r39/arm_protocol.md) · [文献对照](experiments/r39/arm_prior.md)
 
@@ -15,6 +17,12 @@
 电机内部驱动与外载不完全已知，哪些已经到达的关节报文足以改变下一条控制命令？以 **B 的持续机电状态和预演**为核心，A 判断是否值得额外取证，C 学习机制和动作对后果的共同影响，在约束下发令。单电机验证机理和理论，机械臂验证整套控制。带载制动、承重交接、压靠与牵引各自提供部分证据。
 
 ## 当前判断
+
+[KV 六路结果](experiments/r39/kv_summary.md)。六轴同历史估力 0.05369 → 0.04200 N，未来力轨迹 0.08302 → 0.07067 N。复验中同输入普通残差接近共享校正。最后 72 次计划全部接收，但 4608 拍反馈有 2 拍超时。三种子与两个未来下尚无可重复的完整联合改善。
+
+![同一批系统上的重复检验和平均跟踪](experiments/r39/kv_transfer.svg)
+
+## 前一批 JX 的判断
 
 同一份六轴仿真报文，B 估力误差 0.08390 N，局部辨识 0.13987 N，同信息 GRU 0.08427 N。四轴实测开发记录的三维力误差低于作者发布权重，力大小误差仍较高。下一步按完整时间窗口预测每个候选动作对逐轴峰值和 RMS 的影响。
 

@@ -1,8 +1,10 @@
 # 先看当前问题，再查历史资料
 
-**AS-R39KV3 · 2026-12-30**　[核对实际取证、候选可行性与三种子复验](../experiments/r39/kv_control.md)。72 个新系统中沿面跟踪均值比旧 GRU 低，再换一批仍低。固定规划器换同输入校正时差距未确立。六种重复都达成完整改善的为 0/72。
+**AS-R39KV4 · 2026-12-30**　[汇总六路反馈实验、重复通过与逐包实钟](../experiments/r39/kv_summary.md)。B 当前估力和候选预演变准，独立共享优势尚未确立。相对同一 B 只反馈，三种子两份未来都改善两段力的为 35/72，保持其余任务 15/72，全部逐轴条件 0/72。
 
-[JX 实测力对照](../experiments/r39/jx_omx.md) · [方向失效原因](../experiments/r39/jx_bridge.md) · [最新闭环复核](../experiments/r39/jx_fast.md) · [下一步](../experiments/r39/jx_next.md) · [复算与签收](../experiments/r39/jx_runbook.md)
+[关节共享与估力](../experiments/r39/kv_observer.md) · [分歧融合](../experiments/r39/kv_blend.md) · [反馈与峰值](../experiments/r39/kv_preview.md) · [实际选令](../experiments/r39/kv_control.md) · [三种子复验](../experiments/r39/kv_matched.md) · [实钟](../experiments/r39/kv_clock.md) · [下一步](../experiments/r39/kv_next.md) · [复核](../experiments/r39/kv_runbook.md)
+
+[JX 实测力对照](../experiments/r39/jx_omx.md) · [方向失效原因](../experiments/r39/jx_bridge.md) · [前批 JX 闭环](../experiments/r39/jx_fast.md) · [JX 当时计划](../experiments/r39/jx_next.md) · [复算与签收](../experiments/r39/jx_runbook.md)
 
 **研究约定**　[三项科学问题与实验分工](../experiments/r39/research_questions.md) · [前期诊断](../experiments/r39/arm_review.md) · [联合算法提案](../experiments/r39/arm_protocol.md) · [文献对照](../experiments/r39/arm_prior.md)
 

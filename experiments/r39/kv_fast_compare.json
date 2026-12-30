@@ -1,0 +1,11 @@
+{
+  "average_ms": -53.96550660952926,
+  "faster": 69,
+  "identical": 55,
+  "lost": 0,
+  "median_ms": -55.0090316683054,
+  "n": 72,
+  "plans": 639,
+  "regained": 15,
+  "same_pre": 71
+}

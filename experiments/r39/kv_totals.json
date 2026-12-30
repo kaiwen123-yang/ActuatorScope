@@ -1,0 +1,21 @@
+{
+  "aggregate": 61,
+  "blocked_tasks": 1,
+  "cli_rejected": 0,
+  "completed": 15,
+  "failed_tasks": 4,
+  "failures": {
+    "kvcauses": "kvcounter",
+    "kvmatch": "kvmatched",
+    "kvpaired": "kvcounter",
+    "kvpairfix": "kvcounter"
+  },
+  "figure": 2,
+  "index_rows": 97,
+  "logical_bytes_completed": 757037030,
+  "outputs_completed": 1533,
+  "program": 34,
+  "registered": 19,
+  "signed_completed": 518,
+  "signed_on_failed": 288
+}
