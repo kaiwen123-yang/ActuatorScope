@@ -1,0 +1,17 @@
+{
+  "reference": "joint",
+  "roots": {
+    "4050031": {
+      "logical": 8640,
+      "n": 72,
+      "runs": 7728
+    },
+    "4050032": {
+      "logical": 8640,
+      "n": 72,
+      "runs": 7728
+    }
+  },
+  "tests": 108,
+  "witnesses": 35
+}
