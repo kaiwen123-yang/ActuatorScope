@@ -1,0 +1,32 @@
+{
+  "activation_ms": 1250,
+  "amplitude": 0.1,
+  "dimensions": 48,
+  "group": {
+    "check": {
+      "directions": 720,
+      "families": [
+        18,
+        18,
+        18,
+        18
+      ],
+      "n": 72,
+      "paired_episodes": 1440,
+      "seed": 4020052
+    },
+    "fit": {
+      "directions": 3600,
+      "families": [
+        180,
+        180,
+        0,
+        0
+      ],
+      "n": 360,
+      "paired_episodes": 7200,
+      "seed": 4020051
+    }
+  },
+  "knots": 8
+}

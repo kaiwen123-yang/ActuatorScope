@@ -1,6 +1,6 @@
 # 在未知驱动与负载下改善运动和作用控制
 
-**AS-R39JX6 · 2026-12-30**　[核对关节共享映射在未见施力方向上的作用](experiments/r39/jx_shared.md)。原版 NeuralActuator 与四轴 linked 的同记录向量误差为 1.08786 和 0.90400 N。自研读出另做留轴，关节共享降至 1.45448 N，同时付出已知方向精度代价。
+**AS-R39JX7 · 2026-12-30**　[把动作差的学习接回共同方向并核对事后可行空间](experiments/r39/jx_response.md)。电流和轴矩 RMS 的动作响应误差降低。九种修订事后任选，全部要求也仅 4/144，两份未来同动作 1/72 父。
 
 **研究约定**　[三项科学问题与实验分工](experiments/r39/research_questions.md) · [前期诊断](experiments/r39/arm_review.md) · [联合算法提案](experiments/r39/arm_protocol.md) · [文献对照](experiments/r39/arm_prior.md)
 

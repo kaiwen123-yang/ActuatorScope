@@ -1,0 +1,22 @@
+{
+  "actual_runs": 2860,
+  "arms": [
+    "stay",
+    "model",
+    "row25",
+    "row50",
+    "row100",
+    "context50",
+    "context100",
+    "direct100",
+    "dual_row",
+    "dual_context"
+  ],
+  "different_classes": 0,
+  "logical": 2880,
+  "n": 72,
+  "parity": 216,
+  "prefix_checks": 2572,
+  "seed": 4020053,
+  "tests": 112
+}
