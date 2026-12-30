@@ -1,6 +1,6 @@
 # 先看当前问题，再查历史资料
 
-**AS-R39NR0 · 2026-12-30**　[登记逐轴能量分解、峰值切换与稳定选令](../experiments/r39/nr_plan.md)。NR 接续 LH 的成功个例和漏选反例。保留原三项定义与全程判据，旧例和新检验分列。
+**AS-R39NR1 · 2026-12-30**　[重放成功与漏选案例并分解毫秒能量和峰位置](../experiments/r39/nr_cases.md)。原 16/16 在新噪声为 15/16。反例自由方向 7/16，原选择 0/16。自由方向失分集中于 J4，20 次轴矩峰增加都来自峰位置切换。
 
 [共同演化与动作增量](../experiments/r39/lh_model.md) · [电机增减判别](../experiments/r39/lh_risk.md) · [同关节排序](../experiments/r39/lh_rank.md) · [扩大动作空间](../experiments/r39/lh_move.md) · [独立复验](../experiments/r39/lh_confirm.md) · [实钟](../experiments/r39/lh_clock.md) · [下一步](../experiments/r39/lh_next.md) · [核验](../experiments/r39/lh_runbook.md)
 
