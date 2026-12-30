@@ -1,0 +1,63 @@
+{
+  "arms": [
+    "hold",
+    "nr_smooth",
+    "full",
+    "no_pose",
+    "no_path",
+    "no_feedback",
+    "local",
+    "push",
+    "balanced",
+    "fast",
+    "wide",
+    "smooth",
+    "masked"
+  ],
+  "policies": [
+    "gain",
+    "blend",
+    "joint",
+    "recurrent",
+    "repeat",
+    "drive",
+    "prob_only",
+    "amount_only",
+    "cautious"
+  ],
+  "repeat": [
+    0,
+    1
+  ],
+  "roots": {
+    "4060031": {
+      "calls": 10440,
+      "gap": [
+        3.8921372635253304e-13,
+        0.0
+      ],
+      "logical": 11232,
+      "parents": 72,
+      "parity": 0.0
+    },
+    "4060032": {
+      "calls": 10432,
+      "gap": [
+        3.3508786023705994e-13,
+        0.0
+      ],
+      "logical": 11232,
+      "parents": 72,
+      "parity": 0.0
+    }
+  },
+  "seeds": [
+    43201,
+    43202,
+    43203
+  ],
+  "sub": [
+    2,
+    4
+  ]
+}

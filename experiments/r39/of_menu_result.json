@@ -1,0 +1,36 @@
+{
+  "counts": 144,
+  "eligible": [
+    1,
+    2,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "keys": [
+    "hold",
+    "nr_smooth",
+    "full",
+    "no_pose",
+    "no_path",
+    "no_feedback",
+    "local",
+    "push",
+    "balanced",
+    "fast",
+    "wide",
+    "smooth",
+    "masked"
+  ],
+  "max_geometry_error": [
+    1.4555079708626527e-18,
+    2.538953119184881e-07
+  ],
+  "roots": [
+    4060031,
+    4060032
+  ]
+}

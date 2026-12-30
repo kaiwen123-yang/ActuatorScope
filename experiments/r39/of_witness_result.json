@@ -1,0 +1,22 @@
+{
+  "draws": 32,
+  "old": 2,
+  "parent": 48,
+  "root": 4060032,
+  "runs": 2652,
+  "variants": [
+    "stay",
+    "nr_smooth",
+    "full",
+    "no_feedback",
+    "nr25",
+    "nr50",
+    "nr75",
+    "base25",
+    "base50",
+    "base75",
+    "feedback25",
+    "feedback50",
+    "feedback75"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "methods": [
+    "gain",
+    "blend",
+    "joint",
+    "recurrent",
+    "repeat",
+    "drive",
+    "prob_only",
+    "amount_only",
+    "cautious"
+  ],
+  "options": [
+    "hold",
+    "nr_smooth",
+    "full",
+    "no_pose",
+    "no_path",
+    "no_feedback",
+    "local",
+    "push",
+    "balanced",
+    "fast",
+    "wide",
+    "smooth",
+    "masked"
+  ],
+  "roots": [
+    4060031,
+    4060032
+  ]
+}

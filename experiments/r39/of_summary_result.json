@@ -1,0 +1,34 @@
+{
+  "pair_count": 72,
+  "policies": [
+    "hold",
+    "nr_smooth",
+    "full",
+    "no_pose",
+    "no_path",
+    "no_feedback",
+    "local",
+    "push",
+    "balanced",
+    "fast",
+    "wide",
+    "smooth",
+    "masked",
+    "gain",
+    "blend",
+    "joint",
+    "recurrent",
+    "repeat",
+    "drive",
+    "prob_only",
+    "amount_only",
+    "cautious"
+  ],
+  "roots": [
+    4060031,
+    4060032
+  ],
+  "selected": "drive",
+  "strict": 12,
+  "witnesses": 91
+}

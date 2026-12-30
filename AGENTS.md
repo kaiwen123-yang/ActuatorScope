@@ -1,6 +1,6 @@
 # ActuatorScope 协作约定
 
-**AS-R39OF4 · 2026-12-31**　[复验报警预算并核对物理幅度混合](experiments/r39/of_rep.md)。新两组父均漏报和误报下降，事件合计未稳定同降。J2 原动作预测回到 +0.003114 N·m，实际均值 +0.006032 N·m。仍保留强对照。
+**AS-R39OF5 · 2026-12-31**　[核验联合控制可行集合与第 48 父](experiments/r39/of_control.md)。固定联合方向全过 4/72、3/72，多机理选中 4/72、1/72。全部条件再加 0.01 N 均为零。第二组存在一例被漏选，另立复验。
 
 [案例与反例](experiments/r39/nr_revisit.md) · [能量分解](experiments/r39/nr_model.md) · [两批漏报与误报](experiments/r39/nr_trade.md) · [按幅度加权](experiments/r39/nr_cost.md) · [稳定选令](experiments/r39/nr_confirm.md) · [实钟](experiments/r39/nr_clock.md) · [下一步](experiments/r39/nr_next.md) · [复核](experiments/r39/nr_runbook.md)
 
