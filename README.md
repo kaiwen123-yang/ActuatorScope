@@ -1,6 +1,8 @@
 # ActuatorScope
 
-**AS-R39JX8 · 2026-12-30**　[从完整反馈矩阵学习动作方向并按真实时钟改令](experiments/r39/jx_tangent.md)。34,920 次差分仿真定位到峰值方向误差。学习修订实钟反馈 4608 包零晚到，但两次规划逾期回退，完整改善 1/72。
+**AS-R39JX9 · 2026-12-30**　[核对九路并行的实际命令并汇总 B 的估力和闭环收益](experiments/r39/jx_summary.md)。同历史仿真估力优于局部辨识，未稳定超过同信息 GRU。四轴实测开发记录的向量误差比 NeuralActuator 官方默认低 16.9%，力大小较差。新软件时钟 72/72 计划按期，完整收益仍不足。
+
+[JX 实测力对照](experiments/r39/jx_omx.md) · [方向失效原因](experiments/r39/jx_bridge.md) · [最新闭环复核](experiments/r39/jx_fast.md) · [下一步](experiments/r39/jx_next.md) · [复算与签收](experiments/r39/jx_runbook.md)
 
 **研究约定**　[三项科学问题与实验分工](experiments/r39/research_questions.md) · [前期诊断](experiments/r39/arm_review.md) · [联合算法提案](experiments/r39/arm_protocol.md) · [文献对照](experiments/r39/arm_prior.md)
 
@@ -12,12 +14,18 @@
 
 电机内部驱动与外载不完全已知，哪些已经到达的关节报文足以改变下一条控制命令？以 **B 的持续机电状态和预演**为核心，A 判断是否值得额外取证，C 学习机制和动作对后果的共同影响，在约束下发令。单电机验证机理和理论，机械臂验证整套控制。带载制动、承重交接、压靠与牵引各自提供部分证据。
 
-## 本轮证据和边界
+## 当前判断
+
+同一份六轴仿真报文，B 估力误差 0.08390 N，局部辨识 0.13987 N，同信息 GRU 0.08427 N。四轴实测开发记录的三维力误差低于作者发布权重，力大小误差仍较高。下一步按完整时间窗口预测每个候选动作对逐轴峰值和 RMS 的影响。
+
+![实测估力的两种口径](experiments/r39/jx_forces.svg)
+
+## 前一批 DX 证据和边界
 
 - [同预算校正](experiments/r39/dx_head.md)。384 个新仿真系统，神经物理模型的瞬时力误差为 0.08718 N，普通 GRU 为 0.10780 N。驱动与动作交互未证明更准。
 - [识别和选令](experiments/r39/dx_banktest.md)。四包新证据使 213/288 个条件改变了方案。严格合格从 9 到 10，两个强反馈参照下仍缺少合格动作。
 - [实际可改时间](experiments/r39/dx_prefixbarrier.md)。另一批 96 个系统、三种未来中，等到 1250 ms 才改令，已有 229/288 无法全面追平局部辨识。先保持原强反馈再修订可找到少量合格动作。
-- [当前联合时钟](experiments/r39/dx_bank_clock.md)与[未来噪声检验](experiments/r39/dx_multinoise.md)独立验收。所有 DX 新控制均为合成开发仿真，未启动实机闭环或正式外检。
+- [DX 联合时钟](experiments/r39/dx_bank_clock.md)与[未来噪声检验](experiments/r39/dx_multinoise.md)独立验收。所有 DX 新控制均为合成开发仿真，未启动实机闭环或正式外检。
 
 ![首条可修改命令之前的历史代价下界](experiments/r39/dx_prefix.svg)
 

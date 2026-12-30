@@ -1,0 +1,10 @@
+{
+  "average_delta_ms": -76.44189270730648,
+  "banks": 216,
+  "common": 70,
+  "faster": 71,
+  "lost": 0,
+  "median_delta_ms": -72.30644207447767,
+  "n": 72,
+  "regained": 2
+}

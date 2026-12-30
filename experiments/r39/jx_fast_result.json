@@ -1,0 +1,15 @@
+{
+  "accepted": 72,
+  "applied": 70,
+  "available": 72,
+  "cancelled": 0,
+  "complete": 72,
+  "density_change": 0,
+  "late": 0,
+  "maximum_gap": 0.0,
+  "method": "memory50",
+  "n": 72,
+  "nonzero": 70,
+  "packets": 4608,
+  "seed": 4020063
+}

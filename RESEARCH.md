@@ -1,6 +1,8 @@
 # 在未知驱动与负载下改善运动和作用控制
 
-**AS-R39JX8 · 2026-12-30**　[从完整反馈矩阵学习动作方向并按真实时钟改令](experiments/r39/jx_tangent.md)。34,920 次差分仿真定位到峰值方向误差。学习修订实钟反馈 4608 包零晚到，但两次规划逾期回退，完整改善 1/72。
+**AS-R39JX9 · 2026-12-30**　[核对九路并行的实际命令并汇总 B 的估力和闭环收益](experiments/r39/jx_summary.md)。同历史仿真估力优于局部辨识，未稳定超过同信息 GRU。四轴实测开发记录的向量误差比 NeuralActuator 官方默认低 16.9%，力大小较差。新软件时钟 72/72 计划按期，完整收益仍不足。
+
+[JX 实测力对照](experiments/r39/jx_omx.md) · [方向失效原因](experiments/r39/jx_bridge.md) · [最新闭环复核](experiments/r39/jx_fast.md) · [下一步](experiments/r39/jx_next.md) · [复算与签收](experiments/r39/jx_runbook.md)
 
 **研究约定**　[三项科学问题与实验分工](experiments/r39/research_questions.md) · [前期诊断](experiments/r39/arm_review.md) · [联合算法提案](experiments/r39/arm_protocol.md) · [文献对照](experiments/r39/arm_prior.md)
 
@@ -9,6 +11,8 @@
 见 [ABC 目标与执行顺序](experiments/r39/README.md)、[历史与原始分母](experiments/r39/history.md) 和 [R38 同前缀勘误](experiments/r38/prefix_u.md)。原始 U12 与 M 递归表须按更正值解释。正式封存、实物接入及新采集仍关闭。旧版的计划与暂停只对应当时批次。
 
 ## 目前需要检验的控制贡献
+
+从 [JX 研究判断](experiments/r39/jx_summary.md)开始。当前先区分真实动作空间、完整回合窗口和反馈近似，各自对峰值及任务的影响。方向和大小误差分别计，保留同等机电输入的 GRU。
 
 [DX 证据](experiments/r39/dx_summary.md)把状态恢复、执行前的动作差、分支选择和按时执行分开。后续优先检验候选动作对逐轴峰值的方向和在未知未来报文下的持续效果。单电机验证机理，机械臂承担跨任务主验证。强对照和现有反例继续保留。
 

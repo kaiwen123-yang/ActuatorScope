@@ -1,6 +1,8 @@
 # ActuatorScope 协作约定
 
-**AS-R39JX8 · 2026-12-30**　[从完整反馈矩阵学习动作方向并按真实时钟改令](experiments/r39/jx_tangent.md)。34,920 次差分仿真定位到峰值方向误差。学习修订实钟反馈 4608 包零晚到，但两次规划逾期回退，完整改善 1/72。
+**AS-R39JX9 · 2026-12-30**　[核对九路并行的实际命令并汇总 B 的估力和闭环收益](experiments/r39/jx_summary.md)。同历史仿真估力优于局部辨识，未稳定超过同信息 GRU。四轴实测开发记录的向量误差比 NeuralActuator 官方默认低 16.9%，力大小较差。新软件时钟 72/72 计划按期，完整收益仍不足。
+
+[JX 实测力对照](experiments/r39/jx_omx.md) · [方向失效原因](experiments/r39/jx_bridge.md) · [最新闭环复核](experiments/r39/jx_fast.md) · [下一步](experiments/r39/jx_next.md) · [复算与签收](experiments/r39/jx_runbook.md)
 
 **研究约定**　[三项科学问题与实验分工](experiments/r39/research_questions.md) · [前期诊断](experiments/r39/arm_review.md) · [联合算法提案](experiments/r39/arm_protocol.md) · [文献对照](experiments/r39/arm_prior.md)
 
@@ -10,9 +12,13 @@
 
 ## 当前交接优先级
 
-DX 已获准在 D57 离线并行推进。比较传统物理、普通时序和神经物理状态修订时，必须对齐可用历史、监督、控制律、预算和时钟。完整控制计至交还反馈与任务结束。旧 MX 签收不代表新任务或实物通过。
+本批公开核验用 `python -B tools/r39/jx_registry.py`，仅在 D57 原受控环境加 `--private`。保留 jxcal 和 jxomxfit 的原失败记录，采用 jxcal2 和 jxomxfit2，jxangles 首次命令行在建图前退出 2，后续有效签收退出 0。完成的任务不重开。后续使用新图名，不覆盖已签收图和本批索引。
 
-当前先查 [JX 方案](experiments/r39/jx_plan.md)及当日日志，JX 用独立图名 jx 开头。DX 状态查询只覆盖上一批。历史对照见 [DX 原判断](experiments/r39/dx_summary.md)、[复算与更正](experiments/r39/dx_runbook.md)和[最新工作日](logs/daily/2026-12-30.md)。D57 原环境仅查状态用 `python -B tools/r39/dx_registry.py --status`。不要重启已完成批次。检查 7 个旧失败版本与修订图的对应关系，尤其 dxissueclock 的旧记录和 dxissuegrade 的有效汇总。设备、正式外检和原始数据公开权限不变。
+40/72 是已知仿真对象的诊断。四轴开发数据上的向量误差、六轴仿真同历史估力、按实际时钟完成全部任务是三种证据。不得将前两种当作联合控制已过关。设备、新采集及正式外检仍需另议。
+
+JX 已在 D57 完成本批离线仿真和已有记录复算。后续研究仍以 B 的机电状态和候选后果为核心，保持 ABC 三项定义。比较传统物理、普通时序和神经物理状态修订时，必须对齐可用历史、监督、控制律、预算和时钟。完整控制计至交还反馈与任务结束。旧 MX 签收不代表新任务或实物通过。
+
+当前先查 [JX 总结](experiments/r39/jx_summary.md)、[JX 方案](experiments/r39/jx_plan.md)及当日日志，JX 用独立图名 jx 开头。DX 状态查询只覆盖上一批。历史对照见 [DX 原判断](experiments/r39/dx_summary.md)、[复算与更正](experiments/r39/dx_runbook.md)和[最新工作日](logs/daily/2026-12-30.md)。D57 原环境仅查 DX 状态用 `python -B tools/r39/dx_registry.py --status`。不要重启已完成批次。检查 7 个旧失败版本与修订图的对应关系，尤其 dxissueclock 的旧记录和 dxissuegrade 的有效汇总。设备、正式外检和原始数据公开权限不变。
 
 **MX 历史接续。** 查 [MX 首批结论](experiments/r39/mx_summary.md)、[完整运行与纠错路径](experiments/r39/mx_runbook.md)及 [日志](logs/daily/2026-12-29.md)。MX 旧批程序已结束。只查 MX 用 `bash tools/r39/mx_suite.sh status`。MX7 原 feedback 汇总失败，用 recheck 签收，新副本走 dualcheck。MX11 原 full3 实际重复十包，采用 full3_corrected。MX11 的 411/512 只对应 200 ms 仿真，不可替代 MX13–17 的恢复、失配及单流证据。公开文档核验用 `python -B tools/r39/mx_public.py`。不要用完成数签收算法，不自动重开旧任务。
 

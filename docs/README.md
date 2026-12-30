@@ -1,6 +1,8 @@
 # 先看当前问题，再查历史资料
 
-**AS-R39JX8 · 2026-12-30**　[从完整反馈矩阵学习动作方向并按真实时钟改令](../experiments/r39/jx_tangent.md)。34,920 次差分仿真定位到峰值方向误差。学习修订实钟反馈 4608 包零晚到，但两次规划逾期回退，完整改善 1/72。
+**AS-R39JX9 · 2026-12-30**　[核对九路并行的实际命令并汇总 B 的估力和闭环收益](../experiments/r39/jx_summary.md)。同历史仿真估力优于局部辨识，未稳定超过同信息 GRU。四轴实测开发记录的向量误差比 NeuralActuator 官方默认低 16.9%，力大小较差。新软件时钟 72/72 计划按期，完整收益仍不足。
+
+[JX 实测力对照](../experiments/r39/jx_omx.md) · [方向失效原因](../experiments/r39/jx_bridge.md) · [最新闭环复核](../experiments/r39/jx_fast.md) · [下一步](../experiments/r39/jx_next.md) · [复算与签收](../experiments/r39/jx_runbook.md)
 
 **研究约定**　[三项科学问题与实验分工](../experiments/r39/research_questions.md) · [前期诊断](../experiments/r39/arm_review.md) · [联合算法提案](../experiments/r39/arm_protocol.md) · [文献对照](../experiments/r39/arm_prior.md)
 

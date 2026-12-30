@@ -1,0 +1,19 @@
+{
+  "aggregate": 69,
+  "blocked_tasks": 7,
+  "cli_rejected": 1,
+  "completed": 25,
+  "failed_tasks": 23,
+  "failures": {
+    "jxcal": "jxcal2",
+    "jxomxfit": "jxomxfit2"
+  },
+  "figure": 2,
+  "index_rows": 114,
+  "logical_bytes_completed": 1783630017,
+  "outputs_completed": 2377,
+  "program": 43,
+  "registered": 27,
+  "signed_completed": 907,
+  "signed_on_failed": 0
+}

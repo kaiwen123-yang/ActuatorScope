@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 664" width="1080" height="664" role="img">
+<title>同一批实测记录，三维力和力的大小给出不同结论</title><desc>OpenManipulator-X  ·  六条有标签验证记录等权，3634 个计分时刻  ·  误差越低越好</desc>
+<g font-family="Noto Sans CJK SC,Microsoft YaHei,sans-serif" fill="#122d43">
+<rect x="0" y="0" width="1080.00" height="664" fill="#f3f7fa" rx="0"/>
+<rect x="0" y="0" width="1080.00" height="7" fill="#007768" rx="0"/>
+<text x="42" y="57" font-size="30" font-weight="700" fill="#122d43" text-anchor="start">同一批实测记录，三维力和力的大小给出不同结论</text>
+<text x="43" y="96" font-size="19" font-weight="400" fill="#456171" text-anchor="start">OpenManipulator-X  ·  六条有标签验证记录等权，3634 个计分时刻  ·  误差越低越好</text>
+<rect x="36" y="126" width="494.00" height="420" fill="#ffffff" rx="14"/>
+<text x="60" y="167" font-size="22" font-weight="700" fill="#122d43" text-anchor="start">三维力向量</text>
+<text x="60" y="201" font-size="16" font-weight="400" fill="#456171" text-anchor="start">RMSE  /  N     从 0 到 1.2，左右同尺度</text>
+<text x="60" y="246" font-size="18" font-weight="400" fill="#122d43" text-anchor="start">NeuralActuator  官方默认</text>
+<text x="506" y="246" font-size="19" font-weight="700" fill="#5d7284" text-anchor="end">1.0879</text>
+<rect x="60" y="258" width="445.00" height="11" fill="#e9eff4" rx="3"/>
+<rect x="60" y="258" width="403.41" height="11" fill="#5d7284" rx="3"/>
+<text x="60" y="308" font-size="18" font-weight="400" fill="#122d43" text-anchor="start">原遥测 GRU</text>
+<text x="506" y="308" font-size="19" font-weight="700" fill="#2466a3" text-anchor="end">0.9232</text>
+<rect x="60" y="320" width="445.00" height="11" fill="#e9eff4" rx="3"/>
+<rect x="60" y="320" width="342.37" height="11" fill="#2466a3" rx="3"/>
+<text x="60" y="370" font-size="18" font-weight="400" fill="#122d43" text-anchor="start">同物理输入 GRU</text>
+<text x="506" y="370" font-size="19" font-weight="700" fill="#2466a3" text-anchor="end">0.9025</text>
+<rect x="60" y="382" width="445.00" height="11" fill="#e9eff4" rx="3"/>
+<rect x="60" y="382" width="334.68" height="11" fill="#2466a3" rx="3"/>
+<text x="60" y="432" font-size="18" font-weight="400" fill="#122d43" text-anchor="start">四关节联合读出  linked</text>
+<text x="506" y="432" font-size="19" font-weight="700" fill="#007768" text-anchor="end">0.9040</text>
+<rect x="60" y="444" width="445.00" height="11" fill="#e9eff4" rx="3"/>
+<rect x="60" y="444" width="335.23" height="11" fill="#007768" rx="3"/>
+<text x="60" y="494" font-size="18" font-weight="400" fill="#122d43" text-anchor="start">仅力矩逆解  project</text>
+<text x="506" y="494" font-size="19" font-weight="700" fill="#007768" text-anchor="end">0.8922</text>
+<rect x="60" y="506" width="445.00" height="11" fill="#e9eff4" rx="3"/>
+<rect x="60" y="506" width="330.85" height="11" fill="#007768" rx="3"/>
+<rect x="550" y="126" width="494.00" height="420" fill="#ffffff" rx="14"/>
+<text x="574" y="167" font-size="22" font-weight="700" fill="#122d43" text-anchor="start">力的大小</text>
+<text x="574" y="201" font-size="16" font-weight="400" fill="#456171" text-anchor="start">RMSE  /  N     从 0 到 1.2，左右同尺度</text>
+<text x="574" y="246" font-size="18" font-weight="400" fill="#122d43" text-anchor="start">NeuralActuator  官方默认</text>
+<text x="1020" y="246" font-size="19" font-weight="700" fill="#5d7284" text-anchor="end">0.6368</text>
+<rect x="574" y="258" width="445.00" height="11" fill="#e9eff4" rx="3"/>
+<rect x="574" y="258" width="236.15" height="11" fill="#5d7284" rx="3"/>
+<text x="574" y="308" font-size="18" font-weight="400" fill="#122d43" text-anchor="start">原遥测 GRU</text>
+<text x="1020" y="308" font-size="19" font-weight="700" fill="#2466a3" text-anchor="end">0.6874</text>
+<rect x="574" y="320" width="445.00" height="11" fill="#e9eff4" rx="3"/>
+<rect x="574" y="320" width="254.90" height="11" fill="#2466a3" rx="3"/>
+<text x="574" y="370" font-size="18" font-weight="400" fill="#122d43" text-anchor="start">同物理输入 GRU</text>
+<text x="1020" y="370" font-size="19" font-weight="700" fill="#2466a3" text-anchor="end">0.6685</text>
+<rect x="574" y="382" width="445.00" height="11" fill="#e9eff4" rx="3"/>
+<rect x="574" y="382" width="247.92" height="11" fill="#2466a3" rx="3"/>
+<text x="574" y="432" font-size="18" font-weight="400" fill="#122d43" text-anchor="start">四关节联合读出  linked</text>
+<text x="1020" y="432" font-size="19" font-weight="700" fill="#007768" text-anchor="end">0.6692</text>
+<rect x="574" y="444" width="445.00" height="11" fill="#e9eff4" rx="3"/>
+<rect x="574" y="444" width="248.18" height="11" fill="#007768" rx="3"/>
+<text x="574" y="494" font-size="18" font-weight="400" fill="#122d43" text-anchor="start">仅力矩逆解  project</text>
+<text x="1020" y="494" font-size="19" font-weight="700" fill="#007768" text-anchor="end">0.6682</text>
+<rect x="574" y="506" width="445.00" height="11" fill="#e9eff4" rx="3"/>
+<rect x="574" y="506" width="247.79" height="11" fill="#007768" rx="3"/>
+<text x="44" y="592" font-size="19" font-weight="600" fill="#122d43" text-anchor="start">联合读出的向量误差均值比官方低 16.9%，力的大小仍由官方估得更准。</text>
+<text x="44" y="627" font-size="17" font-weight="400" fill="#456171" text-anchor="start">作者发布权重与自研单任务重训的开发对照。没有开封正式测试，也没有验证跨设备迁移。</text>
+</g></svg>
