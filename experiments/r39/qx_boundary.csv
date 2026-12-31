@@ -1,0 +1,4 @@
+policy,n,controlled,with_release,strict24,violations
+geometry_if,240,20,11,0,122
+physical,240,32,21,0,125
+neural,240,32,21,0,124

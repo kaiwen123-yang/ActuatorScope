@@ -1,0 +1,16 @@
+group,menu,n,task,joint,large,slide_large,effort
+all,early,144,32,0,0,9,0
+all,late,144,59,0,0,13,0
+all,either,144,72,0,0,18,0
+r31,early,72,17,0,0,6,0
+r31,late,72,29,0,0,11,0
+r31,either,72,34,0,0,14,0
+r32,early,72,15,0,0,3,0
+r32,late,72,30,0,0,2,0
+r32,either,72,38,0,0,4,0
+new_family,early,72,11,0,0,4,0
+new_family,late,72,31,0,0,7,0
+new_family,either,72,36,0,0,9,0
+fit_family,early,72,21,0,0,5,0
+fit_family,late,72,28,0,0,6,0
+fit_family,either,72,36,0,0,9,0

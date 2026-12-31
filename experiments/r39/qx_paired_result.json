@@ -1,0 +1,13 @@
+{
+  "clock": "offline",
+  "early_calls": 15552,
+  "hold_max": 0.0,
+  "natural_pulse_pairs": 432,
+  "parents": 144,
+  "roots": [
+    4070031,
+    4070032
+  ],
+  "sense_calls": 13684,
+  "sense_logical": 13824
+}
