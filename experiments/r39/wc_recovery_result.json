@@ -1,0 +1,9 @@
+{
+  "checks": 40960,
+  "maxerr": 0.0,
+  "n": 4096,
+  "noise": 1,
+  "packets": 4,
+  "replaced": 336,
+  "replay_only": 100853760
+}

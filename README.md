@@ -1,6 +1,6 @@
 # ActuatorScope
 
-**AS-R39WD0 · 2026-12-31**　[WD 控制协议](experiments/r39/wd_protocol.md)与[四包导出更正](experiments/r39/wc_correction.md)。B 在 432 个拟合父上完成 18 次拟合，先在另 168 父冻结输出。单轴原主表保留，独立验证以更正的索引为准。
+**AS-R39WC1 · 2026-12-31**　[在途主动净值与反例](experiments/r39/wc_results.md)。双机理名义单轴细步期望净改善 0.03712 mrad，惯量偏差 5% 后独立执行的净值为负。六轴[21 条对照](experiments/r39/wd_protocol.md)在运行。
 
 **AS-R39ZZ1 · 2026-12-31**　[六路结论](experiments/r39/zz_summary.md)与[受控复核](experiments/r39/zz_runbook.md)。Z 系列开发仿真已结束。共同命令误差 99.98292%，B 缩小了动作力差误差。四批同配置完整 37/576，未见驱动 12/288，尚未稳定胜过宽基。A 额外探测未获沿面净收益支持。
 
