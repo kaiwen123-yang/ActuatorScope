@@ -1,0 +1,16 @@
+{
+  "fits": 18,
+  "modes": [
+    "joint",
+    "forecast",
+    "nocross",
+    "direct",
+    "recurrent",
+    "equal"
+  ],
+  "panels": [
+    "cal",
+    "dev"
+  ],
+  "steps": 41400
+}
