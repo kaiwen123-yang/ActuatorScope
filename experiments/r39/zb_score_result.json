@@ -1,0 +1,36 @@
+{
+  "calls": 5460,
+  "force_identity": 3.5561831257524545e-17,
+  "max_plan": 0.0,
+  "max_replay": 0.0,
+  "modes": [
+    "physical",
+    "tangent",
+    "coupled",
+    "transfer",
+    "reverse",
+    "recurrent"
+  ],
+  "parents": 144,
+  "policies": [
+    "hold",
+    "joint",
+    "legacy",
+    "winner",
+    "no_cross",
+    "no_response",
+    "adapt"
+  ],
+  "preserved": 864,
+  "rechecked": 2016,
+  "unique_histogram": [
+    0,
+    2,
+    1,
+    1,
+    0,
+    0,
+    1,
+    139
+  ]
+}
