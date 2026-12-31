@@ -1,6 +1,6 @@
 # ActuatorScope 协作约定
 
-**AS-R39YW1 · 2027-01-01**　[实际构型作用与控制空间](experiments/r39/yw_effect.md) · [720 父汇总](experiments/r39/yt_evidence.md) · [实钟](experiments/r39/ym_delivery.md) · [主动反转](experiments/r39/yp_effect.md)。约 60% 位移平方落在位置零空间，几何杠杆变化却约 1.18 µm。局部可行与有限控制仍须分开。
+**AS-R39YY1 · 2027-01-01**　[局部方向能否兑现 0.01 N](experiments/r39/yy_result.md) · [三项研究的闭环](experiments/r39/yx_loop.md)。96 个开发系统即使用实际小扰动方向，全幅发令也无完整通过。唯一留裕量缩步的大幅个案增补 32 份后缀，真实保持 8 份通过，三种实际反馈均为 0。仅仿真，D57 继续测量重复性及实钟。
 
 **AS-R39WZ1 · 2027-01-01**　[W 轮六路总结](experiments/r39/wz_summary.md) · [跨九组比较](experiments/r39/wz_pool.md) · [复算与失败](experiments/r39/wz_runbook.md) · [近邻论文](experiments/r39/wz_prior.md)。共同项支配总误差，动作增量主导机电均方误判。估力与状态读出改善，完整控制仍未稳定超过简单缩步。所有结果为开发仿真。
 
