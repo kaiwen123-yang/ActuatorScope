@@ -118,6 +118,9 @@ class Lift:
         yp=[]
         for net,s in N:
             dd=tostatic(d);dd.update(virtual=v[None,None],moves=m[None])
-            with torch.no_grad():yp.append(net(*tensors(design(dd,s),"cpu"))[0].numpy()[0,0])
+            with torch.no_grad():
+                value=net(*tensors(design(dd,s),"cpu")).numpy()[0,0]
+                assert value.shape==fit.shape
+                yp.append(value)
         ref=np.mean(yp,0)
         return float(abs(fit-ref).max()),(cost(fit)[1]-cost(fit)[2])/(2*step),u.ravel()

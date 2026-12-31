@@ -1,0 +1,39 @@
+{
+  "actions": 7,
+  "calls": 10416,
+  "groups": {
+    "cal": {
+      "fallback": 2,
+      "families": [
+        48,
+        48,
+        0,
+        0
+      ],
+      "n": 96,
+      "root": 4090012
+    },
+    "dev": {
+      "fallback": 0,
+      "families": [
+        18,
+        18,
+        18,
+        18
+      ],
+      "n": 72,
+      "root": 4090013
+    },
+    "fit": {
+      "fallback": 8,
+      "families": [
+        288,
+        288,
+        0,
+        0
+      ],
+      "n": 576,
+      "root": 4090011
+    }
+  }
+}

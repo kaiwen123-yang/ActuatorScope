@@ -1,0 +1,27 @@
+{
+  "cal": 96,
+  "comparisons": 342,
+  "dev": 72,
+  "groups": 168,
+  "measures": [
+    "F_N",
+    "I_A",
+    "T_Nm",
+    "U_mrad",
+    "dF_N",
+    "dI_A",
+    "dT_Nm",
+    "dU_mrad",
+    "iF_N",
+    "iI_A",
+    "iT_Nm",
+    "iU_mrad",
+    "dslide_N",
+    "dIrms_A",
+    "dTrms_Nm",
+    "dIpeak_A",
+    "dTpeak_Nm",
+    "per_parent_miss",
+    "per_parent_false"
+  ]
+}
