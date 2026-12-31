@@ -1,0 +1,34 @@
+{
+  "cases": [
+    "truth_full",
+    "truth_proxy",
+    "estimate_full",
+    "estimate_proxy"
+  ],
+  "max_gap": [
+    0.0,
+    0.0
+  ],
+  "models": [
+    43201
+  ],
+  "n": 144,
+  "paired_rows": 36,
+  "roots": [
+    4070031,
+    4070032
+  ],
+  "slots": [
+    "hold",
+    "nr",
+    "full"
+  ],
+  "units": [
+    "feedback_true",
+    "feedback_est",
+    "object_full",
+    "object_proxy",
+    "both",
+    "interaction"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "calls": 11412,
+  "logical": 13824,
+  "n": 144,
+  "policies": [
+    "gain",
+    "physical",
+    "coupled",
+    "nodual",
+    "onepacket",
+    "gru",
+    "level",
+    "robust",
+    "reject",
+    "blind",
+    "blind_class"
+  ],
+  "slots": [
+    "hold",
+    "nr",
+    "full",
+    "weak",
+    "wide",
+    "local",
+    "blind",
+    "pre"
+  ]
+}

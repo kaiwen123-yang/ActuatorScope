@@ -1,0 +1,12 @@
+model,hold,parents,choices,changed
+gain,4,144,432,81
+physical,4,144,432,75
+coupled,4,144,432,0
+nodual,4,144,432,48
+onepacket,4,144,432,49
+gru,4,144,432,60
+level,4,144,432,62
+robust,4,144,432,58
+reject,93,144,432,77
+blind,4,144,432,41
+blind_class,4,144,432,8
