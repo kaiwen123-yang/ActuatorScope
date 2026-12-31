@@ -1,0 +1,16 @@
+group,metric,n,same_rule,per_history,per_future
+all,task,144,104,104,104
+all,joint,144,23,24,30
+all,force,144,123,123,123
+4410031,task,72,54,54,54
+4410031,joint,72,12,12,14
+4410031,force,72,63,63,63
+4410032,task,72,50,50,50
+4410032,joint,72,11,12,16
+4410032,force,72,60,60,60
+new_family,task,72,51,51,51
+new_family,joint,72,4,5,8
+new_family,force,72,60,60,60
+fit_family,task,72,53,53,53
+fit_family,joint,72,19,19,22
+fit_family,force,72,63,63,63
