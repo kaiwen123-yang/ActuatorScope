@@ -1,0 +1,12 @@
+{
+  "acted": 21,
+  "calls": 704,
+  "energy_gap": 0.0,
+  "gap": 0.0,
+  "max_program_error": 6.989633594134403e-10,
+  "replay": 540,
+  "screened": 144,
+  "selected": 9,
+  "solver_flags": 0,
+  "solver_moves": 42
+}

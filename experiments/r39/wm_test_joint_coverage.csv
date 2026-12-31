@@ -1,0 +1,11 @@
+group,menu,n,task,joint,large,slide_large,effort
+all,all,144,94,25,0,8,137
+all,gated,144,77,13,0,6,21
+m31,all,72,48,13,0,4,67
+m31,gated,72,42,6,0,3,11
+m32,all,72,46,12,0,4,70
+m32,gated,72,35,7,0,3,10
+new_family,all,72,43,9,0,1,69
+new_family,gated,72,37,6,0,1,8
+fit_family,all,72,51,16,0,7,68
+fit_family,gated,72,40,7,0,5,13

@@ -1,0 +1,15 @@
+{
+  "calls": 16240,
+  "comparisons": 288,
+  "explicit_info": 12,
+  "large_options": 0,
+  "logical": 34560,
+  "matching": 0.0,
+  "methods": 20,
+  "n": 144,
+  "prior": 1.6653345369377348e-16,
+  "roots": [
+    4280031,
+    4280032
+  ]
+}
