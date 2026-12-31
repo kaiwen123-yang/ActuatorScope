@@ -1,0 +1,11 @@
+stage,n,only_old,tails,changed_from_direct
+old,2048,2048,2048,1963
+initial_D,2048,85,9929,0
+initial_A,2048,85,9930,2
+fallback_D,2048,424,8973,339
+fallback_A,2048,426,8971,341
+dense_D,2048,110,9917,128
+dense_A,2048,110,9918,129
+broad_D,2048,132,9547,642
+broad_A,2048,132,9547,642
+broad_P,2048,132,9546,643

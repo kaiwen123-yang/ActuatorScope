@@ -1,0 +1,15 @@
+{
+  "actions": 11010048,
+  "bootstrap": 16000,
+  "branches": 32112640,
+  "exact_checks": 64,
+  "methods": 21,
+  "n": 2048,
+  "primary": 24,
+  "repeats": 8,
+  "roots": [
+    4270031,
+    4270032
+  ],
+  "settings": 32
+}

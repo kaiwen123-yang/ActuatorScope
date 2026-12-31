@@ -1,0 +1,12 @@
+{
+  "actions": 11010048,
+  "methods": 21,
+  "n": 2048,
+  "peak_mb": 4472.488448,
+  "revisions": {
+    "update_A": 48926,
+    "update_Aphys": 48854,
+    "update_D": 48926,
+    "update_Dphys": 48854
+  }
+}
