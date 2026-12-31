@@ -1,6 +1,6 @@
 # 先看当前问题，再查历史资料
 
-**AS-R39YF0 · 2027-01-01**　[发令闭环](../experiments/r39/yc_authority.md) · [B 的峰时竞争](../experiments/r39/yd_peak.md) · [报文之间的峰](../experiments/r39/yf_prefix.md) · [主动反转](../experiments/r39/ye_protocol.md)。历史峰能否改变的判断改进后，具体增负方向仍可能错。
+**AS-R39YC2 · 2027-01-01**　[新六轴结果](../experiments/r39/yc_outcome.md) · [B 的峰值](../experiments/r39/yd_peak.md) · [A 的反转检验](../experiments/r39/ye_protocol.md)。同幅度下物理与 B 的任务通过为 61 和 76，完整为 6 和 10 /144。旧 WA 完整 11。未见驱动 1/72，仍未稳定胜过旧控制。
 
 **AS-R39WZ1 · 2027-01-01**　[W 轮六路总结](../experiments/r39/wz_summary.md) · [跨九组比较](../experiments/r39/wz_pool.md) · [复算与失败](../experiments/r39/wz_runbook.md) · [近邻论文](../experiments/r39/wz_prior.md)。共同项支配总误差，动作增量主导机电均方误判。估力与状态读出改善，完整控制仍未稳定超过简单缩步。所有结果为开发仿真。
 
