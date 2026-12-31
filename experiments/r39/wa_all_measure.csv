@@ -1,0 +1,4 @@
+split,root,n,mechanisms,draws,branches,eps_rad,calls,checks,gap
+fit,4130011,432,2,2,121,3e-05,209088,864,0.0
+cal,4130012,72,2,6,121,3e-05,104544,432,0.0
+dev,4130013,96,2,6,121,3e-05,139392,576,0.0
