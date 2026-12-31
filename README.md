@@ -1,6 +1,6 @@
 # ActuatorScope
 
-**AS-R39YX2 · 2027-01-01**　[论文与主张边界](experiments/r39/yx_neighbors.md) · [实际算法](experiments/r39/yx_loop.md) · [单轴辨识](experiments/r39/yp_effect.md) · [未知驱动复验](experiments/r39/yq_result.md)。分别核对无外力误报、有载估力、带载调姿及反馈收益。尚未进入实物与正式外检。
+**AS-R39YT1 · 2027-01-01**　[跨五批结果](experiments/r39/yt_evidence.md) · [12 格严格分解](experiments/r39/yu_effects.md) · [单轴净值](experiments/r39/yp_effect.md) · [闭环算法](experiments/r39/yx_loop.md)。720 父，完整 105 对 WA 的 85，未见驱动均为 29/360。新增 B 的独立对照在未见驱动均为 28/288。
 
 **AS-R39WZ1 · 2027-01-01**　[W 轮六路总结](experiments/r39/wz_summary.md) · [跨九组比较](experiments/r39/wz_pool.md) · [复算与失败](experiments/r39/wz_runbook.md) · [近邻论文](experiments/r39/wz_prior.md)。共同项支配总误差，动作增量主导机电均方误判。估力与状态读出改善，完整控制仍未稳定超过简单缩步。所有结果为开发仿真。
 
