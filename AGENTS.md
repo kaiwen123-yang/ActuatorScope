@@ -1,6 +1,6 @@
 # ActuatorScope 协作约定
 
-**AS-R39YH1 · 2027-01-01**　[多工作点控制结果](experiments/r39/yh_findings.md) · [前版闭环](experiments/r39/yc_outcome.md) · [历史峰](experiments/r39/yf_results.md) · [主动辨识](experiments/r39/ye_evidence.md)。443 组主方法 22/144 完整，WA 16，前版发令 4。相对 WA 尚不确定。方向权重 3 观察到 30 个，须独立复验。
+**AS-R39YJ0 · 2027-01-01**　[提前更新 B](experiments/r39/yj_protocol.md) · [逐档复验协议](experiments/r39/yk_timing.md) · [多工作点结果](experiments/r39/yh_findings.md) · [主动反转](experiments/r39/ye_evidence.md)。新增报文在任何动作变化前取得。已签收 12,000 份观测和新开发组的 864 份前缀。
 
 **AS-R39WZ1 · 2027-01-01**　[W 轮六路总结](experiments/r39/wz_summary.md) · [跨九组比较](experiments/r39/wz_pool.md) · [复算与失败](experiments/r39/wz_runbook.md) · [近邻论文](experiments/r39/wz_prior.md)。共同项支配总误差，动作增量主导机电均方误判。估力与状态读出改善，完整控制仍未稳定超过简单缩步。所有结果为开发仿真。
 
