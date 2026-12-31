@@ -1,5 +1,7 @@
 # 先看当前问题，再查历史资料
 
+**AS-R39QX0 · 2026-12-31**　[QX 六路](../experiments/r39/qx_plan.md)已登记，恢复离线仿真研究。保持 ABC，先分开对象误差与反馈近似，再查提前干预和联合选令。未开实物及正式外检。
+
 **AS-R39QA1 · 2026-12-31　科学审查与规划**　先从全史和逐系统复核查现状。事件索引覆盖 AS-001 到 AS-R39OF8，可按事件编号查提交、北京时间日志文件和行号。下面按原批次保留历史材料。
 
 [全史与证据](../experiments/r39/abc_audit_of8.md) · [逐系统复核](../experiments/r39/abc_pairs_of8.md) · [联合算法和下一批建议](../experiments/r39/abc_design_after_of.md) · [论文对照](../experiments/r39/abc_prior_dec.md) · [事件索引](../experiments/r39/abc_events_of8.csv)

@@ -1,5 +1,7 @@
 # 在未知驱动与负载下改善运动和作用控制
 
+**AS-R39QX0 · 2026-12-31**　[QX 六路](experiments/r39/qx_plan.md)已登记，恢复离线仿真研究。保持 ABC，先分开对象误差与反馈近似，再查提前干预和联合选令。未开实物及正式外检。
+
 **AS-R39QA1 · 2026-12-31　科学审查与规划**　主问题是 B 恢复的状态能否支持不同反馈策略的自主预演，在允许改令的时刻，用 A 获取对选择有价值的证据，用 C 使控制受益。原 OF 菜单的大幅机会为 1/144 个开发系统。拟优先检验预演反馈一致性与介入时机。
 
 [全史与证据](experiments/r39/abc_audit_of8.md) · [逐系统复核](experiments/r39/abc_pairs_of8.md) · [联合算法和下一批建议](experiments/r39/abc_design_after_of.md) · [论文对照](experiments/r39/abc_prior_dec.md) · [事件索引](experiments/r39/abc_events_of8.csv)

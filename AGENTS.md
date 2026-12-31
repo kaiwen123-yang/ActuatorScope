@@ -1,5 +1,7 @@
 # ActuatorScope 协作约定
 
+**AS-R39QX0 · 2026-12-31**　[QX 六路](experiments/r39/qx_plan.md)已登记，恢复离线仿真研究。保持 ABC，先分开对象误差与反馈近似，再查提前干预和联合选令。未开实物及正式外检。
+
 **AS-R39QA1 · 2026-12-31　科学审查与规划**　本次只完成历史、代码与原结果审查。最新已执行实验仍为 AS-R39OF8。下一阶段仅有建议，未启动。当前以本节和下方三项研究假设为准，旧计划、暂停与运行说明保留各自日期。
 
 [全史与证据](experiments/r39/abc_audit_of8.md) · [逐系统复核](experiments/r39/abc_pairs_of8.md) · [联合算法和下一批建议](experiments/r39/abc_design_after_of.md) · [论文对照](experiments/r39/abc_prior_dec.md) · [事件索引](experiments/r39/abc_events_of8.csv)
@@ -24,7 +26,7 @@
 
 ## 当前交接优先级
 
-先读 [QA1 逐系统复核](experiments/r39/abc_pairs_of8.md) 和 [联合算法设计](experiments/r39/abc_design_after_of.md)。区分原八槽、软件实钟两方向、固定平滑和时序修正。固定平滑和时序修正在原八槽命中的大幅案例相同。不能用一例或签收数替代跨父、真实时限与实物验证。未开启新一轮开发、正式外检和实物。
+先读 [QA1 逐系统复核](experiments/r39/abc_pairs_of8.md) 和 [联合算法设计](experiments/r39/abc_design_after_of.md)。区分原八槽、软件实钟两方向、固定平滑和时序修正。固定平滑和时序修正在原八槽命中的大幅案例相同。不能用一例或签收数替代跨父、真实时限与实物验证。QA1 的仅审查阶段已结束，QX 仅恢复开发仿真。正式外检与实物仍关闭。
 
 [OF 六路](experiments/r39/of_plan.md)已完成。原批见 [OF 总结](experiments/r39/of_summary.md)、[OF 当时建议](experiments/r39/of_next.md)和 [12 月 31 日记录](logs/daily/2026-12-31.md)。新任务另起前缀，保留原 A/B/C、1e−7 逐项判据和 12 条件交集。第 48 父和三个早期病例只能作为开发诊断。不要把未来数量、时钟重复或初始化数当作独立系统。
 

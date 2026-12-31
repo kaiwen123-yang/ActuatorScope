@@ -1,5 +1,7 @@
 # ActuatorScope
 
+**AS-R39QX0 · 2026-12-31**　[QX 六路](experiments/r39/qx_plan.md)已登记，恢复离线仿真研究。保持 ABC，先分开对象误差与反馈近似，再查提前干预和联合选令。未开实物及正式外检。
+
 **AS-R39QA1 · 2026-12-31　科学审查与规划**　用已发命令和已收报文估计未知驱动、传动与外部作用，预演不同反馈策略，再让运动和力控制受益。B 为核心。OF 两组共 144 个开发仿真系统中，固定八槽有 18 个系统存在完整合格动作，同时沿面改善超过 0.01 N 的只有 1 个。时序修正和固定 NR 平滑命中同一例。未证明稳定的联合控制优势。
 
 [全史与证据](experiments/r39/abc_audit_of8.md) · [逐系统复核](experiments/r39/abc_pairs_of8.md) · [联合算法和下一批建议](experiments/r39/abc_design_after_of.md) · [论文对照](experiments/r39/abc_prior_dec.md) · [事件索引](experiments/r39/abc_events_of8.csv)
