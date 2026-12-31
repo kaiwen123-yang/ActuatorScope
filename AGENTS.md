@@ -1,6 +1,6 @@
 # ActuatorScope 协作约定
 
-**AS-R39YX0 · 2027-01-01**　[一条轨迹上的完整回路](experiments/r39/yx_loop.md) · [单轴取证](experiments/r39/yp_effect.md) · [六轴 B 与 C](experiments/r39/yl_evidence.md) · [发令前修订](experiments/r39/yk_test.md)。保持三项定义，区分轨迹解、每拍反馈、实际发令、仿真计分和正式外检。
+**AS-R39YQ1 · 2027-01-01**　[两个新批次](experiments/r39/yq_result.md) · [前两个批次](experiments/r39/yl_evidence.md) · [算法回路](experiments/r39/yx_loop.md) · [主动取证](experiments/r39/yp_effect.md)。451、452 共 288 父，物理近峰与报文合用完整 36，原权重 3 为 43，WA 为 35。传动族的差异方向改变。
 
 **AS-R39WZ1 · 2027-01-01**　[W 轮六路总结](experiments/r39/wz_summary.md) · [跨九组比较](experiments/r39/wz_pool.md) · [复算与失败](experiments/r39/wz_runbook.md) · [近邻论文](experiments/r39/wz_prior.md)。共同项支配总误差，动作增量主导机电均方误判。估力与状态读出改善，完整控制仍未稳定超过简单缩步。所有结果为开发仿真。
 
