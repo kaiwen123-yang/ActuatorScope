@@ -1,0 +1,11 @@
+{
+  "calls": 25400,
+  "gap": 0.0,
+  "limit_urad": 250.00000000000023,
+  "logical": 25920,
+  "methods": 15,
+  "n": 144,
+  "neutral_rechecks": 1728,
+  "old_rechecks": 1728,
+  "policies": 10
+}

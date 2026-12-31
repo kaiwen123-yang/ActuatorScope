@@ -1,0 +1,11 @@
+group,menu,n,task,joint,large,slide_large,effort
+all,policies,144,86,17,0,1,28
+all,diagnostics,144,77,16,0,0,25
+f31,policies,72,46,11,0,0,16
+f31,diagnostics,72,40,11,0,0,16
+f32,policies,72,40,6,0,1,12
+f32,diagnostics,72,37,5,0,0,9
+new_family,policies,72,38,5,0,0,9
+new_family,diagnostics,72,37,4,0,0,7
+fit_family,policies,72,48,12,0,1,19
+fit_family,diagnostics,72,40,12,0,0,18

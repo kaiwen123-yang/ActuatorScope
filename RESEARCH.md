@@ -1,6 +1,6 @@
 # 在未知驱动与负载下改善运动和作用控制
 
-**AS-R39WX1 · 2027-01-01**　[u22 软件计时](experiments/r39/wx_clock.md)触发 7 次均发出，低层 0/7,168 失期，随机完整与只做晚期同为 10/48。[投影求导](experiments/r39/wj_projection.md)已验证，训练中直接使用受限控制方向。[原动作换测量](experiments/r39/wy_noise.md)继续单列。
+**AS-R39WT2 · 2027-01-01**　[低层差分回路](experiments/r39/wt_live.md)把发令目标偏差从 13.11 降到 10.84 µrad，完整 10→11/144。[联合训练后的控制](experiments/r39/wj_trial.md)将同时评估[同一实际动作的预报](experiments/r39/wj_same.md)。
 
 **AS-R39ZZ1 · 2026-12-31**　[六路结论](experiments/r39/zz_summary.md)与[受控复核](experiments/r39/zz_runbook.md)。Z 系列开发仿真已结束。共同命令误差 99.98292%，B 缩小了动作力差误差。四批同配置完整 37/576，未见驱动 12/288，尚未稳定胜过宽基。A 额外探测未获沿面净收益支持。
 
