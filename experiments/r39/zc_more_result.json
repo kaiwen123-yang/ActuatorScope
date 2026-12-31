@@ -1,0 +1,25 @@
+{
+  "arms": [
+    "hold",
+    "ABC",
+    "wide",
+    "nr",
+    "no_cross",
+    "no_response",
+    "adapt",
+    "winner",
+    "prior",
+    "only_B",
+    "only_C"
+  ],
+  "calls": 83072,
+  "extra": 8,
+  "logical": 83424,
+  "n": 144,
+  "roots": [
+    4140031,
+    4140032
+  ],
+  "selected": 2,
+  "selected_total": 64
+}

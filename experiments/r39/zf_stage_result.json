@@ -1,0 +1,24 @@
+{
+  "arms": [
+    "original",
+    "turn_0.18",
+    "turn_0.36",
+    "turn_0.55",
+    "turn_0.72",
+    "turn_0.90",
+    "joint_0.36",
+    "joint_0.36_half",
+    "joint_0.65",
+    "joint_0.65_half",
+    "joint_1.00",
+    "joint_1.00_half",
+    "no_response_0.36",
+    "no_response_0.36_half",
+    "no_response_0.65",
+    "no_response_0.65_half",
+    "no_response_1.00",
+    "no_response_1.00_half"
+  ],
+  "i": 24,
+  "root": 4140031
+}
