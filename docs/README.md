@@ -1,5 +1,9 @@
 # 先看当前问题，再查历史资料
 
+**AS-R39QA1 · 2026-12-31　科学审查与规划**　先从全史和逐系统复核查现状。事件索引覆盖 AS-001 到 AS-R39OF8，可按事件编号查提交、北京时间日志文件和行号。下面按原批次保留历史材料。
+
+[全史与证据](../experiments/r39/abc_audit_of8.md) · [逐系统复核](../experiments/r39/abc_pairs_of8.md) · [联合算法和下一批建议](../experiments/r39/abc_design_after_of.md) · [论文对照](../experiments/r39/abc_prior_dec.md) · [事件索引](../experiments/r39/abc_events_of8.csv)
+
 **AS-R39OF8 · 2026-12-31**　[签收六路结果与第 48 父的真实选令复查](../experiments/r39/of_summary.md)。多机理 B 未稳定同时降低漏报和误报。原主策略两组大幅均零，GRU 时序修正为 0/72、1/72，固定命令另取 32 个未来通过 30 次。仿真，实物另议。
 
 [反例](../experiments/r39/of_cases.md) · [分布](../experiments/r39/of_response.md) · [多机理](../experiments/r39/of_drive.md) · [新父复验](../experiments/r39/of_rep.md) · [联合控制](../experiments/r39/of_control.md) · [反馈与实钟](../experiments/r39/of_quarter.md) · [时效和迁移](../experiments/r39/of_speed.md) · [时序修正](../experiments/r39/of_swap.md) · [下一步](../experiments/r39/of_next.md) · [复核](../experiments/r39/of_runbook.md)

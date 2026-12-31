@@ -1,5 +1,9 @@
 # ActuatorScope 协作约定
 
+**AS-R39QA1 · 2026-12-31　科学审查与规划**　本次只完成历史、代码与原结果审查。最新已执行实验仍为 AS-R39OF8。下一阶段仅有建议，未启动。当前以本节和下方三项研究假设为准，旧计划、暂停与运行说明保留各自日期。
+
+[全史与证据](experiments/r39/abc_audit_of8.md) · [逐系统复核](experiments/r39/abc_pairs_of8.md) · [联合算法和下一批建议](experiments/r39/abc_design_after_of.md) · [论文对照](experiments/r39/abc_prior_dec.md) · [事件索引](experiments/r39/abc_events_of8.csv)
+
 **AS-R39OF8 · 2026-12-31**　[签收六路结果与第 48 父的真实选令复查](experiments/r39/of_summary.md)。多机理 B 未稳定同时降低漏报和误报。原主策略两组大幅均零，GRU 时序修正为 0/72、1/72，固定命令另取 32 个未来通过 30 次。仿真，实物另议。
 
 [反例](experiments/r39/of_cases.md) · [分布](experiments/r39/of_response.md) · [多机理](experiments/r39/of_drive.md) · [新父复验](experiments/r39/of_rep.md) · [联合控制](experiments/r39/of_control.md) · [反馈与实钟](experiments/r39/of_quarter.md) · [时效和迁移](experiments/r39/of_speed.md) · [时序修正](experiments/r39/of_swap.md) · [下一步](experiments/r39/of_next.md) · [复核](experiments/r39/of_runbook.md)
@@ -20,7 +24,9 @@
 
 ## 当前交接优先级
 
-[OF 六路](experiments/r39/of_plan.md)已完成。先看 [OF 总结](experiments/r39/of_summary.md)、[新建议](experiments/r39/of_next.md)和 [12 月 31 日记录](logs/daily/2026-12-31.md)。新任务另起前缀，保留原 A/B/C、1e−7 逐项判据和 12 条件交集。第 48 父和三个早期病例只能作为开发诊断。不要把未来数量、时钟重复或初始化数当作独立系统。
+先读 [QA1 逐系统复核](experiments/r39/abc_pairs_of8.md) 和 [联合算法设计](experiments/r39/abc_design_after_of.md)。区分原八槽、软件实钟两方向、固定平滑和时序修正。固定平滑和时序修正在原八槽命中的大幅案例相同。不能用一例或签收数替代跨父、真实时限与实物验证。未开启新一轮开发、正式外检和实物。
+
+[OF 六路](experiments/r39/of_plan.md)已完成。原批见 [OF 总结](experiments/r39/of_summary.md)、[OF 当时建议](experiments/r39/of_next.md)和 [12 月 31 日记录](logs/daily/2026-12-31.md)。新任务另起前缀，保留原 A/B/C、1e−7 逐项判据和 12 条件交集。第 48 父和三个早期病例只能作为开发诊断。不要把未来数量、时钟重复或初始化数当作独立系统。
 
 公开核对 `python -B tools/r39/of_registry.py`，受控 D57 加 `--private`。队列查 `python -B tools/r39/of_handoff.py status`。ofworld 已由 ofbranch 更正，不复跑故障图。历史 offset 属其他阶段。继续用 D57 自动衔接，不设任务完成时限。控制器的 50 ms 期限不变。全部系仿真，实物、采集和正式外检另议。
 
