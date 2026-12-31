@@ -1,6 +1,6 @@
 # ActuatorScope 协作约定
 
-**AS-R39YQ0 · 2027-01-01**　[传感与竞争峰复验](experiments/r39/yq_choices.md) · [独立对照](experiments/r39/yl_evidence.md) · [高增负核查](experiments/r39/yh_counterexample.md) · [主动辨识](experiments/r39/yi_test.md)。新组 451、452 共 288 父，保留 B 的工作点和成本预测，交叉更换近峰和传感路径。
+**AS-R39YR0 · 2027-01-01**　[第一轴高增负诊断](experiments/r39/yr_bound.md) · [组合效果](experiments/r39/yl_evidence.md) · [物理传递复验](experiments/r39/yq_choices.md) · [主动取证](experiments/r39/yi_test.md)。在旧 446、447 上，检查第一轴所有未来时段识别了 9/14 份高增负历史，完整仅多 1 个且沿面改善减小。
 
 **AS-R39WZ1 · 2027-01-01**　[W 轮六路总结](experiments/r39/wz_summary.md) · [跨九组比较](experiments/r39/wz_pool.md) · [复算与失败](experiments/r39/wz_runbook.md) · [近邻论文](experiments/r39/wz_prior.md)。共同项支配总误差，动作增量主导机电均方误判。估力与状态读出改善，完整控制仍未稳定超过简单缩步。所有结果为开发仿真。
 

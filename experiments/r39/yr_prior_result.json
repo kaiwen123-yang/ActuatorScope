@@ -1,0 +1,10 @@
+{
+  "methods": 7,
+  "n": 432,
+  "panels": [
+    "old443",
+    "old446"
+  ],
+  "rule": "T1",
+  "threshold": 0.02
+}
