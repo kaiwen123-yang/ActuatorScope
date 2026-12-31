@@ -1,0 +1,5 @@
+parent,mode,group,n,task,joint,large,min_gain_N,over5,max_axis_count
+59,correct,old,2,2,2,2,0.025988203637183016,0,0
+59,correct,rep,32,32,16,16,0.024459552050409616,0,3
+52,broad,old,2,2,2,2,0.010362222954786865,0,0
+52,broad,rep,32,32,24,11,0.005857317910967941,0,2
