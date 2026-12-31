@@ -1,0 +1,22 @@
+{
+  "calls": 12568,
+  "logical": 15552,
+  "methods": [
+    "hold",
+    "nr",
+    "state_broad",
+    "net_broad",
+    "guard",
+    "nodual",
+    "gru",
+    "rank_only",
+    "direction_only",
+    "optimistic",
+    "priced"
+  ],
+  "n": 144,
+  "roots": [
+    4090031,
+    4090032
+  ]
+}

@@ -1,0 +1,12 @@
+method,n,first,joint,first4,any_cell
+hold,144,0,0,0,0
+nr,144,13,4,8,19
+state_broad,144,15,8,11,32
+net_broad,144,22,10,10,30
+guard,144,26,14,15,40
+nodual,144,28,14,16,40
+gru,144,28,14,19,44
+rank_only,144,12,5,9,17
+direction_only,144,27,14,15,41
+optimistic,144,23,9,13,33
+priced,144,24,11,13,38
