@@ -1,0 +1,23 @@
+{
+  "calls": 18040,
+  "logical": 20736,
+  "methods": [
+    "stay",
+    "nr",
+    "guard",
+    "wide",
+    "triple",
+    "box",
+    "edge",
+    "nominal",
+    "nodual",
+    "gru",
+    "limit",
+    "choice"
+  ],
+  "parents": 144,
+  "roots": [
+    4100031,
+    4100032
+  ]
+}

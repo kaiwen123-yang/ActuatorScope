@@ -1,6 +1,6 @@
 # ActuatorScope
 
-**AS-R39ZM2 · 2026-12-31**　[反馈与命令差闭环](experiments/r39/zm_shadow.md)降低了指令差误差，完整增量尚不稳定。多情景控制和实钟另按锁定版本复核。
+**AS-R39ZM3 · 2026-12-31**　[多情景控制](experiments/r39/zm_evaluation.md)与[计时复验](experiments/r39/zm_repeat.md)已签收。wide 完整 12/144，NR 为 1，同信息 GRU 为 16。24 父延后五拍的 wide 在软件实钟中 8 个完整，12 格复核只有 4 个。
 
 **AS-R39QY2 · 2026-12-31**　[QX 与 QY 六路总结](experiments/r39/qy_summary.md)。恢复反馈使沿面收益预报误差降低约 42%。软件实钟 48/48 次按期维持改令，跨未来双菜单各 1/24 完整，大幅均为零。已签收 19 图。三项定义不变，实物与外检未启动。
 
