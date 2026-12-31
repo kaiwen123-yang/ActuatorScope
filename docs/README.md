@@ -1,6 +1,6 @@
 # 先看当前问题，再查历史资料
 
-**AS-R39YE1 · 2027-01-01**　[第 3 包反转的实跑](../experiments/r39/ye_evidence.md) · [历史峰](../experiments/r39/yf_results.md) · [六轴发令](../experiments/r39/yc_outcome.md)。单轴完整从 1,928 到 1,953 /2048。允许改变反转有用，额外改变观测质量仍未证明净收益。
+**AS-R39YH0 · 2027-01-01**　[六轴误差与不确定性](../experiments/r39/yh_risk.md) · [前组仿真结果](../experiments/r39/yc_outcome.md) · [历史峰](../experiments/r39/yf_results.md) · [单轴反转](../experiments/r39/ye_evidence.md)。443 新组已锁定 10,800 个动作，独立执行中。均为开发仿真。
 
 **AS-R39WZ1 · 2027-01-01**　[W 轮六路总结](../experiments/r39/wz_summary.md) · [跨九组比较](../experiments/r39/wz_pool.md) · [复算与失败](../experiments/r39/wz_runbook.md) · [近邻论文](../experiments/r39/wz_prior.md)。共同项支配总误差，动作增量主导机电均方误判。估力与状态读出改善，完整控制仍未稳定超过简单缩步。所有结果为开发仿真。
 
