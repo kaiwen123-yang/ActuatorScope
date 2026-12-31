@@ -1,0 +1,9 @@
+{
+  "methods": 7,
+  "n": 288,
+  "panels": [
+    "held"
+  ],
+  "rule": "T1",
+  "threshold": 0.02
+}
