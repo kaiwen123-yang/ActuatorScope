@@ -1,6 +1,6 @@
 # ActuatorScope
 
-**AS-R39YB1 · 2027-01-01**　[Y 轮研究路线](experiments/r39/ya_plan.md) · [B 发令响应](experiments/r39/yb_differential.md) · [风险基率](experiments/r39/ya_risk.md) · [441 计划](experiments/r39/yc_protocol.md)。B 在发令空间改善力方向，机电峰值退步，旧反馈与新电机传递直接组合也退步。仍为开发仿真。
+**AS-R39YC1 · 2027-01-01**　[B 的条件传递](experiments/r39/yb_differential.md) · [C 的发令与反馈](experiments/r39/yc_authority.md) · [预演动作](experiments/r39/yc_lock_policies.csv)。441 开发组已冻结 15,120 个优化结果，反馈因果与零动作复算已过，正在真实仿真评判。
 
 **AS-R39WZ1 · 2027-01-01**　[W 轮六路总结](experiments/r39/wz_summary.md) · [跨九组比较](experiments/r39/wz_pool.md) · [复算与失败](experiments/r39/wz_runbook.md) · [近邻论文](experiments/r39/wz_prior.md)。共同项支配总误差，动作增量主导机电均方误判。估力与状态读出改善，完整控制仍未稳定超过简单缩步。所有结果为开发仿真。
 
