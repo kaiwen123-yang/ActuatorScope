@@ -1,0 +1,12 @@
+{
+  "causal": 0.0,
+  "correction": 0.0004889092165910781,
+  "maxgap": 0.0,
+  "methods": [
+    "physical",
+    "neural",
+    "gru",
+    "anchor"
+  ],
+  "n": 144
+}

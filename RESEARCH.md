@@ -1,6 +1,6 @@
 # 在未知驱动与负载下改善运动和作用控制
 
-**AS-R39WY1 · 2026-12-31**　[逐时机电分解](experiments/r39/wy_results.md)改善同预算的动作力差、电流差和轴矩差。方向优势未成立。[八格闭环](experiments/r39/wy_control.md)与[连续装置校验](experiments/r39/ww_repeat.md)已登记。
+**AS-R39WW1 · 2026-12-31**　[交叉还原](experiments/r39/ww_cause.md)覆盖两批 4,096 个单轴装置。固定主动制动后，786,432 个主条件中只有 24 次因信息来源不同而改变停止动作。[u22 起效](experiments/r39/wx_results.md)保住原 13 个完整六轴系统。[逐拍反馈修正](experiments/r39/wt_feedback.md)接在实钟之后。
 
 **AS-R39ZZ1 · 2026-12-31**　[六路结论](experiments/r39/zz_summary.md)与[受控复核](experiments/r39/zz_runbook.md)。Z 系列开发仿真已结束。共同命令误差 99.98292%，B 缩小了动作力差误差。四批同配置完整 37/576，未见驱动 12/288，尚未稳定胜过宽基。A 额外探测未获沿面净收益支持。
 
