@@ -1,0 +1,9 @@
+{
+  "calls": 9515778048,
+  "levels": 27,
+  "n": 4096,
+  "peak_memory_mb": 4507.5584,
+  "prefixes": 878,
+  "seconds_sum": 765.0532758105546,
+  "tails": 49
+}

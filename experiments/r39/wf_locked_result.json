@@ -1,0 +1,41 @@
+{
+  "conditions": 39,
+  "decisions": 25559040,
+  "draws": 8,
+  "methods": [
+    "old",
+    "pair_direct",
+    "pair_active",
+    "direct_blind",
+    "direct",
+    "direct_physics",
+    "active_blind",
+    "active",
+    "active_physics",
+    "nodiff",
+    "nocross",
+    "recurrent",
+    "raw",
+    "physics",
+    "physics_joint",
+    "physics_blind",
+    "buffer_direct",
+    "buffer_active",
+    "buffer_direct_physics",
+    "buffer_physics"
+  ],
+  "n": 4096,
+  "predictions": 48771072,
+  "signatures": 64,
+  "slots": [
+    "old",
+    "pD",
+    "pA",
+    "D",
+    "A",
+    "Q",
+    "bD",
+    "bA",
+    "bQ"
+  ]
+}

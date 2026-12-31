@@ -1,0 +1,15 @@
+{
+  "bootstrap": 16000,
+  "count": 39,
+  "decisions": 25559040,
+  "digests": 64,
+  "methods": 20,
+  "n": 4096,
+  "prefixes": 1437696,
+  "roots": [
+    4240031,
+    4240032
+  ],
+  "samples": 8,
+  "score_branches": 70447104
+}
