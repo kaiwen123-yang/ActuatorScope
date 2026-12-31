@@ -1,6 +1,6 @@
 # 在未知驱动与负载下改善运动和作用控制
 
-**AS-R39ZS0 · 2026-12-31**　[主动取证交叉](experiments/r39/zr_protocol.md)与[方向响应协议](experiments/r39/zs_protocol.md)接续[逐轴反例](experiments/r39/zq_results.md)。按实际反馈的有符号干预测量学习 B。三个创新点原义不变。
+**AS-R39ZR1 · 2026-12-31**　[高层交叉与探测净效应](experiments/r39/zr_value.md)已签收。自然读包及额外小准备识别同为 92/96，强制准备完整 11 降至 5，严格开关零触发。[方向训练](experiments/r39/zs_protocol.md)另列。
 
 **AS-R39QY2 · 2026-12-31**　[QX 与 QY 六路总结](experiments/r39/qy_summary.md)。恢复反馈使沿面收益预报误差降低约 42%。软件实钟 48/48 次按期维持改令，跨未来双菜单各 1/24 完整，大幅均为零。已签收 19 图。三项定义不变，实物与外检未启动。
 
