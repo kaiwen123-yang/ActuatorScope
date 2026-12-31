@@ -1,6 +1,6 @@
 # ActuatorScope
 
-**AS-R39WA1 · 2026-12-31**　[B 的联合方向分布与内部试跑](experiments/r39/wa_distribution.md)及[配对测量](experiments/r39/wa_protocol.md)。六种 B 的先导已完成，训练和诊断依据独立回执接续。
+**AS-R39WA2 · 2026-12-31**　[联合风险求解器](experiments/r39/wa_solver.md)的内部检查通过。继续[配对仿真](experiments/r39/wa_protocol.md)，并登记[单轴主动反转对照](experiments/r39/wb_axis_plan.md)。
 
 **AS-R39ZZ1 · 2026-12-31**　[六路结论](experiments/r39/zz_summary.md)与[受控复核](experiments/r39/zz_runbook.md)。Z 系列开发仿真已结束。共同命令误差 99.98292%，B 缩小了动作力差误差。四批同配置完整 37/576，未见驱动 12/288，尚未稳定胜过宽基。A 额外探测未获沿面净收益支持。
 
