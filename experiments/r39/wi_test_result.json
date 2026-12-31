@@ -1,0 +1,10 @@
+{
+  "branches": 19267584,
+  "checks": 1310720,
+  "decisions": 17825792,
+  "maxerr": 0.0,
+  "methods": 17,
+  "n": 4096,
+  "replicas": 8,
+  "settings": 32
+}

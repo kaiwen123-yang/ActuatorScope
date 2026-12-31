@@ -1,0 +1,23 @@
+{
+  "choices": 17825792,
+  "methods": [
+    "old",
+    "original_D",
+    "original_A",
+    "original_physical",
+    "original_blind",
+    "nine_D",
+    "nine_A",
+    "nine_physical",
+    "nine_blind",
+    "dense_D",
+    "dense_A",
+    "dense_physical",
+    "dense_blind",
+    "broad_D",
+    "broad_A",
+    "broad_physical",
+    "broad_blind"
+  ],
+  "n": 4096
+}

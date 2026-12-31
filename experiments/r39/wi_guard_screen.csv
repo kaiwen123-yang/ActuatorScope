@@ -1,0 +1,13 @@
+guard,policy,n,permitted,empty,removed,changed
+original,old,4096,4096,0,0,0
+original,direct,4096,20108,0,0,0
+original,active,4096,20106,0,0,0
+nine,old,4096,4096,0,0,0
+nine,direct,4096,19918,137,190,139
+nine,active,4096,19915,137,191,140
+dense,old,4096,4096,0,0,0
+dense,direct,4096,19686,251,422,253
+dense,active,4096,19689,250,417,253
+broad,old,4096,4096,0,0,0
+broad,direct,4096,17498,641,2610,1752
+broad,active,4096,17503,640,2603,1751
