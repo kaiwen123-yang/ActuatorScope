@@ -1,6 +1,6 @@
 # ActuatorScope 协作约定
 
-**AS-R39YV1 · 2027-01-01**　[144 个新系统的十份测量复验](experiments/r39/yv_result.md) · [0.01 N 个案](experiments/r39/yy_result.md) · [闭环结构](experiments/r39/yx_loop.md)。方向权重 3 前两份通过 19 个，十份完整 0。移至 B 保持工作点 5，直接增加情景 7，缩步 7。未见机理最多 2/72。仅开发仿真。
+**AS-R39YY2 · 2027-01-01**　[候选差异与测量](experiments/r39/yv_pairs.md) · [固定动作的反馈复验](experiments/r39/yy_transfer.md) · [十份测量成绩](experiments/r39/yv_result.md) · [控制结构](experiments/r39/yx_loop.md)。同一前缀和机理下检验噪声改变动作排序的程度。在已选个案比较 B 与同装置过往报文差。结果用途限定在机理解释。
 
 **AS-R39WZ1 · 2027-01-01**　[W 轮六路总结](experiments/r39/wz_summary.md) · [跨九组比较](experiments/r39/wz_pool.md) · [复算与失败](experiments/r39/wz_runbook.md) · [近邻论文](experiments/r39/wz_prior.md)。共同项支配总误差，动作增量主导机电均方误判。估力与状态读出改善，完整控制仍未稳定超过简单缩步。所有结果为开发仿真。
 
