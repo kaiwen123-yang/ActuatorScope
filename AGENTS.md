@@ -1,6 +1,6 @@
 # ActuatorScope 协作约定
 
-**AS-R39WO2 · 2027-01-01**　[B 的当拍状态](experiments/r39/wo_results_state.md)在未覆盖驱动的 36 父比历史观察器减小力、速度及轴矩误差，同预算直接读出更好。[六轴测量复验](experiments/r39/wy_recheck.md)第 28 父大幅 64/64，整体主方案全部十份完整仍为 2/144。
+**AS-R39WJ2 · 2027-01-01**　[联合投影](experiments/r39/wj_joint.md)在 435 组完整 8/144，旧联合情景 13/144。[当拍估力与状态](experiments/r39/wo_control.md)同时变准，直接混入反馈后完整反而减少。[第 28 父的机制复核](experiments/r39/wy_sensitivity.md)说明单例依赖步长和工况。新试验改为[同尺度学习](experiments/r39/wk_ranking.md)和[反馈中心化](experiments/r39/wo_center.md)。
 
 **AS-R39ZZ1 · 2026-12-31**　[六路结论](experiments/r39/zz_summary.md)与[受控复核](experiments/r39/zz_runbook.md)。Z 系列开发仿真已结束。共同命令误差 99.98292%，B 缩小了动作力差误差。四批同配置完整 37/576，未见驱动 12/288，尚未稳定胜过宽基。A 额外探测未获沿面净收益支持。
 
