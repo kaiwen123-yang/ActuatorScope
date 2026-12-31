@@ -1,0 +1,21 @@
+{
+  "calibration_runs": 192,
+  "counterfactual_command": 0.0,
+  "counterfactual_score": 0.0,
+  "draws": 32,
+  "index": 45,
+  "logical": 3456,
+  "methods": [
+    "hold",
+    "ideal",
+    "online",
+    "physical",
+    "middle",
+    "first",
+    "second",
+    "average",
+    "same"
+  ],
+  "reproduced": 0.0,
+  "systems": 1
+}

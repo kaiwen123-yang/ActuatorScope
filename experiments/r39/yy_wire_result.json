@@ -1,0 +1,11 @@
+{
+  "cases": 384,
+  "directions": 192,
+  "gap": 6.497025140106416e-13,
+  "inactive": 4,
+  "limited": 1,
+  "n": 96,
+  "probes": 2,
+  "rollouts": 3840,
+  "rows": 400
+}
