@@ -1,8 +1,10 @@
 # 先看当前问题，再查历史资料
 
-**AS-R39QY1 · 2026-12-31**　[QY 指令修正](../experiments/r39/qy_command.md)复验已完成。新 144 父的指令误差降低约 49%，动作间命令差没有稳定改善，七槽完整机会 10/144，大幅 0/144。[前批 QX](../experiments/r39/qx_cross.md)仍单列。
+**AS-R39QY2 · 2026-12-31**　[QX 与 QY 六路总结](../experiments/r39/qy_summary.md)。恢复反馈使沿面收益预报误差降低约 42%。软件实钟 48/48 次按期维持改令，跨未来双菜单各 1/24 完整，大幅均为零。已签收 19 图。三项定义不变，实物与外检未启动。
 
-**AS-R39QA1 · 2026-12-31　科学审查与规划**　先从全史和逐系统复核查现状。事件索引覆盖 AS-001 到 AS-R39OF8，可按事件编号查提交、北京时间日志文件和行号。下面按原批次保留历史材料。
+[四格反馈归因](../experiments/r39/qx_cross.md) · [提前介入与主动辨识](../experiments/r39/qx_intervention.md) · [指令预报](../experiments/r39/qy_command.md) · [八格与误差分解](../experiments/r39/qy_factor.md) · [实钟及复验](../experiments/r39/qy_clock.md) · [复算和队列](../experiments/r39/qy_runbook.md) · [签收表](../experiments/r39/qy_stages.csv)
+
+**AS-R39QA1 · 2026-12-31　历史基线**　以下为 OF8 签收后、QX 开始前的证据与方案索引。当前进展以本页顶部 QY2 和后续交接为准。
 
 [全史与证据](../experiments/r39/abc_audit_of8.md) · [逐系统复核](../experiments/r39/abc_pairs_of8.md) · [联合算法和下一批建议](../experiments/r39/abc_design_after_of.md) · [论文对照](../experiments/r39/abc_prior_dec.md) · [事件索引](../experiments/r39/abc_events_of8.csv)
 

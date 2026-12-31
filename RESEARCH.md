@@ -1,8 +1,10 @@
 # 在未知驱动与负载下改善运动和作用控制
 
-**AS-R39QY1 · 2026-12-31**　[QY 指令修正](experiments/r39/qy_command.md)复验已完成。新 144 父的指令误差降低约 49%，动作间命令差没有稳定改善，七槽完整机会 10/144，大幅 0/144。[前批 QX](experiments/r39/qx_cross.md)仍单列。
+**AS-R39QY2 · 2026-12-31**　[QX 与 QY 六路总结](experiments/r39/qy_summary.md)。恢复反馈使沿面收益预报误差降低约 42%。软件实钟 48/48 次按期维持改令，跨未来双菜单各 1/24 完整，大幅均为零。已签收 19 图。三项定义不变，实物与外检未启动。
 
-**AS-R39QA1 · 2026-12-31　科学审查与规划**　主问题是 B 恢复的状态能否支持不同反馈策略的自主预演，在允许改令的时刻，用 A 获取对选择有价值的证据，用 C 使控制受益。原 OF 菜单的大幅机会为 1/144 个开发系统。拟优先检验预演反馈一致性与介入时机。
+[四格反馈归因](experiments/r39/qx_cross.md) · [提前介入与主动辨识](experiments/r39/qx_intervention.md) · [指令预报](experiments/r39/qy_command.md) · [八格与误差分解](experiments/r39/qy_factor.md) · [实钟及复验](experiments/r39/qy_clock.md) · [复算和队列](experiments/r39/qy_runbook.md) · [签收表](experiments/r39/qy_stages.csv)
+
+**AS-R39QA1 · 2026-12-31　历史基线**　以下为 OF8 签收后、QX 开始前的证据与方案索引。当前进展以本页顶部 QY2 和后续交接为准。
 
 [全史与证据](experiments/r39/abc_audit_of8.md) · [逐系统复核](experiments/r39/abc_pairs_of8.md) · [联合算法和下一批建议](experiments/r39/abc_design_after_of.md) · [论文对照](experiments/r39/abc_prior_dec.md) · [事件索引](experiments/r39/abc_events_of8.csv)
 
@@ -25,6 +27,10 @@
 见 [ABC 目标与执行顺序](experiments/r39/README.md)、[历史与原始分母](experiments/r39/history.md) 和 [R38 同前缀勘误](experiments/r38/prefix_u.md)。原始 U12 与 M 递归表须按更正值解释。正式封存、实物接入及新采集仍关闭。旧版的计划与暂停只对应当时批次。
 
 ## 目前需要检验的控制贡献
+
+[QX 与 QY](experiments/r39/qy_summary.md)已完成首轮反馈交叉、候选扩展和软件时钟。接下来检验动作之间的差分、峰值替换、可改变的首段与探测净价值。不能把命令预报、单个未来的实钟与三项创新的独立作用拼成联合结论。
+
+## QA1 时的假设
 
 后续建议见 [QA1 设计](experiments/r39/abc_design_after_of.md)。在 [OF 提案](experiments/r39/of_next.md)基础上，先拆分反馈器近似和对象估计误差，比较旧严格方向与逐项不增求解。用未见控制律、真实时间和同菜单消融核对联合作用。
 

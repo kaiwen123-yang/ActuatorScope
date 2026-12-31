@@ -1,8 +1,10 @@
 # ActuatorScope 协作约定
 
-**AS-R39QY1 · 2026-12-31**　[QY 指令修正](experiments/r39/qy_command.md)复验已完成。新 144 父的指令误差降低约 49%，动作间命令差没有稳定改善，七槽完整机会 10/144，大幅 0/144。[前批 QX](experiments/r39/qx_cross.md)仍单列。
+**AS-R39QY2 · 2026-12-31**　[QX 与 QY 六路总结](experiments/r39/qy_summary.md)。恢复反馈使沿面收益预报误差降低约 42%。软件实钟 48/48 次按期维持改令，跨未来双菜单各 1/24 完整，大幅均为零。已签收 19 图。三项定义不变，实物与外检未启动。
 
-**AS-R39QA1 · 2026-12-31　科学审查与规划**　本次只完成历史、代码与原结果审查。最新已执行实验仍为 AS-R39OF8。下一阶段仅有建议，未启动。当前以本节和下方三项研究假设为准，旧计划、暂停与运行说明保留各自日期。
+[四格反馈归因](experiments/r39/qx_cross.md) · [提前介入与主动辨识](experiments/r39/qx_intervention.md) · [指令预报](experiments/r39/qy_command.md) · [八格与误差分解](experiments/r39/qy_factor.md) · [实钟及复验](experiments/r39/qy_clock.md) · [复算和队列](experiments/r39/qy_runbook.md) · [签收表](experiments/r39/qy_stages.csv)
+
+**AS-R39QA1 · 2026-12-31　历史基线**　以下为 OF8 签收后、QX 开始前的证据与方案索引。当前进展以本页顶部 QY2 和后续交接为准。
 
 [全史与证据](experiments/r39/abc_audit_of8.md) · [逐系统复核](experiments/r39/abc_pairs_of8.md) · [联合算法和下一批建议](experiments/r39/abc_design_after_of.md) · [论文对照](experiments/r39/abc_prior_dec.md) · [事件索引](experiments/r39/abc_events_of8.csv)
 
@@ -25,6 +27,12 @@
 见 [ABC 目标与执行顺序](experiments/r39/README.md)、[历史与原始分母](experiments/r39/history.md) 和 [R38 同前缀勘误](experiments/r38/prefix_u.md)。原始 U12 与 M 递归表须按更正值解释。正式封存、实物接入及新采集仍关闭。旧版的计划与暂停只对应当时批次。
 
 ## 当前交接优先级
+
+QX 与 QY 均已结项，D57 原队列只查状态。先执行 python -B tools/r39/qy_audit.py，原受控环境可加 --private。主链与补充图合计 19 图，参照 [运行说明](experiments/r39/qy_runbook.md)。旧 qxdelta 分组错误，可引用的分根与区间为 qxscore/correct 和 held。实钟采用 qygpu，稳定性用 qyrepeat，不能从早先迟交版本或只从一次 3/24 判断通过。qygpu 使用 QX coupled，QY 返回命令修正仅离线验证。
+
+新批另起前缀。按 [下阶段问题](experiments/r39/qy_summary.md)推进，保留原 ABC、逐项容差和 12 格交集。已见 4070031/32 与 4070051/52 及诊断案例不能改称新外检。设备、真实采集和正式外检仍须另议。
+
+## QX 开始前的交接
 
 先读 [QA1 逐系统复核](experiments/r39/abc_pairs_of8.md) 和 [联合算法设计](experiments/r39/abc_design_after_of.md)。区分原八槽、软件实钟两方向、固定平滑和时序修正。固定平滑和时序修正在原八槽命中的大幅案例相同。不能用一例或签收数替代跨父、真实时限与实物验证。QA1 的仅审查阶段已结束，QX 仅恢复开发仿真。正式外检与实物仍关闭。
 
