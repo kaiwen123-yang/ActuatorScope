@@ -1,6 +1,6 @@
 # ActuatorScope
 
-**AS-R39ZL4 · 2026-12-31**　[ZL 新根控制](experiments/r39/zl_control.md)主方法完整 14/144，匹配物理 8，NR 4，等信息 GRU 14。增负仍多，未见驱动族无大幅成功。[下一项](experiments/r39/zm_design.md)检验反馈与风险。
+**AS-R39ZM1 · 2026-12-31**　[风险控制方案](experiments/r39/zm_control_plan.md)在已见组扩展扰动、增益和接触后验。主要方案锁定为 wide，另两个开发根尚待检验。
 
 **AS-R39QY2 · 2026-12-31**　[QX 与 QY 六路总结](experiments/r39/qy_summary.md)。恢复反馈使沿面收益预报误差降低约 42%。软件实钟 48/48 次按期维持改令，跨未来双菜单各 1/24 完整，大幅均为零。已签收 19 图。三项定义不变，实物与外检未启动。
 
