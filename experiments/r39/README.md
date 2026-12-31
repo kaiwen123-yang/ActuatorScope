@@ -6,7 +6,7 @@
 
 ## 先看判定，再查事件
 
-**AS-R39YI1 · 2027-01-01**　[主动辨识结果](yi_test.md) · [多工作点](yh_findings.md) · [高增负个例](yh_counterexample.md) · [两批独立复验](yl_protocol.md)。单轴提前选择反转连续两批改善，额外辨识的净值跨批变号。
+**AS-R39YK0 · 2027-01-01**　[两档实际报文](yk_choice.md) · [六轴结果](yh_findings.md) · [单轴复验](yi_test.md) · [成对控制](yl_protocol.md)。新组 1,728 个分支各用自己收到的报文，8 组预报已冻结，待执行。
 
 **AS-R39WZ1 · 2027-01-01**　[W 轮六路总结](wz_summary.md) · [跨九组比较](wz_pool.md) · [复算与失败](wz_runbook.md) · [近邻论文](wz_prior.md)。共同项支配总误差，动作增量主导机电均方误判。估力与状态读出改善，完整控制仍未稳定超过简单缩步。所有结果为开发仿真。
 
