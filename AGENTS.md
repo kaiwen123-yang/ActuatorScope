@@ -1,6 +1,6 @@
 # ActuatorScope 协作约定
 
-**AS-R39YM0 · 2027-01-01**　[真实时钟方案](experiments/r39/ym_clock.md) · [独立交叉](experiments/r39/yl_evidence.md) · [新报文](experiments/r39/yk_test.md) · [主动反转](experiments/r39/yi_test.md)。14 个不计时先导的实际命令、得分、串行筛查完全回放。时限是否足够要在实钟执行中另判。
+**AS-R39YT0 · 2027-01-01**　[跨组复算范围](experiments/r39/yt_scope.md) · [12 条条件的分解](experiments/r39/yu_covariation.md) · [当前独立证据](experiments/r39/yl_evidence.md) · [取证](experiments/r39/yi_test.md)。保留 443 探索和 445 按积分重算的区别，按相同条件汇总其他实验。
 
 **AS-R39WZ1 · 2027-01-01**　[W 轮六路总结](experiments/r39/wz_summary.md) · [跨九组比较](experiments/r39/wz_pool.md) · [复算与失败](experiments/r39/wz_runbook.md) · [近邻论文](experiments/r39/wz_prior.md)。共同项支配总误差，动作增量主导机电均方误判。估力与状态读出改善，完整控制仍未稳定超过简单缩步。所有结果为开发仿真。
 
