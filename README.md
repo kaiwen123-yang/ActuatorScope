@@ -1,12 +1,12 @@
 # ActuatorScope
 
-**AS-R39ZJ1 · 2026-12-31**　[八份新测量和四例复诊](experiments/r39/zj_stability.md)与[受限轴验证](experiments/r39/zj_risk_results.md)。提前加备选未在任一父的新增八份上全部通过。419 组按 B 预测允许定向修正后完整 10/144，原动作 11/144。
+**AS-R39ZZ1 · 2026-12-31**　[六路结论](experiments/r39/zz_summary.md)与[受控复核](experiments/r39/zz_runbook.md)。Z 系列开发仿真已结束。共同命令误差 99.98292%，B 缩小了动作力差误差。四批同配置完整 37/576，未见驱动 12/288，尚未稳定胜过宽基。A 额外探测未获沿面净收益支持。
 
-**AS-R39QY2 · 2026-12-31**　[QX 与 QY 六路总结](experiments/r39/qy_summary.md)。恢复反馈使沿面收益预报误差降低约 42%。软件实钟 48/48 次按期维持改令，跨未来双菜单各 1/24 完整，大幅均为零。已签收 19 图。三项定义不变，实物与外检未启动。
+**AS-R39QY2 · 2026-12-31　历史结果**　[QX 与 QY 六路总结](experiments/r39/qy_summary.md)。恢复反馈使沿面收益预报误差降低约 42%。软件实钟 48/48 次按期维持改令，跨未来双菜单各 1/24 完整，大幅均为零。已签收 19 图。三项定义不变，实物与外检未启动。
 
 [四格反馈归因](experiments/r39/qx_cross.md) · [提前介入与主动辨识](experiments/r39/qx_intervention.md) · [指令预报](experiments/r39/qy_command.md) · [八格与误差分解](experiments/r39/qy_factor.md) · [实钟及复验](experiments/r39/qy_clock.md) · [复算和队列](experiments/r39/qy_runbook.md) · [签收表](experiments/r39/qy_stages.csv)
 
-**AS-R39QA1 · 2026-12-31　历史基线**　以下为 OF8 签收后、QX 开始前的证据与方案索引。当前进展以本页顶部 QY2 和后续交接为准。
+**AS-R39QA1 · 2026-12-31　历史基线**　以下为 OF8 签收后、QX 开始前的证据与方案索引。后续进展按本页首项及其回执核对。
 
 [全史与证据](experiments/r39/abc_audit_of8.md) · [逐系统复核](experiments/r39/abc_pairs_of8.md) · [联合算法和下一批建议](experiments/r39/abc_design_after_of.md) · [论文对照](experiments/r39/abc_prior_dec.md) · [事件索引](experiments/r39/abc_events_of8.csv)
 
@@ -32,7 +32,11 @@
 
 电机内部驱动与外载不完全已知，哪些已经到达的关节报文足以改变下一条控制命令？以 **B 的持续机电状态和预演**为核心，A 判断是否值得额外取证，C 学习机制和动作对后果的共同影响，在约束下发令。单电机验证机理和理论，机械臂验证整套控制。带载制动、承重交接、压靠与牵引各自提供部分证据。
 
-## 当前判断
+## Z 系列的控制证据
+
+[相同配置四批回顾](experiments/r39/zj_shared.md)中，完整通过 37/576，既有 NR 为 16，宽基为 46。未见族只有 12/288，大幅为零。共同误差、控制增量及机电风险须分别建模。单次及时交付不能代替跨条件结果。
+
+## QY 时的判断
 
 [两批新开发仿真](experiments/r39/qy_summary.md)共 288 个新父。QX 五槽主选择完整 5/144、大幅 1/144，固定 NR 也能命中同一例。QY 七槽主选择完整 5/144、大幅 0/144。指令共同误差下降，动作之间的差异仍难预报。主动脉冲没有净优势。软件实钟成功接收与跨扰动完整改善分别验收。下一步保留强物理、同信息 GRU、固定平滑和拒判对照，检验预测的末端力与各轴变化能否直接改善有约束的动作生成。
 
