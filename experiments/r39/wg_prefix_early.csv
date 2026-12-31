@@ -1,0 +1,4 @@
+split,root,n,ticks,memory,rate,play,reversal
+fit,4250011,2048,15,1024,1024,0,0
+cal,4250012,192,15,96,96,0,0
+dev,4250013,192,15,48,48,48,48

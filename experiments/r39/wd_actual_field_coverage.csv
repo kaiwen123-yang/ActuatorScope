@@ -1,0 +1,11 @@
+group,menu,n,task,joint,large,slide_large,effort
+all,all,144,108,31,0,4,51
+all,primary,144,101,23,0,3,39
+d31,all,72,56,17,0,2,24
+d31,primary,72,54,12,0,2,17
+d32,all,72,52,14,0,2,27
+d32,primary,72,47,11,0,1,22
+new_family,all,72,59,15,0,3,24
+new_family,primary,72,54,10,0,3,17
+fit_family,all,72,49,16,0,1,27
+fit_family,primary,72,47,13,0,0,22
