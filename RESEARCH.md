@@ -1,6 +1,6 @@
 # 在未知驱动与负载下改善运动和作用控制
 
-**AS-R39YP0 · 2027-01-01**　[单轴增量复查](experiments/r39/yp_protocol.md) · [之前两组](experiments/r39/yi_test.md) · [六轴交叉结果](experiments/r39/yl_evidence.md) · [误差建模](experiments/r39/yn_result.md)。冻结原协议另作 4,096 个单轴仿真系统，尚未据此更新净收益结论。
+**AS-R39YO0 · 2027-01-01**　[448 修订与复算](experiments/r39/yo_corrected.md) · [方向误差](experiments/r39/yn_result.md) · [现有控制](experiments/r39/yl_evidence.md) · [单轴](experiments/r39/yi_test.md)。保持原数值阈值和控制规则。448 全组重算，初次计划不进入任何成绩。
 
 **AS-R39WZ1 · 2027-01-01**　[W 轮六路总结](experiments/r39/wz_summary.md) · [跨九组比较](experiments/r39/wz_pool.md) · [复算与失败](experiments/r39/wz_runbook.md) · [近邻论文](experiments/r39/wz_prior.md)。共同项支配总误差，动作增量主导机电均方误判。估力与状态读出改善，完整控制仍未稳定超过简单缩步。所有结果为开发仿真。
 
