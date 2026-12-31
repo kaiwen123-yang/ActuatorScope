@@ -1,0 +1,29 @@
+{
+  "calls": 12936,
+  "inputs": [
+    "physical",
+    "coupled",
+    "gru",
+    "returning",
+    "auxiliary",
+    "stopgrad",
+    "unlabelled"
+  ],
+  "logical": 13824,
+  "n": 144,
+  "paired": 72,
+  "roots": [
+    4070051,
+    4070052
+  ],
+  "slots": [
+    "hold",
+    "nr",
+    "full",
+    "weak",
+    "wide",
+    "local",
+    "half",
+    "extra"
+  ]
+}

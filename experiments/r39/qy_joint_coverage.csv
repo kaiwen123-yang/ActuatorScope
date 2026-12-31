@@ -1,0 +1,16 @@
+group,menu,n,task,joint,large,slide_large,effort
+all,five,144,96,9,0,6,37
+all,seven,144,97,10,0,7,74
+all,nr_scales,144,54,7,0,4,58
+r51,five,72,46,4,0,3,18
+r51,seven,72,47,4,0,4,36
+r51,nr_scales,72,34,4,0,3,28
+r52,five,72,50,5,0,3,19
+r52,seven,72,50,6,0,3,38
+r52,nr_scales,72,20,3,0,1,30
+new_family,five,72,51,5,0,3,19
+new_family,seven,72,51,6,0,3,37
+new_family,nr_scales,72,27,4,0,2,26
+fit_family,five,72,45,4,0,3,18
+fit_family,seven,72,46,4,0,4,37
+fit_family,nr_scales,72,27,3,0,2,32
