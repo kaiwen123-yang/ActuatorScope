@@ -1,0 +1,16 @@
+{
+  "comparator": "ref_wa",
+  "complete": 43,
+  "logical": 82944,
+  "methods": 24,
+  "n": 288,
+  "novel": 16,
+  "primary": "coarse",
+  "roots": [
+    4460031,
+    4460032,
+    4470031,
+    4470032
+  ],
+  "severe": 5
+}
