@@ -1,6 +1,6 @@
 # ActuatorScope 协作约定
 
-**AS-R39YL1 · 2027-01-01**　[独立复验](experiments/r39/yl_evidence.md) · [新报文](experiments/r39/yk_choice.md) · [主动取证](experiments/r39/yi_test.md) · [反例](experiments/r39/yh_counterexample.md)。完整 43/288，原 WA 36，未见驱动 16 对 15。固定 C 且同幅时加入新 B，27 至 43。主要优势仍集中在已见驱动。
+**AS-R39YN1 · 2027-01-01**　[误差二阶矩方法](experiments/r39/yn_method.md) · [预报评价](experiments/r39/yn_result.md) · [288 父闭环](experiments/r39/yl_evidence.md) · [取证检验](experiments/r39/yi_test.md)。比只看物理梯度能量更准，相对不使用条件的训练均值尚无稳定优势。
 
 **AS-R39WZ1 · 2027-01-01**　[W 轮六路总结](experiments/r39/wz_summary.md) · [跨九组比较](experiments/r39/wz_pool.md) · [复算与失败](experiments/r39/wz_runbook.md) · [近邻论文](experiments/r39/wz_prior.md)。共同项支配总误差，动作增量主导机电均方误判。估力与状态读出改善，完整控制仍未稳定超过简单缩步。所有结果为开发仿真。
 
