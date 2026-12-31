@@ -1,0 +1,16 @@
+{
+  "checks": 3,
+  "conditions": 60,
+  "draws": 10,
+  "methods": [
+    "hold",
+    "wa",
+    "coarse",
+    "expanded",
+    "averaged",
+    "shifted",
+    "small"
+  ],
+  "rows": 450,
+  "systems": 144
+}

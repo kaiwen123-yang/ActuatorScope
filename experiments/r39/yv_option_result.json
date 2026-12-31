@@ -1,0 +1,15 @@
+{
+  "bootstrap": 4096,
+  "methods": [
+    "hold",
+    "wa",
+    "coarse",
+    "expanded",
+    "averaged",
+    "shifted",
+    "small"
+  ],
+  "rows": 72,
+  "seed": 68071,
+  "systems": 144
+}

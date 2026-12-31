@@ -1,0 +1,7 @@
+group,panel,n,offered,transferred,other_available,none_available,no_start
+all,five,144,32,5,3,24,112
+all,with_wa,144,37,5,3,29,107
+known,five,72,21,4,2,15,51
+known,with_wa,72,23,4,2,17,49
+novel,five,72,11,1,1,9,61
+novel,with_wa,72,14,1,1,12,58
