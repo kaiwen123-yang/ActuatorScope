@@ -1,0 +1,12 @@
+{
+  "device_changed": 0,
+  "max_curve": 3.126388037344441e-12,
+  "max_device_G": 2.167568039921284e-06,
+  "max_device_rad": 4.471779521545219e-09,
+  "max_edit_rad": 3.493841500834538e-17,
+  "max_grad": 0.0,
+  "max_peak": 0.0,
+  "max_response": 4.192202140984591e-13,
+  "n": 24,
+  "reduced_changed": 0
+}
