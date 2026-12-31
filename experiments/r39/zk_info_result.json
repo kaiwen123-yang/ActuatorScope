@@ -1,0 +1,35 @@
+{
+  "arms": [
+    "natural",
+    "positive",
+    "negative",
+    "null",
+    "opposite",
+    "fixed"
+  ],
+  "inputs": {
+    "dev1": [
+      4080013,
+      72
+    ],
+    "dev2": [
+      4080014,
+      72
+    ],
+    "train": [
+      4080011,
+      720
+    ],
+    "tune": [
+      4080012,
+      96
+    ]
+  },
+  "modes": [
+    "joint",
+    "passive",
+    "nofeedback",
+    "flat"
+  ],
+  "parents": 144
+}
