@@ -1,0 +1,20 @@
+{
+  "bootstrap": 16000,
+  "calls": 803618816,
+  "checks": 7.105427357601002e-15,
+  "counterexamples": 0,
+  "cpu_max": 4.263256414560601e-14,
+  "identity": 1.7763568394002505e-15,
+  "memory_mb": 2779.201536,
+  "methods": 7,
+  "n": 4096,
+  "observations": 5,
+  "prefixes": 1001,
+  "rare": 421,
+  "roots": [
+    4200031,
+    4200032
+  ],
+  "sensors": 32,
+  "tails": 49
+}
