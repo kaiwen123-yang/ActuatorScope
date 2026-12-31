@@ -46,6 +46,6 @@ AS-R39ZX2 · [事前协议](zx_protocol.md) · [程序](../../tools/r39/mx_zxtri
 |连续修订乘 0.36|60|3|0|0|0.000644|0.000912|
 |在 ABC 上加读包差值修正|53|3|0|1|0.001025|0.001464|
 
-[各规则](zy_test_live_control.csv) · [配对](zy_test_live_pairs.csv) · [覆盖](zy_test_live_coverage.csv) · [逐级通过](zy_test_repeat.csv) · [实例](zy_test_witness.csv)。在相同基础积分精度下更换未来，rolling 的系数在 432/432 个条件有可测变化，各条件最大变化的均值为 0.0517 mrad；重复包与静态版均为零。[动作变化](zy_test_reaction.csv)。相对 ABC，rolling 的全程力均值再改善 0.000466 N，配对区间 [0.000058,0.000856] N，但完整率下降 5.56 个百分点，区间 [−9.72,−1.39]。动态系数感知到了噪声，未稳定改善受限控制。不能只报平均跟踪。
+[各规则](zy_test_live_control.csv) · [配对](zy_test_live_pairs.csv) · [覆盖](zy_test_live_coverage.csv) · [逐级通过](zy_test_repeat.csv) · [实例](zy_test_witness.csv)。在相同基础积分精度下更换未来，rolling 的系数在 432/432 个条件有可测变化，各条件最大变化的均值为 0.0517 mrad。重复包与静态版均为零。[动作变化](zy_test_reaction.csv)。相对 ABC，rolling 的全程力均值再改善 0.000466 N，配对区间 [0.000058,0.000856] N，但完整率下降 5.56 个百分点，区间 [−9.72,−1.39]。动态系数感知到了噪声，未稳定改善受限控制。不能只报平均跟踪。
 
 先复算训练图、重新计价，再运行 zxtrial，随后 zytrial。已有环境核验 `python -B tools/r39/mx_flow.py verify zxtrial` 与同命令 verify zytrial。以上不含软件实钟延迟，后者另测。

@@ -1,0 +1,12 @@
+{
+  "calls": 57584,
+  "logical": 82560,
+  "n": 144,
+  "new_draws": 8,
+  "roots": [
+    4180031,
+    4180032
+  ],
+  "selected": 4,
+  "total_selected_draws": 64
+}
