@@ -1,0 +1,11 @@
+{
+  "dose_checks": 27,
+  "exposure": 0.4123755899078021,
+  "fd_above_01": 1,
+  "fd_cases": 432,
+  "max_dose_error": 0.0,
+  "mechanical_fields": 135,
+  "pre_switch_gap": 0.0,
+  "slope_gap": 1.7763568394002505e-15,
+  "static_equivalence": 0.0
+}
