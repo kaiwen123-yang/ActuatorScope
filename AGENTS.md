@@ -1,5 +1,7 @@
 # ActuatorScope 协作约定
 
+**AS-R39ZK0 · 2026-12-31**　[ZK 六路](experiments/r39/zk_plan.md)已登记。沿用 ABC、三套历史模型与 12 条件交集，先区分动作尺度和共同漂移。仅开展 D57 开发仿真。
+
 **AS-R39QY2 · 2026-12-31**　[QX 与 QY 六路总结](experiments/r39/qy_summary.md)。恢复反馈使沿面收益预报误差降低约 42%。软件实钟 48/48 次按期维持改令，跨未来双菜单各 1/24 完整，大幅均为零。已签收 19 图。三项定义不变，实物与外检未启动。
 
 [四格反馈归因](experiments/r39/qx_cross.md) · [提前介入与主动辨识](experiments/r39/qx_intervention.md) · [指令预报](experiments/r39/qy_command.md) · [八格与误差分解](experiments/r39/qy_factor.md) · [实钟及复验](experiments/r39/qy_clock.md) · [复算和队列](experiments/r39/qy_runbook.md) · [签收表](experiments/r39/qy_stages.csv)
@@ -27,6 +29,10 @@
 见 [ABC 目标与执行顺序](experiments/r39/README.md)、[历史与原始分母](experiments/r39/history.md) 和 [R38 同前缀勘误](experiments/r38/prefix_u.md)。原始 U12 与 M 递归表须按更正值解释。正式封存、实物接入及新采集仍关闭。旧版的计划与暂停只对应当时批次。
 
 ## 当前交接优先级
+
+先看 [ZK 新一轮六路](experiments/r39/zk_plan.md)。D57 开发组按签收继续。保持原 ABC 和 12 条件，各批结果、先导和追加诊断分开。
+
+## QY 交接基线
 
 QX 与 QY 均已结项，D57 原队列只查状态。先执行 python -B tools/r39/qy_audit.py，原受控环境可加 --private。主链与补充图合计 19 图，参照 [运行说明](experiments/r39/qy_runbook.md)。旧 qxdelta 分组错误，可引用的分根与区间为 qxscore/correct 和 held。实钟采用 qygpu，稳定性用 qyrepeat，不能从早先迟交版本或只从一次 3/24 判断通过。qygpu 使用 QX coupled，QY 返回命令修正仅离线验证。
 

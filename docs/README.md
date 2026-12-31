@@ -1,5 +1,7 @@
 # 先看当前问题，再查历史资料
 
+**AS-R39ZK0 · 2026-12-31**　[ZK 六路](../experiments/r39/zk_plan.md)已登记。沿用 ABC、三套历史模型与 12 条件交集，先区分动作尺度和共同漂移。仅开展 D57 开发仿真。
+
 **AS-R39QY2 · 2026-12-31**　[QX 与 QY 六路总结](../experiments/r39/qy_summary.md)。恢复反馈使沿面收益预报误差降低约 42%。软件实钟 48/48 次按期维持改令，跨未来双菜单各 1/24 完整，大幅均为零。已签收 19 图。三项定义不变，实物与外检未启动。
 
 [四格反馈归因](../experiments/r39/qx_cross.md) · [提前介入与主动辨识](../experiments/r39/qx_intervention.md) · [指令预报](../experiments/r39/qy_command.md) · [八格与误差分解](../experiments/r39/qy_factor.md) · [实钟及复验](../experiments/r39/qy_clock.md) · [复算和队列](../experiments/r39/qy_runbook.md) · [签收表](../experiments/r39/qy_stages.csv)
