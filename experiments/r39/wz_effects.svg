@@ -1,0 +1,598 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="864pt" height="720pt" viewBox="0 0 864 720" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <title>R39 command decisions</title>
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:title>R39 command decisions</dc:title>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.5, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 720
+L 864 720
+L 864 0
+L 0 0
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="patch_2">
+   <path d="M 43.2 84.24
+L 820.8 84.24
+L 820.8 83.232
+L 43.2 83.232
+z
+" style="fill: #e3ebf1"/>
+  </g>
+  <g id="patch_3">
+   <path d="M 216.864 233.28
+L 345.6 233.28
+L 345.6 217.44
+L 216.864 217.44
+z
+" style="fill: #e3ebf1"/>
+  </g>
+  <g id="patch_4">
+   <path d="M 216.864 233.28
+L 236.637542 233.28
+L 236.637542 217.44
+L 216.864 217.44
+z
+" style="fill: #306bbb"/>
+  </g>
+  <g id="patch_5">
+   <path d="M 216.864 266.4
+L 345.6 266.4
+L 345.6 250.56
+L 216.864 250.56
+z
+" style="fill: #e3ebf1"/>
+  </g>
+  <g id="patch_6">
+   <path d="M 216.864 266.4
+L 236.720319 266.4
+L 236.720319 250.56
+L 216.864 250.56
+z
+" style="fill: #007c72"/>
+  </g>
+  <g id="patch_7">
+   <path d="M 216.864 299.52
+L 345.6 299.52
+L 345.6 283.68
+L 216.864 283.68
+z
+" style="fill: #e3ebf1"/>
+  </g>
+  <g id="patch_8">
+   <path d="M 216.864 299.52
+L 220.666604 299.52
+L 220.666604 283.68
+L 216.864 283.68
+z
+" style="fill: #ba481a"/>
+  </g>
+  <g id="patch_9">
+   <path d="M 424.224 233.28
+L 552.96 233.28
+L 552.96 217.44
+L 424.224 217.44
+z
+" style="fill: #e3ebf1"/>
+  </g>
+  <g id="patch_10">
+   <path d="M 424.224 233.28
+L 444.874469 233.28
+L 444.874469 217.44
+L 424.224 217.44
+z
+" style="fill: #306bbb"/>
+  </g>
+  <g id="patch_11">
+   <path d="M 424.224 266.4
+L 552.96 266.4
+L 552.96 250.56
+L 424.224 250.56
+z
+" style="fill: #e3ebf1"/>
+  </g>
+  <g id="patch_12">
+   <path d="M 424.224 266.4
+L 437.494312 266.4
+L 437.494312 250.56
+L 424.224 250.56
+z
+" style="fill: #007c72"/>
+  </g>
+  <g id="patch_13">
+   <path d="M 424.224 299.52
+L 552.96 299.52
+L 552.96 283.68
+L 424.224 283.68
+z
+" style="fill: #e3ebf1"/>
+  </g>
+  <g id="patch_14">
+   <path d="M 424.224 299.52
+L 441.816865 299.52
+L 441.816865 283.68
+L 424.224 283.68
+z
+" style="fill: #ba481a"/>
+  </g>
+  <g id="patch_15">
+   <path d="M 631.584 233.28
+L 760.32 233.28
+L 760.32 217.44
+L 631.584 217.44
+z
+" style="fill: #e3ebf1"/>
+  </g>
+  <g id="patch_16">
+   <path d="M 631.584 233.28
+L 753.298375 233.28
+L 753.298375 217.44
+L 631.584 217.44
+z
+" style="fill: #306bbb"/>
+  </g>
+  <g id="patch_17">
+   <path d="M 631.584 266.4
+L 760.32 266.4
+L 760.32 250.56
+L 631.584 250.56
+z
+" style="fill: #e3ebf1"/>
+  </g>
+  <g id="patch_18">
+   <path d="M 631.584 266.4
+L 701.614 266.4
+L 701.614 250.56
+L 631.584 250.56
+z
+" style="fill: #007c72"/>
+  </g>
+  <g id="patch_19">
+   <path d="M 631.584 299.52
+L 760.32 299.52
+L 760.32 283.68
+L 631.584 283.68
+z
+" style="fill: #e3ebf1"/>
+  </g>
+  <g id="patch_20">
+   <path d="M 631.584 299.52
+L 673.11775 299.52
+L 673.11775 283.68
+L 631.584 283.68
+z
+" style="fill: #ba481a"/>
+  </g>
+  <g id="patch_21">
+   <path d="M 43.2 351.36
+L 820.8 351.36
+L 820.8 350.352
+L 43.2 350.352
+z
+" style="fill: #e3ebf1"/>
+  </g>
+  <g id="patch_22">
+   <path d="M 43.2 457.2
+L 191.844125 457.2
+L 191.844125 427.68
+L 43.2 427.68
+z
+" style="fill: #007c72"/>
+  </g>
+  <g id="patch_23">
+   <path d="M 193.572125 457.2
+L 332.733324 457.2
+L 332.733324 427.68
+L 193.572125 427.68
+z
+" style="fill: #306bbb"/>
+  </g>
+  <g id="patch_24">
+   <path d="M 334.461324 457.2
+L 819.072 457.2
+L 819.072 427.68
+L 334.461324 427.68
+z
+" style="fill: #ba481a"/>
+  </g>
+  <g id="patch_25">
+   <path d="M 222.912 539.28
+L 316.224 539.28
+L 316.224 509.04
+L 222.912 509.04
+z
+" style="fill: #66839e"/>
+  </g>
+  <g id="patch_26">
+   <path d="M 319.68 539.28
+L 412.992 539.28
+L 412.992 509.04
+L 319.68 509.04
+z
+" style="fill: #c4d1dd"/>
+  </g>
+  <g id="patch_27">
+   <path d="M 416.448 539.28
+L 509.76 539.28
+L 509.76 509.04
+L 416.448 509.04
+z
+" style="fill: #beccd9"/>
+  </g>
+  <g id="patch_28">
+   <path d="M 513.216 539.28
+L 606.528 539.28
+L 606.528 509.04
+L 513.216 509.04
+z
+" style="fill: #acbdcd"/>
+  </g>
+  <g id="patch_29">
+   <path d="M 609.984 539.28
+L 703.296 539.28
+L 703.296 509.04
+L 609.984 509.04
+z
+" style="fill: #b7c6d4"/>
+  </g>
+  <g id="patch_30">
+   <path d="M 706.752 539.28
+L 800.064 539.28
+L 800.064 509.04
+L 706.752 509.04
+z
+" style="fill: #b7c6d4"/>
+  </g>
+  <g id="patch_31">
+   <path d="M 222.912 576.72
+L 316.224 576.72
+L 316.224 546.48
+L 222.912 546.48
+z
+" style="fill: #1c466e"/>
+  </g>
+  <g id="patch_32">
+   <path d="M 319.68 576.72
+L 412.992 576.72
+L 412.992 546.48
+L 319.68 546.48
+z
+" style="fill: #bdcbd8"/>
+  </g>
+  <g id="patch_33">
+   <path d="M 416.448 576.72
+L 509.76 576.72
+L 509.76 546.48
+L 416.448 546.48
+z
+" style="fill: #b7c6d4"/>
+  </g>
+  <g id="patch_34">
+   <path d="M 513.216 576.72
+L 606.528 576.72
+L 606.528 546.48
+L 513.216 546.48
+z
+" style="fill: #d9e2eb"/>
+  </g>
+  <g id="patch_35">
+   <path d="M 609.984 576.72
+L 703.296 576.72
+L 703.296 546.48
+L 609.984 546.48
+z
+" style="fill: #aabbcb"/>
+  </g>
+  <g id="patch_36">
+   <path d="M 706.752 576.72
+L 800.064 576.72
+L 800.064 546.48
+L 706.752 546.48
+z
+" style="fill: #b9c8d6"/>
+  </g>
+  <g id="patch_37">
+   <path d="M 222.912 614.16
+L 316.224 614.16
+L 316.224 583.92
+L 222.912 583.92
+z
+" style="fill: #587896"/>
+  </g>
+  <g id="patch_38">
+   <path d="M 319.68 614.16
+L 412.992 614.16
+L 412.992 583.92
+L 319.68 583.92
+z
+" style="fill: #b2c2d1"/>
+  </g>
+  <g id="patch_39">
+   <path d="M 416.448 614.16
+L 509.76 614.16
+L 509.76 583.92
+L 416.448 583.92
+z
+" style="fill: #849cb3"/>
+  </g>
+  <g id="patch_40">
+   <path d="M 513.216 614.16
+L 606.528 614.16
+L 606.528 583.92
+L 513.216 583.92
+z
+" style="fill: #c7d3df"/>
+  </g>
+  <g id="patch_41">
+   <path d="M 609.984 614.16
+L 703.296 614.16
+L 703.296 583.92
+L 609.984 583.92
+z
+" style="fill: #b7c6d4"/>
+  </g>
+  <g id="patch_42">
+   <path d="M 706.752 614.16
+L 800.064 614.16
+L 800.064 583.92
+L 706.752 583.92
+z
+" style="fill: #ced9e3"/>
+  </g>
+  <g id="patch_43">
+   <path d="M 222.912 651.6
+L 316.224 651.6
+L 316.224 621.36
+L 222.912 621.36
+z
+" style="fill: #94a9bd"/>
+  </g>
+  <g id="patch_44">
+   <path d="M 319.68 651.6
+L 412.992 651.6
+L 412.992 621.36
+L 319.68 621.36
+z
+" style="fill: #bac8d6"/>
+  </g>
+  <g id="patch_45">
+   <path d="M 416.448 651.6
+L 509.76 651.6
+L 509.76 621.36
+L 416.448 621.36
+z
+" style="fill: #95aabe"/>
+  </g>
+  <g id="patch_46">
+   <path d="M 513.216 651.6
+L 606.528 651.6
+L 606.528 621.36
+L 513.216 621.36
+z
+" style="fill: #b2c2d1"/>
+  </g>
+  <g id="patch_47">
+   <path d="M 609.984 651.6
+L 703.296 651.6
+L 703.296 621.36
+L 609.984 621.36
+z
+" style="fill: #99adc0"/>
+  </g>
+  <g id="patch_48">
+   <path d="M 706.752 651.6
+L 800.064 651.6
+L 800.064 621.36
+L 706.752 621.36
+z
+" style="fill: #cfdae4"/>
+  </g>
+  <g id="text_1">
+   <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #007c72" x="43.2" y="30.839375" transform="rotate(-0 43.2 30.839375)">ACTUATORSCOPE     /     CONTROL-RELEVANT ERROR     /     DEVELOPMENT SIMULATION</text>
+  </g>
+  <g id="text_2">
+   <text style="font-weight: 700; font-size: 20px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #162d42" x="43.2" y="64.480625" transform="rotate(-0 43.2 64.480625)">Which forecasting errors change the control decision?</text>
+  </g>
+  <g id="text_3">
+   <text style="font-weight: 700; font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #162d42" x="43.2" y="117.623125" transform="rotate(-0 43.2 117.623125)">1    Hold level and action increment</text>
+  </g>
+  <g id="text_4">
+   <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #536c7c" x="43.2" y="141.995312" transform="rotate(-0 43.2 141.995312)">Across five commands, the common term accounts for 99.9904% of prediction error energy.</text>
+  </g>
+  <g id="text_5">
+   <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #536c7c" x="43.2" y="161.879375" transform="rotate(-0 43.2 161.879375)">The substitutions below use simulator truth for diagnosis on 144 systems. Smaller error rates are better.</text>
+  </g>
+  <g id="text_6">
+   <text style="font-weight: 700; font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #162d42" x="216.864" y="195.857344" transform="rotate(-0 216.864 195.857344)">Motor RMS</text>
+  </g>
+  <g id="text_7">
+   <text style="font-weight: 700; font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #306bbb" x="44.928" y="228.257344" transform="rotate(-0 44.928 228.257344)">Predict both</text>
+  </g>
+  <g id="text_8">
+   <text style="font-weight: 700; font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #162d42" x="395.712" y="228.257344" transform="rotate(-0 395.712 228.257344)">9.22%</text>
+  </g>
+  <g id="text_9">
+   <text style="font-weight: 700; font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #007c72" x="44.928" y="261.377344" transform="rotate(-0 44.928 261.377344)">True hold level</text>
+  </g>
+  <g id="text_10">
+   <text style="font-weight: 700; font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #162d42" x="395.712" y="261.377344" transform="rotate(-0 395.712 261.377344)">9.25%</text>
+  </g>
+  <g id="text_11">
+   <text style="font-weight: 700; font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #ba481a" x="44.928" y="294.497344" transform="rotate(-0 44.928 294.497344)">True increment</text>
+  </g>
+  <g id="text_12">
+   <text style="font-weight: 700; font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #162d42" x="395.712" y="294.497344" transform="rotate(-0 395.712 294.497344)">1.77%</text>
+  </g>
+  <g id="text_13">
+   <text style="font-weight: 700; font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #162d42" x="424.224" y="195.857344" transform="rotate(-0 424.224 195.857344)">Motor peaks</text>
+  </g>
+  <g id="text_14">
+   <text style="font-weight: 700; font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #162d42" x="603.072" y="228.257344" transform="rotate(-0 603.072 228.257344)">9.62%</text>
+  </g>
+  <g id="text_15">
+   <text style="font-weight: 700; font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #162d42" x="603.072" y="261.377344" transform="rotate(-0 603.072 261.377344)">6.18%</text>
+  </g>
+  <g id="text_16">
+   <text style="font-weight: 700; font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #162d42" x="603.072" y="294.497344" transform="rotate(-0 603.072 294.497344)">8.20%</text>
+  </g>
+  <g id="text_17">
+   <text style="font-weight: 700; font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #162d42" x="631.584" y="195.816328" transform="rotate(-0 631.584 195.816328)">Any motor violation</text>
+  </g>
+  <g id="text_18">
+   <text style="font-weight: 700; font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #162d42" x="810.432" y="228.257344" transform="rotate(-0 810.432 228.257344)">56.73%</text>
+  </g>
+  <g id="text_19">
+   <text style="font-weight: 700; font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #162d42" x="810.432" y="261.377344" transform="rotate(-0 810.432 261.377344)">32.64%</text>
+  </g>
+  <g id="text_20">
+   <text style="font-weight: 700; font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #162d42" x="810.432" y="294.497344" transform="rotate(-0 810.432 294.497344)">19.36%</text>
+  </g>
+  <g id="text_21">
+   <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #536c7c" x="43.2" y="329.639375" transform="rotate(-0 43.2 329.639375)">Bar scale 0–60%. The first two columns average individual errors. The third tests a joint event.</text>
+  </g>
+  <g id="text_22">
+   <text style="font-weight: 700; font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #162d42" x="43.2" y="386.183125" transform="rotate(-0 43.2 386.183125)">2    What still fails when the motion and force task passes?</text>
+  </g>
+  <g id="text_23">
+   <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #536c7c" x="43.2" y="412.715312" transform="rotate(-0 43.2 412.715312)">Joint scenarios (WA)    ·    1,152 systems    ·    574 pass the task under all 12 conditions</text>
+  </g>
+  <g id="text_24">
+   <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="118.386063" y="445.559375" transform="rotate(-0 118.386063 445.559375)">111  full passes</text>
+  </g>
+  <g id="text_25">
+   <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="264.016725" y="445.559375" transform="rotate(-0 264.016725 445.559375)">104  one violation</text>
+  </g>
+  <g id="text_26">
+   <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="577.630662" y="445.559375" transform="rotate(-0 577.630662 445.559375)">359  multiple violations</text>
+  </g>
+  <g id="text_27">
+   <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #162d42" x="43.2" y="491.152344" transform="rotate(-0 43.2 491.152344)">Affected systems</text>
+  </g>
+  <g id="text_28">
+   <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #536c7c" x="269.568" y="492.359375" transform="rotate(-0 269.568 492.359375)">Joint 1</text>
+  </g>
+  <g id="text_29">
+   <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #536c7c" x="366.336" y="492.359375" transform="rotate(-0 366.336 492.359375)">Joint 2</text>
+  </g>
+  <g id="text_30">
+   <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #536c7c" x="463.104" y="492.359375" transform="rotate(-0 463.104 492.359375)">Joint 3</text>
+  </g>
+  <g id="text_31">
+   <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #536c7c" x="559.872" y="492.359375" transform="rotate(-0 559.872 492.359375)">Joint 4</text>
+  </g>
+  <g id="text_32">
+   <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #536c7c" x="656.64" y="492.359375" transform="rotate(-0 656.64 492.359375)">Joint 5</text>
+  </g>
+  <g id="text_33">
+   <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #536c7c" x="753.408" y="492.359375" transform="rotate(-0 753.408 492.359375)">Joint 6</text>
+  </g>
+  <g id="text_34">
+   <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #162d42" x="43.2" y="527.195312" transform="rotate(-0 43.2 527.195312)">Current RMS</text>
+  </g>
+  <g id="text_35">
+   <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="269.568" y="527.195312" transform="rotate(-0 269.568 527.195312)">126</text>
+  </g>
+  <g id="text_36">
+   <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162d42" x="366.336" y="527.195312" transform="rotate(-0 366.336 527.195312)">40</text>
+  </g>
+  <g id="text_37">
+   <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162d42" x="463.104" y="527.195312" transform="rotate(-0 463.104 527.195312)">45</text>
+  </g>
+  <g id="text_38">
+   <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162d42" x="559.872" y="527.195312" transform="rotate(-0 559.872 527.195312)">62</text>
+  </g>
+  <g id="text_39">
+   <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162d42" x="656.64" y="527.195312" transform="rotate(-0 656.64 527.195312)">52</text>
+  </g>
+  <g id="text_40">
+   <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162d42" x="753.408" y="527.195312" transform="rotate(-0 753.408 527.195312)">52</text>
+  </g>
+  <g id="text_41">
+   <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #162d42" x="43.2" y="564.635312" transform="rotate(-0 43.2 564.635312)">Shaft torque RMS</text>
+  </g>
+  <g id="text_42">
+   <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="269.568" y="564.635312" transform="rotate(-0 269.568 564.635312)">193</text>
+  </g>
+  <g id="text_43">
+   <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162d42" x="366.336" y="564.635312" transform="rotate(-0 366.336 564.635312)">46</text>
+  </g>
+  <g id="text_44">
+   <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162d42" x="463.104" y="564.635312" transform="rotate(-0 463.104 564.635312)">52</text>
+  </g>
+  <g id="text_45">
+   <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162d42" x="559.872" y="564.635312" transform="rotate(-0 559.872 564.635312)">21</text>
+  </g>
+  <g id="text_46">
+   <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162d42" x="656.64" y="564.635312" transform="rotate(-0 656.64 564.635312)">64</text>
+  </g>
+  <g id="text_47">
+   <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162d42" x="753.408" y="564.635312" transform="rotate(-0 753.408 564.635312)">50</text>
+  </g>
+  <g id="text_48">
+   <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #162d42" x="43.2" y="602.075312" transform="rotate(-0 43.2 602.075312)">Peak current</text>
+  </g>
+  <g id="text_49">
+   <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="269.568" y="602.075312" transform="rotate(-0 269.568 602.075312)">138</text>
+  </g>
+  <g id="text_50">
+   <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162d42" x="366.336" y="602.075312" transform="rotate(-0 366.336 602.075312)">56</text>
+  </g>
+  <g id="text_51">
+   <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162d42" x="463.104" y="602.075312" transform="rotate(-0 463.104 602.075312)">98</text>
+  </g>
+  <g id="text_52">
+   <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162d42" x="559.872" y="602.075312" transform="rotate(-0 559.872 602.075312)">37</text>
+  </g>
+  <g id="text_53">
+   <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162d42" x="656.64" y="602.075312" transform="rotate(-0 656.64 602.075312)">52</text>
+  </g>
+  <g id="text_54">
+   <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162d42" x="753.408" y="602.075312" transform="rotate(-0 753.408 602.075312)">31</text>
+  </g>
+  <g id="text_55">
+   <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #162d42" x="43.2" y="639.515312" transform="rotate(-0 43.2 639.515312)">Peak shaft torque</text>
+  </g>
+  <g id="text_56">
+   <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162d42" x="269.568" y="639.515312" transform="rotate(-0 269.568 639.515312)">84</text>
+  </g>
+  <g id="text_57">
+   <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162d42" x="366.336" y="639.515312" transform="rotate(-0 366.336 639.515312)">49</text>
+  </g>
+  <g id="text_58">
+   <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162d42" x="463.104" y="639.515312" transform="rotate(-0 463.104 639.515312)">83</text>
+  </g>
+  <g id="text_59">
+   <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162d42" x="559.872" y="639.515312" transform="rotate(-0 559.872 639.515312)">56</text>
+  </g>
+  <g id="text_60">
+   <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162d42" x="656.64" y="639.515312" transform="rotate(-0 656.64 639.515312)">79</text>
+  </g>
+  <g id="text_61">
+   <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #162d42" x="753.408" y="639.515312" transform="rotate(-0 753.408 639.515312)">30</text>
+  </g>
+  <g id="text_62">
+   <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #536c7c" x="43.2" y="675.239375" transform="rotate(-0 43.2 675.239375)">Each cell counts systems with increased motor burden. A system may fail more than one metric.</text>
+  </g>
+  <g id="text_63">
+   <text style="font-size: 9.6px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #536c7c" x="43.2" y="696.009" transform="rotate(-0 43.2 696.009)">Panel 1 uses WJ. Panel 2 pools eight paired panels sharing the same WA policy, with each system counted once.</text>
+  </g>
+ </g>
+</svg>

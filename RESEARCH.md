@@ -1,8 +1,8 @@
 # 在未知驱动与负载下改善运动和作用控制
 
-**AS-R39WJ3 · 2027-01-01**　[五套实际参考](experiments/r39/wj_errors.md)发令共同误差占 99.99043%。真实增量比真实保持水平更能纠正机电均方，峰值相反。[连续控制](experiments/r39/wk_confirm.md)换测量仍不稳定。[低层中心化](experiments/r39/wo_paired.md)改善了部分任务读数，未提高完整交集。
+**AS-R39WZ1 · 2027-01-01**　[W 轮六路总结](experiments/r39/wz_summary.md) · [跨九组比较](experiments/r39/wz_pool.md) · [复算与失败](experiments/r39/wz_runbook.md) · [近邻论文](experiments/r39/wz_prior.md)。共同项支配总误差，动作增量主导机电均方误判。估力与状态读出改善，完整控制仍未稳定超过简单缩步。所有结果为开发仿真。
 
-**AS-R39ZZ1 · 2026-12-31**　[六路结论](experiments/r39/zz_summary.md)与[受控复核](experiments/r39/zz_runbook.md)。Z 系列开发仿真已结束。共同命令误差 99.98292%，B 缩小了动作力差误差。四批同配置完整 37/576，未见驱动 12/288，尚未稳定胜过宽基。A 额外探测未获沿面净收益支持。
+**AS-R39ZZ1 · 2026-12-31　历史结果**　[六路结论](experiments/r39/zz_summary.md)与[受控复核](experiments/r39/zz_runbook.md)。Z 系列开发仿真已结束。共同命令误差 99.98292%，B 缩小了动作力差误差。四批同配置完整 37/576，未见驱动 12/288，尚未稳定胜过宽基。A 额外探测未获沿面净收益支持。
 
 **AS-R39QY2 · 2026-12-31　历史结果**　[QX 与 QY 六路总结](experiments/r39/qy_summary.md)。恢复反馈使沿面收益预报误差降低约 42%。软件实钟 48/48 次按期维持改令，跨未来双菜单各 1/24 完整，大幅均为零。已签收 19 图。三项定义不变，实物与外检未启动。
 

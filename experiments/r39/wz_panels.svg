@@ -1,0 +1,433 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="835.2pt" height="662.4pt" viewBox="0 0 835.2 662.4" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <title>ActuatorScope strict control comparisons</title>
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:title>ActuatorScope strict control comparisons</dc:title>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.5, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 662.4
+L 835.2 662.4
+L 835.2 0
+L 0 0
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="patch_2">
+   <path d="M 40.0896 82.8
+L 795.1104 82.8
+L 795.1104 81.8064
+L 40.0896 81.8064
+z
+" style="fill: #e2e9ee"/>
+  </g>
+  <g id="patch_3">
+   <path d="M 238.032 202.6944
+L 548.7264 202.6944
+L 548.7264 186.7968
+L 238.032 186.7968
+z
+" style="fill: #e2e9ee"/>
+  </g>
+  <g id="patch_4">
+   <path d="M 238.032 202.6944
+L 528.852881 202.6944
+L 528.852881 186.7968
+L 238.032 186.7968
+z
+" style="fill: #00796d"/>
+  </g>
+  <g id="patch_5">
+   <path d="M 541.747912 202.6944
+L 548.7264 202.6944
+L 548.7264 186.7968
+L 541.747912 186.7968
+z
+" style="fill: #be4e22"/>
+  </g>
+  <g id="patch_6">
+   <path d="M 238.032 235.8144
+L 548.7264 235.8144
+L 548.7264 219.9168
+L 238.032 219.9168
+z
+" style="fill: #e2e9ee"/>
+  </g>
+  <g id="patch_7">
+   <path d="M 238.032 235.8144
+L 484.099537 235.8144
+L 484.099537 219.9168
+L 238.032 219.9168
+z
+" style="fill: #00796d"/>
+  </g>
+  <g id="patch_8">
+   <path d="M 548.7264 235.8144
+L 548.7264 235.8144
+L 548.7264 219.9168
+L 548.7264 219.9168
+z
+" style="fill: #be4e22"/>
+  </g>
+  <g id="patch_9">
+   <path d="M 238.032 268.9344
+L 548.7264 268.9344
+L 548.7264 253.0368
+L 238.032 253.0368
+z
+" style="fill: #e2e9ee"/>
+  </g>
+  <g id="patch_10">
+   <path d="M 238.032 268.9344
+L 528.701175 268.9344
+L 528.701175 253.0368
+L 238.032 253.0368
+z
+" style="fill: #00796d"/>
+  </g>
+  <g id="patch_11">
+   <path d="M 548.7264 268.9344
+L 548.7264 268.9344
+L 548.7264 253.0368
+L 548.7264 253.0368
+z
+" style="fill: #be4e22"/>
+  </g>
+  <g id="patch_12">
+   <path d="M 238.032 302.0544
+L 548.7264 302.0544
+L 548.7264 286.1568
+L 238.032 286.1568
+z
+" style="fill: #e2e9ee"/>
+  </g>
+  <g id="patch_13">
+   <path d="M 238.032 302.0544
+L 528.701175 302.0544
+L 528.701175 286.1568
+L 238.032 286.1568
+z
+" style="fill: #00796d"/>
+  </g>
+  <g id="patch_14">
+   <path d="M 548.7264 302.0544
+L 548.7264 302.0544
+L 548.7264 286.1568
+L 548.7264 286.1568
+z
+" style="fill: #be4e22"/>
+  </g>
+  <g id="patch_15">
+   <path d="M 40.0896 338.4864
+L 51.7824 338.4864
+L 51.7824 322.5888
+L 40.0896 322.5888
+z
+" style="fill: #00796d"/>
+  </g>
+  <g id="patch_16">
+   <path d="M 222.1632 338.4864
+L 233.856 338.4864
+L 233.856 322.5888
+L 222.1632 322.5888
+z
+" style="fill: #e2e9ee"/>
+  </g>
+  <g id="patch_17">
+   <path d="M 527.8464 338.4864
+L 539.5392 338.4864
+L 539.5392 322.5888
+L 527.8464 322.5888
+z
+" style="fill: #be4e22"/>
+  </g>
+  <g id="patch_18">
+   <path d="M 40.0896 354.384
+L 795.1104 354.384
+L 795.1104 353.3904
+L 40.0896 353.3904
+z
+" style="fill: #e2e9ee"/>
+  </g>
+  <g id="patch_19">
+   <path d="M 231.3504 475.6032
+L 521.1648 475.6032
+L 521.1648 459.7056
+L 231.3504 459.7056
+z
+" style="fill: #e2e9ee"/>
+  </g>
+  <g id="patch_20">
+   <path d="M 231.3504 475.6032
+L 376.2576 475.6032
+L 376.2576 459.7056
+L 231.3504 459.7056
+z
+" style="fill: #2a67aa"/>
+  </g>
+  <g id="patch_21">
+   <path d="M 231.3504 475.6032
+L 260.33184 475.6032
+L 260.33184 459.7056
+L 231.3504 459.7056
+z
+" style="fill: #00796d"/>
+  </g>
+  <g id="patch_22">
+   <path d="M 231.3504 509.3856
+L 521.1648 509.3856
+L 521.1648 493.488
+L 231.3504 493.488
+z
+" style="fill: #e2e9ee"/>
+  </g>
+  <g id="patch_23">
+   <path d="M 231.3504 509.3856
+L 419.72976 509.3856
+L 419.72976 493.488
+L 231.3504 493.488
+z
+" style="fill: #2a67aa"/>
+  </g>
+  <g id="patch_24">
+   <path d="M 231.3504 509.3856
+L 274.82256 509.3856
+L 274.82256 493.488
+L 231.3504 493.488
+z
+" style="fill: #00796d"/>
+  </g>
+  <g id="patch_25">
+   <path d="M 231.3504 543.168
+L 521.1648 543.168
+L 521.1648 527.2704
+L 231.3504 527.2704
+z
+" style="fill: #e2e9ee"/>
+  </g>
+  <g id="patch_26">
+   <path d="M 231.3504 543.168
+L 477.69264 543.168
+L 477.69264 527.2704
+L 231.3504 527.2704
+z
+" style="fill: #2a67aa"/>
+  </g>
+  <g id="patch_27">
+   <path d="M 231.3504 543.168
+L 269.99232 543.168
+L 269.99232 527.2704
+L 231.3504 527.2704
+z
+" style="fill: #00796d"/>
+  </g>
+  <g id="patch_28">
+   <path d="M 231.3504 576.9504
+L 521.1648 576.9504
+L 521.1648 561.0528
+L 231.3504 561.0528
+z
+" style="fill: #e2e9ee"/>
+  </g>
+  <g id="patch_29">
+   <path d="M 231.3504 576.9504
+L 477.69264 576.9504
+L 477.69264 561.0528
+L 231.3504 561.0528
+z
+" style="fill: #2a67aa"/>
+  </g>
+  <g id="patch_30">
+   <path d="M 231.3504 576.9504
+L 294.14352 576.9504
+L 294.14352 561.0528
+L 231.3504 561.0528
+z
+" style="fill: #00796d"/>
+  </g>
+  <g id="text_1">
+   <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #00796d" x="40.0896" y="29.255375" transform="rotate(-0 40.0896 29.255375)">ACTUATORSCOPE     /     R39     /     DEVELOPMENT SIMULATION</text>
+  </g>
+  <g id="text_2">
+   <text style="font-weight: 700; font-size: 18px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #172d40" x="40.0896" y="63.187762" transform="rotate(-0 40.0896 63.187762)">How often did control improve under every tested condition?</text>
+  </g>
+  <g id="text_3">
+   <text style="font-weight: 700; font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #172d40" x="40.0896" y="111.117237" transform="rotate(-0 40.0896 111.117237)">1     Single actuator    ·    2,048 apparatuses</text>
+  </g>
+  <g id="text_4">
+   <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #52697b" x="40.0896" y="135.901775" transform="rotate(-0 40.0896 135.901775)">24 unknown settings × 8 noise draws. A pass requires better tracking and no increase in drive RMS or peak.</text>
+  </g>
+  <g id="text_5">
+   <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #52697b" x="603.8496" y="166.372175" transform="rotate(-0 603.8496 166.372175)">Passed</text>
+  </g>
+  <g id="text_6">
+   <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #52697b" x="689.04" y="166.372175" transform="rotate(-0 689.04 166.372175)">Worse</text>
+  </g>
+  <g id="text_7">
+   <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #52697b" x="792.6048" y="166.372175" transform="rotate(-0 792.6048 166.372175)">Gain (mrad)</text>
+  </g>
+  <g id="text_8">
+   <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #52697b" x="238.032" y="166.372175" transform="rotate(-0 238.032 166.372175)">Share of apparatuses</text>
+  </g>
+  <g id="text_9">
+   <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #172d40" x="40.0896" y="197.642944" transform="rotate(-0 40.0896 197.642944)">Initial 27-point screen</text>
+  </g>
+  <g id="text_10">
+   <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #00796d" x="603.8496" y="197.780912" transform="rotate(-0 603.8496 197.780912)">1,917</text>
+  </g>
+  <g id="text_11">
+   <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #be4e22" x="689.04" y="197.780912" transform="rotate(-0 689.04 197.780912)">46</text>
+  </g>
+  <g id="text_12">
+   <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #172d40" x="792.6048" y="197.780912" transform="rotate(-0 792.6048 197.780912)">4.772</text>
+  </g>
+  <g id="text_13">
+   <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #172d40" x="40.0896" y="230.762944" transform="rotate(-0 40.0896 230.762944)">Expanded, fallback only</text>
+  </g>
+  <g id="text_14">
+   <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #00796d" x="603.8496" y="230.900913" transform="rotate(-0 603.8496 230.900913)">1,622</text>
+  </g>
+  <g id="text_15">
+   <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #be4e22" x="689.04" y="230.900913" transform="rotate(-0 689.04 230.900913)">0</text>
+  </g>
+  <g id="text_16">
+   <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #172d40" x="792.6048" y="230.900913" transform="rotate(-0 792.6048 230.900913)">4.147</text>
+  </g>
+  <g id="text_17">
+   <text style="font-weight: 700; font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #172d40" x="40.0896" y="263.882944" transform="rotate(-0 40.0896 263.882944)">Expanded, replan</text>
+  </g>
+  <g id="text_18">
+   <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #00796d" x="603.8496" y="264.020912" transform="rotate(-0 603.8496 264.020912)">1,916</text>
+  </g>
+  <g id="text_19">
+   <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #be4e22" x="689.04" y="264.020912" transform="rotate(-0 689.04 264.020912)">0</text>
+  </g>
+  <g id="text_20">
+   <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #172d40" x="792.6048" y="264.020912" transform="rotate(-0 792.6048 264.020912)">4.670</text>
+  </g>
+  <g id="text_21">
+   <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #172d40" x="40.0896" y="297.002944" transform="rotate(-0 40.0896 297.002944)">Replan + stop update</text>
+  </g>
+  <g id="text_22">
+   <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #00796d" x="603.8496" y="297.140913" transform="rotate(-0 603.8496 297.140913)">1,916</text>
+  </g>
+  <g id="text_23">
+   <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #be4e22" x="689.04" y="297.140913" transform="rotate(-0 689.04 297.140913)">0</text>
+  </g>
+  <g id="text_24">
+   <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #172d40" x="792.6048" y="297.140913" transform="rotate(-0 792.6048 297.140913)">4.699</text>
+  </g>
+  <g id="text_25">
+   <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #52697b" x="59.2992" y="333.159006" transform="rotate(-0 59.2992 333.159006)">Passed all 192</text>
+  </g>
+  <g id="text_26">
+   <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #52697b" x="241.3728" y="333.159006" transform="rotate(-0 241.3728 333.159006)">Within limits, no strict gain</text>
+  </g>
+  <g id="text_27">
+   <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #52697b" x="547.056" y="333.159006" transform="rotate(-0 547.056 333.159006)">Worse in at least one condition</text>
+  </g>
+  <g id="text_28">
+   <text style="font-weight: 700; font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #172d40" x="40.0896" y="385.350838" transform="rotate(-0 40.0896 385.350838)">2     Six-axis contact    ·    432 systems</text>
+  </g>
+  <g id="text_29">
+   <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #52697b" x="40.0896" y="409.472975" transform="rotate(-0 40.0896 409.472975)">3 history models × 2 integration settings per noise draw. All 24 motor constraints are checked individually.</text>
+  </g>
+  <g id="text_30">
+   <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #2a67aa" x="580.464" y="439.280975" transform="rotate(-0 580.464 439.280975)">First 12</text>
+  </g>
+  <g id="text_31">
+   <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #00796d" x="671.5008" y="439.280975" transform="rotate(-0 671.5008 439.280975)">All 60</text>
+  </g>
+  <g id="text_32">
+   <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #be4e22" x="792.6048" y="439.280975" transform="rotate(-0 792.6048 439.280975)">Burden &gt;5%</text>
+  </g>
+  <g id="text_33">
+   <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #52697b" x="231.3504" y="439.241913" transform="rotate(-0 231.3504 439.241913)">Systems passing every condition</text>
+  </g>
+  <g id="text_34">
+   <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #172d40" x="40.0896" y="470.551744" transform="rotate(-0 40.0896 470.551744)">Wide basis</text>
+  </g>
+  <g id="text_35">
+   <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #2a67aa" x="580.464" y="470.689712" transform="rotate(-0 580.464 470.689712)">30</text>
+  </g>
+  <g id="text_36">
+   <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #00796d" x="671.5008" y="470.689712" transform="rotate(-0 671.5008 470.689712)">6</text>
+  </g>
+  <g id="text_37">
+   <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #be4e22" x="792.6048" y="470.689712" transform="rotate(-0 792.6048 470.689712)">38</text>
+  </g>
+  <g id="text_38">
+   <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #172d40" x="40.0896" y="504.334144" transform="rotate(-0 40.0896 504.334144)">Original 60-D</text>
+  </g>
+  <g id="text_39">
+   <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #2a67aa" x="580.464" y="504.472112" transform="rotate(-0 580.464 504.472112)">39</text>
+  </g>
+  <g id="text_40">
+   <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #00796d" x="671.5008" y="504.472112" transform="rotate(-0 671.5008 504.472112)">9</text>
+  </g>
+  <g id="text_41">
+   <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #be4e22" x="792.6048" y="504.472112" transform="rotate(-0 792.6048 504.472112)">28</text>
+  </g>
+  <g id="text_42">
+   <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #172d40" x="40.0896" y="538.116544" transform="rotate(-0 40.0896 538.116544)">Scaled to 0.36</text>
+  </g>
+  <g id="text_43">
+   <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #2a67aa" x="580.464" y="538.254512" transform="rotate(-0 580.464 538.254512)">51</text>
+  </g>
+  <g id="text_44">
+   <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #00796d" x="671.5008" y="538.254512" transform="rotate(-0 671.5008 538.254512)">8</text>
+  </g>
+  <g id="text_45">
+   <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #be4e22" x="792.6048" y="538.254512" transform="rotate(-0 792.6048 538.254512)">6</text>
+  </g>
+  <g id="text_46">
+   <text style="font-weight: 700; font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #172d40" x="40.0896" y="571.898944" transform="rotate(-0 40.0896 571.898944)">Joint scenarios, 0.65</text>
+  </g>
+  <g id="text_47">
+   <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #2a67aa" x="580.464" y="572.036912" transform="rotate(-0 580.464 572.036912)">51</text>
+  </g>
+  <g id="text_48">
+   <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #00796d" x="671.5008" y="572.036912" transform="rotate(-0 671.5008 572.036912)">13</text>
+  </g>
+  <g id="text_49">
+   <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #be4e22" x="792.6048" y="572.036912" transform="rotate(-0 792.6048 572.036912)">21</text>
+  </g>
+  <g id="text_50">
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #52697b" x="231.3504" y="596.656237" transform="rotate(-0 231.3504 596.656237)">0</text>
+  </g>
+  <g id="text_51">
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #52697b" x="303.804" y="596.656237" transform="rotate(-0 303.804 596.656237)">15</text>
+  </g>
+  <g id="text_52">
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #52697b" x="376.2576" y="596.656237" transform="rotate(-0 376.2576 596.656237)">30</text>
+  </g>
+  <g id="text_53">
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #52697b" x="448.7112" y="596.656237" transform="rotate(-0 448.7112 596.656237)">45</text>
+  </g>
+  <g id="text_54">
+   <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #52697b" x="521.1648" y="596.656237" transform="rotate(-0 521.1648 596.656237)">60</text>
+  </g>
+  <g id="text_55">
+   <text style="font-size: 9.4px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #52697b" x="40.0896" y="623.925012" transform="rotate(-0 40.0896 623.925012)">Gain in panel 1 is mean angular RMS reduction. In panel 2, green marks the subset passing all 60 conditions.</text>
+  </g>
+  <g id="text_56">
+   <text style="font-size: 9.4px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #52697b" x="40.0896" y="642.472212" transform="rotate(-0 40.0896 642.472212)">Burden counts systems with an increase above 5% on any of the eight additional draws. Conditions share systems.</text>
+  </g>
+ </g>
+</svg>
