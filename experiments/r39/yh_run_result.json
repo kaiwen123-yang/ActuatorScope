@@ -1,0 +1,13 @@
+{
+  "conditions": 60480,
+  "joint": 22,
+  "methods": 35,
+  "n": 144,
+  "novel": 7,
+  "primary": "robust",
+  "roots": [
+    4430031,
+    4430032
+  ],
+  "task": 85
+}
