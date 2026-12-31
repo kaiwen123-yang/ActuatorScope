@@ -1,0 +1,20 @@
+{
+  "arms": [
+    "natural",
+    "positive",
+    "small",
+    "large",
+    "p65x1"
+  ],
+  "burden_first": "all_I1_rms",
+  "calls": 23040,
+  "fields": 63,
+  "methods": [
+    "known_read",
+    "known_mask",
+    "estimated_read",
+    "estimated_mask"
+  ],
+  "n": 96,
+  "selected": "p65x1"
+}
