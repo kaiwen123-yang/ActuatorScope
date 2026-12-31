@@ -1,6 +1,6 @@
 # ActuatorScope 协作约定
 
-**AS-R39YA0 · 2027-01-01**　[Y 轮研究安排](experiments/r39/ya_plan.md) · [直接发令干预](experiments/r39/ya_equation.md) · [分路误差](experiments/r39/ya_diff_errors.csv)。同一组 600 父完成 460,800 次发令扰动，正在区分电机、反馈和共同工作点。仅开发仿真。
+**AS-R39YA1 · 2027-01-01**　[Y 轮安排](experiments/r39/ya_plan.md) · [原始方向与实际风险](experiments/r39/ya_risk.md)。对同一批定向试探，旧物理参考预演放行 2,304 个，真实增负 1,720 个。直接改令后可行域明显变化。保留 B 核心和原有三点。
 
 **AS-R39WZ1 · 2027-01-01**　[W 轮六路总结](experiments/r39/wz_summary.md) · [跨九组比较](experiments/r39/wz_pool.md) · [复算与失败](experiments/r39/wz_runbook.md) · [近邻论文](experiments/r39/wz_prior.md)。共同项支配总误差，动作增量主导机电均方误判。估力与状态读出改善，完整控制仍未稳定超过简单缩步。所有结果为开发仿真。
 
