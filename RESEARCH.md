@@ -1,6 +1,6 @@
 # 在未知驱动与负载下改善运动和作用控制
 
-**AS-R39WE1 · 2026-12-31**　[四包预测结果](experiments/r39/we_results.md)中速度略改善，动作差及控制收益尚未建立。另在[参数不确定性对照](experiments/r39/wf_protocol.md)中同步比较主动准备、读出和可行控制。
+**AS-R39WF0 · 2026-12-31**　[不确定装置的受控执行](experiments/r39/wf_run.md)、[多轴配对评分](experiments/r39/wv_dependence.md)和[六轴新组](experiments/r39/wd_protocol.md)按签收推进。只计历史已读回的结果。
 
 **AS-R39ZZ1 · 2026-12-31**　[六路结论](experiments/r39/zz_summary.md)与[受控复核](experiments/r39/zz_runbook.md)。Z 系列开发仿真已结束。共同命令误差 99.98292%，B 缩小了动作力差误差。四批同配置完整 37/576，未见驱动 12/288，尚未稳定胜过宽基。A 额外探测未获沿面净收益支持。
 
