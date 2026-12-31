@@ -1,6 +1,6 @@
 # ActuatorScope
 
-**AS-R39WS2 · 2027-01-01**　[主动信息上界](experiments/r39/ws7_explanation.md)在 27 种模型内的第七包阶段平均 6.66×10⁻⁶ mrad。它只约束改变观测质量的部分。[逐包时钟](experiments/r39/ws7_clock.md)在 4,708 条控制上与原选择一致，仍为单轴软件证据。
+**AS-R39WJ3 · 2027-01-01**　[五套实际参考](experiments/r39/wj_errors.md)发令共同误差占 99.99043%。真实增量比真实保持水平更能纠正机电均方，峰值相反。[连续控制](experiments/r39/wk_confirm.md)换测量仍不稳定。[低层中心化](experiments/r39/wo_paired.md)改善了部分任务读数，未提高完整交集。
 
 **AS-R39ZZ1 · 2026-12-31**　[六路结论](experiments/r39/zz_summary.md)与[受控复核](experiments/r39/zz_runbook.md)。Z 系列开发仿真已结束。共同命令误差 99.98292%，B 缩小了动作力差误差。四批同配置完整 37/576，未见驱动 12/288，尚未稳定胜过宽基。A 额外探测未获沿面净收益支持。
 
