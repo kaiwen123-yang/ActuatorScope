@@ -1,6 +1,6 @@
 # ActuatorScope 协作约定
 
-**AS-R39YE0 · 2027-01-01**　[B 的峰值误差](experiments/r39/yd_peak.md) · [六轴闭环](experiments/r39/yc_authority.md) · [A 的首次反转](experiments/r39/ye_protocol.md)。冻结 2,048 个新单轴开发系统的原准备，比较在第 3 包后决定反转的主动取证和相同时限的自然调整。
+**AS-R39YF0 · 2027-01-01**　[发令闭环](experiments/r39/yc_authority.md) · [B 的峰时竞争](experiments/r39/yd_peak.md) · [报文之间的峰](experiments/r39/yf_prefix.md) · [主动反转](experiments/r39/ye_protocol.md)。历史峰能否改变的判断改进后，具体增负方向仍可能错。
 
 **AS-R39WZ1 · 2027-01-01**　[W 轮六路总结](experiments/r39/wz_summary.md) · [跨九组比较](experiments/r39/wz_pool.md) · [复算与失败](experiments/r39/wz_runbook.md) · [近邻论文](experiments/r39/wz_prior.md)。共同项支配总误差，动作增量主导机电均方误判。估力与状态读出改善，完整控制仍未稳定超过简单缩步。所有结果为开发仿真。
 
