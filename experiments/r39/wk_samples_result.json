@@ -1,0 +1,12 @@
+{
+  "calls": 109408,
+  "checks": 47,
+  "delta": 3.922101358966312e-17,
+  "disagreement": 0,
+  "gap": 0.0,
+  "logical": 109872,
+  "n": 429,
+  "replay": 2289,
+  "reused": 3,
+  "taps": 0
+}
