@@ -1,0 +1,10 @@
+{
+  "calls": 1344,
+  "closure": 1.484923295436147e-14,
+  "maxgap": 0.0,
+  "oracle": true,
+  "parent": 44,
+  "programs": 16,
+  "replay": 36,
+  "root": 4280031
+}

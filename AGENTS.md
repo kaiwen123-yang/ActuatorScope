@@ -1,6 +1,6 @@
 # ActuatorScope 协作约定
 
-**AS-R39WN0 · 2026-12-31**　[两次决定](experiments/r39/wm_results.md)在新六轴组完整 13/144，晚期对照 14/144。[全程费用复核](experiments/r39/wn_results.md)找出第五轴漏报，局部追加修订仍未挽回。已另行分散几何计算复测时钟。
+**AS-R39WO1 · 2026-12-31**　[八格交叉](experiments/r39/ws_cross.md)在第 44 父只更换基准发令时，第五轴电流方向余弦由 0.024 升到 0.682。[晚段控制](experiments/r39/wo_results.md)仍能修正，但须区分特权方向与可用预测。[分散几何计算](experiments/r39/wp_clock.md)后低层超时 0/7,168，早期仍未实际改令。
 
 **AS-R39ZZ1 · 2026-12-31**　[六路结论](experiments/r39/zz_summary.md)与[受控复核](experiments/r39/zz_runbook.md)。Z 系列开发仿真已结束。共同命令误差 99.98292%，B 缩小了动作力差误差。四批同配置完整 37/576，未见驱动 12/288，尚未稳定胜过宽基。A 额外探测未获沿面净收益支持。
 

@@ -1,0 +1,23 @@
+{
+  "actual_directional_rad": 4.763132521578156e-06,
+  "clips": 0,
+  "command_common_rad": 0.002860321186807091,
+  "directional_gap_rad": 2.694117702746651e-06,
+  "labels": [
+    "AAA",
+    "AAV",
+    "AVA",
+    "AVV",
+    "VAA",
+    "VAV",
+    "VVA",
+    "VVV"
+  ],
+  "max_gap": 0.0,
+  "parent": 44,
+  "physical": 5820,
+  "power": 1.6758816556716738e-13,
+  "root": 4280031,
+  "virtual": 5820,
+  "virtual_directional_rad": 4.12854346362598e-06
+}
