@@ -1,0 +1,9 @@
+{
+  "futures": 4,
+  "maxima": 16,
+  "models": 11,
+  "n": 72,
+  "pairs": 1680,
+  "rows": 64,
+  "split": "cal"
+}

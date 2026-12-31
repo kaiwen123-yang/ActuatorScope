@@ -1,6 +1,6 @@
 # ActuatorScope
 
-**AS-R39YG0 · 2027-01-01**　[六轴闭环](experiments/r39/yc_outcome.md) · [相同动作比较](experiments/r39/yg_same.md) · [单轴主动方案](experiments/r39/ye_protocol.md)。441 的 23 个连续解中，未见驱动即使事后知道哪条规则合适，也最多 4/72 完整。须在求解时改变可行方向。
+**AS-R39YF1 · 2027-01-01**　[历史峰结果](experiments/r39/yf_results.md) · [六轴闭环](experiments/r39/yc_outcome.md) · [共同候选](experiments/r39/yg_same.md) · [主动反转](experiments/r39/ye_protocol.md)。估力、电流峰与轴矩峰在未见驱动上也有改善，但仅靠历史补峰对控制方向帮助有限。
 
 **AS-R39WZ1 · 2027-01-01**　[W 轮六路总结](experiments/r39/wz_summary.md) · [跨九组比较](experiments/r39/wz_pool.md) · [复算与失败](experiments/r39/wz_runbook.md) · [近邻论文](experiments/r39/wz_prior.md)。共同项支配总误差，动作增量主导机电均方误判。估力与状态读出改善，完整控制仍未稳定超过简单缩步。所有结果为开发仿真。
 
