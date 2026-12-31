@@ -1,6 +1,6 @@
 # 先看当前问题，再查历史资料
 
-**AS-R39YC1 · 2027-01-01**　[B 的条件传递](../experiments/r39/yb_differential.md) · [C 的发令与反馈](../experiments/r39/yc_authority.md) · [预演动作](../experiments/r39/yc_lock_policies.csv)。441 开发组已冻结 15,120 个优化结果，反馈因果与零动作复算已过，正在真实仿真评判。
+**AS-R39YD1 · 2027-01-01**　[Y 轮研究路线](../experiments/r39/ya_plan.md) · [峰值误差](../experiments/r39/yd_peak.md) · [新反馈实现](../experiments/r39/yc_authority.md)。改进峰值位置识别可减少原 B 的误判，仍落后于解析机电预演。真实未来只用于诊断。
 
 **AS-R39WZ1 · 2027-01-01**　[W 轮六路总结](../experiments/r39/wz_summary.md) · [跨九组比较](../experiments/r39/wz_pool.md) · [复算与失败](../experiments/r39/wz_runbook.md) · [近邻论文](../experiments/r39/wz_prior.md)。共同项支配总误差，动作增量主导机电均方误判。估力与状态读出改善，完整控制仍未稳定超过简单缩步。所有结果为开发仿真。
 
