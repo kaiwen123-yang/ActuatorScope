@@ -1,8 +1,8 @@
 # 先看当前问题，再查历史资料
 
-**AS-R39YY4 · 2027-01-01**　[固定计划下的非线性反馈](../experiments/r39/yy_loop.md) · [已核测量响应](../experiments/r39/yy_response.md) · [五种动作的选择上界](../experiments/r39/yv_order.md)。正在复算同批 144 个开发系统、每父 60 个执行条件。只换报文差，保留既有状态估计、轨迹与控制时点。
+**AS-R39YZ1 · 2027-01-01**　[六路结果与边界](../experiments/r39/yz_summary.md) · [ABC 控制回路](../experiments/r39/yx_loop.md) · [复算与故障](../experiments/r39/yz_runbook.md) · [下一阶段](../experiments/r39/yz_next.md)。D57 开发仿真。原 720 个系统同条件完整 105 对 85，未见传动 29 对 29。[仅替换非线性反馈](../experiments/r39/yy_outcome.md)在 144 个系统前两份完整 19 到 16，十份均为 0。保留基线，优先让 B 的有限响应参与 C 的轨迹生成，对 A 单独核算净收益。未开封正式外检，实物另议。
 
-**AS-R39WZ1 · 2027-01-01**　[W 轮六路总结](../experiments/r39/wz_summary.md) · [跨九组比较](../experiments/r39/wz_pool.md) · [复算与失败](../experiments/r39/wz_runbook.md) · [近邻论文](../experiments/r39/wz_prior.md)。共同项支配总误差，动作增量主导机电均方误判。估力与状态读出改善，完整控制仍未稳定超过简单缩步。所有结果为开发仿真。
+**AS-R39WZ1 · 2027-01-01　历史结果**　[W 轮六路总结](../experiments/r39/wz_summary.md) · [跨九组比较](../experiments/r39/wz_pool.md) · [复算与失败](../experiments/r39/wz_runbook.md) · [近邻论文](../experiments/r39/wz_prior.md)。共同项支配总误差，动作增量主导机电均方误判。估力与状态读出改善，完整控制仍未稳定超过简单缩步。所有结果为开发仿真。
 
 **AS-R39ZZ1 · 2026-12-31　历史结果**　[六路结论](../experiments/r39/zz_summary.md)与[受控复核](../experiments/r39/zz_runbook.md)。Z 系列开发仿真已结束。共同命令误差 99.98292%，B 缩小了动作力差误差。四批同配置完整 37/576，未见驱动 12/288，尚未稳定胜过宽基。A 额外探测未获沿面净收益支持。
 

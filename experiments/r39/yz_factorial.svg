@@ -1,0 +1,253 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="864pt" height="648pt" viewBox="0 0 864 648" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <title>ActuatorScope R39 factorial</title>
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:title>ActuatorScope R39 factorial</dc:title>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.5, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 648
+L 864 648
+L 864 0
+L 0 0
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="patch_2">
+   <path d="M 47.52 90.72
+L 816.48 90.72
+L 816.48 89.748
+L 47.52 89.748
+z
+" style="fill: #dce5eb"/>
+  </g>
+  <g id="patch_3">
+   <path d="M 216 279.288
+L 374.976 279.288
+L 374.976 200.232
+L 216 200.232
+z
+" style="fill: #dff3ed"/>
+  </g>
+  <g id="patch_4">
+   <path d="M 385.344 279.288
+L 544.32 279.288
+L 544.32 200.232
+L 385.344 200.232
+z
+" style="fill: #dff3ed"/>
+  </g>
+  <g id="patch_5">
+   <path d="M 216 365.472
+L 374.976 365.472
+L 374.976 286.416
+L 216 286.416
+z
+" style="fill: #dff3ed"/>
+  </g>
+  <g id="patch_6">
+   <path d="M 385.344 365.472
+L 544.32 365.472
+L 544.32 286.416
+L 385.344 286.416
+z
+" style="fill: #006f65"/>
+  </g>
+  <g id="patch_7">
+   <path d="M 47.52 386.208
+L 816.48 386.208
+L 816.48 385.1712
+L 47.52 385.1712
+z
+" style="fill: #dce5eb"/>
+  </g>
+  <g id="patch_8">
+   <path d="M 685.152 587.088
+L 686.016 587.088
+L 686.016 467.208
+L 685.152 467.208
+z
+" style="fill: #dce5eb"/>
+  </g>
+  <g id="patch_9">
+   <path d="M 686.016 487.944
+L 775.872 487.944
+L 775.872 476.28
+L 686.016 476.28
+z
+" style="fill: #006f65"/>
+  </g>
+  <g id="patch_10">
+   <path d="M 662.688 518.4
+L 685.152 518.4
+L 685.152 506.736
+L 662.688 506.736
+z
+" style="fill: #b34d1d"/>
+  </g>
+  <g id="patch_11">
+   <path d="M 640.224 548.856
+L 685.152 548.856
+L 685.152 537.192
+L 640.224 537.192
+z
+" style="fill: #b34d1d"/>
+  </g>
+  <g id="patch_12">
+   <path d="M 686.016 579.312
+L 742.176 579.312
+L 742.176 567.648
+L 686.016 567.648
+z
+" style="fill: #006f65"/>
+  </g>
+  <g id="text_1">
+   <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #006f65" x="47.52" y="29.975375" transform="rotate(-0 47.52 29.975375)">ACTUATORSCOPE     /     R39     /     OFFLINE CONTROL    ·    446 + 447</text>
+  </g>
+  <g id="text_2">
+   <text style="font-weight: 700; font-size: 20px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #132f42" x="47.52" y="67.72675" transform="rotate(-0 47.52 67.72675)">Where did the extra full passes come from?</text>
+  </g>
+  <g id="text_3">
+   <text style="font-weight: 700; font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #132f42" x="47.52" y="123.040438" transform="rotate(-0 47.52 123.040438)">A     Full passes out of 288 systems</text>
+  </g>
+  <g id="text_4">
+   <text style="font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #526779" x="47.52" y="149.993344" transform="rotate(-0 47.52 149.993344)">All 12 conditions must pass on every system counted. Both switches retain the original state estimator.</text>
+  </g>
+  <g id="text_5">
+   <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #132f42" x="295.488" y="188.363313" transform="rotate(-0 295.488 188.363313)">No added B</text>
+  </g>
+  <g id="text_6">
+   <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #132f42" x="464.832" y="188.363313" transform="rotate(-0 464.832 188.363313)">With added B</text>
+  </g>
+  <g id="text_7">
+   <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #132f42" x="47.52" y="243.07125" transform="rotate(-0 47.52 243.07125)">C metric off</text>
+  </g>
+  <g id="text_8">
+   <text style="font-weight: 700; font-size: 24px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #132f42" x="295.488" y="236.6625" transform="rotate(-0 295.488 236.6625)">28</text>
+  </g>
+  <g id="text_9">
+   <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #526779" x="295.488" y="263.117406" transform="rotate(-0 295.488 263.117406)">107 task passes</text>
+  </g>
+  <g id="text_10">
+   <text style="font-weight: 700; font-size: 24px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #132f42" x="464.832" y="236.6625" transform="rotate(-0 464.832 236.6625)">29</text>
+  </g>
+  <g id="text_11">
+   <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #526779" x="464.832" y="263.117406" transform="rotate(-0 464.832 263.117406)">145 task passes</text>
+  </g>
+  <g id="text_12">
+   <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #132f42" x="47.52" y="329.25525" transform="rotate(-0 47.52 329.25525)">C metric on</text>
+  </g>
+  <g id="text_13">
+   <text style="font-weight: 700; font-size: 24px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #132f42" x="295.488" y="322.8465" transform="rotate(-0 295.488 322.8465)">26</text>
+  </g>
+  <g id="text_14">
+   <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #526779" x="295.488" y="349.301406" transform="rotate(-0 295.488 349.301406)">122 task passes</text>
+  </g>
+  <g id="text_15">
+   <text style="font-weight: 700; font-size: 24px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="464.832" y="322.8465" transform="rotate(-0 464.832 322.8465)">43</text>
+  </g>
+  <g id="text_16">
+   <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="464.832" y="349.301406" transform="rotate(-0 464.832 349.301406)">159 task passes</text>
+  </g>
+  <g id="text_17">
+   <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #132f42" x="582.336" y="210.395312" transform="rotate(-0 582.336 210.395312)">Interaction in full passes</text>
+  </g>
+  <g id="text_18">
+   <text style="font-weight: 700; font-size: 22px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #006f65" x="582.336" y="254.254625" transform="rotate(-0 582.336 254.254625)">+5.56 pp</text>
+  </g>
+  <g id="text_19">
+   <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #526779" x="582.336" y="283.991375" transform="rotate(-0 582.336 283.991375)">95% interval  [+1.39, +10.07] pp</text>
+  </g>
+  <g id="text_20">
+   <text style="font-weight: 700; font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #132f42" x="582.336" y="332.729344" transform="rotate(-0 582.336 332.729344)">Matched planned amplitude</text>
+  </g>
+  <g id="text_21">
+   <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #275fb3" x="582.336" y="358.096344" transform="rotate(-0 582.336 358.096344)">+26 gained, 10 lost</text>
+  </g>
+  <g id="text_22">
+   <text style="font-weight: 700; font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #132f42" x="47.52" y="418.528437" transform="rotate(-0 47.52 418.528437)">B     Transfer by drive family</text>
+  </g>
+  <g id="text_23">
+   <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #526779" x="816.48" y="417.479375" transform="rotate(-0 816.48 417.479375)">72 systems per family</text>
+  </g>
+  <g id="text_24">
+   <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #526779" x="47.52" y="453.728313" transform="rotate(-0 47.52 453.728313)">Family</text>
+  </g>
+  <g id="text_25">
+   <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #275fb3" x="293.76" y="453.767375" transform="rotate(-0 293.76 453.767375)">WA reference</text>
+  </g>
+  <g id="text_26">
+   <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #006f65" x="459.648" y="453.767375" transform="rotate(-0 459.648 453.767375)">B + C</text>
+  </g>
+  <g id="text_27">
+   <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #132f42" x="687.744" y="453.728313" transform="rotate(-0 687.744 453.728313)">Change in full passes</text>
+  </g>
+  <g id="text_28">
+   <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #132f42" x="47.52" y="485.147312" transform="rotate(-0 47.52 485.147312)">Memory</text>
+  </g>
+  <g id="text_29">
+   <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #275fb3" x="293.76" y="485.42325" transform="rotate(-0 293.76 485.42325)">7</text>
+  </g>
+  <g id="text_30">
+   <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #006f65" x="459.648" y="485.42325" transform="rotate(-0 459.648 485.42325)">15</text>
+  </g>
+  <g id="text_31">
+   <text style="font-weight: 700; font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #006f65" x="789.696" y="485.009344" transform="rotate(-0 789.696 485.009344)">+8</text>
+  </g>
+  <g id="text_32">
+   <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #132f42" x="47.52" y="515.603313" transform="rotate(-0 47.52 515.603313)">Rate</text>
+  </g>
+  <g id="text_33">
+   <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #275fb3" x="293.76" y="515.87925" transform="rotate(-0 293.76 515.87925)">14</text>
+  </g>
+  <g id="text_34">
+   <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #006f65" x="459.648" y="515.87925" transform="rotate(-0 459.648 515.87925)">12</text>
+  </g>
+  <g id="text_35">
+   <text style="font-weight: 700; font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #b34d1d" x="647.136" y="515.465344" transform="rotate(-0 647.136 515.465344)">-2</text>
+  </g>
+  <g id="text_36">
+   <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #132f42" x="47.52" y="546.016344" transform="rotate(-0 47.52 546.016344)">Play  ·  unseen</text>
+  </g>
+  <g id="text_37">
+   <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #275fb3" x="293.76" y="546.33525" transform="rotate(-0 293.76 546.33525)">7</text>
+  </g>
+  <g id="text_38">
+   <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #006f65" x="459.648" y="546.33525" transform="rotate(-0 459.648 546.33525)">3</text>
+  </g>
+  <g id="text_39">
+   <text style="font-weight: 700; font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #b34d1d" x="624.672" y="545.921344" transform="rotate(-0 624.672 545.921344)">-4</text>
+  </g>
+  <g id="text_40">
+   <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #132f42" x="47.52" y="576.515313" transform="rotate(-0 47.52 576.515313)">Reversal  ·  unseen</text>
+  </g>
+  <g id="text_41">
+   <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #275fb3" x="293.76" y="576.79125" transform="rotate(-0 293.76 576.79125)">8</text>
+  </g>
+  <g id="text_42">
+   <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #006f65" x="459.648" y="576.79125" transform="rotate(-0 459.648 576.79125)">13</text>
+  </g>
+  <g id="text_43">
+   <text style="font-weight: 700; font-size: 10.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #006f65" x="756" y="576.377344" transform="rotate(-0 756 576.377344)">+5</text>
+  </g>
+  <g id="text_44">
+   <text style="font-size: 9.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #526779" x="47.52" y="620.165406" transform="rotate(-0 47.52 620.165406)">pp = percentage points. Paired intervals use resampling within each root. Development simulation only.</text>
+  </g>
+ </g>
+</svg>
