@@ -1,0 +1,6 @@
+group,menu,n,task,joint,large,slide_large,effort
+all,all,144,107,31,2,22,44
+g31,all,72,57,15,0,9,22
+g32,all,72,50,16,2,13,22
+new_family,all,72,50,15,2,13,19
+fit_family,all,72,57,16,0,9,25
