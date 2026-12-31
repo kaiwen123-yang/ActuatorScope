@@ -1,0 +1,27 @@
+{
+  "calls": 19008,
+  "checks": 288,
+  "logical": 20736,
+  "max_gap": 0.0,
+  "parents": 144,
+  "roots": 2,
+  "rules": [
+    "hold",
+    "nr",
+    "wide",
+    "joint",
+    "ABC",
+    "rolling",
+    "repeated",
+    "fixed",
+    "read_only",
+    "no_cross",
+    "equal",
+    "recurrent",
+    "small",
+    "large_step",
+    "correction",
+    "natural",
+    "pulse"
+  ]
+}

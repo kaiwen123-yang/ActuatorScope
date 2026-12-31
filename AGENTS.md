@@ -1,6 +1,6 @@
 # ActuatorScope 协作约定
 
-**AS-R39ZA0 · 2026-12-31**　[协同准备](experiments/r39/za_protocol.md)的 432 份方案已签收，信息方向非零 137 份，仅为预演可分性。[时钟抽样](experiments/r39/zz_protocol.md)与[原控制协议](experiments/r39/zx_protocol.md)独立。
+**AS-R39ZX2 · 2026-12-31**　[144 个新系统的 12 格真实反馈仿真](experiments/r39/zx_control.md)已签收。ABC 任务 72、完整 9、大幅 0、增负超过 5% 为 0。旧宽基完整 12，去双处交互 14，持续修订 1。[主动准备](experiments/r39/za_protocol.md)另列。
 
 **AS-R39QY2 · 2026-12-31**　[QX 与 QY 六路总结](experiments/r39/qy_summary.md)。恢复反馈使沿面收益预报误差降低约 42%。软件实钟 48/48 次按期维持改令，跨未来双菜单各 1/24 完整，大幅均为零。已签收 19 图。三项定义不变，实物与外检未启动。
 
