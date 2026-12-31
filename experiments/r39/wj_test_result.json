@@ -1,0 +1,16 @@
+{
+  "calls": 30940,
+  "controllers": 19,
+  "interventions": 0,
+  "logical": 32832,
+  "max_marginal_error": 1.6653345369377348e-16,
+  "n": 144,
+  "old_gap": 2.3722343533982837e-16,
+  "roots": [
+    4260031,
+    4260032
+  ],
+  "same_budget": 430,
+  "total": 3888,
+  "valid": 3888
+}

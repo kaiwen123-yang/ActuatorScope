@@ -1,6 +1,6 @@
 # ActuatorScope 协作约定
 
-**AS-R39WG1 · 2026-12-31**　[早期轨迹结果和更正](experiments/r39/wg_results.md)。初段五情景完整 5/144，保留自然运动再用联合风险预演为 21/144。提前能放大部分改善，额外信息净值未建立。
+**AS-R39WH1 · 2026-12-31**　[虚拟扰动的预报](experiments/r39/wh_results.md)和[重新配对的真实闭环](experiments/r39/wj_results.md)。新 144 父中同一边际分布重排后完整从 14 到 16，未见族同为 4/72。[跨三批复验](experiments/r39/wk_plan.md)在运行。
 
 **AS-R39ZZ1 · 2026-12-31**　[六路结论](experiments/r39/zz_summary.md)与[受控复核](experiments/r39/zz_runbook.md)。Z 系列开发仿真已结束。共同命令误差 99.98292%，B 缩小了动作力差误差。四批同配置完整 37/576，未见驱动 12/288，尚未稳定胜过宽基。A 额外探测未获沿面净收益支持。
 
