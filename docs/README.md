@@ -1,6 +1,6 @@
 # 先看当前问题，再查历史资料
 
-**AS-R39WC0 · 2026-12-31**　[反转首条指令在途](../experiments/r39/wc_axis_plan.md)与[更密积分和失配](../experiments/r39/wc_stress.md)正在核验。单轴主比较改用新根。六轴[多轴风险](../experiments/r39/wa_distribution.md)单独推进。
+**AS-R39WD0 · 2026-12-31**　[WD 控制协议](../experiments/r39/wd_protocol.md)与[四包导出更正](../experiments/r39/wc_correction.md)。B 在 432 个拟合父上完成 18 次拟合，先在另 168 父冻结输出。单轴原主表保留，独立验证以更正的索引为准。
 
 **AS-R39ZZ1 · 2026-12-31**　[六路结论](../experiments/r39/zz_summary.md)与[受控复核](../experiments/r39/zz_runbook.md)。Z 系列开发仿真已结束。共同命令误差 99.98292%，B 缩小了动作力差误差。四批同配置完整 37/576，未见驱动 12/288，尚未稳定胜过宽基。A 额外探测未获沿面净收益支持。
 

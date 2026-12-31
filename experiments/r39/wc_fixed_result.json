@@ -1,0 +1,13 @@
+{
+  "bootstrap": 16000,
+  "branches": 5625331712,
+  "counterfactuals": 336,
+  "gap": 0.0,
+  "n": 4096,
+  "probability_error": 7.105427357601002e-15,
+  "replicas": 32,
+  "roots": [
+    4210031,
+    4210032
+  ]
+}
