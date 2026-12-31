@@ -1,0 +1,10 @@
+{
+  "max_gap": 0.0,
+  "n": 144,
+  "observations": 288,
+  "replayed": 288,
+  "seeds": [
+    57001,
+    57002
+  ]
+}

@@ -1,6 +1,6 @@
 # ActuatorScope
 
-**AS-R39ZF1 · 2026-12-31**　[原策略重复性](experiments/r39/zc_results.md)和[第五轴反例](experiments/r39/zf_case.md)分开。事后选中的一个系统从 0/64 到 62/64 大幅完整，仍需[新父的全轨迹检验](experiments/r39/ze_protocol.md)。
+**AS-R39ZE1 · 2026-12-31**　[416 新根](experiments/r39/ze_results.md)扩大空间完整 8/144，原 60 维 11/144，固定第五轴修正未能推广。[原 144 父的 288 次实钟](experiments/r39/zz_time.md)均及时就绪。等待长度另测。
 
 **AS-R39QY2 · 2026-12-31**　[QX 与 QY 六路总结](experiments/r39/qy_summary.md)。恢复反馈使沿面收益预报误差降低约 42%。软件实钟 48/48 次按期维持改令，跨未来双菜单各 1/24 完整，大幅均为零。已签收 19 图。三项定义不变，实物与外检未启动。
 

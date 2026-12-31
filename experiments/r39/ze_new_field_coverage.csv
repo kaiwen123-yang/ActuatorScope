@@ -1,0 +1,16 @@
+group,menu,n,task,joint,large,slide_large,effort
+all,all,144,120,39,2,6,63
+all,main,144,60,8,1,3,18
+all,same_clock,144,104,34,1,3,58
+e31,all,72,60,19,1,3,35
+e31,main,72,27,5,1,2,11
+e31,same_clock,72,51,16,1,2,31
+e32,all,72,60,20,1,3,28
+e32,main,72,33,3,0,1,7
+e32,same_clock,72,53,18,0,1,27
+new_family,all,72,62,17,1,1,25
+new_family,main,72,32,3,0,0,8
+new_family,same_clock,72,53,14,0,0,24
+fit_family,all,72,58,22,1,5,38
+fit_family,main,72,28,5,1,3,10
+fit_family,same_clock,72,51,20,1,3,34
