@@ -1,6 +1,6 @@
 # 先看当前问题，再查历史资料
 
-**AS-R39YV0 · 2027-01-01**　[跨十份未来的检验](../experiments/r39/yv_sensors.md) · [原 12 格结果](../experiments/r39/yl_evidence.md) · [报文反馈](../experiments/r39/yk_test.md) · [跨组核对](../experiments/r39/yt_scope.md)。453 两根按系统保持同一计划，检查两份、额外八份和十份全过。新结果待测。
+**AS-R39YP1 · 2027-01-01**　[单轴 4,096 父新复验](../experiments/r39/yp_effect.md) · [六轴交叉](../experiments/r39/yl_evidence.md) · [方向误差](../experiments/r39/yn_result.md) · [逐拍时钟](../experiments/r39/ym_clock.md)。提前为改令定价的改善可重复。以观测质量为由改变反转未取得稳定净收益。
 
 **AS-R39WZ1 · 2027-01-01**　[W 轮六路总结](../experiments/r39/wz_summary.md) · [跨九组比较](../experiments/r39/wz_pool.md) · [复算与失败](../experiments/r39/wz_runbook.md) · [近邻论文](../experiments/r39/wz_prior.md)。共同项支配总误差，动作增量主导机电均方误判。估力与状态读出改善，完整控制仍未稳定超过简单缩步。所有结果为开发仿真。
 
