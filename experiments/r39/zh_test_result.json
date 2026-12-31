@@ -1,0 +1,32 @@
+{
+  "arms": [
+    "hold",
+    "wide",
+    "reduced",
+    "expand",
+    "full",
+    "balance",
+    "shrink",
+    "plain",
+    "fused",
+    "short",
+    "nr",
+    "paired",
+    "marginal",
+    "nocross",
+    "nocost",
+    "recurrent",
+    "flat",
+    "point",
+    "prior_rms",
+    "cautious"
+  ],
+  "calls": 18924,
+  "logical": 34560,
+  "n": 144,
+  "roots": [
+    4170031,
+    4170032
+  ],
+  "taps": 0
+}

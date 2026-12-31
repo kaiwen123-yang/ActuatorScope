@@ -1,0 +1,11 @@
+group,menu,n,task,joint,large,slide_large,effort
+all,controls,144,93,24,2,3,133
+all,online,144,83,16,2,3,18
+j31,controls,72,49,14,2,3,66
+j31,online,72,42,9,2,3,10
+j32,controls,72,44,10,0,0,67
+j32,online,72,41,7,0,0,8
+new_family,controls,72,42,8,0,1,67
+new_family,online,72,34,5,0,1,6
+fit_family,controls,72,51,16,2,2,66
+fit_family,online,72,49,11,2,2,12

@@ -1,0 +1,11 @@
+group,menu,n,task,joint,large,slide_large,effort
+all,generated,144,98,24,0,3,41
+all,chosen,144,69,11,0,0,22
+h31,generated,72,46,11,0,3,18
+h31,chosen,72,33,5,0,0,12
+h32,generated,72,52,13,0,0,23
+h32,chosen,72,36,6,0,0,10
+new_family,generated,72,48,6,0,1,15
+new_family,chosen,72,27,4,0,0,10
+fit_family,generated,72,50,18,0,2,26
+fit_family,chosen,72,42,7,0,0,12
