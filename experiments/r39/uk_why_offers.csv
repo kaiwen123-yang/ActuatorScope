@@ -1,0 +1,16 @@
+group,kind,n,contexts,force,task,motor,joint,opportunities,added_to_chosen,systems
+all,selected,1667,1667,1157,744,116,75,75,0,18
+all,denied,5138,1373,3465,2223,197,132,64,25,22
+all,other_pass,1678,1644,1172,781,112,82,82,33,22
+all,all_trials,8483,1697,5794,3748,425,289,123,48,29
+all,with_perturbations,11817,1697,7185,4641,559,399,149,74,31
+known,selected,850,850,539,321,56,39,39,0,9
+known,denied,2831,716,1739,1103,106,61,26,7,9
+known,other_pass,844,837,551,361,66,47,47,17,10
+known,all_trials,4525,864,2829,1785,228,147,60,21,12
+known,with_perturbations,6225,864,3500,2204,298,203,72,33,13
+novel,selected,817,817,618,423,60,36,36,0,9
+novel,denied,2307,657,1726,1120,91,71,38,18,13
+novel,other_pass,834,807,621,420,46,35,35,16,12
+novel,all_trials,3958,833,2965,1963,197,142,63,27,17
+novel,with_perturbations,5592,833,3685,2437,261,196,77,41,18
