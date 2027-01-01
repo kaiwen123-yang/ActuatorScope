@@ -1,6 +1,6 @@
 # 先看当前问题，再查历史资料
 
-**AS-R39UK1 · 2027-01-02**　[全部拒绝动作与迁移](../experiments/r39/uk_results.md) · [476 同步控制](../experiments/r39/uj_results.md) · [发令归因](../experiments/r39/ua_diagnosis.md)。8,483 个真实试步中 5,138 次拒绝均回放。只在 72 个已见传动父拟合，补齐后 475 有 80 格改变，完整仍为原 3 个系统。
+**AS-R39UQ1 · 2027-01-02**　[高增负与匹配放行](../experiments/r39/uq_results.md) · [全动作训练](../experiments/r39/uk_results.md) · [双参考复算](../experiments/r39/uj_results.md)。475 双参考加固定阈值，整机高增负 31 降到 28，完整从 3 到 2。不能替换原基线，未涉及实物。
 
 **AS-R39VZ1 · 2027-01-01　历史结果**　[六路结论与图](../experiments/r39/vz_summary.md) · [复算与更正](../experiments/r39/vz_runbook.md) · [下一阶段](../experiments/r39/vz_next.md)。保留 A、B、C 原定义与原基线。464 全未见传动中任务 71→80，完整 14→14。末版实钟 96/96 接收，单条件完整 1/32。原输出有增负风险，仅开发仿真。接续优先检查实际低层反馈与双参考余量。迁移用 vppair，信息上界用 vmcorrect，实物另议。
 
