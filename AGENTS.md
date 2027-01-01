@@ -1,6 +1,6 @@
 # ActuatorScope 协作约定
 
-**AS-R39UH1 · 2027-01-02**　[A 的真实代价](experiments/r39/uh_results.md) · [475 联合结果](experiments/r39/ue_results.md) · [B 工作点](experiments/r39/ua_diagnosis.md)。新 2,048 个独立单轴系统上，预期后段调整有益。额外主动改变观测的收益区间仍跨零，保留不激励。
+**AS-R39UJ1 · 2027-01-02**　[476 同步双参考结果](experiments/r39/uj_results.md) · [475 首次路径](experiments/r39/ue_results.md) · [发令交叉](experiments/r39/ua_diagnosis.md)。恢复原控制主干后，原幅完整 15 对 15，缩步 16 对 16。末段真实改令分别 864 和 926 格。保留原方案。
 
 **AS-R39VZ1 · 2027-01-01　历史结果**　[六路结论与图](experiments/r39/vz_summary.md) · [复算与更正](experiments/r39/vz_runbook.md) · [下一阶段](experiments/r39/vz_next.md)。保留 A、B、C 原定义与原基线。464 全未见传动中任务 71→80，完整 14→14。末版实钟 96/96 接收，单条件完整 1/32。原输出有增负风险，仅开发仿真。接续优先检查实际低层反馈与双参考余量。迁移用 vppair，信息上界用 vmcorrect，实物另议。
 
