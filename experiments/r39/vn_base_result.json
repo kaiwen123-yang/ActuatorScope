@@ -1,0 +1,16 @@
+{
+  "calls": 12084,
+  "gap": 0.0,
+  "lead": 0.0,
+  "logical": 12096,
+  "methods": [
+    "hold",
+    "wide",
+    "short",
+    "fraction",
+    "wa",
+    "coarse",
+    "no_model"
+  ],
+  "n": 144
+}
