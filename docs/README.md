@@ -1,6 +1,6 @@
 # 先看当前问题，再查历史资料
 
-**AS-R39UC1 · 2027-01-02**　[同内核与等放行检验](../experiments/r39/uc_results.md) · [双参考公式](../experiments/r39/ue_control.md) · [475 计划](../experiments/r39/ue_lock.md)。在 833 对固定动作上，用实际低层算法预报两套发令再交给原物理内核，漏报从 775 到 193，误报 8。只有仿真。
+**AS-R39UE1 · 2027-01-02**　[475 双参考试验](../experiments/r39/ue_results.md) · [同反馈噪声分叉](../experiments/r39/uf_results.md) · [误差来源](../experiments/r39/ua_diagnosis.md)。主方法 3/144、旧方向 16/144。真实历史峰在 22 个系统中已越过保持全程。增大求解预算后完整结果不变。保留基线。
 
 **AS-R39VZ1 · 2027-01-01　历史结果**　[六路结论与图](../experiments/r39/vz_summary.md) · [复算与更正](../experiments/r39/vz_runbook.md) · [下一阶段](../experiments/r39/vz_next.md)。保留 A、B、C 原定义与原基线。464 全未见传动中任务 71→80，完整 14→14。末版实钟 96/96 接收，单条件完整 1/32。原输出有增负风险，仅开发仿真。接续优先检查实际低层反馈与双参考余量。迁移用 vppair，信息上界用 vmcorrect，实物另议。
 

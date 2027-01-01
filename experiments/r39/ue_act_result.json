@@ -1,0 +1,28 @@
+{
+  "budget": 3.836930773104541e-13,
+  "calls": 6092,
+  "gap": 0.0,
+  "logical": 17280,
+  "methods": [
+    "hold",
+    "wide",
+    "short",
+    "fraction",
+    "wa",
+    "coarse",
+    "no_model",
+    "late",
+    "rolling",
+    "native",
+    "learned_selected",
+    "old_only",
+    "dual",
+    "strict",
+    "expanded",
+    "reserve",
+    "direction_only"
+  ],
+  "n": 144,
+  "natural": 1728,
+  "prefix": 0.0
+}

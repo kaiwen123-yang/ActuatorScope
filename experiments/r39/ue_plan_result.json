@@ -1,0 +1,21 @@
+{
+  "attempts": 17632,
+  "converged": 2100,
+  "frozen": 263,
+  "methods": [
+    "late",
+    "rolling",
+    "native",
+    "learned_selected",
+    "old_only",
+    "dual",
+    "strict",
+    "expanded",
+    "reserve",
+    "direction_only"
+  ],
+  "n": 144,
+  "negative": 0,
+  "shift": 0.011421037195872438,
+  "solves": 3456
+}
