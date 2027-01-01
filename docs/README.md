@@ -1,6 +1,6 @@
 # 先看当前问题，再查历史资料
 
-**AS-R39VC0 · 2027-01-01**　[六路试验](../experiments/r39/vc_plan.md) · [主动辨识净价值](../experiments/r39/va_plan.md) · [原建议](../experiments/r39/yz_next.md)。先复算 461 两根的七个既有版本，另对 462 两根验证反转动作能否改变后续有效信息。保持 ABC 与原始评分，未开封正式外检或操作实物。
+**AS-R39VB1 · 2027-01-01**　[B 新状态读出](../experiments/r39/vb_evidence.md) · [六路协议](../experiments/r39/vc_plan.md) · [主动辨识](../experiments/r39/va_plan.md)。未见传动的全程力误差从 23.22 到 21.51 mN，但重算拍从 31.35 到 34.46 mN。保留原读出和所有消融，仅开发仿真。
 
 **AS-R39YZ1 · 2027-01-01　历史结果**　[六路结果与边界](../experiments/r39/yz_summary.md) · [ABC 控制回路](../experiments/r39/yx_loop.md) · [复算与故障](../experiments/r39/yz_runbook.md) · [下一阶段](../experiments/r39/yz_next.md)。D57 开发仿真。原 720 个系统同条件完整 105 对 85，未见传动 29 对 29。[仅替换非线性反馈](../experiments/r39/yy_outcome.md)在 144 个系统前两份完整 19 到 16，十份均为 0。保留基线，优先让 B 的有限响应参与 C 的轨迹生成，对 A 单独核算净收益。未开封正式外检，实物另议。
 
