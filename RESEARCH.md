@@ -1,6 +1,6 @@
 # 在未知驱动与负载下改善运动和作用控制
 
-**AS-R39UB1 · 2027-01-01**　[接受与拒绝动作](experiments/r39/ub_evidence.md) · [工作点替换](experiments/r39/ua_diagnosis.md) · [475 新计划](experiments/r39/ud_plan.md)。实际反馈代码在估计装置中运行，早端 775 次漏报降至 200 次，另有 12 次误报。两组原始恢复均吻合，开发仿真不变。
+**AS-R39UC0 · 2027-01-01**　[训练方案](experiments/r39/uc_learning.md) · [等放行比较](experiments/r39/uc_held_accept.csv) · [控制计划](experiments/r39/ud_plan.md)。四个读出共 12 次训练。未见组等量保留 204 个选中动作时，加入拒绝样本后普通增负减少，高增负反而增加。保留所有对照。
 
 **AS-R39VZ1 · 2027-01-01　历史结果**　[六路结论与图](experiments/r39/vz_summary.md) · [复算与更正](experiments/r39/vz_runbook.md) · [下一阶段](experiments/r39/vz_next.md)。保留 A、B、C 原定义与原基线。464 全未见传动中任务 71→80，完整 14→14。末版实钟 96/96 接收，单条件完整 1/32。原输出有增负风险，仅开发仿真。接续优先检查实际低层反馈与双参考余量。迁移用 vppair，信息上界用 vmcorrect，实物另议。
 
