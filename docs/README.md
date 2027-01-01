@@ -1,6 +1,6 @@
 # 先看当前问题，再查历史资料
 
-**AS-R39VP1 · 2027-01-01**　[B 迁移与更正](../experiments/r39/vp_results.md) · [全未见传动](../experiments/r39/vn_results.md) · [三次时钟](../experiments/r39/vg_results.md)。未见组的机电增量误差降低，风险概率与完整控制未改善。迁移只用修订后 vppair，vpbridge 排除。
+**AS-R39VZ1 · 2027-01-01**　[六路结论与图](../experiments/r39/vz_summary.md) · [复算与更正](../experiments/r39/vz_runbook.md) · [下一阶段](../experiments/r39/vz_next.md)。保留 A、B、C 原定义与原基线。464 全未见传动中任务 71→80，完整 14→14。末版实钟 96/96 接收，单条件完整 1/32。原输出有增负风险，仅开发仿真。接续优先检查实际低层反馈与双参考余量。迁移用 vppair，信息上界用 vmcorrect，实物另议。
 
 **AS-R39YZ1 · 2027-01-01　历史结果**　[六路结果与边界](../experiments/r39/yz_summary.md) · [ABC 控制回路](../experiments/r39/yx_loop.md) · [复算与故障](../experiments/r39/yz_runbook.md) · [下一阶段](../experiments/r39/yz_next.md)。D57 开发仿真。原 720 个系统同条件完整 105 对 85，未见传动 29 对 29。[仅替换非线性反馈](../experiments/r39/yy_outcome.md)在 144 个系统前两份完整 19 到 16，十份均为 0。保留基线，优先让 B 的有限响应参与 C 的轨迹生成，对 A 单独核算净收益。未开封正式外检，实物另议。
 
