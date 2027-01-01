@@ -1,0 +1,14 @@
+{
+  "calls": 8640,
+  "history": 0.0,
+  "methods": [
+    "combined",
+    "early",
+    "rolling",
+    "late",
+    "fixed"
+  ],
+  "n": 144,
+  "virtual": 176106,
+  "wire": 0.0
+}

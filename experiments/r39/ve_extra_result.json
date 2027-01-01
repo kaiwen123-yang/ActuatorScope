@@ -1,0 +1,16 @@
+{
+  "calls": 12096,
+  "history": 0.0,
+  "methods": [
+    "physical",
+    "gru",
+    "single",
+    "no_pose",
+    "one",
+    "tangent",
+    "pulse"
+  ],
+  "n": 144,
+  "virtual": 392418,
+  "wire": 0.0
+}
