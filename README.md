@@ -1,6 +1,8 @@
 # ActuatorScope
 
-**AS-R39YZ1 · 2027-01-01**　[六路结果与边界](experiments/r39/yz_summary.md) · [ABC 控制回路](experiments/r39/yx_loop.md) · [复算与故障](experiments/r39/yz_runbook.md) · [下一阶段](experiments/r39/yz_next.md)。D57 开发仿真。原 720 个系统同条件完整 105 对 85，未见传动 29 对 29。[仅替换非线性反馈](experiments/r39/yy_outcome.md)在 144 个系统前两份完整 19 到 16，十份均为 0。保留基线，优先让 B 的有限响应参与 C 的轨迹生成，对 A 单独核算净收益。未开封正式外检，实物另议。
+**AS-R39VC0 · 2027-01-01**　[六路试验](experiments/r39/vc_plan.md) · [主动辨识净价值](experiments/r39/va_plan.md) · [原建议](experiments/r39/yz_next.md)。先复算 461 两根的七个既有版本，另对 462 两根验证反转动作能否改变后续有效信息。保持 ABC 与原始评分，未开封正式外检或操作实物。
+
+**AS-R39YZ1 · 2027-01-01　历史结果**　[六路结果与边界](experiments/r39/yz_summary.md) · [ABC 控制回路](experiments/r39/yx_loop.md) · [复算与故障](experiments/r39/yz_runbook.md) · [下一阶段](experiments/r39/yz_next.md)。D57 开发仿真。原 720 个系统同条件完整 105 对 85，未见传动 29 对 29。[仅替换非线性反馈](experiments/r39/yy_outcome.md)在 144 个系统前两份完整 19 到 16，十份均为 0。保留基线，优先让 B 的有限响应参与 C 的轨迹生成，对 A 单独核算净收益。未开封正式外检，实物另议。
 
 **AS-R39WZ1 · 2027-01-01　历史结果**　[W 轮六路总结](experiments/r39/wz_summary.md) · [跨九组比较](experiments/r39/wz_pool.md) · [复算与失败](experiments/r39/wz_runbook.md) · [近邻论文](experiments/r39/wz_prior.md)。共同项支配总误差，动作增量主导机电均方误判。估力与状态读出改善，完整控制仍未稳定超过简单缩步。所有结果为开发仿真。
 
