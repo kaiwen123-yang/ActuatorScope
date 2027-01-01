@@ -1,0 +1,312 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="864pt" height="655.2pt" viewBox="0 0 864 655.2" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <title>ActuatorScope U causes</title>
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:title>ActuatorScope U causes</dc:title>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.5, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 655.2
+L 864 655.2
+L 864 0
+L 0 0
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="patch_2">
+   <path d="M 47.52 91.728
+L 816.48 91.728
+L 816.48 90.7452
+L 47.52 90.7452
+z
+" style="fill: #dce5eb"/>
+  </g>
+  <g id="patch_3">
+   <path d="M 349.92 237.8376
+L 561.6 237.8376
+L 561.6 226.044
+L 349.92 226.044
+z
+" style="fill: #edf2f6"/>
+  </g>
+  <g id="patch_4">
+   <path d="M 349.92 237.8376
+L 349.92 237.8376
+L 349.92 226.044
+L 349.92 226.044
+z
+" style="fill: #b34d1d"/>
+  </g>
+  <g id="patch_5">
+   <path d="M 47.52 286.9776
+L 816.48 286.9776
+L 816.48 286.3224
+L 47.52 286.3224
+z
+" style="fill: #dce5eb"/>
+  </g>
+  <g id="patch_6">
+   <path d="M 349.92 317.772
+L 561.6 317.772
+L 561.6 305.9784
+L 349.92 305.9784
+z
+" style="fill: #edf2f6"/>
+  </g>
+  <g id="patch_7">
+   <path d="M 349.92 317.772
+L 545.758142 317.772
+L 545.758142 305.9784
+L 349.92 305.9784
+z
+" style="fill: #275fb3"/>
+  </g>
+  <g id="patch_8">
+   <path d="M 349.92 345.9456
+L 561.6 345.9456
+L 561.6 334.152
+L 349.92 334.152
+z
+" style="fill: #edf2f6"/>
+  </g>
+  <g id="patch_9">
+   <path d="M 349.92 345.9456
+L 476.654865 345.9456
+L 476.654865 334.152
+L 349.92 334.152
+z
+" style="fill: #006f65"/>
+  </g>
+  <g id="patch_10">
+   <path d="M 47.52 366.912
+L 816.48 366.912
+L 816.48 366.2568
+L 47.52 366.2568
+z
+" style="fill: #dce5eb"/>
+  </g>
+  <g id="patch_11">
+   <path d="M 349.92 397.7064
+L 561.6 397.7064
+L 561.6 385.9128
+L 349.92 385.9128
+z
+" style="fill: #edf2f6"/>
+  </g>
+  <g id="patch_12">
+   <path d="M 349.92 397.7064
+L 479.113084 397.7064
+L 479.113084 385.9128
+L 349.92 385.9128
+z
+" style="fill: #275fb3"/>
+  </g>
+  <g id="patch_13">
+   <path d="M 349.92 425.88
+L 561.6 425.88
+L 561.6 414.0864
+L 349.92 414.0864
+z
+" style="fill: #edf2f6"/>
+  </g>
+  <g id="patch_14">
+   <path d="M 349.92 425.88
+L 453.984619 425.88
+L 453.984619 414.0864
+L 349.92 414.0864
+z
+" style="fill: #006f65"/>
+  </g>
+  <g id="patch_15">
+   <path d="M 47.52 446.8464
+L 816.48 446.8464
+L 816.48 446.1912
+L 47.52 446.1912
+z
+" style="fill: #dce5eb"/>
+  </g>
+  <g id="patch_16">
+   <path d="M 349.92 477.6408
+L 561.6 477.6408
+L 561.6 465.8472
+L 349.92 465.8472
+z
+" style="fill: #edf2f6"/>
+  </g>
+  <g id="patch_17">
+   <path d="M 349.92 477.6408
+L 552.586529 477.6408
+L 552.586529 465.8472
+L 349.92 465.8472
+z
+" style="fill: #275fb3"/>
+  </g>
+  <g id="patch_18">
+   <path d="M 349.92 505.8144
+L 561.6 505.8144
+L 561.6 494.0208
+L 349.92 494.0208
+z
+" style="fill: #edf2f6"/>
+  </g>
+  <g id="patch_19">
+   <path d="M 349.92 505.8144
+L 508.884852 505.8144
+L 508.884852 494.0208
+L 349.92 494.0208
+z
+" style="fill: #006f65"/>
+  </g>
+  <g id="patch_20">
+   <path d="M 47.52 526.7808
+L 816.48 526.7808
+L 816.48 526.1256
+L 47.52 526.1256
+z
+" style="fill: #dce5eb"/>
+  </g>
+  <g id="patch_21">
+   <path d="M 47.52 559.5408
+L 61.344 559.5408
+L 61.344 550.368
+L 47.52 550.368
+z
+" style="fill: #275fb3"/>
+  </g>
+  <g id="patch_22">
+   <path d="M 483.84 559.5408
+L 497.664 559.5408
+L 497.664 550.368
+L 483.84 550.368
+z
+" style="fill: #006f65"/>
+  </g>
+  <g id="text_1">
+   <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #006f65" x="47.52" y="30.277775" transform="rotate(-0 47.52 30.277775)">ACTUATORSCOPE     /     R39     /     B   /   PAIRED REPLAYS   /   461</text>
+  </g>
+  <g id="text_2">
+   <text style="font-weight: 700; font-size: 20px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #132f42" x="47.52" y="68.339825" transform="rotate(-0 47.52 68.339825)">Why were 775 increases missed?</text>
+  </g>
+  <g id="text_3">
+   <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #132f42" x="47.52" y="127.369206" transform="rotate(-0 47.52 127.369206)">833 changed actions     ·     775 actual increases     ·     58 clear cases</text>
+  </g>
+  <g id="text_4">
+   <text style="font-size: 10.3px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #526779" x="47.52" y="156.814156" transform="rotate(-0 47.52 156.814156)">The physical evaluation kernel is held fixed. Each row substitutes the indicated part of the predicted motor command.</text>
+  </g>
+  <g id="text_5">
+   <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #526779" x="47.52" y="201.940175" transform="rotate(-0 47.52 201.940175)">Source of replacement</text>
+  </g>
+  <g id="text_6">
+   <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #526779" x="349.92" y="201.901113" transform="rotate(-0 349.92 201.901113)">Fraction of increases flagged</text>
+  </g>
+  <g id="text_7">
+   <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #526779" x="679.968" y="201.940175" transform="rotate(-0 679.968 201.940175)">Missed</text>
+  </g>
+  <g id="text_8">
+   <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #526779" x="793.152" y="201.940175" transform="rotate(-0 793.152 201.940175)">False alerts</text>
+  </g>
+  <g id="text_9">
+   <text style="font-weight: 700; font-size: 11.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #132f42" x="47.52" y="245.552359" transform="rotate(-0 47.52 245.552359)">Original surrogate</text>
+  </g>
+  <g id="text_10">
+   <text style="font-weight: 700; font-size: 10.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #b34d1d" x="609.984" y="234.782956" transform="rotate(-0 609.984 234.782956)">0.0%</text>
+  </g>
+  <g id="text_11">
+   <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #132f42" x="679.968" y="234.976112" transform="rotate(-0 679.968 234.976112)">775</text>
+  </g>
+  <g id="text_12">
+   <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #132f42" x="793.152" y="234.976112" transform="rotate(-0 793.152 234.976112)">0</text>
+  </g>
+  <g id="text_13">
+   <text style="font-weight: 700; font-size: 11.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #132f42" x="47.52" y="325.531681" transform="rotate(-0 47.52 325.531681)">Old-plan command</text>
+  </g>
+  <g id="text_14">
+   <text style="font-weight: 700; font-size: 10.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #275fb3" x="609.984" y="314.717356" transform="rotate(-0 609.984 314.717356)">92.5%</text>
+  </g>
+  <g id="text_15">
+   <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #132f42" x="679.968" y="314.910512" transform="rotate(-0 679.968 314.910512)">58</text>
+  </g>
+  <g id="text_16">
+   <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #132f42" x="793.152" y="314.910512" transform="rotate(-0 793.152 314.910512)">25</text>
+  </g>
+  <g id="text_17">
+   <text style="font-weight: 700; font-size: 10.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #006f65" x="609.984" y="342.890956" transform="rotate(-0 609.984 342.890956)">59.9%</text>
+  </g>
+  <g id="text_18">
+   <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #132f42" x="679.968" y="343.084112" transform="rotate(-0 679.968 343.084112)">311</text>
+  </g>
+  <g id="text_19">
+   <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #132f42" x="793.152" y="343.084112" transform="rotate(-0 793.152 343.084112)">13</text>
+  </g>
+  <g id="text_20">
+   <text style="font-weight: 700; font-size: 11.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #132f42" x="47.52" y="405.421159" transform="rotate(-0 47.52 405.421159)">Change in command</text>
+  </g>
+  <g id="text_21">
+   <text style="font-weight: 700; font-size: 10.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #275fb3" x="609.984" y="394.651756" transform="rotate(-0 609.984 394.651756)">61.0%</text>
+  </g>
+  <g id="text_22">
+   <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #132f42" x="679.968" y="394.844912" transform="rotate(-0 679.968 394.844912)">302</text>
+  </g>
+  <g id="text_23">
+   <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #132f42" x="793.152" y="394.844912" transform="rotate(-0 793.152 394.844912)">6</text>
+  </g>
+  <g id="text_24">
+   <text style="font-weight: 700; font-size: 10.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #006f65" x="609.984" y="422.825356" transform="rotate(-0 609.984 422.825356)">49.2%</text>
+  </g>
+  <g id="text_25">
+   <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #132f42" x="679.968" y="423.018512" transform="rotate(-0 679.968 423.018512)">394</text>
+  </g>
+  <g id="text_26">
+   <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #132f42" x="793.152" y="423.018512" transform="rotate(-0 793.152 423.018512)">4</text>
+  </g>
+  <g id="text_27">
+   <text style="font-weight: 700; font-size: 11.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #132f42" x="47.52" y="485.400481" transform="rotate(-0 47.52 485.400481)">Both components</text>
+  </g>
+  <g id="text_28">
+   <text style="font-weight: 700; font-size: 10.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #275fb3" x="609.984" y="474.586156" transform="rotate(-0 609.984 474.586156)">95.7%</text>
+  </g>
+  <g id="text_29">
+   <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #132f42" x="679.968" y="474.779312" transform="rotate(-0 679.968 474.779312)">33</text>
+  </g>
+  <g id="text_30">
+   <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #132f42" x="793.152" y="474.779312" transform="rotate(-0 793.152 474.779312)">21</text>
+  </g>
+  <g id="text_31">
+   <text style="font-weight: 700; font-size: 10.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #006f65" x="609.984" y="502.759756" transform="rotate(-0 609.984 502.759756)">75.1%</text>
+  </g>
+  <g id="text_32">
+   <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #132f42" x="679.968" y="502.952912" transform="rotate(-0 679.968 502.952912)">193</text>
+  </g>
+  <g id="text_33">
+   <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #132f42" x="793.152" y="502.952912" transform="rotate(-0 793.152 502.952912)">8</text>
+  </g>
+  <g id="text_34">
+   <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #275fb3" x="69.12" y="557.674712" transform="rotate(-0 69.12 557.674712)">Actual future commands supplied for diagnosis only</text>
+  </g>
+  <g id="text_35">
+   <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #006f65" x="506.304" y="557.713775" transform="rotate(-0 506.304 557.713775)">Real control law on an estimated motor</text>
+  </g>
+  <g id="text_36">
+   <text style="font-size: 9.2px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #526779" x="47.52" y="596.805025" transform="rotate(-0 47.52 596.805025)">An alert may identify the wrong axis. With the true old-plan command, 717 pairs trigger an alert and 643 identify a correct channel.</text>
+  </g>
+  <g id="text_37">
+   <text style="font-size: 9.4px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #526779" x="47.52" y="624.378612" transform="rotate(-0 47.52 624.378612)">Any increase above the original tolerance counts. The 5% tail is evaluated separately. All cases are development simulations.</text>
+  </g>
+ </g>
+</svg>
