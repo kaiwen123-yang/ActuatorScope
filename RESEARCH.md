@@ -1,6 +1,6 @@
 # 在未知驱动与负载下改善运动和作用控制
 
-**AS-R39VB1 · 2027-01-01**　[B 新状态读出](experiments/r39/vb_evidence.md) · [六路协议](experiments/r39/vc_plan.md) · [主动辨识](experiments/r39/va_plan.md)。未见传动的全程力误差从 23.22 到 21.51 mN，但重算拍从 31.35 到 34.46 mN。保留原读出和所有消融，仅开发仿真。
+**AS-R39VD0 · 2027-01-01**　[连续控制与消融](experiments/r39/vd_protocol.md) · [B 估计](experiments/r39/vb_evidence.md) · [六路计划](experiments/r39/vc_plan.md)。第 1、24、32 拍分别用截至当拍的观测预测和优化，在虚拟反馈中重算有限轨迹。原 461 七版对照与 12 个新控制分开。单轴 462 第七包定价单独推进。
 
 **AS-R39YZ1 · 2027-01-01　历史结果**　[六路结果与边界](experiments/r39/yz_summary.md) · [ABC 控制回路](experiments/r39/yx_loop.md) · [复算与故障](experiments/r39/yz_runbook.md) · [下一阶段](experiments/r39/yz_next.md)。D57 开发仿真。原 720 个系统同条件完整 105 对 85，未见传动 29 对 29。[仅替换非线性反馈](experiments/r39/yy_outcome.md)在 144 个系统前两份完整 19 到 16，十份均为 0。保留基线，优先让 B 的有限响应参与 C 的轨迹生成，对 A 单独核算净收益。未开封正式外检，实物另议。
 
