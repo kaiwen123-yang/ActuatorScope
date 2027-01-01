@@ -1,6 +1,6 @@
 # ActuatorScope 协作约定
 
-**AS-R39VI1 · 2027-01-01**　[463 修订结果](experiments/r39/vi_results.md) · [32 份额外测量](experiments/r39/vj_case.md) · [464 独立复验](experiments/r39/vn_protocol.md)。相同动作权限下，主版本两次更新 15/144 完整，原方向 21/144。只重算尾段在未见类多 4 少 2，已固定并另开新根。
+**AS-R39VL1 · 2027-01-01**　[三套时钟对照](experiments/r39/vg_results.md) · [同步控制试验](experiments/r39/vi_results.md) · [461 机电风险](experiments/r39/vf_evidence.md)。第三版只缩短第一次规划，96/96 次计划按时接收，低层 2,048 拍未超期，单次完整仅 1/32。仍为 D57 开发仿真。
 
 **AS-R39YZ1 · 2027-01-01　历史结果**　[六路结果与边界](experiments/r39/yz_summary.md) · [ABC 控制回路](experiments/r39/yx_loop.md) · [复算与故障](experiments/r39/yz_runbook.md) · [下一阶段](experiments/r39/yz_next.md)。D57 开发仿真。原 720 个系统同条件完整 105 对 85，未见传动 29 对 29。[仅替换非线性反馈](experiments/r39/yy_outcome.md)在 144 个系统前两份完整 19 到 16，十份均为 0。保留基线，优先让 B 的有限响应参与 C 的轨迹生成，对 A 单独核算净收益。未开封正式外检，实物另议。
 
