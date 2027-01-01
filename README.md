@@ -1,6 +1,6 @@
 # ActuatorScope
 
-**AS-R39VM1 · 2027-01-01**　[A 的净收益与信息上界](experiments/r39/va_results.md) · [461 联合控制](experiments/r39/ve_results.md) · [B 尾段反例](experiments/r39/vf_evidence.md)。2,048 个单轴仿真系统上，提前为后续控制定价有益，但第七包的主动信息仅改变 4 个系统的前段。保留不激励选项。
+**AS-R39VI1 · 2027-01-01**　[463 修订结果](experiments/r39/vi_results.md) · [32 份额外测量](experiments/r39/vj_case.md) · [464 独立复验](experiments/r39/vn_protocol.md)。相同动作权限下，主版本两次更新 15/144 完整，原方向 21/144。只重算尾段在未见类多 4 少 2，已固定并另开新根。
 
 **AS-R39YZ1 · 2027-01-01　历史结果**　[六路结果与边界](experiments/r39/yz_summary.md) · [ABC 控制回路](experiments/r39/yx_loop.md) · [复算与故障](experiments/r39/yz_runbook.md) · [下一阶段](experiments/r39/yz_next.md)。D57 开发仿真。原 720 个系统同条件完整 105 对 85，未见传动 29 对 29。[仅替换非线性反馈](experiments/r39/yy_outcome.md)在 144 个系统前两份完整 19 到 16，十份均为 0。保留基线，优先让 B 的有限响应参与 C 的轨迹生成，对 A 单独核算净收益。未开封正式外检，实物另议。
 
