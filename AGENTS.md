@@ -1,6 +1,6 @@
 # ActuatorScope 协作约定
 
-**AS-R39UA1 · 2027-01-01**　[发令误差归因](experiments/r39/ua_diagnosis.md) · [成对轨迹](experiments/r39/ub_protocol.md) · [六路计划](experiments/r39/ua_plan.md)。833 对中，给真实旧发令后普通漏报 775 到 58，只给真实改令差仍有 302。特权诊断不进入部署。当前重建被拒和被选动作。
+**AS-R39UB1 · 2027-01-01**　[接受与拒绝动作](experiments/r39/ub_evidence.md) · [工作点替换](experiments/r39/ua_diagnosis.md) · [475 新计划](experiments/r39/ud_plan.md)。实际反馈代码在估计装置中运行，早端 775 次漏报降至 200 次，另有 12 次误报。两组原始恢复均吻合，开发仿真不变。
 
 **AS-R39VZ1 · 2027-01-01　历史结果**　[六路结论与图](experiments/r39/vz_summary.md) · [复算与更正](experiments/r39/vz_runbook.md) · [下一阶段](experiments/r39/vz_next.md)。保留 A、B、C 原定义与原基线。464 全未见传动中任务 71→80，完整 14→14。末版实钟 96/96 接收，单条件完整 1/32。原输出有增负风险，仅开发仿真。接续优先检查实际低层反馈与双参考余量。迁移用 vppair，信息上界用 vmcorrect，实物另议。
 
