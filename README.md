@@ -1,6 +1,6 @@
 # ActuatorScope
 
-**AS-R39TE1 · 2027-01-02**　[双律信息价值](experiments/r39/te_results.md) · [未知装置](experiments/r39/tf_design.md) · [六轴首段](experiments/r39/tc_results.md) · [全史审查](experiments/r39/ta_review.md) · [联合计划](experiments/r39/ta_protocol.md)。474 双律主诊断中，主动信息仅在 4/2,048 个父改变首段，均属一个根。481 在 D57 运行。六轴主判据、原权重 3 与 ABC 保持，实物与外检另议。
+**AS-R39TD1 · 2027-01-02**　[神经物理有限响应](experiments/r39/td_model.md) · [首段反例](experiments/r39/tc_results.md) · [主动辨识](experiments/r39/te_results.md) · [审查](experiments/r39/ta_review.md) · [六路计划](experiments/r39/ta_protocol.md)。B 从历史恢复状态，按同步发令切线和非线性响应重算负担。已登记 D57 数据依赖和 6×3 次训练，数值检查通过，未把计划当结果。保持 ABC、权重 3 和原判据，正式外检封存，实物另议。
 
 **AS-R39UZ1 · 2027-01-02　历史结果**　[六路结果与图](experiments/r39/uz_summary.md) · [证据与复算](experiments/r39/uz_runbook.md) · [下一阶段](experiments/r39/uz_next.md)。保留 A、B、C 原定义与原基线。D57 开发仿真已完成。用相同低层控制器在估计装置上预演，原 775 对漏报仍余 193 对。纳入全部拒绝样本未稳定减少超过 5% 的增负。未见传动 475、476 各 144 个系统，双参考完整通过分别为 3 对原 16、15 对原 15。A 未证实主动辨识净收益。接续优先检验首段可恢复性与同通道风险。正式外检未开，实物另议。
 
