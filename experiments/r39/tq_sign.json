@@ -1,0 +1,16 @@
+{
+  "methods": [
+    "hold",
+    "classic_once",
+    "classic_twice",
+    "classic_late",
+    "neural_once",
+    "neural_twice",
+    "neural_late",
+    "direct_once",
+    "direct_twice",
+    "direct_late"
+  ],
+  "n": 192,
+  "stages": 1536
+}
