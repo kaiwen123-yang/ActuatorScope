@@ -1,6 +1,6 @@
 # ActuatorScope 协作约定
 
-**AS-R39TG2 · 2027-01-02**　[482 固定与重求](experiments/r39/tg_results.md) · [联合读出](experiments/r39/tk_model.md) · [首段求解](experiments/r39/tj_design.md) · [A 结果](experiments/r39/tf_results.md) · [全史](experiments/r39/ta_review.md) · [ABC 计划](experiments/r39/ta_protocol.md)。四根 288 父各密度独立恢复，原方向完整 22、同向缩步 23，与固定计划通过集合相同。常规合格和 10 mN 分开。仅 D57 仿真，保留原定义、权重 3 和封存边界。
+**AS-R39TK1 · 2027-01-02**　[相容性与首轴补偿](experiments/r39/tk_results.md) · [四任务](experiments/r39/tl_design.md) · [整臂求解](experiments/r39/tj_design.md) · [主动辨识](experiments/r39/tf_results.md) · [全史](experiments/r39/ta_review.md) · [三项计划](experiments/r39/ta_protocol.md)。原 884,929 项不相容在 1,707,264 项校准条件中按同一容差已为零，风险命中仍未解决。482 第 24 拍速度改善，估力与轴矩需继续查。保持 ABC、权重 3、0.36 缩步和旧约束。D57 仿真，实物另议，正式外检封存。
 
 **AS-R39UZ1 · 2027-01-02　历史结果**　[六路结果与图](experiments/r39/uz_summary.md) · [证据与复算](experiments/r39/uz_runbook.md) · [下一阶段](experiments/r39/uz_next.md)。保留 A、B、C 原定义与原基线。D57 开发仿真已完成。用相同低层控制器在估计装置上预演，原 775 对漏报仍余 193 对。纳入全部拒绝样本未稳定减少超过 5% 的增负。未见传动 475、476 各 144 个系统，双参考完整通过分别为 3 对原 16、15 对原 15。A 未证实主动辨识净收益。接续优先检验首段可恢复性与同通道风险。正式外检未开，实物另议。
 
