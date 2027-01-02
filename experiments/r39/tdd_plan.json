@@ -1,0 +1,19 @@
+{
+  "alpha": 0.5,
+  "branches": 42240,
+  "models": [
+    "initial",
+    "transfer",
+    "levels",
+    "action",
+    "cross",
+    "physical",
+    "mass_gain",
+    "small_inputs",
+    "raw_transfer",
+    "classic1",
+    "classic4"
+  ],
+  "n": 384,
+  "wire_gap": 0.0
+}
