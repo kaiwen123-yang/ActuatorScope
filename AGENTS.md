@@ -1,6 +1,6 @@
 # ActuatorScope 协作约定
 
-**AS-R39TBC1 · 2027-01-02**　[取消起始无载假设](experiments/r39/tbc_results.md) · [压靠反例](experiments/r39/tz_results.md) · [固定激励代价](experiments/r39/taa_results.md) · [全史](experiments/r39/ta_review.md)。逆境六格估力 MAE 由 1.353 降至 0.131 N，主要来自变载训练。同数据学习刚度和直接网络仍强，完整闭环未过。
+**AS-R39TST1 · 2027-01-02**　[受控存储核验](experiments/r39/tst_storage.md) · [未执行动作预演](experiments/r39/ty_results.md) · [压靠反例](experiments/r39/tbc_results.md) · [全史](experiments/r39/ta_review.md)。已完成仿真的重复分配减少 1.432 GiB，复算路径保留。三项研究定义、原强基线及外检状态不变。
 
 **AS-R39UZ1 · 2027-01-02　历史结果**　[六路结果与图](experiments/r39/uz_summary.md) · [证据与复算](experiments/r39/uz_runbook.md) · [下一阶段](experiments/r39/uz_next.md)。保留 A、B、C 原定义与原基线。D57 开发仿真已完成。用相同低层控制器在估计装置上预演，原 775 对漏报仍余 193 对。纳入全部拒绝样本未稳定减少超过 5% 的增负。未见传动 475、476 各 144 个系统，双参考完整通过分别为 3 对原 16、15 对原 15。A 未证实主动辨识净收益。接续优先检验首段可恢复性与同通道风险。正式外检未开，实物另议。
 

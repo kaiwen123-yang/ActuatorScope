@@ -1,0 +1,36 @@
+{
+  "bytes": 1537343488,
+  "files": 1759,
+  "group_count": 29,
+  "passes": [
+    {
+      "action_sha256": "22a8e592088bbfdb9c8409606d5a81945d2e84e58f072a2f6966f3bb2d38a242",
+      "bytes": 763101184,
+      "commit": "cd14538f6e014dcd270ccaf398213c06ab5d845c",
+      "counts": {
+        "eligible": 5822
+      },
+      "files": 127,
+      "review_sha256": "8de219c10b38f37308da0c4aa8827fe42f3db11772728ac9afb29b824402a272",
+      "segments": 4677,
+      "tree": "ff4788dc55bd1cddf8992e59503044785375e2e4",
+      "unit": 131072
+    },
+    {
+      "action_sha256": "01613722ca4816a70884dedbf309e161d1b2c667e8333e2db3544d1d349c49d5",
+      "bytes": 774242304,
+      "commit": "cd14538f6e014dcd270ccaf398213c06ab5d845c",
+      "counts": {
+        "eligible": 23628,
+        "shared": 23300,
+        "skipped_for_dependencies": 731
+      },
+      "files": 1759,
+      "review_sha256": "d61cecc5b370a0dfae51a124893feacaea8e3f837f54bbf8427bf8049e1faefc",
+      "segments": 22685,
+      "tree": "ff4788dc55bd1cddf8992e59503044785375e2e4",
+      "unit": 32768
+    }
+  ],
+  "public_evidence": 69
+}
