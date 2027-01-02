@@ -1,6 +1,6 @@
 # ActuatorScope 协作约定
 
-**AS-R39TU3 · 2027-01-02**　[物理先验与误差](experiments/r39/tu_results.md) · [缓存实钟](experiments/r39/ts_fast.md) · [双停点方向](experiments/r39/tw_design.md) · [全史](experiments/r39/ta_review.md)。D57 四任务仿真，18 拍增益误差均优于普通参数 GRU，时延均劣于名义中心。缓存后并发实钟神经物理两次及时 60/64、经典 64/64。
+**AS-R39TX1 · 2027-01-02**　[四任务反馈](experiments/r39/tx_results.md) · [载荷歧义](experiments/r39/tz_data.md) · [刚度推断](experiments/r39/tz_model.md) · [全史](experiments/r39/ta_review.md)。493 新开发仿真，四项平均任务窗误差均低于原控制。完整交集四项均为 0/192。相同输入直接网络在压靠更好，必须同时检查自身反馈下的估力和约束。
 
 **AS-R39UZ1 · 2027-01-02　历史结果**　[六路结果与图](experiments/r39/uz_summary.md) · [证据与复算](experiments/r39/uz_runbook.md) · [下一阶段](experiments/r39/uz_next.md)。保留 A、B、C 原定义与原基线。D57 开发仿真已完成。用相同低层控制器在估计装置上预演，原 775 对漏报仍余 193 对。纳入全部拒绝样本未稳定减少超过 5% 的增负。未见传动 475、476 各 144 个系统，双参考完整通过分别为 3 对原 16、15 对原 15。A 未证实主动辨识净收益。接续优先检验首段可恢复性与同通道风险。正式外检未开，实物另议。
 
