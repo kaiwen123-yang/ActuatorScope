@@ -1,0 +1,26 @@
+{
+  "gap": 2.842170943040401e-14,
+  "rows": [
+    {
+      "gmax": 2.7189655924038068,
+      "group": "fit",
+      "parents": 1536,
+      "shape_max": 1.1840929400548328,
+      "validated_worlds": 56
+    },
+    {
+      "gmax": 2.7183136902541754,
+      "group": "cal",
+      "parents": 192,
+      "shape_max": 1.1142716140914999,
+      "validated_worlds": 56
+    },
+    {
+      "gmax": 2.649780468373395,
+      "group": "dev",
+      "parents": 384,
+      "shape_max": 0.8744325385767334,
+      "validated_worlds": 112
+    }
+  ]
+}

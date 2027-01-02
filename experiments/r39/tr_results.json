@@ -1,0 +1,21 @@
+{
+  "algebra": {
+    "axis_samples": 4200,
+    "gap": 5.078160114635466e-13,
+    "normal": 1.6034089556533056e-13
+  },
+  "causal": 0.0,
+  "effects": 1344,
+  "methods": [
+    "coupled",
+    "aux",
+    "shaft",
+    "rotor",
+    "junction",
+    "exact",
+    "uncross",
+    "direct",
+    "clean"
+  ],
+  "rows": 144
+}
