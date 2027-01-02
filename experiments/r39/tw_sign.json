@@ -1,0 +1,19 @@
+{
+  "methods": [
+    "hold",
+    "classic_plain",
+    "classic_stops",
+    "classic_effort",
+    "classic_both",
+    "neural_plain",
+    "neural_stops",
+    "neural_effort",
+    "neural_both",
+    "direct_plain",
+    "direct_stops",
+    "direct_effort",
+    "direct_both"
+  ],
+  "parents": 192,
+  "parts_max": 9.947598300641403e-14
+}
