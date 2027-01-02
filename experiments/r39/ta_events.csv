@@ -1,0 +1,1216 @@
+event,commit,daily_log,line_at_UZ1,heading
+AS-001,a3f00d87664abace16f4f4a98ebd1d3af8f0f6ba,logs/daily/2026-12-15.md,5,建立独立研究项目
+AS-002,a165dd4f0cc0e9e6e0bc098eb331922816af84fa,logs/daily/2026-12-15.md,14,整理研究依据、纠正对照解读并确定投稿范围
+AS-003,99d9d73c8e22799d780032eceb8b27eda89138d8,logs/daily/2026-12-15.md,23,运行限幅换向配对仿真并增加负对照
+AS-004,5f10e218bdc1ecff07eca76612ae9d58b2977cb9,logs/daily/2026-12-15.md,33,用少量轨迹做灰箱辨识，保留过零阈值的失败记录
+AS-005A,6b14cf03171d865bd2a4037653a191eaabac2189,logs/daily/2026-12-15.md,42,复查极短窗口辨识的噪声敏感性
+AS-P01,5f88442ca79e326a475b0721bd4a09d7e2834f40,logs/daily/2026-12-15.md,50,确定第一阶段执行计划、留出规则和首周任务
+AS-005B,54f9a874b5c23431ba8893896c896eacefc15995,logs/daily/2026-12-15.md,58,虚拟单轴线性机电模型校验
+AS-H01,404f692c20e4cd8a8c02b5c59b2fad06c606568a,logs/daily/2026-12-15.md,66,国内单轴模组选型与可测信号复核
+AS-006R,91a6bcf089473c6177f1e57e6cbcb57601cd9ea0,logs/daily/2026-12-15.md,74,单轴传感与通信延迟层
+AS-007D,184d182b4921c6fc334b9578ea25f011952ede77,logs/daily/2026-12-15.md,82,生成首批位置命令和配对键
+AS-006K,13bae50842e0657db330a9d33b8e33cf2cdfb67d,logs/daily/2026-12-15.md,89,锁定 AK60-6 V3.0 KV80 参考规格
+AS-006,48d46d9669fbff1eca42da9dc268ba49bb5149e7,logs/daily/2026-12-15.md,96,双惯量非线性模型与 AS-006S 跨实现核对
+AS-007X,3dd1b8690744fc030907a6a32920c7eaf0bd2209,logs/daily/2026-12-15.md,103,补充六类独立激励记录
+AS-007,d2df07ffb7107bcebca05cd11c4a5a67f8ee334e,logs/daily/2026-12-15.md,110,首批 236 条单轴仿真响应生成与隔离复核
+AS-007C,738f609dc6d9de334179e4fdad357214c36b866f,logs/daily/2026-12-15.md,117,复算全部训练配对并干预积分器
+AS-007V,d0e55f0bd57c7bc599ae5f7952f637f3e2e4f82e,logs/daily/2026-12-15.md,123,交付可直接打开的 Simulink 模型和一键复算
+AS-008P,dfdc836d845648c784f9050712abff7d0b9622e5,logs/daily/2026-12-15.md,131,登记下一批开发对照与数据隔离
+AS-006E,089344b80f505dc27db00a6b254b8114b98f606c,logs/daily/2026-12-15.md,137,有限带宽电流内环
+AS-007J,a3c05f2fb8285882a403134909ad0642fdc1f822,logs/daily/2026-12-15.md,143,随机事件与同均值次序对照
+AS-008G,6708850eaaf9e2c291109102a94fe8c018f1e34e,logs/daily/2026-12-15.md,149,盲估两项参数及已知结构下的上界
+AS-007J2,95780ecd0c3cca8b27ba3a1c2c1531eca3e83247,logs/daily/2026-12-15.md,155,双源响应生成和重放
+AS-008T,0f8679a48c75651254f05be3e65e8ba05a21ae6c,logs/daily/2026-12-15.md,161,相同指令与冻结参数下的跨电流环验证
+AS-007Q,f54f2ad6a7529ae2f97ba0672b79117a45ff2b88,logs/daily/2026-12-15.md,167,等均值历史重排的反证
+AS-006N,d27fea72a45e2b7eb7795edda37681228cb9e938,logs/daily/2026-12-15.md,173,等积分步长的反电势和内环对照
+AS-008U,52cebc7aa02220575716298ba8aef3a4d11d2b67,logs/daily/2026-12-15.md,179,从测量历史选择物理候选
+AS-008O,a49e2420a2c165359ff7efe80cd132f084d03dbb,logs/daily/2026-12-15.md,185,候选目录外的覆盖和选择损失
+AS-008B,980181f27663a97222e39c0408507b6f7e02846f,logs/daily/2026-12-15.md,191,四类小网络与四类低成本对照
+AS-008R,2a664f7d98fe1f070d12b511253138e72ce35868,logs/daily/2026-12-15.md,198,线性均值加核残差与新指令复核约定
+AS-008F,84677f782d3dec3b30e9eef0ab7c87412efa7322,logs/daily/2026-12-15.md,204,用新种子和五个条件复查平均、尾部和差分误差
+AS-008V,3589428fe218de6fcea8aa59fbff6a768cf70d2d,logs/daily/2026-12-15.md,210,全流程复核与项目入口更新
+AS-009D,5ac15ac041c52683ad5f07a515eceddb5bfe7196,logs/daily/2026-12-15.md,217,连续惯量、未知内环频率、运动前缀与观测压力
+AS-009I,70a304ee90434967602376c95ecedb1d1d43336a,logs/daily/2026-12-15.md,223,电流信息的独立价值
+AS-009C,f996f7e4ef7d25fba07f37c051ca34420e4b98c8,logs/daily/2026-12-15.md,230,连续参数估计及静止假设失效
+AS-009R,a39f5de072ce684aa56c084f35e95a473ee6a9f6,logs/daily/2026-12-15.md,236,以延迟和丢包数据重拟合并复查代价
+AS-009W,2002ce65ed46d90e437d702cd2c8e7447dc29f95,logs/daily/2026-12-15.md,242,初态误差与历史时长的双因素诊断
+AS-009G,f6c250bfe404a9e522c6ea1d5d6fca60cd3234ca,logs/daily/2026-12-15.md,248,显存需求、兼容性及实测
+AS-009M,7d6f0a9b0c43bec67bd0a2ac1376886d02c1823b,logs/daily/2026-12-15.md,254,多时间尺度注意力的固定预算消融
+AS-009J,443910ec5a68aa52265cdb5f8fe0e2b99719e8f3,logs/daily/2026-12-15.md,260,未知负载和未知电流动态下的分阶段初始化
+AS-009V,2f59582b03621e8d5ffea1cf27632b326e7a265f,logs/daily/2026-12-15.md,266,集成复算、数值复核和阶段判断
+AS-009E,2a53f04321bf97b347102d44e01e0fbd1204ce8f,logs/daily/2026-12-15.md,273,核对 PINN 候选约束和电功积分时钟
+AS-009P,1d803a3e2f46b05c2e8c20df3647756c7ebdadcb,logs/daily/2026-12-15.md,279,同历史分叉，检查计划尾部能否改变前段预测
+AS-009Q,60cd66e0c04de55129b4bbbd84d8520e21cf6caa,logs/daily/2026-12-15.md,285,固定任务下检验选择冲突
+AS-009N,b6ace814d321c7d6beb8a0ad39d19b2495cf4efe,logs/daily/2026-12-15.md,291,主基线、立项主张及现有证据更正
+AS-P02,0528fdd6a4dd3fe5bd325017deac192c4739b94d,logs/daily/2026-12-15.md,297,重排第一篇论文的证据顺序并冻结分叉开发口径
+AS-009B,85c19bda0d4cf3caabec29fa14cbc28ed45454e1,logs/daily/2026-12-15.md,303,建立同史分叉响应并独立检查仿真时钟
+AS-008NA,004cb85fcafa51ce6683d9a480abea64b0b3d72f,logs/daily/2026-12-15.md,309,复算 NeuralActuator 官方负载任务与字段差异
+AS-R01,ea979872c0b312be4e0a5076b17a76204caed9af,logs/daily/2026-12-15.md,315,为旧证据建立逐件索引，复核信号时钟与独立分母
+AS-009K,a6eb3b5522c1246abdc89935a6eb13e41ff057a1,logs/daily/2026-12-15.md,321,增加因果核对照并冻结脉冲变形检查
+AS-009S,a49eea06c04d45dbc9e3035aaef04b11aa4837eb,logs/daily/2026-12-15.md,327,固定已见历史，改变指令起点、宽度与峰值
+AS-009A,1f3d82c1ad7ccf055fc3958f50c28d43a36f4c3c,logs/daily/2026-12-15.md,332,训练单轴门控注意力与可微传播，独立复算两套面板
+AS-009H,154f92c4df0981b0867198ff24d1e8c09ce6da0d,logs/daily/2026-12-15.md,339,交换基准轨迹和动作效应的来源，确定下一轮研究问题
+AS-P03,75dfc535027dfc9cbbbf7e4239c3ae583d86d72d,logs/daily/2026-12-16.md,4,锁定完整网络、统一驱动及新工况判据
+AS-010D,a33b43c1b04183028db6254ce44dcd15f7b911c9,logs/daily/2026-12-16.md,9,生成独立父试验、四类新波形和组合失配
+AS-010Z,fc827ba295f47cbae54bccebbc3c72385ffe0b0f,logs/daily/2026-12-16.md,14,模拟源按相同节拍执行，拆开更新频率和输入差异
+AS-008NB,ffae5c9e525304b1d1cf52fad8b843d1ec6a1602,logs/daily/2026-12-16.md,19,补跑官方三平台发布任务并核对数据复用
+AS-008NC,5e82617464305aaae69ae449bb28c9afe602db81,logs/daily/2026-12-16.md,25,调用官方网络全尺寸训练，锁定新两折预测
+AS-010V,2449d2d2d63112bb54bba1164815e123e364ee55,logs/daily/2026-12-16.md,31,按冻结记录打开新响应，检验融合的主张
+AS-008NR,91f3c4ee2099d586492860a605f67451a038202b,logs/daily/2026-12-16.md,36,补跑 SO-101 残差文件与直接力矩后端复查
+AS-H02,96da75771b77ff51732240bae53ded1dd4ed800f,logs/daily/2026-12-16.md,41,核对 AK60 带板版本和台架采集缺口
+AS-010T,0928b5d1a389cd4d3f5c80e32b6e3569132704ff,logs/daily/2026-12-16.md,46,对齐训练和验证执行时钟，冻结新父上的两套预测
+AS-010W,d537e1675ec919a7fcd5f7334bf375a8bb3ba655,logs/daily/2026-12-16.md,52,同一批新父上分离训练时钟收益与融合收益
+AS-P04,291a2d2deea26c67d3011952d14eabd7604eefbe,logs/daily/2026-12-16.md,58,冻结四因素干预及联合辨识对照
+AS-010JD,6995b0d9aeb171ca4cd8d7f32e130088c372f8bd,logs/daily/2026-12-16.md,63,配对拆分惯量、摩擦、内环和起步历史
+AS-010JI,b55774a217219ce08e883b3b0b34ee0c3e4c853f,logs/daily/2026-12-16.md,68,从完全相同的换向状态逐项重置
+AS-009JN,35dd234e2a21efa6d27d0483d75f43182c33fdea,logs/daily/2026-12-16.md,73,匹配稠密历史的 NeuralActuator 和因果核对照
+AS-009JG,7f90d2518b66647c65ce0b58cc63678650342ce0,logs/daily/2026-12-16.md,78,实现双惯量可微移动窗与独立梯度核查
+AS-010JP,bfb8caa282a82e256ed22a4a384520e6b8f2b1bb,logs/daily/2026-12-16.md,83,初态与参数之间的局部可区分程度
+AS-009JT,2364fbb0801373dacd6c6643584fc4472497237a,logs/daily/2026-12-16.md,88,训练物理查询与联合辨识网络，冻结全组再评分
+AS-010JL,ac39cd3a4a17166bcb03b934c1fc0f85059f164c,logs/daily/2026-12-16.md,94,独立审查切点状态与物理参数的恢复幅度
+AS-010JV,d6db9524f0da448264377422add23dfea55bd62e,logs/daily/2026-12-16.md,99,复算四因素预测难度、架构消融与推理时延
+AS-010MF,4fa3c724cb76f1ab67a8f88ba1aeca19340f1fb8,logs/daily/2026-12-16.md,105,拆分摩擦压缩的正则、阻尼与混淆
+AS-P05,2b0b9b4aaf2e111be2390f5708c3210a6b50978b,logs/daily/2026-12-16.md,110,锁定未知摩擦源、同一求解头和消融判据
+AS-010MA,e28e76d95384201c8478a887ad2bf184fe26835b,logs/daily/2026-12-16.md,115,将网络初值逐块换回物理锚点
+AS-010MD,9720a1e37fbec9ccce56a60316513603a321bbe5,logs/daily/2026-12-16.md,120,新建传动和阻尼失配、留出整个摩擦类型
+AS-010MX,ef6b21c46e1d58ac971fa775d520e843653abcae,logs/daily/2026-12-16.md,125,把惯量的求解起点与正则中心拆为独立因素
+AS-009MN,d5633fd1fcb604c759cbc6160c8ca068e3cafbe9,logs/daily/2026-12-16.md,130,重新训练密集历史 NeuralActuator 单轴适配与核对照
+AS-009MG,6a0adda0849ac95436bb362242b76e8265c49ee5,logs/daily/2026-12-16.md,135,实现条件信息与可微自适应优化并核对导数
+AS-009ML,75e20b7a8f4441de6b6c6f3d24e2fafff949a2ed,logs/daily/2026-12-16.md,141,冻结失配组权重、估计与选择并核对完整性
+AS-010MV,a92998e2dace79bbb06d0ddc1298f344b9941e31,logs/daily/2026-12-16.md,146,对未见摩擦与传动失配进行确认及同预算消融
+AS-010MR,1d548ca0b371546fe198baa39a780837cf127cac,logs/daily/2026-12-16.md,152,对冻结权重和残差基做摩擦恢复反查
+AS-010MS,c3bcda538e30c0adbca6a9f8a5d661e3f8ceda24,logs/daily/2026-12-16.md,157,冻结神经调制，比较同为六轮的数值优化
+AS-P06,40bf1d853798457ac77b59d1a803516460e4e694,logs/daily/2026-12-16.md,162,登记传动与滤波、正交限制、主动辨识和反馈选择协议
+AS-010OD,a2d3ae6fdc5393f8b596d28455623bf0ddf06697,logs/daily/2026-12-16.md,167,分拆传动参数组与电流感测滤波
+AS-010OP,ed50893d5b20fb4be4e7e937df43b52b98c0362f,logs/daily/2026-12-16.md,172,生成四个共享前段的预标定候选并实跑条件信息选择
+AS-009ON,24df514b98b86b4351919bb44779293336c058f5,logs/daily/2026-12-16.md,177,复用同预算旧模型并对照决策目标
+AS-011OF,587bddb15a22cf48c39084ac30a983c8b911a17d,logs/daily/2026-12-16.md,182,将预测对象从预案扩展为反馈外环
+AS-009OT,f968bd4798ac0d5c22eed7de8cad9af7ec6dd984,logs/daily/2026-12-16.md,187,冻结正交与决策因子、等时主动辨识、反馈五增益和补充实验
+AS-010OV,9d87c307a1ce425ae9159fa56a0dcdb79ea0883d,logs/daily/2026-12-16.md,194,开封九案、标定和补充探测，检查摩擦恢复幅度
+AS-010OX,7387ec2f224436aabdd779d8618d64cb18ebc2a4,logs/daily/2026-12-16.md,202,保持感测固定，进一步拆分传动刚度、阻尼与间隙
+AS-011OV,ddfcd2100af8ce861d209a7c8866d14a8aa2f28b,logs/daily/2026-12-16.md,209,五档反馈的实际模拟跟踪、错选来源与基准剩余空间
+AS-010OC,1822aa1048a79ac1c139988bd16ad34e7ff2b9e0,logs/daily/2026-12-16.md,216,解开惯量、摩擦与电流环标定对预测及选择的影响
+AS-011OD,37b7970f3a07d6fc0c4eb5b938348cde18d9ed28,logs/daily/2026-12-16.md,223,把跟踪代价的公共偏移与候选之间的相对误差分开
+AS-010OL,7a7ab1af3b36729d38dbea81cfb227f683bdb9ea,logs/daily/2026-12-16.md,230,核实同更新预算下的 GPU 批量耗时
+AS-P06R,181cff1dfffd6d485ab2977cf03798e92b7c0e8e,logs/daily/2026-12-16.md,237,把确认结论、限制和下一次收尾判断接回研究规划
+AS-P07,3a4dd1d198b0292e3e15081be3bef6e391137f11,logs/daily/2026-12-16.md,244,预先登记两种新反馈控制器的独立确认
+AS-P07D,000a53852329b0e806fd7f73b2f262fb1ddbfa06,logs/daily/2026-12-16.md,251,新双换向参考与两种未见反馈控制器的独立仿真
+AS-P07A,3013e956d228df7b280bcf17588431d9f18f702b,logs/daily/2026-12-16.md,258,以闭环代价差灵敏度选取等时标定并用双精度复查
+AS-P07G,2d2ef49abc5ba14616af513a073b80ee2bdd413e,logs/daily/2026-12-16.md,265,实现软正交和反馈代价差并逐项检验梯度与时钟
+AS-P07F,7f0a94a2b801823e126527c85d37689e407f750a,logs/daily/2026-12-16.md,272,冻结同头辨识网络与补充力矩适配的控制决定
+AS-P07L,b7e3b393c29e04766c2c906886e3b80c54a10c2a,logs/daily/2026-12-16.md,279,单路真实同步耗时与 17 ms 预算对照
+AS-P07V,5fad93db889b41ba5958bd593a5fa2fe92a87690,logs/daily/2026-12-16.md,286,一次开封验证两类控制器并按预设条件判决
+AS-P07I,26a68db93163ce45b77db44e1c4ab2603038945f,logs/daily/2026-12-16.md,293,检查平均差是否由少数父试验和错选方向主导
+AS-P07M,69d8bec3c9981f1b4c31c484b08f5fad7f6ea083,logs/daily/2026-12-16.md,300,回放全部标定分支核算主动选择的剩余收益
+AS-P07B,a643330d863ca0a3c414a800072af475ad90b091,logs/daily/2026-12-16.md,306,固定两步扩展灰箱，独立离线入口及双设备复现
+AS-P07R,19ae9661868899da46a2d9419d7d0124eeddb465,logs/daily/2026-12-16.md,313,完成独立确认，停止扩网并转入台架测量准备
+AS-P08,11727b33fa15a4a4472cdbba6bea017f6a98f9b8,logs/daily/2026-12-16.md,320,重查第一阶段目标和预先固定未知内环开发诊断
+AS-P08T,e542f8c1c62e24ee5c1eefe889b329d37b48fb86,logs/daily/2026-12-16.md,326,复算截止时间与首次选择的代价
+AS-P08I,8f5aa53d4c8c10dcb7658ea0aec1beb8eece5fe9,logs/daily/2026-12-16.md,333,把不同历史的未来变化与同史动作效应分开
+AS-P08M,fbe2af88cb73ce75ab405617cfabb7dbbde3e36d,logs/daily/2026-12-16.md,339,用一个可证伪的动作响应问题约束原型
+AS-P08S,482e07a4f2b2a85817abd5271147dcc1920a3ee0,logs/daily/2026-12-16.md,345,生成未知内环的同史动作和可再观测的模拟序列
+AS-P08W,5f9a3790ff865e553335b72a4fc4ebcc4bde8fac,logs/daily/2026-12-16.md,351,冻结执行器世界模型的一次推演和追加观测对照
+AS-P08E,3030fb1fe7c6c34000e2b7f5168f923d37ee018b,logs/daily/2026-12-16.md,357,冻结同物理传播器的三类历史编码器
+AS-P08V,3e406da958118dce5af697540849f994fd002222,logs/daily/2026-12-16.md,363,首轮世界模型的动作差、更新和误差半径
+AS-P08EV,3c093258dea602a23dc4b2c5be18985d0aecfbe4,logs/daily/2026-12-16.md,369,分离冻结编码器和物理律的贡献
+AS-P08B,0c8f8d72a89612d206fae788361b3407b7f6e6e7,logs/daily/2026-12-16.md,375,复查历史方案中的代价差区间和回退
+AS-P08D,95c4acf1e7930fe940811fe65f66db2c00d00618,logs/daily/2026-12-16.md,381,用两套公开机械臂记录与原作者录像排查预测捷径
+AS-P08X,c39bb893557cd1f60b32556a4329337d6cd2dea4,logs/daily/2026-12-16.md,387,在三个新组合上固定相同候选数的机制检验
+AS-P08XF,e401b88785c91c00962c960073a9b94a23b91a23,logs/daily/2026-12-16.md,393,冻结相同解数的三套世界模型与状态更新
+AS-P08XV,20d2175f313b1034e70f06793dba934642d533cd,logs/daily/2026-12-16.md,399,组合伺服律与同数量单项加密模型的动作预测比较
+AS-P08H,0ac12bbf6f08113d04e1348080af1b1f1487b363,logs/daily/2026-12-16.md,405,检查相同历史能否暴露不同内部限幅
+AS-P08HV,64a4dbd69c546fe80bc1d0d78ee412acb1f8a2a9,logs/daily/2026-12-16.md,411,量化历史等价时随动作幅度增长的不可消除误差
+AS-P08O,f9bf6ff8cbac6fa7c727105a96737c76fd03d2a7,logs/daily/2026-12-16.md,417,冻结另一次标定对目标试次的限幅判断
+AS-P08OV,0163e4be467b00696511c484fe8f6717d6851d30,logs/daily/2026-12-16.md,423,更正反馈列并评估额外试次能否消除限幅歧义
+AS-P08N,37a07c35e1ae3bb90febd9b9ad8770c23cd536a7,logs/daily/2026-12-16.md,429,换新父和真实模拟限幅重新冻结标定复验
+AS-P08NV,7abd81c01fd3ec8c47d1edd272f7a2c5bbd72529,logs/daily/2026-12-16.md,435,新限幅复验显示额外信息有用，选择规则未通过综合判据
+AS-P08G,1e299ca48311862f690cb78d982d0fb9924074e1,logs/daily/2026-12-16.md,441,可视化同一反馈下不同修正引起的响应分离
+AS-P08R,8f79059feadea80092ec1207e576253dfb864cd0,logs/daily/2026-12-16.md,447,收束到未知内环下动作后果的可预测性
+AS-P09,89edf190e56275e095cb1c149bd19188530e4850,logs/daily/2026-12-16.md,454,重建限幅前史并区分动作差与选择价值
+AS-P09V,7e974b1d708bded74a6cf2fde3788e8c3c40c287,logs/daily/2026-12-16.md,462,公开实测基准、作者原片与跨工况外推
+AS-P09A,d7eb47901096770794712ea240a1a9a54c5e9e6c,logs/daily/2026-12-16.md,468,积分状态的简单物理估计与注意力对照
+AS-P09N,dd0f970b0455d3b4b05d291fbae3337f6d8b6d0c,logs/daily/2026-12-16.md,474,连续预载和两种历史截止下的独立筛查
+AS-P09B,2af2bda7bb3ff929e2ac63d3e655ec22be77521e,logs/daily/2026-12-16.md,479,三项未知下的历史匹配、动作误差与控制选择
+AS-P10,51b8ea8f205f61fe942c7f6682648650700ed659,logs/daily/2026-12-16.md,484,统一论文问题、Transformer 结构与六项并行验证
+AS-P11A,faeae433ea92e2450d1fcec47786dd844ad5a6fd,logs/daily/2026-12-16.md,490,固定增益权限、割线分叉约束与选择回退检验
+AS-P11B,7e9d13e409d96a06a99956a34a2bc8da289a7fe4,logs/daily/2026-12-16.md,496,统一执行入口、六路离线调度及连续实验交接
+AS-P11C,8021936ad411b7633e3114687e8ba28176e9b2a0,logs/daily/2026-12-16.md,502,核对接续版本并登记联合开发与隔离规则
+AS-P11D,0624a41643daf3d53595750fc83db93bf34e74a0,logs/daily/2026-12-16.md,507,四任务仿真、历史估计和 Gate A 初筛
+AS-P11E,c98738cf201f7c0b9876ed8e33e724e21096f04d,logs/daily/2026-12-16.md,512,在四解释物理头上训练七组件网络并冻结扩展预算
+AS-P11I,4e3f7e41fef16a9d842283d4cdb9c83ab205113d,logs/daily/2026-12-16.md,517,接收端计量、重复性正反例和 H 型多轴精确分叉
+AS-P11X,0983e1af54cbd63f0dec386e8d4396f643290a34,logs/daily/2026-12-16.md,522,复核跨实现的一致性与切换灵敏度
+AS-P11K,c1b13659a919a194f1e2382b5b27b088de3675e6,logs/daily/2026-12-16.md,527,比较三种截止策略、固定预算 CEM 和主机导出
+AS-P11F,49f5a0dde56cb04809880285d56618e3b9c93bed,logs/daily/2026-12-16.md,532,共同执行 85 ms 后重建分叉并对照八种更新方式
+AS-P11IG,bdd781859aa8004c3e0c9ade23b653b579265026,logs/daily/2026-12-16.md,537,比较六轴本地门控、拓扑和惯量偏置
+AS-P11M,3180fd89587645784fd9fa7c881f4ca5b1770817,logs/daily/2026-12-16.md,542,中期 75 项同头训练结果与整父风险校准
+AS-P11P,78773288a606d8731e4361d9b791924ac924196c,logs/daily/2026-12-16.md,547,公开实测多平台横评、下载审计与反馈校正
+AS-P11IT,617b36214b2c001f75c53cc9c8b60fd31f599322,logs/daily/2026-12-16.md,552,核对单轴到六轴的零标签、短标定和全量迁移
+AS-P11H,2775c95bf17e1ce15afe61db882161020d0ca62d,logs/daily/2026-12-16.md,557,分离早期指令造成的积分记忆和换案需求
+AS-P11IB,bc951ceefee1d22edcd22306b817662e6974c3fa,logs/daily/2026-12-16.md,562,从独立角度参照和触发记录到成组重复性评分
+AS-P11R,fd074892c850d467fc4be362019d2c469bdd1365,logs/daily/2026-12-16.md,567,在同一对象上按执行前缀滚动重算并核对整链时延
+AS-P11IT2,cd0d865da95c2f0a8a67ce8bfb4f72bd5403d05b,logs/daily/2026-12-16.md,572,复核源预选权重与末步权重对机械臂迁移的影响
+AS-P11IS,4b9d043efbcda1b99b27a6015e1990542ca6eb20,logs/daily/2026-12-16.md,577,同为 24 条原案时，比较标定子集、ARX 与迁移模型
+AS-P11S,467de7e0cda9ec1d7b6eb2604ac672cb6a531f21,logs/daily/2026-12-16.md,582,对照四线程传播、提前截断和软件回退
+AS-P11U,599de9f352d3dc04ce4c95d20b537711879c3c49,logs/daily/2026-12-16.md,587,多假设读出、解析灵敏度与外部方法权限核对
+AS-P11V,80071c738b9613f3a65739e7caceb3af03dea733,logs/daily/2026-12-16.md,592,分离提前计划、状态精度和单步误差放大
+AS-P11L,355a16a5b5cebc139e21bd84c1c83848f3575cc9,logs/daily/2026-12-16.md,597,对照原 P07 自适应头和真实官方模块的单轴适配
+AS-P11PT,1afa6ed229ad52945a3393d7c5b283133717659a,logs/daily/2026-12-16.md,602,在真实记录上检验冻结历史编码器的可迁移性
+AS-P11T,f98a141e05acc607ffabe3daf2f5b74a462a27b3,logs/daily/2026-12-16.md,607,测量同一主机和同一时间预算下的读出与回退
+AS-P11Y,4dc7233a691f807309a600f0148bf54980ad4b3b,logs/daily/2026-12-16.md,612,在不重训的条件下诊断解释权重、物理偏置和新息
+AS-P11W,7d5a96c0e229f7fb024e2b70bc2e19696c2b133b,logs/daily/2026-12-16.md,617,完成 75 个完整预算训练、风险校准与独立复核
+AS-P11Z,39e7028c57f48cca8d4d115d238b1f8b57425cd0,logs/daily/2026-12-16.md,622,汇总六条线的开发证据，交付结果浏览器并核对干净复算
+AS-P12A,39ee238317aea8bc226a34ad5cbf402a636d70e2,logs/daily/2026-12-16.md,628,登记四种决策任务的配对干预、结构改进和并行验证
+AS-P12B,32f7741d6f919410581e0397d1e88ec657bf2171,logs/daily/2026-12-16.md,633,拆分反馈时效与真实选择冲突，核查四任务 A1–A4
+AS-P12H,a2ba33efa1c3583ee9e91005b58a727fa668bb54,logs/daily/2026-12-16.md,638,检验外部止挡释放时的近期匹配和积分记忆
+AS-P12Q,af9f7880ceb33f308deb2f3e187ea98a4281d01c,logs/daily/2026-12-16.md,643,锁定成对风险规则，在新增 256 父上检查退步与尾部
+AS-P12D,0e78a24d822906fe9668a2d96a81683097c5d13a,logs/daily/2026-12-16.md,648,提高前缀激励信息量，四解释连续辨识并锁后续重复
+AS-P12C,b2583d730c3c49183dbe8ac20e8cdbd56cb7ce26,logs/daily/2026-12-16.md,653,提前推演与末包重排，比较七案和两段 49 组合
+AS-P12HF,bdaae771aa395d406719809a07233988e7beaa37,logs/daily/2026-12-16.md,658,在原包龄对照参考生成、限速和积分恢复
+AS-P12R,0ee2fcc6c316c52e97b4eae8f27faf0d384b60e5,logs/daily/2026-12-16.md,663,在锁后的 512 父重复四任务并分解实际换案贡献
+AS-P12CE,a5d307046bb96931d2793d52a315c4e9fd4d5d25,logs/daily/2026-12-16.md,668,复验两段搜索收益并复用等价物理前缀
+AS-P12N,403f7819977c7f5b0867191b6bc2ad67d7607865,logs/daily/2026-12-16.md,673,训练增量方向注意力、带符号修正和解释内代价读出
+AS-P12CEL,7749237449d871761cf12e7f603ad66a05b12082,logs/daily/2026-12-16.md,678,在第二负载时段重放相同策略和输入
+AS-P12J,2c71077d2dd8ed8ce58868698c05257aa3006a03,logs/daily/2026-12-16.md,683,把反馈延迟下的命令记忆压缩到已知窗口和一位方向
+AS-P12S,2fa3f5e986032dac137027d62deaadb0f83cbb1b,logs/daily/2026-12-16.md,688,隔离方向修正、几何检索和低成本物理读出
+AS-P12Z,27cefd0b76991ff2d79bca5de64c15ff5ebcbac9,logs/daily/2026-12-16.md,693,合并 Gate A 重复、物理方向和两段控制的证据
+AS-P13A,f0618f00ba40832f41cfabfce220a43a4a83e0a6,logs/daily/2026-12-16.md,698,登记新鲜反馈配对与同预算联合闭环
+AS-P13H,103333556e4dfd5c7001b994df0784a551450bd0,logs/daily/2026-12-16.md,703,固定近期命令与能量，交换两段压力次序
+AS-P13B,982c00137c6827f41c86a4de6b8b22c568e779a2,logs/daily/2026-12-16.md,708,连续运行两段负荷并对照零、原生和强化降额
+AS-P13HR,286ec19e940addfb08a498cc72664e0f55d6025f,logs/daily/2026-12-16.md,713,在 512 个新开发模拟父重复新鲜反馈次序干预
+AS-P13BR,e9979e11236e67dd3425c71c15c0394bdcab24f4,logs/daily/2026-12-16.md,718,复核慢状态压力效应和登记松弛增益菜单
+AS-P13HP,d67b3eb0bdda356e72835a01ddd4d7ea9e3f0f16,logs/daily/2026-12-16.md,723,分解新鲜匹配的物理来源和接收时钟
+AS-P13E,aac0e7caf58e9247f0c0c9eda7b2fcaeda6f3419,logs/daily/2026-12-16.md,729,核对共享的 49 组合物理求解器并登记闭环读出
+AS-P13HM,52c2c6f6134573eda6438d337d16afa5f12ab1dd,logs/daily/2026-12-16.md,735,有界松弛候选与时钟交集的独立审计
+AS-P13Q,95f4d3ab252e40232f7d0aac1628efa47a1efaf7,logs/daily/2026-12-16.md,741,共同失配、绝对遗憾与回退后的实际风险
+AS-P13QD,d05ece029aad6a9e93cbae76f099253f1701e87c,logs/daily/2026-12-16.md,747,不同来源的动力学提名与整父折外排序
+AS-P13HMR,aa11a20d800fe29f001810adef333f186fa86b15,logs/daily/2026-12-16.md,753,"4,096 父完整复查新鲜反馈和有界菜单"
+AS-P13C,8a1796fa346d1d564f8799209f9b284b42c0ace7,logs/daily/2026-12-16.md,759,七种控制器在两个拟合截止与三种预算下的因果闭环
+AS-P13CS,c2acdbea2450feef153370781606fdfb8034ed9e,logs/daily/2026-12-16.md,765,相位预置、单方向近似和超载回放
+AS-P13N,66dee40eb7ffffae781cf262f56084d789d97065,logs/daily/2026-12-16.md,771,九种同头物理信任与世界重加权
+AS-P13CM,726758c2c8a2ca70e2510498d3eca4ed23fa78d9,logs/daily/2026-12-16.md,777,Gate A 新菜单上的实际滚动与负增益消融
+AS-P13QF,1b4252e2a47b38caaff957bf0bdc9082eb73310a,logs/daily/2026-12-16.md,783,四世界 49 组合的改案风险和跨菜单覆盖
+AS-P13NX,4dfb47d67d027a6d253cc70e6fc8b42a479936c9,logs/daily/2026-12-16.md,789,跨解释的物理证据路由与后验对照
+AS-P13NM,1751e1cbe65ebd6fa3ba59a879afb6cbf75718a7,logs/daily/2026-12-16.md,794,为四个模型加入共同偏差的预测头
+AS-P13NR,4f37f15123a1f0d8eaabd24142a7b588eaf5ef57,logs/daily/2026-12-16.md,799,"冻结共享误差读出后在 1,024 新父复查"
+AS-P13NRL,0a9a690fa05debbda58798a0194ea228dbf54750,logs/daily/2026-12-16.md,805,神经选案闭环与批量精度审计
+AS-P13RT,fa0586cdbefd0c930f7b52bd56cf447df401cac4,logs/daily/2026-12-16.md,811,提前读包、割线方向与计算准入的绝对时钟试验
+AS-P13QS,b376ebd468e737c6a21a8820e3534dfddda9ed0f,logs/daily/2026-12-16.md,817,收益排序、较大相对伤害和全量风险
+AS-P13V,9b453e1961e0ad23ac488bb02889295ec4a1e583,logs/daily/2026-12-16.md,822,公开结果复算器与离线交互页
+AS-P13Z,4062df1103bbf7ebf0605b73e50c30edeefdd2bd,logs/daily/2026-12-16.md,827,完整复算、证据分层与接续结论
+AS-P14A,60e65b751f67415a07f729266f401487241bbb7b,logs/daily/2026-12-16.md,832,锁定逐拍归因、轻量读出、时钟和风险实验
+AS-P14C,e6102b74705a232456dfbb26381dfca8b56b076f,logs/daily/2026-12-16.md,837,将首尾计划与逐拍收益分开复算
+AS-P14N,f4ab20fb3065a5d1f9885bb5a10b56edac41ad1b,logs/daily/2026-12-16.md,842,首动作轻量模型、原生导出和真实干预复核
+AS-P14Q,d4f6e585542f3332176f7fd37990f0e049945ada,logs/daily/2026-12-16.md,848,成本敏感改案校准与真实反馈上的守门损益
+AS-P14I,3932edbeee37f7df07cde21bb2f3fc9102f276f8,logs/daily/2026-12-16.md,853,独立时钟接收器与因果支持范围复查
+AS-P14R,26643d30fbf40212335145e1a7f37ca596fad060,logs/daily/2026-12-16.md,858,同预算新根理想回放与末包绝对时钟
+AS-P14E,4ec6d855c0e81b78fb8ef7be4a05c7d0b27f65de,logs/daily/2026-12-16.md,863,"344,064 个闭环干预目标的重训与受限时钟复核"
+AS-P14S,c7d290248acd9ebf2ac2169bdc365ede61c07a85,logs/daily/2026-12-16.md,868,单核向量推演和条件时序归因
+AS-P14W,ecd290e4c3825596569396caa1d5222938164096,logs/daily/2026-12-16.md,873,双截止两批重复与单核交错
+AS-P14B,300c6d69378968b43ad87df7877d66340eeeea01,logs/daily/2026-12-16.md,878,预计算承诺命令的候选响应并保留全部测量
+AS-P14V,4371b642b7ca7d19c33cc02e351eae095b579777,logs/daily/2026-12-16.md,883,公开核验入口及离线交互结果
+AS-P14Z,c5ea2bdfa7b59b3b53f525b59b42acf0f317141d,logs/daily/2026-12-16.md,888,复算整合与论文证据边界
+AS-H03,f6ff05e56e4ddf25b61397262e33504071d13eb4,logs/daily/2026-12-18.md,5,AK60 数显电源选型、双通信路径与静态验收
+AS-H04,af85ba4aefb435285c046a2809d0634e532827f8,logs/daily/2026-12-18.md,15,确定 NX 数据线并核算输出端切向力
+AS-P15A,67aceadf811beacefd92bcbdbb3fed5ffa7972ec,logs/daily/2026-12-19.md,3,按 1.44M 参照登记多规模世界模型及数据权限
+AS-P15D,08b07023cda98bd0e5857bc6b04c1d9b1c038f08,logs/daily/2026-12-19.md,8,生成四世界训练数据并核对可训练分叉通路
+AS-P15M,81911796c079ed3db08aa9494ce9aae587880f07,logs/daily/2026-12-19.md,13,完成五容量同头训练和开发折归因
+AS-P15F,f1eaa79a810dba2501aed9dca6773ad1909ea73d,logs/daily/2026-12-19.md,18,完成扩样、可靠性路由和分布损失对照并冻结 132 份末步
+AS-P15T,89227914e7aa15056f254588042d4bc8547ee6af,logs/daily/2026-12-19.md,23,冻结后两个新开发面板的多规模比较
+AS-P15R,08346067f16f78db9037eed164a3729afa3fd537,logs/daily/2026-12-19.md,28,自主反馈控制与隐状态直接回代
+AS-P15P,c65a93bfd7ee63e3c90dc1df8d2f0f566d1c90ff,logs/daily/2026-12-19.md,33,新 64 父三种子滚动和固定权重的路径切断
+AS-P15O,218709e6917af2e3145a3d7da2b06c18a637fd6d,logs/daily/2026-12-19.md,38,以分组真值替换定位信息缺口
+AS-P15Q,1a24cd514bddd1ef6f98e06f9d74af784f6bf977,logs/daily/2026-12-19.md,42,冻结编码器识别指令通道并实际回代
+AS-P15X,999c138556e1fa1f75f7d6146a4059c52b4c80b4,logs/daily/2026-12-19.md,47,训练遍历上限与状态强制传播的后续对照
+AS-P15H,e9de90e2658975a6eabd595a99a00ed45ff9ac0f,logs/daily/2026-12-19.md,52,八遍模型的闭环对照和新 128 父固定重复
+AS-P15V,349514398eb916cf027542f6600d026dafed7bdf,logs/daily/2026-12-19.md,57,整合离线交互图、权重摘要与公开复核器
+AS-P15Z,64b4c2b211248f6a74b4094b0c5940657171d8e8,logs/daily/2026-12-19.md,62,模型容量、闭环证据与完整核验
+AS-P16S,bac110ec80ac5b3f66823b0c6f82d0e272bd23c4,logs/daily/2026-12-19.md,67,核对 P15 最终提交并接续分支设计
+AS-P16AB,d88d3eb5f0710113ae13f12876d32c937b25b5cf,logs/daily/2026-12-19.md,72,重建候选价格并逐拍干预首动作
+AS-P16C,b3ae85d967c410eba0f51b996f7b15546a768a21,logs/daily/2026-12-19.md,77,同搜索的反馈推演先导与可见性诊断
+AS-P16CR,bc3a2c790bc5e3052256a4e50ffb6d777f626470,logs/daily/2026-12-19.md,82,另外 96 父未复现反馈改善，停止扩大当前路径
+AS-P17A,14701999d53f762cb32b2b35a8c81e0ed3ebd2e3,logs/daily/2026-12-20.md,3,复核全部历史对象，登记算法优先的开发比较
+AS-P17B,fa0030d343f0a9e5cf941e61e0ee6877abd75595,logs/daily/2026-12-20.md,9,同一切点逐层检查驱动限幅与回包
+AS-P17C,4b98b21478328ea70c8ba5d3924efaf9a85987a1,logs/daily/2026-12-20.md,14,冻结七种控制器并核对两个已有根的首批重演
+AS-P17D,b76e85640e33293ed1a0adf6bf5fcec0767b67b4,logs/daily/2026-12-20.md,19,验证联合驱动辨识并重放 P15/P16 基线
+AS-P17E,94a9c19de896d22ffca445c35d09ae8ff109e726,logs/daily/2026-12-20.md,24,四工况互换、三种子监督辨识、神经控制和极端错误
+AS-P17R,6e9f623814c007b6942f7f1b103f45b686c9c10d,logs/daily/2026-12-20.md,30,冻结起点切换并在 512 个新模拟父上成对复查
+AS-P17Z,bf3edc6bbacde17a1d6644e18ceb66bd3d9f62b2,logs/daily/2026-12-20.md,36,复查尾部敏感性、补全事件索引并交接
+AS-P18A,37b84fdb506cf1a1f6dadd7a961cb68af47b0696,logs/daily/2026-12-20.md,41,按实际到货范围切换到单电机算法
+AS-P18T,63c24560bcb4fa308a305cd399bcd83ba4c2ac8e,logs/daily/2026-12-20.md,46,冻结单轴八条件程序，追加力矩预测登记
+AS-R19,33fd872397bdb3523884b3804334ec9aacf2e75d,logs/daily/2026-12-20.md,51,确定 B 主线及 A、C 的验证职责
+AS-P19A,d45861e5a3929f741af6d695394f37413e4e6bd0,logs/daily/2026-12-20.md,56,只启动本机单电机基准增强
+AS-P19B,5ee16ca668f46b2ab44ee4fc6307374b08ed9321,logs/daily/2026-12-20.md,61,惯量阶次与全量数值审计
+AS-P19C,ae129d089e7f0c45e291b560c1aa95ebf8c664b0,logs/daily/2026-12-20.md,66,固定步长单电机数据发布与全量复核
+AS-P19Z,61120bf69fd705158aa5da9b787c0bb5078a94c6,logs/daily/2026-12-20.md,71,机械阶次时域对照与交付验收
+AS-P20A,82f6388df4e8503963f5097f5e2f0527c8cbe2bc,logs/daily/2026-12-20.md,77,单电机电气和机械耦合复查登记
+AS-P20B,f67d2a3ac1f00de18f3a7aa907cf4692db540edf,logs/daily/2026-12-20.md,82,MATLAB 联立积分器与首批运行
+AS-P20C,b01885e2c36d149de88f115f0e52b094c992e9a8,logs/daily/2026-12-20.md,87,四层仿真全量比较、电气压力与数值复核
+AS-P20Z,39e5db959b705fd462dabfa662ec592be8b78754,logs/daily/2026-12-20.md,92,开关级机电闭环、四层示例和能力标注交付
+AS-P21A,56ef36795be53820b6cf02a5487a02de7d927e2c,logs/daily/2026-12-20.md,97,启动第二阶段，固定四层训练与消融口径
+AS-P21D,b884ad294fa8609704773f86305826dda4ddff7d,logs/daily/2026-12-20.md,101,完成训练数据、物理先验、投影与八种历史编码器
+AS-P21F,333a11d1c54faf63e6f98c0dc9f5446a155102d8,logs/daily/2026-12-20.md,106,联合头与训练预检
+AS-P21X,54a3bbb53824702930903cd921dc6d0e4dcbc789,logs/daily/2026-12-20.md,110,训练监测与逐层排除对照登记
+AS-P21M,f4b5b828ab61e7389543fea670977ca4ba44129e,logs/daily/2026-12-20.md,114,主比较完成并保留未达到判据的结果
+AS-P21H,8d9404b400a8dd8b930809dbd3dd7c03c09aa71f,logs/daily/2026-12-20.md,119,逐个留出仿真层级的结果
+AS-P21G,b18a82d06260fd8748f412a3a5acf1a6fce5a096,logs/daily/2026-12-20.md,123,门控消融、四世界可改善余量与独立父诊断登记
+AS-P21V,6127eac3321c2536d4bb9c1f99f8353a6727110d,logs/daily/2026-12-20.md,127,重训受约束投票、复查另一批父及公开复算
+AS-P21Z,d447228f47ac9ebf890fcb5119cbf970bc65bbcd,logs/daily/2026-12-20.md,132,汇总第二阶段首轮结果、离线查看与存储核验
+AS-H05,107a1a55526504109229f8ec24aa9aafb4be3068,logs/daily/2026-12-20.md,139,R-LINK 待到货期间的 NX 接线与离线核对
+AS-P22A,e660f4d3ce5515229e0d1b3255a72bde8543097c,logs/daily/2026-12-20.md,144,生成新的同父双观测仿真，恢复 D57 训练输入
+AS-P22N,c82d368d11bed4b48c4dfda56111be9f582ec31d,logs/daily/2026-12-20.md,149,NX 断电验货，临时补齐 USB 驱动并准备采集
+AS-P22F,3b56edd1ee715c6cbace1a2acac1715ef7697f0c,logs/daily/2026-12-20.md,155,条件修正头与九组对照完成训练
+AS-P22M,bd480f2603c27033de292061648e2421e6dbf183,logs/daily/2026-12-20.md,160,完整模型未过物理对照，冻结干预定位修正风险
+AS-P22Z,ce21e86090403c28bf6101e288bbfc4887948e32,logs/daily/2026-12-20.md,165,核对首测供电边界和公开复算
+AS-P22R,eecbfd368ced218f256d57f101acb33d3eb0c030,logs/daily/2026-12-20.md,170,实机从静默无包到确认伺服周期反馈
+AS-P22S,55fc1c02decfafa81d46ad197312932c01b8543d,logs/daily/2026-12-20.md,175,NX 常驻驱动、环境快照和接收时序复查
+AS-P22W,a006c25e9abadb12dc3f70a3426c5005e8e869da,logs/daily/2026-12-20.md,181,区分厂家失联说明与实机停机验证
+AS-P22D,ec2576ba3f1f77f21fb4a4f22c129b0f726442c2,logs/daily/2026-12-20.md,187,首轮空载动态试验、两次中断和连续往返
+AS-P22T,1e697bdfbb851a088c2684690a2da7b8d22acb81,logs/daily/2026-12-20.md,193,四种空载运动重新采集三轮
+AS-P24A,3df3c2526aae1bd8f11e94872a9703e46e7ca0e0,logs/daily/2026-12-20.md,199,复核三轮原件并登记单轴算法开发组
+AS-P23H,6500a347ea089ffdc2c493a6bfcd37f9c09258db,logs/daily/2026-12-20.md,205,统一项目数据目录并从新位置复算 P22
+AS-P24B,19e3d88e52feb444687f5ac073a91b5cc8041b8d,logs/daily/2026-12-20.md,210,区分已知档位、未见档位和换向后的速度增量
+AS-P23F,79b85120407a3785394d9fc5068ae644ec2b220e,logs/daily/2026-12-20.md,216,实机对数扫频与七频多正弦
+AS-P24W,63be74b104fd5a8ea1bbc026a8150e507641bea4,logs/daily/2026-12-20.md,222,对三轮实机扫频与多正弦做跨输入预报
+AS-P23M,9210c358a2ae0b7b419e5b1cf39d53167cce5bb8,logs/daily/2026-12-20.md,227,三次两圈连续转动及跨圈反馈验证
+AS-P24V,57b5cd5eb2717941173a2dde58c062c9d693bd82,logs/daily/2026-12-20.md,233,按预测窗口查验速度与位置反馈的矛盾
+AS-P24M,5ed7a2443b3a48afdf8af4b195e91e1fd8aec0e2,logs/daily/2026-12-20.md,238,验证缩放方向的上限和换动作风险
+AS-H06,194632d9015294df78bcbfd72b597f63fd02a7b4,logs/daily/2026-12-20.md,244,负载惯量、独立参照和跨日温度的准备方案
+AS-P24R,ba1235ff40990b135094b43c637837f765f782a3,logs/daily/2026-12-20.md,250,事后可选世界与事前可学权重的差异
+AS-P24Z,a89abf0b5dd000f31b7404deecd010d4b7fcaa60,logs/daily/2026-12-20.md,255,汇总研究方向、近期文献和可复现证据
+AS-H07,5dc4e1c4646f344aa75707f84869c689d199ba02,logs/daily/2026-12-20.md,262,单电机的低成本替代路线与公开温度样本核验
+AS-PORT01,72ba624a5798668a9113d933dec215777a343b0e,logs/daily/2026-12-20.md,268,随身开发和私有输入复算
+AS-PORT02,e4ee8e8452206028a6a3de2071497be81fce8057,logs/daily/2026-12-20.md,274,两方向传输和单盘接续验收
+AS-P25A,cbef5b6274d426087e773e428b8b3133e12b8139,logs/daily/2026-12-20.md,280,补齐早期输出、单台实测 GRU 与物理状态回写方案
+AS-H08,7a33de13a057b1381c2fd9a75eeff6f3d4fd4e44,logs/daily/2026-12-20.md,286,复用既有公开数据并补齐温度记录
+AS-P25B,c00869e3505d271ef16660fca60f19c1267d6a85,logs/daily/2026-12-20.md,292,把网络估计写回机电状态，定位加速度限幅并复查公开划分
+AS-P26A,0fd72e57f4af722824996bc7a78ddc51d0b24a1e,logs/daily/2026-12-20.md,299,登记第三阶段端到端实验，复用原有训练历史
+AS-P26B,3789d575d6f39b8e4ab570ae010fc9876ba8da7e,logs/daily/2026-12-20.md,304,联合训练完成，保留大梯度及分支干预
+AS-P26C,6feb05894fb088429b9bc99944caa0127962775b,logs/daily/2026-12-20.md,309,发布固定口径的状态重演结果和复查判据
+AS-P26P,44119f5cc58f508885835110939b6641795ba585,logs/daily/2026-12-20.md,314,十个公开面板重新训练、五档温度留出与传感证据
+AS-P26R,8ff438930ecd5f1fc92a92a6702cc1327ab41c1e,logs/daily/2026-12-20.md,319,复查重演训练、成对机制和稀疏观测
+AS-P26I,e240055054f2f5c4d14699b7bed38cf6700bc1ed,logs/daily/2026-12-20.md,324,四参数联合分类、物理重演、观测重合与选案风险
+AS-P26Z,8d7531bba002c621297f2856ebabdc53d9d44ffe,logs/daily/2026-12-20.md,329,验收离线单条推理和完整复核入口，修正二进制校验
+AS-P27A,f4961320415567fd3acd34be7e6030a38f324738,logs/daily/2026-12-21.md,3,固定限幅证据、候选敏感性与同预算比较
+AS-P27B,28a5f007903fbcb6b0dc981691b053623ce74c93,logs/daily/2026-12-21.md,8,固定后验和状态转移的交叉替换
+AS-P27C,5c4d825d5cec8c04e3d3e2eb80460b2f16a98976,logs/daily/2026-12-21.md,12,冻结限幅证据与候选敏感性训练，登记复查
+AS-P27D,ae9ce3bb642dab8b1a3b4f8d877c365293c1191c,logs/daily/2026-12-21.md,16,把激活窗口和逐案敏感性接入历史查询与世界模型
+AS-P27E,274136f8b949907954892c16ede1120951238e90,logs/daily/2026-12-21.md,20,等时长激励与限幅切换的局部导数放大
+AS-P27R,ec5f9fb7081a069ecdf91eeedb938dcf49e80616,logs/daily/2026-12-21.md,24,冻结投票复查与选案反例
+AS-P27F,89947ed473773a9d0ba11f30c1a7ad8b7db0f32f,logs/daily/2026-12-21.md,28,固定新投票后交叉替换物理修正并计算事后投影
+AS-P27G,12e753a2e225572eb7e016c4351dfe259d4b7e3b,logs/daily/2026-12-21.md,32,配平指令次序并逐档对齐限幅事件
+AS-P27P,e1d80fd795f52af74e24ba5c08be239d1138ac32,logs/daily/2026-12-21.md,36,公开数据上的双算子移除与反例
+AS-P27N,eddb7e42407b30fabac3c65e5a604f5e3fcf7b78,logs/daily/2026-12-21.md,40,把普通历史的 108 档证据接回七动作模型
+AS-P27M,452a0d098f8f16b4cb20cb38758bab83539ed828,logs/daily/2026-12-21.md,44,补做混合观测训练，核对稀疏反馈的误判
+AS-P27Z,55f03a6ded0e2f9bd12b52261ba331d71227eddd,logs/daily/2026-12-21.md,48,单条重演、第三阶段复盘与验收
+AS-P28L,ab8db4bcd4adceb3c070c31cb93fd82702c7c054,logs/daily/2026-12-21.md,53,固定八世界、七动作与换案风险的比较
+AS-P28AF,671c16312e5e3aee157cb4231be32968620ac4db,logs/daily/2026-12-21.md,57,检验新激励与重新训练后的算子替代
+AS-P28B,d6988abe9b71e5e3f7828c842c8fd00166bbf932,logs/daily/2026-12-21.md,61,AK60 受控原始记录、到达过程及跨波形对照
+AS-P28CDE,4ee22320cebf83d641d5c4ea132b6518cc390ed4,logs/daily/2026-12-21.md,65,固定八世界的联合训练与换案价值
+AS-P28R,1358d5a0e880011dc76a8d884b2b858c8b04599d,logs/daily/2026-12-21.md,69,完整投票起点的等步数复查与新增两根选案
+AS-P28Z,78c7656e312d4b5970b29921f162fb3afed1b47a,logs/daily/2026-12-21.md,73,同一门控下复核代价聚合、离线推理及全量校验
+AS-P29L,4b59619b226f7e4230d8d03e7fcb01c1c8472ac5,logs/daily/2026-12-21.md,78,四批新模拟开发根与计价验证登记
+AS-P29EF,7eaef951052fc5edebd119b4ed9873319123db05,logs/daily/2026-12-21.md,82,实际单轨迹幅度与反馈可见性
+AS-P29AD,28caef1d75dc7733840ed4b730bbe0ccd64e0ad9,logs/daily/2026-12-21.md,86,逐世界计价预先比较与首拍反馈分叉
+AS-P29BC,95dabd556f943b06649571e24e6593f882a4dc16,logs/daily/2026-12-21.md,90,动作影响筛选与控制价值联合学习
+AS-P29R,2e363c2891ab0a061684c8a94670d9a2ba0debc8,logs/daily/2026-12-21.md,94,四个新增根的冻结复核
+AS-P29Z,d4bf32fe4da03b788f60a43984f2aab55dfa0ea8,logs/daily/2026-12-21.md,98,单条重演、近似打平与全量复核
+AS-P30L,52ca418d3ca3cba6292b4ab6c6205d90103e14f5,logs/daily/2026-12-21.md,103,冻结解耦训练和滚动重选的开发判据
+AS-P30EF,17b656da018ad22073fa1e45f7bb12de4ce5126a,logs/daily/2026-12-21.md,107,实测峰值和跨平台运动幅度标定
+AS-P30ABC,dc21106115a4d891011bda8229585b8eea095f32,logs/daily/2026-12-21.md,111,冻结双分支、风险阈值及候选覆盖
+AS-P30D,d7eb4ec30c7122d9066051d2771508ba114124fb,logs/daily/2026-12-21.md,115,有限时域连续重选与控制负担
+AS-P30R,782ae3fb7cef951b19982b8bca5890391f02ea0d,logs/daily/2026-12-21.md,119,追加两根动作对拟合与组合代价复核
+AS-P30Z,6cf778134b35fed2f091e02715d79431617b055a,logs/daily/2026-12-21.md,123,离线推理、滚动结果复核和扩容后清理
+AS-P31L,88926768510e641b5ae51ae9aa2bcdf9c354e772,logs/daily/2026-12-21.md,127,多拍价值与跨负载实时性判据
+AS-P31EF,4e40c989348ac38bfc6f99c4d18748b90a5ced42,logs/daily/2026-12-21.md,131,真实反馈年龄与峰值跨负载预测
+AS-P31AB,39065c1cfb838c7a1b44d2ace2b2accd7224f003,logs/daily/2026-12-21.md,135,三拍干预与回退对照
+AS-P31C,59393be9a05945687fbf5344cfdd75f979b306f0,logs/daily/2026-12-21.md,139,同父多负载、控制代价与 51 ms 补充对照
+AS-P31T,3ed0ecde99c273abc2f134f0c4294513879d555d,logs/daily/2026-12-21.md,143,初始化、保留状态与定周期回放
+AS-P31R,2cfdebb87d8066a89c3a1340f2636a41ad8d0db6,logs/daily/2026-12-21.md,147,独立重载和外载脉冲复核
+AS-P31D,7c61968ab2c0e4e6a853d19d0dbb5dd956696c4b,logs/daily/2026-12-21.md,151,连续换案和时序压力复演
+AS-P31Z,bf94fdeaffa76483606f3469de0e057f7286cb72,logs/daily/2026-12-21.md,155,六项结果、计时与缓存回收核验
+AS-P32L,e600fe9ec992926465c8889cb0a3ef0e9fd5cb91,logs/daily/2026-12-21.md,159,执行一致性和联合回写对照登记
+AS-P32F,7506fe19055c2556bf1da5cabdb65745ac604ee9,logs/daily/2026-12-21.md,163,反馈年龄、峰值预测与跨记录标定
+AS-P32X,8e5d12f2f7e23bc087855c714e2c3d87316690ce,logs/daily/2026-12-21.md,167,登记交叉分解及过期指令复演
+AS-P32CDE,9c23290f72022a9cc7d4bd5e97700a4783fa2884,logs/daily/2026-12-21.md,171,同源联合训练、冻结续策与整段标签
+AS-P32R0,d8012c282bebc7c57510adeb85c0f08446686f65,logs/daily/2026-12-21.md,175,追加 20 ms 六拍等预算复核登记
+AS-P32AB,88380ee598c1c3649880b309c880f50011bf2151,logs/daily/2026-12-21.md,179,双周期控制、交叉干预与同段状态追赶
+AS-P32R,0fb3b9e2acbbe7a02b4086563d31e9fd6bde7092,logs/daily/2026-12-21.md,183,独立六拍价值及联合回写复核
+AS-P32I,6a213b6551cf59d813b34573e910eabbf79e34ec,logs/daily/2026-12-21.md,187,首次分歧交换和执行一致性复核
+AS-P32Z,2f320b61b9f2ef7889088b1b895384b7c34b8f5a,logs/daily/2026-12-21.md,191,全轮核验、回收与结论入口
+AS-P33L,c8b6d9a1ba536091ef6c6238a371a6e3d95f0b22,logs/daily/2026-12-21.md,195,驱动与机械分组、状态分化及六拍尾部判据
+AS-P33D1,139a30afb36b890515dfd7e874bd6e6436f7cbdc,logs/daily/2026-12-21.md,199,校准退化与附加风险预算登记
+AS-P33AB,9a4ebe94c2f1f2647f7cfeb68278c9faf4f23a0f,logs/daily/2026-12-21.md,203,分组梯度核验、九份训练和新根滚动比较
+AS-P33CE,35be04ab835111e6123d1f9dfec81d2e9b6f3b34,logs/daily/2026-12-21.md,207,共同前缀和状态切换分解
+AS-P33F,b1839daacfaa585c01ab3eba0338244dfcb3be95,logs/daily/2026-12-21.md,211,旧反馈与新鲜反馈的后七拍预测
+AS-P33DR,167e5b6b2248c67464a8dbf52e439968d5952315,logs/daily/2026-12-21.md,215,六拍预算、状态校正、逐拍复演与持续时钟
+AS-P33Z,f481818cda44006ce7054012559f5e06753a9003,logs/daily/2026-12-21.md,219,六项判据、缓存重建和全轮核验
+AS-R35B,25cee08b7441f1323c7297bdb28d19c421256dc2,logs/daily/2026-12-21.md,223,机电作用、闭环后果与六轴牵引的重构阶段
+AS-R36B,7b4c4ce6d8f2cefbaf1663ae03be8f78a4c4e345,logs/daily/2026-12-21.md,232,从异构执行器组合到 AK60-6 对 PiPER-H 的迁移归因
+AS-R36L,f6eb66cee42f35e0b7cf50635eff19d1cbd00b27,logs/daily/2026-12-21.md,240,固定异构组合研究主线，启动离线开发
+AS-R36A0,ba4d943033bd5e219631e2fb49d085807b1b14bf,logs/daily/2026-12-21.md,246,历史测量与异构仿真先导
+AS-R36A1,e8152a41d4140b6465e5341abb08d6c6524a6620,logs/daily/2026-12-21.md,252,驱动、状态、传动与全臂力臂的独立诊断
+AS-R36A2,e109388338dd2650a4c9dc7859c34524bc9d6064,logs/daily/2026-12-21.md,258,240 项 GPU 迁移筛查及单步负结果
+AS-R36A3,42cf178f21449a522f0df4d899a631a17685f2fc,logs/daily/2026-12-21.md,263,128 世界与六轴整臂物理对照
+AS-R36A4,5ffc0f162a77c7aeacc819139b47644fefb8da68,logs/daily/2026-12-21.md,269,全检查点连续 16 步与三个新批次
+AS-R36Q,762c77ee6af4e5624e91217dcdcca636ef5a3255,logs/daily/2026-12-21.md,274,四步适配、错配负对照和自动续跑
+AS-R36A5,3a7b0d39d0b9658d52dd0435ed2c94a07e2081bf,logs/daily/2026-12-21.md,279,冻结网络后切换独立数值被控对象
+AS-R36M1,024f9a53a118c533ae69bb170f3be59b7f41f62d,logs/daily/2026-12-21.md,284,四步训练与连续回放
+AS-R36A6,8821725aa82af8f17e699f8e9990cc8e2bfb12e1,logs/daily/2026-12-21.md,289,已见工况的四因素归因与队列验收
+AS-R36M8,5f9f65300e0b0194af4e92badd32d85f1b940545,logs/daily/2026-12-21.md,294,四步训练与连续回放
+AS-R36M2,7daf08ee15ddf5bde5215b5c2be6cd6d4826666c,logs/daily/2026-12-21.md,299,四步训练与连续回放
+AS-R36M4,53b9273ab909cd4333f4567e6dfc3027b983f83c,logs/daily/2026-12-21.md,304,四步训练与连续回放
+AS-R36Z,ae394f09aeebcfae8b2e3731085202d72714ea8a,logs/daily/2026-12-21.md,309,多步迁移开发清单收尾
+AS-R36D0,59a51b180e37da2202672ce0ae5e13c7b1aa11e0,logs/daily/2026-12-21.md,313,第二轮结构与数据来源的开发对照登记
+AS-R36D1,4f274859c6ca378f3994295a761f49269716d020,logs/daily/2026-12-21.md,318,核查四档模型的峰值反例、事件读取与世界覆盖
+AS-R36D2,07689ea5835a3d90e143fa83a7526e702c805dc0,logs/daily/2026-12-21.md,323,复原历史均值并配平时间反转与符号对照
+AS-R36D4,dcd7466d704880580fe26de48d542831ef00d766,logs/daily/2026-12-21.md,328,五种事件读出重训与120个目标适配的峰值反例
+AS-R36D5,7f62499808005a9f84360d190f208c8331984014,logs/daily/2026-12-21.md,333,扩展物理候选、随机替换及校准分层复核
+AS-R36D6,5d82e62a2ee94fbabb77010bee8c8f3c65e09202,logs/daily/2026-12-21.md,338,按轴复核峰值迁移并冻结历史通道做反例诊断
+AS-R36D3,ed4e31cb12f0df5998541a243f4988b988b0a836,logs/daily/2026-12-21.md,343,48份时序负对照与跨设备电流知识归因
+AS-R36D9,70d9d2e9922b8b0564289a51483cfa487c09f169,logs/daily/2026-12-21.md,348,整类运动留出与相同峰值读出检验
+AS-R36D10,58bd4299faf58372d68f75a7870b89023b36ec4a,logs/daily/2026-12-21.md,353,定位未激励关节的外推并配平随机主干
+AS-R36D11Q,bb176b5d1e3c69879d71950b3058ea905a69d9ee,logs/daily/2026-12-21.md,358,锁定四步峰值损失的配对试验
+AS-R36D12,136c1647f9fbab07a11a8f745f191b6de2d92499,logs/daily/2026-12-21.md,363,用本轴电流幅值建立无需预训练的峰值对照
+AS-R36D13,944fc45710221c828223c0924bb4690dd0e9b7fb,logs/daily/2026-12-21.md,368,分开检验AK跨波形预测与跨设备条件增量
+AS-R36D14,1e95a7eb4ddab6464fbe8126843d9c94de9d4b73,logs/daily/2026-12-21.md,373,在本机强对照上配平主干与预训练来源
+AS-R36D15,d2fd17e1afa2b058b6afe26448e75f25385c74bd,logs/daily/2026-12-21.md,378,分离物理状态校正与选案遗憾
+AS-R36D16,679fee2c3a984f15d7a7f2e294ce25af94ce28b0,logs/daily/2026-12-21.md,383,整种AK波形留出后复核时序信息是否进入主干
+AS-R36D11,b0c7904438d6ac731ea0d31e00816c66e19747f1,logs/daily/2026-12-21.md,388,72个峰值辅助头及144个逐轴配对复算
+AS-R36D18,8db71f20072f34650653bfe2aaaaf5d5b803cf6e,logs/daily/2026-12-21.md,393,拆解峰值高估与时刻偏移并复核计算差异
+AS-R36D17,1797ddace7886846d256ca4126058c11a3e9ed9e,logs/daily/2026-12-21.md,398,修正验证索引并按同一时距检验跨设备电流迁移
+AS-R36D19,c26aafa8f4d7e27779b41171d2c7753673679996,logs/daily/2026-12-21.md,403,拆分轨迹与峰值读出并复算四档基线
+AS-R36R1,0f094256d5eb48ddba27dbd5d6ab4f767ede9d6f,logs/daily/2026-12-21.md,408,固化第二轮判决、双输出基线和接续核验
+AS-R36E0,e19c0b59005c085ec171953b9efff92cc340be82,logs/daily/2026-12-21.md,414,登记机电方程残差和五组权重迁移对照
+AS-R36E2,b96ca6ff1ba4764c7a2d060d21cf8ddee8ca590e,logs/daily/2026-12-21.md,419,生成四组独立双惯量父和三案连续参照
+AS-R36E1,062c4ac39151c29eaaf37615f9d79261d7eeadbc,logs/daily/2026-12-21.md,424,枚举五组跨源替换并重训目标读出
+AS-R36E3,af3526b57d141fc75bce31bbee11fbf79542967c,logs/daily/2026-12-21.md,429,把驱动与阻尼残差写入可微双惯量状态转移
+AS-R36E4,19e7690471b86f7826bbf92be976c05996bf08a0,logs/daily/2026-12-21.md,434,训练33个方程内残差模型并核对普通与随机主干
+AS-R36E6,28ebaf40ed8a804a0f566e7f60bf1aeecf062847,logs/daily/2026-12-21.md,439,细分首个因果块及标定量并登记新种子复核
+AS-R36E9Q,451f7304c2053b3f2c2a4a4fc3d4dbe934f2e3bd,logs/daily/2026-12-21.md,444,登记按时间和测点加权的可微物理更新
+AS-R36E7,4d0bd1f1eafc81601e7e59a6167caf78d49d67e3,logs/daily/2026-12-21.md,449,六个新源种子复核首块及V和输出投影的移交
+AS-R36E8,2db20a3a951716b400cf23ecb7f1a477a050bf2a,logs/daily/2026-12-21.md,454,配对拆开时间队列与不可预知外力
+AS-R36E9,dbff611d529a7be768481e7530c6c66fb7fb75ed,logs/daily/2026-12-21.md,459,验证测点加权进入物理求解及三次非线性强对照
+AS-R36E10,ed47ea5ab9a17fa60a59a8053e0cb236548dead7,logs/daily/2026-12-22.md,3,恢复后核对冻结网络的新根与迭代预算
+AS-R36E11,cd3fb4871dba6cac5fb007d8a2d9620aba9d9a62,logs/daily/2026-12-22.md,8,补完断电前的MLP与GRU对照评分
+AS-R36E12,f1f6b720fb7ebe3d684e461f5e7c385914b94114,logs/daily/2026-12-22.md,13,交叉检验初始估计和后续用权并登记新根
+AS-R36E13,927d111a572773309f9fcd24524d8077bcce286b,logs/daily/2026-12-22.md,18,两组新仿真复核首次用权及迭代后释放
+AS-R36E14,54f2cbdf773fde66c6b81d9671025198e0eb6145,logs/daily/2026-12-22.md,23,核对单父与批量推理耗时及后端选择一致性
+AS-R36E15,d6b8db1408626b6859ab1a12b03cc60ee260f301,logs/daily/2026-12-22.md,28,等标定量复核AK首块对未标定运动族的增量
+AS-R36E16,d76801c69e92a5005f5663ec22a38b5bd1457930,logs/daily/2026-12-22.md,33,分开评价未知方向、错误脉冲假设与选案风险
+AS-R36E17,cf456102b690cc7da0748ce5b81b50485ffdc675,logs/daily/2026-12-22.md,38,验证延后反馈、提前卸载及相同历史下的反例
+AS-R36E18,601b5ec4efcbee065634ff6a17ea1ceae1947e62,logs/daily/2026-12-22.md,43,用两种受力时长共同判别动作及峰值负担
+AS-R36E19,d6993811ba5f51be71cd16ba0260ddbd8872c125,logs/daily/2026-12-22.md,48,跨十二种持续时间复核并定位第6518号父的反例
+AS-R36R2,de24f75b587c7708d45e9654fcd12bbc2c298298,logs/daily/2026-12-22.md,53,固定阶段2和3的证据边界及断电恢复后的复核入口
+AS-R36E20Q,d54f420515d9ce562f3e48ba191005ae961d2cb5,logs/daily/2026-12-22.md,59,登记外力幅度、持续时间、机电偏差与六轴分支
+AS-R36E20A,bfcb859a6d50773660d6eaad802cd29cde34cef0,logs/daily/2026-12-22.md,64,独立标定外力矩幅度与驱动、传动修正误差
+AS-R36E21,50e18db1ce1304ff1388fa5230fcc17f7a04ee45,logs/daily/2026-12-22.md,69,连接六组电驱、弹性传动和完整六轴质量矩阵
+AS-R36E20B,a87215fd5355d5e8337351de2cebd6f8dafde60d,logs/daily/2026-12-22.md,74,配平动作预算并重演幅度、时间和机电区间
+AS-R36E22,a4ea6136b9b4de6dd7283719c45a87a50fc14229,logs/daily/2026-12-22.md,79,比较六轴协同换姿、对角近似及提前释放
+AS-R36E23,fc8242c76377d37a43f6d1a9803127146e4038a6,logs/daily/2026-12-22.md,84,用相同半量前史核对六轴反馈与提前撤回
+AS-R36E20C,25bcf6027a5b6057768d0aad09aecd52c8c727a7,logs/daily/2026-12-22.md,89,联合估计受力起点与幅度并配平严格可选动作
+AS-R36E24,cbe31775b3a4af5bdc16bbe3cbe4e12909fa33f1,logs/daily/2026-12-22.md,94,检验六轴全局峰值、逐轴负担与严格否决
+AS-R36E20D,e1c32fb926ac141f17227efc709e9f6ed8020ef2,logs/daily/2026-12-22.md,99,连续幅度验证和相同十七案的反馈增量
+AS-R36E25,962b17ae903d5d12115d1303060ab364711eaf04,logs/daily/2026-12-22.md,104,用六维局部优化生成协同姿态并逐情景核验
+AS-R36E25V,44928c5d08f8737bb9206d4dace9dc4b6719d7c2,logs/daily/2026-12-22.md,109,固定改动数量与候选复核六轴积分精度
+AS-R36E20E,5f9a7ebee172007a1354d36aafacc64cbbcda700,logs/daily/2026-12-22.md,114,复核四十五个卸载时间并修正追加否决通道
+AS-R36E20FQ,ae7c3c8471b9ddd968673aa0423903b79adfd5ba,logs/daily/2026-12-22.md,119,冻结修正后版本并登记两条新根复核
+AS-R36E20F,9bdb4c8e54c5f77e5c1ee74e2623444d8b7cd2e5,logs/daily/2026-12-22.md,123,冻结单轴和六轴策略后换新仿真根复核
+AS-R36R3,e01a3d07bba01b588100739e4f019a8ab9653a9c,logs/daily/2026-12-22.md,128,固定E20至E25判决与六轴接续及回归核验
+AS-R36E26Q,7c8cbc8533ef85180aaf4575d938761843a937a5,logs/daily/2026-12-22.md,134,登记六轴学习型机电辨识与持续牵引独立对照
+AS-R36E26A,2235136f1379659642dfe3188a60f10c1d716d7d,logs/daily/2026-12-22.md,139,生成六轴耦合辨识历史和全机参数灵敏度
+AS-R36E26B,d3696bb8152ec3955dd8c66d6cb496c3e1473a44,logs/daily/2026-12-22.md,144,训练六轴联合估计器并复核独立轨迹和物理强对照
+AS-R36E26C,24afca9342c47525b10c72650aeb825666a5529c,logs/daily/2026-12-22.md,149,锁定被动弹性测力、两秒持续指标和配对动作预算
+AS-R36E26EQ,a0dde2989ef44e7126ed8e9d35f89019d5966be2,logs/daily/2026-12-22.md,154,登记十秒保持、突然松脱及独立时序压力复核
+AS-R36E26D,4ed6545cb6cfdb26b60a0050c7b59df86916cdd3,logs/daily/2026-12-22.md,159,分离六轴换姿和模型辨识的两秒持续张力收益
+AS-R36E26E,5c9f90dfac7abe80220a389616effb42695a0998,logs/daily/2026-12-22.md,164,复核十秒张力和联合覆盖并记录突然松脱失败
+AS-R36E26F,5664099e671b5d49a583a13280138a18887e1d1b,logs/daily/2026-12-22.md,169,新旧值根配平求解预算并检查控制差异来源
+AS-R36E26G,b16bc84ab8c80c9cb2e79e0666b7cdec9c0b60a3,logs/daily/2026-12-22.md,174,冻结原选案核对突然松脱与测力触发后的退出
+AS-R36E26V,19714999b49ddcb7f0a14521f47d1b7154b99933,logs/daily/2026-12-22.md,179,复核积分步长、长时反例与实际选案耗时
+AS-R36E26H,4584da8f4cb1bc850f8908986387ffe33b3cc6c4,logs/daily/2026-12-22.md,184,在同一动作上双路径筛选并复核十秒，两种退出均须通过
+AS-R36E26L,d67c686fdf82c9eb555a03de5bee482a40d04594,logs/daily/2026-12-22.md,189,在共同轴向力与握点位置下复核力臂及瓶颈变化
+AS-R36E26J,241d24c67cf16f728bc24c9b7c65ee041fb1f230,logs/daily/2026-12-22.md,194,独立根复核退出余量、十秒牵引和模型增量
+AS-R36REV1,08e5980a2da52b7907e9e755f7b03d131f0f327d,logs/daily/2026-12-22.md,199,核对科学问题、三项贡献与机电模型的控制增量
+AS-R36ABC1,f9d7c285c4cb6f2e4b27a1eaab4f4ac18a73a5f6,logs/daily/2026-12-22.md,208,设计有限观测下的机电世界生成、反馈更新和控制价值验证
+AS-R36ABC1Q,7dcfde34a16e9641394bd3b5358f0c7c04542f09,logs/daily/2026-12-22.md,215,登记单轴联合开发与信息对照
+AS-R36ABC1T,278c29717d8dfc18b8861b1f3a3f6493e0966e01,logs/daily/2026-12-22.md,220,登记有限世界学习与机制配对
+AS-R36ABC1V,f435b90ef54069bbef702bb93dd05872e4ffa848,logs/daily/2026-12-22.md,225,单轴信息、点估计和分支反馈的第一次复核
+AS-R36ABC1B,ba08f4f6265dda384752d3169a2b4df0c9392deb,logs/daily/2026-12-22.md,230,完成 24 份有限支撑联合学习与复核前签收
+AS-R36ABC1R,42801e78a8b218b3f0191be1952ad9150dea9fdd,logs/daily/2026-12-22.md,235,同族与库外的固定版本复核
+AS-R36ABC1LQ,9177f1623e0aa3b7f9d1d2595e11cad891eb86fa,logs/daily/2026-12-22.md,240,登记十拍反馈的实际执行分支对照
+AS-R36ABC1S,90fa1cc50cf1338f9ed1861e2ff95fe9170b7e90,logs/daily/2026-12-22.md,245,配对连续条件下的世界覆盖与学习抽样
+AS-R36ABC1L,9935d62607e0d92d338f12d490490e60ca507d50,logs/daily/2026-12-22.md,250,连续十拍控制与反馈来源独立复演
+AS-R36ABC1A,b4845ab8028d54597596262151a3296999fd1520,logs/daily/2026-12-22.md,255,按历史分配世界范围及五组机电信息价值分解
+AS-R36ABC1O,0b4d7fbc4664d1effaa2c8a9ec8651115b9f4570,logs/daily/2026-12-22.md,260,分离惯量和限幅的七变量信息试验
+AS-R36ABC1Z,189260299452f88bcabd39d2b7664cab0bc09848,logs/daily/2026-12-22.md,265,独立复位标定、完整对照回查与单轴阶段结论
+AS-R36ABC2Q,e9dae43c0d4b70031d40d6d6620896d0c4071b55,logs/daily/2026-12-22.md,271,连续机电世界与零增负担控制开发登记
+AS-R36ABC2V,6200c98e8ca99088d3a5fe20314fd952a82a9110,logs/daily/2026-12-22.md,276,连续机电模拟与同等负担下的跟踪余量
+AS-R36ABC2D,3ba8d62b992d050d31b47f5028ce755a5dfa7139,logs/daily/2026-12-22.md,281,连续隐量、干预配对与学习前核验
+AS-R36ABC2P,c233465f4c952412b7e5533a12e067ef3816378b,logs/daily/2026-12-22.md,286,稳健物理点估计与八项负担反例
+AS-R36ABC2A,9308f17b070b666511d12b76f3896c1ab97a1aff,logs/daily/2026-12-22.md,291,主动激励的全段负担与信息动作上限
+AS-R36ABC2B,2b0c02c6e93c61f12a8be5e16485e0cae55705ec,logs/daily/2026-12-22.md,296,连续物理提议、联合训练和首批开发选择
+AS-R36ABC2U,f7f603f591f411c7bff7bf2e56f7f3fda4ae4ba0,logs/daily/2026-12-22.md,301,连续后验更新和任务内主动辨识
+AS-R36ABC2H,abd9750f2bd03d4fe4f88e59f6fb04c7f95fe5ea,logs/daily/2026-12-22.md,306,未触发限幅时的物理相容区间
+AS-R36ABC2I,0cb40ef332f48c872a724f75ca6a3a35d3ab4729,logs/daily/2026-12-22.md,311,连续限幅信息与逐点负担限制的差异
+AS-R36ABC2C,2ca8b61e5b4ff03b260948327ab0483e6822d87c,logs/daily/2026-12-22.md,316,反馈数值更正与控制器强对照
+AS-R36ABC2F,7c444a9b631f9021f58a246f3ed76208ba36357d,logs/daily/2026-12-22.md,321,登记相同强控制器的两根独立复核
+AS-R36ABC2K,c4444f60d7ded7fcdda5a5d4da388eeabe47c01f,logs/daily/2026-12-22.md,326,完成第二组 24 份作用读出并锁定复核版本
+AS-R36ABC2R,d46ec973bf9fcdeac3a96f3c18ec040c323c6edf,logs/daily/2026-12-22.md,331,同控制预算的独立双根与两拍反向案例
+AS-R36ABC2G,402b4a49c46a641a59afb4098e5867dcf60f5f8b,logs/daily/2026-12-22.md,336,十二拍更新与替换一拍的余量
+AS-R36ABC2J,6a118ca37ce08de063c2e70a083931b711e13365,logs/daily/2026-12-22.md,341,机制与首动作双干预、真实后续反馈控制标签
+AS-R36ABC2W,854078a5752b8b7cbf1e3dc9f577909acc730a53,logs/daily/2026-12-22.md,346,相容机电世界内的虚拟闭环与首次干预
+AS-R36ABC2T,0df173ee7b3e0f6b0cb30fd4fde57d0068202741,logs/daily/2026-12-22.md,351,控制时机与真实续策学习入口
+AS-R36ABC2Y,5e7210ea31191fa659946f68e0d9fa91e3a94368,logs/daily/2026-12-22.md,356,相对强物理首次改案的等待价值
+AS-R36ABC2M,ca6d305e655b671cab79434ff1a5ece26411fff8,logs/daily/2026-12-22.md,361,已到观测下的时机学习与同父检验
+AS-R36ABC2L0,8dc0f4d561d7a511fb056fe4ab15ba1a5c5e9eb1,logs/daily/2026-12-22.md,366,多次真实反馈与联合机电相容区域的试验协议
+AS-R36ABC2L1,8f7650b0509d3e95f427426945fa6fd06f3ace2b,logs/daily/2026-12-22.md,371,逐拍真实反馈重新执行与三种子八版读出核验
+AS-R36ABC2L2,59465e39963d41091f034d731ca9246143497312,logs/daily/2026-12-22.md,376,联合限幅与漂移的连续相容区域和误诊
+AS-R36ABC2L3,2701f63a925c3c69da936217e3eb005ef7a0eaee,logs/daily/2026-12-22.md,381,联合分布的硬截面控制与连续软证据训练
+AS-R36ABC2A2,27589a6ba380955d32bda26f5e8fa6e814a93ae0,logs/daily/2026-12-22.md,386,回摆期间的付费主动辨识与全条件重建
+AS-R36ABC2L4,e60310991a1c2980046e90b32979f4411fbf46ed,logs/daily/2026-12-22.md,391,定位控制分歧与后续反馈造成的损失
+AS-R36ABC2L5,28616115e3a982a1fc5d70908c74ea1cffb2d000,logs/daily/2026-12-22.md,396,完成连续分布 24 模型的截断识别核验
+AS-R36ABC2L6,4dd55d12e0d31fba3b06318ccd44361b6bc3a33e,logs/daily/2026-12-22.md,401,真值权限分解与逐拍改进恒等式
+AS-R36ABC2N0,71f94231f5c85f457c7c120ad0ad18aa4ab83422,logs/daily/2026-12-22.md,406,六种机制条件下 16 维连续世界生成和更新
+AS-R36ABC2S0,70a6583f34e088f9ad8052d122e6f0c07d7c7e19,logs/daily/2026-12-22.md,411,登记未知换载时刻与漂移起点的配对扩展
+AS-R36ABC2S1,66cc153ef481fcba4d8986fdceb98ad6b33c76d6,logs/daily/2026-12-22.md,416,相同前缀下未来事件的信息差与本轮暂停边界
+AS-R36ABC2A3,cd6918dd72f49dec3243864efd62ccebc6438335,logs/daily/2026-12-22.md,421,主动动作的完整控制效果与交互量
+AS-R36ABC2C2,5ce0881f9cf0929a82cfe91617fdd10d6638ab87,logs/daily/2026-12-22.md,426,一次干预后交还原策略的全部分支复核
+AS-R36ABC2L7,bf03d874f2a3cda66a92032d68f65a249247afcb,logs/daily/2026-12-22.md,431,分离限幅水平和漂移率分布更新的控制效果
+AS-R36ABC2N1,2193059f2e5980bf22a9ce7a5df02ff735d6ab37,logs/daily/2026-12-22.md,436,整机后验均值的同控制器比较
+AS-R36ABC2N2,ef2a981f868e970516987aa6e1892ce9cb4bafac,logs/daily/2026-12-22.md,441,相关整机世界执行的同预算负例
+AS-R36ABC2N3,6c5a71085392a0dc06371c0d8d6c1ee252be684f,logs/daily/2026-12-22.md,446,固定估计器与固定区间的交叉核验
+AS-R36ABC2N4,30946ca99f4b9dc9fcdedf949805e18858afb8ea,logs/daily/2026-12-22.md,451,核验整机六版三种子和十四份分布结果
+AS-R36ABC2END,902708879f94ad7652e520a7e6cddad9f49f3cfb,logs/daily/2026-12-22.md,456,完成已排队实验并暂停，交付单轴检查页
+AS-R36ABC3D,74b434d7d25c117dee5c384a6d90e6c02914fb4b,logs/daily/2026-12-22.md,462,重新对齐自主机电预测、控制律预报和闭环控制
+AS-R36ABC3B1,07ff021fa2be36f867bce9cee5f66d2f3632054f,logs/daily/2026-12-22.md,470,专用 Transformer 的机电推演与接续规则
+AS-R36ABC3H,5080458cf868831203df7e75253a1a24999230f4,logs/daily/2026-12-22.md,477,统一交接入口，区分可辨信息、机电预测和闭环作用
+AS-R36ABC3I,9825e44964ffd59e185030e9c7a15c37cadf3a6a,logs/daily/2026-12-22.md,486,50 Hz 下的可辨范围、换向反例和联合算法定义
+AS-R36P1Q,42286a15b62fc0c489bce38caef6e55a2351917c,logs/daily/2026-12-22.md,494,恢复 P1 并登记 50 Hz 带载换向与松弛研究
+AS-R36P1A,5ddb0e0c9d4180c3157fad0e3d89b6d8ba3053b2,logs/daily/2026-12-22.md,500,实现路径记忆、同信息神经对照和自动评分
+AS-R36P1R,583a63d115403b8f0b668c30935a6620e3e74ec0,logs/daily/2026-12-22.md,506,记录首批 27 个模型的负结果并登记物理先验修正
+AS-R36P1B,8be624040f7428a1f572d6a4b25b972e00304b9a,logs/daily/2026-12-22.md,511,以物理初值为共同起点实现有界松弛分布修正
+AS-R36P1C,b35a03fb408fbf80b9d9a0a6c5bb8b47f518bb73,logs/daily/2026-12-22.md,516,复核物理分布修正与 50 Hz 历史转折，纠正缺失标定输入
+AS-R36P1D,f57e2cce08afcfb8e7e24122ad9021ddcfe5386c,logs/daily/2026-12-22.md,521,冻结新根复核与标定顺序归因
+AS-R36P1F,86e2a33d22370a490f698ceeca816474fd8db101,logs/daily/2026-12-22.md,526,完成 50 Hz 独立标定集合读取、三批签收与阶段判决
+AS-R36P1GQ,9a81c2ecd2a026b34017ba6f7101afc25890539b,logs/daily/2026-12-22.md,533,登记连续报文下多机理共同未知的 P1 研究
+AS-R36P1G1,466f1d308404bd91dbd48672a5a2ff7c715eddc3,logs/daily/2026-12-22.md,538,建立双惯量多机理教师及总延迟分支辨识
+AS-R36P1G2,7c104f50e3e1fa5e8a8c8651451dbb3836fa030b,logs/daily/2026-12-22.md,543,实现同一世界编号下的历史创新与动作作用传递
+AS-R36P1GR,5c5bb1ef8a991c0189d404915d1a1aa6518e8ea8,logs/daily/2026-12-22.md,548,核对 24 个模型和时钟歧义，登记多摩擦记忆的重估方法
+AS-R36P1H1,b2e093c42a485086597e6cb923e1d45c4ec9b133,logs/daily/2026-12-22.md,553,实现双时钟等价分配与成对机理证据更新
+AS-R36P1HR,b58c516f71888c000ef295d74cd4ddb40245c6ca,logs/daily/2026-12-22.md,558,统一状态分布的结果与时钟下界，登记冻结拓宽试验
+AS-R36P1I,72d51ae0dc09d6a1bb6a6400282e5a7f8ebdbcc6,logs/daily/2026-12-22.md,563,冻结机理范围对照和多机理 P1 结论
+AS-R36P1JM,00af7120f845969941bc926a3827de9a302c7972,logs/daily/2026-12-23.md,3,先复核旧五种解释，再启动新机理与规模研究
+AS-R36P1KL,7604fe74688b8203007044392e2cb21aefa5ef81,logs/daily/2026-12-23.md,9,两套物理参考、联合传动状态和规模训练
+AS-R36P1NO,9d0cacbcc050c9f596fc1b7c365317047926b660,logs/daily/2026-12-23.md,14,签收持续运行和换向配对，联接评分与复算
+AS-R36P1OR,cec885a403251f503298adcd1bc480415011dd72,logs/daily/2026-12-23.md,19,签收 60 份模型、联合偏移判决和修正误差分解
+AS-R36P1P1,52cd51c6dd9c6d5a5671ffb0863b861dc739b177,logs/daily/2026-12-23.md,25,补齐关键机理组合，区分历史拟合与后续报文证据
+AS-R36P1P2,429bc4719e9f9856fd39952ed7cb3311a13bd1cb,logs/daily/2026-12-23.md,30,新联合更新、配对损失与完整遍历训练
+AS-R36P1P3,35ad287fed9eb8d711f62759f6a7d7bddecbf127,logs/daily/2026-12-23.md,35,接通自主评分、持续换载与模型签收
+AS-R36P1P4,a32bb43c659665d0fdd6fdd462cb66c1ed742031,logs/daily/2026-12-23.md,40,"分离平均与末端速度，新增 7,168 个独立补充父"
+AS-R36P1P5,21c025b3e06076cc5205110f6e476cb96761f1ed,logs/daily/2026-12-23.md,46,签收主组三种子与持续换载，追查证据不一致
+AS-R36P1P6,beb9f90d43e462fc889edf35684d9f9fb0e29457,logs/daily/2026-12-23.md,51,34 份末步权重、两批新根复算与交接
+AS-R36P1R1,c1df9cb6924621f4af2b5035567c28c1097208c1,logs/daily/2026-12-23.md,57,连续状态、干预成对数据和多解物理推进
+AS-R36P1R2,e3729872432405f2902b8a8f86c23a93a51abedb,logs/daily/2026-12-23.md,62,共享推进函数与同化前评分
+AS-R36P1R3,1806c0242d38a0198c940c667a1d12603687ed0e,logs/daily/2026-12-23.md,67,将探测、观测修正和候选选择贯通
+AS-R36P1R4,aef16d92d6b80200614dc472f3b5e28bb94bf9ed,logs/daily/2026-12-23.md,72,冻结静置中换载的等时探测对照
+AS-R36P1R5,91ade23880e4236ab8e8c1deb70adc572c36d677,logs/daily/2026-12-23.md,77,连续主比较、假设权重分解和向量执行
+AS-R36P1R6,fe0442765e44fc5f63bc1ed6c29ab5c779b64a54,logs/daily/2026-12-23.md,83,检验信息代价与同探测条件下 B 的增量
+AS-R36P1R7,74f47a283a4b7f82ed6f7ea877bf6dafe753080a,logs/daily/2026-12-23.md,88,连续 ABC 结果、严格证据与风险复核
+AS-R36P1S1,2b2df2ee9229ea7be0ed98ed15ac9ccf747852fa,logs/daily/2026-12-23.md,94,分方向可辨识性和机会集合
+AS-R36P1S2,5d312763c71bfefaf879e75f88962960c60861da,logs/daily/2026-12-23.md,99,按可辨方向分配内部写入，令 C 的收益和负担监督回流
+AS-R36P1S3,8aa6df4c826cefab53786dcd0e101c66336aafa0,logs/daily/2026-12-23.md,104,冻结分方向检验、四案和八案、校准和隔离核验
+AS-R36P1S4,396a84ea72f7790678bac6e1bdace98b878f387c,logs/daily/2026-12-23.md,109,同一父的五种真实机理和九种预设信息动作
+AS-R36P1S5,6fa1eabfd917111cfd4c7aab96cc70b77b47815a,logs/daily/2026-12-23.md,114,按控制后果选择是否探测，再沿同一状态选择任务动作
+AS-R36P1S6,da8678914275db87d948c427b2e24ac6c9c658cc,logs/daily/2026-12-23.md,119,逐拍联调与同信息 GRU 的强对照
+AS-R36P1S7,26d765c790b81b8e9de80658951788581a826a91,logs/daily/2026-12-23.md,124,复用状态，预登记独立风险根，单独干预内部写入
+AS-R36P1T1,d411be751fc496cdafcedff945c3d64ce7c7a2e1,logs/daily/2026-12-23.md,129,静置时也会发生换载及其他改变
+AS-R36P1T2,ecf2f2fdb16049bcb904e2420dec79493c523967,logs/daily/2026-12-23.md,134,同一台设备的八种物理解释与三次重复的同一反例
+AS-R36P1T3,940093174ea29be16fb11354cbef77de54da4f96,logs/daily/2026-12-23.md,139,让方向权限、运动坐标与逐拍峰值风险共同学习
+AS-R36P1T4,5ba758e6dfa670a41f52f9947e2949c0f154c77b,logs/daily/2026-12-23.md,144,核查六个物理参照和一组不能被预知的变化
+AS-R36P1T5,6584da526f562395b356ff8b0780eee9292471a4,logs/daily/2026-12-23.md,149,把主动探测与同一模型的逐拍风险接起来
+AS-R36P1U1,8dbbdaccfc3a741fa77452aa371eafe5335f859a,logs/daily/2026-12-23.md,154,区分采样峰值与帧内峰值，严格等价时钟约束
+AS-R36P1U2,ddcda1d2c803bea141e6c0fd518ce0270d6e1b2b,logs/daily/2026-12-23.md,160,由可见历史估计相容集合，按同一解释比较两种动作
+AS-R36P1U3,7ac9912ed1270fa7faac3c312b1f6b1bbaac6e22,logs/daily/2026-12-23.md,165,冻结最不利相容后果与单例评分入口
+AS-R36P1S8,79955902b6ddec8840e3840bb9915e50610881a0,logs/daily/2026-12-23.md,170,冻结预报与独立回放支持 14/17 项超过 GRU，长静置仍未解决
+AS-R36P1S9,21b3e0b704c99f7ffc45b8c0ba91da4508241afd,logs/daily/2026-12-23.md,176,统一跨会话交接入口及新输入核验
+AS-R36P1S10,766a642f2ad2c27717f2fbdf9201e4697b57da6d,logs/daily/2026-12-23.md,181,额外脉冲的机械收益与信息收益分离，核查长静置证据
+AS-R36P1S11,7e9f7864184ea3673503b1b22e3e3c84c00dde69,logs/daily/2026-12-23.md,186,按用户最新要求锁定收尾边界与审查顺序
+AS-R36P1S12,ff896c52fe7705a6f5131225c30258358ab8d2a0,logs/daily/2026-12-23.md,191,归档已有静置和动作承诺时点结果
+AS-R36P1Z,207eefcd1026171c402249e4d65beba042caab0f,logs/daily/2026-12-24.md,3,完成冻结清单，暂停并交付 ABC 终审
+AS-R37A0,376799fff263dca1ca477c12a15f1150d960dc4a,logs/daily/2026-12-24.md,28,恢复单轴 P1 与 P2 的联合开发，锁定研究方向和工作边界
+AS-R37A1,e17a0e985cc2682b6db5064d5ee33b183b36e534,logs/daily/2026-12-24.md,35,核对首拍、同史歧义、重启证据及两平台已见记录
+AS-R37A2,ba54c056986e0cb632548924e575abe9b1912504,logs/daily/2026-12-24.md,42,生成独立配对单轴历史及可复制的物理状态
+AS-R37C1,0413b595599b74e3eb9813effc44103b7355a292,logs/daily/2026-12-24.md,48,锁定未见外层反馈预报并在独立仿真对象执行
+AS-R37B1,9d898e3d24085f36f60985312421ef7ff3932534,logs/daily/2026-12-24.md,54,建立独立机电作用传播与同信息对照，冻结训练矩阵
+AS-R37C2,1b7299ad418b813cd82f8af6527a0e86ab23e5ae,logs/daily/2026-12-24.md,60,分开未见反馈预报与控制器选择，接通自动评分
+AS-R37H1,3309c9dc26a4b8b533cdbdb7b6c2bf77b180d307,logs/daily/2026-12-24.md,66,独立补交并复核 E26K 和六轴单实例仿真
+AS-R37H2,1a7818c27630ac10ef503c42261c97b22bcd2f9f,logs/daily/2026-12-24.md,72,核验 S 的物理中间缓存和直接训练输入
+AS-R37H3,5d38314c1a01d90d5078d3e187feb20f43acb233,logs/daily/2026-12-24.md,77,释放已逐件复建的旧训练中间层
+AS-R37P1X,11474b4bf81a36cfd12686db4aca1caa8fd604dd,logs/daily/2026-12-24.md,83,独立改变预载位置、静置时长和重启反馈
+AS-R37C3,ec37a36426611ecebb311b3230a34a92aedc5094,logs/daily/2026-12-24.md,89,重构 C 的反馈续策、连续参考优化和逐拍执行
+AS-R37A3,e612e28008fd6e409a1f47522e5040311504dfd4,logs/daily/2026-12-24.md,95,将控制相关信息价值接入各分支闭环，生成同动作屏蔽对照
+AS-R37A4,39f56f3a55bcdc7db1b973a869dfab81ac3d39ec,logs/daily/2026-12-24.md,101,核对旧物理与 equal 的信息、运动和负担贡献
+AS-R37B2,8251d9b137aff82cc32b538aad77a7e7977f8a24,logs/daily/2026-12-24.md,106,建立同机理同首拍的开环与反馈干预监督
+AS-R37A5,744072e226023e560869be7a4c6e0f94e4f3d922,logs/daily/2026-12-24.md,112,区分先验共同决策与收到报文后的反馈机会
+AS-R37C4,9b902d67ea3c138efd6a90b6c60e295e4f783303,logs/daily/2026-12-24.md,118,锁定追加反馈监督与两条新控制律、四个新任务的交叉
+AS-R37C5,a73de22c6aebec61041c729ea090b99f7a2c2509,logs/daily/2026-12-24.md,124,分离五类合成回合中的控制增量与模型增量
+AS-R37P1Y,b9bea1d94f476e045ff1453ab3e336c913ef5fd0,logs/daily/2026-12-24.md,130,分离静置时长、预载前史和重启后的实际作用
+AS-R37A6,39d3bac12f17139b1bc82206d2e910b9d4df8f40,logs/daily/2026-12-24.md,136,核验四个反馈组的相容时钟与帧内峰值差异
+AS-R37A7,992021c848abd30b3df1f57e9fcee4ca5096d91a,logs/daily/2026-12-24.md,142,在不改已发命令的情况下隔离物理写入节奏
+AS-R37C6,1f6a0d4d80bfb670864995d48c89d2544d208451,logs/daily/2026-12-24.md,148,把相容时钟下的帧内电流和轴矩积分接入控制选择
+AS-R37A9,e324abe5d19efbeb68887625ccd6c6f2cea28273,logs/daily/2026-12-24.md,154,按相同历史核实重启第五拍误差下降的来源
+AS-R37A8,a6bd0f48c4352d090da53b7a7778edae3ba670d2,logs/daily/2026-12-24.md,160,比较相同可见历史下的首动作价值和提前修订
+AS-R37A10,9d96aeb22e0db4fa64dd391eb722452acc96a7f7,logs/daily/2026-12-24.md,166,核对提前写入与相同后续控制器的实际获益
+AS-R37B3,b10a9596378184c40aded84d54d6501e0fae6c01,logs/daily/2026-12-24.md,172,交付有限记忆虚拟执行器和自定义反馈控制接口
+AS-R37C7,c567942410353bb25f8976d4da8c015d0a73e994,logs/daily/2026-12-24.md,178,复核帧内控制在五种任务中的收益与负担取舍
+AS-R37B4,2fbe833f255a323607aa8da30f5c86c3c53a4f11,logs/daily/2026-12-24.md,184,在任意更新相位联合学习当前机电状态与可行行动
+AS-R37B5,9977eb90dd76de13c4b19e6128dc2926e543a488,logs/daily/2026-12-24.md,190,锁存任意更新时刻的反馈预报和首动作，另路核对时序
+AS-R37C8,e6864a303e9f2d71decd0e3a635d13e6253bd0cf,logs/daily/2026-12-24.md,196,把每拍的机电状态更新接入保留后续动作的预测控制
+AS-R37C9,e0d8ff80dcc512318410115e1d20e2f7e7a4d49d,logs/daily/2026-12-24.md,202,逐次还原替换控制方案的得失和负担变化
+AS-R37C10,1115a37e8cd821c4cf7bff7e207d7b0c7c22c6c8,logs/daily/2026-12-24.md,208,核对留出反馈任务中的预报差、实际收益和负担
+AS-R37P2A,32f46bdc6be9f463d75310fc7a83d3ffda3253fc,logs/daily/2026-12-24.md,214,按登记主判核对三种机电预测器，定位共同误差
+AS-R37B6,d3adef21a5e355652063b4667099c5b5da0cccc1,logs/daily/2026-12-24.md,220,复算机电修正的区间量与末端量
+AS-R37B7,61889a42fbcb924a7582f115938964749ad2d77a,logs/daily/2026-12-24.md,226,用同一观察状态比较区间内力积分、常量和直接修正
+AS-R37B8,1610e3954d5d8cbfd0fc33c6ccc67c4106ed5aae,logs/daily/2026-12-24.md,232,为区间模型预留新设备父、三个反馈律和联合算法检验
+AS-R37B9,081097dcb55ed78c97211bb80b8bf4d2a5207e33,logs/daily/2026-12-24.md,238,把任意时刻的状态修订接入区间转移，核对完整回路
+AS-R37A11,ebfadcc59af6a0d4c2c1d1b79fb2dc9b706644de,logs/daily/2026-12-24.md,244,分别衡量已到信息、提前更新和额外主动信息
+AS-R37C11,02e39f4073fd9d81bca751332d0b6d72d83b882e,logs/daily/2026-12-24.md,250,核对完整控制交叉、帧内负担及四个新任务
+AS-R37C12,dd961fa32753fd022334ec0854dc01ff2350a76f,logs/daily/2026-12-24.md,256,在新开发根上执行控制器与机电转移的配对交叉
+AS-R37V1,1e899ed4093a220fd170aaff7e557b1ebe274feb,logs/daily/2026-12-24.md,262,复算全部主判，识别同历史性能区间与计数平局
+AS-R37S1,01deba239fe99b80c6d6102f193edb5522467ead,logs/daily/2026-12-24.md,268,打通单机状态更新、区间机电预报和后续策略继承
+AS-R37C13,ebca9cc075cb9411f8b0ab2466758c00e9ffb86a,logs/daily/2026-12-24.md,274,让计算期间的控制纳入反馈预测
+AS-R37H4,1aca995f8abf0c2f14057992dc640213b3a264b3,logs/daily/2026-12-24.md,280,核对旧数据依赖与公开副本，释放 E26 复算临时文件
+AS-R37V2,7e70f71831ff997d5b6b49e8a85279880afc576c,logs/daily/2026-12-24.md,286,把主对照、控制取舍和接续入口整理为可复查的图表
+AS-R37V3,1b86af8101670cc8a568ccbfd19bcb9de3ed6847,logs/daily/2026-12-24.md,292,把扩展实验和单实例重算接入最后核对
+AS-R37S2,2d2c38b8f83a7b42835a671ef3f0f0ce348d8283,logs/daily/2026-12-24.md,298,逐一核对单实例六个有效版本与三套控制律
+AS-R37B10,f62a1b515e980a582a8007b9c55392e5a825b578,logs/daily/2026-12-24.md,304,核对 48 项状态更新比较，定位排序与负担的影响
+AS-R37C14,000f90c636d3d2948e635b99b06924bc70f26016,logs/daily/2026-12-24.md,310,在同一闭环控制器上验证世界模型差异和策略继承代价
+AS-R37C15,f3293c0d1969d8a77f0c7b104b33da9489085d2b,logs/daily/2026-12-24.md,316,学习每帧电流与传动轴矩的峰值和均方负担
+AS-R37C16,19c62e28c7df3dd97d8eef7a1f54fbc5fdc16a0c,logs/daily/2026-12-24.md,322,锁定独立反馈的负担预报与真实决策比较
+AS-R37C17,17343987edee6167aabca7fb68debe708f8f6ca3,logs/daily/2026-12-24.md,328,接续相同运动预测下的九种代价估计与连续独立执行
+AS-R37C18,9d21c9cf75ae6c7f468a12da057fd0c54f460707,logs/daily/2026-12-24.md,334,复算快慢反馈下的应用时刻差异和单实例完整时延
+AS-R37C19,867efd55c484158a2192e3380c6da31c2b378f4d,logs/daily/2026-12-24.md,340,核对帧内物理特征和动作交互对独立反馈及首令的作用
+AS-R37C20,e2850dc663c86dc5426a06b5e022619f29da3b3d,logs/daily/2026-12-24.md,346,补充同样推演等待期的物理对照和求解迟到复算
+AS-R37C21,b102935b68e50201032b66bc899e302b59be458e,logs/daily/2026-12-24.md,352,同样处理发令延迟后，分开比较物理方案和实际求解开销
+AS-R37REV1,1ebace14a0712071d2cf143a84be0cc1e48fa230,logs/daily/2026-12-24.md,358,完成 R37 科学审查，分开辨识、决策收益和技术签收
+AS-D54-1224,a830f4fb97734d8161b723b4553c2e2bd67a8d2e,logs/daily/2026-12-24.md,366,| 核验并归档 P13B 合成工况评分
+AS-R38H1,b487e66922edb2739b37439fb1cf7676cf7b9f25,logs/daily/2026-12-26.md,3,从早期换向追溯三项假设，核验全部公开版本、附件和 R37 回执
+AS-R38D1,da1f6ee1649a2cf36e12c7623ea46cf07380fa37,logs/daily/2026-12-26.md,10,复算轴矩与运动的单臂误差、动作差及机理交互，核验存储
+AS-R38P1,5812c1df4534cf7a69c10b3e04de9431d5e93dd0,logs/daily/2026-12-26.md,16,登记外载矩、持续状态修订与同发令时刻的联合开发试验
+AS-R38A0,4a13af7228f38dabc0779dd77e6d1e272f7b45b2,logs/daily/2026-12-26.md,22,验证带独立扰动力矩的负载模型并登记并行数据图
+AS-R38A1,606f66c93872c486ded33506c5b248f590af93ce,logs/daily/2026-12-26.md,28,核验 48768 个开发父的分组、初标与物理估计
+AS-R38B1,bb3efaae103dddab71db0f81c909e1e7f12cb3dc,logs/daily/2026-12-26.md,33,将已到证据持续写入同一机电状态并登记七组等轮次训练
+AS-R38R0,b4fe103108f67a87a9b1dccf9ca80fa7f3686dd2,logs/daily/2026-12-26.md,39,登记自采和公开记录的力学复核，修正共享资源下的训练调度
+AS-R38R1,d06db0cce670694e8cfedb6230897f2d4a6ace8e,logs/daily/2026-12-26.md,45,从原件重建自采和公开轨迹，核验时钟、分组及力标签
+AS-R38B2,37b62a9d144db360a09a588597509219ae979891,logs/daily/2026-12-26.md,50,贯通训练后锁存、未见控制律推演和父级复算
+AS-R38R2,3f75cdae22fd0d6a466dd041c8e57c51ff0ad623,logs/daily/2026-12-26.md,55,复算自采往返与跨圈反馈，保留公开转矩阶跃的负结果
+AS-R38R3,fa9fdb45938b0d274e4d9c223bba3656d395832e,logs/daily/2026-12-26.md,61,以实测接触力和虚功关系检验同方向与未见方向外推
+AS-R38R4,a77f4af9e875e57a5a6367390993f0584b617fcf,logs/daily/2026-12-26.md,66,用实测运动与电流检验同参数量的持续修订和 GRU
+AS-R38R5,2ecb13bf6ec8f43116793cccd04b8e918a780948,logs/daily/2026-12-26.md,71,核验公开实测三维力的跨方向退步与无接触响应
+AS-R38R6,9b486ab7b862d80af2f64c2f444fb4601814a499,logs/daily/2026-12-26.md,76,以真实已到报文锁定 AK60 冻结迁移窗口与旧模型预报
+AS-R38I1,0db63da0cb438ee526549b26adb97ca0cb86810f,logs/daily/2026-12-26.md,81,推导动作代价加权的信息价值，登记七组同时间探测检验
+AS-R38I2,b0c94800987a2ba978d3e41b109e25a1ea613ddc,logs/daily/2026-12-26.md,86,分开探测新增信息、物理代价与双动作可行机会
+AS-R38R7,44a80cd0b755d5e62eab0919aa4d5318834eb442,logs/daily/2026-12-26.md,91,核验 54 份实测适配结果，分离有效历史与修订结构的价值
+AS-R38C0,6a961060d513c5dd41004f74dde229f314ed38c1,logs/daily/2026-12-26.md,96,登记等时闭环、条件风险和机理动作干预对照
+AS-R38C1,d5dc60a64162c72dfd4d6726991cc491790d050c,logs/daily/2026-12-26.md,101,核对首请求的真实可行机会与不可提前区分的损失
+AS-R38C2,93c3952ef5f0c588b0047e8264427f3716681b03,logs/daily/2026-12-26.md,106,连接真实反馈下的分支重演、持续修订与负担核对
+AS-R38C3,3d28391fa7aac5042080ec93fe2e4db58b1b66f8,logs/daily/2026-12-26.md,111,锁定逐父复算与首次选案损失分解
+AS-R38C4,62f34698414179e2eaf046ed971d0c179240b64d,logs/daily/2026-12-26.md,116,按包推进单实例，验证删减无效帧内查询并重放迟到
+AS-R38C5,e8625a11b9951811aad6580a97a9a1ca6e151672,logs/daily/2026-12-26.md,121,验证 1152 对等价选择，报告单例解算与观察时延
+AS-R38R8,23ca17e0484dae361c3293cf7f35f182a30a6d76,logs/daily/2026-12-26.md,126,复核空载补偿和力矩反演在未见方向上的失败
+AS-R38R9,5a78226c7bf0ad6e97db9bcb317d26e7ee4bdac1,logs/daily/2026-12-26.md,131,分开同动作空载参考与训练库近邻的跨轴测力作用
+AS-R38R10,907807dc513fe18735741bf5e3cfc284368e369a,logs/daily/2026-12-26.md,136,复核 48 条接触轨迹与空载参考失配反例
+AS-R38R11,ab66f93b768e49df870f2936eaea7de82de8723d,logs/daily/2026-12-26.md,141,用固定空载电流标定复查配对参考的额外价值
+AS-R38L1,3bc6f48a1252567a400c07c9fc40e29e73107a92,logs/daily/2026-12-26.md,146,对照近期执行器、力观测和世界模型研究，限定联合贡献
+AS-R38C6,b17abf83a7709377f8f48d8ccbbcae2f5083d9bd,logs/daily/2026-12-26.md,151,登记利用跨机理作用差构造剩余七案的闭环对照
+AS-R38C7,1f0d210e7b7965850b49bfe9b0446fe174e0db65,logs/daily/2026-12-26.md,156,核对单实例 GPU 预演和主训练并行时的端到端时延
+AS-R38C8,ea3521aa9f9405a9a141ea0a1643ee9358aa699c,logs/daily/2026-12-26.md,161,打通同查询数的分歧约束动作构造和独立重演
+AS-R38C9,a3c3932f99b0b8fedd2fece5290e4b28c8d8e8a2,logs/daily/2026-12-26.md,166,交叉回放真实求解时长，区分时序和模型的影响
+AS-R38I3,9103c14714cbf91698a9e0de886d5c3cecb3ecf7,logs/daily/2026-12-26.md,171,推导多解释情况下的探测价值上界并锁定联合验证
+AS-R38I4,4b63a641e0316107de9bb47a0453d60d2fefd184,logs/daily/2026-12-26.md,176,按部署输入接通探测、实际报文同化与动作比较
+AS-R38H2,f924c00e4e1f6e069a0ee25d1e23c1bd9a647ac4,logs/daily/2026-12-26.md,181,补齐 48 份早期导出证据并保持 B2 计分更正
+AS-R38H3,f567e9e934c9428d155deb96bf1aabfd15e5c9f0,logs/daily/2026-12-26.md,186,远端逐件核对后清理已交付的 89 项历史暂存
+AS-R38B3,e7fb90b5dda918a6507aea87c60b37dbc1124db0,logs/daily/2026-12-26.md,191,逐项干预机电状态，识别外载矩与暂态摩擦的单拍歧义
+AS-R38R12,3d8d457d8ca5a05e25608c591731ac78843682bc,logs/daily/2026-12-26.md,196,以另一类自采波形校准可见输出，控制新增特征数
+AS-R38B4,d04b6b57a10a8255e25797d85c7f52b5041b5079,logs/daily/2026-12-26.md,201,登记外矩和瞬态作用的多拍辨识与反事实预报
+AS-R38I5,bff3f95eb320d143b28ad1c1c84126d7ace5e372,logs/daily/2026-12-26.md,206,核对实际学习器的自然信息价值与主动触发反例
+AS-R38B5,716cf74debb7dbfeae41f958d15a881d5515122a,logs/daily/2026-12-26.md,211,八拍机理可分性提高，额外判别在真外矩组退步
+AS-R38B6,62c16fd30f9901b907e2d3af20c037ef18f08d35,logs/daily/2026-12-26.md,216,核验七组续训的初始化、梯度、完整曲线和最终权重
+AS-R38R13,1d8df01863b9c338808c03987387f37aca3e24fa,logs/daily/2026-12-26.md,221,复算 AK60 跨波形预报，分离冻结模型与真实传感读出的收益
+AS-R38B7,2b836fe7cdfa2c6be6986a1e02d833a191a9c71e,logs/daily/2026-12-26.md,226,对账 272 份预报，分开外矩改进、常规退步与静置伪交互
+AS-R38C10,7a120da9548d12c1c8dd72071d131d6a991b2fb5,logs/daily/2026-12-26.md,231,重演 628224 条闭环记录，分开运动收益、控制负担和动作搜索
+AS-R38C11,53e8a1d6995c5bc8db5053e8df0d33aa86f9d9eb,logs/daily/2026-12-26.md,236,复测两轮单例 GPU 时延并加回最近报文的 CPU 同化
+AS-R38N1,eefa6c51ab295200cce30394b1b822fc5349b64e,logs/daily/2026-12-26.md,241,登记多解机电状态、力矩幅度与可执行时钟的新开发根
+AS-R38N2,5a898a289f5c4c013d0f6d8f6b9abdfaf01df6da,logs/daily/2026-12-26.md,246,限定仿真教师权限并验证同轨迹的机电状态标签
+AS-R38N3,2df3478abe4ed7b0b728eb155a4bb65484802fa4,logs/daily/2026-12-26.md,251,贯通低阶机电推进与二十四维可微状态，核对 391 件输入
+AS-R38N4,aa485c7f03f09557838bcf320844d529a4004d9a,logs/daily/2026-12-26.md,256,六组同信息训练接通物理转移、动作双差与候选独立预演
+AS-R38N5,4af9accf907cf7507994e4c817657ed22aa9a8fc,logs/daily/2026-12-26.md,261,登记同标签基线、多解传播、外矩误报与四拍证据对照
+AS-R38N6,52d5ed1ab59c7befe0f4c64e9e18d8ed3a310b66,logs/daily/2026-12-26.md,266,接通已发令屏蔽对照与训练后的预报锁存、独立积分和评分
+AS-R38I6,91bf1c78048f534317e5f69a74e5c9938a9905c4,logs/daily/2026-12-26.md,271,追溯从突变回包到上层改令，复算组合政策的净收益
+AS-R38J1,893dab7e39f4b99c43681c940473690a86d87175,logs/daily/2026-12-26.md,276,锁定两个生效时钟、六组独立闭环与不抵消的风险复查
+AS-R38J2,4f34054d89aa5a0b68fa8ad011e3c844a6c0570c,logs/daily/2026-12-26.md,281,对齐十六种估计器的决策权限，接通并行闭环与重演
+AS-R38J3,dcced55ea9b652ce2be1f0b64d4ae8f652ab11b6,logs/daily/2026-12-26.md,286,推导完整策略的条件负担率检验，登记独立突变校准
+AS-R38J4,be69cbe9b690b7ba5690f04fe231f2f311b4d27d,logs/daily/2026-12-26.md,291,在独立拟合根生成承诺前后各动作的负担误判标签
+AS-R38J5,ef0d2646e5d12d0c97bc4ed11c8480d569881152,logs/daily/2026-12-26.md,296,固定等价历史的求解数值形状并接通完整策略校准和复核
+AS-R38R14,d39905ffe4263439b969e8773e72a74be5be6e3c,logs/daily/2026-12-26.md,301,登记新模型的自采迁移、六轴耦合与公开砝码到接触力的对照
+AS-R38R15,bc56f371693b1681d0658731cce0bab4e48b2e82,logs/daily/2026-12-26.md,306,接通自采六轴互留与同一机电观察器的跨波形读出
+AS-R38R16,c05b6263eb11ce6021158578b4cdb8e2c62a8365,logs/daily/2026-12-26.md,311,对账自采六轴整条 RMS，核实额外历史在留族试验中的退步
+AS-R38R17,34359fcd672d4b99c1959b574a3e8425e34a4cff,logs/daily/2026-12-26.md,316,用自由运动与砝码跨任务估力，核实部分时段重复和方向敏感性
+AS-R38J6,19f8c0a6d8af61c89c4d2075661077db114d6a6e,logs/daily/2026-12-26.md,321,锁定主闭环的独立代价复算与自动分族对照
+AS-R38J7,45ef949383c3a6d17215869ffd89b90eacb46929,logs/daily/2026-12-26.md,326,复核两类分布的实际改令风险与受损父，重算 311296 条轨迹
+AS-R38X1,89039e869c82bdcc2ac72777d1850ca417be6f40,logs/daily/2026-12-26.md,331,登记未知内环、时钟偏移、外矩释放与逐次迟到的压力复核
+AS-R38N7,cc0dda5490b730690754fc5cafe9dc49b3e2b6e7,logs/daily/2026-12-26.md,336,核对十八份新模型与 AK60 迁移，分离外矩通道的角度及电流冲突
+AS-R38X2,ae5a1a94d7c97348e77b60bc405603085c98974f,logs/daily/2026-12-26.md,341,核验替代固件及相同前缀，接通冻结模型的跨程序检验
+AS-R38X3,9af4ef8178e878a3ab5da030144bac2c408223af,logs/daily/2026-12-26.md,346,贯通不同驱动程序下的已选策略、严格基线与逐次承诺核对
+AS-R38X4,15c7d54fc9f9bb06b31a68c0552fb59e8bd064bb,logs/daily/2026-12-26.md,351,修复跨程序预报推理上下文，保留首轮失败并验证全部方法
+AS-R38X5,902563bf12f11da8b23f5a2ca8a9a5f361bc58eb,logs/daily/2026-12-26.md,356,接通逐报文的 CPU 机电控制与超窗回退，核对两种时钟
+AS-R38N8,e996c823be9ac2ec52e540595bd35f61b4e3873b,logs/daily/2026-12-26.md,361,复算 536 份预测与 502 项主比较，分开外矩收益和多解贡献
+AS-R38T1,eecce6eac04f23eb0d058aa4e5eccab46ac639bd,logs/daily/2026-12-26.md,366,登记同命令反馈误差分解与等更新长短时域的交叉反证
+AS-R38T2,4dcaafb09f1c673dfe1454a59b76ea2964bdbdee,logs/daily/2026-12-26.md,371,锁定跨时域对照使用的三条共同命令和八个新预测组
+AS-R38X6,68b278d2ab262875447a3ecc617835a978d5b3e8,logs/daily/2026-12-26.md,376,重算四套内环与外矩释放的 416 个配对区间，确认程序偏移代价
+AS-R38T3,de247e23111380a09575b116182741841e15632f,logs/daily/2026-12-26.md,381,检验截断以后监督的零梯度，接续四种模型的长短时域训练
+AS-R38X7,a35be96b04ffc94aa68ee971f277363fa309fa62,logs/daily/2026-12-26.md,386,检验固件偏移的负担与跟踪，重演 8192 个单实例决策时刻
+AS-R38T4,1288e8d8d8442b321f9b5a8ebf27bdb3d831b601,logs/daily/2026-12-26.md,391,分开反馈与同命令响应，复核量化读法并锁定长短时域评分
+AS-R38J8,7fe11f2897f8b2b12bdcc3ea5a3fa48c21cf9c43,logs/daily/2026-12-26.md,396,登记同一风险判别器下的十四种估计器替换，隔离控制收益
+AS-R38J9,c568459c393a802a9e66adba65f8e595608891c5,logs/daily/2026-12-26.md,401,核对一千零二十四条原策略执行并启动固定判别器下的模型替换
+AS-R38E1,05e6061ea25cb6ed182a22ca57d5b6fd5fa94f28,logs/daily/2026-12-26.md,406,登记只读已到报文的驱动失配修正与未见程序验证
+AS-R38E2,4eb0dfcd47c5a7f8c844c9d1191dd5a40188bb6b,logs/daily/2026-12-26.md,411,实现因果内环修正，核对延迟切换与一百五十七种历史提案
+AS-R38J10,c51018f56b590bd87233bdacc811b62858b37a07,logs/daily/2026-12-26.md,416,对账 2433024 条独立执行，确认先平均状态的控制反例
+AS-R38E3,ec5fccb4b8233f128f861a46bcedf284d5e73250,logs/daily/2026-12-26.md,421,核对稳定程序失配的预报改善、原程序退步与闭环无增量
+AS-R38E4,dbd17bfe2e294c27d09a16729d17fd1d85697f90,logs/daily/2026-12-26.md,426,先检验标称失配再做局部修订，锁定新的迟变反证
+AS-R38E5,edff71ef043c732f039a6ee888fb8a93399e6190,logs/daily/2026-12-26.md,431,接通固定标称误报上限的历史检验和近期修正
+AS-R38J11,f1ca6e7382f6532b1178b39fb2af221935eb66e5,logs/daily/2026-12-26.md,436,复算固定风险判别器下的十四种替换，保留简单估计及旧模型反例
+AS-R38J12,81c890fccb03159f8a3b415d0b1dc8d5cfd01324,logs/daily/2026-12-26.md,441,登记只保留原始回包和初标时的单机交叉计时
+AS-R38J13,220b76d83fd53ef48d984cf89568c83885f353e5,logs/daily/2026-12-26.md,446,从共同信念分开动作生成、跟踪排序与负担筛选三处作用
+AS-R38J14,7b095c9e85dc210187c45a255e3c3de3ebe20452,logs/daily/2026-12-26.md,451,验证三处切换端点，接通控制全因子重演
+AS-R38J15,3b794a4fe4839b51dc171eb1fc95b0a8ca125fd2,logs/daily/2026-12-26.md,456,修正全因子入口的模块引用，保留首次启动记录
+AS-R38J16,d46c901f72a8b5b30d59c7e0e6347b1bb49c8ee0,logs/daily/2026-12-26.md,461,核对简化观察器的单例时延收益及实际负担反例
+AS-R38E6,c701e5bf5c1f4ab77e5bb92c2e52da46e648d7c4,logs/daily/2026-12-26.md,466,混合外矩的标称误报警未过线，按登记全回退并核对全部轨迹
+AS-R38E7,32dabf731bc655ac0eab29b9fbe8d9bab88679ff,logs/daily/2026-12-26.md,471,登记干预前的初标检验，限定只识别启动时的驱动失配
+AS-R38E8,31dc7d711bf3fc180bff17b5f0f54822248757c2,logs/daily/2026-12-26.md,476,冻结首 48 拍的报警上界，验证批次不变性及初标后变化
+AS-R38T5,fd8f6c5cf2b5b298643aa71874bf31f499e599d3,logs/daily/2026-12-26.md,481,更正反馈预报归因，等时域补训消除了结构全胜
+AS-R38U1,b894012e3997324fbf0bd25586c5b3f77567cb72,logs/daily/2026-12-26.md,486,把低层控制程序作为机理干预，与负载变化及动作监督一同训练
+AS-R38U2,0805e8cad4954bad739e75a7df0ba11db1007b35,logs/daily/2026-12-26.md,491,验证未知程序与四臂公共指令，接通成对机电教师生成
+AS-R38U3,f27ebcb02c81788b5bc19940411943a182c7ab4c,logs/daily/2026-12-26.md,496,贯通可微驱动程序和机械双干预，六法从头同预算训练
+AS-R38J17,15ff3344b157ad22102c66f2559c9c3b9c2d5d85,logs/daily/2026-12-26.md,501,追溯多解作用到负担筛选，保留混合控制未过线的反例
+AS-R38E9,4a84d59d4d83ff124b269c162f382363953599e2,logs/daily/2026-12-26.md,506,独立复查启动前失配门槛，保留高漏检和控制未增益
+AS-R38U4,d2612b2a40c2d36dfc770942db88949833cb6bea,logs/daily/2026-12-26.md,511,锁定四套程序下的动作双差、力与运动预报和独立闭环判据
+AS-R38U5,fa615474bf96de40aa96b69191c879d27800aba5,logs/daily/2026-12-26.md,516,锁定低层程序和已采历史的预测与独立评分流程
+AS-R38U6,ef7940c66240a27ee68b80182723a5d67ff2dbb1,logs/daily/2026-12-26.md,522,接通四个未见任务下的二十八种实际控制与逐次重演
+AS-R38V1,185da79c5767474056b7673bc9950d480c3f56ec,logs/daily/2026-12-26.md,528,用九张可复核的图串联机电预报、行动、风险和真实测力
+AS-R38U7,b912f15aa415a254f2fec2596e6ee4a25c92541f,logs/daily/2026-12-26.md,533,登记单实例逐步实现核验与过期后的真实反馈仿真
+AS-R38U8,bffd5042456ce856e98e08ac2e6b9fafc18cdeba,logs/daily/2026-12-26.md,538,实现单电机流式传播、四次承诺复核和计算时延记账
+AS-R38R18,2e55a0c472b53533ed79894259165213df4ff534,logs/daily/2026-12-26.md,544,接续早期高负载资料，按独立日期区分电流和外部作用
+AS-R38R19,a157fa84292a0ad4b2513ce38950ae3727255fa0,logs/daily/2026-12-26.md,549,核对公开数据包范围，隔离跨设备时钟错位
+AS-R38U9,ec98a906fac3a8908f5e29ab5a0c78e2bc55934d,logs/daily/2026-12-26.md,554,区分方向和幅值误差，独立复算程序和机械双差
+AS-R38R20,53205a05f292161a8e9eb3fdb75501ae50d690a4,logs/daily/2026-12-26.md,560,查明接触包的电流保持、速度缺测和测力时钟
+AS-R38M1,aa278296c4c59b6b5e327128c69bd6d0d38918a5,logs/daily/2026-12-26.md,565,让同一机电方程覆盖历史修订与未来分叉
+AS-R38M2,c0f2a5e52a1997b9c6073c6a5e285f6e6441d7bb,logs/daily/2026-12-26.md,570,贯通历史与未来机电传播，核对干扰消元与状态导数
+AS-R38M3,5522a987e6d75e65a164ef2423b3f2d70ea72899,logs/daily/2026-12-26.md,575,锁定本轮交付范围、六法检验和自审后的暂停
+AS-R38M4,79b1b9e9c60ff6b645a22ef06e855cd4e96954d7,logs/daily/2026-12-26.md,580,核对持续机电状态的训练与续点，执行已登记的六个版本
+AS-R38M5,a75b45217362a3cee1de8be6a6256076b782419d,logs/daily/2026-12-26.md,585,固定十二个机电开发根并隔离可见报文和隐藏执行对象
+AS-R38U10,9af990236feb8be4216be46a70c924328d0071dc,logs/daily/2026-12-26.md,590,核对十八份驱动模型与逐轮记录，分开监测和独立评估
+AS-R38M6,6a8dc6e3edda5ba21a6a3091cf555309cd5d6c7a,logs/daily/2026-12-26.md,595,分开连续状态预报和目标生成，接入自采记录及交互复算
+AS-R38M7,9f5d73c1a37f78f02f58c259e16f841e4bcc3a60,logs/daily/2026-12-26.md,600,逐块消耗报文并重演承诺，核准十六个控制组合
+AS-R38U11,32e6483d441ef37ea76c793050879b7950833411,logs/daily/2026-12-26.md,605,确认隐藏程序预报增量，保留长静置、轴矩交互和实测反例
+AS-R38R21,fef1947fffc717dc907bb52fcf585ad5caaa1c9d,logs/daily/2026-12-26.md,610,固定公开接触记录的因果采样和跨日失效分母
+AS-R38R22,c6216c188ea030cb8280a87f997d3a15b9620cc2,logs/daily/2026-12-26.md,615,核对低频测量访问权限，固定训练日电流与位置读出
+AS-R38U12,728124880623a938e4c664f60438324430256cd6,logs/daily/2026-12-26.md,620,重放四次动作承诺，区分预报改善和控制增量
+AS-R38R23,2d438e0691030a9e5ef09e05f4ab3b0701042506,logs/daily/2026-12-26.md,625,接通整日关节预测锁定、接触时刻与缺测复核
+AS-R38H4,0878e7d2245fbf13cc3ceb14bcf7f17894d72e67,logs/daily/2026-12-26.md,630,全量校验阶段 Git 对象和 Release 摘要，移除已核图的临时预览
+AS-R38U13,f2dd2850bbf7626fdae175702bdbc23e40a3de6c,logs/daily/2026-12-26.md,635,核对单例计算，发现相同命令的轴矩尾差会翻转准入
+AS-R38U14,636e86e448317b0115b812c72a83332f0ef7f02d,logs/daily/2026-12-26.md,640,按原阈值复算递归对照，强制相同命令前缀共享状态
+AS-R38R24,409d384cda8551b994b30ae114aaabfd7cac4ac9,logs/daily/2026-12-26.md,645,核对十七个训练包，保留量程异常和全零时段
+AS-R38U15,bdaa39b41936dfd131f1ec6e7b297ce540d1d6ba,logs/daily/2026-12-26.md,650,撤回未统一首拍数值带来的八项递归控制优势
+AS-R38H5,0260ab8e397dc85e4aba10232d63e0139abd1df4,logs/daily/2026-12-26.md,655,统一复算依赖与失败记录，按真实成功回执对账
+AS-R38H6,288e5ef3d99c0a6dcfc3144011e97d6349ec9d31,logs/daily/2026-12-26.md,660,另算证据统计、命令和全段代价，核对原表与勘误分母
+AS-R38M8,dec15f33f382df248a81581813c988bd93c604de,logs/daily/2026-12-26.md,665,核对持续修订的全部末轮、初标隔离和恢复记录
+AS-R38M9,b693fc6a3d9d1eec5e372cce74c02624fde40bd0,logs/daily/2026-12-26.md,670,分离显式机理证据与跨段延续，复核未见程序和重启反例
+AS-R38M10,b6e83a76336c114f9dcbed091359e3ed71e034d3,logs/daily/2026-12-26.md,675,核验全部实际控制与更正对照，否定持续修订已具备控制优势
+AS-R38H7,537a160c3273c4f89dfa8258226f84771eba2d82,logs/daily/2026-12-26.md,680,全量核对十九张作业图，公开数值更正后的复算入口
+AS-R39H1,67ef0cc841d6da9eced8f9e3478fe2e8a9e23df9,logs/daily/2026-12-27.md,3,核对原始目标、公开历史与更正后的控制证据
+AS-R39R1,3ac1806d9e3edff3c6f0a867af8e894075140410,logs/daily/2026-12-27.md,10,验收延后到齐的高负载机械臂测力记录并分解失效
+AS-R39D1,97ca4dae55739a261ef9af15210fb7bebb6a1953,logs/daily/2026-12-27.md,17,分解候选、误拒、误放与排序损失，核查训练目标
+AS-R39L1,fdc2a6c07f3a9f03b0718b9f72a41c7dc3822c8a,logs/daily/2026-12-27.md,24,核对近期原文并限定三项贡献的比较对象
+AS-R39D2,5cd354f7c260d6abd9be8534fa11f302393b920a,logs/daily/2026-12-27.md,31,固定真实候选逐项复算首请求为什么损失控制收益
+AS-R39P1,15a5d4871a5e3fcd90efd1110e2e158f0cb9bb15,logs/daily/2026-12-27.md,38,冻结两次反馈决策的联合训练输入与新开发分组
+AS-R39P2,da59f8a66705b94656a2edb24f561c479c78efbe,logs/daily/2026-12-27.md,44,核对两切点、分组与反馈分支内的 31 坐标导数
+AS-R39B1,600c1f06f5d191a003a35dcf45bd0b738428b525,logs/daily/2026-12-27.md,50,推导排除替代机理后的条件证据并冻结十种联合对照
+AS-R39B2,68574a3101dba837f999596cf8e7f741c884be76,logs/daily/2026-12-27.md,57,核验条件修订、两阶段反馈训练与断点恢复
+AS-R39V1,c06b31b52683b4e261405307ff9562b75aa3f6a9,logs/daily/2026-12-27.md,63,固定未见反馈预报、状态和控制验收口径
+AS-R39V2,3ceaef27a4df12d180e80c041edf00a1e552aea8,logs/daily/2026-12-27.md,69,核对 18 种预报接口和七个配对指标的计算
+AS-R39H2,638b1a3b14d0a1f38e3928e4e32bb92e387b9386,logs/daily/2026-12-27.md,75,核验第四次 Release 和并发存储维护后的恢复边界
+AS-R39C1,ae86b812b1861329f4b4a0a90791815486174aa5,logs/daily/2026-12-27.md,81,核对四次控制承诺的因果性与 80 路执行接续
+AS-R39A1,826a8583b8daa50695160958d36054d9a0113bd2,logs/daily/2026-12-27.md,87,区分补测的机械作用、信息作用与全段净收益
+AS-R39A2,6f4c77d0c61b1c3b32d4241f1848758fa909b938,logs/daily/2026-12-27.md,93,核对主动策略的因果输入、精确似然和动作屏蔽
+AS-R39R2,1087b4424f6f675f8b2d8a0e729e6e2d734e99d1,logs/daily/2026-12-27.md,99,登记未见施力轴和独立转矩响应的实测复核
+AS-R39R3,0871933a3b7a37bba60a9c6efc0b786ba6b7da77,logs/daily/2026-12-27.md,105,区分当前转矩与未来响应并保留跨文件失效
+AS-R39R4,c7c87bba6bb3ed3a0098425a1a2d5fe7509d1468,logs/daily/2026-12-27.md,111,复核大残差退回先验的作用与无增量反例
+AS-R39R5,e9602ab693622346da0b069d0695ce2399826aed,logs/daily/2026-12-27.md,117,用 36 份共享与直接网络复核未见施力轴的真实代价
+AS-R39R6,455c80f37c34312318bb0271e27a4810b799c47c,logs/daily/2026-12-27.md,123,核对空载收缩对接触、未见轴与个体尾部的影响
+AS-R39F1,c91ee003f51e970b1d6c2fdc34b02dffd8f3b764,logs/daily/2026-12-27.md,129,证明单向外矩与摩擦等价区的估计和动作下界
+AS-R39F2,6b0a2de2ee144135aa8a1aaf911f97078c88fdff,logs/daily/2026-12-27.md,135,量出换向前的外矩误差下界与实际可改令空间
+AS-R39F3,1e676c6c96905912e4ef712d8efa0f81ecc55fc0,logs/daily/2026-12-27.md,141,冻结外矩与摩擦分解的 32 维条件转移和八法检验
+AS-R39F4,029b85941a1b84ab9a90403883be13753cabe1b9,logs/daily/2026-12-27.md,147,接通主干、可见历史、两种速度规律和可恢复拟合
+AS-R39F5,abdee69874f782f14965c2b2ceeb19ad638d7ab9,logs/daily/2026-12-27.md,153,核对同史下界、能量分数、实际发令与三种子评价接口
+AS-R39S1,73147dc69a752a5ba00c2e60694001992bbde3ed,logs/daily/2026-12-27.md,159,推导只对可能执行的方案计算风险的条件与计时方案
+AS-R39S2,37e90e2f4acf4b8a413ea73bfc1e60fd28dc2105,logs/daily/2026-12-27.md,165,实现单台流式历史更新与按可行集推迟分支计算
+AS-R39J1,356bcd64d5121152ade70669674211343e439feb,logs/daily/2026-12-27.md,171,登记六轴名义耦合与已到残差的条件修订
+AS-R39J2,52aabbe1012c08147035493748ebdd2ef92fe19b,logs/daily/2026-12-27.md,177,复核六轴真实回包与名义几何，保留单轴和重力反例
+AS-R39C2,7bad972eb9a2a30251b97ed6573ff5a6ee84c95a,logs/daily/2026-12-27.md,183,按逐时刻峰值与平方积分构造可行方向的幅度上界
+AS-R39C3,31d68ef0c3a90a5559824629069251fd16859fef,logs/daily/2026-12-27.md,189,核对幅度交集与修正机理覆盖边界的浮点误判
+AS-R39R7,2211987c0fb4211ba0e150947787ce1168a0da08,logs/daily/2026-12-27.md,195,登记高负载接触在跨日与电流中断下的持续估计
+AS-R39S3,182ca52898286af6a59b5a45c8ad9469982e36f1,logs/daily/2026-12-27.md,201,复算单台执行，计入跳过求解与额外搜索时间
+AS-R39R8,7dd30afea7b7ff991ccca1026f903de721e5bfd1,logs/daily/2026-12-27.md,207,分离缺报保持、变化量和有效位对跨日外力的贡献
+AS-R39T1,b3729f49fed40ec38d49bcce0d5f6f9dc4441b67,logs/daily/2026-12-27.md,213,推导两类负载下新报文改变反馈策略的价值
+AS-R39T2,6defa9d261afceb5e022d0ef6cc1502dacc2f710,logs/daily/2026-12-27.md,219,复验决策切换积分并登记三种运动下的联合试验
+AS-R39T3,8ff065c67d177fc3fe9ffacc78bc90133f256809,logs/daily/2026-12-27.md,225,接通两次承诺与两种负载下的前缀和反馈执行
+AS-R39T4,6e934f12158190434e71bcce2d6a7728ada85c47,logs/daily/2026-12-27.md,231,分开核对探测、改案、真实发送和积分敏感度
+AS-R39H3,c1199eac7396f1b93c22907666f1a0b286f58183,logs/daily/2026-12-27.md,237,重读新增分支与完整对象并核销已发布导出
+AS-R39L2,f3dd7a244e72c21e8126e83b2c98903cf8a070b8,logs/daily/2026-12-27.md,243,补查无接触运动辨识、残差归因和对偶规划的强对照
+AS-R39R9,dda1759f314e20efa84a402b2907a3a529b27446,logs/daily/2026-12-27.md,249,冻结自由运动逆动力学与持续外力传递检查
+AS-R39H4,8f84e025d94062c4b335179f0cf37c244b9728d0,logs/daily/2026-12-27.md,255,核验历史数值的独立路径和写时复制共享
+AS-R39R10,5a69baed79f9964e2238c891b9e125f0c72e0c23,logs/daily/2026-12-27.md,261,核对连续运动切点与五种自由运动估计器的续跑
+AS-R39R11,d740f26ac8ec976d7b59506ea4174c1e0825ed59,logs/daily/2026-12-27.md,267,核对新旧估力切点、误差分解和历史电流扰动
+AS-R39N1,b2e3d7115ff17230f9d9098b8566ee370a321ba3,logs/daily/2026-12-27.md,273,推导负担和合格改善依赖噪声配对的条件并锁定复查
+AS-R39N2,a2ffcc4546a2eb18114cd8da8af758ca57055614,logs/daily/2026-12-27.md,279,冻结同一控制律的传感波动参照和误报试验
+AS-R39N3,32d6d624a968a33f7b2042f9829ccedfb60c3134,logs/daily/2026-12-27.md,285,复算重复噪声、无固定点配对和原策略异常判定
+AS-R39H5,17cf0ae9ad74d5c218f261d5e7b422745f41b034,logs/daily/2026-12-27.md,291,核对任务图与跨图输入并整理无需值守的接续关系
+AS-R39G1,a6be7ab5f635e016b5ba836c5f5f3d12e07ed5b9,logs/daily/2026-12-27.md,297,指出未知驱动下绝对力矩所需的物理标尺
+AS-R39G2,43e4b4dbebe6a4e4df367d2cbcd46cab65aa6e8a,logs/daily/2026-12-27.md,303,登记同史变标尺、额外作用标定与绝对负担检验
+AS-R39G3,a6903c7ed3d3e1e9205083bc27ff2c8c035f14a3,logs/daily/2026-12-27.md,309,用三种标尺独立积分核对合法回包与控制机会
+AS-R39G4,baa82f80994d773fa030eb3f16afa14f0b4d57a6,logs/daily/2026-12-27.md,315,增加明确传动轴矩目标并推导代价中的尺度方差项
+AS-R39F6,d8dae7446311107cec4a4b35bdb84d66595a933f,logs/daily/2026-12-27.md,321,签收两机理附加学习并保留递归修正的监测优势
+AS-R39G5,3835ec1fa59262a6589cdc435fb8c22e3de75c02,logs/daily/2026-12-27.md,327,核对正负轴矩任务、共同动作上界与真实发令差
+AS-R39F7,bb6f4fbcd611d3b21034297c4a8f12748f38ea51,logs/daily/2026-12-27.md,333,登记递归对照内部命令、前缀和重演一致性审查
+AS-R39F8,453904b9567abfa4d9205ad2c5be8d4baf23114d,logs/daily/2026-12-27.md,339,核对换向后外矩、状态和真实控制的分离
+AS-R39F9,35a61d13ad3eb2266c774fc504f944bc314e2fa5,logs/daily/2026-12-27.md,345,修复递归基准与分支命令分离并重验实际优势
+AS-R39Z1,06a049be6de3fbb4479edb383499b6e77dc3e591,logs/daily/2026-12-27.md,351,证明同史交互损失的抵消并在末轮模型反传核对
+AS-R39T5,3d4c14b6c118606fc66282c0672a2b81d1102d84,logs/daily/2026-12-27.md,357,分开实际探测运动与读包价值并重演两档积分
+AS-R39Z2,b89477a73ec78ec6e9e9feaa16e7b8dbf47a79a4,logs/daily/2026-12-27.md,363,固定机电转移内部修正、真实八拍延续与十二个对照
+AS-R39Z3,124332659f0c09d1548496188630252b259ced49,logs/daily/2026-12-27.md,369,接通条件机电状态、两段实际续算和十二法恢复先导
+AS-R39Z4,bf0103006608952e1d96d600b35b9934cbd52dd7,logs/daily/2026-12-27.md,375,锁定新父、混合阻力和作用出现时刻失配
+AS-R39Z5,0ed61b38252fe69c329d546fe3f8784d1e624adb,logs/daily/2026-12-27.md,381,核验混合负载、历史隔离和十五法评价接口
+AS-R39Y1,a501febbd33ea58d5d5294ce0ef8e3a3fdf54592,logs/daily/2026-12-27.md,387,把最优直接动作和后验修订分开计价并锁定联合主动检查
+AS-R39Y2,149c01a52c536f1501658303e8bda81f680bf80e,logs/daily/2026-12-27.md,393,接通首决策校正、八拍实际修订与双锁定执行
+AS-R39B3,f2d99a7c83926e7253f04c3e20ab2c34f35731da,logs/daily/2026-12-27.md,399,签收十法三种子末轮与监测组并接续独立检查
+AS-R39W1,c20b087eba7f1f2cb8f4e47b1907ed1d1e1eaeff,logs/daily/2026-12-27.md,405,回到早期 P19 推导过去报文的加权转矩与时钟误差界
+AS-R39C4,885209844cb65f49eea963988eddde12288fdf9e,logs/daily/2026-12-27.md,411,记录全部风险规则未达标与未来突变组的误判
+AS-R39C5,25bd45dd2476ff20b3c7a8cbdcc6e559f1c66c30,logs/daily/2026-12-27.md,417,登记等待新报文与累计风险预算的独立闭环控制试验
+AS-R39G6,ccd420572614e772ab522b572613cefc69105f37,logs/daily/2026-12-27.md,423,核对绝对尺度的标定收益、同史下界与原案回退超限
+AS-R39G7,4ef12341b10beff83ca7de7a487cb7b58f80eaa3,logs/daily/2026-12-27.md,429,分开核对轴矩目标、绝对标定与位置代价交换
+AS-R39Z6,a7ab6d52842e2c7c249c221cd1837de34182d820,logs/daily/2026-12-27.md,435,签收持续状态十二法与两个新组的输入并复算监测曲线
+AS-R39C6,1c7f8eb19f3e57aa4c1c88b3491f03e864309087,logs/daily/2026-12-27.md,441,复核延后八拍与累计风险规则在已见驱动中的通过范围
+AS-R39W2,3f1e3960250eedde0f834c23251351a5b2835501,logs/daily/2026-12-27.md,447,重演四十个 P19 分片验证报文时钟与瞬时转矩反例
+AS-R39V3,8151be588ca117e8677d0ad632a5a9ba2fc7d0ba,logs/daily/2026-12-27.md,453,按实际外矩施加臂复核主预报和双差反例
+AS-R39C7,54f50222e8185a1881cd870c235e6cf280945c48,logs/daily/2026-12-27.md,459,验证等待真实反馈的风险通过范围与跟踪机会成本
+AS-R39Q1,dbea9d32b964c359cb4678e3de804fcdbd408680,logs/daily/2026-12-27.md,465,登记提前介入的机理压力预演与同史风险对照
+AS-R39V4,efcea4aca9d90772cb6e3369d3b23e6ca6598318,logs/daily/2026-12-27.md,471,按整条记录重算 AK60 跨波形与冻结读出
+AS-R39Z7,c48bf2df06fa25cf9fd5d87a9c02fdbcac5b8c43,logs/daily/2026-12-27.md,477,检验条件双差与未知机理下的真实选案
+AS-R39Q2,cbd115d4296447ab9d9e28de0dc348f6d5a521af,logs/daily/2026-12-27.md,483,锁定首次动作的压力预演、阈值及整段重演
+AS-R39W3,af77b49d46ab91db53dfba05902e04c07dc1b748,logs/daily/2026-12-27.md,489,登记从弱平衡到瞬时轴矩和负载角的同历史比较
+AS-R39Q3,65f11bb2fd0d52c3b1a2dc1881242eed1313acdc,logs/daily/2026-12-27.md,495,复核有选择的早动能收回多少跟踪改善
+AS-R39W4,131335ee2e10028a36bf7b9908d33ed96b7cff64,logs/daily/2026-12-27.md,501,完成五种可见接口的时间支持核对和同宽训练先导
+AS-R39W5,49373abbfaeee4b4d651e437df9da1de5e45d1c5,logs/daily/2026-12-27.md,507,完成瞬时传动轴矩、负载角和源时钟对照
+AS-R39Z8,f30c2120daae7ed006a71f4f23690936e1870023,logs/daily/2026-12-27.md,513,固定 17 个候选拆分误拒、误放与跟踪排序
+AS-R39Q4,971e0a2aac0fcaae665253095eb394c23fb306b4,logs/daily/2026-12-27.md,519,按四条控制律的相同次数复核预演价值
+AS-R39Z9,ea537525b42bab00e7fa0ed8b72f3872a40347cd,logs/daily/2026-12-27.md,525,查明换向后峰值误拒与真实同峰的关系
+AS-R39I1,17e0a086afa9b1426e06729e1fc7802b5ba0805e,logs/daily/2026-12-27.md,531,推导主机发令与驱动生效之间应满足的条件
+AS-R39I2,1f667d821d7645e5813da4d6e7b8de321a361f67,logs/daily/2026-12-27.md,537,验证并修正命令尚未送达就改变拍内轴矩的问题
+AS-R39I3,fc5b847196aa933b35ea2d3105e1b56863900c35,logs/daily/2026-12-27.md,543,用相同初值重训分段到达、只固定时钟与六个消融
+AS-R39I4,3e65edc801656ecc86ae3b11161a9ea3f4483fca,logs/daily/2026-12-27.md,549,锁定新机械父的机理、时刻与延迟分离检验
+AS-R39Y3,afae0448ba028b43ef95160383905a17d055bdd9,logs/daily/2026-12-27.md,555,验证主动选择、真实反馈修订与等权直接控制
+AS-R39C8,26600f397b06786e7a87e1bb9c9e8c37df1878f7,logs/daily/2026-12-27.md,561,核对原 80 组闭环组合并发布逐条件和全部负担表
+AS-R39C9,24cb40a39f824541e3efc077ebecf44ca9f3f0fa,logs/daily/2026-12-27.md,567,验证等查询次数下逐时刻受限方向的价值
+AS-R39I5,21d037333b0ff7449225a2910899f80fd56affd1,logs/daily/2026-12-27.md,573,核验新起点不重复及十五法先导的候选边界
+AS-R39K1,a83f7769248adbc0b812ba78d4814be6a57c1303,logs/daily/2026-12-27.md,579,登记有真实后果监督的候选收益和负担控制
+AS-R39K2,3757e5cf84c2a29fc520d2ac0ffb1b6a6adcc954,logs/daily/2026-12-27.md,585,完成候选学习、两阶段校准和六条件核对的后台接续
+AS-R39N4,503320f4a9baf836857ae8bc43f18a324c6f424e,logs/daily/2026-12-27.md,591,量出重复传感噪声配对对闭环比较的影响
+AS-R39N5,82b73d53de707bc66f5fc560e588113499bbc92e,logs/daily/2026-12-27.md,597,按另 55 次基准重测核查控制波动与尾部
+AS-R39R12,57248d933f9359a2a761eb8f5d90d8cab9f45a84,logs/daily/2026-12-27.md,603,复核自由运动电流学习与接触力估计的冲突
+AS-R39A3,feea4e7acede41ee83e2a532f3ed5a7db632e7aa,logs/daily/2026-12-27.md,609,核对四拍主动辨识的额外信息、改案与全程代价
+AS-R39I6,6ceee630a90e93fe50f59061471819ce64b66774,logs/daily/2026-12-27.md,615,核对修正拍内时钟后的 24 份末轮与历史输入
+AS-R39R13,be6fe7810f1fa2348bcc886b0c7352fdc29f00b0,logs/daily/2026-12-27.md,621,登记同指令空载作用分解与交叉监督
+AS-R39R14,faf37e6d5d849c297253b4f7fb572ce12cd394f2,logs/daily/2026-12-27.md,627,分解接触变化被额外扣掉与空载偏差两项误差
+AS-R39R15,028799b6e64015e39ca6afe1a1506155ffdc87d7,logs/daily/2026-12-27.md,633,完成单记录与同指令监督的接口、恢复和回归检查
+AS-R39N6,d049bf495b54142356370a2dad019f622d134e50,logs/daily/2026-12-27.md,639,重建尾部轴矩峰值并纠正时间轨迹列号
+AS-R39N7,3a458576b62277f39bb9b14629295937529d461f,logs/daily/2026-12-27.md,645,固定四种传动过渡时长和实际重新闭环的对照
+AS-R39K3,d15b1f75c4cc24dbf8da4e79647a556cb6463513,logs/daily/2026-12-27.md,651,验收 57 份控制读出、三阶段决策和原分布风险复查
+AS-R39N8,dadac83d1816808d3c89e56aa0098e7332f7e8b3,logs/daily/2026-12-27.md,657,核验有限过渡的积分与冻结早动选择
+AS-R39K4,d9dd88c5394d6748e14f744da4b7df1be1b16af9,logs/daily/2026-12-27.md,663,独立检验后果学习的控制价值与 47/48 风险结果
+AS-R39I7,a2e26ae13075805acdddad74397c5c84432d68e2,logs/daily/2026-12-27.md,669,核对拍内修正对未知外矩、预测和实际发令的独立影响
+AS-R39K5,59cafa44ee20590d2eaa34cfd068889c1a0dfff8,logs/daily/2026-12-27.md,675,登记同一控制器的大样本独立复验
+AS-R39N9,bf3491b639446af3705a6883152d91225c09d933,logs/daily/2026-12-27.md,681,完成四种传动变化时长下的全段重新控制
+AS-R39Y4,724ebe9c34b7c04750e84fd0fe3ef02da0c864a8,logs/daily/2026-12-27.md,687,分离直接前缀本有的信息与值得主动更换前缀的机会
+AS-R39K6,747702721d6ecd98739e1790ffd6fd1474725b74,logs/daily/2026-12-27.md,693,完成固定控制器回归和复验历史的分离核对
+AS-R39L3,84b8cdc58401d65b8c39f5b3cee447c52897adc3,logs/daily/2026-12-27.md,699,按传输时钟、接触污染和信息价值重查相关方法
+AS-R39R16,e0ad1db90b419ca1aa42a9826e912dca1cabbeef,logs/daily/2026-12-27.md,705,登记相同命令下的六档状态遮蔽与电流预报
+AS-R39R17,3e6637cecff11b73638178890014ea2923cffee1,logs/daily/2026-12-27.md,711,核对遮蔽、命令保留与六档同初始化训练
+AS-R39AB1,c19e76cb672a1052c8963b67ed0ad07ccf8fc1ac,logs/daily/2026-12-27.md,717,登记带载准备期的联合模型与真实两次决定
+AS-R39K7,10fe75bd4a84430e2fd45f20da89655c7d88d6a3,logs/daily/2026-12-27.md,723,"完成 16,384 新父的同版风险复验并保留小组失败"
+AS-R39AB2,4dd3898456aa4c7aa3d807703527204aec36ac20,logs/daily/2026-12-27.md,729,核验准备动作、两种目标和条件机电预报的共同时间线
+AS-R39AB3,929377b950389fad704c78882d4ceec9fc1a3f81,logs/daily/2026-12-27.md,735,把载荷后验、条件作用和两次决定连到同一时间线
+AS-R39S4,993862f1d92f64154d51fd440aff8882405f18b6,logs/daily/2026-12-27.md,741,登记单电机连续执行与实际命令的时延核对
+AS-R39S5,928f7b0aaba67f69ba758f55ed58f89c913a91f4,logs/daily/2026-12-27.md,747,提供单台收包、后验和逐拍反馈控制的可执行接口
+AS-R39AB4,e46cc700e31ffd8aac492976fe7d4d1f0b4663ce,logs/daily/2026-12-27.md,753,完整执行两次决定并核算主动辨识的实际代价
+AS-R39R18,2ac881f345b5bfa5dffa74f026aeb6eb7e9d3011,logs/daily/2026-12-27.md,759,量化遮住近期实际运动带来的接触改善与空载代价
+AS-R39S6,59d2fdef114a37ebf079ba83f25bf1d741edafd6,logs/daily/2026-12-27.md,765,核验单台联合程序的动作一致性与请求时延
+AS-R39S7,1d50eff37c8132e46640400ad8e5a6551a5898b5,logs/daily/2026-12-27.md,771,分别复算首时刻是否介入和换向后选案的单台耗时
+AS-R39S8,fcdf04fd43d2bc305763396871d157c3d4a312cc,logs/daily/2026-12-27.md,777,合并 GPU 同步点并逐值交错复测
+AS-R39AB5,8417ddc80ee900f8e1c91f936084c061ab5e22f4,logs/daily/2026-12-27.md,783,将准备幅值、隐藏机理和后缀时间作用分开诊断
+AS-R39V5,56cfcbb8ed4c2fbbdcfa76ac5009d4b933db5afd,logs/daily/2026-12-27.md,789,登记 AK60 真实时钟和提前规划代价
+AS-R39V6,1822dac45b8506db281d512a86a7603d6dff7550,logs/daily/2026-12-27.md,795,逐条核对实测回包至请求的时间预算和提前预测误差
+AS-R39AB6,9ff630be9f5612b29aa3cfad954f343d1329deca,logs/daily/2026-12-27.md,801,测出付费辨识受后续动作空间限制的程度
+AS-R39AB7,17df3b26cbd52107cc312ba0fc4ec70426dd5c7d,logs/daily/2026-12-27.md,807,锁定有代价的时相动作对照与独立新父
+AS-R39AB8,29b181d85e0f8d1436c6472b9e5593b84632ec9c,logs/daily/2026-12-27.md,813,冻结时相动作独立检查父及可见输入
+AS-R39AB9,e25a33e64c0117809cc78b601ff0dfa3533a80a0,logs/daily/2026-12-27.md,819,对同一连续机电状态预报六路时相动作
+AS-R39AB10,178b47df31cc8f8679950b65c73c5f99e4ab6ed4,logs/daily/2026-12-27.md,825,实现机电对象两步控制与真值隔离检查
+AS-R39AB11,b7fe870a188a6c8509060a7865b672f5c32a53d0,logs/daily/2026-12-27.md,831,签收训练后果并核验配对评分与队列入口
+AS-R39V7,3709cf6536209ce953807a690d33b4dd786d02ae,logs/daily/2026-12-27.md,837,登记实测提前计算和三列回包修正
+AS-R39V8,8afea8a8a2ac7e68cb8c175b841198ea6e6b51bd,logs/daily/2026-12-27.md,843,验证自采 AK60 最新回包快速修正与仿真迁移差异
+AS-R39AB12,6ef2b47a49a89fe0b608e002f642af984e355165,logs/daily/2026-12-27.md,849,核验四十二份末轮并修复读出末批填充
+AS-R39V9,bab203fbc2f3eb740c0ec479e0861212c0f0e76d,logs/daily/2026-12-27.md,855,按连续时钟回放一万余次单条 AK60 提前计算和修正
+AS-R39R19,b650785329368cf88d6c3172156f491ea2095d16,logs/daily/2026-12-27.md,861,完成公开测力配对训练并分离多扣作用与空载误差
+AS-R39R20,62467fadeb5ccf843061b980a0eb68e882124e26,logs/daily/2026-12-27.md,867,登记按关节加权的力映射与局部施力响应核验
+AS-R39AB13,ccafb8769a7692957b0db5989f47f96f73810ff4,logs/daily/2026-12-27.md,873,核对联合主动决策的触发比例及晚变化的错误自信
+AS-R39R21,c622fac7b21a5331c8adcdb5163a4b7817b22a66,logs/daily/2026-12-27.md,879,核验正定力映射、局部作用梯度和重算口径
+AS-R39E1,65fe7d52bd8b79b2501aa2ef73c244ca40b2fd27,logs/daily/2026-12-27.md,885,推导可变弹性外载上的作用状态联合目标和切换不可辨性
+AS-R39R22,463f97dfbe0d64418f7162618e8c01c8b287875d,logs/daily/2026-12-27.md,891,完成六种几何力读出的整轴轮留并否决静态平移方案
+AS-R39E2,d71f50563ee806c3bac5b22137741d9cca0e8dc6,logs/daily/2026-12-27.md,897,实现弹性外矩连续机电转移并核对导数和时钟
+AS-R39E3,de231a68a01d8580f040c05677f18b7b276f647a,logs/daily/2026-12-27.md,903,量出同回包、晚接合与外矩任务的有限动作机会
+AS-R39AB14,625cefdd3a71603c64f1b33bf7d6e7ce9655b9a8,logs/daily/2026-12-27.md,909,确认已付费主动辨识有条件收益并保留增负担失败
+AS-R39E4,c8e3b623825f61a9269b2054b7bb31ac3e2a340a,logs/daily/2026-12-27.md,915,登记晚接合联合模型与同任务风险复核的独立输入
+AS-R39E5,8710abcd33f74216d43a812acea29dd0acdbecb8,logs/daily/2026-12-27.md,921,冻结两项开发试验的一万四千余个新父
+AS-R39AB15,66cba94d706f1cc7be7473080cc3af3cb0cb7a25,logs/daily/2026-12-27.md,927,用两档积分和相同后缀定位主动激励的额外负担
+AS-R39E6,91d30c06ae90ee830cf8007563f7f1453433f35c,logs/daily/2026-12-27.md,933,实现三种准备与五种未来的连续预报并生成学习后果
+AS-R39E7,72e32b548d13dfd3a5c010642da26b3808942f2a,logs/daily/2026-12-27.md,939,联合拟合接合信念和八坐标机电状态修订
+AS-R39E8,e4253d0efea5b24120bd136a2f2e6a02b3d89a13,logs/daily/2026-12-28.md,3,把条件修正接回同一机电状态再展开闭环动作
+AS-R39AB16,8666c248f46e52834f96d8ddeb51d1d6f8b153bd,logs/daily/2026-12-28.md,9,冻结保留可行后缀的训练、标定与新检验
+AS-R39E9,a29c45496330e152354b12773ff8e19e3441c3df,logs/daily/2026-12-28.md,15,冻结晚接合控制中的行动估价、修订和强对照
+AS-R39AB17,ed179053897412d77588199cf2a7cbaa9dba35bc,logs/daily/2026-12-28.md,21,重放原时相控制并训练可行性与真实后果估价器
+AS-R39AB18,c4fb0d2b978e18f3bf050ebd41f661adae749308,logs/daily/2026-12-28.md,27,保留风险标定退化和两次真实控制决定
+AS-R39E10,f381f4c9f18b6624760ddf75d64ed0cd5c87c3c9,logs/daily/2026-12-28.md,33,冻结联合估价和首轮动作并核实触发不足
+AS-R39AB19,ee213f46fea7b5a8abb384aad9769f9bfdbaac63,logs/daily/2026-12-28.md,39,在独立父上复验两套直接法与风险权衡
+AS-R39H6,045a5ce57b93df4af41ce6fd0ab8e5f11951aeb0,logs/daily/2026-12-28.md,45,核销暂存导出并共享已结束任务的相同数据块
+AS-R39M1,48e662d9587d2342a5f7ff8e963c2bf8fa45354c,logs/daily/2026-12-28.md,51,登记同能量准备时序和真实反馈后缀对照
+AS-R39H7,47ba4eff4f5b622fc084a9ae7d1730f8df085732,logs/daily/2026-12-28.md,57,接通跨日的实际完成时间、失败记录和分阶段进度查询
+AS-R39M2,13dbb948bf9a23b53d0434ccdea602a1d4c87722,logs/daily/2026-12-28.md,63,验证并行反馈执行并分开检查末速、可行性和跟踪
+AS-R39M3,3ae7151ac387a1d1960304290a3f692a4d1afb3d,logs/daily/2026-12-28.md,69,推导固定查询预算下反馈覆盖的边际与下界
+AS-R39E11,39cfd80ff2c8177d56259b17dbf9d59157a014eb,logs/daily/2026-12-28.md,75,区分实收回包改善的状态预报与外载下的跟踪取舍
+AS-R39E12,3c1a29b1431280232433093a5a6743118f6eaa6f,logs/daily/2026-12-28.md,81,重分软硬接合的力与角度取舍并求有限动作可行上界
+AS-R39M4,068a4789ada42a3b73201525be43ca25eba59679,logs/daily/2026-12-28.md,87,从五百余种反馈中固定十七项并复核动作覆盖
+AS-R39M5,95171dd9ea7f699cd17117853a0dfc1140c2701a,logs/daily/2026-12-28.md,93,冻结同预算机电候选控制和两项独立主判
+AS-R39M6,ec7872cbddde2746d49765a78483053dd493ce0c,logs/daily/2026-12-28.md,99,生成同预算试验独立新父并核对每步实发和预报
+AS-R39M7,364591e51ea60d8bd7cda1aafecdf2ffb55cd972,logs/daily/2026-12-28.md,105,交接同预算估价训练、双锁控制、评分和实际时间报告
+AS-R39H8,e4b23bafb5449f5457db85731b39036d06ab8580,logs/daily/2026-12-28.md,111,汇总原始证据、三项研究自审、训练终态与后续交接
+AS-R39M8,6c82e363122333992dc51fd564ab9a2b38816160,logs/daily/2026-12-28.md,117,验收同预算闭环结果并审查力、状态与控制的联合算法
+AS-R39B4,632d0739a143fdd1dfd4ff4c72a867c97e5815af,logs/daily/2026-12-28.md,126,推导五十赫兹带载换向的机电估计、十拍预演与联合控制
+AS-R39B5,0556174262d5883124d0206d6e5ecf511d2c4d22,logs/daily/2026-12-28.md,133,推导换向首拍的历史信息需求与神经模型的证据边界
+AS-R39B6,883786b2925289cc375201053bdc22c208573767,logs/daily/2026-12-28.md,140,从自采与公开实测分离预报失配、跨轴外推和估力误差
+AS-R39B7,79bac99391d051394aff3c782aa7610509731766,logs/daily/2026-12-28.md,148,登记单轴电流预报、跨轴输入支持和测力对照
+AS-R39B8,74dd0259037c76ca5d473feba28a9bf3fc80aa4e,logs/daily/2026-12-28.md,154,从负载运动、接触力与实发指令推导联合控制并暂停 B7
+AS-R39B9,96811480a0ca800d8ea184c4e779444f4cd18f11,logs/daily/2026-12-28.md,162,核对 PACE 与 BAM 的传统物理能力和控制判断边界
+AS-R39B10,158ed19c3452c98c85ef373b5bc1030c0da18da7,logs/daily/2026-12-28.md,169,分离 PACE 两侧速度与时序误差并核算 BAM 停靠前史
+AS-R39B11,11560c35ab45b0301966a8a9e88ca4d7a2eb52e1,logs/daily/2026-12-28.md,176,限定双侧机理与单轴历史辨识的离线对照
+AS-R39B12,49432ec3d73294cd2ede2376e89ee7153b2eb530,logs/daily/2026-12-28.md,182,比较双侧观测与双惯量并验证 50 Hz 负载摩擦辨识
+AS-R39B13,ca7131a0730cd13deee14796859d56fd106363f6,logs/daily/2026-12-28.md,189,登记 BAM 二次停靠与三类动态摩擦对照
+AS-R39B14,94acb7e992b38e9dfb554feaf7db6509c7a7f38b,logs/daily/2026-12-28.md,194,复核等幅反号与三类动态摩擦的提前停靠预测
+AS-R39B15,e774a833c99e2fffcd5b279a0bfe2ff4a15c0dc9,logs/daily/2026-12-28.md,200,把停靠与载荷辨识带回六轴机械臂并核验公开标尺
+AS-R39B16,ffb4e1009a9e90eefe90d74f52f5f86a5d19fb6d,logs/daily/2026-12-29.md,3,登记机械臂承重辨识与末端作用对照
+AS-R39B17,382c4e784c001662aa003d2b1759c55f4719c569,logs/daily/2026-12-29.md,9,分离 Franka 承重与姿态并核验多轴运动和力预报
+AS-R39B18,33ab806716ddece59dcf526d6761ba79a7c176ac,logs/daily/2026-12-29.md,16,核验六轴承重交接后的实际发令与压力代价
+AS-R39B19,2499ba25800f0b38c2458d2b6cf0ea94f708b5d5,logs/daily/2026-12-29.md,22,复核整臂交接与持续承重反例并规划神经物理联合控制
+AS-R39B20,b2f8781f2d8ee5d0d5f62d4030428ff434957766,logs/daily/2026-12-29.md,30,按三项科学问题组织联合验证并明确牵引实验的范围
+AS-R39MX0,ebc2d68a199047ee62b7ac4b7b97dd07a6af2d8b,logs/daily/2026-12-29.md,36,登记六路离线研究和共同验收范围
+AS-R39MX1,5908f9f8972ba40bfa530524383966a87367e00e,logs/daily/2026-12-29.md,42,核对可接续六轴对象和自动签收
+AS-R39MX2,c976ef98fee2f8cc90679a968c8f00ccdce44bb6,logs/daily/2026-12-29.md,47,六路先导后启动运动与受力对照
+AS-R39MX3,770d2cb561d7349ef9869e52ef382602d42280eb,logs/daily/2026-12-29.md,53,核算六路首批对照与载荷和接触偏差
+AS-R39MX4,31121b807cb901409bd7ff08ee9702c5fa73fcbc,logs/daily/2026-12-29.md,59,训练共享机电模型并复核四类任务的条件预报
+AS-R39MX5,d7f197f802059e5f123f9f05eb1b1b48100db035,logs/daily/2026-12-29.md,65,在未见反馈律上分叉并核查合格动作空间
+AS-R39MX6,20e13dbcb43735714f3fdff882828cccf92cf184,logs/daily/2026-12-29.md,71,验证六轴分时修正的机会并建立成对训练数据
+AS-R39MX7,59f4cd3133e566cfe401376994a7eaa6b6cf7c06,logs/daily/2026-12-29.md,76,分离反馈轨迹训练与双重干预监督的效果
+AS-R39MX8,5826fae0787a51f177a395e730fabc487d0bf9ff,logs/daily/2026-12-29.md,82,用可见历史求六轴改令方向并核查负担误放
+AS-R39MX9,66c55c3ee16cbd74b3f1d4191843f066ca87b210,logs/daily/2026-12-29.md,87,在既有 PiPER-H 开发记录上隔离电流与几何输入增量
+AS-R39MX10,1d6e5023e458a653d26f2ef02c00b5756e4f2910,logs/daily/2026-12-29.md,92,检验十包辨识能否抵消六轴准备代价
+AS-R39MX11,d0232648ce379272b51714818f1ed8a16a4ad1a3,logs/daily/2026-12-29.md,98,复核制动时完整历史的辨识价值与误放
+AS-R39MX12,eb6ca82b1a7a2dc4c49115119fe99976c266d325,logs/daily/2026-12-29.md,104,用早期报文校准接触标尺并逐条执行力控制
+AS-R39MX13,28986db09ad98e6acb63f54d68205cc13417caff,logs/daily/2026-12-29.md,110,检查驱动失配与制动后交还反馈的代价
+AS-R39MX14,ebbe90875449d005db68013be2480e4072b94c49,logs/daily/2026-12-29.md,115,检验接触预载歧义与减压探测的净收益
+AS-R39MX15,0a978c046161dce342b3f46b5649e7da5e4584f8,logs/daily/2026-12-29.md,120,把交还反馈和任务尾段直接纳入制动选案
+AS-R39MX16,f24877b0b47d37aae11b8a5be64b28da6b615eb6,logs/daily/2026-12-29.md,125,在新预载父上交叉辨识、状态修订和控制定价
+AS-R39MX17,853822d08e9b5df3f6abdbc36a5130af1ed4fc60,logs/daily/2026-12-29.md,130,复验驱动失配拒判与压靠单流控制时钟
+AS-R39MX18,b86c0bb87acf71033cab03da7f4dfc2988dc5b35,logs/daily/2026-12-29.md,135,解析复核单轴信息价值与可行动作边界
+AS-R39MX19,402f619f95532f10445ffb3ec9cf1b182ba40c90,logs/daily/2026-12-29.md,140,核验第一批六路结果与 tmux 自动执行链
+AS-R39DX0,7225286c3d3e6d9ceba3c013f692970d053bcdd5,logs/daily/2026-12-29.md,146,登记未知驱动下 B 的结构对照与 C 的全程时限
+AS-R39DX1,209272c25eb2fcb0aba96d6e4c146693d62bd8c8,logs/daily/2026-12-29.md,151,拆分 GRU 的历史与物理输入并核对未知驱动对象
+AS-R39DX2,68e4cc30a8bbd4fe25455c8ce07371b8a3f3df15,logs/daily/2026-12-29.md,156,按真实反馈分支建立未知驱动比较
+AS-R39DX3,c882fd1dfc5a7034977b79d3d12ae5e2ff5b3385,logs/daily/2026-12-29.md,161,完整历史物理辨识与控制导数双峰反例
+AS-R39DX4,be97b4e35408af518341800a38c0d5b836763723,logs/daily/2026-12-29.md,166,从已收报文修订物理状态并学习动作响应
+AS-R39DX5,fda12bf52f7dd585d48fb450731b53114882e079,logs/daily/2026-12-29.md,171,把回程和竞争峰值同时纳入控制
+AS-R39DX6,b02103c6594b923cf7cbc8e2dcdde5dd31b16829,logs/daily/2026-12-29.md,176,同一反馈历史下比较 GRU、物理辨识和神经物理修订
+AS-R39DX7,be75f799e5a8dbfbe661cb389a37f0b40fdf1036,logs/daily/2026-12-29.md,181,让 B 表达未建模的指令整形
+AS-R39DX8,e5cf2450d0d00fe6745d3976c93c76ebd2fd37e9,logs/daily/2026-12-29.md,186,分开验证多模型控制与提前一拍求解
+AS-R39DX9,dacb76dfe364aaae04910fa6e7bf54402c2fd133,logs/daily/2026-12-29.md,191,新驱动上的等数据重训与强物理对照
+AS-R39DX10,a3b7e72a4e1c87e6683c5141096811223dfdf914,logs/daily/2026-12-29.md,196,核算主动探测代价与突变后的实际修订
+AS-R39DX11,6aa64b1ae36e69279a43d2bf8e5a943809fdb4f0,logs/daily/2026-12-29.md,201,在相同硬方程下重训并检验新动作
+AS-R39DX12,4a7ab72ba2cf1e0cd7eee0a20ca0a19bd8102020,logs/daily/2026-12-29.md,206,同一请求检验时限和控制，另核突变后误伤
+AS-R39DX13,790853dbf8b43c1b0e3b41b8cee0e5c59650a69a,logs/daily/2026-12-29.md,211,分拍计算多种驱动约束并加快方向求解
+AS-R39DX14,7628a5b4b5ed07eaae7725dc96557b3de3e430ca,logs/daily/2026-12-29.md,216,在动作中查询驱动变化并核对自然取证
+AS-R39DX15,4306c5178fcbfb76112668cb1cc2b98796cf0dbc,logs/daily/2026-12-29.md,221,从已辨识驱动转到未知表面接触力和分支后果
+AS-R39DX16,cd900e52d1b734634d2a16d37f6c15d3ac3a12a1,logs/daily/2026-12-29.md,226,重演接触控制并分离表面失配与反馈扰动
+AS-R39DX17,a4142ca1a8a3839e8b91ca6fa3e269a78a1a1c8a,logs/daily/2026-12-29.md,231,将压力、切向和逐轴负担纳入同一规划
+AS-R39DX18,f13d20c453d8b175d8bced75e3b23dfc6ad1119a,logs/daily/2026-12-29.md,236,预先固定法向与切向十种反馈干预的比较
+AS-R39DX19,98040214e11d34f99c99bcf901af191b877f7373,logs/daily/2026-12-29.md,241,签收反馈分叉数据与单流求解对照
+AS-R39DX20,6dca2e2d55b50113d40c1ee66177321a1afc0514,logs/daily/2026-12-29.md,246,十种反馈的选择收益与局部不可行性
+AS-R39DX21,f8c4a44ccf96e3df00f3e2582870138d6f161c85,logs/daily/2026-12-29.md,251,牵引中预报瓶颈并保持同一握点换姿
+AS-R39DX22,93fe334dfc14be3b5aee31be7ea66e357ae07747,logs/daily/2026-12-29.md,256,改变后的反馈独立执行，并复核第一轴负担
+AS-R39DX23,334bb3f93da8c8ebda24cda7bfaab05ca3e8345e,logs/daily/2026-12-29.md,261,复核牵引的量程、预警时限和卸力恢复
+AS-R39DX24,8430ac108a8aef5f027bac815b91eb7a43708bda,logs/daily/2026-12-29.md,266,登记目标提示消融与机电平衡读出
+AS-R39DX25,ac6b4fbb19a7adfc6eddafcfe1f3c3b2fccd4a97,logs/daily/2026-12-29.md,272,分离一拍延迟下的参考提前收益与估力收益
+AS-R39DX26,092bc6352296efaa5f045edcde6a2a6857a93e60,logs/daily/2026-12-29.md,278,复验机电平衡公式并冻结十一种状态读出
+AS-R39DX27,06789c0dfd6ce637b43b58f22ccec7e4ed358ec4,logs/daily/2026-12-29.md,284,给出未知电流标尺下的观测等价反例
+AS-R39DX28,332eb7c46aeb17f041f179390dffe8d5aff3ffcb,logs/daily/2026-12-29.md,290,核对同预算调参后全程跟踪和估力的相反排序
+AS-R39DX29,c35e17e34ffeff4b320f0fb07138efb07f2bc9a8,logs/daily/2026-12-29.md,296,成对检验切向控制的逐轴负担转移
+AS-R39DX30,94ae7abcefe83b55be5a51b30451638a5adff4d7,logs/daily/2026-12-29.md,302,分解驱动失配的相反排序与无接触误报
+AS-R39DX31,9f2ce0374bb3858fb7c8ae64a80a6d4ebe309779,logs/daily/2026-12-30.md,3,按外力与驱动的不同响应拆分同一包误差
+AS-R39DX32,8047183c39942e4e04051539510e31017bfe89ce,logs/daily/2026-12-30.md,9,锁定同一观察器的状态、动作与双重干预检验
+AS-R39DX33,85c64b46d288bd674831930fc9b34ce536a95baa,logs/daily/2026-12-30.md,15,按每个实际到期时刻核对晚到动作与整段收益
+AS-R39DX34,a31bcb5520778c158f4c7dd7bb463cff605fd8e2,logs/daily/2026-12-30.md,21,锁定单包执行接口和六种闭环用途
+AS-R39DX35,329c8a9a9dc35fc43d73c30b005b8012aa533ef2,logs/daily/2026-12-30.md,27,从完整候选和轴矩预算解释压力控制的收益上限
+AS-R39DX36,4c0fa30acb5ce56b0acce87f8d77012903d46473,logs/daily/2026-12-30.md,33,签收配对驱动与三动作短时分支
+AS-R39DX37,cdf1f5fe0f5b728dc78c313a8a1363b007cf5e27,logs/daily/2026-12-30.md,39,让机械臂在相同工具路径下改变关节构型
+AS-R39DX38,42061548d025872fb0f54e5ede97072bbcf71f53,logs/daily/2026-12-30.md,45,核对神经物理状态、已承诺压力和下一拍动作效应
+AS-R39DX39,f427539a5d109504ab8297c430844f557018dba8,logs/daily/2026-12-30.md,51,冻结三种 B 后单独归因机制与动作干预
+AS-R39DX40,0ead1ddd21784f57e2863ca6ebebfd136fe48485,logs/daily/2026-12-30.md,57,逐字节核对旧反例后重新计分
+AS-R39DX41,28ee07189a402f9fb2f7010a07a72c60377f8906,logs/daily/2026-12-30.md,63,登记自然取证与主动辨识的联合八格闭环
+AS-R39DX42,443f462527d5606b800e4c97cd396c5abced8b97,logs/daily/2026-12-30.md,69,增加因果注意力和十二拍线性对照
+AS-R39DX43,2deb3cca770af2eb9e96730f8c1f00a0474d1b44,logs/daily/2026-12-30.md,75,配对替换八分之一训练轨迹以检验时变失配
+AS-R39DX44,dba9b1c7b7ab3b7cb0aa5cc958c2e4e2324a7019,logs/daily/2026-12-30.md,81,分开主动动作代价、信息增量和三因素控制收益
+AS-R39DX45,3527ce9390e97105ed9c613f63c2dfa89a7486fe,logs/daily/2026-12-30.md,87,把三十二种实际执行与强局部辨识对照
+AS-R39DX46,74978eb9184b29b32d2ec11f74a3eb00657c7963,logs/daily/2026-12-30.md,93,核对注意力逐包缓存并启用七种整段计时
+AS-R39DX47,9be4b1af10cb11b99b3aed0ccba28ea21a49d447,logs/daily/2026-12-30.md,99,控制训练规模后复验时变驱动与状态依赖迁移
+AS-R39DX48,6165b43f3d46bb4c090af35d47915574d35f9514,logs/daily/2026-12-30.md,105,登记真值替换、测量时序与独立反馈调参
+AS-R39DX49,da2d68802cd7581562c37c283d5aee6ac83fd654,logs/daily/2026-12-30.md,111,重建延迟反馈的整段关节参考灵敏度
+AS-R39DX50,392302081c21fdd50fe67a1187076a2849e2afdc,logs/daily/2026-12-30.md,117,在同一批时变训练中对照报文与机电注意力
+AS-R39DX51,9c21e8c3d03d170756a1ea6eddcd91722c50ef32,logs/daily/2026-12-30.md,123,把探测动作的可行范围和可观测选择分开
+AS-R39DX52,8b0584750440f01d410d6f92c012d72faaaa7b9f,logs/daily/2026-12-30.md,129,以相同报文核对局部步进与原始预演
+AS-R39DX53,d3209ff0fd9142897e1a3b7977564c3a8404a5f0,logs/daily/2026-12-30.md,135,复核重复预测并在保留证据的前提下共享数据块
+AS-R39DX54,bd9e7b2308f9f2bde95daba05090077e42582bbd,logs/daily/2026-12-30.md,141,统计七种控制器的真实墙钟错期与保持后果
+AS-R39DX55,1187e4678c8ff352899d8d1ca607244c1c28b3d9,logs/daily/2026-12-30.md,147,隔离未来反馈噪声对整段严格通过率的影响
+AS-R39DX56,165fe7480eb881619772240a32318114e3e8312a,logs/daily/2026-12-30.md,153,把同一计划交给三条未见过的噪声后续
+AS-R39DX57,caa946cfb6819d3563a3ea421c2e93b831f90347,logs/daily/2026-12-30.md,159,以真实压力诊断反馈增益并冻结互补修订
+AS-R39DX58,ba5abc780d5482d838807b48205b7f86c71435ac,logs/daily/2026-12-30.md,165,交叉定位接触面、机电参数和初态造成的控制损失
+AS-R39DX59,1ef9999a73fc090b8a545e54019bf40a4ca23f56,logs/daily/2026-12-30.md,171,复验互补反馈的跟踪收益与峰值代价
+AS-R39DX60,a2e3d816c082b8293e6f2c1e34fb72207641487c,logs/daily/2026-12-30.md,177,直接学习局部压力响应并检查移到新位置后的失效
+AS-R39DX61,1c2cd0ffa3bd81e67f0231706af1e4e6780a7909,logs/daily/2026-12-30.md,183,登记控制频带、逐轴余量与未知表面更新
+AS-R39DX62,b783080c67510d16504358f5797134602fa84e5e,logs/daily/2026-12-30.md,189,按原文核对神经物理控制的贡献边界
+AS-R39DX63,5d3b0d3d72df7c8bb68c49abfa5b8706f5460f74,logs/daily/2026-12-30.md,195,在连续软件时钟中检验快慢反馈和完整负担
+AS-R39DX64,9c21a95f2589f99429d4959a146e1171af15af96,logs/daily/2026-12-30.md,201,用正负微扰检验估力误差和闭环增益
+AS-R39DX65,8ecc7d34a2780ac632b1c6fc746cbbb6a861ce9b,logs/daily/2026-12-30.md,207,分开局部表面辨识、完整合格与计算错期
+AS-R39DX66,1af4adf037bbc3a11ab0849acbece36a1a9db726,logs/daily/2026-12-30.md,213,交叉改变驱动、接触面与已发命令来训练 B
+AS-R39DX67,f6627bf7f495032a7456c500f5152ca182dcc91f,logs/daily/2026-12-30.md,219,拆开压力修订方向、逐轴余量和材料信息
+AS-R39DX68,fa8d39e4af65517a3e623f6a185359f898ee66f7,logs/daily/2026-12-30.md,225,确认 B 的估力优势并找出持续动作效应反例
+AS-R39DX69,e5613e8db73b97564d32415b7d27536ec4a582c9,logs/daily/2026-12-30.md,231,在独立闭环检验新 B 并为慢规划保留后续命令
+AS-R39DX70,d4a35bb687a50083882f9ac424fc8dce7d304891,logs/daily/2026-12-30.md,237,平衡失配条件后分开状态、作用误差和控制读出
+AS-R39DX71,43b1220c4a99217f613ec0f44f1dd37540eaf5c1,logs/daily/2026-12-30.md,243,给普通 GRU 和混合对照相同后续训练
+AS-R39DX72,0755e59c2fc17678631ccad300269db3fe5dfdd0,logs/daily/2026-12-30.md,249,在 B 的自身闭环上校验 C 的反馈模型
+AS-R39DX73,ec6f3b5533df9156784b37ec2cffbfe3385511c5,logs/daily/2026-12-30.md,255,核查联合控制的可行空间并让新增报文参与选令
+AS-R39DX74,c53c375e3d7730f1f8a9208f75903e4b32c1ce87,logs/daily/2026-12-30.md,261,把新增证据的收益拆成获得和失去的实际动作
+AS-R39DX75,824e19cd7040784f176de1d6f2e9f88e8e511b85,logs/daily/2026-12-30.md,267,核对提前规划的实时时钟并恢复完整汇总
+AS-R39DX76,b59328c329a25efc97643d28634ac3505651929e,logs/daily/2026-12-30.md,273,推导首改时刻之前已不可挽回的负担下界
+AS-R39DX77,abdeef73f304fd199a625695c3acb0c73708e988,logs/daily/2026-12-30.md,279,用四张可复算图分开估力、动作、时钟和历史下界
+AS-R39DX78,8386a4f9cd4d80bc0dc8b4a5a0bc5d768f76e156,logs/daily/2026-12-30.md,285,围绕强反馈本身规划并检查合格动作机会
+AS-R39DX79,dd63e011ba98377c4f7074cd8a8946d6e55925f5,logs/daily/2026-12-30.md,291,分清动作方向、步幅与未来噪声带来的失效
+AS-R39DX80,9488569efdd80ea861fc926344924974d4619261,logs/daily/2026-12-30.md,297,以机械臂实际目标复核三项主张和公开统计
+AS-R39DX81,e865667cee41927d8ee11f39ee317d59719a72f3,logs/daily/2026-12-30.md,303,在连续软件时钟中联测 A、B 和 C 的实际发令
+AS-R39DX82,165fc70e261914a449a8c55236e50a61aecca60a,logs/daily/2026-12-30.md,309,锁定动作后用未见未来报文检验共同方向
+AS-R39DX83,b265b379b57e2deec8d0d6918a0e69d3694dd774,logs/daily/2026-12-30.md,315,核对本轮全部签收并更新研究结论与接续入口
+AS-R39JX0,1266b5011360dc828dd88516f1c814bbf94e3f36,logs/daily/2026-12-30.md,322,启动未知驱动共同方向和同预算估力对照
+AS-R39JX1,dda7477678710abe5a7a671be5dfaad71b5fa88c,logs/daily/2026-12-30.md,328,配平物理信息后比较五种 B 读出与动作响应
+AS-R39JX2,45b2d024de5d4d666f81d4a3d58a930bec57dfea,logs/daily/2026-12-30.md,334,把三情景共同方向接入未知驱动的独立软件时钟
+AS-R39JX3,ae294f9384b0b5f68e67bbb6b2e2ef668a05cc30,logs/daily/2026-12-30.md,340,实跑 NeuralActuator 官方力权重并核对同记录误差
+AS-R39JX4,de7b86f7b6b078b01f1d06f3fcd7fde7c28d9501,logs/daily/2026-12-30.md,346,复跑原 40/72 并逐项撤去真实动力学和状态
+AS-R39JX5,122e9b2ac491635b9413db74ddac1339a0d04d47,logs/daily/2026-12-30.md,352,核对未知驱动下的逐包时钟、发令和完整控制收益
+AS-R39JX6,0bad59cba267d109f43bbf3bbaddcd3fe6c1fc5b,logs/daily/2026-12-30.md,358,核对关节共享映射在未见施力方向上的作用
+AS-R39JX7,0d383f16df554da8209021c8dea32ca125b5585f,logs/daily/2026-12-30.md,364,把动作差的学习接回共同方向并核对事后可行空间
+AS-R39JX8,f84de29cd4379b6e0ba71c353854c1145bb27fa3,logs/daily/2026-12-30.md,370,从完整反馈矩阵学习动作方向并按真实时钟改令
+AS-R39JX9,7ac58fa323f52a1335aefe510d1828ae9005a9a8,logs/daily/2026-12-30.md,376,核对九路并行的实际命令并汇总 B 的估力和闭环收益
+AS-R39KV0,6945c69a21ee2166022ad64290156fd095ffb4cf,logs/daily/2026-12-30.md,383,登记关节共享、历史修正与实际控制的六项检验
+AS-R39KV1,66f7441c36df981662b21e7a9d3240961b924f69,logs/daily/2026-12-30.md,389,核对历史修正、未见驱动与峰值可行性
+AS-R39KV2,c4f4c5628e6e3deb527c6b06996f99483fb685c4,logs/daily/2026-12-30.md,395,检验局部关节历史与新到报文能否改善分支预演
+AS-R39KV3,dcf7ad5c273b84df8ba8e4c9db4b197680f3a3f2,logs/daily/2026-12-30.md,401,核对实际取证、候选可行性与三种子复验
+AS-R39KV4,ca9b36aeb6762270cffc51d70b22a961a98f6f1c,logs/daily/2026-12-30.md,407,汇总六路反馈实验、重复通过与逐包实钟
+AS-R39LH0,f9e7b1d06f85b5b24662b402cf027d8f7d04008a,logs/daily/2026-12-30.md,413,登记共同演化、动作增量与多轴可行性检验
+AS-R39LH1,d031595b93344c6af369103b4a9d855c14b9232e,logs/daily/2026-12-30.md,418,分离共同演化和动作增量，核对逐轴风险
+AS-R39LH2,5bcf5771a32f9358b6a0e161de4de86c091d4898,logs/daily/2026-12-30.md,423,复验原 0/72 并扩大多轴可调时刻与方向
+AS-R39LH3,e05ec85ec428e8c1519c82d471911410c24c6991,logs/daily/2026-12-30.md,429,独立复验角色分离、逐轴排序、漏选与新噪声
+AS-R39LH4,4b176183acc32ce91d2e0774b09e4a67cebcbff5,logs/daily/2026-12-30.md,435,核对逐包延迟和实发命令，归纳六路结果与分母
+AS-R39NR0,18499bb1f9de58bb7946f5dd88747e148b105764,logs/daily/2026-12-30.md,441,登记逐轴能量分解、峰值切换与稳定选令
+AS-R39NR1,a1f90e681b7d52550ff81c8c96d20908e346a313,logs/daily/2026-12-30.md,446,重放成功与漏选案例并分解毫秒能量和峰位置
+AS-R39NR2,f224cbeee35d70fa022aa3e06ca6ab4ac863e99d,logs/daily/2026-12-30.md,452,训练四项机理监督并复查漏报和误报的分母
+AS-R39NR3,472edb867f2e20e1ae2d59b7b5da14ee017b6aa8,logs/daily/2026-12-30.md,458,比较两批独立反馈的漏报、误报和合格动作
+AS-R39NR4,8f4dc921f174bbed8ab0c5909803c77184f93773,logs/daily/2026-12-30.md,464,独立检验五情景共同动作及逐电机约束修订
+AS-R39NR5,d00276cacd075bb83c9adef143969f828f76ced9,logs/daily/2026-12-31.md,3,按误判来源和可行集合复核两批结果，再测原案例
+AS-R39NR6,3bab729f6eb9a84f889671d645c651c018f1eb6b,logs/daily/2026-12-31.md,9,汇总六路闭环、幅度加权和四次软件实钟
+AS-R39OF0,46061c0b5f3b6037504f2dc48b917820f62ece83,logs/daily/2026-12-31.md,15,冻结三例、分布预测和三项联合控制检验
+AS-R39OF1,fd08ecc11b086312e58a1bf30f6e6fbd851693b3,logs/daily/2026-12-31.md,20,复查三轴反例和两组配对执行
+AS-R39OF2,019cce4c6937acec70e8585584faa3426a188e7d,logs/daily/2026-12-31.md,25,分离报警、幅度与真实漏增量
+AS-R39OF3,39ac90a06d3ff0f9d5740419cbe39ccbc9100afd,logs/daily/2026-12-31.md,30,核对跨机理响应与两档误报预算
+AS-R39OF4,090054b897784f99347d68dbc0bc24ace205f3bf,logs/daily/2026-12-31.md,35,复验报警预算并核对物理幅度混合
+AS-R39OF5,1173ae42b337b9aac57c8ac28eca1cd1c1b6c4d1,logs/daily/2026-12-31.md,40,核验联合控制可行集合与第 48 父
+AS-R39OF6,fc1bd4eb531882f7c724eb9bd38fbbfe1f8f6624,logs/daily/2026-12-31.md,45,固定反馈修正复验与两轮实钟
+AS-R39OF7,b9b041920d88772318e0f6db3cf3edab51643850,logs/daily/2026-12-31.md,50,实测两种导数计算并检查新闭环动作的漏报
+AS-R39OF8,9d698c6c08d8008d7430255d1d99bef772677b00,logs/daily/2026-12-31.md,55,签收六路结果与第 48 父的真实选令复查
+AS-R39QA1,493df9ca0c0a4cf2f3c23b4dfaeaef5f2a7b6ca9,logs/daily/2026-12-31.md,61,从全史和 OF 逐系统反事实重审三项贡献与下阶段联合控制
+AS-R39QX0,40716626a9fbc271fb3d2acd7dc6ff415dc67a8e,logs/daily/2026-12-31.md,69,冻结反馈器与机电对象四格交叉和六路联合检验
+AS-R39QX1,5ea68cbe6e75cb1af1be94aa37f8f8f4c876dec5,logs/daily/2026-12-31.md,74,实现同前缀反馈交叉、历史修订与非严格负担方向
+AS-R39QX2,eddf21df787a4b9d30f97382c5d512eba4989a8d,logs/daily/2026-12-31.md,80,分开机电对象与反馈近似误差并验收五槽控制
+AS-R39QY0,27bce4007514c94cb58a974a7ae007d39f717996,logs/daily/2026-12-31.md,86,预登记反馈命令误差回写与独立开发根复验
+AS-R39QX3,7ce9a0247d1aea2e5e6fb1f1bbf63fba3d63c466,logs/daily/2026-12-31.md,91,复核提前介入、探测净收益与两种菜单按时执行
+AS-R39QY1,482a7caeb75b4e864312548c1d92e489235cc6ad,logs/daily/2026-12-31.md,96,在新机械臂仿真父上复验指令偏差反馈与缩放菜单
+AS-R39QY2,7c21db4f27147937ed2789981d5ffe5b08660b96,logs/daily/2026-12-31.md,101,核验八格联合对照、GPU 按期改令与跨未来复验
+AS-R39ZK0,72b2b5c209df94d4ad6c34be66ba983dee7faf9b,logs/daily/2026-12-31.md,107,冻结共同误差拆分、状态依赖优化与主动取证净收益检验
+AS-R39ZK1,afc1503f9fea976e64c0cec42ef20183df4a1ce2,logs/daily/2026-12-31.md,112,分解共同指令与动作误差并核算接触峰值时机
+AS-R39ZK2,ed680372fca2d9fd4a1e922d0dfa6216fcf720c7,logs/daily/2026-12-31.md,117,分离探测本身的作用与自然反馈辨识并重建第 24 拍机电状态
+AS-R39ZK3,96e90c07b5eb41ca5353f7b7d656a93b4efde796,logs/daily/2026-12-31.md,122,定位两例大幅动作并冻结连续控制新根
+AS-R39ZK4,6a1cd2bd0708005b084414b0e9877254d78d2b11,logs/daily/2026-12-31.md,127,完成状态依赖轨迹与计价探测的跨系统闭环复验
+AS-R39ZL1,f97923143eccac5d232563f1d3f1730e49fbe52e,logs/daily/2026-12-31.md,132,在匹配的命令响应上训练条件线性分支并核对独立预报
+AS-R39ZL2,486e9cb30a233dbe32a1cb2cdb3150e8447bc849,logs/daily/2026-12-31.md,137,将神经响应的导数传入轨迹和构型优化并冻结复验
+AS-R39ZL3,104df5e143d0604e18104d43ce5aa37bd94e6b1d,logs/daily/2026-12-31.md,142,核算预载不可辨情形下主动取证的压力收益及失压代价
+AS-R39ZL4,629a5c28f2ebebb9abbaf1e7c0d626b42f9ac289,logs/daily/2026-12-31.md,147,核对作用导数进入轨迹求解后的完整收益与额外未来
+AS-R39ZM1,e84c2189ab9dacff897f589c7ef21f889c7b04ff,logs/daily/2026-12-31.md,152,比较多情景共同下降方向并预登记独立风险复验
+AS-R39ZM2,337cffb734476932ae786f1157120daaa03f0324,logs/daily/2026-12-31.md,156,用虚拟报文差修正反馈并核对连续控制时序
+AS-R39ZM3,f9f46e4a21dfce13ae281889c7c9758db449d2d2,logs/daily/2026-12-31.md,161,签收多情景控制、换未来与延后五拍的实钟复验
+AS-R39ZN1,e4dcb842c11065790275eb2dc4eedfbc54111c84,logs/daily/2026-12-31.md,166,核对 GPU 反馈计划的提前执行与多条件复验
+AS-R39ZP0,19a70d68d0ba8356d8c89d13f225ee0c8fa10105,logs/daily/2026-12-31.md,172,冻结逐轴响应学习与主动收益的配对协议
+AS-R39ZP1,00f4dc54b515344b72f16c25954c998520fe45d5,logs/daily/2026-12-31.md,177,实现时变记忆与按控制分布配对采样
+AS-R39ZQ0,b6b4c1e7e145dbf973ea7750657890f7b3d1e493,logs/daily/2026-12-31.md,183,验证响应导数并冻结逐项风险学习和选令
+AS-R39ZP2,384ec17db2e27702a5da837020ce5bafaf141e48,logs/daily/2026-12-31.md,189,核验配对仿真和新响应模型迁移
+AS-R39ZQ1,800b73b59accb35e8d01b294ac224627f174c4e5,logs/daily/2026-12-31.md,194,逐通道核验概率预测与控制选择的反例
+AS-R39ZS0,ab44d8f534b128acc1654ca878f6e83eab114e88,logs/daily/2026-12-31.md,199,冻结双准备信息分解与六十方向响应研究
+AS-R39ZR1,e895127cfc6c7910cecaac89b2caa7e20a148a70,logs/daily/2026-12-31.md,205,分离主动探测的附加信息与直接机械效应
+AS-R39ZS1,ca842255c9eb6f2843aea716100c6c22e4a85f44,logs/daily/2026-12-31.md,210,接入六十维方向教师和积分内峰值核对
+AS-R39ZT1,ef671accd5220f5e1d17fa8f24c89ab36a8ea567,logs/daily/2026-12-31.md,215,校正峰值时钟和验证局部响应训练
+AS-R39ZU1,bbae60016a889434528611456b01881d346eb1b6,logs/daily/2026-12-31.md,221,隔离控制方向与步长筛选并核对联合求解
+AS-R39ZX0,fb0423142ee2e9bd66db66b937b79d1daf95ca5d,logs/daily/2026-12-31.md,226,跟踪特权方向失效并冻结联合策略与持续反馈对照
+AS-R39ZX1,76eb27ef75f145975700fab86b77a7d095003c37,logs/daily/2026-12-31.md,232,签收动作导数与联合决策监督的独立诊断
+AS-R39ZA0,92eed0c4877687cbbe8e1330f59aed58a210011a,logs/daily/2026-12-31.md,238,固定任务与信息协同准备并登记分层软件时钟
+AS-R39ZX2,8095b60da1e153c77be6e477827aa508247b64ca,logs/daily/2026-12-31.md,243,核验独立系统的联合控制与逐包修订
+AS-R39ZA1,5fbdf3d40584766a97d01074971a862388209aa7,logs/daily/2026-12-31.md,248,核验早期主动控制代价并登记交叉归因
+AS-R39ZB1,26dc27911ebfb77423aadb88cd0145f7a5c11884,logs/daily/2026-12-31.md,253,分离公共水平和实际动作差并核验方向可行界
+AS-R39ZF1,d5515e6a3d62579f82906894016a24b422e04e2a,logs/daily/2026-12-31.md,259,查出第五轴瓶颈并对固定修正更换六十四份未来
+AS-R39ZE1,a893485e7c93e635789236eeb78f0e914e0e6fa0,logs/daily/2026-12-31.md,265,核对扩展轨迹的未知系统表现及全样本软件时钟
+AS-R39ZH0,679b4b58df39406c4c9cb485c5a2923edc8eedb0,logs/daily/2026-12-31.md,271,核查单例修正迁移并锁定同历史选令比较
+AS-R39ZG1,4717af5407b316a3f8040418c7bdae5f25a543fe,logs/daily/2026-12-31.md,277,核验六档延迟与未见驱动的实际时间限制
+AS-R39ZH1,cf2664c26c70ac3db93a49792950bf5818c8c0cd,logs/daily/2026-12-31.md,283,核对同历史排序和一拍切换并回顾四批共同对照
+AS-R39ZJ1,872d3cf971ed73ca7498e20f748c9ba0dfa09d51,logs/daily/2026-12-31.md,289,复核切换后的八份新测量并在新系统检验受限轴修正
+AS-R39ZZ1,459ca01e3395d8243472b2e90f5fb06860cd02a2,logs/daily/2026-12-31.md,297,归纳六路控制证据并核对完整输入与故障回执
+AS-R39WA0,618b35f947a7233bcca4b4483668eef443dd4898,logs/daily/2026-12-31.md,304,补齐机制与动作共享测量扰动的受控样本
+AS-R39WA1,22219f6f98e59928d681228bbd22037c257e1373,logs/daily/2026-12-31.md,310,建立条件多轴作用分布并核对输入隔离
+AS-R39WA2,79e1ec51ae0aa78572627ec9aa78fa91952cd224,logs/daily/2026-12-31.md,316,核对多情景控制投影并预定主动反转试验
+AS-R39WB1,8a7c92fa019114f28bd21addbeaf9108f9ea7c29,logs/daily/2026-12-31.md,322,核验反转主动信息到达时间并固定在途命令对照
+AS-R39WC0,e88d802c5c4d59eced166c575ce64eb22a793e08,logs/daily/2026-12-31.md,329,锁定首条反转命令并增加独立积分和装置误差检查
+AS-R39WD0,68ece971f95cb0b37fccf0ef75f51d5502cf13bc,logs/daily/2026-12-31.md,335,锁定二十一条闭环对照并更正四包读回索引
+AS-R39WC1,51ac474d2082284b67aeb1b5ac3cf4a1aae40841,logs/daily/2026-12-31.md,342,复核在途主动净值并揭示装置参数失配反例
+AS-R39WE0,ad3e94e5869ac314d5bfd0445b4d7dbbfe8260c1,logs/daily/2026-12-31.md,349,训练四包机电后验并拆分绝对状态和动作误差
+AS-R39WE1,698fe7d9a7d5b3c3d420eb721f04585be43e959b,logs/daily/2026-12-31.md,355,分开检验单轴后验的速度估计和后缀差并登记参数不确定性对照
+AS-R39WF0,a09d0b501927846d675ac3d5344878484e97a0ca,logs/daily/2026-12-31.md,361,封存不确定装置计价与控制执行流程并登记通道相关性复核
+AS-R39WG0,10c02896c820a6862ef98d5e68360dff79eb0470,logs/daily/2026-12-31.md,367,把首次状态修订提前十拍并冻结连续控制与主动准备比较
+AS-R39WA3,51db999afde6adbdf43e99b7ee4689ea5485da68,logs/daily/2026-12-31.md,373,核对同一扰动下的多轴作用及改变轨迹时刻的收益界
+AS-R39WF1,756b29002dc34172bb24848c824e13c2ba7772eb,logs/daily/2026-12-31.md,379,在新装置与同成本准备下区分约束收益和主动净值
+AS-R39WD1,1dfb1d6428d75f962d9bb8e53798a980362499bb,logs/daily/2026-12-31.md,385,核验同幅度闭环与初段状态并推进共同扰动的物理预演
+AS-R39WG1,1251a4ea3a5fc3d56d5e3cdb61241d9e189b4f2b,logs/daily/2026-12-31.md,391,从原计划和评分复核提前控制与辨识价值
+AS-R39WH1,ecd09988b13f6ebb9fd73a0dc2f431ac8acc3e9e,logs/daily/2026-12-31.md,397,验证共同扰动与整轴重排并冻结跨批稳定性复查
+AS-R39WI1,f515ca2ad192ae47c5b8918d91c32ed3d5bd2b78,logs/daily/2026-12-31.md,403,核验密化参数检查对峰值漏报与控制机会的影响
+AS-R39WM0,1d8f329999fa4aa309b4f8e767686ee341da6873,logs/daily/2026-12-31.md,409,复查三例大幅改善并锁定早期干预和再修订规则
+AS-R39WK1,e6e55a56b1fbffa5daecda110bb4662bc9502002,logs/daily/2026-12-31.md,415,核算三批稳定交集与高增负并固定两次发令时钟
+AS-R39WL1,1718a6c10c6d1c927652a34eb2e672ac96785cb5,logs/daily/2026-12-31.md,421,在新装置上复核稀疏筛选、重规划和自然反馈的分别作用
+AS-R39WN0,65e70af28df32909a8efa5feabdc1b78307309fc,logs/daily/2026-12-31.md,427,核算两次决定的全程电机费用并保留时钟失败
+AS-R39WO1,4fb2d2d1d0ba344b251c12a7c2624a2b2dc7ccb6,logs/daily/2026-12-31.md,433,分离发令水平和增量并验证晚段可修正性
+AS-R39WT1,892f535547ed7c9512e728e23aa962cf2ec19a25,logs/daily/2026-12-31.md,440,重建限幅后的发令导数并交叉检验控制方向
+AS-R39WW0,b5abd4eae336c9258e988b0b0770303cceeede4e,logs/daily/2026-12-31.md,447,核算提前读包的真实收益并将发令分解扩展到逐时波形
+AS-R39WY1,d7fe4e56b11f32bde3d0dea224f33bf32b96c9c5,logs/daily/2026-12-31.md,454,验证逐时报文与动作响应的误差传递
+AS-R39WW1,df223fb5e9963357794f5841f3dddaf2fe3355fc,logs/daily/2026-12-31.md,461,交叉交换后续报文并定位真正的主动收益
+AS-R39WY2,f569820cbc6cdfed1692231e8c865f4cd98cfef2,logs/daily/2026-12-31.md,467,比较两套模型与构型控制并登记提前制动
+AS-R39WX1,aa4b1718fe241f382ec5e58585ba3b0ed3fe997a,logs/daily/2027-01-01.md,3,核验早期发令时序并打通控制投影对模型的训练反馈
+AS-R39WT2,efdb000bcd604c31c3a7768210b4021209c3a65c,logs/daily/2027-01-01.md,10,逐拍校正发令并登记同一实际动作的模型比较
+AS-R39WS1,ce0b2058053f2988d6be375b7c5d9f57603d975b,logs/daily/2027-01-01.md,16,查清提前决定的收益并以固定信息通道对照
+AS-R39WO2,3b93a4c654c652286a79bc86da5cca225c114d0d,logs/daily/2027-01-01.md,22,验证即时估力与状态并复核原动作的跨测量稳定性
+AS-R39WJ2,dee848b19e2c41b2f2002ce5621455077e32ba7c,logs/daily/2027-01-01.md,28,检验可微投影、关节读出和实际候选的控制后果
+AS-R39WS2,c92cf03661aa92182d9c5f120dc5a04ab8b1368a,logs/daily/2027-01-01.md,35,给主动信息价值推导上界并核对三段单流决策耗时
+AS-R39WJ3,334864c731d72a242e72fbfcc2e1d95522c139ad,logs/daily/2027-01-01.md,41,交叉重算共同和特有误差并核验连续控制的边界
+AS-R39WZ1,3d6e7d0da5c9cc3fbefc1ef55c8c07df38af6b9c,logs/daily/2027-01-01.md,47,六路跨批复核、逐拍时钟与公开证据清单
+AS-R39YA0,f901ba5e87e5abee694232a7f9bed6adafe11c30,logs/daily/2027-01-01.md,55,直接改变发令的双幅试验与反馈处的三项分解
+AS-R39YA1,e3234df1198f4b7b74e3a499fb7d545f5b061c23,logs/daily/2027-01-01.md,62,核对反馈干预的风险基率、放行漏报和交叉项
+AS-R39YC0,d2e6ab2be41f85354d2badbc05352160629aaa49,logs/daily/2027-01-01.md,67,冻结三条辨识历史与直接发令训练监督
+AS-R39YB1,73d6a70bc6d589bc8f2f8e8e594c40c44865d24e,logs/daily/2027-01-01.md,74,拟合发令差分算子并分开成本方向、峰值和波形误差
+AS-R39YC1,15c0b7b74271bd3f8c1195154284f7cd18436c60,logs/daily/2027-01-01.md,79,在发令空间求解连续轨迹并逐拍检查同步反馈
+AS-R39YD1,0c1b483f7fb6bd262324f89f7b816df2c2bf8f4b,logs/daily/2027-01-01.md,85,分开发令可改变的峰值事件与历史峰值
+AS-R39YE0,e1c17564797a4c9e164060ed967b6f58561b570e,logs/daily/2027-01-01.md,90,把首条反转纳入主动取证的匹配比较
+AS-R39YF0,cc9cc94fb30f2ac695b25a4fc01769e8f3f87bc3,logs/daily/2027-01-01.md,96,核对采样之间漏峰以及前段状态对改令的贡献
+AS-R39YC2,54fa65ab6b7a2279ba55a7c1f15c8b36474c8d06,logs/daily/2027-01-01.md,101,回放六轴发令闭环并按原条件结算探测成本
+AS-R39YG0,2b0e17fd00674f014f3dcfe45461791e79765471,logs/daily/2027-01-01.md,106,让 21 个预报器在同一组连续动作上选择
+AS-R39YF1,10064699af64f9bcab7c70ea5661299aad7f785f,logs/daily/2027-01-01.md,111,验证报文间历史峰估计及其对后续动作的作用
+AS-R39YE1,3113ea55bf5dfcd6492603a4bf339071340e5cd5,logs/daily/2027-01-01.md,116,提前决定反转对 2048 父的完整收益与取证分解
+AS-R39YH0,bacf9d2015d8113893ca9f1ac91532232669161e,logs/daily/2027-01-01.md,121,冻结新一组六轴工作点变化、峰值竞争和方向度量
+AS-R39YI0,eb266932360d994a06562582d4b0db9f26bb258c,logs/daily/2027-01-01.md,127,登记独立反转复验及按预期代价放弃主动激励
+AS-R39YH1,75c4e98d29ab39e85b64ce35e9124a35e303e344,logs/daily/2027-01-01.md,132,同幅度检验多工作点轨迹并记录未见驱动限制
+AS-R39YJ0,ad0e255ec78b49067e74524fdc97cc4892d17c1c,logs/daily/2027-01-01.md,137,按报文真实到达顺序更新 B 并分开两档物理前缀
+AS-R39YL0,316f56ccf0ed12a30a8f94a835d8eae159dd771f,logs/daily/2027-01-01.md,143,冻结两批四根的 B 与 C 交叉复验
+AS-R39YH2,70d40306d97ce79b5a64cd012e2c323ba4755ee3,logs/daily/2027-01-01.md,148,逐项追查第一轴轴矩峰值增负的反例
+AS-R39YI1,ff41ef9f6a29ae29950a1d0eae40110dafdeb97b,logs/daily/2027-01-01.md,153,同精度复算主动取证的两批表现和保守决策
+AS-R39YK0,7143c533584d58396990d3bb369cc9817b88da6c,logs/daily/2027-01-01.md,158,按真实两档积分和各自新报文生成独立控制计划
+AS-R39YJ1,9ce3fae54d10fcd1bb0d30b5842ebe8b70fd427c,logs/daily/2027-01-01.md,163,验证改令前自然报文的预报贡献与不可见输入
+AS-R39YL1,8cddd1d70a1835004497ec47a296f64ecb315f9c,logs/daily/2027-01-01.md,168,两批 288 父核对 B 与 C 交互及未知驱动差异
+AS-R39YN1,68ac3083efe9a0040fb90b55bdc1270ecdf76c0f,logs/daily/2027-01-01.md,173,直接学习动作方向中的机电误差二阶矩
+AS-R39YP0,ff7113ae964aef538c33abac45aaf16557814e75,logs/daily/2027-01-01.md,178,用四个新根复查主动辨识是否有可重复净收益
+AS-R39YO0,51265f0e6bc02f8893cfa704233369677e533a07,logs/daily/2027-01-01.md,183,统一矩阵分解精度并登记 448 控制与高增负对照
+AS-R39YK1,bc2a889df0ebf6724b3350289b8665facb4f513f,logs/daily/2027-01-01.md,188,真实新报文的闭环对照与步长取舍
+AS-R39YS1,1237b06625a4598c64531531f70b05d2be419b54,logs/daily/2027-01-01.md,193,核验公开材料后共享受控仿真的重复区段
+AS-R39YQ0,99c57342fad42adf4e302b217b746d505de468ac,logs/daily/2027-01-01.md,198,登记反转与间隙退步后的独立物理传递复验
+AS-R39YR0,db75cadff67d054ec94cc99876d74d2aae1d70e7,logs/daily/2027-01-01.md,203,复查历史高增负与第一轴全时段上界的适用范围
+AS-R39YO1,1f1fc9602c16d3044580fb9acba932f57abca0be,logs/daily/2027-01-01.md,208,同一控制条件复验学习误差与物理场景的混合
+AS-R39YM0,67d6015c0d7abf49b1cc758899eb1cd2506001df,logs/daily/2027-01-01.md,213,按真实时钟计算发令差、动作投影和额外报文修订
+AS-R39YT0,5c7d71a06477097c227b3584a72d659a0213ff70,logs/daily/2027-01-01.md,218,锁定跨批次共同控制对照和严格重复损失分解
+AS-R39YV0,e5d6efb694c5ee93d4563ab2640c49078ec2a258,logs/daily/2027-01-01.md,223,冻结十份测量未来下的工作点扰动和 60 格复验
+AS-R39YP1,9631854feba4f4601bca8693980c7d524ad8c3b1,logs/daily/2027-01-01.md,228,独立 4096 父反转干预复验与同精度八根汇总
+AS-R39YX0,6158fc4dd3bb161669bba2fd10684e3b0cb24662,logs/daily/2027-01-01.md,233,按真实命令时间线说明三项研究内容的耦合与限制
+AS-R39YQ1,2e1d347526b82f791f25f4c42962526df4bda704,logs/daily/2027-01-01.md,238,独立复验近峰、报文传递与步长调整
+AS-R39YW0,a6b02d94d005835642d520265bfe2add56c5d48b,logs/daily/2027-01-01.md,243,补查受力构型实际变化与 0.01 N 改善的局部可达性
+AS-R39YX2,f63a3e686561dceca9559787b8f9640a676c4f3a,logs/daily/2027-01-01.md,248,核对自由运动、接触估力、零空间和控制收益的近邻
+AS-R39YT1,eda2d10413a753ee864205fa917ebd9a0af554ac,logs/daily/2027-01-01.md,253,复算 720 父共同条件的完整收益及未见驱动失败来源
+AS-R39YM1,4ab3ac08f4642369769cc4107c78428a9ee56499,logs/daily/2027-01-01.md,258,实钟回放 288 次并验证活动集前缀重用的等价性
+AS-R39YR1,f0bfbdba52d82317786be4dbef4f09d34325d724,logs/daily/2027-01-01.md,263,逐历史复验全时段保护的触发和控制代价
+AS-R39YW1,b0130e3b7b9ce9cf85463a20c847e73979b2aede,logs/daily/2027-01-01.md,268,实走位姿分解与大幅控制机会的对偶复核
+AS-R39YY1,5e0552b5b3075905369385161f76063f995d8fcc,logs/daily/2027-01-01.md,273,把局部最优发令注回实际系统并复查唯一大幅个案
+AS-R39YV1,bd086a71b9dc03284dc30f9f1a2ca41dfeb02511,logs/daily/2027-01-01.md,279,换十份测量复核同一控制计划和工作点修正
+AS-R39YY2,4c3dd6711571e072408eb4f036970bad81eb0d19,logs/daily/2027-01-01.md,285,分离测量引起的候选共同波动并追查报文传递
+AS-R39YR2,dff90e4eb1a3af22a26fee055d698ff13a5cf3b4,logs/daily/2027-01-01.md,290,同系统复核提速后的发令时钟与实际回退
+AS-R39YV2,495e848692eec77dea43a9283668f3b2c34eb905,logs/daily/2027-01-01.md,296,检验真实测量会怎样改变动作排序和可行机会
+AS-R39YY3,99adc4786eb97f3ecc4c2ce42e772304faf398d3,logs/daily/2027-01-01.md,302,实测局部方向误差并用两条虚拟运动预测有限动作报文差
+AS-R39YY4,c1794c28e0d79bf3412400347f63f96cbfa67fc4,logs/daily/2027-01-01.md,308,按已签 453 计划只换有限动作反馈并复跑完整测量面板
+AS-R39YZ1,245d8380098093767b5000730f3b393448d659a6,logs/daily/2027-01-01.md,313,核对有限响应闭环、六路结论和全链复算证据
+AS-R39VC0,f21f69d3ec7d4b7b16d45e3dd33851f5cec6e025,logs/daily/2027-01-01.md,319,固定原控制器并启动六轴和单电机的独立开发面板
+AS-R39VB1,89bc5134d7c0edb5c18793152d6cff4379b60b6c,logs/daily/2027-01-01.md,325,完成成对机电状态修订与两次决策时点复核
+AS-R39VD0,1f5071e9e7f498fd93a35ef81f0f5cd6e689e5d4,logs/daily/2027-01-01.md,331,将非线性响应接入轨迹生成与两次反馈重算
+AS-R39VF0,b073cf188674bae563f40b9cceaa1aa5609e0863,logs/daily/2027-01-01.md,337,登记同前缀反事实、构型检查和三次实钟重算
+AS-R39VI0,4f4c45b9e7df62b36ec0ea54a6364ffac98c942d,logs/daily/2027-01-01.md,342,登记新根上的同步发令重算与第一轴保护
+AS-R39VE1,b89a98c990175c5e04586fe359b4335af7576820,logs/daily/2027-01-01.md,348,复核三时点控制的力收益、构型与选中动作增负
+AS-R39VM1,5174b3db591c88474347562d524546a14cf8a9d3,logs/daily/2027-01-01.md,354,完成主动辨识前段选择的机会界限与全程净收益复验
+AS-R39VI1,04b9d15ca576db2983f0acf90071e0765fd8994f,logs/daily/2027-01-01.md,360,签收同步发令修订与未见传动个案补测
+AS-R39VL1,03f6b7b8f9413591c73f976b0652e2c098e91668,logs/daily/2027-01-01.md,366,保留失期证据，复核分进程与缩短首次规划的真实时钟
+AS-R39VN1,3241af9c4654c1169f8e07ce6f8a4aa6f27e949a,logs/daily/2027-01-01.md,372,固定末段方案在全未见传动上验证并复核拒绝代价
+AS-R39VP1,97413813b809c6e8f0b9b662d442bdd1bb30c4eb,logs/daily/2027-01-01.md,378,更正跨时序的前缀索引并检验 B 的动作增量风险迁移
+AS-R39VZ1,8d4b1f0d38e3adad6aa76396dc6f2b1ba8e12c7e,logs/daily/2027-01-01.md,384,核验六路联合控制、三批迁移、实钟与复算链
+AS-R39UA0,ee867b84f2f96bd65323496ca8230aba834dc0ef,logs/daily/2027-01-01.md,390,重建 833 对发令与作用的交叉归因并启动主动辨识新根
+AS-R39UA1,8f1d4e3e320d21a63672f67184b775a24c16b940,logs/daily/2027-01-01.md,396,复现 775 对漏报并分离发令工作点和动作差
+AS-R39UB1,22d4064804a6e0fc4054bc989c41bdeb1db6fbf1,logs/daily/2027-01-01.md,402,把真实接受和拒绝的动作放到相同低层控制器中复验
+AS-R39UC0,bed206aca885de0598e3b1ed2ae481043fa4b365,logs/daily/2027-01-01.md,408,完成选中与拒绝轨迹训练和未见机理等量放行检查
+AS-R39UC1,8d178efb5078848367eebc80c9145c5114af756d,logs/daily/2027-01-02.md,3,固定内核核验低层发令并登记双参考滚动预算
+AS-R39UE1,630c1b74792f0ec94f9c1cee40e8b286d7241a18,logs/daily/2027-01-02.md,9,按双参考核算负担和原始峰值，复核收敛与未来噪声
+AS-R39UH1,5572eb313de38dbf330868071fa158b613a8d0dc,logs/daily/2027-01-02.md,15,按噪声质量与后段机会重算主动辨识的全程净收益
+AS-R39UJ1,4d16a61298a3eb0fefad0b8448980860b1146c1e,logs/daily/2027-01-02.md,21,同步发令主干下核验两种首段幅度与双参考约束
+AS-R39UK1,fa6348525ccd967073c79b4bc7ff51cf843bc410,logs/daily/2027-01-02.md,27,补齐全体拒绝动作并核验发令、通道和双参考迁移
+AS-R39UQ1,bc6c11c6bcf8bed4c40072bd524bbe1dac989bbf,logs/daily/2027-01-02.md,33,区分轻微增负和尾部风险并核对相同放行量
+AS-R39UR1,68d521d87523e32ca8fa6b2b519c211eabade8dd,logs/daily/2027-01-02.md,38,执行全部冻结尾段并确定 475 可行机会的上界
+AS-R39UY1,59dbd045a7582d28595545b83c401be7a699ae6e,logs/daily/2027-01-02.md,44,重放同步反馈实钟并核对首个可变命令的真实时序
+AS-R39UZ1,65893c6326bf927cd425e35459b9a314c113cb20,logs/daily/2027-01-02.md,50,核验低层反馈、全部拒绝动作训练和两批双参考结果
