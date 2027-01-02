@@ -1,6 +1,6 @@
 # ActuatorScope 协作约定
 
-**AS-R39TR2 · 2027-01-02**　[三路力矩对照](experiments/r39/tr_results.md) · [神经初始化](experiments/r39/tu_model.md) · [过冲勘误](experiments/r39/tt_columns.md) · [全史](experiments/r39/ta_review.md)。D57 四任务未见传动仿真，三路融合相对刚体修订的 8 个任务条件中，当前和下一拍轴矩误差均无改善。保留简化模型，继续检验辨识与有限计算下的控制。
+**AS-R39TV1 · 2027-01-02**　[过冲时刻](experiments/r39/tv_results.md) · [参数可辨识性](experiments/r39/tu_eval.md) · [力矩反例](experiments/r39/tr_results.md) · [全史](experiments/r39/ta_review.md)。D57 六轴开发仿真 192 个制动父中，72 个过冲变差，45 个在第二次命令生效前已越过原峰。下一步首段保护两个停点，分窗核算各轴机电量。
 
 **AS-R39UZ1 · 2027-01-02　历史结果**　[六路结果与图](experiments/r39/uz_summary.md) · [证据与复算](experiments/r39/uz_runbook.md) · [下一阶段](experiments/r39/uz_next.md)。保留 A、B、C 原定义与原基线。D57 开发仿真已完成。用相同低层控制器在估计装置上预演，原 775 对漏报仍余 193 对。纳入全部拒绝样本未稳定减少超过 5% 的增负。未见传动 475、476 各 144 个系统，双参考完整通过分别为 3 对原 16、15 对原 15。A 未证实主动辨识净收益。接续优先检验首段可恢复性与同通道风险。正式外检未开，实物另议。
 
