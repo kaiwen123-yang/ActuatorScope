@@ -1,0 +1,19 @@
+{
+  "calls": 31074,
+  "den4_diff": 0.04589503282892338,
+  "gap": 2.7755575615628914e-17,
+  "logical": 34560,
+  "n": 288,
+  "names": [
+    "hold",
+    "wide",
+    "short",
+    "fraction",
+    "wa",
+    "coarse",
+    "no_model",
+    "tiny",
+    "transferred",
+    "tiny_transferred"
+  ]
+}
