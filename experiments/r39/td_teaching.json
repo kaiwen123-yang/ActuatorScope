@@ -1,0 +1,26 @@
+{
+  "actions": [
+    "hold",
+    "coarse",
+    "tiny",
+    "cut",
+    "partial",
+    "cut16",
+    "scale15",
+    "scale0",
+    "scale16",
+    "smooth",
+    "same15",
+    "same0",
+    "minus",
+    "nomodel",
+    "tilt",
+    "oppose",
+    "slow",
+    "fast",
+    "reversal"
+  ],
+  "calls": 36480,
+  "equal": 0,
+  "n": 480
+}
