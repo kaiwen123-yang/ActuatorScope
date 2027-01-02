@@ -1,0 +1,45 @@
+{
+  "kinds": [
+    "coarse",
+    "tiny",
+    "cut",
+    "partial",
+    "cut16",
+    "scale15",
+    "scale0",
+    "scale16",
+    "smooth",
+    "match15",
+    "match0",
+    "same15",
+    "same0",
+    "safe_cut",
+    "safe_partial"
+  ],
+  "n": 144,
+  "nonzero": [
+    429,
+    429,
+    429,
+    429,
+    429,
+    429,
+    429,
+    429,
+    429,
+    429,
+    429,
+    429,
+    429,
+    158,
+    354
+  ],
+  "peak": 0.0008,
+  "solved": [
+    432,
+    432,
+    432,
+    432,
+    432
+  ]
+}

@@ -1,6 +1,6 @@
 # ActuatorScope 协作约定
 
-**AS-R39TB1 · 2027-01-02**　[分轴回放与状态训练](experiments/r39/tb_results.md) · [固定方案](experiments/r39/tb_design.md) · [全史审查](experiments/r39/ta_review.md) · [联合计划](experiments/r39/ta_protocol.md)。D57 开发仿真。461 全程 32 对高增负来自 12 个父，只换第一轴发令重现其中 28 对。413 旧未见组 48 父上四格损失改善动作与交互力差，绝对估力和第一轴 RMS 未稳定改好。保留 ABC、原权重 3 与所有基线。待检验同权限动作生成，正式外检封存，实物另议。
+**AS-R39TC0 · 2027-01-02**　[第一轴与六轴重求](experiments/r39/tc_design.md) · [预演训练分支](experiments/r39/td_design.md) · [状态结果](experiments/r39/tb_results.md) · [全史审查](experiments/r39/ta_review.md) · [联合计划](experiments/r39/ta_protocol.md)。D57 仿真。480 的 624 个父已生成前缀与原方向，144 个新开发父的原对照和 15 种首段方案已冻结，正在实际回放。ABC 定义、原基线和封存边界不变。
 
 **AS-R39UZ1 · 2027-01-02　历史结果**　[六路结果与图](experiments/r39/uz_summary.md) · [证据与复算](experiments/r39/uz_runbook.md) · [下一阶段](experiments/r39/uz_next.md)。保留 A、B、C 原定义与原基线。D57 开发仿真已完成。用相同低层控制器在估计装置上预演，原 775 对漏报仍余 193 对。纳入全部拒绝样本未稳定减少超过 5% 的增负。未见传动 475、476 各 144 个系统，双参考完整通过分别为 3 对原 16、15 对原 15。A 未证实主动辨识净收益。接续优先检验首段可恢复性与同通道风险。正式外检未开，实物另议。
 
