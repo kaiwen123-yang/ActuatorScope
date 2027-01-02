@@ -1,0 +1,15 @@
+{
+  "declined": 3,
+  "episodes": 83,
+  "frozen_systems": 8,
+  "max_delta": {
+    "command": 0.0,
+    "prefix": 0.0,
+    "preview": 0.0,
+    "score": 0.0,
+    "state": 0.0
+  },
+  "other_modes": 16,
+  "source_sha256": "fb128c103fa2a540d1b45e93e5f044f3f730f5bcd5af5e379d4df528732bf842",
+  "supported": 64
+}
