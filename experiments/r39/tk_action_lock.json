@@ -1,0 +1,22 @@
+{
+  "fallback": [
+    6,
+    6,
+    6,
+    8,
+    6,
+    6
+  ],
+  "methods": [
+    "cone",
+    "dispersion",
+    "fixed_mean",
+    "cone_fee",
+    "nodual",
+    "post",
+    "read_cone",
+    "cone_small"
+  ],
+  "n": 288,
+  "peak": 0.0008
+}
