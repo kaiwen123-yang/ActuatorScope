@@ -1,6 +1,6 @@
 # ActuatorScope 协作约定
 
-**AS-R39TDA1 · 2027-01-02**　[动作响应监督](experiments/r39/tda_design.md) · [参数修订](experiments/r39/tdb_model.md) · [非线性校准](experiments/r39/tdc_eval.md) · [全史](experiments/r39/ta_review.md)。新 1,728 个拟合与校准父已生成 10,368 条仿真，保留三种动作与两个增益，部署输入只读过去。
+**AS-R39TSR1 · 2027-01-02**　[公开附件与恢复](experiments/r39/tst_history.md) · [本轮空间核验](experiments/r39/tst_storage.md) · [动作后果](experiments/r39/tda_design.md) · [全史](experiments/r39/ta_review.md)。348 件已核元数据，13 件整包回读通过。其余分卷保留按需核验边界。研究目标与已锁定新父不变。
 
 **AS-R39UZ1 · 2027-01-02　历史结果**　[六路结果与图](experiments/r39/uz_summary.md) · [证据与复算](experiments/r39/uz_runbook.md) · [下一阶段](experiments/r39/uz_next.md)。保留 A、B、C 原定义与原基线。D57 开发仿真已完成。用相同低层控制器在估计装置上预演，原 775 对漏报仍余 193 对。纳入全部拒绝样本未稳定减少超过 5% 的增负。未见传动 475、476 各 144 个系统，双参考完整通过分别为 3 对原 16、15 对原 15。A 未证实主动辨识净收益。接续优先检验首段可恢复性与同通道风险。正式外检未开，实物另议。
 
