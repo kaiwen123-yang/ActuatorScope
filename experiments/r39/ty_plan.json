@@ -1,0 +1,19 @@
+{
+  "n": 192,
+  "order": 0.0,
+  "predict": 92160,
+  "rules": [
+    "nominal",
+    "physical1",
+    "physical4",
+    "pseudo4",
+    "plain1",
+    "state0",
+    "partial1",
+    "state1",
+    "state4",
+    "renew",
+    "uncross1",
+    "latent1"
+  ]
+}
