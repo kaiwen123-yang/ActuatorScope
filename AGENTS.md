@@ -1,6 +1,6 @@
 # ActuatorScope 协作约定
 
-**AS-R39TCA1 · 2027-01-02**　[二次方向负结果](experiments/r39/tca_results.md) · [静止期纠错](experiments/r39/tdg_results.md) · [积分复核](experiments/r39/tdh_check.md) · [全史](experiments/r39/ta_review.md)。144 新父，沿面力改善增加，完整从 18 降至 1，高增负从 4 增至 10。保留原基线并检验数值敏感性。
+**AS-R39TDH1 · 2027-01-02**　[加密积分](experiments/r39/tdh_results.md) · [独立预演纠错](experiments/r39/tdg_results.md) · [沿面控制反例](experiments/r39/tca_results.md) · [全史](experiments/r39/ta_review.md)。已发令改用每毫秒 8 子步的 9,216 条复算，没有改变完整通过判定。控制仍是 54 对 55，未建立优势。
 
 **AS-R39UZ1 · 2027-01-02　历史结果**　[六路结果与图](experiments/r39/uz_summary.md) · [证据与复算](experiments/r39/uz_runbook.md) · [下一阶段](experiments/r39/uz_next.md)。保留 A、B、C 原定义与原基线。D57 开发仿真已完成。用相同低层控制器在估计装置上预演，原 775 对漏报仍余 193 对。纳入全部拒绝样本未稳定减少超过 5% 的增负。未见传动 475、476 各 144 个系统，双参考完整通过分别为 3 对原 16、15 对原 15。A 未证实主动辨识净收益。接续优先检验首段可恢复性与同通道风险。正式外检未开，实物另议。
 
