@@ -1,0 +1,30 @@
+{
+  "logical": 52224,
+  "methods": [
+    "hold",
+    "s000",
+    "s001",
+    "s010",
+    "s011",
+    "s100",
+    "s101",
+    "s110",
+    "s111",
+    "natural",
+    "direct_price",
+    "no_read",
+    "common_mask",
+    "strict",
+    "undirected",
+    "uncross",
+    "plain_cost"
+  ],
+  "n": 384,
+  "opportunities": 16,
+  "tasks": [
+    "brake",
+    "lift",
+    "pad",
+    "pull"
+  ]
+}

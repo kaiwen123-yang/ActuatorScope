@@ -1,0 +1,17 @@
+task,kind,n,both_common,same_preparation,any_per_mechanism,independent_arms,natural_only
+brake,strict,384,370,384,384,768,384
+brake,task,384,209,278,278,662,209
+brake,full,384,4,4,4,34,3
+brake,window,384,4,4,4,28,3
+lift,strict,384,351,381,381,765,370
+lift,task,384,21,60,60,256,18
+lift,full,384,0,0,0,0,0
+lift,window,384,0,0,0,0,0
+pad,strict,384,335,355,356,740,338
+pad,task,384,162,179,187,489,150
+pad,full,384,2,2,2,12,2
+pad,window,384,0,0,0,0,0
+pull,strict,384,372,375,375,759,351
+pull,task,384,93,106,109,328,69
+pull,full,384,0,0,0,3,0
+pull,window,384,0,0,0,0,0
