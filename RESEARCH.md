@@ -1,6 +1,6 @@
 # 在未知驱动与负载下改善运动和作用控制
 
-**AS-R39TAE1 · 2027-01-02**　[提前制动的实算](experiments/r39/tae_results.md) · [局部信息推导](experiments/r39/tae_design.md) · [联合决策](experiments/r39/tad_results.md) · [全史](experiments/r39/ta_review.md)。新 192 父，active 读报文 41，屏蔽 33，tracking 为 45 对 37，原方向读取 48。信息目标暂未增加净收益。首段串行未赶上接收窗。
+**AS-R39TFX2 · 2027-01-02**　[运动生成与打分](experiments/r39/tfx_results.md) · [第二轮文献](experiments/r39/t_more_sources.md) · [缓存实钟](experiments/r39/ts_repeat.md) · [主动机制](experiments/r39/tae_results.md)。同批制动父，早读 26，另给选择器新报文 30，只更新生成器 43，同时更新 40。下一项对齐运动权限，核验起始估计如何影响真实闭环。
 
 **AS-R39UZ1 · 2027-01-02　历史结果**　[六路结果与图](experiments/r39/uz_summary.md) · [证据与复算](experiments/r39/uz_runbook.md) · [下一阶段](experiments/r39/uz_next.md)。保留 A、B、C 原定义与原基线。D57 开发仿真已完成。用相同低层控制器在估计装置上预演，原 775 对漏报仍余 193 对。纳入全部拒绝样本未稳定减少超过 5% 的增负。未见传动 475、476 各 144 个系统，双参考完整通过分别为 3 对原 16、15 对原 15。A 未证实主动辨识净收益。接续优先检验首段可恢复性与同通道风险。正式外检未开，实物另议。
 

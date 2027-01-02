@@ -1,0 +1,22 @@
+{
+  "cmd_gap": 0.0,
+  "condition": "quiet-one",
+  "cycles": 9216,
+  "episodes": 192,
+  "methods": [
+    [
+      "neural",
+      true
+    ],
+    [
+      "classic",
+      true
+    ],
+    [
+      "direct",
+      true
+    ]
+  ],
+  "parents": 32,
+  "score_gap": 0.0
+}
