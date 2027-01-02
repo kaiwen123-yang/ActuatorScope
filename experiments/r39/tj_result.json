@@ -1,0 +1,29 @@
+{
+  "extra_calls": 32942,
+  "logical": 69120,
+  "methods": [
+    "hold",
+    "wide",
+    "short",
+    "fraction",
+    "wa",
+    "coarse",
+    "no_model",
+    "tiny",
+    "transferred",
+    "tiny_transferred",
+    "paired",
+    "single",
+    "direct",
+    "nofee",
+    "small",
+    "matched_old",
+    "matched_new",
+    "read_old",
+    "read_new",
+    "pure_new"
+  ],
+  "n": 288,
+  "prefix": 0.0,
+  "reference_gap": 0.0
+}

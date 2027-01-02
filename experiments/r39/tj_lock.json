@@ -1,0 +1,20 @@
+{
+  "changed": 1720,
+  "fallback": 8,
+  "matched": 1719,
+  "methods": [
+    "paired",
+    "single",
+    "direct",
+    "nofee",
+    "small",
+    "matched_old",
+    "matched_new",
+    "read_old",
+    "read_new",
+    "pure_new",
+    "reference"
+  ],
+  "n": 288,
+  "peak": 0.0008
+}
