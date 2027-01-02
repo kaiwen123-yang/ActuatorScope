@@ -1,0 +1,10 @@
+{
+  "episodes": 16384,
+  "n": 256,
+  "variants": [
+    "base",
+    "law",
+    "timing",
+    "noise"
+  ]
+}

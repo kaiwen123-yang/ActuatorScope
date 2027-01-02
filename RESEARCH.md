@@ -1,6 +1,6 @@
 # 在未知驱动与负载下改善运动和作用控制
 
-**AS-R39TK3 · 2027-01-02**　[482 联合结果](experiments/r39/tk_control_results.md) · [489 复验计划](experiments/r39/tp_plan.md) · [跨任务](experiments/r39/tl_results.md) · [时序与噪声](experiments/r39/to_design.md) · [全史](experiments/r39/ta_review.md) · [ABC](experiments/r39/ta_protocol.md)。有序波形重训在 482 完整 26/288 对原 22，主比较未通过。相同缩步 30 对 23 为探索。489 锁定 1,152 个新开发父。保留原基线与 10 mN 要求。仅 D57 仿真。
+**AS-R39TO1 · 2027-01-02**　[四任务扰动](experiments/r39/to_results.md) · [489 复验](experiments/r39/tp_plan.md) · [带载优化](experiments/r39/tn_design.md) · [状态模型](experiments/r39/tl_results.md) · [全史](experiments/r39/ta_review.md) · [联合计划](experiments/r39/ta_protocol.md)。488 的 256 个开发父中，轴矩修订在四任务四条件都降误差。压靠预载变时仍退化。489 按原比例复验进行中，保留原 ABC 和强基线。仅 D57 仿真，未开正式外检。
 
 **AS-R39UZ1 · 2027-01-02　历史结果**　[六路结果与图](experiments/r39/uz_summary.md) · [证据与复算](experiments/r39/uz_runbook.md) · [下一阶段](experiments/r39/uz_next.md)。保留 A、B、C 原定义与原基线。D57 开发仿真已完成。用相同低层控制器在估计装置上预演，原 775 对漏报仍余 193 对。纳入全部拒绝样本未稳定减少超过 5% 的增负。未见传动 475、476 各 144 个系统，双参考完整通过分别为 3 对原 16、15 对原 15。A 未证实主动辨识净收益。接续优先检验首段可恢复性与同通道风险。正式外检未开，实物另议。
 

@@ -1,0 +1,11 @@
+{
+  "n": 256,
+  "rows": 160,
+  "settings": [
+    "base",
+    "law",
+    "timing",
+    "noise"
+  ],
+  "tasks": 4
+}
