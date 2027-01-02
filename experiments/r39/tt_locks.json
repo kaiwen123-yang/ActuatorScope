@@ -1,0 +1,22 @@
+{
+  "max_gap": 0.0,
+  "names": [
+    "hold",
+    "classic_once",
+    "classic_stale",
+    "classic_again",
+    "classic_warm",
+    "classic_twice",
+    "neural_once",
+    "neural_stale",
+    "neural_again",
+    "neural_warm",
+    "neural_twice",
+    "direct_once",
+    "direct_stale",
+    "direct_again",
+    "direct_warm",
+    "direct_twice"
+  ],
+  "parents": 192
+}
