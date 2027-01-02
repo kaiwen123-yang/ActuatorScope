@@ -1,6 +1,6 @@
 # 在未知驱动与负载下改善运动和作用控制
 
-**AS-R39TAG1 · 2027-01-02**　[载荷和增益四格](experiments/r39/tag_results.md) · [静止反例](experiments/r39/tdf_design.md) · [未执行动作](experiments/r39/tdd_results.md) · [全史](experiments/r39/ta_review.md)。同一刚体与传动模型下两项初值完整 101/384，全量 54。经典四轮 102，参数 GRU 103，仅改变初值没有赢过强对照。
+**AS-R39TDF1 · 2027-01-02**　[同历史不同后果](experiments/r39/tdf_results.md) · [原理](experiments/r39/tdf_design.md) · [新父复验](experiments/r39/tdg_plan.md) · [全史](experiments/r39/ta_review.md)。768 对仿真世界前 501 个状态样点逐值相同，后续同命令轴矩平均相差 11.823 mN·m。静止窗口不支持直接识别五组整形坐标。
 
 **AS-R39UZ1 · 2027-01-02　历史结果**　[六路结果与图](experiments/r39/uz_summary.md) · [证据与复算](experiments/r39/uz_runbook.md) · [下一阶段](experiments/r39/uz_next.md)。保留 A、B、C 原定义与原基线。D57 开发仿真已完成。用相同低层控制器在估计装置上预演，原 775 对漏报仍余 193 对。纳入全部拒绝样本未稳定减少超过 5% 的增负。未见传动 475、476 各 144 个系统，双参考完整通过分别为 3 对原 16、15 对原 15。A 未证实主动辨识净收益。接续优先检验首段可恢复性与同通道风险。正式外检未开，实物另议。
 
