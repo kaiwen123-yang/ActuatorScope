@@ -1,6 +1,6 @@
 # ActuatorScope 协作约定
 
-**AS-R39TAA1 · 2027-01-02**　[固定探测的代价](experiments/r39/taa_results.md) · [早期信息价值](experiments/r39/tac_plan.md) · [控制与复验](experiments/r39/tad_plan.md) · [全史](experiments/r39/ta_review.md)。拟合与校准 1,728 父，93,288 条仿真实跑。小探测增加机电峰，保留被动辨识与主动选择的独立比较。
+**AS-R39TBC1 · 2027-01-02**　[取消起始无载假设](experiments/r39/tbc_results.md) · [压靠反例](experiments/r39/tz_results.md) · [固定激励代价](experiments/r39/taa_results.md) · [全史](experiments/r39/ta_review.md)。逆境六格估力 MAE 由 1.353 降至 0.131 N，主要来自变载训练。同数据学习刚度和直接网络仍强，完整闭环未过。
 
 **AS-R39UZ1 · 2027-01-02　历史结果**　[六路结果与图](experiments/r39/uz_summary.md) · [证据与复算](experiments/r39/uz_runbook.md) · [下一阶段](experiments/r39/uz_next.md)。保留 A、B、C 原定义与原基线。D57 开发仿真已完成。用相同低层控制器在估计装置上预演，原 775 对漏报仍余 193 对。纳入全部拒绝样本未稳定减少超过 5% 的增负。未见传动 475、476 各 144 个系统，双参考完整通过分别为 3 对原 16、15 对原 15。A 未证实主动辨识净收益。接续优先检验首段可恢复性与同通道风险。正式外检未开，实物另议。
 
