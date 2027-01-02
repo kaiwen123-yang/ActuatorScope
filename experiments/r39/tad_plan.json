@@ -1,0 +1,14 @@
+{
+  "baselines": [
+    "physical1",
+    "physical4",
+    "plain1",
+    "partial1",
+    "uncross1",
+    "physical_warm",
+    "neural_warm"
+  ],
+  "first": 1536,
+  "n": 192,
+  "prescriptions": 56832
+}

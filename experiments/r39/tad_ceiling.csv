@@ -1,0 +1,7 @@
+endpoint,reading,uniform,one_probe,any_cell,no_probe
+task,off,172,173,173,159
+task,on,157,161,163,146
+full,off,49,55,55,55
+full,on,64,68,68,68
+window,off,46,51,51,51
+window,on,61,66,66,66

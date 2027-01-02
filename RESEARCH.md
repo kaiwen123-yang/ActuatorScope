@@ -1,6 +1,6 @@
 # 在未知驱动与负载下改善运动和作用控制
 
-**AS-R39TST1 · 2027-01-02**　[受控存储核验](experiments/r39/tst_storage.md) · [未执行动作预演](experiments/r39/ty_results.md) · [压靠反例](experiments/r39/tbc_results.md) · [全史](experiments/r39/ta_review.md)。已完成仿真的重复分配减少 1.432 GiB，复算路径保留。三项研究定义、原强基线及外检状态不变。
+**AS-R39TAD2 · 2027-01-02**　[联合执行](experiments/r39/tad_results.md) · [准备成本](experiments/r39/taa_results.md) · [未执行动作](experiments/r39/ty_results.md) · [全史](experiments/r39/ta_review.md)。496 六轴仿真，联合版 40/192，经典四步 42，去交互 40。联合版全部选择自然运动，读新增报文比屏蔽多通过 14 个。主动探测没有独立增益。
 
 **AS-R39UZ1 · 2027-01-02　历史结果**　[六路结果与图](experiments/r39/uz_summary.md) · [证据与复算](experiments/r39/uz_runbook.md) · [下一阶段](experiments/r39/uz_next.md)。保留 A、B、C 原定义与原基线。D57 开发仿真已完成。用相同低层控制器在估计装置上预演，原 775 对漏报仍余 193 对。纳入全部拒绝样本未稳定减少超过 5% 的增负。未见传动 475、476 各 144 个系统，双参考完整通过分别为 3 对原 16、15 对原 15。A 未证实主动辨识净收益。接续优先检验首段可恢复性与同通道风险。正式外检未开，实物另议。
 
