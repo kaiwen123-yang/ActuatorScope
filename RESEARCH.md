@@ -1,6 +1,6 @@
 # 在未知驱动与负载下改善运动和作用控制
 
-**AS-R39TC0 · 2027-01-02**　[第一轴与六轴重求](experiments/r39/tc_design.md) · [预演训练分支](experiments/r39/td_design.md) · [状态结果](experiments/r39/tb_results.md) · [全史审查](experiments/r39/ta_review.md) · [联合计划](experiments/r39/ta_protocol.md)。D57 仿真。480 的 624 个父已生成前缀与原方向，144 个新开发父的原对照和 15 种首段方案已冻结，正在实际回放。ABC 定义、原基线和封存边界不变。
+**AS-R39TC1 · 2027-01-02**　[480 首段闭环](experiments/r39/tc_results.md) · [分轴干预](experiments/r39/tb_results.md) · [科学审查](experiments/r39/ta_review.md) · [联合计划](experiments/r39/ta_protocol.md)。D57 未见传动仿真 144 个父，原方向完整 21，乘 0.36 为 24，去首轴为 5，收缩后重求为 18。全组 10 mN 完整均为零。检查实际补偿与影子反馈漂移。保持原 ABC 和基线，实物与开封另议。
 
 **AS-R39UZ1 · 2027-01-02　历史结果**　[六路结果与图](experiments/r39/uz_summary.md) · [证据与复算](experiments/r39/uz_runbook.md) · [下一阶段](experiments/r39/uz_next.md)。保留 A、B、C 原定义与原基线。D57 开发仿真已完成。用相同低层控制器在估计装置上预演，原 775 对漏报仍余 193 对。纳入全部拒绝样本未稳定减少超过 5% 的增负。未见传动 475、476 各 144 个系统，双参考完整通过分别为 3 对原 16、15 对原 15。A 未证实主动辨识净收益。接续优先检验首段可恢复性与同通道风险。正式外检未开，实物另议。
 

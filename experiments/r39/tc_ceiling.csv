@@ -1,0 +1,16 @@
+group,metric,n,one,each
+all,task,144,104,106
+all,joint,144,44,52
+all,large,144,0,0
+play,task,72,54,55
+play,joint,72,18,24
+play,large,72,0,0
+reversal,task,72,50,51
+reversal,joint,72,26,28
+reversal,large,72,0,0
+4800031,task,72,49,50
+4800031,joint,72,24,28
+4800031,large,72,0,0
+4800032,task,72,55,56
+4800032,joint,72,20,24
+4800032,large,72,0,0

@@ -1,0 +1,23 @@
+{
+  "calls": 19636,
+  "gap": 0.0,
+  "logical": 25920,
+  "n": 144,
+  "variants": [
+    "coarse",
+    "tiny",
+    "cut",
+    "partial",
+    "cut16",
+    "scale15",
+    "scale0",
+    "scale16",
+    "smooth",
+    "match15",
+    "match0",
+    "same15",
+    "same0",
+    "safe_cut",
+    "safe_partial"
+  ]
+}
