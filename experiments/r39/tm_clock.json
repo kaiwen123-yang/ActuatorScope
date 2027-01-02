@@ -1,0 +1,11 @@
+{
+  "gap": 0.0,
+  "modes": [
+    "coupled",
+    "direct",
+    "undirected",
+    "nogain",
+    "exact"
+  ],
+  "n": 2112
+}

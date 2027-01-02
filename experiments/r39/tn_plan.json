@@ -1,0 +1,42 @@
+{
+  "candidate_s": 0.6268074229592457,
+  "conditions": 8,
+  "fallback": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "methods": [
+    "hold",
+    "nominal",
+    "classic",
+    "classic_pair",
+    "neural_init",
+    "neural",
+    "direct",
+    "mixed",
+    "cautious",
+    "short"
+  ],
+  "n": 192,
+  "peak": 0.0015000000000000002,
+  "solved": [
+    0,
+    1536,
+    1534,
+    1534,
+    1536,
+    1536,
+    1536,
+    1536,
+    1534,
+    1536
+  ]
+}
