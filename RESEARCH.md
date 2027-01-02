@@ -1,6 +1,6 @@
 # 在未知驱动与负载下改善运动和作用控制
 
-**AS-R39TQ1 · 2027-01-02**　[两次改令](experiments/r39/tq_results.md) · [真实时钟](experiments/r39/ts_clock.md) · [转子与柔性轴](experiments/r39/tr_model.md) · [全史和更正](experiments/r39/ta_review.md)。D57 六轴仿真 192 个新制动父，八条件交集神经物理从 20 增至 35，经典 36、直接网络 37。先分离新信息和多一次求解的贡献，另验计时。
+**AS-R39TT1 · 2027-01-02**　[制动勘误](experiments/r39/tt_columns.md) · [并发实钟](experiments/r39/ts_loaded.md) · [隔离新测量作用](experiments/r39/tt_design.md) · [全史](experiments/r39/ta_review.md)。TQ 的主要位置障碍为过冲，72/192 父恶化，最终误差仅 5/192。保持八格完整 35/192。两次改令按实钟回退，保留强物理和直接网络。
 
 **AS-R39UZ1 · 2027-01-02　历史结果**　[六路结果与图](experiments/r39/uz_summary.md) · [证据与复算](experiments/r39/uz_runbook.md) · [下一阶段](experiments/r39/uz_next.md)。保留 A、B、C 原定义与原基线。D57 开发仿真已完成。用相同低层控制器在估计装置上预演，原 775 对漏报仍余 193 对。纳入全部拒绝样本未稳定减少超过 5% 的增负。未见传动 475、476 各 144 个系统，双参考完整通过分别为 3 对原 16、15 对原 15。A 未证实主动辨识净收益。接续优先检验首段可恢复性与同通道风险。正式外检未开，实物另议。
 

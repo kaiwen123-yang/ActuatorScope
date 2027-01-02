@@ -1,0 +1,22 @@
+{
+  "cmd_gap": 0.0,
+  "condition": "concurrent",
+  "cycles": 9216,
+  "episodes": 192,
+  "methods": [
+    [
+      "neural",
+      false
+    ],
+    [
+      "neural",
+      true
+    ],
+    [
+      "classic",
+      true
+    ]
+  ],
+  "parents": 32,
+  "score_gap": 0.0
+}

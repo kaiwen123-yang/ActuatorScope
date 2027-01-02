@@ -1,0 +1,22 @@
+{
+  "recalculated": [
+    {
+      "checked": 15360,
+      "parents": 192,
+      "policies": 10,
+      "stage": "tn",
+      "table_rows": 1970
+    },
+    {
+      "checked": 15360,
+      "parents": 192,
+      "policies": 10,
+      "stage": "tq",
+      "table_rows": 1970
+    }
+  ],
+  "test": [
+    3.0000000000000027,
+    2.0
+  ]
+}
