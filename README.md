@@ -1,6 +1,6 @@
 # ActuatorScope
 
-**AS-R39TW1 · 2027-01-02**　[约束冲突](experiments/r39/tw_results.md) · [P1 与 P2](experiments/r39/ty_design.md) · [压靠复验](experiments/r39/tz_eval.md) · [全史](experiments/r39/ta_review.md)。492 制动 192 父，保护停点使过冲退化从 80 降至 53，第五轴轴矩 RMS 退化却从 45 增至 71。按已有观测选动作方向的价值仍待验证。
+**AS-R39TP1 · 2027-01-02**　[沿面大样本重复](experiments/r39/tp_results.md) · [联合信息决策](experiments/r39/taa_design.md) · [双停点冲突](experiments/r39/tw_results.md) · [全史](experiments/r39/ta_review.md)。D57 新 1,152 个系统，有序模型缩步完整 131 对原 136，未缩步 114 对原 116。未重复小样本优势。保留强基线和三项原定义。
 
 **AS-R39UZ1 · 2027-01-02　历史结果**　[六路结果与图](experiments/r39/uz_summary.md) · [证据与复算](experiments/r39/uz_runbook.md) · [下一阶段](experiments/r39/uz_next.md)。保留 A、B、C 原定义与原基线。D57 开发仿真已完成。用相同低层控制器在估计装置上预演，原 775 对漏报仍余 193 对。纳入全部拒绝样本未稳定减少超过 5% 的增负。未见传动 475、476 各 144 个系统，双参考完整通过分别为 3 对原 16、15 对原 15。A 未证实主动辨识净收益。接续优先检验首段可恢复性与同通道风险。正式外检未开，实物另议。
 
