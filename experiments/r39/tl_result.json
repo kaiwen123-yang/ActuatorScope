@@ -1,0 +1,22 @@
+{
+  "maximum_gap": 0.0,
+  "methods": [
+    "nominal",
+    "ridge",
+    "residual",
+    "coupled",
+    "exact",
+    "direct",
+    "projection",
+    "nogain",
+    "memoryless",
+    "undirected"
+  ],
+  "n": 384,
+  "pairs": 2340,
+  "scores": 320,
+  "split": [
+    "cal",
+    "dev"
+  ]
+}
