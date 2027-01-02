@@ -1,0 +1,13 @@
+{
+  "actions": 7680,
+  "forecasts": 9600,
+  "methods": [
+    "hold",
+    "initial",
+    "transfer",
+    "supported",
+    "no_dead",
+    "classic4"
+  ],
+  "parents": 192
+}
