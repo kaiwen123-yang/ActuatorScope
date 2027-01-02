@@ -1,0 +1,20 @@
+{
+  "conditions": 3072,
+  "n": 384,
+  "names": [
+    "hold",
+    "initial",
+    "transfer",
+    "levels",
+    "action",
+    "cross",
+    "physical",
+    "mass_gain",
+    "small_inputs",
+    "raw_transfer",
+    "physical_full",
+    "physical4",
+    "tl4"
+  ],
+  "scale": 0.5
+}
